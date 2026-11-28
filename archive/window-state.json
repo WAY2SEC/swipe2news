@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-28T23:35:00+05:30",
+ "cutoff": "2026-11-29T05:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-26T11:35:00+05:30/2026-11-26T12:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 4,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 03:35. Feeds 11:54 IST (67/70 ok; NTV 429; 96 uncovered unseen events first seen since 11:00). add_repo tool not available; used existing clone. Direct feed URLs refused by fetch; opened only after WebSearch surfaced them. Published 4: ThePrint/PTI SC quashes Anand Mohan remission (11:47), V6 Tirumala 62 unauthorised moved out (11:07), TT KTR job calendar (11:45, claim), Hans/IANS Army microlights on Gujarat highway (11:08). Duplicates: The Hindu Tadipatri SUV-lorry four dead (same accident published 08:05), Oneindia Kachiguda bomb-squad checks (threat mail covered 22-24 Nov, nothing new). Skipped as old: NewsMeter AP municipal polls (1 Nov). Not opened (no search hit): Hindu foodgrains 378.53 mt, Reuters food warning labels, Andhra Jyothy AP poll clashes, Prajasakti NTR district polling 43.06%, Hans SEC NTR district, ETV Bharat HC on misuse of hearings. DC AP panchayat live page had no turnout figures. District searches gave only tag pages. Lang pages/index/sitemap reverted. Kept owner's 11:45 Constitution Day poster first."
-  },
   {
    "window": "2026-11-26T12:05:00+05:30/2026-11-26T12:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 15:05 Nov 28. Feeds 23:18 IST (75/75 ok; 2778 uncovered, 822 TG/AP). add_repo not available; used existing clone and web-fetch helper. Direct feed URLs refused (permission not answered); only URLs surfaced by WebSearch opened. Published 2: Telangana Today + Siasat Uttam backs Rahul on delimitation (22:30, confirmed, claim), Telangana Today Kakatiya University 24th convocation (23:34, single). Single source (sensitive, not published): Siasat plot to kill ex-deputy mayor Baba Fasiuddin, 6 held (23:16). Skipped old: Hans India Madanapalle fire inquiry 90-day deadline (06:38), Hans India Kurnool talari TDP induction row (06:51). Duplicate: Siasat 29K wrong-side driving (card 21:05). Not surfaced/opened: The Hindu Krishna nine officials suspended, BSNL cables six held, Siasat exam aspirant on tower, TOI SEC lifts MCC, TT BJP funds criticism, TT delimitation sections back BRS, DC brass band, DC summit 10 districts. District searches: Khammam, Nalgonda, Warangal, Kurnool, Anantapur, Nellore, Guntur, Hyderabad (low yield). Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-28T23:35:00+05:30/2026-11-29T05:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 11,
+   "published": 6,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Night window. Lookback from 15:35 Nov 28. Feeds 04:45 IST (77/77 ok; 2790 uncovered, 823 TG/AP). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch opened. Published 6: Telangana Today + Siasat Borabanda murder-plot case six held (23:43, sensitive, confirmed, police-attributed, no names), Telangana Today + Oneindia LB Nagar Rs 3.20 cr house robbery (00:46, sensitive, confirmed), Deccan Chronicle + Siasat/PTI Revanth to Delhi on delimitation bill (23:42, confirmed), Deccan Chronicle NDSA first Polavaram inspection (00:12, single), Deccan Chronicle President Murmu winter stay expected Dec second week (23:20, single, forecast), Deccan Chronicle T-Works/Taiwan two MoUs (23:28, single). Duplicates: Keshampet three children (card 28 Nov), AP panchayat phase 2 polling (card 17:35), Legal AI Stack (card 17:05), Mahalakshmi gas Aadhaar (card 20:35). Skipped: Myanmar airstrikes (France 24 refused by robots, CTV/AFP body not readable; sensitive, not cross-checked). Not surfaced: Prakasam accident four dead (search returned only older accidents). Not attempted (left for next runs): Mancherial Karthika lamp death, Navodaya exam, NTR polling stations, Srikakulam theft recovery, Ongole dacoity arrests, bonded labour rescues, RRR south land acquisition, DGP Nizamabad, asst professor posts, Jalna-Tirupati trains, LA earthquake, and other overnight items. No district searches this run. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -6523,6 +6523,81 @@
    "url": "https://www.siasat.com/over-29k-booked-for-wrong-side-driving-in-hyderabad-in-five-days-3589414/",
    "d": "2026-11-28",
    "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/six-held-in-baba-fasiuddin-murder-plot",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/four-masked-men-rob-rs-3-20-crore-from-house-in-lb-nagar",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/lbnagar-hyderabad-thieves-broke-into-a-house-in-broad-daylight-and-made-off-with-rs-3-2-crore-516885.html",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/revanth-reddy-leaves-for-delhi-to-lead-congress-cms-joint-offensive-against-centres-delimitation-bill-2008934",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-cm-leaves-for-delhi-ahead-of-special-parliament-session-3589432/",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ndsa-team-inspects-polavaram-project-2008955",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/president-murmu-to-arrive-in-hyderabad-in-december-for-winter-sojourn-2008921",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/t-works-signs-two-mous-to-deepen-telangana-taiwan-education-research-ties-2008927",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/three-children-die-police-investigate",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/three-little-girls-lose-lives-in-tragic-incident-at-keshampet-2008856",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-to-hold-second-phase-of-gram-panchayat-polls-today-from-7-am-to-1-pm-2008949",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/3880-panchayats-go-to-polls-in-2nd-phase-today-1146727",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-plans-legal-ai-stack-rollout-by-february-2008970",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-government-issues-key-orders-on-mahalaxmi-gas-scheme-aadhaar-authentication-mandatory-to-get-lpg-cylinder-for-just-%E2%82%B9500",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/aadhaar-mandatory-to-get-%E2%82%B9500-lpg-cylinders-under-telanganas-mahalakshmi-scheme-2571721",
+   "d": "2026-11-29",
+   "w": "duplicate"
   }
  ]
 }
