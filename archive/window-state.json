@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T15:05:00+05:30",
+ "cutoff": "2026-11-29T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-26T22:05:00+05:30/2026-11-26T22:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 14:05. Feeds 22:19 IST (68/68 ok; 772 uncovered TG/AP events in list, many already published under other URLs or non-news). add_repo tool not available; used existing clone. Published 4: TT GHMC graduate voter-roll camps (21:51), TT HMDA Moosapet e-auction no stay (22:07), Siasat Puranapul water works diversion (22:03), Siasat Nasha Mukt padyatra traffic Nov 27 (21:44). Skipped: TN 15-day paternity leave (other state). Not opened: The Hindu (site blocked) first-phase AP panchayat results/NDA lead, Srisailam hundi Rs 4.47 cr, Infosys 7,500 freshers Vizag, Bhatti 5 GW data centres, AI R-26 curriculum, cancer hospital North Andhra; TG Christmas Rs 30,000 per church, Cyberabad one-way (DGP CV Anand), golden-backed frog — search index had no copies. Fetch took ~5 min; no district searches this run. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-26T22:35:00+05:30/2026-11-26T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 06:35 Nov 29. Feeds 14:53 IST (77/77 ok; 2757 uncovered, 830 TG/AP). add_repo not available; used existing clone and web-fetch helper. Published 5: Naidu tells AP NDA MPs to reach Delhi (Hans/IANS 14:44 + TT/IANS 14:57, same wire so vs single); Bhadrachalam Vaikuntha Ekadasi dates (HMTV 13:28, single); AP phase-3 panchayat 9,336 candidates (Hans 13:57, SEC list, single); Begum Bazaar free hospital for strays (NewsMeter 13:36, single); Pakistan troops to Saudi Arabia (Business Standard/PTI 13:27 + Gulf News, confirmed; send-off day differs). Duplicate: AP Mana Mitra pothole WhatsApp (ETV Bharat 14:00; card published 28 Nov 23:05). Single source, not published: Vetapalem (Bapatla) / Mullapudi (Tirupati) polling tension, police fired 3 rounds in air (NTV 13:53; Disha page failed to open). Skipped: Governor Nasha Mukt cycle rally (Vaartha 14:14, left for next run - second source Disha failed). Not opened: BigTV Bay of Bengal low pressure (server error; 10TV copy is 27 Nov). Story check trimmed news.json to 60 (5 oldest stay in archive). Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T15:05:00+05:30/2026-11-29T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 4,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 0,
+   "review": 1,
+   "gaps": "Lookback from 07:05 Nov 29. Feeds 15:13 IST (77/77 ok; 2775 uncovered, 852 TG/AP). add_repo not available; used existing clone and web-fetch helper. Published 3 new: Rayapati Sambasiva Rao death (DC 15:18 + Hans + NTV, confirmed); Sankranti Charlapalli-Srikakulam specials (V6 08:06 + Andhra Jyothy 28 Nov, confirmed); Rs 18 lakh cash theft at MP CM Ramesh's Jubilee Hills house (AJ 05:20 + V6 + Sakshi, police case, suspect not named). Updated 1: Tirupati DGP-meet card (07:05) rewritten as PM Modi's 3-day Tirupati schedule (NTV 12:51 + 10TV + Vaartha; Tirumala darshan differs by outlet), _sid kept, moved to top. Review: IND v NZ 2nd Test day 3 (DNA shows only 'Updated 15:12', ANI page failed) - publication time unverified. Single source, not published: Baba Fasiuddin murder plot foiled (only BigTV surfaced). Not done this run: Navodaya exam, Kia AP investment, Oasis execs (likely already covered 28 Nov), Hyderabad data centres (covered). Story check trimmed news.json to 60. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7673,6 +7673,51 @@
    "url": "https://ntvtelugu.com/news/ap-panchayat-elections-2026-tensions-in-tirupati-and-bapatla-police-fire-3-rounds-in-air-1040065.html",
    "d": "2026-11-29",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/guntur-former-mp-rayapati-no-more-2009078",
+   "d": "2026-11-29",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/guntur/former-mp-rayapati-sambasiva-rao-passed-away-1146901",
+   "d": "2026-11-29",
+   "w": "p"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/rayapati-sambasiva-rao-passes-away-at-83-former-mp-dies-in-guntur-1040082.html",
+   "d": "2026-11-29",
+   "w": "p"
+  },
+  {
+   "url": "https://www.v6velugu.com/sankranti-2027-special-trains-south-central-railway-announces-charlapalli%E2%80%93srikakulam-services-",
+   "d": "2026-11-29",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/lifestyle/travel/south-central-railway-sankranti-special-trains-between-cherlapalli-srikakulam-road-suri-1580614.html",
+   "d": "2026-11-29",
+   "w": "p"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/pm-narendra-modi-will-visit-andhra-pradesh-for-three-days-hn-1163274.html",
+   "d": "2026-11-29",
+   "w": "p"
+  },
+  {
+   "url": "https://vaartha.com/andhra-pradesh/pm-narendra-modi-tirupati-visit-61st-dgp-igp-conference/811566/",
+   "d": "2026-11-29",
+   "w": "p"
+  },
+  {
+   "url": "https://www.dnaindia.com/sports/report-ind-vs-nz-2nd-test-day-3-stumps-new-zealand-lead-india-by-243-runs-in-christchurch-3224812",
+   "d": "2026-11-29",
+   "w": "review"
+  },
+  {
+   "url": "https://www.bigtvlive.com/telangana/baba-fasiuddin-murder-plot-foiled-borabanda-police-in-hyderabad.html",
+   "d": "2026-11-29",
+   "w": "single"
   }
  ]
 }
