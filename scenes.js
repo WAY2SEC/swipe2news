@@ -501,6 +501,7 @@ function artPlan0(s){
       const A=/ప్రమాద|ఢీ|బోల్తా|accident|crash|collision|overturn|हादसा|दुर्घटना/i;
       if(A.test(tv)&&/బస్సు|బస్|ఆర్టీసీ|\bbus\b|\bRTC\b|बस/i.test(tv)) return {m:'land',bg:'e/bus-accident'};
       if(A.test(tv)&&/లారీ|ట్రక్|టిప్పర్|కంటైనర్|\blorry|\btruck|tipper|container|ट्रक/i.test(tv)) return {m:'land',bg:'e/lorry-car-collision'}; // owner 27 Nov 2026
+      if(A.test(tv)&&/ఆటో|\bauto\b|auto-?rickshaw|ऑटो/i.test(tv)) return {m:'land',bg:'e/auto-bike-accident'}; // owner 29 Nov 2026
       if(A.test(tv)&&/బైక్|ద్విచక్ర|స్కూటీ|స్కూటర్|\bbike|two-wheeler|scooter|motorcycle|बाइक/i.test(tv)) return {m:'land',bg:'e/bike-accident'}; }
     // owner 27 Nov 2026: land / plot auctions get the land-auction picture
     if(/వేలం|వేలాని|వేలంపా|auction|नीलामी/i.test(t)&&/భూమి|భూము|స్థల|ప్లాట్|గజాల|ఎకరా|లేఅవుట్|\bland|plot|acre|layout|ज़मीन|जमीन|भूखंड/i.test([t,s.p||''].join(' '))) return {m:'land',bg:'e/land-auction'};
@@ -743,7 +744,7 @@ function artImg(s){ const a=artPlan(s); if(!a) return ''; return a.m==='logo'?'/
 const ART_DISC={te:'* AI రూపొందించిన చిత్రం',en:'* AI-generated illustration',hi:'* AI से बना चित्र'};
 /* owner 27 Nov 2026: AI pictures that show government offices, uniforms or emblems (central or state) say clearly that they are
    AI illustrations and not official emblems or photos, so no one mistakes them for the real department's material */
-const ART_GOV=new Set(['e/cbi-investigation','e/acb-raid','e/fssai-inspection','e/food-safety-inspection','e/fish-market-inspection','e/bus-accident','e/bike-accident','e/lorry-car-collision','e/protest-dharna-chowk','e/telangana-secretariat','e/telangana-assembly','e/vehicle-fire-highway']);
+const ART_GOV=new Set(['e/cbi-investigation','e/acb-raid','e/fssai-inspection','e/food-safety-inspection','e/fish-market-inspection','e/bus-accident','e/bike-accident','e/auto-bike-accident','e/lorry-car-collision','e/protest-dharna-chowk','e/telangana-secretariat','e/telangana-assembly','e/vehicle-fire-highway']);
 const ART_DISC_GOV={te:'* AI చిత్రం – ప్రతీకాత్మకం, అధికారిక చిహ్నం/ఫోటో కాదు',en:'* AI illustration – symbolic, not an official emblem or photo',hi:'* AI चित्र – प्रतीकात्मक, आधिकारिक चिह्न/फ़ोटो नहीं'};
 function artDisc(s){ const L=(typeof LG==='function'?LG():'te'); let bg=''; try{ bg=(artPlan(s)||{}).bg||''; }catch(e){} return ((ART_GOV.has(bg)?ART_DISC_GOV:ART_DISC)[L])||ART_DISC.te; }
 if(typeof window!=='undefined'){ window.artDisc=artDisc; }
