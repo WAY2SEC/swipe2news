@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T13:05:00+05:30",
+ "cutoff": "2026-11-29T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-26T20:05:00+05:30/2026-11-26T20:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 4,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 12:05. Feeds 20:18 IST (68/68 ok; 55 uncovered unseen events first seen since 19:45, many lifestyle/entertainment). add_repo tool not available; used existing clone. Direct feed URLs refused by fetch until surfaced by WebSearch; thehindu.com domain searches rejected by search proxy (~15 min lost). Published 4: TT Golconda training aircraft crash (20:11, sensitive, no names), TG SAFE 138 medical shops abortion-kit notices via Hindu Dayashankar (19:35; The Hindu not surfaced), TT Hitesh Dolwani para TT title (20:09), Siasat Kuwait drone attack (19:51, claim). Not opened (not surfaced by search): The Hindu Jagan Rayalaseema lift, Chevireddy collusion allegation, AP crop insurance (likely duplicate of 18:35 AJ story), YSRCP constitutional values, Naidu Palvancha temple; BigTV Anand Mohan back to jail; NIE Delhi HC IRCTC; PIB India Post Rs 2,632 cr, India-UAE defence; DC I4C Myanmar job scams; Disha five villages merger; Prime9 Kadapa TDP win. No district searches this run. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-26T20:35:00+05:30/2026-11-26T21:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 04:35 Nov 29. Feeds 12:44 IST (76/77 ok, UN News failing; 2757 uncovered, 791 TG/AP). add_repo not available; used existing clone. Published 2: HMTV+Sakshi Gudihathnoor car fire (11:01, confirmed), V6 Mini Medaram review (08:50, single). Duplicates of 27 Nov Rushikonda story: TravelBiz, Matrix News, Gulte. Skipped old: V6 mini jatara dates (28 Nov 19:47), Mana Telangana dates (28 Sep). Not opened (fetch permission not answered for feed URLs not surfaced by search): Telangana Today 458 drunk-driving, The Hindu Yadadri zero-fatality + Huddle live, Siasat DCP DA case / Charminar parking / Rapido driver. Not surfaced by search: Vikarabad governor visit Dec 1, NDTV egg racket, Kia AP, AP Thalliki Vandanam, Bellampalli sub-collector, ACP Madhavi medal, TG 526 asst professors. Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T13:05:00+05:30/2026-11-29T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 4,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 05:05 Nov 29. Feeds 13:17 IST (75/75 ok; 2681 uncovered, 738 TG/AP). add_repo not available; used existing clone and web-fetch helper. Published 4: Narsapur (Medak) RTC crew attacked (DC 11:57 + NT 11:53, sensitive, claim, accounts differ); Pulivendula TN couple found dead (HMTV 09:19 + Andhra Jyothy 12:40, sensitive, no names); Sangareddy SI aspirant 3 min late (TT 13:11 + HMTV 11:54, name omitted); Mann Ki Baat 140 drugs (Daily Excelsior 11:42, single; ANI fetch failed). Duplicates: Modi 3 days Tirupati Dec 4-6 (existing DGP meet card), Baba Fasiuddin supari (Borabanda murder-plot card). Skipped: NewsMeter Kohir 10.2C (2022 article), AP 3rd phase final list (no matching page). District searches (Kamareddy, Srikakulam, Khammam, Nellore, Nizamabad) returned only tag pages. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7463,6 +7463,51 @@
    "url": "https://web.matrixnews.in/news/ixnrp5xunocjy/rushikonda-palace-to-open-to-visitors-for-four-months-before-ppp-development",
    "d": "2026-11-29",
    "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/rtc-staff-passengers-attacked-after-argument-over-honking-in-medak-2009027",
+   "d": "2026-11-29",
+   "w": "2026-11-29T13:35"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/rtc-driver-and-conductor-attacked-in-narsapur-2571976",
+   "d": "2026-11-29",
+   "w": "2026-11-29T13:35"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kadapa/krishnagiri-couple-found-dead-under-suspicious-circumstances-218413",
+   "d": "2026-11-29",
+   "w": "2026-11-29T13:35"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/pulivendula-couple-suspicious-case-erk-1580874.html",
+   "d": "2026-11-29",
+   "w": "2026-11-29T13:35"
+  },
+  {
+   "url": "https://telanganatoday.com/woman-sub-inspector-aspirant-denied-entry-for-being-late",
+   "d": "2026-11-29",
+   "w": "2026-11-29T13:35"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/medak-sangareddy/3-minute-traffic-delay-costs-candidate-si-exam-at-jntu-218472",
+   "d": "2026-11-29",
+   "w": "2026-11-29T13:35"
+  },
+  {
+   "url": "https://www.dailyexcelsior.com/drugs-and-substance-abuse-a-major-challenge-pm-modi-in-140th-mann-ki-baat/",
+   "d": "2026-11-29",
+   "w": "2026-11-29T13:35"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/pm-modi-to-visit-tirupati-for-3-days-massive-security-arrangements-in-ap-1040042.html",
+   "d": "2026-11-29",
+   "w": "2026-11-29T13:35"
+  },
+  {
+   "url": "https://newsmeter.in/top-stories/temperatures-drop-across-telangana-kohir-records-102-degrees-c-689938",
+   "d": "2026-11-29",
+   "w": "2026-11-29T13:35"
   }
  ]
 }
