@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T12:05:00+05:30",
+ "cutoff": "2026-11-29T12:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-26T19:05:00+05:30/2026-11-26T19:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 5,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 11:05. Feeds 19:13 IST (69/70 ok; 93 uncovered unseen events first seen since 18:40, many entertainment/lifestyle). add_repo tool not available; used existing clone. Direct feed URLs refused by fetch until they appeared in WebSearch results (~5 min lost). Published 5: TT ANM merit-list protest Koti (19:07), Siasat Madgul murder over Rs 18L compensation (18:58, sensitive, names withheld), TT BRS Deeksha Divas Nov 29-Dec 9 (18:57), TT Hetero lenacapavir India launch (19:10), Siasat/AP Gaza strikes 8 killed (19:12). Not opened: The Hindu obscene-images arrests (search proxy error), DC Revanth ST commission/Sevalal temple, V6 Suraram Flipkart theft, TV9 Nampally metro, Disha gurukul hostel action, HMTV Sircilla SC skill training, India Today Bhargavastra (only 2025 results). No district searches this run. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-26T19:35:00+05:30/2026-11-26T20:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 03:35 Nov 29. Feeds 11:45 IST (77/77 ok; 2683 uncovered, 787 TG/AP). add_repo not available; used existing clone and web-fetch helper; only WebSearch-surfaced URLs opened. Published 1: Deccan Chronicle + Vaartha East Godavari (Kadiam mandal) techie dies at US waterfall (DC 09:34, sensitive death, confirmed, no names, account attributed to relatives). Duplicates (already on card): Tallur/Nagambotlapalem ballot-box ink (DC 11:42, AP7AM 11:44; halt 2.5 h vs 1.5 h differ, DC adds Ayyavaripalem clash 3 injured - not added), CM condoles Prakasam toll crash (Hans/DC). Skipped old: AP pothole WhatsApp 9552300009 via Mana Mitra (ThePrint/PTI 28 Nov 22:48), Rushikonda palace open 120 days (Gulte 28 Nov 07:21; The Hindu 27 Nov; no ticket price in any page). Not opened/not surfaced: Yadadri zero-fatality 17 black spots (The Hindu fetch refused; only undated aggregator copy), US visa curbs (Telangana Today fetch refused), Erravalli re-survey, agri markets solar, AP HC certificates (NIE), Thalliki Vandanam Rs 13,000 (only July pages), Coforge library, Hyderabad month-long music (V6), Khammam 15 injured (Andhraprabha - only blog copy), Modi 3 days Tirupati (Eenadu). No district searches returned usable pages. Copycheck flags older story 'Women cadets top NDA' en headline (not from this run). Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T12:05:00+05:30/2026-11-29T12:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 3,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 04:05 Nov 29. Feeds 12:30 IST (909 uncovered in lookback). add_repo not available; used existing clone and web-fetch helper; only WebSearch-surfaced URLs opened. Published 4: SLBC crop loan rescheduling 365 drought mandals (HMTV 09:42 + NewsMeter, confirmed); Puducherry 7 TG students swept, 6 rescued, 1 missing, Mahabubnagar prelim (Andhra Jyothy 10:09 + NT + TT, sensitive, confirmed; Eenadu TN page 'missing student dead' could not be opened - status may have changed); Nagarjuna Sagar clash over Palnadu water grid (V6 12:18 + HMTV 12:01, sensitive, claim, accounts differ); Karimnagar youth misses SI exam by a minute (HMTV 11:51, single). Skipped: SBI locker 275 g gold (TT single source naming suspect - sensitive); Sridhar Babu 10% IT staff public transport (first published 28 Nov 23:01, before lookback); YSRCP backs delimitation (28 Nov). Duplicates: Oasis egg racket (28 Nov card), LB Nagar Rs 3.2 crore robbery. Not opened: Hindu Huddle Uttam rice live blog, Adilabad car fire, Jangaon son beaten, Revanth to Chennai (Kharge card exists). Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7381,6 +7381,56 @@
   },
   {
    "url": "https://travelbizmonitor.com/top-stories/rushikonda-palace-to-open-to-public-for-4-months/",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/telangana/telangana-farmers-good-news-crop-loan-repayment-deferred-in-365-drought-hit-mandals-218416",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/telangana/major-relief-for-drought-hit-farmers-in-telangana-slbc-approves-crop-loan-rescheduling-in-365-mandals-without-cibil-score-impact-780232",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/national/puducherry-sea-accident-6-telangana-students-rescued-one-missing-2571945",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/puducherry-six-telangana-students-rescued-from-sea-one",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/tensions-erupt-near-nagarjuna-sagar-project-as-telangana-rakshana-sena-activists-clash-with-andhra-pradesh-residents",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/attack-on-telangana-rakshana-sena-protesters-at-water-grid-218475",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/karimnagar/one-minute-delay-costs-youth-si-exam-over-forgotten-hall-ticket-218470",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-275-grams-of-gold-jewellery-coins-missing-from-sbi-locker",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/sridhar-babu-urges-10-pc-it-employees-to-switch-to-public-transport-3589542/",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-two-senior-executives-of-oasis-fertility-centres-taken-into-custody-2008804",
    "d": "2026-11-29",
    "w": "skipped"
   }
