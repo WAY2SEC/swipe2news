@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T16:35:00+05:30",
+ "cutoff": "2026-11-29T17:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-26T23:35:00+05:30/2026-11-27T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 10,
-   "late": 1,
-   "sensitive": 3,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 15:35 Nov 26. Feeds 04:22 IST (68/68 ok; 814 uncovered TG/AP events in list, 554 uncovered events since 23:00). add_repo tool not available; used existing clone. Published 10: DC AP police 1,534 posts (22:45), NTV AP panchayat 77.65% + repoll (23:19), NT Jagtial farmer electrocuted (01:35), DC Sircilla 150 stray dogs case (23:04), DC AP 8 tmc ft Sagar drawal (00:40), TT Digital Life Certificate camps (23:10), DC WB/ADB Amaravati roads (23:57), DC Polavaram CEO (00:44), DC AP EAGLE chief (00:14), TT/AP Yemen strikes (00:50). Duplicates of earlier stories: TT Puranapul diversions, DC truck park auction HC, US tariff response, Vintage Coffee Wargal, Cyberabad Moves. Not opened: Disha Daily (client error; NT used instead). Not attempted this run (remain uncovered): Kamareddy Navodaya exam, Sircilla/Eluru/Kadapa Constitution Day and collector items (HMTV/Sakshi), Chittoor turnout, Jagan rigging allegation, KTR-Rahul Ashok Nagar, GST registration, Pakistan content advisory, India Test XI. No district searches this run. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-27T05:05:00+05:30/2026-11-27T05:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 08:05 Nov 29. Feeds 16:13 IST (77/77 ok; 2772 uncovered, 856 TG/AP). add_repo not available; used existing clone and web-fetch helper. Published 3: Medchal EAGLE ganja gang, 3 held, 9 kg (NewsMeter 15:41 + NTV 15:53, confirmed; outlets differ on Rs 37,000 purchase figure, left out; accused/employer not named); I-T staff unions warn of search/survey boycott from Dec 1 (DC/PTI 16:01, single); OPEC+ in-principle Q1 2027 quota freeze (Business Standard/Bloomberg 15:52, single, claim). Not opened: Duterte ICC trial (Guardian 09:30, Al Jazeera 15:45 - fetch refused; ICC says trial opens 30 Nov), Spain election (Guardian page refused). Skipped: Telangana assistant professor 526 posts (Adda247 only; figures conflict with official 429). Already covered: Kia plant, BPCL refinery, Fasiuddin plot, Karthika lamp death, Osman Sagar water, Tanguturu crash. Story check trimmed news.json to 60. Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T16:35:00+05:30/2026-11-29T17:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 4,
+   "late": 1,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 08:35 Nov 29. Feeds 16:52 IST (77/77 ok; 2732 uncovered, 786 TG/AP). add_repo not available; used existing clone and web-fetch helper. Published 4: SBI locker gold missing, Banjara Hills police case (DC 15:25 + Siasat 16:35 + TT 10:30, confirmed; weight 275 g vs 287.5 g differs, no names); Telangana police/EAGLE help 150 quit ganja, DGP meet in Nizamabad (NewsMeter 16:30, single); Air India Express Jeddah flights from Dec 2, Riyadh/Dammam off till Dec 31 (TT/IANS 16:33 + Business Today 16:23, confirmed); Russian strikes on Ukraine, 3 dead (Al Jazeera 16:20 + ABC/AP, confirmed; figures attributed). Duplicate: AP 64 AYUSH centres (Medical Dialogues 16:15; already published 27 Nov). Already covered: KTR on delimitation. Not done this run: Myanmar toll update to 50, Spain election, AP panchayat phase-2 results, Tirupati/Prakasam tension items (single/unverified sources), many HMTV district items. Story check trimmed news.json to 60. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7828,6 +7828,51 @@
    "url": "https://www.business-standard.com/world-news/opec-to-keep-oil-production-quotas-unchanged-in-early-2027-say-delegates-126112900386_1.html",
    "d": "2026-11-29",
    "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-us-based-doctor-reports-gold-theft-from-sbi-locker-caretaker-detained-2009083",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/doctors-gold-goes-missing-from-sbi-locker-banjar-hills-cops-probe-3589718/",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newsmeter.in/top-stories/beyond-drug-raids-telangana-police-help-150-ganja-users-rebuild-their-lives-780253",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/air-india-express-resumes-jeddah-services-keeps-riyadh-dammam-flights-suspended",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.businesstoday.in/latest/world/story/air-india-express-resumes-jeddah-flights-from-dec-2-riyadh-dammam-stay-suspended-until-dec-31-570138-2026-11-29",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://medicaldialogues.in/ayush/ayurveda/news/andhra-pradesh-64-ayush-centres-set-for-revamp-at-cost-of-rs-1280-crore-184173",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://tmv.in/article/ap-government-to-modernise-64-ayush-centres-with-rs1280-crore",
+   "d": "2026-11-29",
+   "w": "duplicate"
   }
  ]
 }
