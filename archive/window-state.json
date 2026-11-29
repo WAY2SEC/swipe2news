@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T20:05:00+05:30",
+ "cutoff": "2026-11-29T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T08:05:00+05:30/2026-11-27T08:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 00:05 Nov 27. Feeds 08:12 IST (70/70 ok; 2749 uncovered, 888 TG/AP; 204 local uncovered in lookback). add_repo tool not available; used existing clone. Published 3: HMTV LB Nagar Tirumala room fraud (08:08), NewsMeter IT corridor commute (08:00, claim), Hans Hyderabad last-mile transit (02:10). Duplicates: Siasat Black Friday TGCSB advisory (covered 24 Nov), Hans Sagar water row, Siasat/TT matrimony fraud, Apple Kukatpally store (covered 26 Nov). Skipped as old (before lookback): DC Revanth vs Nitin Nabin (22:56 Nov 26; Achampet speech covered), Sakshi Kuppam YSRCP worker death (20:47 Nov 26), ap7am Appi Reddy bail denied (25 Nov). Not opened: ANI Revanth debate challenge (client error), Sakshi Education 526 assistant professor posts (client error), NIE Appi Reddy HC bail plea (no search hit). Generic district searches returned no dated items. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-27T08:35:00+05:30/2026-11-27T09:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 11:35 Nov 29. Feeds 19:59 IST (76/77 ok, UN News failing; 2781 uncovered, 850 TG/AP). add_repo not available; used existing clone and web-fetch helper. Direct feed URLs refused again (10 fetches, ~5 min lost); search-result URLs opened. Published 5: Bedford School Amaravati campus groundbreaking (UNI 18:53, single; June land order background from OkTelugu); Durga temple EO inspects ruined Pasupatheswara shrine on Indrakeeladri (HMTV 15:25, single); Patan Jameel Khan 2 taekwondo golds in Melbourne (TT 19:29, single); India lose both Syed Modi finals (TT/PTI 19:40 + ThePrint/PTI 18:45); Iran rial past 3 million a dollar (Iran International 15:50 + Reuters via Arab News 28 Nov, confirmed). Single source, sensitive, not published: RDSS Rs 9 lakh aid to 18 families of tenant farmers who died by suicide (TT 19:18). Skipped: developers seek Rs 90 lakh affordable housing cap (The Hindu 19:38; only mirror sites in search). Not opened: The Hindu oocyte case 3 more arrests + Siasat Sadguru finance officials held, The Hindu Hyderabad global city 2034, Al Jazeera Saudi coalition-Houthi UN plan. Not searched: The Hindu NTR turnout 77.85%, West Godavari 31 unanimous sarpanches, Shillong-Hyderabad ganja arrests, Praja Arogya Vedika on Sanjeevani, Deeksha Divas, Ukraine-Russia drones, Switzerland arms vote, many HMTV/Disha district items. Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T20:05:00+05:30/2026-11-29T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 12:05 Nov 29. Feeds 20:19 IST (74/75 ok; 2675 uncovered, 793 TG/AP). add_repo not available; used existing clone. Direct feed URLs (The Hindu x5, BBC, TT, Al Jazeera) refused by fetch permission; WebSearch with allowed_domains rejected by proxy (HTTP 400). Published 4: Nalgonda temple chain-theft gang 7 held (V6 20:13, police); Ghatkesar highway jam (V6 20:09); Pitlam NH161 car fire, no injuries (NT 19:19, late); Swiss referendum early results back easier arms exports (swissinfo/Bloomberg 12:38 CET + AP, Anadolu). Single source, sensitive, not published: Ramannapet APM suspended for fund misuse (V6 20:06, names official); AICC in-charge Sandeep attacks KTR on delimitation (ANI via Asianet 20:30, agency only). Duplicate: Shillong-Hyderabad ganja racket (covered 16:35). Skipped old: Bank of India MCLR (filed 27 Nov), Hans India AP weather (28 Nov), Rayapati hospitalised (05:27). Not opened: The Hindu AP fog/thunderstorms to Dec 3, diesel tax plea, Nellimarla VMRDA funds, Konaseema Israel migrant remains, Gandhi/Kalam biographies; TOI Khelo India Mann Ki Baat; ANI Mann Ki Baat. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -8096,6 +8096,51 @@
   },
   {
    "url": "https://telanganatoday.com/rdss-gives-rs-9-lakh-to-tenant-families",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.v6velugu.com/nalgonda-police-arrested-gang-of-7-over-chain-snatching-in-temples-at-nalgonda",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/heavy-traffic-jam-at-ghatkesar-on-hyderabad-warangal-highway-vehicles-queued-for-kilometres",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/nizamabad/smoke-from-the-engine-car-consumed-by-fire-in-moments-2572306",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.swissinfo.ch/eng/swiss-back-easier-arms-exports-in-latest-neutrality-shift/92456052",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/ramannapet-apm-suspended-over-alleged-irregularities-in-government-fund-utilisation",
+   "d": "2026-11-29",
+   "w": "single"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/telangana-congress-attacks-ktr-over-delimitation-and-bjp-relations-articleshow-imfqgkc",
+   "d": "2026-11-29",
+   "w": "single"
+  },
+  {
+   "url": "https://urgent.news/2026/11/29/it-employee-two-others-arrested-in-shillong-hyderabad-ganja",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.equitybulls.com/news/379745/bank-india-revises-mclr-effective-december-1-2026",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/guntur/former-mp-rayapati-hospitalised-1146756",
    "d": "2026-11-29",
    "w": "skipped"
   }
