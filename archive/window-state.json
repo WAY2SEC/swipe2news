@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T07:05:00+05:30",
+ "cutoff": "2026-11-29T07:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-26T14:05:00+05:30/2026-11-26T14:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 1,
-   "gaps": "Lookback from 06:05. Feeds 14:18 IST (68/68 ok). add_repo tool not available; used existing clone. Fetches slow (~5 min per batch) so only 11 articles attempted. Published 4: DC Ahobilam stone attack on MLA vehicle (14:29, claim, sensitive), DC Samvidhan Raksha March (12:55), Oneindia Telugu eco-tourism land transfer (12:39, late), DC Tirumala 121 kg gold (11:14, late). Skipped (published 25 Nov before lookback): DC AP revenue 18.7%, DC Pennar sand mining. Review (no publication time): Munsif out-of-state vehicle tax. Not opened: ANI Keserapalli booth, Siasat BRS leader attacked Nagarkurnool, TT OU athletics, SCMP FedEx Miami. District searches (8) returned only tag pages. Picture lines shortened; lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-26T14:35:00+05:30/2026-11-26T15:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 22:35 Nov 28. Feeds 06:59 IST (77/77 ok; 2792 uncovered, 807 TG/AP). add_repo not available; used existing clone and web-fetch helper; only WebSearch-surfaced URLs opened. Published 6: 10TV + BigTV Tanguturu toll plaza crash four dead (06:30, sensitive, confirmed, no names), DC + Hans Vijayawada 94-case burglary accused held (00:33, sensitive, confirmed, no names), Hans SVU AI training (06:06), Hans Tirupati DGPs conference Dec 4-6 (05:49), V6 Sammakka Sagar 4 TMC (06:44), New Arab + AFP/Arab News + Times of Israel Netanyahu rotation offer (22:50 Nov 28). Skipped old (published before lookback): KPHB Karthika deepam death (Nov 28 09:50), Rangareddy function hall electrocution (Nov 28 07:46), Khammam granite association/Tummala (Nov 28 09:37). Duplicate: AP 18 surrendered Maoists Rs 75 lakh (card 14:05 Nov 28). Not opened: Deccan Herald Bengaluru-Anantapur train diversions, Disha/Lokal electrocution. No district searches this run (targeted event searches only). Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T07:05:00+05:30/2026-11-29T07:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 7,
+   "review": 0,
+   "gaps": "Lookback from 23:05 Nov 28. Feeds 07:14 IST (77/77 ok; 2790 uncovered, 856 TG/AP). add_repo not available; used existing clone and web-fetch helper; only WebSearch-surfaced URLs opened. Published 1: DC + NT BRS graduate MLC voter roll errors (23:12, sensitive party politics, claim, confirmed). Duplicate: EV Narasimha Reddy HMDA commissioner (part of 8 IAS transfers card 19:35 Nov 28). Single source (not published): NT Duggondi farmer suicide (02:16), NT BRS Waqf land TGIIC protest (03:08), DC Velerupadu sarpanch wins by 22 votes (00:28). Skipped old (before lookback): DC Kadapa red sanders ambulance (Nov 28 00:35), AJ/Mana Telangana Rs 6.55 cr trading fraud (Nov 28 10:28), Siasat Cyberabad exam-centre gathering ban (Nov 27), TT Pragathi Nagar chess (Nov 27). Not surfaced/opened: new DRMs Visakhapatnam/Guntakal/Guntur, Bichukunda SI HC order, Global Summit district outreach, Kotia withdrawals, Palestinian elections call, Sakshi Rs 4.27 cr trading fraud, TG asst professor 526 posts. 9 district searches (Nizamabad, Srikakulam, Khammam, Kurnool/Nandyal, Karimnagar/Peddapalli, Kakinada/Eluru, Mahabubnagar/Nagarkurnool/Wanaparthy, Anantapur/Kadapa) surfaced mostly old or Eenadu-only items. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -6878,6 +6878,61 @@
    "url": "https://newsmeter.in/nation/ap-dgp-distributes-rs-75-lakh-to-18-surrendered-maoists-134-cadres-laid-down-arms-in-25-years-780207",
    "d": "2026-11-29",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/brs-seeks-rectification-of-graduate-voter-rolls-2008918",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/brs-flags-errors-in-graduate-mlc-voter-lists-seeks-immediate-corrections-2571750",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/ev-narasimha-reddy-appointed-new-hmda-commissioner-in-major-ias-reshuffle-2571782",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/crop-losses-and-mounting-debts-drive-farmer-to-take-extreme-step-in-duggondi-2571808",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/abdul-muqeet-chanda-protests-against-waqf-land-transfer-proposal-in-rangareddy-2571831",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/22-year-old-woman-wins-sarpanch-election-by-22-votes-2008965",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/7-vehicles-including-ambulance-seized-for-smuggling-red-sanders-in-kadapa-2008690",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.manatelangana.news/telangana-breaking-news/online-trading-fraud-2-retired-staff-lose-rs-655-cr-1655894",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad-online-trading-scam-retired-employees-erk-1580559.html",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/gatherings-banned-near-police-recruitment-exam-centres-on-nov-29-3588379/",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-to-host-open-chess-tournament-at-pragathi-nagar-on-november-29",
+   "d": "2026-11-29",
+   "w": "skipped"
   }
  ]
 }
