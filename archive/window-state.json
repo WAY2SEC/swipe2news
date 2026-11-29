@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T16:05:00+05:30",
+ "cutoff": "2026-11-29T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-26T23:05:00+05:30/2026-11-26T23:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 4,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 15:05. Feeds 23:21 IST (67/68 ok; 2577 uncovered, 777 TG/AP). add_repo tool not available; used existing clone. Direct feed URLs refused by fetch (provenance); only search-surfaced URLs opened. Published 4: TT Revanth farmer suicides vs 68-death report (23:16, claim), TT Bhatti 5 GW data centres (23:18), DC State Police Duty Meet Cyberabad champions (23:17), DC golden-backed frog Nallamala (22:13, late). Skipped: TT Khammam electrocution (2025 article), urgent.news AI rewrite of The Hindu Infosys 7,500 freshers Vizag (not original source). Not opened: The Hindu (Srisailam hundi, Infosys, Bukkapatnam job mela, Cyberabad mobility app, North Andhra cancer hospital, Uttam defence/aerospace), TT DLC campaign, TT Kothapet and Nagole frauds, Siasat Congress till 2034, ETV Cyberabad one-way, Sircilla 45 accidents, TOI AP 44 poll incidents. No district searches this run. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-26T23:35:00+05:30/2026-11-27T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 07:35 Nov 29. Feeds 15:55 IST (77/77 ok; 2732 uncovered, 805 TG/AP). add_repo not available; used existing clone and web-fetch helper. Published 5: Governor flags off Nasha Mukt Bharat cycle rally (Vaartha 14:14 + UNI + Hyderabad Mail, confirmed); AP Thalliki Vandanam dues likely in December (10TV 15:39, single, forecast; TV9/AP7AM copies are Oct 2026); Cyberabad One Ward Every Day round 2 (NewsMeter 15:31, single); Khammam husband carries injured wife to SI exam (DC 15:10, single, no names); Delhi LG at Kanha Shanti Vanam Guru Nanak event (TT 15:27, single). Single source, not published: Cognizant employee among 3 held, 9 kg ganja, EAGLE/Medchal police (NewsMeter 15:41; no second outlet found). Not opened: Uttam at The Hindu Huddle (Hindu page not surfaced by search), SBI locker gold theft (DC page not surfaced), Spain election (only a 2023 Brussels Times page surfaced). Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T16:05:00+05:30/2026-11-29T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 08:05 Nov 29. Feeds 16:13 IST (77/77 ok; 2772 uncovered, 856 TG/AP). add_repo not available; used existing clone and web-fetch helper. Published 3: Medchal EAGLE ganja gang, 3 held, 9 kg (NewsMeter 15:41 + NTV 15:53, confirmed; outlets differ on Rs 37,000 purchase figure, left out; accused/employer not named); I-T staff unions warn of search/survey boycott from Dec 1 (DC/PTI 16:01, single); OPEC+ in-principle Q1 2027 quota freeze (Business Standard/Bloomberg 15:52, single, claim). Not opened: Duterte ICC trial (Guardian 09:30, Al Jazeera 15:45 - fetch refused; ICC says trial opens 30 Nov), Spain election (Guardian page refused). Skipped: Telangana assistant professor 526 posts (Adda247 only; figures conflict with official 429). Already covered: Kia plant, BPCL refinery, Fasiuddin plot, Karthika lamp death, Osman Sagar water, Tanguturu crash. Story check trimmed news.json to 60. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7811,6 +7811,21 @@
   },
   {
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVlDdWZxY05jSGxqcHhTeHhpNnZ4UHphUEVvUkJheGt1cWtPdzFOdS0tQ240RkNPaU9oUHJwQ3h6WmF2bmpzU0piS1lEdTN4Zzd3TkRmTDUyeTlRZ0J1TmhKYXdKUlYtVnVrZTl4dnF4LV9ZRkNIU1VYekZSeWhad0FrODQxWTZCZDlOb2xnNGtMM1NQeVdwZkd3WmhFYzVwbnp0Q3FMRzR2UHZpMG5yNGRnOGNsaTc2dFRScmJKUmRYWXh2Q2pHVlVRcTM2LUtTRnRJWU82aHVnT0hG0gHcAUFVX3lxTE5FWUN1ZnFjTmNIbGpweFN4eGk2dnhQemFQRW9SQmF4a3Vxa093MU51LS1DbjRGQ09pT2hQcnBDeHpaYXZuanNTSmJLWUR1M3hnN3dORGZMNTJ5OVFnQnVOaEphd0pSVi1WdWtlOXh2cXgtX1lGQ0hTVVh6RlJ5aFp3QWs4NDFZNkJkOU5vbGc0a0wzU1B5V3BmR3daaEVjNXBuenRDcUxHNHZQdmkwbnI0ZGc4Y2xpNzZ0VFJyYkpSZFhZeHZDakdWVVFxMzYtS1NGdElZTzZodWdPSEY?oc=5",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://ntvtelugu.com/crime-stories/shillong-hyderabad-ganja-smuggling-racket-busted-in-medchal-1040103.html",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/nation/income-tax-staff-unions-threaten-to-boycott-search-survey-operations-from-dec-1-2009088",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.business-standard.com/world-news/opec-to-keep-oil-production-quotas-unchanged-in-early-2027-say-delegates-126112900386_1.html",
    "d": "2026-11-29",
    "w": "published"
   }
