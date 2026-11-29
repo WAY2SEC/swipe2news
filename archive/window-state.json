@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T18:05:00+05:30",
+ "cutoff": "2026-11-29T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T06:05:00+05:30/2026-11-27T06:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 7,
-   "late": 7,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 22:05 Nov 26. Feeds 06:13 IST (70/70 ok; 2747 uncovered, 901 TG/AP). add_repo tool not available; used existing clone. Typed feed URLs refused (provenance) – only search-result URLs opened. Published 7: Hans climate conclave Dec 7-9 (02:13), Hans Bandi Sanjay drugs (02:26, claim), DC Kagaznagar staff feast (22:54, claim), Hans Vivek-Prem Sagar row (04:52, claim), DC Polavaram colony poll boycott (00:19), Hans Mangalagiri CPI SI allegation (04:51, claim), DC FoodProTech Jan 29 (22:51). Duplicate: TT Nagole matrimony scam (Siasat covered 26 Nov). Not opened: Disha Warangal wife-paramour murder (client error); DC Chittoor turnout, DC HRF Manyam school, DSC sports quota, Hindu items (not found in search). Search index lag: no district searches beyond targeted ones. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-27T06:35:00+05:30/2026-11-27T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 09:35 Nov 29. Feeds 17:52 IST (76/77 ok, UN News failing; 2669 uncovered, 812 TG/AP). add_repo not available; used existing clone and web-fetch helper (direct feed URLs refused, ~5 min lost; search-result URLs opened). Published 3: Telangana cold, Ginnedari 10.2 C (TT 17:41, single); FinMin review: electronics inflation 7.75% on memory-chip shortage (DC/ANI 17:20, single); Taiwan referendum drops nuclear-free policy (AP via KSAT 09:43 IST + CNA, confirmed, preliminary count attributed). Single source, not published: Mangalagiri 71.3 kg ganja, 4 held (HMTV 17:46 opened; Disha page failed). Skipped: Sadguru Healthcare egg-donation arrests (NewsMeter 17:17 vs DC 28 Nov 23:53 differ on who was arrested). Not opened: The Hindu AP ULB counting arrangements, The Hindu SEC 'polling peaceful', TT Secunderabad civic hazards, NPR Netanyahu-Eisenkot talks. Already covered: EAGLE ganja/Cognizant employee, Tanguturu crash, Air India Saudi flights, PM Tirupati visit. Many HMTV/Disha district items not reached. Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T18:05:00+05:30/2026-11-29T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 10:05 Nov 29. Feeds 18:17 IST (74/75 ok; 2675 uncovered, 763 TG/AP). add_repo not available; used existing clone and web-fetch helper (direct feed URLs refused; only search-result URLs opened, standard searches returned mostly stale pages). Published 3: B Ajith Reddy takes charge as HMRL MD (Siasat 17:59, single); Hyderabad beat Chandigarh by 217 runs in Cooch Behar Trophy (TT 18:13, single); Modi Palestine solidarity day message (Siasat 18:05 + WAFA, confirmed). Single source, not published: INDIA bloc floor leaders meet Nov 30 on Delimitation Bill (ANI via Asianet 18:30; aninews page failed); Waqf Board meeting adjourned for lack of quorum (Clarion 15:34). Skipped as old (before lookback): Rangareddy sump deaths (28 Nov), Bawarchi HC order (28 Nov), Fab City CBI (27 Nov), bonded labour rescue (28 Nov), AP DSC 2,721 posts (14 Oct), EESL cooktop (7 Nov), Lokesh delimitation (May/June pages), Mahabubabad hostel case (26 Nov). Already covered: Narsapur RTC crew attack, Rayapati death. Not opened: TT Christmas exhibition, TT Secunderabad civic hazards. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7938,6 +7938,41 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/2-sadguru-healthcare-executives-held-in-egg-racket-2008939",
    "d": "2026-11-29",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/ajith-reddy-takes-charge-as-hyderabad-metros-managing-director-3589770/",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-register-emphatic-217-run-victory-in-cooch-behar-trophy",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/on-palestine-solidarity-day-modi-reaffirms-indias-support-3589771/",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/india-bloc-leaders-meet-monday-to-strategize-on-new-delimitation-bill-articleshow-gt3vu7m",
+   "d": "2026-11-29",
+   "w": "single"
+  },
+  {
+   "url": "https://clarionindia.net/telangana-waqf-board-meeting-adjourned-after-two-invited-members-fail-to-attend/",
+   "d": "2026-11-29",
+   "w": "single"
+  },
+  {
+   "url": "https://www.siasat.com/eight-bonded-labour-families-from-andhra-rescued-in-telangana-3589144/",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/medak-tgsrtc-driver-asks-youths-to-move-vehicle-gets-attacked-3589649/",
+   "d": "2026-11-29",
+   "w": "duplicate"
   }
  ]
 }
