@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T09:05:00+05:30",
+ "cutoff": "2026-11-29T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-26T16:05:00+05:30/2026-11-26T16:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 6,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 08:05. Feeds 16:30 IST (64/70 ok; failing: BIG TV, News18 Telugu, PIB, district:Jangaon, district:Mulugu, topic:world news; 98 uncovered unseen events first seen since 15:50, many entertainment/lifestyle). add_repo tool not available; used existing clone. Published 6: Andhra Jyothy AP municipal 55.07% by 3 pm (16:04), Siasat GHMC footpath drive Shaikpet/Tolichowki (16:01), Siasat Siddipet POCSO life term (16:18, sensitive, convict/victim not named), Siasat HC denies anticipatory bail in sexual assault case (16:25, sensitive), DC Rushikonda expert panel restoration (16:26), TT/PTI rupee 92.44 (16:08). Duplicates: Siasat Telangana nights cooler (cold forecast published 13:35), NewsMeter Tirumala Rs 206 crore gold (Vardhaman jewels published 14:35). Not attempted: Eenadu Narayanpet hospital (Eenadu not fetchable), Julurpad Sitarama gram sabha, Adilabad Surakshit, Cheetah 62, VP Constitution 22 languages, IBM H-1B, Gannavaram booth tension. 8 district searches (Khammam, Kurnool, Nizamabad, Visakhapatnam, Warangal, Nellore, Karimnagar, Guntur) returned only tag pages. 1 CHECK left: HC headline 41 characters. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-26T16:35:00+05:30/2026-11-26T17:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 00:35 Nov 29. Feeds 08:43 IST (77/77 ok; 2744 uncovered, 820 TG/AP). add_repo not available; used existing clone and web-fetch helper; only WebSearch-surfaced URLs opened. Published 3: V6 + Sakshi + AJ Rs 18 lakh theft at AP MP's Jubilee Hills house (08:26, sensitive crime, confirmed, no names), Telangana Today/PTI two women cadets top NDA streams (08:34, single), V6 Kishan Reddy statement after Nasha Mukt Bharat walk (08:36, single). Duplicates: V6 Osman Sagar 21 MGD (card 19:35 Nov 28), BPCL Rs 1.26 lakh cr Ramayapatnam (card 14:05 Nov 28), Kia second plant (card 15:35 Nov 27), NIE MoUs for TG students = T-Works Taiwan MoUs (card 05:05), DC AP phase-2 polling begins/33,647 personnel (card 17:35 Nov 28; no turnout yet). Single source (not published): ANI YSRCP alleges Satish Reddy arrested (08:36, not surfaced). Skipped: Telangana Today 2021 AP phase-2 page (old). Not surfaced/opened: AP HC certificates ruling (NIE), Mahesh Babu meets CM (Mana Telangana), Rs 500 gas cylinder (TV9), employment guarantee rank (Disha), workers' bank accounts (TV9), Victorian election (Guardian), Tanguturu toll (Prajasakti five vs four on our card – still unchecked). No district searches this run (targeted event searches only). Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T09:05:00+05:30/2026-11-29T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 1,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 01:05 Nov 29. Feeds 09:12 IST (77/77 ok; 2787 uncovered, 865 TG/AP). add_repo not available; used existing clone and web-fetch helper; only WebSearch-surfaced URLs opened (most direct feed URLs refused: Guardian, Telangana Today Houthis, The Hindu Prakasam, Siasat NZ tea). Published 1: ABC + SBS + ODT/AAP Victorian election – Coalition wins, Carroll concedes, count ongoing (ABC 01:30 IST, sensitive election, confirmed, late-found). Duplicates: CM Ramesh house theft (card 09:05), central drought team (card 14:35 Nov 28), AP phase-2 polling (card 17:35 Nov 28; Hindu/Hans 'polling begins' – no turnout yet). Skipped: Brecorder 'Labor crushed' page is a 2012 Queensland story. Not surfaced/opened: Eagle Force interstate drug suppliers (V6/AJ), Mahesh Babu meets CM (News18/Mana Telangana), Avinash Reddy panchayat poll criticism (HMTV/Suryaa), Kotia nominations withdrawn (Telegraph, single), slain IAS officer's wife on SC verdict (Hyderabad Mail, single), Sridhar Babu Brahmin bodies (V6/AJ), drought mandal loan reschedule (Samayam), Houthis five strikes (TT/Hans), NZ 36/1 at tea (Siasat/AFP). Tanguturu toll crash: Hindu 09:06 headline says four killed – matches our card. District searches: Nizamabad, Guntur, Khammam (only tag pages/old). Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7093,6 +7093,46 @@
    "url": "https://telanganatoday.com/2nd-phase-of-panchayat-polls-begins-in-andhra-pradesh",
    "d": "2026-11-29",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.sbs.com.au/news/article/victoria-first-female-premier-labor-loss/io5jg01bn",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.odt.co.nz/news/world/liberal-national-coalition-sweeps-to-power-in-victoria-ekx330qy",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://brecorder.com/news/amp/3968509",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-panchayat-elections-second-phase-started/article71756857.ece",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/polling-begins-in-all-1356-booths-in-ntr-district-1146846",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://indtoday.com/central-team-to-assess-telangana-drought-from-nov-29/",
+   "d": "2026-11-29",
+   "w": "duplicate"
   }
  ]
 }
