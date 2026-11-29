@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T22:35:00+05:30",
+ "cutoff": "2026-11-29T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T10:35:00+05:30/2026-11-27T11:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 4,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 02:35 Nov 27. Feeds 10:45 IST (69/70 ok; 2669 uncovered, 835 TG/AP). add_repo and direct WebFetch not available; used existing clone and web-fetch helper on search results. Published 4: Siasat ACB officer attached to HQ over Rs 30 lakh bribe allegation (10:30, claim, follow-up to 25 Nov story), DC Kondapur hotel walls collapse, no injuries (10:03), Oneindia Telugu IMD yellow alert for 5 TG districts (10:38, forecast), Nation Press pre-Budget consultations 200+ stakeholders (09:36). Skipped: DC RGIA fake Dubai ticket (10:21) - article says incident 'on Saturday', date unclear, thin. Not opened: Disha RGIA fake ticket (fetch error); no search hit for NIE HC notices on ED plea (AP liquor case), NIE AP NEET aspirant Odisha waterfall, HMTV Dindi 6,000 acres crops, V6 ECIL 242 apprentices, Hans Lokesh cadre vigilance, DC Sensex. DC TG/AP listings had nothing new after 08:32. No district searches this run. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-27T11:05:00+05:30/2026-11-27T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 14:05 Nov 29. Feeds 22:19 IST (74/75 ok; 2667 uncovered, 783 TG/AP). add_repo not available; used existing clone. Only search-result URLs opened. Published 2: Adilabad SI prelims 9,016 of 10,104 appeared (TT 22:13, SP figures, single); advocate's NHRC complaint seeking probe into 1,497 child marriage cases (Siasat 22:16, claim, single). Skipped old: Hans India AP phase-1 tally (28 Nov 06:40), Pioneer cold-wave outlook (24 Nov). Single source opened, not published: Crete migrant influx (Cyprus Mail/Reuters 17:37; usnews not opened). Spain election: no results before END. Not opened: The Hindu Sridhar Babu incubation hubs in 33 districts (only aggregator copy found), Bandi Sanjay vs KTR (The Hindu), Kadapa 77.66% turnout, DC El Nino Hyderabad water, 10TV Ponguleti QR passbooks, TT Sangareddy murder arrests, TOI AU hospitals. Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T22:35:00+05:30/2026-11-29T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 14:35 Nov 29. Feeds 22:49 IST (76/77 ok, UN News failing; 2670 uncovered, 840 TG/AP). add_repo not available; used existing clone. Only search-result URLs opened. Published 4: Raipole (Siddipet) auto-bike crash, one dead, injured 16 per TT / 9 per Andhra Prabha (sensitive, confirmed); statewide SI prelims 1,45,342 appeared, 90.44% (NTV 18:26 + Disha, Vaartha; late); Bhatti reviews Amrabad Tiger Reserve (HMTV 22:29 + UNI); Karimnagar depot electric bus fire (V6 21:49, single). Duplicates: DC PM at Tirupati police conference (published 15:35), DC Warangal SI prelims (folded into statewide story). Skipped old: FPI record Rs 1.54 lakh crore (PTI first published 10:45). Single source, sensitive, not published: DC 22:27 says all seven Mahabubnagar youths in Puducherry sea incident are safe and were rescuing a child - contradicts our 12:35 card (one missing); needs a second source. Not opened: The Hindu Vivek blue-collar jobs, The Hindu Vijayawada cyclothon, The Hindu Sridhar Babu incubation hubs (aggregator copy only), Disha Amrabad. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -8328,6 +8328,56 @@
    "url": "https://cyprus-mail.com/2026/11/29/greece-faces-migrant-influx-as-1700-arrive-in-crete",
    "d": "2026-11-29",
    "w": "2026-11-29T22:35"
+  },
+  {
+   "url": "https://telanganatoday.com/one-dies-16-injured-in-siddipet-crash",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://prabhanews.com/bike-rams-into-auto-carrying-daily-wage-workers-one-person-killed/",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://ntvtelugu.com/telangana-news/tslprb-si-preliminary-exam-concludes-peacefully-attendance-details-1040144.html",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/si-preliminary-exam-passes-off-peacefully-2009186",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/mahaboobnagar/nagarkurnool-bhatti-reviews-amrabad-tiger-reserve-works-218745",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/wildlife-telangana-dy-cm/261299",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.v6velugu.com/karimnagar-rtc-depot-witnesses-another-electric-bus-fire",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/pm-to-attend-61st-national-police-conference-in-tirupati-2009177",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.outlookbusiness.com/markets/fpis-make-record-154-lakh-cr-investment-in-indian-equities-in-november",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.millenniumpost.in/big-stories/fpis-make-record-rs-154-lakh-cr-investment-in-indian-equities-in-nov-684972",
+   "d": "2026-11-29",
+   "w": "skipped"
   }
  ]
 }
