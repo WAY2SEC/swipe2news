@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T23:05:00+05:30",
+ "cutoff": "2026-11-29T23:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T11:05:00+05:30/2026-11-27T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 6,
-   "late": 4,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 03:05 Nov 27. Feeds 11:28 IST (67/68 ok; 2589 uncovered, 757 TG/AP). add_repo and direct WebFetch not available; used existing clone; feed URLs refused by fetch, only search-result URLs opened. Published 6: HMTV Miryalaguda SBI Rs 15.36 cr loan irregularities (10:21), HMTV Kodad jewellery workshop theft Rs 13 lakh (11:00), TT MGU Nalgonda hostel mess clash (10:54), Siasat TG SAFE fish markets Begum Bazaar/Ramnagar (11:27), Siasat Bandlaguda hammer murder (11:17, sensitive, victim not named), NewsMill/TNM YSRCP conditional support for Delimitation Bill (10:22, claim). Duplicates: solo-car fine fact-check (HMTV/Hindu/Siasat; NewsMeter version published 26 Nov), TT Pushpagiri Tirumala room scam (already published), Siasat Egypt driver arrest (Cairo fire covered 25-26 Nov). Not opened: Sakshi Education SSC fee extension (client error), IndiaTV YSRCP, The Hindu Left parties probe (no search URL). District searches: Adilabad/Nirmal/Mancherial, Siddipet/Medak/Sangareddy, Jagtial/Peddapalli/Sircilla, Kadapa/Kurnool/Anantapur, Tirupati/Chittoor/Nellore, Eluru/WG/Konaseema, Srikakulam/Vizianagaram, Nalgonda/Suryapet - nothing new beyond the above. Lang pages/index/sitemap and a checker change to archive/2026-11-26.json reverted."
-  },
   {
    "window": "2026-11-27T11:35:00+05:30/2026-11-27T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 14:35 Nov 29. Feeds 22:49 IST (76/77 ok, UN News failing; 2670 uncovered, 840 TG/AP). add_repo not available; used existing clone. Only search-result URLs opened. Published 4: Raipole (Siddipet) auto-bike crash, one dead, injured 16 per TT / 9 per Andhra Prabha (sensitive, confirmed); statewide SI prelims 1,45,342 appeared, 90.44% (NTV 18:26 + Disha, Vaartha; late); Bhatti reviews Amrabad Tiger Reserve (HMTV 22:29 + UNI); Karimnagar depot electric bus fire (V6 21:49, single). Duplicates: DC PM at Tirupati police conference (published 15:35), DC Warangal SI prelims (folded into statewide story). Skipped old: FPI record Rs 1.54 lakh crore (PTI first published 10:45). Single source, sensitive, not published: DC 22:27 says all seven Mahabubnagar youths in Puducherry sea incident are safe and were rescuing a child - contradicts our 12:35 card (one missing); needs a second source. Not opened: The Hindu Vivek blue-collar jobs, The Hindu Vijayawada cyclothon, The Hindu Sridhar Babu incubation hubs (aggregator copy only), Disha Amrabad. Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T23:05:00+05:30/2026-11-29T23:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 6,
+   "late": 0,
+   "sensitive": 3,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 15:05 Nov 29. Feeds 23:14 IST (77/77 ok; 2798 uncovered, 909 TG/AP). add_repo not available; used existing clone. Only search-result URLs opened (direct feed URLs refused). Published 6: CM Naidu Guntur/Anakapalli tour Nov 30 (Andhra Jyothy 21:49 + AP7AM); Moinabad 3-year-old drowns in lift pit (V6 20:48 + Andhra Prabha, sensitive, confirmed); Konaseema worker's body brought from Israel (DC 22:30 + The Hindu, sensitive); Khajaguda TGTDC rock walk (HMTV 20:47, single); Hyderabad student loses Rs 3.5 lakh in digital arrest fraud (Siasat/TOI 23:02, single); Congo Ebola deaths 6,025 (Al Jazeera 20:43 + Reuters, sensitive, confirmed). Skipped: Padmavathi Brahmotsavam (only 21 Nov article opened; Samayam not opened); INDIA bloc-Stalin delimitation talks (already covered 14:05/11:05); Nasha Mukt cycle rally (Governor drug-free story covered 16:05). Spain election: polls close after END. Not opened: The Hindu AP 23-ULB counting Nov 30 (aggregator copy only), Disha Khajaguda (client error), Samayam Padmavathi, DC four ministers Warangal/Jangaon, prabhanews yellow alert, Adda247 526 asst professor posts. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -8378,6 +8378,71 @@
    "url": "https://www.millenniumpost.in/big-stories/fpis-make-record-rs-154-lakh-cr-investment-in-indian-equities-in-nov-684972",
    "d": "2026-11-29",
    "w": "2026-11-29T23:05"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/guntur/cm-chandrababu-anakapalli-guntur-visit-ntr-bharosa-pensions-distribution-1580931.html",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/888500/cm-chandrababu-to-tour-guntur-and-anakapalli-districts-tomorrow",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/threeyear-old-girl-dies-after-falling-into-water-filled-lift-pit-at-under-construction-building-in-moinabad",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://prabhanews.com/three-year-old-girl-dies-after-falling-into-lift-pit/",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/migrant-workers-body-brought-from-israel-to-native-village-2009182",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/mortal-remains-of-migrant-worker-who-died-in-israel-brought-to-konaseema/article71757572.ece",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/tgtdc-organises-rock-walk-at-khajaguda-hills-to-showcase-geo-heritage-218719",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-student-threatened-over-watching-porn-loses-rs-3-5l-3589919/",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://wmbdradio.com/2026/11/29/ebola-deaths-in-congo-exceed-6000-government-data-shows/",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/andhra-pradesh/tiruchanur-decked-up-for-the-karthika-brahmotsavams-of-sri-padmavathi-ammavaru-from-december-6-to-14-515843.html",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/india-meets-stalin-no-change-in-dmk-stand-on-delimitation-sources-3589793/",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/akshara-spoorthy-foundation/telangana-must-be-first-state-to-become-drug-free-governor-shiv-pratap-shukla-joins-mega-cycle-ride-to-promote-drug-free-india",
+   "d": "2026-11-29",
+   "w": "duplicate"
   }
  ]
 }
