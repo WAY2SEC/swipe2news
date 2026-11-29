@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T20:35:00+05:30",
+ "cutoff": "2026-11-29T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T08:35:00+05:30/2026-11-27T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 4,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 00:35 Nov 27. Feeds 08:43 IST (70/70 ok; 2748 uncovered, 852 TG/AP; 564 local uncovered in lookback). add_repo and WebFetch tools not available; used existing clone and a fetch helper that only opens URLs returned by WebSearch (direct feed URLs refused: The Hindu, Siasat, Telangana Today). Published 4: DC Hyderabad heaviest Nov rain in 10 yrs (08:32), Hans 64 AYUSH centres (05:41), Hans NDA-backed sweep GP phase 1 (01:30, claim), Tribune/ANI Gukesh Game 3 draw (01:32). Duplicates: The Hindu/NIE NTR 75.83% turnout, NIE APSRTC drivers pay, The Hindu overnight rain (all covered). Skipped as old: DC TGSPDCL operator suspended (15:25 Nov 26; NIE 08:38 version not found). Not opened (no search hit at a reputable outlet): The Hindu Guntur ULB 73.30%, Krishna 79.77%, Bapatla counting, DNA data storage, Vizag Blue Steps; Siasat HC juvenility age, Forbes changemakers; TV9 bus passenger saves 73; ETV Bharat Odisha border votes. No district searches this run. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-27T09:05:00+05:30/2026-11-27T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 12:05 Nov 29. Feeds 20:19 IST (74/75 ok; 2675 uncovered, 793 TG/AP). add_repo not available; used existing clone. Direct feed URLs (The Hindu x5, BBC, TT, Al Jazeera) refused by fetch permission; WebSearch with allowed_domains rejected by proxy (HTTP 400). Published 4: Nalgonda temple chain-theft gang 7 held (V6 20:13, police); Ghatkesar highway jam (V6 20:09); Pitlam NH161 car fire, no injuries (NT 19:19, late); Swiss referendum early results back easier arms exports (swissinfo/Bloomberg 12:38 CET + AP, Anadolu). Single source, sensitive, not published: Ramannapet APM suspended for fund misuse (V6 20:06, names official); AICC in-charge Sandeep attacks KTR on delimitation (ANI via Asianet 20:30, agency only). Duplicate: Shillong-Hyderabad ganja racket (covered 16:35). Skipped old: Bank of India MCLR (filed 27 Nov), Hans India AP weather (28 Nov), Rayapati hospitalised (05:27). Not opened: The Hindu AP fog/thunderstorms to Dec 3, diesel tax plea, Nellimarla VMRDA funds, Konaseema Israel migrant remains, Gandhi/Kalam biographies; TOI Khelo India Mann Ki Baat; ANI Mann Ki Baat. Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T20:35:00+05:30/2026-11-29T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 5,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 12:35 Nov 29. Feeds 20:50 IST (76/77 ok, district:Jayashankar Bhupalpally failing; 2676 uncovered, 837 TG/AP). add_repo not available; used existing clone. Direct feed URLs (The Hindu x4, TT, Al Jazeera, Hans India) refused by fetch permission after 5 min each; only search-result URLs opened. Published 5: Lok Sabha to take up 3 delimitation/women's quota bills Nov 30, party whips (India.com 21:04 + The Wire 16:14, confirmed); Yadagirigutta over 1 lakh devotees (DC 20:47, single); tiger pug marks at Matoorpeta, Madhira (DC 20:43, single); Telangana A-Division kabaddi semi-finals (TT 20:45, single); India draw Canada in Davis Cup Qualifiers (The Bridge/PTI 18:13, late). Duplicate: AP panchayat phase 2 turnout ~75% (NationPress 17:25; covered 17:35; The Hindu 74.85% not opened). Single source, sensitive, not published: KTR Deeksha Divas speech (TT 20:45 not opened; search results were 2025 coverage); Moinabad lift-pit child death (V6 20:49); highway chain collision death (Siasat 20:48). Skipped: France recession (Al Jazeera not opened; Euronews page is 30 Oct). Not opened: The Hindu APSSDC Gajuwaka job fair, AP fog/thunderstorms to Dec 3, diesel tax plea; DC Ayurveda institutes/Tirupati; DC oocyte case CFO arrest; Disha Vizag Sabarimala buses; Eenadu Vizag warship. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -8143,6 +8143,86 @@
    "url": "https://www.thehansindia.com/news/cities/guntur/former-mp-rayapati-hospitalised-1146756",
    "d": "2026-11-29",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.india.com/news/india/centre-to-introduce-constitution-amendment-bill-131-allied-delimitation-bill-in-lok-sabha-on-november-30-bjp-issues-three-line-whip-8549076/",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://m.thewire.in/article/politics/samajwadi-party-congress-aap-issue-whips-to-mps-to-vote-against-delimitation-bill",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/over-1-lakh-devotees-throng-yadagirigutta-temple-2009146",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/khammam-forest-team-tracks-tigers-movement-2009145",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-a-division-kabaddi-championship-enters-semi-final-stage",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://thebridge.in/tennis/india-host-canada-davis-cup-qualifiers-february-2027-58528",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nationpress.com/national/ap-panchayat-phase-2-logs-75percent-turnout",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newsmeter.in/politics/congress-is-permanent-villain-ktr-calls-for-renewed-resolve-to-protect-telangana-on-diksha-divas-758971",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.euronews.com/2026/10/30/french-gdp-shrinks-01-as-economy-nears-recession-and-budget-doubts-grow",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGUyQ2prOFZ6THJTcHRXaDR0UW9sODhyS3R5YzFHY3lGYnFWVFo0aVFNZy1xTHF0Zm5adXJUUGZCU2hTOU11SmZWc04ycEt4ckxxUXR1OURCT0FXUm5HZkRaNE03a0FYVDZrVzVoZTRSa003b1c5ZTVnVnU2RlNSY0NuUUNXSV9IdEdwNGtWcDI0MXh1QUww?oc=5",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHUxcW1QbGQzUkwtb1ppYU1UT1JPdXBkSEFmblV0b2tSdlRiaGU1dm1fanVRaHlsN0NYdTFlaF90eTlhbXZ4OWJVUkZUNDJseGJnY0pLVzV6T1doQUQtVk1Bbm9RSEhDZWxBZUNLN1VOWlh0SGJJM3lvZzlMakt4RjAyQ0ZuYWpMZmY3VUVOV1dvdGZYejd3MGFVQWtMX1Z1Q2stR1otN1BpUEdQN0VQMUxCZ2FpUdIBuwFBVV95cUxNdU0tOV9JMEY2Ni1jUDY0SVhFbDdHc05IX0g2U1dBWDE2VVNnaTZ5OU94eU55NlRnemxYWlBESENqbEh5dWtsZFBDMkxYSVlqbWxjbEZWVjg3dWhFenRXNW9sS1NwTkRoTHBsT00yLXpNajFCcGxyZVVTZkR5VTVjck5UU2daUUt3MzNsdTBCMXJPeUIwcnBva1AybFg3am5lSEkzalZ3WXBMMmxyTEJmOEJjNVcyNFhMdUpR?oc=5",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMWlnWXRvYUVFZmdlbEItRnY2bEw5QU43WFVmZy1uSm1uZHNmTVgtd1A2UWRLcWpLNDdXb3NYQlE2M19pbm1rM1NZQURrWlFlaG9VUjdNd0hUVzJfcS1hRGlURy1kb1puZjJYbnFIR3hfNEhnX1dOekE3SEtjWVlNYTVWR044R1k4X01KSEVHNzZMalcxSWQwY195N1JVRWJQUjN6LTF4cjJtUXc5SEwzdGpiU195dlhzanhUNFUtMEdoQ28xZEt4T1NfZkNwWGNHUXZnU1FuS2oyWF9lWEp30gHmAUFVX3lxTE9KWHRnQ3hFQVBNdzlsR0hkMFA3ODdtcHpENHpmN0ZhT1JjUkxHN3pnLWtJMzgwQzRldlRDSUkwUTYyZnBvWktFeHFRTWp1TTVlM3l3WDNoME9uQzduTG9BSGpiYk5kSXhjVm41dEVfeFZmUzhfWTh6bEhkaTd6M2tZNUt2ZnN5cmNGT2xGWTVuMG9SRjBrVEsydWRyQnFveUl3UGZxcEwtTFFmQzJTZlVSbmJRaFp6X3hoNElDenBMTEJlWndWUEtXbjlxTk8wM0xCbGo0b0ZoNlJkQ0tzcVEycHZ1QjJ3?oc=5",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcWxNS3czeW9yWGprUE1Fanc1NS04cjR4SE5ZaHZiUEpDdnBZQTh6SmtJbG5idERYQ1hRQjBVTnpKdWpZX2F2MkxvZ3VtUDVZN3dJci1tWHZhZkR5NmRVXzU1eTdEYUVmRGNjUE51enlvLWNvMTltWlNaNFZFVWZZUjJicWhkOFB5Zld5YnFXYw?oc=5",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdU5peml0QlZyZ05sblNteW12X29GZm1XWkdVb28yejRHQjZBVjQ4YlpSaV83eVJHMl9lY29jaWVhYUZBNHIzV3NCc0N2R1laUTBuWFozd0MwTU1fUC1IZm1ZQUNvMWV3elhkaU1HV3RLSHl5bHVPeEhOQ2RKZy05aWpnRFBubE1VNVc4dHVVeDJCaktTTXNkM1E0TmNSUlVqeXpvLXJPNUFpcFVLUXpr0gG0AUFVX3lxTE91OGpEWFRkdXBaNGVHcWlteVhfTXl2ekZiMVZDcXN4cUVLSV9nakxvMUhpTFRiQTNiY3NTOXFGTlBKSWRBa29lZDVWVFBBejhjS3BOS1NkUHVpUXg3N0h0ZHQ2RE1wbHlOd1NVc0t4d1VNZERDWWlpNk5UUy1wNTFHV3dlTVdKR1FicEQ1RTRpd1lnMEJOOVFQcXpjb2NqOFYtZVg4LXN3RW1zUmUycHloY2VVTw?oc=5",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1UtdUdJRXNTckgtLV9ES0dXSXptUUdCNG90eGxzSl9oMDh2Wk9pZS1aX1J2bEhRNkxYVmFoLWlmOFI0RU5xTWg5T2hNckJ1elJaWGVmMlhxd1hPVElDb1d4czc4SFl4WGF6UjNwVVNXRmpnbEFlV1lFYUF2OGJ2UGZaTm1fdjdNRFNiS0lBZHhEcGdXR055dmdJX3UyN3dmSFBEZzBzcHV5cWp10gGyAUFVX3lxTE1TOU9fNTR6MlhQdks3OFY0QnlfUUNzam5JR2NpWndrRnNzTENwWl9YUGxTb3JPWlY4a0FJTk9OMTJKbzY4OTVwT2FIQ2ZHazZGQ0ZHSFBJT3QtX0t5S3FPaENEdG1PbGh2R3lNUThnZnFMeTVzWExLVmJFdnRDVXFJajVsMmN5N3pKMEFYa215bXF6ODZiZl82cDRRT0JTeFlRS2RENG15X3pWdERhQ3E5Z3c?oc=5",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYnp0VVhtY2tNMTRaMXl2Nk1DZjFwdUFERmZtaGdqYlFWb19HVUlCb3dZLUFBVmxFVzd4eUF0Z0tFMjR4cTYtRmVtaWpaY0xMTGtDaWFnSXdsNEhZWWY3QnFxNkwzZ3JvUzl3bTZzckZScXR4TEhXU3FmcHFKRVZNbmZxZUJJd2ltdXRENHpaN2pfUlJWSUljRjNkNjhTQ1c4QjM3Vm92anhGeFZPTF83QlFld2PSAboBQVVfeXFMTlhNWXQ2NGZkTFRGV1F2cTZ6YjhqUlJXZ1hJT3Q3RGRWTXNJS0w2THFxSWdZWEdvRGZHSk1CcXFSMzNreUhSazNVMm5ORGRMcDBwNUppRldIQmFzUm9kNmJyaGVyMUNzem8tWWpvV2lIc1c0c1RLX0xxYmVYX3hvT1F0ZVhSUG00WjZVQWduVUZyX1V4MDVHYWNZUHNFRHlFX1hoNEJUQTZydllMeXZWR3k1U3VrMWR2VGJB?oc=5",
+   "d": "2026-11-29",
+   "w": "published"
   }
  ]
 }
