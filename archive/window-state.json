@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-29T17:35:00+05:30",
+ "cutoff": "2026-11-29T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T05:35:00+05:30/2026-11-27T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 8,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 1,
-   "review": 1,
-   "gaps": "Lookback from 21:35 Nov 26. Feeds 05:43 IST (70/70 ok; 2769 uncovered, 884 TG/AP). add_repo tool not available; used existing clone. Published 8: AJ Amaravati quantum centre Dec 5 (05:30, forecast), Hans AP DGP polls peaceful/44 incidents (05:31), Hans Nellore polling (05:15), Hans Bhadrachalam Mukkoti Ekadasi (05:06), NT Naidu Palvancha temple visit (03:04, late), Hans Rushikonda coastal security (05:26), NT Karimnagar RTC driver death (03:36, late, claim), Hans Nizamabad police sports meet (03:39, late). Duplicates: Hans Jagan Seema water (covered 26 Nov), Hans Naidu Tirumala (covered), Hans Sagar water releases (covered 05:05), AJ Nellore bus fire (covered 26 Nov). Skipped: Telugupost rain alert (25 Nov). Review: Webdunia 27 Nov weather (only updated time). Not attempted: Eenadu-only district items (Mahabubnagar, Adilabad, Palnadu, Karimnagar), Sakshi/AJ court items, Hans Vinmayi archery, Vagdevi handball, Mudigubba counting, India/world items. No district searches this run. Lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-27T06:05:00+05:30/2026-11-27T06:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 09:05 Nov 29. Feeds 17:13 IST (76/77 ok; 2802 uncovered, 880 TG/AP). add_repo not available; used existing clone and web-fetch helper (direct feed URLs refused; search-result URLs opened). Published 5: Medchal Ellampet two electrocuted erecting tent (TT 17:11 + V6 + AJ + BigTV, confirmed, no names); GHMC Rs 1,720.83 cr LED streetlight O&M contract (TT 17:01, single); EV Narasimha Reddy takes charge as HMDA commissioner (TT 17:22, single); AP panchayat phase 2 polling ends, counting from 2 pm (NewsMeter 15:16 + NationPress 17:25, confirmed; 75% turnout unattributed and Bapatla clash single-source, left out); Spain snap election voting (NPR/KPBS 15:08 + Irish Times/Guardian, confirmed, polls attributed). Skipped: OpenAI countersues Apple (BBC 28 Nov 17:05, before lookback); Shami-BJP meeting (speculative). Not opened: The Hindu 'Polling peaceful' SEC page. Already covered: Palnadu water grid clash. Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-29T17:35:00+05:30/2026-11-29T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 09:35 Nov 29. Feeds 17:52 IST (76/77 ok, UN News failing; 2669 uncovered, 812 TG/AP). add_repo not available; used existing clone and web-fetch helper (direct feed URLs refused, ~5 min lost; search-result URLs opened). Published 3: Telangana cold, Ginnedari 10.2 C (TT 17:41, single); FinMin review: electronics inflation 7.75% on memory-chip shortage (DC/ANI 17:20, single); Taiwan referendum drops nuclear-free policy (AP via KSAT 09:43 IST + CNA, confirmed, preliminary count attributed). Single source, not published: Mangalagiri 71.3 kg ganja, 4 held (HMTV 17:46 opened; Disha page failed). Skipped: Sadguru Healthcare egg-donation arrests (NewsMeter 17:17 vs DC 28 Nov 23:53 differ on who was arrested). Not opened: The Hindu AP ULB counting arrangements, The Hindu SEC 'polling peaceful', TT Secunderabad civic hazards, NPR Netanyahu-Eisenkot talks. Already covered: EAGLE ganja/Cognizant employee, Tanguturu crash, Air India Saudi flights, PM Tirupati visit. Many HMTV/Disha district items not reached. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7903,6 +7903,41 @@
    "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
    "d": "2026-11-29",
    "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-wakes-up-to-chilly-morning-as-temperatures-dip-across-telangana",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/business/ai-driven-chip-shortage-pushes-up-consumer-electronics-prices-in-india-finance-ministry-2009098",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ksat.com/news/world/2026/11/29/taiwan-votes-to-end-nuclear-free-homeland-policy-and-reopen-door-to-nuclear-power-use/",
+   "d": "2026-11-29",
+   "w": "published"
+  },
+  {
+   "url": "https://focustaiwan.tw/politics/202611280030",
+   "d": "2026-11-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/guntur/joint-operation-busts-ganja-smuggling-racket-in-mangalagiri-218639",
+   "d": "2026-11-29",
+   "w": "single"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/rs-30000-per-egg-donation-cycle-sadhguru-healthcare-cfo-accountant-arrested-in-hyderabad-780257",
+   "d": "2026-11-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/2-sadguru-healthcare-executives-held-in-egg-racket-2008939",
+   "d": "2026-11-29",
+   "w": "skipped"
   }
  ]
 }
