@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-30T21:35:00+05:30",
+ "cutoff": "2026-11-30T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-28T09:35:00+05:30/2026-11-28T10:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 01:35 Nov 28. Feeds 10:03 IST (76/77 ok, UN News failing; 2876 uncovered, 845 TG/AP; 830 in lookback not yet seen, 180 TG/AP). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch open. Published 3: NT + Mana Telangana Khammam Thallada bus-lorry crash (09:04, confirmed, sensitive; injury counts differ and both given; no names), Siasat Bheemaram (Mancherial) school meal worms/no eggs allegation (09:38, claim, single, official response included), Hans SCR Hyderabad-Kollam Sabarimala specials 07193/07194 in January (08:55, single; separate from the 27 Nov 14-trains card). Duplicate: DC AP 77.65%/63.44% turnout (cards 27 Nov). Skipped old: Andhra Prabha Wyra bus crash (29 Sep). Not opened, NOT added to seen (retry): TT Khammam archery trials, Siasat Secunderabad family Rs 70,000 (fetch permission timed out); not surfaced by search: ETV Bharat Hyderabad Metro 10th year, V6 Asifabad 57 houses searched. Not attempted: NewsMeter DGP Kamareddy plan (card 27 Nov), NTV Karthika lamp death (single source), NIE AP items, Peru helicopter crash, weather forecasts, district searches. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-28T10:05:00+05:30/2026-11-28T10:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 13:05 Nov 30. Feeds 21:36 IST (77/77 ok; 2892 uncovered, 921 TG/AP). add_repo tool not available; used existing clone. Standard search returned old pages; extended search found fresh ones. Published 5: Adilabad police check ~50 pan shops near schools, 11 COTPA cases (NewsMeter 20:27, single); Lohith Kumar death (NTV 21:10 + Sakshi + 10TV + TV9, confirmed; sensitive-death of public figure); Praja Darbar at Praja Bhavan from Dec 1 (Siasat 21:19, single); AP-MSSRF five-year natural farming pact (South First 20:56, single); India Q2 GDP 7.9% (News Mill/ANI 19:22 + DD India/IANS 20:41, confirmed). Duplicates: Warangal super-speciality hospital inspection/48-h delay report (same visit as 17:35 card); Telangana Class X timetable (17:35). Skipped: Hyderabad Metro nine years (DC Nov 27 / Pioneer Nov 28, old); Kotia AP-Odisha standoff (Argus 20:48 only, sensitive single source; OrissaPOST/Ommcom items are Nov 2025); Srikakulam Mayor Radha Rani JSP (The Hindu headline via aggregator only, body not readable, election result needs 2 sources). Not opened: Disha TG GST Rs 4,794 cr Nov (fetch error); CMC Ayyappa Society demolitions, CID AP job-fraud gang, Telangana 2027 holidays, BL Verma resignation, Komatireddy HAM roads, NITI VC Telangana FDI, Amadalavalasa/Rajam chairpersons (not in search index). No district rotation searches this run. Builder lang pages/index/sitemap not committed."
+  },
+  {
+   "window": "2026-11-30T21:35:00+05:30/2026-11-30T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 8,
+   "late": 8,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 1,
+   "gaps": "Lookback from 13:35 Nov 30. Feeds 21:44 IST (77/77 ok; 2874 uncovered, 926 TG/AP). add_repo tool not available; used existing clone. Published 8: Telangana 2027 holiday list (Telangana Today 19:26 + NewsMeter Telugu; outlets differ 26 vs 27 general holidays, list has 26, used 26); JSP wins Srikakulam and Kakinada mayor posts (IANS via Punjab Kesari 21:29 + The Hindu + Disha headlines, confirmed; sensitive-election result, attributed to IANS); Hyderabad CP PD Act proposals for repeat offenders (Telangana Today 20:52 + NewsMeter 20:17); Pinapaka tribal youth vocational courses (Telangana Today 20:50, single); Sreenidi Deccan 2-1 Gokulam Kerala (ThePrint/PTI 19:48 + IANS); windfall tax cut on diesel/ATF exports (IANS 21:27 + IUX24); MoS B L Verma resigns (ThePrint/PTI 21:46 + Tribune); Kristersson re-elected Sweden PM (ABC/AP + TRT; ABC time 8:16 AM assumed US Eastern = 18:46 IST). Skipped: ASHA workers from Kodangal go to Delhi (Telangana Today 20:54, single source protest, district not stated). Review: Komatireddy HAM roads review (channelhyderabad, no publication time; The Hindu not in search index). Not opened: Disha Jangaon critical care block Rs 23.75 cr and Telangana GST Rs 4,794 cr (fetch error); Zee Business windfall tax; The Hindu CID job-fraud gang, Kadapa pensions a day early, NITI VC Telangana FDI, Greenko Pinnapuram, Amadalavalasa/Rajam chairpersons (not in search index). No district rotation searches this run. Builder lang pages/index/sitemap not committed."
   }
  ],
  "seen": [
@@ -6898,6 +6898,96 @@
    "url": "https://1news.me/article/e01bb854-8c43-4ac6-a19f-a355088976cf",
    "d": "2026-11-30",
    "w": "21:35"
+  },
+  {
+   "url": "https://telanganatoday.com/here-is-the-government-holiday-list-for-2027",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/telangana/telangana-government-releases-2027-general-optional-holidays-list-780348",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://english.punjabkesari.com/india/nda-sweeps-second-phase-of-urban-local-body-polls-in-andhra-pradesh",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/jsps-radha-rani-wins-srikakulam-mayor-race/article71761790.ece",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://dishadaily.com/andhrapradesh/janasena-wins-kakinada-and-srikakulam-mayor-posts-604997",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-cp-mahesh-bhagwat-directs-action-against-habitual-offenders",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/2-criminal-cases-in-6-months-hyderabad-police-plan-pd-act-action-against-repeat-offenders-780350",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/tribal-youths-exhorted-to-explore-world-to-grow-in-life",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/sport/sreenidi-deccan-stun-table-toppers-gokulam-kerala-2-1/3113499/",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://ianslive.in/ifl-202627-adrianos-stunner-helps-sreenidi-hand-table-toppers-gokulam-seasons-first-defeat--20261130193120",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://english.punjabkesari.com/india/centre-cuts-windfall-tax-on-diesel-exports-to-rs-8-atf-exports-to-rs-75-per-litre-from-dec-1",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.iux24.com/news/india-cuts-windfall-tax-on-diesel-exports-to-8-rupees-a-litre-20261130/",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://theprint.in/india/union-minister-b-l-verma-resigns-president-murmu-accepts-resignation/3113639/",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/india/cabinet-reshuffle-buzz-grows-as-mos-bl-verma-resigns-president-accepts-resignation",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://abcnews.com/International/wireStory/swedens-parliament-hands-kristersson-new-term-after-center-138529854",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.trtworld.com/article/26a14bef1f78",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/asha-workers-from-cm-s-constituency-head-to-delhi-to-press-for-demands",
+   "d": "2026-11-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.channelhyderabad.com/2026/11/komatireddy-reviews-ham-roads-and.html",
+   "d": "2026-11-30",
+   "w": "review"
   }
  ]
 }
