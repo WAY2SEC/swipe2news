@@ -1061,3 +1061,24 @@ const ART_NOFLAG={'artificial-intelligence':'software-work','bank-loan-consultat
     if(/ఎన్నారై|ప్రవాస|విదేశీ\s?విద్య|విదేశాల్లో\s?(?:చదువు|ఉన్నత)|అమెరికా\s?వీసా|వీసా|\bNRI|study\s?abroad|students?\s?abroad|\bvisa\b|H-?1B|\bF-?1\b/i.test(t)) return L('e/students-abroad');
     return a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
+/* 30 Nov 2026: remaining logo cards → existing library pictures where the topic is clear */
+(function(){ const _ap=artPlan;
+  const R=[[/రైలు\s?(?:నుంచి|కింద|ప్రమాద)|train/i,'e/railway-accident-response'],[/ట్రాక్టర్|tractor/i,'e/tractor-accident'],
+    [/(?:కారు|జీపు|వాహన|రోడ్డు|లోయ|ఘాట్)\s?(?:ప్రమాద|బోల్తా)|ప్రమాదాల్లో|ప్రమాదాలకు|road\s?accident/i,'e/road-accident-response'],
+    [/భౌతికకాయ|మృతదేహ|mortal\s?remains/i,'e/condolence-tribute'],[/మంటలు|కాలి\s?(?:బాలుడు|మృతి)|fire/i,'e/fire-service-response'],
+    [/మెడికల్\s?కాలేజీ|medical\s?college/i,'e/hospital-ward'],[/పోలవరం|డ్యామ్|ప్రాజెక్టు\s?భద్రత|\bdam\b|Polavaram/i,'e/dam-nagarjuna-sagar'],
+    [/ఉగ్రవాద|మావోయిస్ట|terrorist|maoist/i,'e/armed-forces-relief-work'],[/డ్రగ్స్|గంజాయి|మాదక|drugs|ganja/i,'e/drug-seizure'],
+    [/మద్యం|ఎక్సైజ్|liquor|excise/i,'e/alcohol-and-addiction-counselling'],[/పులి|చిరుత|ఏనుగు|వన్యప్రాణ|tiger|leopard|wildlife|కప్ప|frog/i,'e/wildlife-rescue'],
+    [/పొగమంచు|చలి|fog|cold\s?wave/i,'e/winter-hyderabad'],[/వర్ష|rain/i,'e/heavy-monsoon-rain'],
+    [/జీడీపీ|ఆర్బీఐ|ఆర్‌బీఐ|వడ్డీ\s?రేట|బడ్జెట్|ఆదాయం|\bGDP\b|\bRBI\b|budget|interest\s?rate/i,'e/stock-market-movement'],
+    [/ఐపీఎల్|\bIPL\b|క్రికెట్/i,'e/cricket-match'],[/చెస్|టెన్నిస్|స్నూకర్|బాక్సింగ్|chess|tennis|snooker|boxing/i,'e/rural-sports-ground'],
+    [/ఎన్నికల|ఎన్నిక|ప్రధానిగా|మేయర్‌?గా|election|polls/i,'e/election-counting'],[/వ్యోమగామి|అంతరిక్ష|astronaut|space/i,'e/space-rocket-launch'],
+    [/ట్రాయ్|టెలికాం|ఎయిర్‌టెల్|\bTRAI\b|telecom/i,'e/mobile-network-coverage'],[/కోట్ల\s?పనులు|అభివృద్ధి\s?పనులు|భూసేకరణ|ఆర్‌ఆర్‌ఆర్|development\s?works/i,'e/road-widening'],
+    [/మునిగి|నీట\s?మునిగ|ట్యాంక్‌?లో|drown/i,'e/lake-pollution'],[/కౌన్సెలింగ్|counselling/i,'e/entrance-exam-preparation']];
+  artPlan=function(s){ const a=_ap(s); if(!s||(a&&a.m!=='logo'&&a.bg)) return a;
+    const t=[s.h,s.statl,(s.en&&s.en.h)||'',s.cat||''].join(' ').replace(/‌|‍/g,'');
+    if(/ఆత్మహత్య|suicide/i.test(t)) return a;
+    for(const [rx,bg] of R) if(rx.test(t)) return {m:'land',bg};
+    return a; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
