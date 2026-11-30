@@ -455,6 +455,7 @@ function artNews(t){ for(const [rx,k] of ART_N) if(rx.test(t)) return k; return 
 function artRegion(t){ for(const [rx,k] of ART_REG) if(rx.test(t)) return k; return ''; }
 // owner 27 Nov 2026: topic pictures for stories the newsroom left on the logo (first match wins)
 const ART_TOPIC=[
+ [/కోర్టు|న్యాయస్థాన|తీర్పు|\bcourt\b|verdict/i,'e/court-building'],
  [/(?:బస్సు|బస్|ఆర్టీసీ|\bbus\b|\bRTC\b).{0,40}(?:ప్రమాద|ఘటన|ఢీ|బోల్తా|మూర్ఛ|బ్రేక్|accident|crash|mishap)|(?:ప్రమాద|ఘటన|accident).{0,40}(?:బస్సు|\bbus\b)/i,'e/bus-accident'],
  [/ఆపరేషన్|శస్త్రచికిత్స|సర్జరీ|\bsurgery\b|ఐసీయూ|\bICU\b/i,'e/hospital-bed-shortage'],
  [/ఆసుపత్రి|ఆస్పత్రి|హాస్పిటల్|వైద్యశాల|\bhospital|अस्पताल/i,'e/hospital-outpatient-queue'],
@@ -464,7 +465,7 @@ const ART_TOPIC=[
  [/కేబినెట్|మంత్రివర్గ|\bcabinet\b|कैबिनेट/i,'e/government-press-briefing'],
  [/క్వాంటమ్|\bquantum\b|పరిశోధన|\bresearch\b/i,'e/scientific-research'],
  [/సమ్మిట్|\bsummit\b|పెట్టుబడ/i,'e/logo-invest-telangana'],
- [/బీచ్|తీర|సముద్ర|\bbeach\b|coast/i,'e/coastal-fishing-harbour'],
+ [/బీచ్|తీరం|తీర\s?ప్రాంత|సముద్ర|\bbeach\b|coast/i,'e/coastal-fishing-harbour'], // not 'తీర' alone: it is inside 'తీర్పు' (verdict)
  [/క్రీడ|పోటీలు|టోర్నమెంట్|\bsports?\b|tournament|खेल/i,'e/rural-sports-ground'],
  [/పన్ను|ట్యాక్స్|\btax\b|कर/i,'e/digital-citizen-service-centre'],
  [/బీమా|ఇన్సూరెన్స్|\binsurance\b|बीमा/i,'e/public-policy-announcement'],
@@ -969,4 +970,21 @@ const ART_NOFLAG={'artificial-intelligence':'software-work','bank-loan-consultat
   artPlan=function(s){ const a=_ap(s); if(!a||!a.bg) return a; const k=String(a.bg).replace(/^e\//,''); if(!(k in ART_NOFLAG)) return a;
     let r=ART_NOFLAG[k]; if(r==='telangana-assembly'&&s&&(s.st==='AP'||/^ap-|^AP$/.test(s.place||''))) r='municipal-council-meeting';
     return r?Object.assign({},a,{m:'land',bg:'e/'+r}):{m:'logo'}; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
+/* owner 30 Nov 2026: realistic pictures – hospital ward, police station, court, school classroom, village bike accident,
+   tractor accident. They take turns with the older pictures of the same topic so the feed doesn't repeat. */
+(function(){ const _ap=artPlan;
+  const ROT={'e/hospital-outpatient-queue':['e/hospital-ward','e/hospital-outpatient-queue'],'e/hospital-bed-shortage':['e/hospital-ward','e/hospital-bed-shortage'],'e/primary-health-centre':['e/hospital-ward','e/primary-health-centre'],
+    'e/community-police-meeting':['e/police-station','e/community-police-meeting'],'e/police-investigation':['e/police-station','e/police-investigation'],
+    'e/justice-scales':['e/court-building','e/justice-scales'],'e/legal-aid-consultation':['e/court-building','e/legal-aid-consultation'],'e/environmental-court-case':['e/court-building','e/environmental-court-case'],
+    'e/government-school-classroom':['e/school-classroom','e/government-school-classroom'],'e/govt-school-teacher':['e/school-classroom','e/govt-school-teacher']};
+  const ACC=/^e\/(road-accident-response(-\d)?|bike-accident|lorry-car-collision|auto-bike-accident)$/;
+  try{ ['e/police-station','e/court-building','e/bike-accident-village','e/tractor-accident'].forEach(x=>ART_GOV.add(x)); }catch(e){}
+  artPlan=function(s){ const a=_ap(s); if(!a||!a.bg||!s) return a;
+    const t=[s.h,s.statl,(s.en&&s.en.h)||''].join(' ').replace(/‌|‍/g,'');
+    if(ACC.test(a.bg)&&/ట్రాక్టర్|tractor|ट्रैक्टर/i.test(t)&&!/బస్సు|\bbus\b/i.test(t)) return Object.assign({},a,{bg:'e/tractor-accident'});
+    if(a.bg==='e/bike-accident'&&!/హైదరాబాద్|Hyderabad|సికింద్రాబాద్|Secunderabad/i.test(t+' '+(s.loc||''))&&s.place!=='hyderabad') return Object.assign({},a,{bg:'e/bike-accident-village'});
+    if(/కోర్టు|న్యాయస్థాన|\bcourt\b/i.test(t)&&a.m==='logo') return {m:'land',bg:'e/court-building'};
+    const r=ROT[a.bg]; return r?Object.assign({},a,{bg:artVar(r[0],s.h)===r[0]?r[(String(s.h||'').length)%r.length]:r[0]}):a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
