@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-30T16:05:00+05:30",
+ "cutoff": "2026-11-30T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T23:05:00+05:30/2026-11-27T23:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 15:05 Nov 27. Feeds 23:22 IST but only 11/75 feeds ok (Google News outlet/district feeds HTTP 503: Eenadu, Sakshi, Andhra Jyothy etc.); 345 uncovered, 253 TG/AP. add_repo not available; used existing clone and web-fetch helper. thehindu.com rejected by search domain filter, so Hindu-only events not opened (pattadar passbooks, Kona dredger, SEC Dec 5 indirect polls, APPSC CPT, Gandikota, TGSRTC fleet, drumstick prices, Eluru MRO ACB). Published 3: TT Keesara hanging cables (23:06), TT Kalasagaram fest from Nov 28 (18:40, late), TT Pragathi Nagar chess open Nov 29 (19:11, late). Skipped: Siasat TG SAFE Neredmet tapentadol raid (sensitive, single source), TT Kinnerasani sambar deer poaching 9 held (sensitive, single source), TT Cybage MLRIT scholarships (promotional CSR). 8 district searches returned only tag pages. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-27T23:35:00+05:30/2026-11-28T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 07:35 Nov 30. Feeds 15:43 IST (75/77 ok: NTV Telugu, 10TV failing; 2659 uncovered, 808 TG/AP). add_repo tool not available; used existing clone. Published 1: Malkajgiri Municipal Corporation suspends Kapra ward office assistant commissioner over on-duty alcohol allegation (TT 15:42 + Deccan Chronicle 12:01, confirmed, officer not named). WebFetch refused 10 feed URLs typed directly (PROVENANCE_REQUIRED, not retried): TT real estate slowdown, TT Hockey5s squad, TT Tandavam Kuchipudi, TT Odissi Utsaav, The Hindu child-marriage pledges, Siasat Revanth-MPs, Siasat 300 cases, Siasat UAE crash aid, Siasat UAE prisoners, BBC Nvidia - left uncovered for the next run to open via search. Held for next window: Moinabad child drowning (TT published 16:07, after END; needs second source). Not opened: India Q2 GDP (ZeeBiz page error). Searches for Indiramma life insurance response (Disha), Warangal hospital/Konda Surekha (BigTV), Nirmal 2BHK protest (NT), KTR on delimitation (Vaartha), tiger Explorer (South First), Estonia border, India-US trade talks, asteroid student (ETV), Adani aviation returned no page from today. Builder lang pages/index/sitemap not committed."
+  },
+  {
+   "window": "2026-11-30T16:05:00+05:30/2026-11-30T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 1,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 08:05 Nov 30. Feeds 16:17 IST (75 ok; 2709 uncovered, 804 TG/AP). add_repo tool not available; used existing clone. Published 3: KTR asks Rahul Gandhi on delimitation, says South loses 33 seats (TT 16:04 + UNI 09:14 UTC, confirmed, claim; ANI page refused); Hyderabad Jan-Oct home registrations 61,033, down 1% (TT 15:29, Knight Frank data, single); AP tops egg output 17.86%, India 156.88 bn eggs 2025-26 (Hindustan Gazette 14:42 + RuralVoice Nov 29, confirmed, late-found; outlets differ on AP per-capita, left out). Single source, not published: Mydukur lorry-auto crash, one dead (HMTV 13:56; Sakshi page not found, Lokal page empty). Held (as 12:05 run): Amanchi Krishna Mohan arrest and remand at Addanki court - policy bars naming accused. Single source: BRS opposes Alur Waqf land transfer (TT only, two TT pages). Skipped: solo-car fine fact-check (Nov 27, old), HYDRAA Vennelagadda (covered Nov 28). District searches (Nalgonda/Suryapet, Srikakulam/Vizianagaram, Nizamabad/Kamareddy, Ongole/Prakasam) returned only tag pages. Builder lang pages/index/sitemap not committed."
   }
  ],
  "seen": [
@@ -8148,6 +8148,51 @@
    "url": "https://www.ntnews.com/hyderabad/assistant-commissioner-suresh-reddy-consumed-alcohol-inside-a-government-office-2572752",
    "d": "2026-11-30",
    "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/ktr-questions-rahul-gandhi-over-stand-on-delimitation",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/politics-telangana-delimitation-ktr/261757",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/residential-property-market",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://thehindustangazette.com/election/india-2nd-largest-egg-producer-andhra-pradesh-tops-states-49978",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://eng.ruralvoice.in/national/india-egg-production-rises-5.1-percent-to-156.88-billion-but-output-remains-concentrated-in-few-states.html",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kadapa/fatal-lorry-auto-collision-on-nandyal-highway-218875",
+   "d": "2026-11-30",
+   "w": "single"
+  },
+  {
+   "url": "https://www.sakshi.com/telugu-news/andhra-pradesh/bapatla-dcc-president-amanchi-krishna-mohan-arrest-updates-2974471",
+   "d": "2026-11-30",
+   "w": "held"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/guntur/bapatla-chirala-former-mla-amanchi-krishna-mohan-arrested-over-bachulavaripalem-218896",
+   "d": "2026-11-30",
+   "w": "held"
+  },
+  {
+   "url": "https://telanganatoday.com/brs-opposes-alur-waqf-land-transfer",
+   "d": "2026-11-30",
+   "w": "single"
   }
  ]
 }
