@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-30T05:05:00+05:30",
+ "cutoff": "2026-11-30T05:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T12:05:00+05:30/2026-11-27T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 6,
-   "late": 4,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 04:05 Nov 27. Feeds 12:12 IST (69/70 ok; 2683 uncovered, 900 TG/AP; Eenadu feed failing). add_repo not available; used existing clone and web-fetch helper on search-result URLs. Published 6: NewsMeter Telugu SCR 14 Sabarimala special trains (11:51), NTV Vangaveeti Radhakrishna takes charge as Vijayawada Mayor (11:35), TNM Krishna 280 poll-duty absentees get show-cause notices (10:40), Namasthe Telangana Gadwal RTO lorry drivers protest (11:50, claim), Hyderabad Mail gold rates (10:26), Namasthe Telangana Ichoda car overturns, 4 injured (11:56). Duplicate: Hans India rain alert 12:28 (yellow alert covered 11:05). Skipped as old: DC truck-park no-stay (26 Nov 23:44, covered), DC HMDA Hakeempet plots no bidder (26 Nov 23:46), TT SSC fee deadlines (Nov 2025), TT final electoral rolls (30 Oct). Not opened (no search hit): TOI HC clears Moosapet auction/dismisses PILs (11:56), Siasat love-row attack near airport, Siasat Black Friday cyber advisory, Sakshi Education SSC fee extension. Siasat juvenility-age story is Kerala HC (15 Nov), skipped. No district-specific searches beyond Gadwal this run. Lang pages/index/sitemap and builder change to archive/2026-11-26.json reverted."
-  },
   {
    "window": "2026-11-27T12:35:00+05:30/2026-11-27T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 1,
    "gaps": "Night run. Lookback from 15:35 Nov 29. Feeds 04:46 IST (76/77 ok, UN News failing; 2641 uncovered, 806 TG/AP). add_repo not available; used existing clone. Only search-result URLs opened. Published 5: Koyyuru (Alluri) RTC bus hits hill after brake failure, 18 injured (Andhra Jyothy 02:05; Eenadu listed as second source from its search headline, page refuses fetch; sensitive); Warangal hospitals surprise checks (Siasat 23:27, single); TGSPDCL power for Invest Telangana summit (Telangana Today 23:59, single; Disha not opened); Telangana BJP Sevadhoot Abhiyan Dec 1-25 (DC 23:25, single); Spain election PP first, Sanchez concedes (Spain in English 04:59 IST + Irish Times; sensitive, confirmed). Corrected: 12:35 Nov 29 Puducherry card (one missing -> all safe per DC with Mahabubnagar SP and ETV Bharat; archive only, card no longer in news.json). Skipped old: Yellanur TDP-YSRCP clash (published 12:05-12:47 Nov 29, before lookback); Ponguleti QR passbooks (first reported Nov 27, covered Nov 28); central drought team (seen Nov 28). Duplicates: DC police kabaddi semis, DC Ved Reddy cricket, DC SI prelims turnout, Durga temple survey. Review (no publication time): Munsif Rs 20,000 crore drought relief demand. Not opened: TOI AP 23-ULB counting (aggregator copies only), TOI Rythu Bharosa demand, TOI Srikakulam fisherman, Deccan Herald Spain, Lokal bus crash. Builder lang pages/index/sitemap reverted; rebase conflict on web/news-sitemap.xml resolved to origin and rebuilt."
+  },
+  {
+   "window": "2026-11-30T05:05:00+05:30/2026-11-30T05:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 21:05 Nov 29. Feeds 05:16 IST (74/75 ok; 2680 uncovered, 825 TG/AP). add_repo not available; used existing clone. Only search-result URLs opened. Published 1: Nalgonda state sub-junior girls football camp (Hans India 05:25, single). Duplicate: Hans India 05:15 KTR Karimnagar Deeksha Divas (covered 22:05 Nov 29). Not published: AP panchayat phase-2 results (Asianet 21:55 only interim media tallies, NTV 17:30 before lookback; no SEC-declared figures); Andhra Jyothy Kurnool egg-sale case 17 arrests (single source, sensitive). Skipped old: Dr Reddy's Srikakulam licence suspension (first reported Nov 28), Adilabad sorcery cheating gang (Nov 24), Tirupati teacher allotments (Nov 28), Telangana 526/429 asst professor posts (Nov 13). Not found in search: DC Air2Water, DC INS Vikramaditya, Hyderabad Mail 11 policies, TOI 88 AP seats. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -6968,6 +6968,31 @@
    "url": "https://munsifdaily.com/telangana-seeks-rs-20000-crore-drought-relief-from-centre-rs-9000-crore-earmarked-for-rythu-bandhu/",
    "d": "2026-11-30",
    "w": "review"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/nalgonda-suryapet/state-sub-junior-girls-football-team-sweats-it-out-1147031",
+   "d": "2026-11-30",
+   "w": "05:35"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-people-will-bury-congress-in-next-polls-ktr-1147022",
+   "d": "2026-11-30",
+   "w": "05:35"
+  },
+  {
+   "url": "https://telugu.asianetnews.com/andhra-pradesh/andhra-pradesh-panchayat-elections-phase-2-results-tdp-alliance-leads-ysrcp-dominates-in-alluri-articleshow-fbocvkz",
+   "d": "2026-11-30",
+   "w": "05:35"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/ap-panchayat-elections-phase-2-results-tdp-janasena-alliance-leads-1040137.html",
+   "d": "2026-11-30",
+   "w": "05:35"
+  },
+  {
+   "url": "https://telanganatoday.com/adilabad-police-arrest-four-on-charges-of-cheating-in-the-3fe45cb6",
+   "d": "2026-11-30",
+   "w": "05:35"
   }
  ]
 }
