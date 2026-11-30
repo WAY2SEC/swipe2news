@@ -1010,3 +1010,24 @@ const ART_NOFLAG={'artificial-intelligence':'software-work','bank-loan-consultat
     if(!sad&&/తెలంగాణ\s?పోలీస్|Telangana\s?Police|డీజీపీ|\bDGP\b/i.test(t)&&!ap) return L('e/logo-telangana-police');
     return a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
+/* owner 30 Nov 2026: realistic pictures – cyber fraud, water tanker, sub-station repair, ration shop, Prajavani grievance.
+   Used by topic (also instead of the plain logo card) and alternated with the older pictures of the same topic. */
+(function(){ const _ap=artPlan;
+  const ROT={'e/financial-scam-awareness':'e/cyber-fraud-phone','e/cyber-fraud-complaint':'e/cyber-fraud-phone','e/water-tanker-supply':'e/water-tanker-village','e/drinking-water-queue':'e/water-tanker-village',
+    'e/drinking-water-scheme':'e/water-tanker-village','e/transformer-repair':'e/substation-repair','e/power-cut-at-home':'e/substation-repair','e/ration-shop-distribution':'e/ration-shop-queue',
+    'e/municipal-complaint-visit':'e/prajavani-grievance','e/digital-citizen-service-centre':'e/prajavani-grievance'};
+  const TOP=[[/సైబర్|ఆన్‌?లైన్\s?మోసం|ఓటీపీ|డిజిటల్\s?అరెస్ట్|cyber|online\s?fraud|\bOTP\b|digital\s?arrest|scam/i,'e/cyber-fraud-phone'],
+    [/తాగునీ|నీటి\s?(?:ఎద్దడి|కొరత|సమస్య|ట్యాంకర్)|ట్యాంకర్|water\s?(?:crisis|scarcity|tanker|shortage)/i,'e/water-tanker-village'],
+    [/విద్యుత్\s?(?:సరఫరా|కోత|అంతరాయ|సబ్‌?స్టేషన్)|కరెంట్\s?(?:కోత|సరఫరా)|సబ్‌?స్టేషన్|ట్రాన్స్‌?ఫార్మర్|power\s?(?:cut|supply|outage)|sub-?station|transformer/i,'e/substation-repair'],
+    [/రేషన్|సన్న\s?బియ్యం|ration|\bPDS\b/i,'e/ration-shop-queue'],
+    [/ప్రజావాణి|గ్రీవెన్స్|ప్రజా\s?సమస్యల\s?పరిష్కార|వినతి\s?పత్ర|Prajavani|grievance/i,'e/prajavani-grievance']];
+  const SAD=/హత్య|మృత|మరణ|ప్రమాద|ఢీ|అరెస్ట్(?!\s?మోసం)|ఆత్మహత్య|murder|death|died|accident|suicide/i;
+  try{ ART_GOV.add('e/substation-repair'); }catch(e){}
+  artPlan=function(s){ const a=_ap(s); if(!s||(a&&a.bg&&/^e\/(photo-|logo-)/.test(a.bg))) return a;
+    const t=[s.h,s.statl,(s.en&&s.en.h)||''].join(' ').replace(/‌|‍/g,'');
+    if(!a||a.m==='logo'||!a.bg){ if(!SAD.test(t)) for(const [rx,bg] of TOP) if(rx.test(t)) return {m:'land',bg}; return a; }
+    if(ROT[a.bg]) return Object.assign({},a,{bg:(String(s.h||'').length%2)?ROT[a.bg]:a.bg});
+    if(!SAD.test(t)&&/సైబర్|cyber|ఓటీపీ|OTP/i.test(t)&&!/cyber-fraud/.test(a.bg)) return Object.assign({},a,{m:'land',bg:'e/cyber-fraud-phone'});
+    return a; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
