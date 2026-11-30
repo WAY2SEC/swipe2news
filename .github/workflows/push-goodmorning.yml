@@ -1,0 +1,84 @@
+name: Good morning push (India)
+
+# Sends a Swipe2News good-morning message every morning at 7:00 AM India time
+# (01:30 UTC) to India readers only (no edition tag, or edition = in).
+# A different message each morning: it moves one step down the MESSAGES list
+# every day and starts again at the top. Add, remove or edit messages freely.
+# Uses the existing repo secret ONESIGNAL_REST_KEY.
+# To test any time: GitHub -> Actions -> "Good morning push (India)" -> Run workflow
+# (this sends a real push to all India readers).
+
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send good-morning push
+        env:
+          ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+        shell: python
+        run: |
+          import json, os, sys, urllib.request, urllib.error
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          # Each message: (title, Telugu line, English line)
+          MESSAGES = [
+              ("☀️ శుభోదయం! | Good morning!",
+               "ఈరోజు ముఖ్యమైన వార్తలు సిద్ధంగా ఉన్నాయి. 60 సెకన్లలో తెలుసుకోండి!",
+               "Today's top news is ready. Catch up in 60 seconds!"),
+              ("☀️ కొత్త రోజు, కొత్త ఆశ | A new day, new hope",
+               "చిరునవ్వుతో రోజును ప్రారంభించండి. శుభోదయం, మిత్రమా!",
+               "Start your day with a smile. Good morning, friend!"),
+              ("☀️ మీ ఊరి వార్తలు సిద్ధం | Your local news is ready",
+               "మీ జిల్లాలో ఏం జరుగుతోందో ఒక్క చూపులో చూడండి. శుభోదయం!",
+               "See what's happening in your district at a glance. Good morning!"),
+              ("☀️ ఈరోజు ఒక్క లక్ష్యం | One goal for today",
+               "ఈరోజు పూర్తి చేయాల్సిన ఒక్క ముఖ్యమైన పనిని ఎంచుకోండి. శుభోదయం!",
+               "Pick one important thing to finish today. Good morning!"),
+              ("☀️ శుభోదయం, ప్రియ మిత్రమా! | Good morning, dear friend!",
+               "టీ తాగుతూ ఈరోజు వార్తలు చదవండి. మీ రోజు బాగుండాలి!",
+               "Read today's news with your morning tea. Have a great day!"),
+              ("☀️ Know More. Scroll Less.",
+               "ఈరోజు ముఖ్యమైన విషయాలు చిన్నగా, స్పష్టంగా. శుభోదయం!",
+               "Today's important news, short and clear. Good morning!"),
+              ("☀️ ఉత్సాహంగా ప్రారంభిద్దాం | Let's start fresh",
+               "నిన్నటి గురించి కాదు, ఈరోజు గురించి ఆలోచిద్దాం. శుభోదయం!",
+               "Not yesterday, let's think about today. Good morning!"),
+          ]
+
+          today = datetime.now(ZoneInfo("Asia/Kolkata"))
+          title, te, en = MESSAGES[today.toordinal() % len(MESSAGES)]
+          print("Sending:", title)
+
+          body = {
+              "app_id": "4f354e28-c33a-4836-8a3a-f25d58b2ba49",
+              "filters": [
+                  {"field": "tag", "key": "edition", "relation": "not_exists"},
+                  {"operator": "OR"},
+                  {"field": "tag", "key": "edition", "relation": "=", "value": "in"},
+              ],
+              "headings": {"en": title},
+              "contents": {"en": te + "\n" + en},
+              "url": "https://swipe2news.com/",
+              "ttl": 3600,
+          }
+          req = urllib.request.Request(
+              "https://api.onesignal.com/notifications",
+              data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+              headers={
+                  "Authorization": "Key " + os.environ["ONESIGNAL_REST_KEY"],
+                  "Content-Type": "application/json; charset=utf-8",
+              },
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req) as r:
+                  print(r.status, r.read().decode())
+          except urllib.error.HTTPError as e:
+              print("OneSignal returned", e.code, e.read().decode())
+              sys.exit(1)
