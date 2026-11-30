@@ -1031,3 +1031,15 @@ const ART_NOFLAG={'artificial-intelligence':'software-work','bank-loan-consultat
     if(!SAD.test(t)&&/సైబర్|cyber|ఓటీపీ|OTP/i.test(t)&&!/cyber-fraud/.test(a.bg)) return Object.assign({},a,{m:'land',bg:'e/cyber-fraud-phone'});
     return a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
+/* owner 30 Nov 2026: crime scene (no blood), electric-shock field, condolence tribute. Leader photos and official logos still win. */
+(function(){ const _ap=artPlan;
+  try{ ART_GOV.add('e/crime-scene-village'); ART_GOV.add('e/electric-shock-field'); }catch(e){}
+  artPlan=function(s){ const a=_ap(s); if(!s||(a&&a.bg&&/^e\/(photo-|logo-)/.test(a.bg))) return a;
+    const t=[s.h,s.statl,(s.en&&s.en.h)||'',s.cat||''].join(' ').replace(/‌|‍/g,''), L=bg=>Object.assign({},a||{},{m:'land',bg});
+    const fallback=!a||a.m==='logo'||!a.bg||/^e\/(police-investigation|police-station|house-burglary-investigation|community-police-meeting|transformer-repair|substation-repair|remembrance)/.test(a.bg);
+    if(/కరెంట్\s?(?:షాక్|తీగ)|విద్యుత్\s?(?:షాక్|తీగ)|విద్యుదాఘాత|షాక్‌?తో\s?(?:మృతి|ఇద్దరు|రైతు)|electrocut|electric\s?shock/i.test(t)) return L('e/electric-shock-field');
+    if(fallback&&/హత్య|హతమార్చ|చంపి|అనుమానాస్పద\s?మృతి|murder|killed\s?by|suspicious\s?death/i.test(t)&&!/ప్రమాద|accident|ఆత్మహత్య|suicide/i.test(t)) return L('e/crime-scene-village'); // 'ఆత్మహత్య' (suicide) contains 'హత్య'
+    if(fallback&&!/ఆత్మహత్య|suicide|ప్రమాద|accident|(?<!ఆత్మ)హత్య|murder/i.test(t)&&/కన్నుమూత|సంతాపం|నివాళి|వర్ధంతి|మృతి|passes\s?away|passed\s?away|condolence|tribute|died/i.test(t)) return L('e/condolence-tribute');
+    return a; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
