@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-30T09:05:00+05:30",
+ "cutoff": "2026-11-30T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T16:05:00+05:30/2026-11-27T16:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 7,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 08:05 Nov 27. Feeds 16:22 IST (67/68 ok; 2710 uncovered, 753 TG/AP). add_repo not available; used existing clone. Typed feed/article URLs refused (provenance); only search-result URLs opened. Published 7: NT News Jagtial nursing college ragging allegation (16:01, sensitive, claim), Telangana Today/IANS AP BSF jawan drowns on Assam border (15:47, sensitive), NTV Rushikonda buildings to hospitality PPP (15:41), Andhra Jyothy 2BHK water/drainage GO ₹53.12 cr (15:31), Siasat new CP Makkah Masjid security (16:11), Siasat TGSPDCL Old City review (16:16), Telangana Today/PTI rupee 92.98 (16:18). Duplicate: Christmas ₹30,000 church aid (covered Nov 25). Skipped: Waqf Board meeting (only openable source DC dated Nov 24). Held for next run: NTV CBN flight AC fault, helicopter to Begumpet (published 16:37, after END). Not opened: Sakshi Education Nov 28-29 school holidays (fetch error). Not attempted: SSC fee deadline (no fresh hit), drought central team, Vintage Coffee plant, Kurnool cattle sheds, Etala vs Cantonment CEO, Fit India 100th edition, Pakistan-Saudi-Turkey talks. No district searches. Lang pages/index/sitemap from builder reverted."
-  },
   {
    "window": "2026-11-27T16:35:00+05:30/2026-11-27T17:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 1,
    "gaps": "Lookback from 00:35 Nov 30. Feeds 08:44 IST (2608 uncovered, 750 TG/AP; 77/77 feeds ok). add_repo tool not available; used existing clone. Pages opened through search results only. Published 3: AP 23 urban bodies counting begins (TV9 08:23 + Andhra Jyothy, confirmed); Parliament special sitting begins (Business Today 08:05 + The Week, confirmed); Kurnool/Nandyal panchayat turnout over 80% (Hans India 03:00, single, late-found). Single source sensitive not published: Palnadu water grid cases 32 in AP / 40 in Telangana (Andhra Jyothy 05:02; event itself covered Nov 29); Naidu X appeal for women's quota/delimitation bills (Deccan Chronicle 07:54). Skipped: AP panchayat phase-2 party tallies (not declared by SEC by party; Hans 2,677, Andhra Jyothy 3,359, NIE ~3,100 differ; Hans 00:15 before lookback); TGPSC office automation test Dec 9 (only Namasthe Telangana Nov 29 01:20 opened, before lookback). Duplicates: Rayapati death (published Nov 29), Nagarjuna Sagar clash (published Nov 29). Review (no publication time): Free Press Journal NZ set India 418. Not opened: Vikarabad MG Road accident (Disha refused; HMTV not found), India TV municipal live page, Deccan Herald cricket, NIE engineering admissions, NIE Nagarjunasagar, Kashmir quake not pursued. Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-30T09:05:00+05:30/2026-11-30T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 01:05 Nov 30. Feeds 09:14 IST (77/77 ok; 2682 uncovered, 834 TG/AP). add_repo tool not available; used existing clone. Search index lagging badly (most queries returned old pages; several domain-filtered searches rejected by proxy). Published 3 (all single, routine): TGSRTC 40 diesel Metro Express buses retrofitted to EV (NewsMeter 08:58); Tirupati 79.14% / Chittoor 82.39% phase-2 panchayat turnout + Ranadheer Puram 5-ward repoll (Hans 02:15; Sriramapuram clash left out, single source); Karimnagar district science/INSPIRE exhibition (Hans 05:34, student names omitted). Already covered: Mansoorabad Rs 3.2 crore robbery (Nov 29 05:05), Medchal tent electrocution (Nov 29 17:35), Oasis egg case arrests (Nov 28), AP pothole complaints (Nov 28). Not found in search: Jagan 'statewide assault on democracy' (Siasat 07:52/NIE 09:06), BPCL Rs 1.27 lakh crore AP refinery approval (CNBC/GK Today), TG Rs 1.35 lakh crore IT/electronics investments (Eenadu/ETV Bharat), AP degree syllabus change (Samayam/Prime9), 18 surrendered Maoists Rs 75 lakh aid, JSW Infra Ramayapatnam (ET Infra), HMTV low-pressure forecast, NIE core engineering admissions. Skipped: NDA 3,137 sarpanch tally (party tallies not declared by SEC); DC migrant workers bus puncture (00:48, before lookback). Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7388,6 +7388,26 @@
    "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/tension-at-nagarjuna-sagar-water-grid-rakshana-sena-leaders-arrested-218529",
    "d": "2026-11-30",
    "w": "duplicate"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/hyderabad-tgsrtc-retrofits-40-diesel-metro-buses-to-evs-780285",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/tirupati-records-7914-per-cent-8239-percent-in-chittoor-1147077",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/karimnagar/students-showcase-innovative-models-at-science-expo-1147038",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/andhra-statewide-assault-on-democracy-alleges-jagan-mohan-reddy-3589940/",
+   "d": "2026-11-30",
+   "w": "not-opened"
   }
  ]
 }
