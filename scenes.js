@@ -495,6 +495,8 @@ function artPlan0(s){
       if(V.test(tv)&&F.test(tv)) return {m:'land',bg:'e/vehicle-fire-highway'};
       // owner 28 Nov 2026: Lambasingi (AP hill station) – the misty hills picture
       if(/లంబసింగి|లంబసింగ|లంబసంగి|Lambasingi|Lambasinghi|Lammasingi/i.test(tv)&&!/హత్య|మృత|ప్రమాద|murder|death|accident/i.test(tv)) return {m:'land',bg:'e/lambasingi-mist'};
+      // owner 30 Nov 2026: livestock / veterinary stories (vaccination drives, animal health camps)
+      if(/పశువు|పశు\s?వైద్య|పశుసంవర్ధక|గాలికుంటు|గొర్రె|మేక|పాడి\s?పశు|వెటర్నరీ|livestock|cattle|veterinar|foot.and.mouth|sheep|goat|पशु/i.test(tv)&&!/హత్య|ప్రమాద|దొంగ|అక్రమ\s?రవాణా|smuggl|theft|accident/i.test(tv)) return {m:'land',bg:'e/veterinary-camp'};
       // owner 27 Nov 2026: fish / prawn stories get the fish picture (not on drowning or boat accidents)
       if(/చేప|రొయ్య|మత్స్య|\bfish|prawn|shrimp|seafood|मछली/i.test(tv)&&!/మునిగి|గల్లంతు|drown|capsiz|missing/i.test(tv)) return {m:'land',bg:/పడవ|బోటు|\bboats?\b|వేట|harbour|హార్బర్/i.test(tv)?'e/coastal-fishing-harbour':/తనిఖీ|సీజ్|పాడై|కల్తీ|సేఫ్|ఆహార\s?భద్రత|మార్కెట్|seiz|inspect|raid|food\s?safety|market|stale|rotten/i.test(tv+' '+(s.p||''))?'e/fish-market-inspection':'e/coastal-fishing-harbour'};
       // owner 27 Nov 2026: bus and two-wheeler accidents get their own pictures
@@ -744,7 +746,7 @@ function artImg(s){ const a=artPlan(s); if(!a) return ''; return a.m==='logo'?'/
 const ART_DISC={te:'* AI రూపొందించిన చిత్రం',en:'* AI-generated illustration',hi:'* AI से बना चित्र'};
 /* owner 27 Nov 2026: AI pictures that show government offices, uniforms or emblems (central or state) say clearly that they are
    AI illustrations and not official emblems or photos, so no one mistakes them for the real department's material */
-const ART_GOV=new Set(['e/cbi-investigation','e/acb-raid','e/fssai-inspection','e/food-safety-inspection','e/fish-market-inspection','e/bus-accident','e/bike-accident','e/auto-bike-accident','e/lorry-car-collision','e/protest-dharna-chowk','e/telangana-secretariat','e/telangana-assembly','e/vehicle-fire-highway']);
+const ART_GOV=new Set(['e/cbi-investigation','e/acb-raid','e/fssai-inspection','e/food-safety-inspection','e/fish-market-inspection','e/bus-accident','e/veterinary-camp','e/bike-accident','e/auto-bike-accident','e/lorry-car-collision','e/protest-dharna-chowk','e/telangana-secretariat','e/telangana-assembly','e/vehicle-fire-highway']);
 const ART_DISC_GOV={te:'* AI చిత్రం – ప్రతీకాత్మకం, అధికారిక చిహ్నం/ఫోటో కాదు',en:'* AI illustration – symbolic, not an official emblem or photo',hi:'* AI चित्र – प्रतीकात्मक, आधिकारिक चिह्न/फ़ोटो नहीं'};
 function artDisc(s){ const L=(typeof LG==='function'?LG():'te'); let bg=''; try{ bg=(artPlan(s)||{}).bg||''; }catch(e){} return ((ART_GOV.has(bg)?ART_DISC_GOV:ART_DISC)[L])||ART_DISC.te; }
 if(typeof window!=='undefined'){ window.artDisc=artDisc; }
