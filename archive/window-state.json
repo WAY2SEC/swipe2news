@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-30T13:05:00+05:30",
+ "cutoff": "2026-11-30T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T20:05:00+05:30/2026-11-27T20:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 13,
-   "published": 7,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 12:05 Nov 27. Feeds 20:12 IST (70/70 ok; 2894 uncovered, 948 TG/AP). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch could be opened. 8 district searches (Nalgonda, Karimnagar, Guntur, Nizamabad, Visakhapatnam, Khammam-te, Tirupati, Warangal). Published 7: NewsMeter Telugu Singareni Rs 61.44 cr breakfast kitchens (19:20, confirmed with UNI), Mana Telangana Velugumatla 310 Indiramma houses (20:07), UNI Vizag Dak Adalat Dec 4 (19:11), NT Rudramadevi anniversary Chandupatla (16:36, late), NT Narmala Manair farmers dharna (13:09, late), TelecomTalk TRAI mandated packs placement (17:19, late), Reuters/Daily Guardian Adani FY27 capex. Skipped: TT BJP MLC nominee (party politics, single source), NT Chandur handloom wage hike (unclear figures), NT Potangal bull (feature), HMTV Nalgonda SP 102 convictions (11:41, before lookback), NT Bibinagar PS inspection (minor), Siasat duty meet (Nov 23, old). Not opened: Disha police duty meet/Kinnerasani trials/Khammam drugs (4xx), Sakshi Education 526 asst professor posts (4xx), Eenadu (robots); The Hindu Gandikota/Kerala helpline/AU healthcare/Chittoor ZP chair, Eenadu delimitation-Naidu (no search hit). Lang pages/index/sitemap from builder reverted."
-  },
   {
    "window": "2026-11-27T20:35:00+05:30/2026-11-27T21:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 04:35 Nov 30. Feeds 12:48 IST (75/77 ok; 2678 uncovered, 838 TG/AP). add_repo tool not available; used existing clone. Fetching works only for URLs returned by WebSearch: direct feed URLs (Siasat, The Hindu) were refused, search index lagging. Published 4: Nookalamarri (Sircilla) woman dies of electric shock, boy injured (HMTV 11:17 + DC 12:27, confirmed); AP SSC exams March 15-31 (DC 12:41, single); AP 2027 general holidays list (Andhra Jyothy 12:34, single; article says 23 but lists 20 dates - card says 20 dates in the list); SC declines stay on Vande Mataram six-stanza orders (The Week 13:03 + Verdictum/PTI 12:20, confirmed). Single source, not published: RTC bus-tractor crash near Wardhannapet, one dead, six hurt, Ponnam reaction (DC 12:39; no second outlet found). Not opened: Warangal food safety inspector ACB trap (Disha page error, Eenadu refuses); Telangana 13.8 lakh child-marriage pledges (The Hindu refused); ~300 cases pending against Telangana legislators (Siasat refused); Formula E former MP before ED (Siasat refused; earlier ED-notice card exists). Duplicates: Kim to visit China, Hyderabad cold, Alaska quake. Left for next run: drought-mandal crop loan reschedule (10TV/TV9), Nagpur highway radial road (Vaartha), Pebbair fisheries college seats, Korutla paddy purchase, other uncovered local events."
+  },
+  {
+   "window": "2026-11-30T13:05:00+05:30/2026-11-30T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 05:05 Nov 30. Feeds 13:16 IST (73/75 ok: TV5 News, Kamareddy GN failing; 2696 uncovered, 794 TG/AP). add_repo tool not available; used existing clone. Search index lagging. Published 1 new + 1 updated: Shah rebuts Opposition in Lok Sabha delimitation debate (Amar Ujala 12:56 + Avenue Mail + NewsBytes, confirmed, claim); Formula E card updated (former BRS MP appeared before ED, DC 12:58 + Siasat 12:20, confirmed, claim; name withheld, _sid kept). Held: AP panchayat phase-2 results - no State Election Commission figures, outlet tallies conflict (Andhravilas/Sakshi/Mana Telangana). Single source: BRS opposes Alur Waqf land transfer (TT 13:02); two Hyderabad road accidents, two dead (Siasat 13:12). Not opened/not found: Deeksha Divas events, 110-year-old voter (ETV), child-marriage pledges (Hindu), Governor at Kondagattu (News18). Duplicates: Gutha Sagar water (TT 13:07), Vande Mataram SC (Siasat). check_news trim had re-added the Sherwani story to the Nov 29 archive (duplicate) - reverted; builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7768,6 +7768,56 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/ponnam-expresses-shock-over-fatal-khammam-rtc-bus-accident-2009325",
    "d": "2026-11-30",
    "w": "single"
+  },
+  {
+   "url": "https://www.amarujala.com/india-news/delimitation-bill-in-parliament-amit-shah-slam-opposition-in-lok-sabha-says-parliament-is-not-congress-office-2026-11-30",
+   "d": "2026-11-30",
+   "w": "2026-11-30T13:35"
+  },
+  {
+   "url": "https://avenuemail.in/parliament-is-not-congress-office-shah-snaps-at-opposition/",
+   "d": "2026-11-30",
+   "w": "2026-11-30T13:35"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/politics/yeh-congress-ka-daftar-nahi-hain-shah-tells-opposition/story",
+   "d": "2026-11-30",
+   "w": "2026-11-30T13:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/santosh-rao-appears-before-ed-in-formula-e-race-case-2009331",
+   "d": "2026-11-30",
+   "w": "2026-11-30T13:35"
+  },
+  {
+   "url": "https://www.siasat.com/formula-e-case-former-mp-appears-before-ed-in-hyderabad-3590069/",
+   "d": "2026-11-30",
+   "w": "2026-11-30T13:35"
+  },
+  {
+   "url": "https://andhravilas.net/coalition-dominates-second-phase-panchayat-elections-district-wise-details/",
+   "d": "2026-11-30",
+   "w": "2026-11-30T13:35"
+  },
+  {
+   "url": "https://www.sakshi.com/telugu-news/andhra-pradesh/ysrcp-win-majority-sarpanch-posts-ap-second-phase-elections-2974093",
+   "d": "2026-11-30",
+   "w": "2026-11-30T13:35"
+  },
+  {
+   "url": "https://www.manatelangana.news/telangana-breaking-news/ap-panchayat-elections-2nd-phase-results-1656180",
+   "d": "2026-11-30",
+   "w": "2026-11-30T13:35"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/visakhapatnam/the-alliance-is-also-victorious-in-the-second-phase-1581000.html",
+   "d": "2026-11-30",
+   "w": "2026-11-30T13:35"
+  },
+  {
+   "url": "https://telanganatoday.com/sukhender-reddy-opposes-sagar-water-diversion",
+   "d": "2026-11-30",
+   "w": "2026-11-30T13:35"
   }
  ]
 }
