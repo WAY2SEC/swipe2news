@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-30T14:05:00+05:30",
+ "cutoff": "2026-11-30T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T21:05:00+05:30/2026-11-27T21:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 13:05 Nov 27. Feeds 21:17 IST (68/68 ok; 2795 uncovered, 856 TG/AP). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch opened (allowed_domains filter rejected by proxy). Published 3: NewsMeter HUMTA 2050 mobility plan (20:31), Andhrajyothy DGP Kamareddy review (18:07, late), Hans India + Punjab Kesari/IANS Naidu delimitation appeal (20:36, sensitive, claim, confirmed; outlets differ on venue). Skipped: DC Waqf board meet (Nov 24, old), The Hindu Palnadu POCSO 20-year RI (single source, sensitive). Not opened (no search hit): The Hindu TGSRTC fleet expansion, pattadar passbooks unique code (also TOI), HUMTA roadmap, HC/CBI Sem India Fab loan, Vijayawada handloom expo, Vizag zoo hippo, AP drumsticks prices; BigTV Hyderabad 29.8 kg ganja (single, not found elsewhere). No district searches. Lang pages/index/sitemap from builder reverted."
-  },
   {
    "window": "2026-11-27T21:35:00+05:30/2026-11-27T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 05:35 Nov 30. Feeds 13:43 IST (76/77 ok; 2725 uncovered, 851 TG/AP). add_repo tool not available; used existing clone. Published 7: Himayatsagar murder - all 11 accused arrested, police press note (Siasat 13:23 + IND Today 13:56, confirmed, no names); Hanumakonda food inspector ACB trap Rs 20,000 (V6 13:33 read; Disha/Eenadu same event by headline only - pages refused; no name); bomb threat to Parliament, Delhi Assembly, MCD (Business Standard/PTI 13:43 + Avenue Mail 13:44, confirmed); Uttam invites 4 Union ministers to Invest Telangana summit (DC/PTI 13:20, single); Kakinada school bus hits transformer, no injuries (BigTV 13:28, single); AP HC stays Krishna Milk Union re-poll order (DC 13:34, single); Pargi Roopkhanpet house fire Rs 20 lakh cash (HMTV 13:21, single, claim). Single source, not published: Telangana HC division bench suspends jail order against Cyberabad CP, Medchal DCP (Siasat 13:16). Duplicate: AP phase-3 932 sarpanch posts unopposed (AJ 13:24; SEC figures already carried Nov 29). Not found: Wardhannapet bus-tractor crash second source; 50 veterinary assistant posts (ETV). Old: Sakshi Vikarabad fire page is Sep 27. check_news trim put three Nov 30 stories into the Nov 29 archive - reverted; builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-30T14:05:00+05:30/2026-11-30T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 1,
+   "gaps": "Lookback from 06:05 Nov 30. Feeds 14:15 IST (70/75 ok: TOI, NewsMeter, Jagtial EN, Mahabubabad, Narayanpet EN failing; 2604 uncovered, 798 TG/AP). add_repo tool not available; used existing clone. District searches (Nalgonda, Khammam, Nizamabad, Kurnool, Visakhapatnam, Mahabubnagar, Nellore, Adilabad/Mancherial) returned only tag pages - search index lagging. Published 4: Hyderabad passport mela Dec 12, 4,400 slots (TT 14:28, single); Telangana to borrow Rs 2,500 crore more, 93.4% of limit (TT 13:43 + NT, confirmed); Raksha Expo Dec 7-13 at Bharat Future City (EFY 13:41, single; older Urban Acres page gave Dec 7-9); Shah offers Dec 2-3 Lok Sabha debate on electoral procedure (DC/PTI 13:55 + ThePrint/PTI 13:46, same wire). Single source, not published: KTR says Telangana may lose 5 LS seats (ANI page refused; only The News Mill read). Review: FACTLY solo-car fine fact-check (13:48 in feed, page refused; TV9/HMTV versions are Nov 26-27, old). Duplicate: women's reservation bills tabled (DC 13:40; covered by 11:35 Delimitation Bill card). Builder lang pages/index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7888,6 +7888,46 @@
    "url": "https://www.sakshi.com/telugu-news/telangana/house-fire-vikarabad-district-2914554",
    "d": "2026-11-30",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/rpo-hyderabad-announces-passport-mela-on-december-12",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-exhausts-93-of-annual-borrowing-limit-in-7-months",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.electronicsforyou.biz/industry-buzz/hyderabad-to-host-indias-first-integrated-raksha-expo/",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/nation/politics/amit-shah-offers-dec-2-3-for-discussion-on-electoral-procedure-in-lok-sabha-2009352",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://aninews.in/news/national/general-news/ktr-questions-congress-over-proposed-delimitation-warns-telangana-could-lose-5-lok-sabha-seats20261130134638/",
+   "d": "2026-11-30",
+   "w": "single"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/11/ktr-warns-telangana-may-lose-five-lok-sabha-seats-in-delimitation/",
+   "d": "2026-11-30",
+   "w": "single"
+  },
+  {
+   "url": "https://factly.in/telugu-the-claim-that-a-fine-will-be-imposed-for-traveling-alone-in-a-car-in-hyderabad-is-false/",
+   "d": "2026-11-30",
+   "w": "review"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/union-govt-tables-three-bills-to-tweak-womens-quota-law-and-set-up-delimitation-panel-in-lok-sabha-3969780",
+   "d": "2026-11-30",
+   "w": "duplicate"
   }
  ]
 }
