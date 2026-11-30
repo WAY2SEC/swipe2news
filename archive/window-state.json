@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-30T23:05:00+05:30",
+ "cutoff": "2026-11-30T23:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-28T11:05:00+05:30/2026-11-28T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 5,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 03:05 Nov 28. Feeds 11:13 IST (76/77 ok; 2861 uncovered, 886 TG/AP; 845 in lookback not yet seen). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch open. Published 5: Andhrajyothy + Vaartha Hyderabad Metro 9 years/94.2 cr journeys (10:47, confirmed), NewsBytes Telangana 11 new policies at Global Summit (11:10, single; The Hindu 10:54 not opened), Telangana Today + News Mill Pant WTC six record (10:57, confirmed), Al Jazeera + Korea Times Taiwan local polls (07:35, confirmed, sensitive, late-found), RTE + Arab News MSF Gaza clinic strike 2 killed (09:56, confirmed, sensitive, claim, late-found). Skipped old (original article before lookback): UNI Poultry India Expo 60,000 visitors (27 Nov; V6 07:53 not opened), DC Metro turns nine (27 Nov 23:11, used newer versions), NewsMeter Rajendra Singh Musi (Dec 2025; The Hindu 11:01 not opened). Many feed events already covered under other wording (Singareni CSR, Naidu delimitation, Bhatti power DPRs, Fab City CBI, TG-SET, Sadasivpet ACB, overseas jobs scheme, HYDRAA STPs, Rushikonda). Not surfaced by search (retry): V6 Medak 30 tulas theft, V6 maths talent test, ETV Gandikota adventure hub, Siasat Neopolis auction. District searches not run. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-28T11:35:00+05:30/2026-11-28T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 1,
    "gaps": "Lookback from 14:35 Nov 30. Feeds 22:42 IST (77/77 ok; 2862 uncovered, 866 TG/AP). add_repo tool not available; used existing clone. Feed URLs can't be fetched directly (PROVENANCE_REQUIRED) - 19 Hindu/TT/Siasat links failed first, then search-result links worked. Published 3: 490 Vizag doctors show-cause (South First 22:41, single); Darulshifa temple theft 5 months jail (TT 22:41 + IndToday, confirmed, sensitive); Khammam POCSO life term (TT 20:43 + UNI, confirmed, sensitive, late). Corrected: drought aid card 15:35 Rs 20,035 cr -> Rs 20,046.26 cr with department break-up (TT 20:43 + Siasat 19:13). Duplicates: tiger Explorer near Nandigama (11:35 card); central drought team visit (merged into corrected card). Review: Komatireddy HAM roads review (channelhyderabad, no publication time; The Hindu not opened). Not opened (The Hindu only, no search hit elsewhere): Visakhapatnam water supply Dec 1, Kadapa pension day advanced, NITI VC on Telangana FDI, Andhra University award, Ongole advocates relay strike, Gorantla inscription, Greenko Pinnapuram, ASR SIR review, oilseeds minister, Eco Park murder 11 arrests (single source, sensitive)."
+  },
+  {
+   "window": "2026-11-30T23:05:00+05:30/2026-11-30T23:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 15:05 Nov 30. Feeds 23:18 IST (75/75 ok; 2925 uncovered, 933 TG/AP; most already covered in earlier editions). add_repo tool not available; used existing clone. Published 2: Telangana Rising 37 projects Rs 1.29 lakh cr in implementation (Deccan Chronicle 22:17, single); FSSAI criminal case in Goa court over Bisleri water sample (ThePrint/PTI 21:47 + DC + Siasat, confirmed). Duplicates: Rajnath Singh to inaugurate Invest Telangana summit (ThePrint 18:50 + UNI) - same event as 14:05 Uttam invites Union ministers card; Bhatti daily Praja Darbar (TT 22:55) - 21:35 card. Skipped (outside lookback): Rayapati Sambasiva Rao death/Naidu tributes (DC 11:03, Hans 00:30/13:08; The Hindu 19:24 copy not opened). Skipped: Dawood former home HC order (Mumbai, no TG/AP impact). Not in search index: BRS backs delimitation (TT), Gutha on Telangana formation (DC), Andhra University award, Siva temples North Andhra, NDA ULB streak, B.Kothakota chair (The Hindu), Jagan foreign tour CBI court (V6/10TV). District searches: 3 (Mahabubnagar, Anantapur, Karimnagar) - no dated stories. Builder lang pages/index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7103,6 +7103,41 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/tiger-explorer-spotted-in-nandigama-residents-urged-to-stay-indoors-at-night/article71761724.ece",
    "d": "2026-11-30",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/mous-worth-rs-129-lakh-crore-move-towards-reality-2009483",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/economy/fssai-files-case-against-bisleris-goa-official-over-alleged-failed-samples-of-drinking-water/3113643/",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/india/defence-minister-rajnath-singh-to-inaugurate-invest-telangana-global-summit-minister/3113425/",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/deputy-chief-minister-bhatti-vikramarka-to-hold-daily-praja-darbar",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rayapati-sambasiva-raos-death-a-huge-loss-to-guntur-chandrababu-naidu-2009296",
+   "d": "2026-11-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-pays-tributes-to-former-mp-rayapati-sambasiva-rao-",
+   "d": "2026-11-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/hc-reserves-order-on-plea-against-razing-of-dawoods-former-home-3590393/",
+   "d": "2026-11-30",
+   "w": "skipped"
   }
  ]
 }
