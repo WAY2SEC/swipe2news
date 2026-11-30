@@ -1043,3 +1043,21 @@ const ART_NOFLAG={'artificial-intelligence':'software-work','bank-loan-consultat
     if(fallback&&!/ఆత్మహత్య|suicide|ప్రమాద|accident|(?<!ఆత్మ)హత్య|murder/i.test(t)&&/కన్నుమూత|సంతాపం|నివాళి|వర్ధంతి|మృతి|passes\s?away|passed\s?away|condolence|tribute|died/i.test(t)) return L('e/condolence-tribute');
     return a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
+/* owner 30 Nov 2026: temples (Tirumala, Indrakeeladri, Hanuman hill/Kondagattu, Sabarimala), rupee-dollar, students abroad, war aid.
+   All AI pictures – they carry the "* AI" label like every library picture. Leader photos and official logos still win. */
+(function(){ const _ap=artPlan;
+  const SAD=/హత్య|మృత|మరణ|ప్రమాద|ఢీ|అరెస్ట్|ఆత్మహత్య|తొక్కిసలాట|నిరసన|ధర్నా|murder|death|died|accident|arrest|suicide|stampede|protest/i;
+  artPlan=function(s){ const a=_ap(s); if(!s||(a&&a.bg&&/^e\/(photo-|logo-)/.test(a.bg))) return a;
+    const t=[s.h,s.statl,(s.en&&s.en.h)||''].join(' ').replace(/‌|‍/g,''), cat=s.cat||'', sad=SAD.test(t), L=bg=>Object.assign({},a||{},{m:'land',bg});
+    if(/గాజా|ఉక్రెయిన్|ఇజ్రాయెల్|ఇరాన్|సిరియా|యుద్ధ|కాల్పుల\s?విరమణ|శరణార్థ|Gaza|Ukraine|Israel|Iran|Syria|\bwar\b|ceasefire|refugee/i.test(t)&&(/ప్రపంచం|World/i.test(cat)||/Gaza|గాజా|ఉక్రెయిన్|Ukraine|యుద్ధ|\bwar\b/i.test(t))) return L('e/war-aid');
+    if(sad&&/మృతి|died|death/i.test(t)&&!/ప్రమాద|accident|హత్య|murder|ఆత్మహత్య|suicide/i.test(t)&&/అమెరికా|న్యూయార్క్|లండన్|ఆస్ట్రేలియా|కెనడా|మెల్‌?బోర్న్|విదేశ|ఇజ్రాయెల్|దుబాయ్|USA|America|abroad|London|Australia|Canada|Dubai/i.test(t)) return L('e/condolence-tribute');
+    if(sad) return a;
+    if(/రూపాయి|డాలర్|ఫారెక్స్|మారకం|\brupee|\bdollar|forex|exchange\s?rate/i.test(t)) return L((String(s.h||'').length%2)?'e/rupee-dollar-2':'e/rupee-dollar');
+    if(/శబరిమల|అయ్యప్ప\s?(?:మాల|దీక్ష|భక్తు|స్వామి\s?దర్శన)|ఇరుముడి|Sabarimala|Ayyappa\s?(?:devotees|pilgrims)/i.test(t)) return L('e/sabarimala-devotees');
+    if(/ఇంద్రకీలాద్రి|కనకదుర్గ|దుర్గమ్మ|Indrakeeladri|Kanaka\s?Durga/i.test(t)) return L('e/indrakeeladri-durga');
+    if(/కొండగట్టు|అంజన్న|ఆంజనేయ|హనుమాన్|హనుమ(?:ద్|ంత)|Kondagattu|Hanuman|Anjaneya/i.test(t)) return L('e/hanuman-hill-temple');
+    if(/తిరుమల|శ్రీవారి|వెంకటేశ్వర|సర్వదర్శన|Tirumala|Srivari|Venkateswara/i.test(t)) return L('e/tirumala-queue');
+    if(/ఎన్నారై|ప్రవాస|విదేశీ\s?విద్య|విదేశాల్లో\s?(?:చదువు|ఉన్నత)|అమెరికా\s?వీసా|వీసా|\bNRI|study\s?abroad|students?\s?abroad|\bvisa\b|H-?1B|\bF-?1\b/i.test(t)) return L('e/students-abroad');
+    return a; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
