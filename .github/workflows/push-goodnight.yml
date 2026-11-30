@@ -1,0 +1,84 @@
+name: Good night push (India)
+
+# Sends a Swipe2News good-night reminder every night at 9:30 PM India time
+# (16:00 UTC) to India readers only (no edition tag, or edition = in).
+# A different message each night: it moves one step down the MESSAGES list
+# every day and starts again at the top. Add, remove or edit messages freely.
+# Uses the existing repo secret ONESIGNAL_REST_KEY.
+# To test any time: GitHub -> Actions -> "Good night push (India)" -> Run workflow
+# (this sends a real push to all India readers).
+
+on:
+  schedule:
+    - cron: "0 16 * * *"
+  workflow_dispatch:
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send good-night push
+        env:
+          ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+        shell: python
+        run: |
+          import json, os, sys, urllib.request, urllib.error
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          # Each message: (title, Telugu line, English line)
+          MESSAGES = [
+              ("🌙 నిద్రపోయే ముందు... | Before you sleep",
+               "ఏదైనా ముఖ్యమైన పని మిగిలిందా? శుభరాత్రి, ప్రియ మిత్రమా!",
+               "Anything important left to do? Rest well, my dear friend!"),
+              ("🌙 ఈరోజు ఎలా గడిచింది? | How was your day?",
+               "ఈరోజు నేర్చుకున్న ఒక్క మంచి విషయం గుర్తు చేసుకోండి. శుభరాత్రి!",
+               "Think of one good thing you learned today. Good night!"),
+              ("🌙 రేపటి కోసం ఒక్క పని | One task for tomorrow",
+               "రేపు చేయాల్సిన ఒక్క ముఖ్యమైన పని ఇప్పుడే రాసుకోండి. హాయిగా నిద్రపోండి!",
+               "Write down one important task for tomorrow. Sleep well!"),
+              ("🌙 ఫోన్ పక్కన పెట్టే సమయం | Time to rest your eyes",
+               "కళ్లకు విశ్రాంతి ఇవ్వండి. రేపు కొత్త ఉత్సాహంతో కలుద్దాం!",
+               "Give your eyes a rest. See you tomorrow, fresh and ready!"),
+              ("🌙 మీ కృషికి అభినందనలు | Well done today",
+               "ఈరోజు మీరు చేసిన ప్రతి పనికి గర్వపడండి. శుభరాత్రి!",
+               "Be proud of everything you did today. Good night!"),
+              ("🌙 ప్రశాంతమైన రాత్రి | A peaceful night",
+               "కుటుంబంతో గడిపిన క్షణాలే అసలైన సంపద. శుభరాత్రి, మిత్రమా!",
+               "Time with family is the real wealth. Good night, friend!"),
+              ("🌙 రేపు మరో కొత్త రోజు | Tomorrow is a new day",
+               "రేపటి కోసం సిద్ధమా? బాగా నిద్రపోండి, ప్రియ మిత్రమా!",
+               "Ready for tomorrow? Sleep well, my dear friend!"),
+          ]
+
+          today = datetime.now(ZoneInfo("Asia/Kolkata"))
+          title, te, en = MESSAGES[today.toordinal() % len(MESSAGES)]
+          print("Sending:", title)
+
+          body = {
+              "app_id": "4f354e28-c33a-4836-8a3a-f25d58b2ba49",
+              "filters": [
+                  {"field": "tag", "key": "edition", "relation": "not_exists"},
+                  {"operator": "OR"},
+                  {"field": "tag", "key": "edition", "relation": "=", "value": "in"},
+              ],
+              "headings": {"en": title},
+              "contents": {"en": te + "\n" + en},
+              "url": "https://swipe2news.com/",
+              "ttl": 3600,
+          }
+          req = urllib.request.Request(
+              "https://api.onesignal.com/notifications",
+              data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+              headers={
+                  "Authorization": "Key " + os.environ["ONESIGNAL_REST_KEY"],
+                  "Content-Type": "application/json; charset=utf-8",
+              },
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req) as r:
+                  print(r.status, r.read().decode())
+          except urllib.error.HTTPError as e:
+              print("OneSignal returned", e.code, e.read().decode())
+              sys.exit(1)
