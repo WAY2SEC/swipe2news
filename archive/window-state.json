@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-11-30T08:35:00+05:30",
+ "cutoff": "2026-11-30T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-27T15:35:00+05:30/2026-11-27T16:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 5,
-   "late": 1,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 07:35 Nov 27. Feeds 15:42 IST (70/70 ok; 2809 uncovered, 850 TG/AP). add_repo not available; used existing clone and web-fetch helper (only search-result URLs open; feed URLs typed directly time out). Published 5: Telangana Today Khelo India medical plan 65 ambulances (15:35), NewsMeter unauthorised liquor cases up 50% (15:20, pic logo), Andhra Jyothy Sadguru Healthcare 4 directors held (14:59, sensitive, no names), HMTV Volvo car fire near Manneguda (14:55), ThePrint/PTI BSF shoots Pak intruder at Pathankot (11:45, late-found, sensitive). Duplicates: NTV Anakapalli iron sheets student death (covered 13:05 from DC), Ram Nagar fish market raid (covered 11:35), Nandi awards jury (covered Nov 26). Skipped: Turkey Mecca pact (only openable source dated Nov 14). Not opened: Disha central drought team to Telangana (fetch error), Siasat Erdogan/Mecca pact. Not attempted: Nirmal DAO rabi crops and Muchintala Indiramma bima bonds (HMTV, no search hit), Vintage Coffee plant, Bhadradri woman attacked (DC, no hit), B12 survey, Telangana Assembly session likely Dec. No district searches. Lang pages/index/sitemap from builder reverted."
-  },
   {
    "window": "2026-11-27T16:05:00+05:30/2026-11-27T16:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 00:05 Nov 30. Feeds 08:27 IST (75/75 ok; 2654 uncovered, 791 TG/AP). add_repo not available; used existing clone. Only search-result URLs opened. Published 5: Tuni bus hits parked lorry, 15 seriously injured (NewsMeter 08:06 + HMTV/Mana Telangana/BigTV, confirmed; HMTV says 10 - noted); Kondagattu 50,000 devotees (V6 07:50, single); Governor drug-free Telangana call (V6 08:03, single); Khelo India events in five districts + softball debut (Hyderabad Mail 07:24 + V6 07:42); ministers seek OBC census column (V6 07:52, single, claim). Single source sensitive not published: ex-MLA Amanchi Krishna Mohan arrest, Chirala (10TV 07:57 only). Not opened: Spain election Sanchez ousted (CNN robots, CNBC/Axios errors). Not found: NIE core engineering admissions 12% recovery, Kodad Gudibanda cordon search (HMTV). Builder lang pages/index/sitemap reverted."
+  },
+  {
+   "window": "2026-11-30T08:35:00+05:30/2026-11-30T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 1,
+   "gaps": "Lookback from 00:35 Nov 30. Feeds 08:44 IST (2608 uncovered, 750 TG/AP; 77/77 feeds ok). add_repo tool not available; used existing clone. Pages opened through search results only. Published 3: AP 23 urban bodies counting begins (TV9 08:23 + Andhra Jyothy, confirmed); Parliament special sitting begins (Business Today 08:05 + The Week, confirmed); Kurnool/Nandyal panchayat turnout over 80% (Hans India 03:00, single, late-found). Single source sensitive not published: Palnadu water grid cases 32 in AP / 40 in Telangana (Andhra Jyothy 05:02; event itself covered Nov 29); Naidu X appeal for women's quota/delimitation bills (Deccan Chronicle 07:54). Skipped: AP panchayat phase-2 party tallies (not declared by SEC by party; Hans 2,677, Andhra Jyothy 3,359, NIE ~3,100 differ; Hans 00:15 before lookback); TGPSC office automation test Dec 9 (only Namasthe Telangana Nov 29 01:20 opened, before lookback). Duplicates: Rayapati death (published Nov 29), Nagarjuna Sagar clash (published Nov 29). Review (no publication time): Free Press Journal NZ set India 418. Not opened: Vikarabad MG Road accident (Disha refused; HMTV not found), India TV municipal live page, Deccan Herald cricket, NIE engineering admissions, NIE Nagarjunasagar, Kashmir quake not pursued. Builder lang pages/index/sitemap reverted."
   }
  ],
  "seen": [
@@ -7333,6 +7333,61 @@
    "url": "https://www.10tv.in/telugu-news/andhra-pradesh/chirala-police-arrested-former-mla-amananchi-krishna-mohan-sn-1163424.html",
    "d": "2026-11-30",
    "w": "single"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/ap-municipal-election-counting-2026-live-video-results-for-4-corporations-and-19-municipalities-tdp-janasena-bjp-ysrcp-1969654.html",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/vote-counting-for-23-urban-local-bodies-to-take-place-today-1581107.html",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.businesstoday.in/india/story/parliament-reconvenes-for-special-sitting-today-centre-seeks-numbers-for-delimitation-other-bills-570167-2026-11-30",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.theweek.in/news/india/2026/11/30/parliament-special-session-women-reservation-bill.html",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/over-80-per-cent-polling-in-second-phase-panchayat-polls-across-kurnool-and-nandyal-1147083",
+   "d": "2026-11-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/palnadu-water-grid-protest-telangana-trs-leaders-attack-arrested-1581067.html",
+   "d": "2026-11-30",
+   "w": "single"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/chandrababu-naidu-urges-parties-to-support-womens-reservation-delimitation-bills-2009266",
+   "d": "2026-11-30",
+   "w": "single"
+  },
+  {
+   "url": "https://www.v6velugu.com/former-mp-rayapati-sambasiva-rao-passes-away-at-83-in-guntur-",
+   "d": "2026-11-30",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/tgpsc-departmental-exam-scheduled-for-december-9-in-hyderabad-region-2571704",
+   "d": "2026-11-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.freepressjournal.in/sports/nz-vs-india-2nd-test-rachin-ravindras-century-daryl-mitchells-quickfire-fifty-power-new-zealand-to-3074-declaration-set-india-418-run-target",
+   "d": "2026-11-30",
+   "w": "review"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/tension-at-nagarjuna-sagar-water-grid-rakshana-sena-leaders-arrested-218529",
+   "d": "2026-11-30",
+   "w": "duplicate"
   }
  ]
 }
