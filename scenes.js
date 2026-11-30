@@ -988,3 +988,20 @@ const ART_NOFLAG={'artificial-intelligence':'software-work','bank-loan-consultat
     if(/కోర్టు|న్యాయస్థాన|\bcourt\b/i.test(t)&&a.m==='logo') return {m:'land',bg:'e/court-building'};
     const r=ROT[a.bg]; return r?Object.assign({},a,{bg:artVar(r[0],s.h)===r[0]?r[(String(s.h||'').length)%r.length]:r[0]}):a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
+/* owner 30 Nov 2026: official logos – TGSRTC, APSRTC, TTD, TGPSC/TSPSC, Singareni, Telangana Police – and the paddy
+   procurement centre picture. Leader photos still win; accident, death and crime stories keep their incident picture. */
+(function(){ const _ap=artPlan;
+  const SAD=/హత్య|మృత|మరణ|ప్రమాద|ఢీ|బోల్తా|అరెస్ట్|ఆత్మహత్య|తొక్కిసలాట|murder|death|died|accident|crash|arrest|suicide|stampede/i;
+  const AP=/ఏపీ|ఆంధ్ర|Andhra|APSRTC|ఏపీఎస్ఆర్టీసీ/i;
+  artPlan=function(s){ const a=_ap(s); if(!s||(a&&a.bg&&/^e\/photo-/.test(a.bg))) return a;
+    const t=[s.h,s.statl,(s.en&&s.en.h)||''].join(' ').replace(/‌|‍/g,''), sad=SAD.test(t), ap=AP.test(t)||s.st==='AP'||/^ap-|^AP$/.test(s.place||'');
+    const L=bg=>Object.assign({},a||{},{m:'land',bg});
+    if(!sad&&/కొనుగోలు\s?కేంద్ర|ధాన్యం\s?కొనుగోలు|వడ్ల\s?కొనుగోలు|ధాన్యం\s?కొనుగోళ్లు|ఐకేపీ|paddy\s?procurement|procurement\s?cent/i.test(t)) return L(artVar('e/paddy-procurement-te',s.h)==='e/paddy-procurement-te'?'e/paddy-procurement-te':'e/paddy-procurement');
+    if(!sad&&/టీటీడీ|తిరుమల\s?తిరుపతి\s?దేవస్థాన|\bTTD\b|Tirumala\s?Tirupati\s?Devasthan/i.test(t)) return L('e/logo-ttd');
+    if(!sad&&/సింగరేణి|Singareni|\bSCCL\b/i.test(t)) return L('e/logo-singareni');
+    if(/టీజీపీఎస్సీ|టీఎస్పీఎస్సీ|\bTGPSC\b|\bTSPSC\b|గ్రూప్[-\s]?(?:1|2|3|4|I|II)\b|Group[-\s]?(?:1|2|3|4|I|II)\b/i.test(t)&&!ap) return L('e/logo-tspsc');
+    if(!sad&&/ఆర్టీసీ|టీజీఎస్ఆర్టీసీ|టీఎస్ఆర్టీసీ|\bRTC\b|TGSRTC|TSRTC|APSRTC/i.test(t)) return L(ap?'e/logo-apsrtc':'e/logo-tgsrtc');
+    if(!sad&&/తెలంగాణ\s?పోలీస్|Telangana\s?Police|డీజీపీ|\bDGP\b/i.test(t)&&!ap) return L('e/logo-telangana-police');
+    return a; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
