@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T22:35:00+05:30",
+ "cutoff": "2026-12-01T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-29T10:35:00+05:30/2026-11-29T11:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 6,
-   "skipped": 7,
-   "review": 0,
-   "gaps": "Lookback from 02:35 Nov 29. Feeds 10:45 IST (76/77 ok; 2648 uncovered, 784 TG/AP). add_repo not available; used existing clone and web-fetch helper. Published 2: Vaartha Tirumala 24-hour sarva darshan wait (09:00, single, late-found); ThePrint/PTI Kharge to meet Stalin, Pawar on Delimitation Bill (10:45, sensitive politics, sources-based -> claim; ANI and The Federal carry it, ANI/India TV pages did not open). Duplicates: KPHB lamp death, Tanguturu toll crash, 18 Maoists Rs 75 lakh, Owaisi Waqf meeting, Mahalakshmi LPG Aadhaar, Damagundam PIL. Skipped: News On AIR census and India Post 24/7 pages are April/Feb 2026; Kia $2bn is 12 Nov news; HYDRAA tower rescue (Friday night, first reported 28 Nov 21:05 - old); Srinagar minus 2 (other state, not major); Vaartha Sept Tirumala page. Not surfaced/opened: Yadadri zero-fatality 17 black spots (The Hindu - only aggregator copies), SI prelim begins 335 centres (AJ), AP HC certificates and agri markets solar (NIE), Siasat DCP DA case and Rapido driver (fetch refused), Bengaluru-Anantapur trains (DH), SC judges Rajamahendravaram and DGP drug-free (Hans). Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-29T11:05:00+05:30/2026-11-29T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 14:05 Dec 1. Feeds 22:18 IST (75/75 ok; 2963 events; 55 uncovered+unseen since 21:30). add_repo tool not available; used existing clone. Direct feed URLs (The Hindu, BBC) blocked by WebFetch; only search-result URLs opened. Published 2: TTD AI CCTV upgrade in Tirumala (DC 21:41 + UNI, confirmed); AP common skill courses in 19 universities (DC 22:22, single). Updated Mauritania migrant boat card: toll 224 per Bargny official to BBC (via Yahoo), Reuters' earlier >100 kept as attributed. Skipped: International Stone Fest Vizag (announced 25 Nov, DC/Hello Vizag; old); Maoists wiped out in AP (The Hindu not opened, only aggregators - sensitive, not cross-checked); Chandrababu grievances (Hans India result was 13 Oct). Duplicates of earlier cards: ANM selection list, central drought team, India CAD, Hyderabad cold. Not attempted (time): Muttaram PACS resignations (HMTV), Sircilla Indiramma, VMC Singhnagar green space, Cheyutha pension, lawyers' boycott, Peddapalli boy death (sensitive), Ayyappa devotees accident (sensitive single), Schumer (search shows CBS 'reelected' - not opened). No district searches (time). Pre-existing check_news ERRORs on SSC schedule and Beerla Ilaiah cards left untouched."
+  },
+  {
+   "window": "2026-12-01T22:35:00+05:30/2026-12-01T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 4,
+   "late": 3,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 1,
+   "gaps": "Lookback from 14:35 Dec 1. Feeds 22:48 IST (77/77 ok; 2986 events). add_repo tool not available; used existing clone. Published 4: Michael Caine dies at 93 (Euronews 22:54 IST + BBC via Yahoo, confirmed, sensitive); Sridhar Babu seeks all-party support for Invest Telangana summit (Telangana Today 22:34, single); Baoli Art Sangam opens at Golconda (DC 22:28 + NewsMeter preview, confirmed); Singapore Airlines up to Rs 8,700 cr for Air India (IANS via Free Press Journal; pub 21:54 IST taken from the same IANS copy on SocialNews.XYZ because FPJ shows only an updated time; single). Review: 10 states recognised for HIV response (NIE not found in search; PTI/DD pre-event copies do not name the states). Skipped: Peddapalli 12-year-old boy's death (minor, suspected suicide, cause disputed - not published); not opened (search returned no matching page): Zydex Paints AP/TG expansion, Ahobilam Narasimha seminar, anti-rabies vaccines to Venezuela. Not attempted (time): Hormuz mines, California storm, Schumer, Nagarkurnool Sagara BC-A plea, Kavitha/CPI Kothagudem and other older local events. No district searches (time). build_previews also touched index.html/sitemap.xml/lang pages (not committed per rules). Pre-existing check_news ERRORs on SSC schedule and Beerla Ilaiah cards left untouched."
   }
  ],
  "seen": [
@@ -7928,6 +7928,71 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/expedite-resolution-of-public-grievances-says-chief-minister-chandrababu-naidu/article71765734.ece",
    "d": "2026-12-01T22:35+05:30",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/sridhar-babu-seeks-investor-mous-2",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aV1pqRGU4azZFTDQyUTVZRFpPSVFzbU5SSlBmbndCdmIzRTZfVmdSQnQyUEdKeGd4Y2tDVVNncHR5MTkzekl6MzBhTHAzdUN3Y3ZVbXhiQVBZbHVLVDhUVVR3ZXRlM1p4YmYxTE5R?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRWZoSjE3allXazRWWERFZlgydThZZjdtMU5WTGFsWHZiZ2h3WVFkRHpmUkJKVlNIY1ZwRlAwLWxTaWFUZTNMT3dnb0xDbm8zRkQyZUFhVWF4am94ejlBd1BVRWJFem4wNkhwSWFYSFJsekVsWXlaN1BWeFFKQjZGcEFxSkh5RzlmRlc5TmF1eVFkanBiWjBRbzUxOTZETm91NHhRcm1oNXFTWUFBZW5kWW5hdHd1NWPSAb4BQVVfeXFMTV9mWWFqLTNLWVZMcWFOQUQzUzVpSTNIb0Fiblp4Wk5CVE5sLXVpZVp4TUkzOFJrZ2E4NHpja3U2WHROTWxpQjI2N2xtMFlxaE5XaDlNVDBnenBKSGxIM3BuSEhhMmc3dnhjTlZwSmJKazg1WGpmQlJqR21UelNwUThrYXJJeEJ6RlpWX1RkMTE5VFRpdmdGZzJvY0NGUkdKS3dOZ0U5TXdkUjl3azMxRndvRG9hRUxOQS0tVU0yZw?oc=5",
+   "d": "2026-12-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/national-seminar-on-narasimha-tradition-held-at-ahobilam/article71765330.ece",
+   "d": "2026-12-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaFhRNjJUeC1ia184Y1FrN3ZZYlZaY0lDVW55QjJySjZPN1prSU9LZlVUTERYTEJDRGgxRkN3djJLWlJ5a3RaQnRJQ2xVZ0pVMnNhNDZUYWkzcWQ0WUhJbVRxbnhfTVo3V0dTS1FDVWhyeVItdm9hZW9tWkZ3S3IzWjVuZG10VTI4a0c3NFdrLVhZX1hyWlRObG5YRHFSbmloaVNXOUduZlJLUnZUckJQVy1YWkVFQWxXMVJ2SVh6M1LSAc4BQVVfeXFMTUxLOEpfRFpOY2kwR3ZOUWZ3T0Z2UVktcVFDUEt5bllmTldRM3dvakViTW1ZekdyR0hrTl9saWRDVmREYzVhNlZmejluTE5felB5ZmJWUE1fb3FZbTVCQk5VbjJXdjN2eTEtZnMwRnQ1cVc1aTNGcHFhMmlJb00zV3JySjNMb2dJMjJ0T0RzeG1EZUcxR3d2cUJfaVJSQzVOOVl5bUdLeVF6dDNyaGtJZHYzc3JBWWZUWHJKcVFHU2lfWVc4Tm5kLW1HUHJnUmc?oc=5",
+   "d": "2026-12-01",
+   "w": "review"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/mystery-surrounds-12-year-old-boys-death-in-peddapalli-district/article71766403.ece",
+   "d": "2026-12-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmRZNE5VXzNfZ1VEemI5bzdmdEdLUlFqMkpTQy1vQk0xNktYempiZEhRZnc0NURsTVU4WTY2N08zdjVWTzh5RVVId2MwWXZra3VIeXNaX291dnJBT05Da2ZKUF9sYnRIb25VT1JYOEozUUZfSHcwVGVQdkN1NWlYdjdhazUzVW1rSGQzUFNRWHZEUHg3RVpHZG9oWUlGNTFIUTZncWJqUnNmMzRlMmdLM2pIVnhpQU16TXAyWUxWS2lKMUtFUWpUMHZtUXNmdmJWRGtxQ1Y4dFJWZ3kxdmfSAeMBQVVfeXFMTXZzbXA4VUdmUDQ4bEFHOHNaOEU1ZVpOa2hHRk9OZTV1WHhUUnZUWUdvZGs4QzlOVU9LdW1BMURKWFZmZXpqeWRlVS15ZnN1Z1BmaG9XbXVscmhxeWctVlk0VEE1aXdrN0hVNzctS3cyQUJIZ1RFeGY5WVlXdUJiaEVjQnJvc1lFcy1ZeUc0WmwtZmRSRmR2STB1d1A2eTl3TXNJS1l2M3ctYks2TG9TUDRiUmpnSnRoOHNLWVhBbkYyQURzS2dxVkFLYm9PbWV4eWF6OVRnSDBzS0MyUzBlTjFuWDg?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPckhRVENlR3hldTFoR2RlbGZCRGdJYWhhTy1RWi1GX2xLN1RzRUNWLTNUX3locnhvZ0Jla0dWWmFNaUg5RXhkbkVYVzZHOGEwd3dNQXBwWEsyd3MtRUJjdzEyak5SaHJkMDh4MXZ3Y3RXN21WV1JFTXdBTXNoZXJIbUxraFV4T1pTalZ3Zk5ZVmNmVDNzZHYyekt2OEdabkhlanNWajJnUks2MDZVMnhPdHRoREgzRjJEUUxOUGRR0gHEAUFVX3lxTE1PbEtvU1FMWFhvRmItWlNubWh6OFJ5eTZDRDR3M2xfQVcySDlQVWpMV0ItenlZeXZXUDFobWJ1Z1pKVk1wZVdRTXgtb2pWTmpuVGtVVTBWQlMtaEF0NGdsZE9mUGNqWEJESzlqcDVSS0M1UDBIS0xJODdtbFk3SDlyX2Q5MGRSWDJiSDVPUlhlV2ZKQ0UtVHNub2xpMi16b09qdk8ySHFlMUpubmtYVE5FWkwya2NyRU5zNGU0SktsaTk1ZVE?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnA5cGJCUWNZaFYyWkk4Qm5iQ3hUT19wRG1rUUxndVZxaDc0T3hNTjRuQVNsaUVjcFZfWG9zaEZjTFJFOFpYQTRxRW14TW5qS09teGF3aEQ5eXhlLVpMeUJKeXN0YnVGVWhnTDIxZWxZcWY2cGpJSHh3aUNqRnJiel8yTkQ3RG1kdEVuWjcwWXprVGc3dS15THNtOWpRczZfaEE?oc=5",
+   "d": "2026-12-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/indias-first-step-well-art-biennale-baoli-art-sangam-kicks-off-across-telangana-2009833",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/01/michael-caine-one-of-britains-best-loved-actors-dies-aged-93",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.freepressjournal.in/business/fresh-wings-for-air-india-singapore-airlines-approves-8700-crore-funding-to-retain-stake",
+   "d": "2026-12-01",
+   "w": "published"
   }
  ]
 }
