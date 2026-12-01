@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T18:05:00+05:30",
+ "cutoff": "2026-12-01T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-29T06:05:00+05:30/2026-11-29T06:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 6,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 22:05 Nov 28. Feeds 06:16 IST (74/75 ok; 2771 uncovered, 795 TG/AP). add_repo not available; used existing clone and web-fetch helper. Feed URLs typed directly were refused (PROVENANCE_REQUIRED); only WebSearch-surfaced URLs opened; domain searches on timesofindia/thehindu/france24 rejected by search proxy, so TOI/The Hindu/France24 items not opened (Narayanpet bonded labour, Indiramma Towers RERA, Gajuwaka SRO, Chithra, auto drivers protest, Vamsadhara drone survey, Manyam kumkis, Palestinian elections call, LA quake). Published 6: DC+Hans Amaravati cost rebuttal (sensitive, claim, confirmed), DC Niti Aayog AP review, Hans Vijayawada Book Festival Jan 1-11, DC Hyderabad Advent, DC state school band contest, DC AP rooftop solar 1,047 buildings. Duplicates: Pithapuram dairy fire (card 18:05 Nov 28), Anabheri memorial park (card Nov 20), Waqf Board meeting adjourned (development of Owaisi card 17:35 Nov 28, not re-carded), Yashveer U19 century (Cooch Behar card 22:05). No district searches this run. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-29T06:35:00+05:30/2026-11-29T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 09:35 Dec 1. Feeds 17:48 IST (76/77 ok; UN News failing; 2960 events, 164 uncovered+unseen with a source time since 16:50). add_repo tool not available; used existing clone. NOTHING PUBLISHED: no article could be opened. All 8 feed URLs sent to the fetch agent were refused (PROVENANCE_REQUIRED, permission request not answered) and 19 WebSearch queries (exact headlines, Telugu and English) returned only old articles, none from today. Not opened, left for the next run: Siasat women drivers Dec 13 stir on bike taxis; The Hindu Udayagiri 1,000-acre defence cluster; The Hindu HMWSSB MD on twin reservoirs; Telangana Today MTNL asset monetisation; BBC Nvidia Huang before US Congress; BBC DR Congo refugees to Burundi; Al Jazeera Oxford word of the year; AP SEC results of 23 ULBs (Hans India / Andhra Jyothy); IAS transfers (APAC Media); TOI Tummala El Nino advice; DD India HIV decline; RBI digital payments index. Delimitation Bill vote result not published: search returned only the April 2026 vote. Duplicate: Raptadu schoolgirl discharge (The Hindu 17:44, already carded). Opened but old: PMIndia BSNL/MTNL 2019 release, RBI DPI March 2025 release. No district searches."
+  },
+  {
+   "window": "2026-12-01T18:05:00+05:30/2026-12-01T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 10:05 Dec 1. Feeds 18:10 IST (73/77 ok; 2896 events). add_repo tool not available; used existing clone. Extended WebSearch found today's pages; fetched via fetch agent. Published 3: AP phase-2 ULB final results – alliance 17 of 19 municipalities, YSRCP Bapatla & Kavali (Hans India 17:25 SEC final + South First 12:51 + Sakshi, confirmed); Governor: drug-free Telangana before 2029, Vikarabad review (UNI 18:23 IST per meta UTC, single); India new HIV infections down 60.6% since 2010 (News Mill/ANI 16:28 + News On AIR + Open, confirmed). Single source, not published: Mauritania migrant boat, 50+ Senegalese dead (AP wire only – DC 17:58 and ABC both AP); CPI jail bharo at Bhadradri collectorate, 24 arrested (HMTV only). Old, skipped: Myanmar school bus crash (published 30 Nov); Warangal super specialty hospital (TT 00:10, before lookback). Not opened (not found in search): The Hindu Udayagiri defence cluster; The Hindu HMWSSB MD twin reservoirs; Siasat women drivers Dec 13 stir; The Hindu people's summit; Al Jazeera Oxford word; Myanmar pages client_error. Pre-existing check_news ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched. No district searches."
   }
  ],
  "seen": [
@@ -8993,6 +8993,46 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/raptadu-chainsaw-attack-survivor-walks-out-of-hospital-set-to-write-class-10-exams/article71764880.ece",
    "d": "2026-12-01",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/ap-sec-releases-results-of-23-ulbs-alliance-wins-17-municipal-chairperson-posts-1147531",
+   "d": "2026-12-01",
+   "w": "p"
+  },
+  {
+   "url": "https://thesouthfirst.com/andhrapradesh/alliance-wave-in-towns-and-villages-nda-bags-all-4-mayoral-seats-in-phase-2-municipal-polls/",
+   "d": "2026-12-01",
+   "w": "p"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/event-telangana-drug-free-governor/263200",
+   "d": "2026-12-01",
+   "w": "p"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/india-records-60-6-drop-in-new-hiv-infections-since-2010/",
+   "d": "2026-12-01",
+   "w": "p"
+  },
+  {
+   "url": "https://newsonair.gov.in/world-aids-day-observed-today-to-raise-awareness-about-hiv/",
+   "d": "2026-12-01",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/world/at-least-50-senegalese-migrants-die-after-boat-capsizes-off-mauritania-2009763",
+   "d": "2026-12-01",
+   "w": "single"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/khammam/police-foil-cpi-jail-bharo-protest-detain-leaders-219440",
+   "d": "2026-12-01",
+   "w": "single"
+  },
+  {
+   "url": "https://telanganatoday.com/warangal-hospital-to-open-soon-minister",
+   "d": "2026-12-01",
+   "w": "old"
   }
  ]
 }
