@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T20:35:00+05:30",
+ "cutoff": "2026-12-01T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-29T08:35:00+05:30/2026-11-29T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 00:35 Nov 29. Feeds 08:43 IST (77/77 ok; 2744 uncovered, 820 TG/AP). add_repo not available; used existing clone and web-fetch helper; only WebSearch-surfaced URLs opened. Published 3: V6 + Sakshi + AJ Rs 18 lakh theft at AP MP's Jubilee Hills house (08:26, sensitive crime, confirmed, no names), Telangana Today/PTI two women cadets top NDA streams (08:34, single), V6 Kishan Reddy statement after Nasha Mukt Bharat walk (08:36, single). Duplicates: V6 Osman Sagar 21 MGD (card 19:35 Nov 28), BPCL Rs 1.26 lakh cr Ramayapatnam (card 14:05 Nov 28), Kia second plant (card 15:35 Nov 27), NIE MoUs for TG students = T-Works Taiwan MoUs (card 05:05), DC AP phase-2 polling begins/33,647 personnel (card 17:35 Nov 28; no turnout yet). Single source (not published): ANI YSRCP alleges Satish Reddy arrested (08:36, not surfaced). Skipped: Telangana Today 2021 AP phase-2 page (old). Not surfaced/opened: AP HC certificates ruling (NIE), Mahesh Babu meets CM (Mana Telangana), Rs 500 gas cylinder (TV9), employment guarantee rank (Disha), workers' bank accounts (TV9), Victorian election (Guardian), Tanguturu toll (Prajasakti five vs four on our card – still unchecked). No district searches this run (targeted event searches only). Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-29T09:05:00+05:30/2026-11-29T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 12:05 Dec 1. Feeds 20:20 IST (72/75 ok; 2939 events). add_repo tool not available; used existing clone. Focused on events first seen since 19:30. Published 3: Telangana oil palm farmers seek Rs 25,000/t MSP (Telangana Today 20:11, single); ESIC gets 5 acres for 100-bed hospital at Sri City (DC 20:04, single); Nomura lifts India FY27 growth forecast to 7.5% (Business Standard 19:48, single, forecast). Duplicates of earlier cards: Jensen Huang hearing (08:05 card), Google AP investment (14:05 card), oocyte racket arrest (20:05 card). Not opened (search index had no article yet): The Hindu TSPCB closure of 5 industries, PropNewsTime TG RERA Tulasi Bhagyanagar, The Hindu Chittoor vegetable prices, The Hindu Vizag World AIDS Day, BS lightning deaths study, 10TV AP Inter fee. 8 district searches (Warangal, Khammam, Kakinada, Anantapur, Mahabubnagar, Eluru, Adilabad/Nirmal, Srikakulam/Vizianagaram) returned only tag pages. Single-source sensitive items not published: Hyderabad gold theft sentence (TT), HC quashes case vs Balmoor Venkat (TOI), Zakir Naik FEO (Siasat). build_previews also touched index.html/sitemap.xml (not committed per rules). Pre-existing ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched."
+  },
+  {
+   "window": "2026-12-01T20:35:00+05:30/2026-12-01T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 6,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 12:35 Dec 1. Feeds 20:43 IST (76/77 ok; 2982 events; 177 uncovered+unseen since 19:20, 39 TG/AP). add_repo tool not available; used existing clone. Published 6: Telangana LS seats 17->26 projection (Telangana Today 20:35, forecast, single); HMWSSB plan till 2047 (TT 20:38); Adilabad police medical camp at Chorgaon (TT 20:19); U-14 school cricket 708/2, batter 446 (TT 20:10, minors not named); GITAM admissions to 111 programmes (TT 16:50 + Hans India, confirmed); Oxford word of the year 'slopaganda' (Al Jazeera + AP, confirmed). Skipped: Zakir Naik declared fugitive economic offender (ThePrint/PTI 20:48 - story names an accused, policy forbids naming; India TV and ANI pages did not open); Shabad 8.8C (published 11:10, before lookback, already covered); Sankranti specials Oneindia (30 Nov, before lookback). Not opened: Disha Mummidivaram bakeries sealed (client error); The Hindu Chandrababu grievances (not found in search); ETV Bharat Sankranti trains; TOI Balmoor Venkat HC case. Duplicates of earlier cards: summit security, AP tax revenue, Ebola vaccine, Eisenkot, Air India funding. Many other uncovered events from 19:20 onward remain for the next run."
   }
  ],
  "seen": [
@@ -9583,6 +9583,46 @@
    "url": "https://www.business-standard.com/finance/news/nomura-raises-india-s-fy27-gdp-growth-forecast-by-50-bps-to-7-5-126120101179_1.html",
    "d": "2026-12-01",
    "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/delimitation-women-s-quota-bills-to-boost-telangana-s-representation",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hmwssb-told-to-plan-till-2047",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/adilabad-organise-medical-camp-distribute-blankets-in-remote-village",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/five-wicket-haul-complements-batting-fireworks-in-under-14-cricket",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/gitam-announces-111-ug-pg-programmes",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/india/mumbai-court-declares-zakir-naik-fugitive-economic-offender/3114655/",
+   "d": "2026-12-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/december-1-2026-weather-update-temperatures-in-different-telangana-districts-2009634",
+   "d": "2026-12-01",
+   "w": "duplicate"
   }
  ]
 }
