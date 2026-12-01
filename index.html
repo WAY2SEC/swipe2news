@@ -2778,7 +2778,7 @@ async function newsCard(s,mode){
   // the story decides the layout: measure the summary, then give any spare height to the picture (no stretched blank space)
   const _m=document.createElement('canvas').getContext('2d'); _m.font=`400 ${PS}px 'Noto Sans Telugu',sans-serif`; const _ln=wrap(_m,s.p||'',W-118).length;
   const _text=48+HS*1.3+24+_ln*PS*1.62+36+90; // headline + summary + source row
-  const PIC=Math.max(mode==='insta'?470:760, Math.min(mode==='insta'?760:1240, H-BH0-FH0-_text));
+  const PIC=Math.max(mode==='insta'?420:560,  /* owner 1 Dec 2026: full text always – picture gives way first */ Math.min(mode==='insta'?760:1240, H-BH0-FH0-_text));
   const PLUM='#4A0E3F', DEEP='#2E0827', AP='#F5A23A', CR='#FFFDF5', TE="'Noto Sans Telugu','Nirmala UI','Gautami','Noto Sans Devanagari',sans-serif", OU="'Outfit',"+"'Noto Sans Telugu',sans-serif";
   const K=2, c=document.createElement('canvas'), ctx=c.getContext('2d'); c.width=W*K; c.height=H*K; ctx.setTransform(K,0,0,K,0,0); ctx.imageSmoothingQuality='high';
   const fitFont=(txt,weight,size,family,maxW,minSize)=>{ let f=size; ctx.font=`${weight} ${f}px ${family}`; while(ctx.measureText(txt).width>maxW&&f>minSize){ f-=1; ctx.font=`${weight} ${f}px ${family}`; } return f; };
@@ -2819,7 +2819,7 @@ async function newsCard(s,mode){
   const FH=FH0, BX=59, TW=W-2*BX; let y=BY+BH+48;
   const hs=fitFont(s.h||'',800,HS,TE,TW,Math.round(HS*0.6)); ctx.fillStyle=PLUM; ctx.textBaseline='top'; let ht=s.h||''; while(ctx.measureText(ht).width>TW&&ht.length>1) ht=ht.slice(0,-1); ctx.fillText(ht+(ht.length<(s.h||'').length?'…':''),BX,y); y+=hs*1.3+24;
   const srcY=H-FH-44-30; // source row
-  ctx.font=`400 ${PS}px ${TE}`; ctx.fillStyle='#2B2B2E'; const LH=PS*1.62; const lines=wrap(ctx,s.p||'',TW); const maxL=Math.max(1,Math.floor((srcY-28-y)/LH));
+  let ps=PS, LH, lines, maxL; ctx.fillStyle='#2B2B2E'; do{ ctx.font=`400 ${ps}px ${TE}`; LH=ps*1.55; lines=wrap(ctx,s.p||'',TW); maxL=Math.max(1,Math.floor((srcY-28-y)/LH)); if(lines.length<=maxL) break; ps-=2; }while(ps>=30); // owner 1 Dec 2026: the whole story, never cut
   let shown=lines.slice(0,maxL); if(lines.length>maxL){ let t=shown[shown.length-1]; while(t&&ctx.measureText(t+'…').width>TW) t=t.slice(0,-1); shown[shown.length-1]=t+'…'; }
   shown.forEach(t=>{ ctx.fillText(t,BX,y); y+=LH; });
   ctx.fillStyle='#E8DFD3'; ctx.fillRect(BX,srcY-26,TW,2);
