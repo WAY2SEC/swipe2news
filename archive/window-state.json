@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T17:35:00+05:30",
+ "cutoff": "2026-12-01T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-29T05:35:00+05:30/2026-11-29T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 11,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 21:35 Nov 28. Feeds 05:44 IST (77/77 ok; 2860 uncovered, 867 TG/AP). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch opened. Published 11: Hans India Ongole gold robbery six held (05:54, sensitive, confirmed with The Hindu via Matrix News, no names), Andhra Jyothy 1,647 PG doctors postings (05:36), Andhra Jyothy model schools classes 1-12 (01:29, claim), Hans India + DC AP Legal AI Stack (04:47), DC Yadadri 25 health staff notices (23:27), DC Deeksha Divas Alugunur (00:06), NT horticulture final counselling (00:10), NT veterinary counselling (01:25), DC + Hans Digital Vala second prize (00:20), DC + Hans AP Chambers Bills (00:08), CP24/AFP + Al Jazeera Myanmar airstrikes (04:03, sensitive). Skipped old (published before lookback): TTD lost gold returned (Nov 28 10:37), Pant WTC sixes record (11:07), Karimnagar silencers destroyed (15:52). Duplicates: AP panchayat phase 2 polling today (card 17:35), T-Works Taiwan MoUs, Revanth Delhi delimitation, AP farmers input subsidy. Not opened: Disha horticulture, US News/NST/Channels Myanmar. Not surfaced: Mini Medaram arrangements, Tirupati tourism circuits, SC AP urban polls (search returned Oct item). No district searches this run (targeted event searches only). Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-29T06:05:00+05:30/2026-11-29T06:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 09:05 Dec 1. Feeds 17:32 IST (76/77 ok; 2924 events). add_repo tool not available; used existing clone. Typed feed URLs refused (PROVENANCE_REQUIRED); only search-returned links opened. WebSearch proxy rejected most domain-filtered/extended queries (HTTP 400). Published 2: AP commercial tax collections up 33% in Nov (DC/PTI 17:00, single); Bhatti review of Young India Integrated Schools (Siasat 17:15, single). Single source, not published: 10 Indians safe after drone attack on tanker MT Leader in Hormuz (Siasat 16:51, Sonowal statement; security – sensitive); Russian daytime strikes kill 4 in Kyiv (Al Jazeera/Reuters; NDTV, France 24, Telangana Today not opened). Not opened (not found in search): The Hindu Nellore Udayagiri 1,000-acre defence cluster; The Hindu HMWSSB MD on twin reservoirs; TOI Tummala El Nino crop advice; Hyderabad Mail TG SAFE bakery checks; APAC Media IAS transfers. Pre-existing check_news ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched. No district searches."
+  },
+  {
+   "window": "2026-12-01T17:35:00+05:30/2026-12-01T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 0,
+   "published": 0,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 09:35 Dec 1. Feeds 17:48 IST (76/77 ok; UN News failing; 2960 events, 164 uncovered+unseen with a source time since 16:50). add_repo tool not available; used existing clone. NOTHING PUBLISHED: no article could be opened. All 8 feed URLs sent to the fetch agent were refused (PROVENANCE_REQUIRED, permission request not answered) and 19 WebSearch queries (exact headlines, Telugu and English) returned only old articles, none from today. Not opened, left for the next run: Siasat women drivers Dec 13 stir on bike taxis; The Hindu Udayagiri 1,000-acre defence cluster; The Hindu HMWSSB MD on twin reservoirs; Telangana Today MTNL asset monetisation; BBC Nvidia Huang before US Congress; BBC DR Congo refugees to Burundi; Al Jazeera Oxford word of the year; AP SEC results of 23 ULBs (Hans India / Andhra Jyothy); IAS transfers (APAC Media); TOI Tummala El Nino advice; DD India HIV decline; RBI digital payments index. Delimitation Bill vote result not published: search returned only the April 2026 vote. Duplicate: Raptadu schoolgirl discharge (The Hindu 17:44, already carded). Opened but old: PMIndia BSNL/MTNL 2019 release, RBI DPI March 2025 release. No district searches."
   }
  ],
  "seen": [
@@ -8988,6 +8988,11 @@
    "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
    "d": "2026-12-01",
    "w": "single"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/raptadu-chainsaw-attack-survivor-walks-out-of-hospital-set-to-write-class-10-exams/article71764880.ece",
+   "d": "2026-12-01",
+   "w": "duplicate"
   }
  ]
 }
