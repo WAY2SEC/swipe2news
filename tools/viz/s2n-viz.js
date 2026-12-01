@@ -319,6 +319,63 @@
     return { body: o, h: y + 6 * k };
   };
 
+
+  // ---------- gold price card (owner's layout, 1 Dec 2026) ----------
+  // d: {cat, h, sub, main:{label, unit, prev, now}, others:[{label, v}], date, src, tip, note, pic, icon, wordmark, qr}
+  // mode 'app' (action bar) or 'share' (plum footer + QR). Width in px; layout drawn on a 540 px base.
+  function goldCard(d, opts) {
+    opts = opts || {}; var W = opts.width || 390, f = opts.f || Math.min(W / 420, 2), mode = opts.mode || 'app', H = opts.height || null;
+    var px = function (n) { return (n * f).toFixed(1) + 'px'; };
+    var P = '#4A0E3F', A = '#F5A23A', G = '#1E8E3E', INK = '#2A2328', MU = '#6A6069';
+    var narrow = W < 480, chg = d.main.prev - d.main.now, dn = chg > 0, pct = Math.abs(chg) / d.main.prev * 100;
+    var arrow = '<svg width="' + 22 * f + '" height="' + 26 * f + '" viewBox="0 0 22 26" aria-hidden="true"><path d="M11 2v20M3 15l8 8 8-8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    var barsIc = '<svg width="' + 22 * f + '" height="' + 18 * f + '" viewBox="0 0 22 18" aria-hidden="true"><rect x="0" y="12" width="4" height="6" rx="1" fill="' + A + '"/><rect x="6" y="8" width="4" height="10" rx="1" fill="' + A + '"/><rect x="12" y="4" width="4" height="14" rx="1" fill="' + A + '"/><rect x="18" y="0" width="4" height="18" rx="1" fill="' + A + '"/></svg>';
+    var max = Math.max.apply(null, d.others.map(function (o) { return o.v; }).concat([d.main.now]));
+    var barC = [P, A, '#F2C46B', '#C9BEC6'];
+    var rows = d.others.map(function (o, i) {
+      return '<div style="display:flex;align-items:center;gap:' + px(12) + '">' +
+        '<span style="flex:none;width:' + px(104) + ';text-align:center;background:#FCEBD5;border-radius:' + px(14) + ';padding:' + px(4) + ' 0;font-weight:700;font-size:' + px(16) + ';color:' + P + '">' + esc(o.label) + '</span>' +
+        '<span style="flex:none;width:' + px(108) + ';font-family:Inter,sans-serif;font-weight:700;font-size:' + px(20) + ';color:' + INK + '">₹' + inr(o.v) + '</span>' +
+        '<span style="flex:1;height:' + px(12) + ';background:#E8E2E6;border-radius:' + px(6) + ';overflow:hidden"><span style="display:block;height:100%;width:' + (o.v / max * 100).toFixed(1) + '%;background:' + barC[i] + ';border-radius:' + px(6) + '"></span></span></div>';
+    }).join('');
+    var action = mode === 'app'
+      ? '<nav style="display:grid;grid-template-columns:1fr 1fr 1fr 1.5fr;align-items:center;background:#fff;border-radius:' + px(18) + ';box-shadow:0 2px 10px rgba(74,14,63,.08);padding:' + px(6) + ';margin-top:' + px(4) + '">' +
+        [['listen', 'వినండి', 'Listen'], ['save', 'సేవ్', 'Save'], ['share', 'షేర్', 'Share']].map(function (b, i) {
+          return '<button type="button" style="all:unset;cursor:pointer;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:' + P + ';font-size:' + px(14) + ';line-height:1.25;' + (i ? 'border-left:1px solid #F0E4EA;' : '') + '">' + icon(b[0]) + '<b style="font-weight:600">' + b[1] + '</b><span style="font-family:Inter;font-size:.85em;opacity:.8">' + b[2] + '</span></button>';
+        }).join('') +
+        '<button type="button" style="all:unset;cursor:pointer;min-height:48px;margin-left:' + px(6) + ';background:' + G + ';color:#fff;border-radius:' + px(14) + ';display:flex;align-items:center;justify-content:center;gap:' + px(8) + ';padding:' + px(8) + ';font-weight:700;font-size:' + px(14) + ';line-height:1.25">' + icon('wa') + '<span>WhatsApp<br>లో పంచండి</span></button></nav>'
+      : '<div style="margin:' + px(4) + ' ' + px(-20) + ' ' + px(-20) + ';background:' + P + ';color:#FFFDF5;display:flex;align-items:center;gap:' + px(14) + ';padding:' + px(16) + ' ' + px(22) + '">' +
+        '<div style="flex:1"><div style="font-size:' + px(19) + ';font-weight:700">మీ ఊరి వార్తలు మీ చేతిలో!</div><div style="font-family:Inter;font-size:' + px(13) + ';opacity:.9;margin-top:' + px(4) + '">Know More. Scroll Less. · swipe2news.com · @swipe2newsapp</div></div>' +
+        '<img src="' + (d.qr || '') + '" alt="QR code to swipe2news.com" style="width:' + px(86) + ';height:' + px(86) + ';background:#fff;border-radius:' + px(10) + ';padding:' + px(6) + '"></div>';
+    return '<article style="width:' + W + 'px;' + (H ? 'height:' + H + 'px;' : '') + 'box-sizing:border-box;display:flex;flex-direction:column;' + (H ? 'justify-content:space-between;' : '') + 'gap:' + px(14) + ';padding:' + px(20) + ' ' + px(20) + ' ' + (mode === 'app' ? px(16) : px(20)) + ';border-radius:' + (mode === 'app' ? px(26) : '0') + ';overflow:hidden;font-family:\'Noto Sans Telugu\',Inter,sans-serif;color:' + INK + ';background:radial-gradient(120% 60% at 100% 10%,#FFF3DF 0%,rgba(255,243,223,0) 60%),linear-gradient(#FFFBF6,#FBF3EC)">' +
+      // header
+      '<div style="display:flex;align-items:center;gap:' + px(10) + '"><img src="' + (d.icon || '') + '" alt="" style="width:' + px(58) + ';height:' + px(58) + ';border-radius:' + px(14) + '"><img src="' + (d.wordmark || '') + '" alt="swipe2news. Know More. Scroll Less." style="height:' + px(narrow ? 42 : 50) + ';width:auto">' +
+      '<span style="margin-left:auto;white-space:nowrap;display:flex;align-items:center;gap:' + px(6) + ';background:#FCEBD8;border-radius:999px;padding:' + px(7) + ' ' + px(narrow ? 10 : 14) + ';font-weight:700;font-size:' + px(narrow ? 14 : 16) + ';color:' + P + '">' + barsIc + 'ధరల అప్‌డేట్</span></div>' +
+      // title block with picture
+      '<div style="display:grid;grid-template-columns:minmax(0,1fr) ' + px(150) + ';align-items:center;gap:' + px(6) + '"><div style="display:flex;flex-direction:column;gap:' + px(10) + '">' +
+      '<span style="align-self:flex-start;background:' + P + ';color:#fff;border-radius:' + px(10) + ';padding:' + px(5) + ' ' + px(16) + ';font-weight:700;font-size:' + px(16) + ';box-shadow:' + px(5) + ' 0 0 ' + A + '">' + esc(d.cat) + '</span>' +
+      '<h2 style="margin:0;font-size:' + px(40) + ';line-height:1.22;font-weight:800;color:' + P + ';text-wrap:balance">' + esc(d.h) + '</h2>' +
+      '<div style="font-size:' + px(18) + ';font-weight:500;color:' + INK + '">' + esc(d.sub) + '</div></div>' +
+      '<img src="' + (d.pic || '') + '" alt="" style="width:' + px(160) + ';height:auto;margin-right:' + px(-20) + '"></div>' +
+      // main price
+      '<div style="display:flex;flex-wrap:' + (narrow ? 'wrap' : 'nowrap') + ';align-items:center;gap:' + px(10) + ';background:linear-gradient(90deg,#FFF6EA,#FFF);border-radius:' + px(18) + ';padding:' + px(12) + ';box-shadow:0 1px 6px rgba(154,90,6,.08)">' +
+      (narrow ? '<div style="flex-basis:100%;font-size:' + px(17) + ';font-weight:800;color:' + P + '">' + esc(d.main.label) + ' <span style="font-weight:500;font-size:.85em;color:' + MU + '">(' + esc(d.main.unit) + ')</span></div>' : '<div style="flex:none;padding-right:' + px(10) + ';border-right:1px solid #9A5A06;line-height:1.3"><div style="font-size:' + px(19) + ';font-weight:800;color:' + P + '">' + esc(d.main.label) + '</div><div style="font-size:' + px(14) + ';color:' + MU + '">(' + esc(d.main.unit) + ')</div></div>') +
+      '<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:' + px(2) + '"><span style="font-family:Inter;font-weight:600;font-size:' + px(15) + ';color:' + MU + ';text-decoration:line-through;text-decoration-color:#C62828">₹' + inr(d.main.prev) + '</span>' +
+      '<span style="font-family:Inter;font-weight:800;font-size:' + px(30) + ';color:' + INK + ';background:#FDE7C4;border-radius:' + px(12) + ';padding:' + px(2) + ' ' + px(10) + '">₹' + inr(d.main.now) + '</span></div>' +
+      '<div style="flex:none;display:flex;align-items:center;gap:' + px(6) + ';background:' + (dn ? G : '#B3261E') + ';color:#fff;border-radius:' + px(12) + ';padding:' + px(8) + ' ' + px(10) + '">' + (dn ? arrow : arrow.replace('M11 2v20M3 15l8 8 8-8', 'M11 24V4M3 11l8-8 8 8')) +
+      '<div style="font-family:Inter;line-height:1.2;text-align:center"><div style="font-weight:800;font-size:' + px(17) + '">₹' + inr(Math.abs(chg)) + '</div><div style="font-size:' + px(13) + ';font-weight:600">(' + (dn ? '−' : '+') + pct.toFixed(2) + '%)</div></div></div></div>' +
+      // other karats
+      '<div style="background:#F7E8EF;border-radius:' + px(12) + ';padding:' + px(7) + ' ' + px(14) + ';font-weight:700;font-size:' + px(17) + ';color:' + P + '">ఇతర క్యారెట్ల ధరలు <span style="font-weight:500;font-size:.85em;color:' + MU + '">(' + esc(d.main.unit) + ')</span></div>' +
+      '<div style="display:flex;flex-direction:column;gap:' + px(10) + ';padding:0 ' + px(4) + '">' + rows + '</div>' +
+      // date + source
+      '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:' + px(6) + ' ' + px(16) + ';background:#FBF0E4;border-radius:' + px(12) + ';padding:' + px(9) + ' ' + px(14) + ';font-size:' + px(14) + '">' +
+      '<span><b style="color:' + P + '">తేదీ:</b> ' + esc(d.date) + '</span><span><b style="color:' + P + '">మూలం:</b> ' + esc(d.src) + '</span>' +
+      '<span style="flex-basis:100%;font-size:.9em;color:' + MU + '">' + esc(d.note) + '</span></div>' +
+      // tip
+      '<div style="display:flex;gap:' + px(12) + ';align-items:flex-start;background:#FDF1E3;border-radius:' + px(14) + ';padding:' + px(12) + ' ' + px(14) + ';font-size:' + px(15) + ';line-height:1.55">' +
+      '<span style="flex:none;width:' + px(26) + ';height:' + px(26) + ';border-radius:50%;border:2px solid #9A5A06;color:#9A5A06;display:grid;place-items:center;font-family:Inter;font-weight:700;font-size:' + px(14) + '">i</span><span>' + esc(d.tip) + '</span></div>' +
+      action + '</article>';
+  }
   // ---------- public: chart ----------
   function chart(v, themeKey, opts) {
     opts = opts || {}; var k = opts.scale || 1, W = Math.max(220, opts.width || 320), t = theme(themeKey, opts.cat);
@@ -387,6 +444,6 @@
     '.s2n-act button{all:unset;cursor:pointer;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:500;border-radius:12px}' +
     '.s2n-act button:focus-visible{outline:2px solid #F5A23A;outline-offset:2px}.s2n-act .s2n-wa{color:#0B7A3B}';
 
-  var api = { chart: chart, card: card, CSS: CSS, THEMES: THEMES, CAT: CAT, STATUS: STATUS, TEMPLATES: Object.keys(TPL), inr: inr, theme: theme, icon: icon, statusChip: statusChip };
+  var api = { chart: chart, card: card, goldCard: goldCard, CSS: CSS, THEMES: THEMES, CAT: CAT, STATUS: STATUS, TEMPLATES: Object.keys(TPL), inr: inr, theme: theme, icon: icon, statusChip: statusChip };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.S2NViz = api;
 })(typeof window !== 'undefined' ? window : this);
