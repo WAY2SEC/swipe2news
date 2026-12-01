@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T05:35:00+05:30",
+ "cutoff": "2026-12-01T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-28T12:35:00+05:30/2026-11-28T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 3,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 04:35 Nov 28. Feeds 12:43 IST (77/77 ok; 2829 uncovered, 828 TG/AP; 142 recent events not yet seen). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch open (3 direct Siasat/Telangana Today feed URLs refused, each cost 5 min). Published 3 (all India, no TG/AP story opened in time): Nation Press + Free Press Journal RBI Master Direction on ATM free-transaction alerts (09:51, confirmed), ThePrint + India.com/PTI FSSAI second prosecution sanction against Bisleri, Jalpaiguri sample (11:45, confirmed, sensitive, lbl claim, company denial included), Business Standard/PTI IISc-Imperial nanorobots (10:33, single). Single source, not published: Deccan Chronicle Vijayawada Durga temple contract staff suspended over laddu sales (12:08). Duplicates: HMTV Karthika deepam death (already published 11:05), Deccan Chronicle nanorobots, Telangana Today/Siasat Bisleri. Skipped old: TV9/Samayam CM Overseas Employment Scheme Rs 1.75 lakh (published 27 Nov). Not opened: Siasat Rs 5 lakh life cover for families without ration card (12:32), Deccan Herald and The Hawk Bisleri. Not surfaced by search: Sakshi Education APSLPRB 1,156 constable posts, News18 6 special trains via Kazipet/Warangal, Namasthe Telangana SC acid sale ban, DMK delimitation stance (today's articles), Disha Governor in Hanumakonda. Not attempted: Hyderabad 70 tolas theft, district searches. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-28T13:05:00+05:30/2026-11-28T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 21:05 Nov 30. Feeds 05:18 IST (75/75 ok; 2911 uncovered, 920 TG/AP; most in-window events already handled by earlier editions). add_repo tool not available; used existing clone. WebFetch only via helper agent. Published 3: Telangana 23% rainfall deficit Jun-Nov (Deccan Chronicle 00:14, single); AP CID Rs 7 cr job fraud, no names (DC 23:15 + The420 05:04, confirmed, sensitive; outlets differ on names of arrested); Chabahar/Jask blasts (Siasat 00:57 + News.az, confirmed, sensitive). Single source, not published: Handri-Neeva canal two Adoni men missing at Pattikonda (Hans India 00:40; Eenadu copy not fetchable); southern Saudi explosions/Houthi claim (Siasat 01:27 only; APA hit was September; Al Jazeera 1 Dec liveblog refused). Skipped: Poniki seed germination (search hits are older articles). Not in search index: Rayalaseema final-phase panchayat polls (The Hindu), Governor at Jagtial mango units, TU contract faculty postcard protest (DC), Suryapet inmate SI story (TOI), Eenadu Kurnool/Kadapa items. District searches: 8 (Nalgonda, Nizamabad, Guntur, Tirupati, Warangal, Srikakulam/Vizianagaram, Karimnagar, Nellore/Ongole) - only tag pages, no dated stories. Builder lang pages/index/sitemap not committed."
+  },
+  {
+   "window": "2026-12-01T05:35:00+05:30/2026-12-01T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 4,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 1,
+   "gaps": "Lookback from 21:35 Nov 30. Feeds 05:48 IST (77/77 ok; 2939 uncovered, 966 TG/AP; 131 recent unseen events checked). add_repo tool not available; used existing clone. Published 4, all Andhra Jyothy: crop-loan rescheduling consent letters Dec 1-8 (05:49, single; Disha Daily copy not opened); HAM roads review 6,092 km (06:01, single); Telangana debt Rs 7,35,908 cr per RBI state statistics (03:28, single); Sunitha Krishnan Jamnalal Bajaj Award (05:29 + Free Press Journal, confirmed; ceremony date differs: AJ says Nov 30, FPJ Nov 25 - date left out of summary). Review: Statesman Shah delimitation defence (no publication time). Skipped: IND v NZ Test day 5 in progress (result next runs); delimitation seat-projection pieces (AJ Rangareddy/Malkajgiri/AP seats - projections). Not in search index: AP common skill curriculum 19 universities (TOI), AP Rs 100 cr MGNREGA (Hans India), UK PM AI tipping point (NDTV). No district searches this run. Builder lang pages/index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7243,6 +7243,41 @@
    "url": "https://www.siasat.com/powerful-explosions-fires-reported-in-southern-saudi-arabia-3590642/",
    "d": "2026-12-01",
    "w": "single"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-farmers-crop-loan-moratorium-rescheduling-december-8-deadline-1581387.html",
+   "d": "2026-12-01",
+   "w": "2026-12-01T06:05"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-ham-road-works-komatireddy-6092-km-projects-december-deadline-1581392.html",
+   "d": "2026-12-01",
+   "w": "2026-12-01T06:05"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-debt-hits-7-88-lakh-crore-rbi-report-rising-borrowings-1581331.html",
+   "d": "2026-12-01",
+   "w": "2026-12-01T06:05"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/sunitha-krishnan-wins-jamnalal-bajaj-award-for-fighting-human-trafficking-1581381.html",
+   "d": "2026-12-01",
+   "w": "2026-12-01T06:05"
+  },
+  {
+   "url": "https://www.freepressjournal.in/mumbai/48th-jamnalal-bajaj-awards-2026-sunitha-krishnan-honoured-for-fight-against-human-trafficking-3-others-recognised",
+   "d": "2026-12-01",
+   "w": "2026-12-01T06:05"
+  },
+  {
+   "url": "https://www.dishadaily.com/telugunews/relief-for-farmers-in-drought-affected-mandals-consent-forms-invited-for-the-rescheduling-of-crop-loans-604677",
+   "d": "2026-12-01",
+   "w": "2026-12-01T06:05"
+  },
+  {
+   "url": "https://www.thestatesman.com/india/shah-mounts-robust-defence-of-delimitation-womens-quota-as-ls-showdown-sharpens-divides-1503582984.html",
+   "d": "2026-12-01",
+   "w": "review"
   }
  ]
 }
