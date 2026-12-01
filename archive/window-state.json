@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T15:35:00+05:30",
+ "cutoff": "2026-12-01T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-28T22:35:00+05:30/2026-11-28T23:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 5,
-   "late": 1,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 14:35 Nov 28. Feeds 22:54 IST (76/77 ok, UN News failing; 2829 uncovered, 888 TG/AP). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch opened (direct feed URLs: permission not answered). Published 5: Siasat HYDRAA Vennelagadda lake 4 acres (22:23, single), ThePrint/PTI AP pothole complaints on Mana Mitra WhatsApp (22:48, single), ThePrint/PTI Pauri gorge accident 8 dead (19:47, late-found, sensitive, confirmed with Pioneer/Statesman headlines + feed grouping, no names), India.com women's Asian Champions Trophy India 3-1 China (21:35, confirmed by India TV headline), Kuwait Times/AFP Taipei mayor re-elected (21:05, sensitive election result, attributed to AFP, opponent conceded, no vote figures). Duplicates: TTD 60 g gold (card 14:35), Telangana SI prelims tomorrow (card earlier today). Not opened (The Hindu, aggregators only): Cyberabad Moves concludes, RERA/Indiramma Towers, Karimnagar science exhibition, Krishna nine officials suspended, Nellore rice Rs 1.37 cr, SC judge on district courts; Telangana Today Uttam on delimitation. Not attempted this run: Waqf Board meeting, Lotus Chocolate, LB Nagar theft, BSNL cable arrests, asst professor posts, officials reshuffle. No district searches this run. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-28T23:05:00+05:30/2026-11-28T23:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 07:05 Dec 1. Feeds 15:17 IST (73/75 ok; UN News and district:Narayanpet:en failing; 2945 events, 323 uncovered+unseen since 13:00). add_repo tool not available; used existing clone. WebFetch via fetch agent. Published 1: Hyderabad AINU doctors remove 272 kidney stones (TT 15:05 + TV9 Telugu 13:44, confirmed, pic logo). Skipped as outside lookback: DC AP panchayat phase III schedule (19 Nov), Hans NTR district and Kurnool phase-3 arrangements (00:29/00:55 Dec 1), Andhra Jyothy crop-loan consent deadline Dec 8 (05:49). Not opened: Disha crop-loan Dec 8 (fetch error), Hyderabad Mail Book Fair objections (not found), TT KTR red line, TT Kyiv drone strikes (no current result). Duplicates of themes already carded: KTR-Rahul delimitation remarks, Raptadu discharge, PMI, GST, Vikarabad fire. Delimitation Bill vote due 4 PM (after window). District searches (Adilabad/Nirmal/Mancherial, Srikakulam/Vizianagaram, Nalgonda, Anantapur/Kadapa, Warangal/Hanamkonda, Kurnool/Nandyal) returned only tag pages."
+  },
+  {
+   "window": "2026-12-01T15:35:00+05:30/2026-12-01T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 5,
+   "late": 5,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 07:35 Dec 1. Feeds 15:42 IST (76/77 ok; UN News failing; 2977 events, 199 uncovered+unseen first seen since 14:30). add_repo tool not available; used existing clone. WebFetch via fetch agent on searched links. Published 5: EAGLE forfeits drug-case assets (Siasat 15:34 + V6 15:34; sensitive, accused not named, market value differs 35 vs 65 lakh and said so); Rotary Club letter on Hyderabad roads (Siasat 15:19, single, claim); HC orders pay dues for 44 Nirmal workers (NewsMeter 15:20, single); AP final-phase panchayat poll security 36,109 police (Andhra Jyothy 15:02 + DC 15:53, SEC); India sugar output up 41% (Business Standard/PTI 14:55 + Rural Voice). Duplicates of earlier cards: Indiramma towers foundation in Cantonment, Google Vizag hub. Not opened: Disha Paleru reservoir release (fetch error), Financial World Delimitation vote result (fetch error). Delimitation Bill vote result NOT published: no established outlet or official page with the result could be opened this run. Not attempted: Kurnool highway gas tanker (Eenadu/ETV), Palnadu Kothapalli stone-pelting (HMTV, single, sensitive), Hyderabad 7 kg silver theft (Disha, single), AP AIDS control (HMTV), Nellore defence hub (Swarajya), Sai Lokesh home dept order (Disha), weather items (themes carded). No district searches; feed-driven."
   }
  ],
  "seen": [
@@ -8778,6 +8778,106 @@
    "url": "https://www.thehansindia.com/news/cities/kurnool/strict-action-warned-against-any-violation-of-election-guidelines-1147320",
    "d": "2026-12-01",
    "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVnJGY09oZjIwN2VpcS1pYkxkdFk5R1JsTDFBVkpXVFR4czZHaUl3NHRjMUFpOGdWYjNtVlRHWUxRQ19YMGJ2a3h0V1djczIyNVBuSVNuc2ZMb1FjdlgtaFdNR2ItQnYwdnUxNldCWGJNdFZ0NUxGTmlpckdSdjFPR0tfRmdydHAtc3l3S0lzOXdrbUh2WXpGeWZHUmszdkdZZV9WbnNPNTFZdzRrX000RUoxR3lzYTVRRHdJWmo4WWpyd9IBxwFBVV95cUxNVU1YSWQ1NDNEU3FQQkY1OXVPN25BY1dnZ3RuN3RVeFV6b3lkQTUzaklJMm5zY0ZMM1NkTkhnNkZFbjI5TC1iM21aRjRIcURDMDc4T2s1Qno4UjhtSkhwbkxnTDBCZk15TFM5dVg0SXpScUpxMXA1Q0R5ajNYUHJVNnZlcGVDV19pZVVOdXNHN1dQRkpiN0tEdXcwTElBdWhKcDF5RUJrdUgxQi0yN09XaFZCSUppeWVlcmlORDJtYTdwTl9kdlFn?oc=5",
+   "d": "2026-12-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbm5RMFphdlgtR0dVbjNiYXFMeUFDSllWRXJjbzZYb3FVeHpuNmNSZWJJMkFuRkNEdko3d3RVanVRelhPUzFUOGpRYVNIS0QxNlZSZGtVOGxYM3pzNTJkWUtlZWpyWXZkR2lPSjNWVjFOdEZnYi1aRjVZaDVuNm8ySU54U01xcU1LcTJUc0pIaDl6ZDFPcTJmV2o4UGNGTTkzTVB2SEhwSWRtR0E2SWRHeHNTd25PRUx2NXdORlhRUjBhN09lYVhHam5YcWpUbWVnTXc?oc=5",
+   "d": "2026-12-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-roads-crack-sink-in-2-3-years-rotary-club-tells-govt-3590873/",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT3ZUMzJMLXM3ZjhFN2NZU3BZLVZjajd4ZDc4YWltU01NZGIxXzdQQVVOM0xlNDFJbS11eW12bmVsMFF6XzZoRXh1bDMyV3BicGctSy05N0dCVTZraDQ3WWJOdDFWMW10ZFBIQXVOc0xNWWM3a3VHemtNdk9aQkkwREhwQ29icW9fd05BWjVLTkdveVdFYXN4MFpR0gGfAUFVX3lxTFBKSFpIb2dpdXpiRHNfTGxyNG8zTDFlT2duYnItTFEweW9mdF9QazRTRV91LWlHZktZZkgzalpHRXQ1YlZqWlZvN1pkeDZuVjNOS2pBaFpaZGwwdnBzMGI0eWJ3Vl9IMTZPc2ZpaXJBSW9JWXdjQVo3ejRNblBlTTJualFvX2VvcXZKZUFqUXg5ajVWNmlLcjhuYWNSNVRqSQ?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-eagle-seizes-rs-35-lakh-property-from-drug-traders-3591046/",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlh4R0dWdzAxczAyR3VkNGpONFpKX1Y0Y2VKUnhrampqODNxaFhKUVpaUXg3NU9MZGlLZTVWbUIzVnQ0MUhiZ3E0RDVOS1VpWE40dGdPVFNlVlZnOG8tejFwN2kxMko5cjVsNnBTdFhBWWJQa3oxdXdKemY0UXM2aG9fQmNPcGhVdi1ZckZ4ck5XZDVveVM40gGcAUFVX3lxTE9rOW5KWDRxckFZemRUZy1mY1dlNEdCUXF4S2dpV0R6ZFY2dzRteU9wRTk2Vzl5Sm1KM21IajMxREhMalBXT2ZmYmljMzNBSjhvM2N5ZlpjcnBEZVhWUGhmelRiN0loU3Y4MWVNaEFRQVR0d3NadzlhZ0RRVmk0djhRSW9iWWtUT0FiN3RGcEVkWGlVUDJ5WDVNVGxOYg?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/complaint-box-at-indiramma-housing-towers-site-ministers-lay-foundation-stone-for-houses-over-two-acres-in-secunderabad-cantonment/article71764462.ece",
+   "d": "2026-12-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZDd6Tl9UdHdNZzd6VGNjNm5kYkMxVGhYMFJvQnB4RllweFc3MkpJYU95ZklEcWNwZ2dXWjAxUWx6ZnUxZXJMTW9OalNxeWJMMTh3bTVlc1AwMVhaVDVYUTR4UllMT09pcVgtV1ZER0hhLVVWNXU2YWwzODByellmaVBVaUJBYW1jaExoZlhaZmJWSkd5dEVDS19mMGVBN3BlTDhmTXMyelJkWnVRSXpGdHp3YmNibjNXTFJDNkZ2ZzQ2UC1JaG8yRlphN2JKZHhrQmh0SUF3?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGJod3laaGFlTm13UzhDbG9UOU93WHpMZXlTbmlOX1JSN1UyS19XSnpoQWlHRldFWng0alZtWl8yaEtNOTZPMDZqM1NranJXOWVoWG9LbGRDVTFmbGlsY3J0cVZwbWhCSDV1RlZZUmNOYUlOdmYzbDlRMER3d0NJYU5jUVV5SXlFM1lFaGU1cGROVHJGT1VkaUVjcGhJUm5YdFdhZWthS1lGLWM1Q0HSAbMBQVVfeXFMTktKWjhxcVhyVm1rWUcxd05jZGdBZWlJQ1o1Tm51bjQ0WHJMc3hzZXhvYmFXWXB6SGlaSzltSHF3cDdyZklHQ2J0MGdKUXAzTjBxV21Kd3JjbzEwanNLQlZ1eUhnUjl6cEtlNmNMMkF1WENFcmdnRUlEVHg2bmtXQ05kZ21jQkg3UkV1TUM1TWk3Z0JKX29VOWFlR3dZOEE0QmY0c01hQy1seFB1SldIUjIyUzg?oc=5",
+   "d": "2026-12-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkoyZWJRdlhUTEllV1hobHUtTkl3ekttNm0ySEdfNnZURFhNMmNMNzRvbm5Eem1IRzdQUVN0UzhjcU5RNW1vS2d5YV9FUS16SmZnWG1HcWFER3dNSkNyTnVoUE5RcWFkT3dhdDlpbXVHU2pzdkxLRFhDNEVfRUNLeXFhRmFjUE9fdlFSRGpKazFFcjU3UkRFb3pVZjNOLUh0enBOVDZwTzMwYWxIb1NqXzVmeFZzWVJ4?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPejlHWGFCTVVZMGhxZVRld1piZ2QwWkU0TnZrQjNDRVNtRnNBWElhWlZMS2J6d1ZORmd3REFXVjJYQzR2RFJwT0hydHpVXzJVSGVuX0lEQjZxWXhSSDQxekpVYjBUZ3ZyNVkzWmFobXFjLVhpMUNtT1VaNnF1Q0RyYndNZ1VqMTc3cmpkV3hCRFpCbUxlc1VBOFk5cGh4NVNXYWFrY3NCdmtBcnFHajAtVFY1bWVodDFhREx4V21qakViMlJ3YUhjLWFCcndzemc4Q2stNHA2Q3TSAd4BQVVfeXFMT0xoU1NkeGp4TDRjR2gxVjNIbGhHcEVKRHhMTFl5Rk9kVmxaVU5yQXlEM2JVSzR4U0t2ZVJuRTBNcEZmRmI3cU5rclNtTlN0bUJhZE9BdEpuVUZveHVnZ3F5Q21fVmdvdy1DM3NZZ3dlbXc1MXZGcDJYRlVfT1ZaNjN4QWVYX1hZTkItdUdKbUlWQ3JoRnVOTnVndXVvV1VTUEtWNUFHYU4xQUJIZHRhY2V5akJmZ1NPT1VTUUVxU1M1a0wzZC1RQXVrdTloSzBIYVF4LWdTUzg1NWFjbFJn?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTnpITjh3dGJpRUszczQwTXhVd0l0eU1XYm1udjJLYVFmVC1xQTAyV3JZaWV5Wk9mdnlJQ1VPQjZDbmJRbE9MZm1rTDFwbkhEc0FNT3FyWEtXTHJIVy1wYlhaWlJDT21Ma0p5T2VuMkVVem1kX1ZDYmRIZmVQX2ROdUNpWkwwbm5SM3hwd2VDUEFtX2IyX0g4RjNUQ2ZYQ2RBZmdr0gGoAUFVX3lxTFA4Q0VabEZXcDZmTElWSWtEMk1XeENnUWJ4RGVVM1p3M0JacmVGMVBMaE5ueUR2a0s3Q0xKTE05NkpqcEtWU2dZZlJIUDlabFJCUUxkb2ktWkc3T2Q0TnRhU1d6LVkwQXNNVVdVRGVXbmVIM2ZDclJVYWpJbTZ2bFJqckI1U0dUYUMzYzJzaDd6QU9WYlM1NzNGSkNUamNpNFlPenR1MHhnSA?oc=5",
+   "d": "2026-12-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObzNDMzFhWnlDVjRyNDRnOFYzbnN2dE8tanVGOWhVR0U2QlFKeDRWM1lBOF8za1pwNGF5a1VsVkZ6d0VLLTZyYWlsTkNzZDVPS1FnSFJicHBWdGMxM3VYeTB3blVsdi1vOVBBbTQxOE1JVHhHeWJsM2VFVl8zRncxQkkwWDlmb3F4Z3lRV2JxeFBsa0ZmUjJpTGVmSmVXQmhkdnRKdTRyaGQzUmZZM3dfWFpCUUh4RW9WamFoWktn?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMHlQNGN0c2tXZHFxM1BjOTF4bUR6Q29TM21hTGVBNV9FR0ZqTEZ4bUtJN3ZfX2NKeE4tRkhkaVFmd3hfeW4wZHBxeUVsZXloaDYtWVh1ZF9OeEtON1JtWkN4QlllNUZYMnIxT283NllzRTBMVmgwZVdQZGpORV9aU19mem9yN3RnMmZNRlRKeDIzY1pCaGVtSmFyQVBkQ0FCYV84ZTRENWJ1YURZN29OQ3dDSkV0UERIXzFGR2xkTHczUjNaUzNKNlhVdVNfYk5tZjIwQzFsV09jbWw4OFNqYTJjaw?oc=5",
+   "d": "2026-12-01",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://www.v6velugu.com/eagle-force-cracks-down-on-mephedrone-drug-mafia-assets-worth-rs-65-lakh-frozen-in-hyderabad",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/regional/telangana/44-nirmal-workers-await-relief-telangana-hc-questions-their-termination-after-unpaid-service-780393",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/guntur/third-phase-panchayat-elections-police-security-vvnp-1581476.html",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/heavy-bandobust-arranged-for-final-phase-of-panchayat-polls-sec-2009733",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.business-standard.com/industry/news/india-s-sugar-output-jumps-41-in-first-two-months-of-2026-27-season-nfcsf-126120100577_1.html",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://eng.ruralvoice.in/national/sugar-production-rises-41-percent-to-58.45-lakh-tonnes-by-november-30-cane-crushing-up-28-percent.html",
+   "d": "2026-12-01",
+   "w": "published"
   }
  ]
 }
