@@ -2821,7 +2821,18 @@ async function newsCard(s,mode){
   const srcY=H-FH-44-30; // source row
   let ps=PS, LH, lines, maxL; ctx.fillStyle='#2B2B2E'; do{ ctx.font=`400 ${ps}px ${TE}`; LH=ps*1.55; lines=wrap(ctx,s.p||'',TW); maxL=Math.max(1,Math.floor((srcY-28-y)/LH)); if(lines.length<=maxL) break; ps-=2; }while(ps>=30); // owner 1 Dec 2026: the whole story, never cut
   let shown=lines.slice(0,maxL); if(lines.length>maxL){ let t=shown[shown.length-1]; while(t&&ctx.measureText(t+'…').width>TW) t=t.slice(0,-1); shown[shown.length-1]=t+'…'; }
-  shown.forEach(t=>{ ctx.fillText(t,BX,y); y+=LH; });
+  // owner 1 Dec 2026: justified text – both edges straight (last line stays left); spare height spread evenly between lines
+  // balanced line breaks (fewest big gaps) before justifying – long Telugu words otherwise leave very loose lines
+  if(lines.length<=maxL){ try{ const W_=(s.p||'').split(/\s+/).filter(Boolean), wd=W_.map(v=>ctx.measureText(v).width), sw=ctx.measureText(' ').width, n=W_.length;
+    const best=new Array(n+1).fill(Infinity), brk=new Array(n+1).fill(0); best[n]=0;
+    for(let i=n-1;i>=0;i--){ let lw=-sw; for(let j=i;j<n;j++){ lw+=wd[j]+sw; if(lw>TW) break; const sl=TW-lw, cost=(j===n-1?0:sl*sl)+best[j+1]+1; if(cost<best[i]){ best[i]=cost; brk[i]=j+1; } } }
+    if(isFinite(best[0])){ const out=[]; for(let i=0;i<n;i=brk[i]) out.push(W_.slice(i,brk[i]).join(' ')); if(out.length<=maxL) shown=out; } }catch(e){} }
+  { const spare=(srcY-28-y)-shown.length*LH, gap=shown.length>1?Math.min(LH*0.25,Math.max(0,spare/(shown.length+1))):0; y+=Math.min(spare*0.3,gap);
+    shown.forEach((t,k)=>{ const w=t.split(' '), last=k===shown.length-1||w.length<2;
+      if(last){ ctx.fillText(t,BX,y); }
+      else { const ww=w.reduce((a,v)=>a+ctx.measureText(v).width,0), sp=(TW-ww)/(w.length-1);
+        if(sp>ctx.measureText(' ').width*9){ ctx.fillText(t,BX,y); } else { let x0=BX; w.forEach(v=>{ ctx.fillText(v,x0,y); x0+=ctx.measureText(v).width+sp; }); } }
+      y+=LH+gap; }); }
   ctx.fillStyle='#E8DFD3'; ctx.fillRect(BX,srcY-26,TW,2);
   ctx.textBaseline='middle'; const sy=srcY+8; const lab=({te:'మూలం: ',en:'Source: ',hi:'स्रोत: '})[LG()]||'Source: ';
   ctx.font=`600 36px ${TE}`; ctx.fillStyle='#6B5A63'; ctx.fillText(lab,BX,sy); const lw=ctx.measureText(lab).width;
