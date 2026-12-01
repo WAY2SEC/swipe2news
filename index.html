@@ -1425,6 +1425,21 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .s2n .panel.bnr .ptop,.s2n .panel.bnr .bkw{z-index:2;position:relative}
 .s2n .panel .gal::after{content:'';position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(transparent,rgba(46,8,39,.92));pointer-events:none}
 .s2n .panel .gal .gcnt{position:absolute;right:12px;top:52px;z-index:2;padding:2px 9px;border-radius:12px;background:rgba(46,8,39,.75);color:#FFFDF5;font:700 12px/1.5 'Outfit',sans-serif}
+
+/* owner 1 Dec 2026: no heading on the photo, bigger story text, one link (source + full story), no empty gap above the buttons */
+.story.s2n.hasph .bkw .stat,.story.s2n.hasph .bkw .statl{display:none!important}
+.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:18px!important;line-height:1.58!important}
+@media (max-height:780px){.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:17px!important;line-height:1.52!important}}
+:root[data-fsz="s"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:16.5px!important}
+:root[data-fsz="l"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:21px!important}
+.story.s2n .text .more{display:none!important}
+.s2n .srow:has(.srcfull) .aic .ail{display:none!important}.s2n .srow:has(.srcfull) .aic .ais{display:inline!important}.s2n .srow:has(.srcfull) .srcb>small{flex:none}
+.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .srow{margin-top:auto!important;padding-top:6px}
+.s2n .srcb{display:flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto}
+.s2n .srcb a.srcfull{display:flex;align-items:center;gap:8px;min-width:0;text-decoration:none;color:#4A0E3F}
+.s2n .srcb a.srcfull .sn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.s2n .srcb a.srcfull .fn{flex:none;white-space:nowrap;font-weight:800;color:#2E0827;display:inline-flex;align-items:center;gap:3px;padding:3px 10px;border-radius:14px;background:#FFF0DC;border:1.5px solid #F5A23A}
+:root[data-theme="dark"] .s2n .srcb a.srcfull{color:#F5A23A}:root[data-theme="dark"] .s2n .srcb a.srcfull .fn{background:transparent;color:#F5A23A}
 </style>
 </head>
 <body>
@@ -2390,7 +2405,7 @@ function cardHTML(s,i){
     <h2 class="${(s.h||'').length<=45?'hs':(s.h||'').length<=75?'hm':'hl'}">${esc(s.h)}</h2>
     <div class="sline">${(s.d||s.t)?`<span class="stime"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>${whenTxt(s)}</span>`:''}</div>${ctxLabel(s)?`<div class="ctxrow">${ctxLabel(s)}</div>`:''}
     ${(s.why||s.next)?`<div class="w3l">${esc(W3('wh'))}</div>`:''}<p class="sum">${esc(s.p)}</p>${s.doc?`<a class="docbtn" href="${esc(s.doc)}" download target="_blank" rel="noopener">📋 ${esc(((LG()!=='te'&&(s._orig||s)[LG()]&&(s._orig||s)[LG()].docl)||(s._orig||s).docl)||({te:'పూర్తి టైమ్ టేబుల్ · డౌన్‌లోడ్',en:'Full timetable · Download',hi:'पूरी समय-सारणी · डाउनलोड'})[LG()]||'Full timetable · Download')}</a>`:''}${s.why?`<div class="w3 why"><b>${esc(W3('why'))}</b><span>${esc(s.why)}</span></div>`:''}${s.next?`<div class="w3 nx"><b>${esc(W3('nx'))}</b><span>${esc(s.next)}</span></div>`:''}<a class="more" hidden href="/s/${sid(s)}">${esc({te:'పూర్తిగా చదవండి ›',en:'Read more ›',hi:'पूरा पढ़ें ›'}[LG()]||'')}</a>${Array.isArray(s.pts)&&s.pts.length?`<ul class="kpts">${s.pts.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${corrNote(s)}
-    <div class="srow">${aiChip()}<span class="srcb"><small>${esc({te:'మూలం:',en:'Source:',hi:'स्रोत:'}[LG()]||'Source:')}</small>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.src)} <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>`:`<b>${esc(s.src)}</b>`}</span>${read}</div>
+    <div class="srow">${aiChip()}<span class="srcb"><small>${esc({te:'మూలం:',en:'Source:',hi:'स्रोत:'}[LG()]||'Source:')}</small><a class="srcfull" href="${esc(/^https?:\/\//.test(s.url||'')?s.url:'/s/'+sid(s))}"${/^https?:\/\//.test(s.url||'')?' target="_blank" rel="noopener"':''}><span class="sn">${esc(s.src)}</span><span class="fn">${esc({te:'పూర్తి వార్త',en:'Full story',hi:'पूरी खबर'}[LG()]||'Full story')} <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span></a></span></div>
     <a class="rpt" href="/trust.html?ref=S2N-${esc(sid(s))}&h=${encodeURIComponent(s.h||'')}&u=${encodeURIComponent(storyLink(s))}#grievance">⚠️ ${esc({te:'తప్పు ఉందా? తెలియజేయండి',en:'Spotted a mistake? Tell us',hi:'गलती दिखी? बताएँ'}[LG()]||'తప్పు ఉందా? తెలియజేయండి')}</a>
   </div>
   <div class="spacer" data-sp="${i}"></div>
@@ -2496,7 +2511,11 @@ function fit(c){ // make the card fit the screen: hide the least important parts
         /* stop at the last whole sentence that fits; fall back to line clamp only if even one sentence is too long */
         const full=sm5.dataset.full||(sm5.dataset.full=sm5.textContent); const parts=full.match(/[^.!?।]+[.!?।]+["'”’)]*\s*|[^.!?।]+$/g)||[full]; let ok=false;
         for(let k=parts.length-1;k>=1;k--){ sm5.textContent=parts.slice(0,k).join('').trim(); if(sm5.scrollHeight<=n2*lh+2){ ok=true; break; } }
-        if(!ok){ sm5.textContent=full; sm5.style.display='-webkit-box'; sm5.style.webkitBoxOrient='vertical'; sm5.style.overflow='hidden'; sm5.style.webkitLineClamp=String(n2); } }
+        if(!ok){ sm5.textContent=full; sm5.style.display='-webkit-box'; sm5.style.webkitBoxOrient='vertical'; sm5.style.overflow='hidden'; sm5.style.webkitLineClamp=String(n2); }
+        /* owner 1 Dec 2026: no empty gap – if more lines fit than the cut above shows, fill the space line by line */
+        try{ const have=Math.round(sm5.offsetHeight/lh); const cut=sm5.textContent; sm5.textContent=full; sm5.style.display='-webkit-box'; sm5.style.webkitBoxOrient='vertical'; sm5.style.overflow='hidden';
+          let k=Math.max(1,have); sm5.style.webkitLineClamp=String(k); while(k<40){ sm5.style.webkitLineClamp=String(k+1); if(over()||sm5.offsetHeight<(k+1)*lh-4){ sm5.style.webkitLineClamp=String(k); break; } k++; }
+          if(k<=have){ sm5.textContent=cut; if(ok){ sm5.style.display=''; sm5.style.webkitLineClamp=''; sm5.style.overflow=''; } else sm5.style.webkitLineClamp=String(n2); } }catch(e){} }
       else { const mo5=tx.querySelector('.more'); if(mo5) mo5.hidden=true; } }
     if(c===cards[cur] && window.fsPlace) setTimeout(fsPlace,0); return; }
   for(const t of ['t1','t2','t3','t4']){ if(!over()) break; c.classList.add(t); }
