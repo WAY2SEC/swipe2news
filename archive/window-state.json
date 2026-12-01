@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T07:05:00+05:30",
+ "cutoff": "2026-12-01T07:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-28T14:05:00+05:30/2026-11-28T14:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 4,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 06:05 Nov 28. Feeds 14:22 IST (75/75 ok; 2792 uncovered, 787 TG/AP). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch open. Published 4: Telangana Today central drought team Nov 29-Dec 2, 365 mandals (14:30, single), Telangana Today Nampally mega job mela Dec 2 (13:59, single), TTD News + Oneindia Telugu Tirumala 60 g gold traced via CCTV (13:29, official, late), Telangana Today FNECS objects to SCB road reclassification (13:51, single, lbl claim; follow-up to 27 Nov SCB card). Skipped old (search surfaced 2025/earlier pages): Mehdipatnam job fair 2025, Hyderguda burglary 2025, Banjara Hills momos 2024, Hans India rain forecasts 12 Nov/21 Oct. Not opened/not surfaced: BigTv/Mana Telangana Hyderabad 70 tolas theft, Hockey India SC Dec 5 elections (only old Odisha HC stay pages), Samayam AP 12th PRC questionnaire, Samayam Kakinada NH, NIE/ThePrint Rajnath J&K. District searches returned tag pages only. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-28T14:35:00+05:30/2026-11-28T15:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 22:35 Nov 30. Feeds 06:49 IST (75/77 ok; failing: district:Anantapur:en, district:Tirupati; 2902 uncovered, 921 TG/AP; 775 recent unseen events). add_repo tool not available; used existing clone. No WebFetch tool: pages read through the web-fetch helper. Published 6: AP civic polls final tally - NDA all 4 corporations, 17 of 19 municipalities (Hans India 00:01 + The Open Press, confirmed, sensitive); FCRI Poliki tree seed germination 75-80% (Telangana Today 00:22); Bhoodan Board PIL in HC, next hearing Dec 8 (TT 23:39); gold bangle recovered from Godavari at Bhadrachalam (TT 23:58, no private names); SCoR township bhoomi puja at Mudasarlova, Vizag (Hans 02:14); Union Bank win Telangana A League kabaddi (TT 23:45). Duplicates: V6 '32 districts below 15C' (same readings as Nov 30 Siasat cold card); DC 'AP warmer winter' (same IMD outlook as Nov 30 card); DC AP results live blog. Skipped: IND v NZ 2nd Test day 5 (Daily Jagran 06:26 - match still in progress). Not opened: LPG price Dec 1 (Zee Business page failed; BigTV not in search index); Outlook live score page. Not searched this run: TOI AP HIV/MSSRF/HC CCTV items, Eenadu-only items, world events. No district searches. Builder lang pages/index/sitemap not committed."
+  },
+  {
+   "window": "2026-12-01T07:05:00+05:30/2026-12-01T07:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 7,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 23:05 Nov 30. Feeds 07:17 IST (75/75 ok; 2869 uncovered, 912 TG/AP; 752 recent unseen events). add_repo tool not available; used existing clone. Feed links (incl. direct Telangana Today/The Hindu/Al Jazeera) refused by fetch (PROVENANCE_REQUIRED); only search-result URLs opened, and the search index had none of the new TG/AP items. Published 2 world: Fort Hood shooter execution stayed (Malay Mail 07:18 + SCMP/NBC, confirmed, sensitive); 9 nations sign global defence bank charter (Al Jazeera 02:37 + ThePrint/Reuters, confirmed). Duplicates of earlier cards: Uttam invites Union ministers to summit, AP ration new items, 2027 holidays, windfall tax cut, Sircilla FMD, HIV, Warangal hospital. Not opened (not in search index): Jagtial Governor mango units (DC), Handri-Neeva canal two missing (Hans, sensitive), Kurnool iGOT (Hans), Eluru pensions (HMTV), Tirumala Vaikunta tickets (Samayam/Eenadu), Hetero 173 acres Nakkapalli (Eenadu), MSSRF pact (TOI), Hyderabad swimming (TT), TG oilseeds (Hindu), PIB Agniveer quota / FSSAI infant food, Gukesh game 6. District searches: 8 (Nalgonda, Karimnagar, Guntur, Nellore, Adilabad, Srikakulam, Khammam, Tirupati) - only tag pages. Builder lang pages/index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7373,6 +7373,31 @@
    "url": "https://www.thedailyjagran.com/cricket/news/indias-wtc-final-qualification-scenario-explained-after-india-vs-new-zealand-christchurch-test-draw-10338253",
    "d": "2026-12-01",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.malaymail.com/news/world/2026/12/01/us-judge-temporarily-halts-execution-of-convicted-fort-hood-shooter-nidal-hasan/245454",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+   "d": "2026-12-01",
+   "w": "published"
   }
  ]
 }
