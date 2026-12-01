@@ -1462,7 +1462,6 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 :root[data-fsz="l"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:21px!important}
 .story.s2n .text .more{display:none!important}
 .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{text-align:justify;text-justify:inter-word;hyphens:none;text-wrap:pretty}
-.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum.rag{text-align:start!important}
 .s2n .srow:has(.srcfull) .aic .ail{display:none!important}.s2n .srow:has(.srcfull) .aic .ais{display:inline!important}.s2n .srow:has(.srcfull) .srcb>small{flex:none}
 .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .srow{margin-top:auto!important;padding-top:6px}
 .s2n .srcb{display:flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto}
@@ -2560,14 +2559,19 @@ function spaceFill(c){ const sp=c.querySelector('.spacer[data-sp]'); if(!sp) ret
   if(!c.hidden && !spaceSeen.has(i+k)){ spaceSeen.add(i+k); try{ window.gtag&&gtag('event','space_view',{space:k}); }catch(e){} }
   a.onclick=e=>{ try{ window.gtag&&gtag('event','space_click',{space:k}); }catch(_){}
     if(!p.paid && SPACE_TX[p.k].view){ e.preventDefault(); setView(SPACE_TX[p.k].view); } }; }
-/* text standard (owner, 1 Dec 2026): story text is justified only when it looks even. If any line (except the last) would need
-   more than 15% of its width spread between words, the whole summary stays left-aligned instead – no wide gaps between words. */
-function sumAlign(sm){ if(!sm||!sm.textContent.trim()) return; sm.classList.remove('rag'); sm.style.textAlign='left';
-  const r=document.createRange(); r.selectNodeContents(sm); const W=sm.clientWidth; if(!W) { sm.style.textAlign=''; return; }
-  const L=[]; for(const q of r.getClientRects()){ if(q.width<1) continue; const k=Math.round(q.top); const l=L.find(x=>Math.abs(x.t-k)<4); if(l){ l.l=Math.min(l.l,q.left); l.r=Math.max(l.r,q.right); } else L.push({t:k,l:q.left,r:q.right}); }
-  L.sort((a,b)=>a.t-b.t); const box=sm.getBoundingClientRect(); let worst=0;
-  for(let i=0;i<L.length-1;i++) worst=Math.max(worst,(box.left+W-L[i].r)/W);
-  sm.style.textAlign=''; if(worst>0.15) sm.classList.add('rag'); }
+/* text standard (owner, 1 Dec 2026): story text is always a neat block (justified, edge to edge) but never with wide gaps between words.
+   The app tries the text a little smaller (down to 2px less, not below 15px) and with a hair of letter spacing, and keeps the setting
+   where every line (except the last) is fullest – so justify only has to add a little space between words. */
+function sumSlack(sm){ sm.style.textAlign='left'; const r=document.createRange(); r.selectNodeContents(sm); const W=sm.clientWidth, box=sm.getBoundingClientRect(); const L=[];
+  for(const q of r.getClientRects()){ if(q.width<1) continue; const k=Math.round(q.top); const l=L.find(x=>Math.abs(x.t-k)<4); if(l) l.r=Math.max(l.r,q.right); else L.push({t:k,r:q.right}); }
+  L.sort((a,b)=>a.t-b.t); let w=0; for(let i=0;i<L.length-1;i++) w=Math.max(w,(box.left+W-L[i].r)/W); sm.style.textAlign=''; return w; }
+function sumAlign(sm,over){ if(!sm||!sm.textContent.trim()||!sm.clientWidth) return; sm.classList.remove('rag'); sm.style.removeProperty('letter-spacing');
+  const f0=parseFloat(getComputedStyle(sm).fontSize)||18, sc=(w,f)=>w+(f0-f)*0.02; /* bigger letters win when the lines are about as full */
+  let best={w:sumSlack(sm),f:f0,ls:0}; best.s=sc(best.w,f0); if(best.w<=0.06) return;
+  for(let f=Math.min(20,f0+1.5); f>=Math.max(15,f0-2)-0.01; f-=0.25){ for(const ls of [0,0.15,0.3,-0.15]){
+    sm.style.setProperty('font-size',f+'px','important'); sm.style.setProperty('letter-spacing',ls+'px');
+    if(over&&over()) continue; const w=sumSlack(sm), v=sc(w,f); if(v<best.s-0.003) best={w,f,ls,s:v}; } }
+  sm.style.setProperty('font-size',best.f+'px','important'); sm.style.setProperty('letter-spacing',best.ls+'px'); }
 function oneLine(c){ const h=c.querySelector('.s2n .text h2'); if(!h) return; h.style.fontSize=''; h.classList.add('one');
   let f=parseFloat(getComputedStyle(h).fontSize); const w=h.clientWidth; if(!w) return;
   while(h.scrollWidth>w&&f>18){ f-=0.5; h.style.fontSize=f+'px'; }
@@ -2623,7 +2627,7 @@ function fit(c){ // make the card fit the screen: hide the least important parts
           let k=Math.max(1,have); sm5.style.webkitLineClamp=String(k); while(k<40){ sm5.style.webkitLineClamp=String(k+1); if(over()||sm5.offsetHeight<(k+1)*lh-4){ sm5.style.webkitLineClamp=String(k); break; } k++; }
           if(k<=have){ sm5.textContent=cut; if(ok){ sm5.style.display=''; sm5.style.webkitLineClamp=''; sm5.style.overflow=''; } else sm5.style.webkitLineClamp=String(n2); } }catch(e){} }
       else { const mo5=tx.querySelector('.more'); if(mo5) mo5.hidden=true; } }
-    try{ sumAlign(tx.querySelector('.sum')); }catch(e){}
+    try{ sumAlign(tx.querySelector('.sum'),over); }catch(e){}
     if(c===cards[cur] && window.fsPlace) setTimeout(fsPlace,0); return; }
   for(const t of ['t1','t2','t3','t4']){ if(!over()) break; c.classList.add(t); }
   /* still too tall (big phone font / long story): shorten the summary line by line, keep source + label + buttons visible */
