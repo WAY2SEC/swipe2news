@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swipe2News Infographic Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a newsroom style sheet; calm, exact, built for phones.
+   IDEA: the card itself is the exhibit; the page is a proof sheet laid out on a desk.
+   PICTURE: real cards drawn by the engine, swiped sideways like the app.
+   COLOUR and TYPE: ivory ground, plum ink, apricot only as the marker; Inter + Noto Sans Telugu.
+   LAYOUT: controls, then a swipe row of cards, side-by-side themes, template gallery, share exports. */
+:root{color-scheme:light;--bg:#F4EFE8;--ink:#2A2328;--muted:#675E66;--plum:#4A0E3F;--apri:#F5A23A;--line:#E3DAD1}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,'Noto Sans Telugu',sans-serif;overflow-x:clip}
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px)}
+header.top{background:#FFFDF9;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:14px;padding-block:14px;flex-wrap:wrap}
+header.top img.ic{width:44px;height:44px;border-radius:11px}
+header.top img.wm{height:40px;width:auto}
+header.top .tag{margin-left:auto;font-size:13px;color:var(--muted);background:#F2E9EF;color:var(--plum);padding:5px 12px;border-radius:999px;font-weight:500}
+h1{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:28px 0 8px;color:var(--plum);text-wrap:balance;font-weight:700}
+.lede{max-width:70ch;margin:0 0 18px;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(244,239,232,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding-block:10px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.seg>span{font-size:13px;color:var(--muted);margin-right:4px}
+.seg button{all:unset;cursor:pointer;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:14px;font-weight:500;display:flex;align-items:center;gap:6px}
+.seg button b{font-family:Inter;font-weight:700;color:var(--plum)}
+.seg button[aria-pressed=true]{background:var(--plum);color:#fff;border-color:var(--plum)}.seg button[aria-pressed=true] b{color:var(--apri)}
+.seg button:focus-visible,.nav button:focus-visible{outline:2px solid var(--apri);outline-offset:2px}
+section{padding:30px 0 8px}
+h3{font-size:22px;margin:0 0 4px;color:var(--plum)}
+.sub{margin:0 0 16px;color:var(--muted);font-size:15px}
+.row{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;scrollbar-width:thin}
+.row>div{flex:none;scroll-snap-align:start}
+.nav{display:flex;gap:8px;margin-bottom:6px}.nav button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--plum);font-size:20px}
+.quad{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;align-items:start}
+.quad h4{margin:0 0 8px;font-size:15px;color:var(--plum)}.quad h4 span{color:var(--muted);font-weight:400}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;align-items:start}
+.gal .lab{font-size:13px;color:var(--muted);margin:0 0 6px;font-family:Inter}.gal .lab b{color:var(--plum)}
+.ex{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start}
+.exbox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.exbox p{margin:0 0 8px;font-size:13px;color:var(--muted)}
+.exscale{overflow:hidden;border-radius:6px;box-shadow:0 4px 18px rgba(40,20,35,.12)}
+.exscale>div{transform-origin:0 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:#fff;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#F7F1F5;color:var(--plum);font-weight:600}
+pre{background:#2A1B27;color:#F5E9F1;padding:14px;border-radius:12px;font-size:12.5px;overflow-x:auto;line-height:1.5}
+footer{padding:30px 0 50px;color:var(--muted);font-size:13px}
+/* export frame */
+.xf{width:1080px;display:flex;flex-direction:column;font-family:'Noto Sans Telugu',Inter,sans-serif;overflow:hidden}
+.xf .xh{display:flex;align-items:center;gap:20px;padding:44px 64px 0}.xf .xh img.i{width:96px;height:96px;border-radius:22px}.xf .xh img.w{height:92px;width:auto}
+.xf .xh .d{margin-left:auto;font-size:26px;font-weight:500;text-align:right}
+.xf .xb{flex:1;display:flex;flex-direction:column;justify-content:center;gap:30px;padding:30px 64px}
+.xf .xc{font-size:28px;font-weight:600}.xf .xt{margin:0;font-size:58px;line-height:1.3;font-weight:700;text-wrap:balance}
+.xf .xp{margin:0;font-size:32px;line-height:1.55}
+.xf .xs{display:flex;justify-content:space-between;font-size:25px}
+.xf .xft{background:#4A0E3F;color:#FFFDF5;display:flex;align-items:center;gap:28px;padding:30px 64px}
+.xf .xft img{width:170px;height:170px;background:#fff;border-radius:16px;padding:12px}
+.xf .xft .a{font-size:38px;font-weight:700}.xf .xft .b{font-size:26px;opacity:.9;margin-top:6px;font-family:Inter}
+.xf .s2n-st{font-size:24px!important}
+@media(max-width:600px){header.top img.wm{height:32px}.seg button{padding:0 11px}}
+@media(prefers-reduced-motion:no-preference){.row{scroll-behavior:smooth}}
+</style>
+<style id="s2ncss"></style>
+</head>
+<body>
+<header class="top"><div class="wrap"><img class="ic" src="__ICON__" alt="Swipe2News app icon"><img class="wm" src="__WM__" alt="swipe2news. Know More. Scroll Less."><span class="tag">ప్రివ్యూ మాత్రమే · Not live</span></div></header>
+<div class="wrap">
+<h1>Infographic cards: four looks, one engine</h1>
+<p class="lede">Every chart here is drawn by code from the story's own numbers (1 December 2026 stories). Pick a look, a text size and a phone width. Nothing in the live app has changed.</p>
+</div>
+<div class="bar"><div class="wrap">
+<div class="seg" id="th"><span>Look</span></div>
+<div class="seg" id="sz"><span>Text size</span></div>
+<div class="seg" id="wd"><span>Phone width</span></div>
+</div></div>
+<div class="wrap">
+<section><h3>Six stories, swipe like the app</h3><p class="sub" id="thname"></p>
+<div class="nav"><button type="button" id="pv" aria-label="Previous card">‹</button><button type="button" id="nx" aria-label="Next card">›</button></div>
+<div class="row" id="main"></div></section>
+
+<section><h3>One story in all four looks</h3><p class="sub">A Soft Ivory · B Editorial White · C Signature Plum · D Adaptive Category Colours</p>
+<div class="seg" id="pick" style="margin-bottom:14px"></div>
+<div class="quad" id="quad"></div></section>
+
+<section><h3>All 12 infographic templates</h3><p class="sub">The other six use real numbers from this week's published stories.</p>
+<div class="gal" id="gal"></div></section>
+
+<section><h3>Share exports</h3><p class="sub">Separate branded layouts with the official logo files. Shown scaled down; real size in brackets.</p>
+<div class="seg" id="xpick" style="margin-bottom:14px"></div>
+<div class="ex" id="ex"></div></section>
+
+<section><h3>How the engine decides</h3><p class="sub">The editor or the news task adds a <b>viz</b> block to a story. No viz block: the normal picture card, exactly as today.</p>
+<table class="stack"><thead><tr><th>Template</th><th>Used when the story has</th><th>Example</th></tr></thead><tbody id="rules"></tbody></table>
+<p class="sub" style="margin-top:16px">Every infographic shows the period, the unit and the original source. Status chip: <span id="chips"></span></p>
+<details><summary style="cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--plum);font-weight:600">Story JSON with a viz block</summary><pre id="json"></pre></details>
+</section>
+<footer>Swipe2News™ · Know More. Scroll Less. · Design preview, 1 Dec 2026. Production files are unchanged until a look is approved.</footer>
+</div>
+<script>__ENGINE__</script>
+<script>
+{
+const DATA=__DATA__;
+const IMG={wmL:"__WML__",wm:"__WMX__",icon:"__ICONX__",qr:"__QR__"};
+document.getElementById('s2ncss').textContent=S2NViz.CSS;
+const st={t:'A',k:1,w:360,pick:0,x:0};
+try{const s=JSON.parse(localStorage.getItem('s2nviz')||'{}');Object.assign(st,s)}catch(e){}
+const save=()=>{try{localStorage.setItem('s2nviz',JSON.stringify(st))}catch(e){}};
+const NAMES={A:'Soft Ivory',B:'Editorial White',C:'Signature Plum',D:'Adaptive Category Colours'};
+const TPLN={big_number:'Big Number',before_after:'Before and After',hbar:'Horizontal Bar',vbar:'Vertical Bar',trend:'Trend',seat_matrix:'Election Seat Matrix',ranking:'Ranking',price:'Price Comparison',timeline:'Timeline',scheme:'Scheme Explainer',calendar:'Calendar',personal_impact:'Personal Impact'};
+const WHEN={big_number:'One headline figure, with its change',before_after:'Now vs after a decision (seats, fees, limits)',hbar:'2–4 items compared, labels long',vbar:'2–6 periods or items, short labels',trend:'4 or more dated values of one measure',seat_matrix:'Seats or posts won out of a fixed total',ranking:'Ordered list where our state appears',price:'Today\'s rates with ▲▼ change',timeline:'Dated steps of one process',scheme:'Who, what, how much, how to apply',calendar:'Exam, poll or payment dates',personal_impact:'What it costs or means for one family'};
+const card=(s,t,w,k)=>S2NViz.card(s,t,{width:w,scale:k,wordmarkLight:IMG.wmL});
+const main=DATA.filter(d=>d.group==='main');
+function seg(id,items,key,cb){const el=document.getElementById(id);el.querySelectorAll('button').forEach(b=>b.remove());
+  items.forEach(([v,lab])=>{const b=document.createElement('button');b.type='button';b.innerHTML=lab;b.setAttribute('aria-pressed',String(st[key]===v));
+  b.addEventListener('click',()=>{st[key]=v;save();cb()});el.appendChild(b)})}
+function controls(){
+  seg('th',Object.keys(NAMES).map(k=>[k,'<b>'+k+'</b>'+NAMES[k]]),'t',all);
+  seg('sz',[[1,'100%'],[1.15,'115%'],[1.3,'130%']],'k',all);
+  seg('wd',[[320,'Small 320'],[360,'Normal 360'],[412,'Large 412']],'w',all);
+  seg('pick',main.map((s,i)=>[i,S2NViz.inr(i+1)+'. '+s.viz.title.split(':')[0].slice(0,18)]),'pick',quad);
+  seg('xpick',main.map((s,i)=>[i,S2NViz.inr(i+1)+'. '+s.viz.title.split(':')[0].slice(0,18)]),'x',exports_);
+}
+function row(){document.getElementById('thname').textContent=st.t+' · '+NAMES[st.t]+' · text '+Math.round(st.k*100)+'% · '+st.w+' px phone';
+  document.getElementById('main').innerHTML=main.map(s=>'<div style="width:'+st.w+'px">'+card(s,st.t,st.w,st.k)+'</div>').join('')}
+function quad(){const s=main[st.pick];document.getElementById('quad').innerHTML=Object.keys(NAMES).map(t=>'<div><h4>'+t+' · '+NAMES[t]+'</h4><div style="max-width:'+st.w+'px">'+card(s,t,Math.min(st.w,340),st.k)+'</div></div>').join('');controls_pressed()}
+function gal(){document.getElementById('gal').innerHTML=DATA.map((s,i)=>'<div><p class="lab"><b>'+(i+1)+' · '+TPLN[s.viz.type]+'</b> · '+WHEN[s.viz.type]+'</p>'+card(s,st.t,340,st.k)+'</div>').join('')}
+function controls_pressed(){}
+function xframe(s,t,H,kk){
+  const T=S2NViz.theme(t,s.viz.cat);const bg=t==='B'?'#FFFFFF':t==='C'?'#F7F1F5':t==='D'?T.panel:'#FAF7F2';
+  const panel=t==='D'?'#FFFFFF':T.panel===bg?'#FFFFFF':T.panel;
+  const best=S2NViz.chart(s.viz,t,{width:872,scale:kk||2.2,cat:s.viz.cat});
+  const sc=S2NViz.STATUS[s.viz.status];
+  return '<div class="xf" style="height:'+H+'px;background:'+bg+';color:'+T.ink+'">'+
+   '<div class="xh"><img class="i" src="'+IMG.icon+'" alt=""><img class="w" src="'+IMG.wm+'" alt="swipe2news. Know More. Scroll Less."><div class="d" style="color:'+T.muted+'">'+s.time.replace(' · ','<br>')+'</div></div>'+
+   '<div class="xb"><div class="xc" style="color:'+(t==='D'?T.catc:T.head)+'">'+s.cat+'</div><h2 class="xt" style="color:'+T.head+'">'+s.h+'</h2>'+
+   '<div style="background:'+panel+';border:'+(t==='B'?'0;border-top:3px solid #1F1A1E;border-bottom:2px solid #1F1A1E;border-radius:0':'2px solid '+T.line+';border-radius:28px')+';padding:32px 40px;display:flex;flex-direction:column;gap:22px">'+
+   '<div style="display:flex;justify-content:space-between;gap:16px;align-items:center;font-size:30px;font-weight:600"><span>'+s.viz.title+'</span>'+S2NViz.statusChip(s.viz.status,2)+'</div>'+best.svg+
+   '<div style="font-size:23px;color:'+T.muted+';display:flex;flex-wrap:wrap;gap:4px 22px"><span>కాలం: '+s.viz.period+'</span><span>యూనిట్: '+s.viz.unit+'</span><span>ఆధారం: '+s.viz.source+'</span>'+(s.viz.note?'<span style="flex-basis:100%">'+s.viz.note+'</span>':'')+'</div></div>'+
+   '<p class="xp">'+s.summary+'</p>'+
+   '<div class="xs" style="color:'+T.muted+'"><span>మూలం: '+s.src+'</span><span style="color:'+T.head+';font-weight:600">పూర్తి వార్త swipe2news.com లో →</span></div></div>'+
+   '<div class="xft"><div style="flex:1"><div class="a">మీ ఊరి వార్తలు మీ చేతిలో!</div><div class="b">Know More. Scroll Less. · swipe2news.com · @swipe2newsapp</div></div><img src="'+IMG.qr+'" alt="QR code to swipe2news.com"></div></div>'}
+function fit(box,s,t,H){for(let k=3.4;k>=1.3;k-=0.1){box.innerHTML=xframe(s,t,H,k);const f=box.firstChild;if(f.scrollHeight<=H+1)return k}
+  // still too tall: drop the summary
+  for(let k=2.2;k>=1.2;k-=0.1){box.innerHTML=xframe(s,t,H,k);const p=box.querySelector('.xp');if(p)p.remove();if(box.firstChild.scrollHeight<=H+1)return k}}
+function exports_(){const s=main[st.x];const sc=0.3;
+  const ex=document.getElementById('ex');ex.innerHTML=[[1440,'WhatsApp · Instagram post (1080 × 1440)'],[1920,'WhatsApp Status · Instagram Story (1080 × 1920)']].map(([H,l])=>
+  '<div class="exbox"><p>'+l+'</p><div class="exscale" style="width:'+1080*sc+'px;height:'+H*sc+'px"><div class="fitbox" data-h="'+H+'" style="transform:scale('+sc+');width:1080px"></div></div></div>').join('');
+  ex.querySelectorAll('.fitbox').forEach(b=>fit(b,s,st.t,+b.dataset.h))}
+function rules(){document.getElementById('rules').innerHTML=DATA.map(s=>'<tr><td><b>'+TPLN[s.viz.type]+'</b><br><code>'+s.viz.type+'</code></td><td>'+WHEN[s.viz.type]+'</td><td>'+s.viz.title+'</td></tr>').join('');
+  document.getElementById('chips').innerHTML=Object.keys(S2NViz.STATUS).map(k=>S2NViz.statusChip(k,1)).join(' ');
+  const ex=main[0];document.getElementById('json').textContent=JSON.stringify({h:ex.h,'…':'existing story fields unchanged',viz:ex.viz},null,1)}
+function all(){controls();row();quad();gal();exports_()}
+document.getElementById('pv').addEventListener('click',()=>document.getElementById('main').scrollBy({left:-(st.w+18)}));
+document.getElementById('nx').addEventListener('click',()=>document.getElementById('main').scrollBy({left:st.w+18}));
+document.addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('#main')||document.activeElement===document.body){if(e.key==='ArrowRight')document.getElementById('nx').click();if(e.key==='ArrowLeft')document.getElementById('pv').click()}});
+rules();all();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(all);
+window.S2NPreview={xframe,fit,DATA,main};
+}
+</script>
+</body>
+</html>
