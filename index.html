@@ -750,7 +750,7 @@ html.rdr #feed:has(>.ssr)::after{content:'Know More. Scroll Less.';position:abso
 .s2n.house .hb{margin-top:10px;display:inline-flex;align-items:center;gap:6px;font:800 14px 'Outfit',var(--body);opacity:.9}.s2n.house .hb img{width:22px;height:22px;border-radius:6px}.s2n.house .hb i{font-style:normal;color:#F5A23A;margin-left:-6px}
 /* promo cards v2 (owner design, 1 Dec 2026): one reusable card for WhatsApp channel, district and advertising */
 .story.s2n.pc{background:#FFFAF5;color:#242424}
-.s2n.pc .pcw{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px 12px}
+.s2n.pc .pcw{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2.4vh,22px);padding:10px 14px 12px}
 .s2n.pc .pca{position:relative;flex:none;width:min(100%,calc((100dvh - var(--pcr,380px)) * var(--pr)));container-type:inline-size;border-radius:14px;overflow:hidden}
 .s2n.pc .pca img{display:block;width:100%;height:auto;pointer-events:none;user-select:none;-webkit-user-drag:none}
 .s2n.pc .pco{position:absolute;left:5%;top:3.5%;width:var(--pw,56%);display:flex;flex-direction:column;gap:2cqw}
@@ -2334,7 +2334,7 @@ const pci=(k,w)=>`<svg viewBox="0 0 24 24" width="${w||22}" height="${w||22}" fi
 const PC_WA='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 7.8c-.4 0-.9.4-1 1-.2 1.4.6 3.2 2.1 4.7s3.3 2.3 4.7 2.1c.6-.1 1-.6 1-1v-.9l-1.9-.9-.9.9c-.9-.4-2.4-1.9-2.8-2.8l.9-.9-.9-1.9z" fill="currentColor"/></svg>';
 const PC_PIN='<svg class="pin" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#F5A23A" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="#F5A23A"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4" stroke="#F5A23A" stroke-width="2" stroke-linecap="round"/></svg>';
 const PC={
- wa:{cls:'promo2',img:'promo/cards/whatsapp.webp',w:1020,h:900,pw:'61%',r:'330px',lab:['LOCAL','NATIONAL','GLOBAL'],
+ wa:{cls:'promo2',img:'promo/cards/whatsapp.webp',w:1320,h:1165,pw:'61%',r:'330px',lab:['LOCAL','NATIONAL','GLOBAL'],
   rows:[[55,67.6,89.4],[62.2,66.8,88.7],[69.2,65.8,87.9],[76.2,64.9,87.2],[83.3,63.9,86.5]], /* phone rows: [top%, left%, right%] of the picture */
   te:{h:['ముఖ్యమైన వార్తలు..','మీ WhatsAppలోనే!'],d:'తాజా వార్తలు, ఉద్యోగాలు, ప్రభుత్వ పథకాలు, రోజువారీ సమాచారం.. అన్నీ మీ కోసం.',
    rows:['తాజా వార్తలు','ఉద్యోగాలు','మార్కెట్ ధరలు','వాతావరణం','ప్రభుత్వ పథకాలు'],f:['తాజా సమాచారం','ముఖ్యమైన వార్తలు','మీకు ఉపయోగపడే విషయాలు'],b1:'WhatsApp ఛానెల్‌లో చేరండి',b2:'స్నేహితులతో పంచుకోండి'},
@@ -2343,12 +2343,12 @@ const PC={
   hi:{h:['ज़रूरी ख़बरें..','सीधे आपके WhatsApp पर!'],d:'ताज़ा ख़बरें, नौकरियाँ, सरकारी योजनाएँ और रोज़ की काम की जानकारी — सब एक जगह।',
    rows:['ताज़ा ख़बरें','नौकरियाँ','मंडी भाव','मौसम','सरकारी योजनाएँ'],f:['ताज़ा जानकारी','ज़रूरी ख़बरें','आपके काम की बातें'],b1:'WhatsApp चैनल से जुड़ें',b2:'दोस्तों के साथ शेयर करें'},
   fi:['bolt','layers','bell']},
- loc:{cls:'locq',img:'promo/cards/district.webp',w:972,h:804,pw:'57%',r:'350px',lab:['LOCAL','NATIONAL','GLOBAL'],
+ loc:{cls:'locq',img:'promo/cards/district.webp',w:1320,h:1092,pw:'57%',r:'350px',lab:['LOCAL','NATIONAL','GLOBAL'],
   te:{h:['మీ ఊరు..','మీ వార్తలు!'],d:'మీ జిల్లాలో ఏం జరుగుతుందో ఎప్పటికప్పుడు తెలుసుకోండి.',f:['స్థానిక వార్తలు','తాజా సమాచారం','మీకు నచ్చిన అంశాలు','ప్రత్యేక కథనాలు'],b1:'నా జిల్లా ఎంచుకుంటాను',b2:'నా లొకేషన్ వాడండి',s:'లొకేషన్ మీ ఫోన్‌లోనే ఉంటుంది · ఎక్కడికీ పంపం'},
   en:{h:['Your area.','Your news.'],d:'Stay updated with what’s happening in your district.',f:['Local News','Latest Updates','Your Interests','Special Stories'],b1:'Choose My District',b2:'Use My Location',s:'Your location stays on your phone'},
   hi:{h:['आपका इलाका..','आपकी ख़बरें!'],d:'अपने ज़िले में क्या हो रहा है, हर पल जानें।',f:['स्थानीय ख़बरें','ताज़ा जानकारी','आपकी पसंद','ख़ास कहानियाँ'],b1:'अपना ज़िला चुनें',b2:'मेरी लोकेशन इस्तेमाल करें',s:'लोकेशन आपके फ़ोन में ही रहती है'},
   fi:['news','bell','user','star'],ap:1},
- ads:{cls:'house',img:'promo/cards/advertise.webp',w:986,h:916,pw:'57%',r:'290px',lab:['GROW','REACH','CONNECT'],
+ ads:{cls:'house',img:'promo/cards/advertise.webp',w:1320,h:1226,pw:'57%',r:'290px',lab:['GROW','REACH','CONNECT'],
   te:{h:['మీ వ్యాపారం..','మరింత మందికి చేరువగా!'],d:'మీ వ్యాపారం, ఉత్పత్తులు, సేవల గురించి మా పాఠకులకు తెలియజేయండి.',f:['స్థానిక పాఠకులు','మీ వ్యాపారానికి ప్రచారం','కొత్త అవకాశాలు'],b1:'మీ ప్రకటన ఇవ్వండి',
    q:'నమస్కారం! Swipe2Newsలో నా వ్యాపారానికి ప్రకటన ఇవ్వాలనుకుంటున్నాను. దయచేసి వివరాలు తెలియజేయండి.'},
   en:{h:['Your business.','More visibility.'],d:'Introduce your business, products and services to our readers.',f:['Local Readers','Business Promotion','New Opportunities'],b1:'Advertise With Us',
