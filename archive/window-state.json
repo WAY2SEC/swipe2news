@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T23:05:00+05:30",
+ "cutoff": "2026-12-01T23:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-29T11:05:00+05:30/2026-11-29T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 03:05 Nov 29. Feeds 11:25 IST (75/75 ok; 2661 uncovered, 717 TG/AP). add_repo not available; used existing clone and web-fetch helper; only WebSearch-surfaced URLs opened. Published 1: Namasthe Telangana + DNA India delimitation seat map (TG 17->26, AP 25->38, LS 543->816; NT 07:10, confirmed, late-found). Skipped old: DC Bichkunda SI HC order (28 Nov 23:54; V6 09:18 copy of older event), NT GHMA committee (01:39, before lookback), Hyderabad Mail delimitation (Mar 2026), Madhyamam/Daily Guardian Hindu Huddle (June 2026 Bengaluru), FPJ overseas jobs (Sept 2025), Inshorts Gandhi-Godse (27 Nov). Not opened/not surfaced: Hindu Huddle Telangana edition today (only aggregators), Baba Fasiuddin murder plot (NTV/BigTV), Charminar parking (Siasat), BJP cycle rally, AP 1,156 constables, TG 526 asst professors, Amaravati intl school, AP tourism Rs 56 cr, Miryalaguda biryani, Erravalli re-survey, agri markets solar, AP HC certificates, Vijayawada dating-app robberies, FII inflows, US visa curbs. District searches (Khammam, Adilabad, Nizamabad, Warangal, Hanumakonda, Srikakulam, Nellore, Anantapur, Mahabubnagar, Nalgonda) returned only tag pages. allowed_domains searches rejected by proxy. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-29T11:35:00+05:30/2026-11-29T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 1,
    "gaps": "Lookback from 14:35 Dec 1. Feeds 22:48 IST (77/77 ok; 2986 events). add_repo tool not available; used existing clone. Published 4: Michael Caine dies at 93 (Euronews 22:54 IST + BBC via Yahoo, confirmed, sensitive); Sridhar Babu seeks all-party support for Invest Telangana summit (Telangana Today 22:34, single); Baoli Art Sangam opens at Golconda (DC 22:28 + NewsMeter preview, confirmed); Singapore Airlines up to Rs 8,700 cr for Air India (IANS via Free Press Journal; pub 21:54 IST taken from the same IANS copy on SocialNews.XYZ because FPJ shows only an updated time; single). Review: 10 states recognised for HIV response (NIE not found in search; PTI/DD pre-event copies do not name the states). Skipped: Peddapalli 12-year-old boy's death (minor, suspected suicide, cause disputed - not published); not opened (search returned no matching page): Zydex Paints AP/TG expansion, Ahobilam Narasimha seminar, anti-rabies vaccines to Venezuela. Not attempted (time): Hormuz mines, California storm, Schumer, Nagarkurnool Sagara BC-A plea, Kavitha/CPI Kothagudem and other older local events. No district searches (time). build_previews also touched index.html/sitemap.xml/lang pages (not committed per rules). Pre-existing check_news ERRORs on SSC schedule and Beerla Ilaiah cards left untouched."
+  },
+  {
+   "window": "2026-12-01T23:05:00+05:30/2026-12-01T23:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 15:05 Dec 1. Feeds 23:12 IST (76/77 ok, UN News failing; 3013 events). add_repo tool not available; used existing clone. Feed URLs given directly to WebFetch were blocked (permission/provenance); only search-result URLs opened, which cost time. Published 3: AP 2,391 drug users sent for counselling under Operation Trishul (DC 23:03, single, DGP statement); Zakir Naik declared fugitive economic offender by Mumbai PMLA court (Siasat/PTI 20:06 + AIR News, confirmed, sensitive); Swiss appeals court raises ex-Gambian minister Ousman Sonko's term to life (Al Jazeera 22:34 + Reuters via ThePrint, confirmed, sensitive). Not opened (only aggregator copies in search): The Hindu Udayagiri 1,006-acre defence cluster, The Hindu 'Maoists wiped out in AP' (sensitive), The Hindu EAGLE Force drug-case arrest. Skipped: Karnataka women drivers' Dec 13 bike-taxi stir (other state, not major); Telangana Today 'two fake doctors' search hit was a 2022 article (old). Duplicates of earlier cards: Lok Sabha women's quota/delimitation passage, TG per-capita/RBI, summit security. Not attempted (time): TDP membership target, AP per-capita 4th, Hensoldt, CJI roster ruling, California storm, Telugu fake-doctors arrest (Disha/Mana Telangana). No district searches (time). build_previews also touched index.html/sitemap.xml/lang pages (not committed per rules)."
   }
  ],
  "seen": [
@@ -7993,6 +7993,46 @@
    "url": "https://www.freepressjournal.in/business/fresh-wings-for-air-india-singapore-airlines-approves-8700-crore-funding-to-retain-stake",
    "d": "2026-12-01",
    "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/2391-drug-users-referred-for-counselling-rehabilitation-in-ap-2009847",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/zakir-naik-declared-fugitive-economic-offender-for-money-laundering-3591353/",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.airnews.in/articles/ce84de07ab-mumbai-court-declares-zakir-naik-fugitive-economic-offender-in-rs-193-crore-case",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/1/swiss-court-increases-jail-term-for-former-gambian-interior-minister",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/1/swiss-court-increases-jail-term-for-former-gambian-interior-minister?traffic_source=rss",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/world/former-gambian-minister-jailed-for-life-by-swiss-court-for-crimes-against-humanity/3114839/",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/women-drivers-plan-dec-13-stir-against-unauthorised-bike-taxis-3591200/",
+   "d": "2026-12-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/two-fake-doctors-held-in-hyderabad",
+   "d": "2026-12-01",
+   "w": "skipped"
   }
  ]
 }
