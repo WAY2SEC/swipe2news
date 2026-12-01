@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T21:35:00+05:30",
+ "cutoff": "2026-12-01T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-29T09:35:00+05:30/2026-11-29T10:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 01:35 Nov 29. Feeds 09:48 IST (77/77 ok; 2756 uncovered, 796 TG/AP). add_repo not available; used existing clone and web-fetch helper; only WebSearch-surfaced URLs opened. Published 2: NewsMeter + NTV AP phase-2 panchayat polling clashes (08:58, sensitive election, confirmed, lbl claim, injury figures attributed as outlets differ, no names/blame), Namasthe Telangana NWDA minutes – Telangana opposes Polavaram as Godavari-Cauvery link source (01:46, single, late-found). Duplicate: Rs 500 LPG Aadhaar GO 19 (NewsMeter/TV9/10TV; card 20:35 Nov 28). Skipped old: Damagundam radar HC pages surfaced are April 2026 (Hyderabad Mail's new 'PIL closed' article not surfaced), ap7am IT corridor one-way loop (Nov 14), Mahesh Babu-CM (only 2024 pages surfaced). Single source/not opened: East Godavari youth dies in US (Eenadu/AJ refuse fetch, DC not surfaced), Disha panchayat clashes page failed. Not surfaced: ETV Bharat contraflow, Karimnagar dump yard fire (V6), AIIMS robotic DBS (TOI), Bichkunda police HC (V6), AP Rs 13,000 (TV9). No district searches this run (targeted event searches only). Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-29T10:05:00+05:30/2026-11-29T10:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 13:05 Dec 1. Feeds 21:14 IST (77/77 ok; 3107 events; 81 uncovered+unseen since 20:30, 26 TG/AP). add_repo tool not available; used existing clone. Published 4: Telangana SIR enumeration form deadline extended to Dec 5 (Siasat 21:00, single); AP Inter Tatkal fee deadline Dec 14 (DC 21:06, single); APSPDCL Rs 5 cr power setup for DGP-IGP meet at IISER Tirupati (DC 20:45 + UNI, confirmed); no new LPG connections in AP for 6 months (DC 20:37, single). Single-source sensitive, not published: Dhoolpet ganja arrest (TT, names accused); BRS vs Congress over map showing undivided AP (TT); YSRCP alleges political vendetta (The Hindu). Duplicates of earlier cards: AP municipal results (NDA 21 of 23 / Kavali), summit police security, AP commercial tax, Khelo India torch relay, Delimitation Bill. Not attempted (time): Chandrababu grievances (The Hindu), TGSPDCL geospatial award (Mana Telangana; search found no article), Sangareddy Surakshit award (Disha; search found none), Jagadish crop holiday (DC), Kotia tension (DC), AP employee promotions (BigTV), Guntur CA student missing (Eenadu, sensitive single). 1 district search (Nizamabad/Kamareddy) returned only tag pages. Pre-existing check_news ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched."
+  },
+  {
+   "window": "2026-12-01T21:35:00+05:30/2026-12-01T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 13:35 Dec 1. Feeds 21:44 IST (76/77 ok, topic:India failing; 2930 events; 105 uncovered+unseen since 20:45, 19 TG/AP). add_repo tool not available; used existing clone. Pages open only when the URL came out of a search in this run; direct feed URLs timed out. Published 4: TG SAFE suspends FSSAI licences of 9 Hyderabad bakery/food units (Telangana Today 21:23 + South First, confirmed; businesses not named); agriculture university professor suspended after students' complaint (Siasat 21:36 + NT News + DC, confirmed, claim, sensitive, accused not named); India petrol use up 9.7% in November (Hans India 21:00 + NationPress, confirmed); Russia daytime attack on Cherkasy bridge and Kyiv, 5 dead in Kyiv per local authorities (BBC via MyJoyOnline 21:46 + Kyiv Post, confirmed, sensitive). Single source opened, not published: Schumer elected US Senate majority leader (PBS/AP opened; CNBC failed; Al Jazeera/Guardian not opened) - retry next run. Not opened: The Hindu ASDD list / 520 forms (only an aggregator copy in search), Disha Shabad layout plot auction, Mana Telangana TGSPDCL geospatial award. Skipped: AP DSC 2,721 posts (older notification, applications opened Nov 11). Duplicates of earlier cards: crop loan reschedule Dec 8, Kavali chairman, TRAI rules, Taipei flights. No district searches this run (time). build_previews also touched index.html/sitemap.xml/lang pages (not committed per rules). Pre-existing check_news ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched."
   }
  ],
  "seen": [
@@ -9658,6 +9658,96 @@
    "url": "https://telanganatoday.com/congress-draws-brs-ire-for-showing-telangana-as-part-of-undivided-ap",
    "d": "2026-12-01",
    "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/licenses-of-bakeries-suspended",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://thesouthfirst.com/telangana/hyderabad-nimrah-cafe-eight-other-bakeries-lose-fssai-licences-after-inspections-find-widespread-violations/",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-agriculture-university-prof-suspended-for-using-obscene-language-3591386/",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/news/professor-rajeshwar-nayak-suspended-2573902",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/pjtau-students-stage-protest-against-professor-over-alleged-harassment-2009726",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/new-delhi/indias-petrol-consumption-increases-97-per-cent-in-november-1147569",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nationpress.com/national/petrol-use-up-97percent-in-nov-lpg-slumps-13percent",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.myjoyonline.com/russia-strikes-key-ukrainian-bridge-in-major-daytime-attack/",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.kyivpost.com/post/91757",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMTgwLXIwRUtHTVVlM21vekgzMEZNaC1OaEhIbzdESTFxTnpFWGh3V2x4a2kzVkRoVm5LZEV5N0JkYWJ2azlvWURQM2ZFclhlSDlmcV82c3RPVmoyekprWnpPVEI2clAtNkNCWHhZX0NYU2wxWnEwNEYxRGhqMlRJNUg1VmJzcGlTRFdmN1kwVnVSWHVsLXNVbzdUQVXSAaIBQVVfeXFMT2xGZHFzYmxIQ1V4eW42Zmhqc0NRNFVuNW5lZ0cyTWtIS1Y1a05wYWtNaWRfaURtODA1c05kMWFqYzJrRzJMNUZDVmx3NmxvWXl2Yml3dEEzM3UySXJxSTNVdXRPSzVHVTZ3MnlKRjdIcnd2Z3V2SFB5REpYWHc0SHlaMnhad3JibkNQWXlKaHU3MWw1ZUtqeURUa1JXcE9vcGJ3?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzelN4cFJIbWFsOHJ1bFFMY1BsSWVSelVVbkZsQV9Qc3ZmNGNmZHRHbGlqWC1LTVhwc0dteTlRSzYya2tGanI3eHVlVEJudzBubHc4ZFpKbjdyQWRrQjdRRzRka0ZjSzZy?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ3JuV2dqOHk0T25qNG81LUFfMzZNaDNLUmIyMUNwODdtaHZyd0prc1FTbU5CVWNSVi1ocVhOUUdxS24yazFBdHJmWlhicFU5aklFU0dmM25iQXlKMHZib2plWF9zcmhsdVNtRFhSNkdLSzg1dXFaOGQtMEVwV0pER2kxTHhSM2Nya2ozSFdCOTFPWUZKOXVSeEhxOFYyZFNCajJJdFRLYU5sQdIBrwFBVV95cUxOOGdqNVdXZ3loeWIyMTVYMUJHZzJGMWtaaC13VGgzU2sxTWdMV3luaXVwTlZMODFKNVNYZElMdVp1ZG5QNXZlQ0duNTIwYUZFd255ekFDb3lROXd4cjd6QXpweHBHTGhyNENTTHFGTmxVT2kzandZMFBJT2JYTi01S25xTG5zQTNDYVJzS0hvNzdLdVZnNzRSUXY0Z3VzSmdhYlRDdzB5M1dMUzZ2NkVr?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-springs-a-surprise-in-kavali-municipality-bags-chairmans-post/article71765845.ece",
+   "d": "2026-12-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWE12Smx4bTFaamUxdFpUTXBibTJlMDllZzdjNE05NUNKLUJVUzhRR3BkcmJBUjlWSDNaNDNEakRMeXY2YkhUTXhRTFU3b1VDZGo4bC00N1RGbTFWT3lOaUJYOXJGb2RxRDVpZEhxSVE3UTdEc2FLaDhvWXNTano5S19Dem1uRUlQX2ZUcVZvMjFXY1V6eWlDNWMtV0hfMFFCN1FhU0dscGgyd3k0dVRhczVMMVFLWDY2dWRj?oc=5",
+   "d": "2026-12-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdW9RLUR1RGNhS2lBcmRwZ09lSWpjLXV2eDlZeTdkTUdNQUJlWjR2d0l4VHpzQ01sYnRidkNtRm1wTmhDSzlDeDV2U0ZJN3JocHlUWk10LWY4LWlLVjFpWVhzT3hYLTNTT1FzX29xYU53aUZYUHQ2d1VIckdMaS1veWpWSFo4bmNfWUdKYkhTTW5VV1BNUHIzVHE4N05nUWVXcFdUWndvN3BqWGtWQ0hhcnVCbko3MGF1amY1cjZoMXNOdm5TNFJrbjlSMjNLSm1WTU9fOTVMY2dJQQ?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR0s2WUljeU5mazZWcjZrLWc4N2V2b1d2NzJEMlJPb3p4Q0ZhNTdoVndZVEE5T19XVlhpY1pEWi1GMnhqR1Q0LWk2TnRoY09wM2dNSEJydi15MFZFbTdqZmxId0ZtS0ZFNWdFd043bUxzVGJQVHdlVHpUZ0JsR0tyd1hZcTZOVXM?oc=5",
+   "d": "2026-12-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTF90WWI2RDJmR1Etam5Gd1NCVnllaElBb3FZMWFYYlVicDdEcDVvQzQ5ZGt5Nmg3ZkRhbTgxTXRuQm8ySzdoVnN4YlM1UHl4Ujc1czhncElMNy0wT3J2cHpMemt0NGpiYWg2VktXM1RURnFZN2pjeGFrWUYweWNZWUpSQXU5bTNraUNfeHdoVWhENjljajdPaUUwU1E3Tk9US3MyZHlQWjZlZnNVRnFYbHktUmVhN0I4TnfSAb8BQVVfeXFMUDBHcGs3U1cxTGQxTE15NVZYeWNNM2l3VXRDOFQ1bHpwU09GUlpfd1k0dG12dk5TXzVuRFp2aDc5WGozbXA1RldhR3pERGo1NlRkWkdPeDJ2dEtwRVRHZWMwaVhMZHZPQVZQS29rZUVoRnBja0hXUDBPSlVoWFcyOG96b0NNTE5WQXFralFDTUs4blpIVXFVa3JXMkROVFFiR2NDVU1tZ3V1RkE4MTQxdTd4RlpvRGV4VllhRWNRR28?oc=5",
+   "d": "2026-12-01",
+   "w": "published"
   }
  ]
 }
