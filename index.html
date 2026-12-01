@@ -1442,17 +1442,17 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .s2n .srcb a.srcfull .fn{flex:none;white-space:nowrap;font-weight:800;color:#2E0827;display:inline-flex;align-items:center;gap:3px;padding:3px 10px;border-radius:14px;background:#FFF0DC;border:1.5px solid #F5A23A}
 :root[data-theme="dark"] .s2n .srcb a.srcfull{color:#F5A23A}:root[data-theme="dark"] .s2n .srcb a.srcfull .fn{background:transparent;color:#F5A23A}
 
-/* owner 1 Dec 2026: tagline under the wordmark in the top bar */
-#homeLogo .lwrap{display:flex;flex-direction:column;line-height:1}
-#homeLogo{text-decoration:none!important}#homeLogo .htag{margin:-5px 0 0 3px;font:italic 700 11.5px/1.1 'Outfit',sans-serif;color:#4A0E3F!important;text-decoration:none!important;letter-spacing:.2px;white-space:nowrap}#homeLogo .htag i{color:#F5A23A;font-style:normal}
-:root[data-theme="dark"] #homeLogo .htag{color:#FFFDF5}
-@media (max-width:380px){#homeLogo .htag{font-size:10px;margin-top:-4px}}
+/* owner 1 Dec 2026: official logo – glowing app icon + wordmark with "Know More. Scroll Less." (brand/) */
+#homeLogo{text-decoration:none!important;gap:9px!important}#homeLogo .hicon{width:38px!important;height:38px!important;border-radius:10px!important}
+#homeLogo .lockup{height:37px;width:auto;display:block}
+:root[data-theme="dark"] #homeLogo .lockup{content:url(brand/wordmark-tagline-light-88.png)}
+@media (max-width:380px){#homeLogo .lockup{height:34px}#homeLogo .hicon{width:32px!important;height:32px!important}}
 </style>
 </head>
 <body>
 <div class="shell">
   <header>
-    <a href="/?cards=1" id="homeLogo" aria-label="Swipe2News హోమ్ – మొదటి వార్త"><img class="hicon" src="icon-192.png" alt="" width="30" height="30" onerror="this.onerror=null;this.src='art/logo.svg'"><span class="lwrap"><img class="logo" src="logo.png" alt="Swipe2News"><span class="htag">Know More<i>.</i> Scroll Less<i>.</i></span></span></a>
+    <a href="/?cards=1" id="homeLogo" aria-label="Swipe2News హోమ్ – మొదటి వార్త"><img class="hicon" src="brand/app-icon-glow-96.png" alt="" width="38" height="38" onerror="this.onerror=null;this.src='icon-192.png'"><img class="lockup" src="brand/wordmark-tagline-88.png" alt="Swipe2News – Know More. Scroll Less." height="40"></a>
     <button class="place" id="placeBtn" type="button" aria-label="ప్రాంతం మార్చండి"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="placeName">తెలంగాణ</span></button>
     <button class="icon homeb" id="homeBtn" type="button" aria-label="హోమ్ · Home" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></button>
     <button class="icon menub" id="menuBtn" type="button" aria-label="మెనూ · Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
