@@ -1082,3 +1082,25 @@ const ART_NOFLAG={'artificial-intelligence':'software-work','bank-loan-consultat
     for(const [rx,bg] of R) if(rx.test(t)) return {m:'land',bg};
     return a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
+/* owner 1 Dec 2026: 8 new AI pictures – child-marriage pledge (3, rotating), Pushkaralu, home/apartment accidents,
+   caste survey, bonded-labour rescue, Gulf city. Leader photos and official logos still win; suicide stories untouched. */
+(function(){ const _ap=artPlan;
+  try{ ART_VAR['e/child-marriage-pledge']=['e/child-marriage-pledge','e/child-marriage-pledge-2','e/child-marriage-pledge-3'];
+       ['e/child-marriage-pledge','e/child-marriage-pledge-2','e/child-marriage-pledge-3','e/caste-survey','e/bonded-labour-rescue','e/apartment-accident-scene'].forEach(x=>ART_GOV.add(x)); }catch(e){}
+  const R=[[/బాల్య\s?వివాహ|child\s?marriage|बाल\s?विवाह/i,'e/child-marriage-pledge',0],
+    [/పుష్కర|pushkar|पुष्कर/i,'e/pushkaralu-ghat',0],
+    [/కుల\s?గణన|కులగణన|సమగ్ర\s?కుటుంబ\s?సర్వే|సామాజిక.{0,12}సర్వే|బీసీ\s?(?:రిజర్వేషన్|కోటా)|caste\s?(?:survey|census)|BC\s?(?:quota|reservation)|जाति\s?(?:जनगणना|सर्वे)/i,'e/caste-survey',0],
+    [/వెట్టి\s?(?:చాకిరీ|కార్మిక)|ఇటుక\s?బట్టీ|bonded\s?labou?r|brick\s?kiln|बंधुआ/i,'e/bonded-labour-rescue',0],
+    [/లిఫ్ట్|ఊయల|బాల్కనీ|అపార్ట్‌?మెంట్‌?(?:లో|పై\s?నుంచి)|\blift\b|balcony|apartment/i,'e/apartment-accident-scene',1],
+    [/సౌదీ|కువైట్|గల్ఫ్|ఖతార్|ఒమన్|బహ్రెయిన్|యూఏఈ|Saudi|Kuwait|\bGulf\b|Qatar|Oman|Bahrain|\bUAE\b|सऊदी|कुवैत|खाड़ी/i,'e/gulf-city-alert',2]];
+  artPlan=function(s){ const a=_ap(s); if(!s) return a;
+    if(a&&a.bg&&/^e\/(?:photo-|logo-)/.test(a.bg)) return a;
+    const t=[s.h,s.statl,(s.en&&s.en.h)||'',s.cat||''].join(' ').replace(/‌|‍/g,'');
+    if(/ఆత్మహత్య|suicide|आत्महत्या/i.test(t)) return a;
+    const hurt=/ప్రమాద|మృతి|పడి|ఇరుక్కు|గాయ|accident|died|fell|stuck|injur/i.test(t), sad=/మృతి|మరణ|died|death|killed/i.test(t);
+    for(const [rx,bg,k] of R){ if(!rx.test(t)) continue;
+      if(k===1&&!hurt) continue; if(k===2&&sad) continue;
+      return {m:'land',bg:artVar(bg,s.h)}; }
+    return a; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
