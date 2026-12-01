@@ -1,38 +1,38 @@
 # Swipe2News story check
 
 ## news.json: 60 stories · 1 to fix · 13 to look at · 0 fixed automatically
-- ERROR: #4 "బీర్ల ఐలయ్యకు అయ్యప్ప పడిపూజ ఆహ్వానం": summary is 65 words – the card summary must be about 40 words (36–44) so it fits under the half-size picture; rewrite it, never pad
-- CHECK: #1 "ఘట్‌కేసర్‌కు మరిన్ని ఎంఎంటీఎస్ రైళ్లు కా": headline is 44 characters – may not fit one line (keep ≤ 38)
-- CHECK: #2 "దేశంలో విద్యుత్ వినియోగం 11 శాతం పెరిగిం": headline is 42 characters – may not fit one line (keep ≤ 38)
-- CHECK: #4 "బీర్ల ఐలయ్యకు అయ్యప్ప పడిపూజ ఆహ్వానం": picture line is long (36 letters) – keep stat + statl short so it fits one line
-- CHECK: #5 "ప్రజా భవన్‌లో భట్టి విక్రమార్క ప్రజా దర్": headline is 44 characters – may not fit one line (keep ≤ 38)
-- CHECK: #5 "ప్రజా భవన్‌లో భట్టి విక్రమార్క ప్రజా దర్": picture line is long (41 letters) – keep stat + statl short so it fits one line
-- CHECK: #12 "ఓయూలో లైసెన్స్ లేని వైద్యం, ఇద్దరు అరెస్": headline is 42 characters – may not fit one line (keep ≤ 38)
-- CHECK: #12 "ఓయూలో లైసెన్స్ లేని వైద్యం, ఇద్దరు అరెస్": picture line is long (36 letters) – keep stat + statl short so it fits one line
-- CHECK: #13 "తైపీ–ఢిల్లీ నేరు విమానాలు మళ్లీ మొదలు": picture line is long (39 letters) – keep stat + statl short so it fits one line
-- CHECK: #14 "మానవ అభివృద్ధి వేగం తగ్గిందన్న ఐరాస": picture line is long (40 letters) – keep stat + statl short so it fits one line
-- CHECK: #20 "ఐదేళ్లు రాకపోతే రాజీనామానే: ఏపీ హైకోర్టు": picture line is long (35 letters) – keep stat + statl short so it fits one line
-- CHECK: #22 "చీరాలలో పెట్రోల్ బంకు ఉద్యోగి మృతి": picture line is long (35 letters) – keep stat + statl short so it fits one line
-- CHECK: #32 "తిరుమలలో సర్వదర్శనానికి 6–8 గంటలు": picture line is long (35 letters) – keep stat + statl short so it fits one line
-- CHECK: #56 "ఆదిలాబాద్‌కు కేంద్రం ‘సురక్షిత్’ హోదా": picture line is long (35 letters) – keep stat + statl short so it fits one line
+- ERROR: #8 "బీర్ల ఐలయ్యకు అయ్యప్ప పడిపూజ ఆహ్వానం": summary is 65 words – the card summary must be about 40 words (36–44) so it fits under the half-size picture; rewrite it, never pad
+- CHECK: #5 "ఘట్‌కేసర్‌కు మరిన్ని ఎంఎంటీఎస్ రైళ్లు కా": headline is 44 characters – may not fit one line (keep ≤ 38)
+- CHECK: #6 "దేశంలో విద్యుత్ వినియోగం 11 శాతం పెరిగిం": headline is 42 characters – may not fit one line (keep ≤ 38)
+- CHECK: #8 "బీర్ల ఐలయ్యకు అయ్యప్ప పడిపూజ ఆహ్వానం": picture line is long (36 letters) – keep stat + statl short so it fits one line
+- CHECK: #9 "ప్రజా భవన్‌లో భట్టి విక్రమార్క ప్రజా దర్": headline is 44 characters – may not fit one line (keep ≤ 38)
+- CHECK: #9 "ప్రజా భవన్‌లో భట్టి విక్రమార్క ప్రజా దర్": picture line is long (41 letters) – keep stat + statl short so it fits one line
+- CHECK: #16 "ఓయూలో లైసెన్స్ లేని వైద్యం, ఇద్దరు అరెస్": headline is 42 characters – may not fit one line (keep ≤ 38)
+- CHECK: #16 "ఓయూలో లైసెన్స్ లేని వైద్యం, ఇద్దరు అరెస్": picture line is long (36 letters) – keep stat + statl short so it fits one line
+- CHECK: #17 "తైపీ–ఢిల్లీ నేరు విమానాలు మళ్లీ మొదలు": picture line is long (39 letters) – keep stat + statl short so it fits one line
+- CHECK: #18 "మానవ అభివృద్ధి వేగం తగ్గిందన్న ఐరాస": picture line is long (40 letters) – keep stat + statl short so it fits one line
+- CHECK: #24 "ఐదేళ్లు రాకపోతే రాజీనామానే: ఏపీ హైకోర్టు": picture line is long (35 letters) – keep stat + statl short so it fits one line
+- CHECK: #26 "చీరాలలో పెట్రోల్ బంకు ఉద్యోగి మృతి": picture line is long (35 letters) – keep stat + statl short so it fits one line
+- CHECK: #36 "తిరుమలలో సర్వదర్శనానికి 6–8 గంటలు": picture line is long (35 letters) – keep stat + statl short so it fits one line
+- CHECK: #60 "ఆదిలాబాద్‌కు కేంద్రం ‘సురక్షిత్’ హోదా": picture line is long (35 letters) – keep stat + statl short so it fits one line
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 4 story(ies), e.g. "దేశంలో విద్యుత్ వినియోగం 11 శాతం పెరిగింది". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
-## archive/2026-12-01.json: 95 stories · 1 to fix · 13 to look at · 0 fixed automatically
-- ERROR: #4 "బీర్ల ఐలయ్యకు అయ్యప్ప పడిపూజ ఆహ్వానం": summary is 65 words – the card summary must be about 40 words (36–44) so it fits under the half-size picture; rewrite it, never pad
-- CHECK: #1 "ఘట్‌కేసర్‌కు మరిన్ని ఎంఎంటీఎస్ రైళ్లు కా": headline is 44 characters – may not fit one line (keep ≤ 38)
-- CHECK: #2 "దేశంలో విద్యుత్ వినియోగం 11 శాతం పెరిగిం": headline is 42 characters – may not fit one line (keep ≤ 38)
-- CHECK: #4 "బీర్ల ఐలయ్యకు అయ్యప్ప పడిపూజ ఆహ్వానం": picture line is long (36 letters) – keep stat + statl short so it fits one line
-- CHECK: #5 "ప్రజా భవన్‌లో భట్టి విక్రమార్క ప్రజా దర్": headline is 44 characters – may not fit one line (keep ≤ 38)
-- CHECK: #5 "ప్రజా భవన్‌లో భట్టి విక్రమార్క ప్రజా దర్": picture line is long (41 letters) – keep stat + statl short so it fits one line
-- CHECK: #12 "ఓయూలో లైసెన్స్ లేని వైద్యం, ఇద్దరు అరెస్": headline is 42 characters – may not fit one line (keep ≤ 38)
-- CHECK: #12 "ఓయూలో లైసెన్స్ లేని వైద్యం, ఇద్దరు అరెస్": picture line is long (36 letters) – keep stat + statl short so it fits one line
-- CHECK: #13 "తైపీ–ఢిల్లీ నేరు విమానాలు మళ్లీ మొదలు": picture line is long (39 letters) – keep stat + statl short so it fits one line
-- CHECK: #14 "మానవ అభివృద్ధి వేగం తగ్గిందన్న ఐరాస": picture line is long (40 letters) – keep stat + statl short so it fits one line
-- CHECK: #20 "ఐదేళ్లు రాకపోతే రాజీనామానే: ఏపీ హైకోర్టు": picture line is long (35 letters) – keep stat + statl short so it fits one line
-- CHECK: #22 "చీరాలలో పెట్రోల్ బంకు ఉద్యోగి మృతి": picture line is long (35 letters) – keep stat + statl short so it fits one line
-- CHECK: #32 "తిరుమలలో సర్వదర్శనానికి 6–8 గంటలు": picture line is long (35 letters) – keep stat + statl short so it fits one line
-- CHECK: #56 "ఆదిలాబాద్‌కు కేంద్రం ‘సురక్షిత్’ హోదా": picture line is long (35 letters) – keep stat + statl short so it fits one line
+## archive/2026-12-01.json: 99 stories · 1 to fix · 13 to look at · 0 fixed automatically
+- ERROR: #8 "బీర్ల ఐలయ్యకు అయ్యప్ప పడిపూజ ఆహ్వానం": summary is 65 words – the card summary must be about 40 words (36–44) so it fits under the half-size picture; rewrite it, never pad
+- CHECK: #5 "ఘట్‌కేసర్‌కు మరిన్ని ఎంఎంటీఎస్ రైళ్లు కా": headline is 44 characters – may not fit one line (keep ≤ 38)
+- CHECK: #6 "దేశంలో విద్యుత్ వినియోగం 11 శాతం పెరిగిం": headline is 42 characters – may not fit one line (keep ≤ 38)
+- CHECK: #8 "బీర్ల ఐలయ్యకు అయ్యప్ప పడిపూజ ఆహ్వానం": picture line is long (36 letters) – keep stat + statl short so it fits one line
+- CHECK: #9 "ప్రజా భవన్‌లో భట్టి విక్రమార్క ప్రజా దర్": headline is 44 characters – may not fit one line (keep ≤ 38)
+- CHECK: #9 "ప్రజా భవన్‌లో భట్టి విక్రమార్క ప్రజా దర్": picture line is long (41 letters) – keep stat + statl short so it fits one line
+- CHECK: #16 "ఓయూలో లైసెన్స్ లేని వైద్యం, ఇద్దరు అరెస్": headline is 42 characters – may not fit one line (keep ≤ 38)
+- CHECK: #16 "ఓయూలో లైసెన్స్ లేని వైద్యం, ఇద్దరు అరెస్": picture line is long (36 letters) – keep stat + statl short so it fits one line
+- CHECK: #17 "తైపీ–ఢిల్లీ నేరు విమానాలు మళ్లీ మొదలు": picture line is long (39 letters) – keep stat + statl short so it fits one line
+- CHECK: #18 "మానవ అభివృద్ధి వేగం తగ్గిందన్న ఐరాస": picture line is long (40 letters) – keep stat + statl short so it fits one line
+- CHECK: #24 "ఐదేళ్లు రాకపోతే రాజీనామానే: ఏపీ హైకోర్టు": picture line is long (35 letters) – keep stat + statl short so it fits one line
+- CHECK: #26 "చీరాలలో పెట్రోల్ బంకు ఉద్యోగి మృతి": picture line is long (35 letters) – keep stat + statl short so it fits one line
+- CHECK: #36 "తిరుమలలో సర్వదర్శనానికి 6–8 గంటలు": picture line is long (35 letters) – keep stat + statl short so it fits one line
+- CHECK: #60 "ఆదిలాబాద్‌కు కేంద్రం ‘సురక్షిత్’ హోదా": picture line is long (35 letters) – keep stat + statl short so it fits one line
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 4 story(ies), e.g. "దేశంలో విద్యుత్ వినియోగం 11 శాతం పెరిగింది". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
