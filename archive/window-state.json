@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T16:05:00+05:30",
+ "cutoff": "2026-12-01T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-28T23:05:00+05:30/2026-11-28T23:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 15:05 Nov 28. Feeds 23:18 IST (75/75 ok; 2778 uncovered, 822 TG/AP). add_repo not available; used existing clone and web-fetch helper. Direct feed URLs refused (permission not answered); only URLs surfaced by WebSearch opened. Published 2: Telangana Today + Siasat Uttam backs Rahul on delimitation (22:30, confirmed, claim), Telangana Today Kakatiya University 24th convocation (23:34, single). Single source (sensitive, not published): Siasat plot to kill ex-deputy mayor Baba Fasiuddin, 6 held (23:16). Skipped old: Hans India Madanapalle fire inquiry 90-day deadline (06:38), Hans India Kurnool talari TDP induction row (06:51). Duplicate: Siasat 29K wrong-side driving (card 21:05). Not surfaced/opened: The Hindu Krishna nine officials suspended, BSNL cables six held, Siasat exam aspirant on tower, TOI SEC lifts MCC, TT BJP funds criticism, TT delimitation sections back BRS, DC brass band, DC summit 10 districts. District searches: Khammam, Nalgonda, Warangal, Kurnool, Anantapur, Nellore, Guntur, Hyderabad (low yield). Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-28T23:35:00+05:30/2026-11-29T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 07:35 Dec 1. Feeds 15:42 IST (76/77 ok; UN News failing; 2977 events, 199 uncovered+unseen first seen since 14:30). add_repo tool not available; used existing clone. WebFetch via fetch agent on searched links. Published 5: EAGLE forfeits drug-case assets (Siasat 15:34 + V6 15:34; sensitive, accused not named, market value differs 35 vs 65 lakh and said so); Rotary Club letter on Hyderabad roads (Siasat 15:19, single, claim); HC orders pay dues for 44 Nirmal workers (NewsMeter 15:20, single); AP final-phase panchayat poll security 36,109 police (Andhra Jyothy 15:02 + DC 15:53, SEC); India sugar output up 41% (Business Standard/PTI 14:55 + Rural Voice). Duplicates of earlier cards: Indiramma towers foundation in Cantonment, Google Vizag hub. Not opened: Disha Paleru reservoir release (fetch error), Financial World Delimitation vote result (fetch error). Delimitation Bill vote result NOT published: no established outlet or official page with the result could be opened this run. Not attempted: Kurnool highway gas tanker (Eenadu/ETV), Palnadu Kothapalli stone-pelting (HMTV, single, sensitive), Hyderabad 7 kg silver theft (Disha, single), AP AIDS control (HMTV), Nellore defence hub (Swarajya), Sai Lokesh home dept order (Disha), weather items (themes carded). No district searches; feed-driven."
+  },
+  {
+   "window": "2026-12-01T16:05:00+05:30/2026-12-01T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 3,
+   "late": 3,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 1,
+   "gaps": "Lookback from 08:05 Dec 1. Feeds 16:23 IST (73/75 ok; 2925 events). add_repo tool not available; used existing clone. Typed feed URLs refused (PROVENANCE_REQUIRED); only search-returned links opened. Published 3: Ghatkesar commuters seek 4 more MMTS trains (TT 15:52, single, claim); India power use up 11% in Nov (Business Standard/PTI 15:48 + DH, NewsBytes); UN rights report on Israeli war crimes in Lebanon (Al Jazeera 14:47 + France 24, RTE; sensitive, claim). Skipped: Jagadish Reddy Krishna white paper (TT only, party claim – single source); Hyderabad carpenter-woman murder conspiracy (TT single, sensitive, not opened); Kurnool father-child death (TV9 single, sensitive); Estonia border (TT/Al Jazeera not opened); OHCHR and Deccan Herald (site errors). Review: Crisil FY27 GDP 7.3% (no publication time on Free Press Journal page). Delimitation Bill vote result not published: no opened page reported the result. No district searches."
   }
  ],
  "seen": [
@@ -8878,6 +8878,46 @@
    "url": "https://eng.ruralvoice.in/national/sugar-production-rises-41-percent-to-58.45-lakh-tonnes-by-november-30-cane-crushing-up-28-percent.html",
    "d": "2026-12-01",
    "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/mmts-delays-inconvenience-commuters",
+   "d": "2026-12-01",
+   "w": "2026-12-01T16:35"
+  },
+  {
+   "url": "https://telanganatoday.com/commuters-seek-four-more-mmts-services-from-ghatkesar-to-hitec-city",
+   "d": "2026-12-01",
+   "w": "2026-12-01T16:35"
+  },
+  {
+   "url": "https://www.business-standard.com/industry/news/india-s-power-consumption-rises-11-to-136-54-billion-units-in-november-126120100606_1.html",
+   "d": "2026-12-01",
+   "w": "2026-12-01T16:35"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026",
+   "d": "2026-12-01",
+   "w": "2026-12-01T16:35"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+   "d": "2026-12-01",
+   "w": "2026-12-01T16:35"
+  },
+  {
+   "url": "https://telanganatoday.com/jagdish-reddy-seeks-krishna-water-white-paper",
+   "d": "2026-12-01",
+   "w": "2026-12-01T16:35"
+  },
+  {
+   "url": "https://telanganatoday.com/carpenter-woman-held-for-conspiring-to-kill-her-husband-in-hyderabad",
+   "d": "2026-12-01",
+   "w": "2026-12-01T16:35"
+  },
+  {
+   "url": "https://www.freepressjournal.in/business/crisil-raises-indias-gdp-growth-forecast-to-73-from-7-warns-of-inflation-and-cost-pressures-in-second-half",
+   "d": "2026-12-01",
+   "w": "review"
   }
  ]
 }
