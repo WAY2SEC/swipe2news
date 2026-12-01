@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T19:05:00+05:30",
+ "cutoff": "2026-12-01T19:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-29T07:05:00+05:30/2026-11-29T07:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 7,
-   "review": 0,
-   "gaps": "Lookback from 23:05 Nov 28. Feeds 07:14 IST (77/77 ok; 2790 uncovered, 856 TG/AP). add_repo not available; used existing clone and web-fetch helper; only WebSearch-surfaced URLs opened. Published 1: DC + NT BRS graduate MLC voter roll errors (23:12, sensitive party politics, claim, confirmed). Duplicate: EV Narasimha Reddy HMDA commissioner (part of 8 IAS transfers card 19:35 Nov 28). Single source (not published): NT Duggondi farmer suicide (02:16), NT BRS Waqf land TGIIC protest (03:08), DC Velerupadu sarpanch wins by 22 votes (00:28). Skipped old (before lookback): DC Kadapa red sanders ambulance (Nov 28 00:35), AJ/Mana Telangana Rs 6.55 cr trading fraud (Nov 28 10:28), Siasat Cyberabad exam-centre gathering ban (Nov 27), TT Pragathi Nagar chess (Nov 27). Not surfaced/opened: new DRMs Visakhapatnam/Guntakal/Guntur, Bichukunda SI HC order, Global Summit district outreach, Kotia withdrawals, Palestinian elections call, Sakshi Rs 4.27 cr trading fraud, TG asst professor 526 posts. 9 district searches (Nizamabad, Srikakulam, Khammam, Kurnool/Nandyal, Karimnagar/Peddapalli, Kakinada/Eluru, Mahabubnagar/Nagarkurnool/Wanaparthy, Anantapur/Kadapa) surfaced mostly old or Eenadu-only items. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-29T07:35:00+05:30/2026-11-29T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 10:35 Dec 1. Feeds 18:59 IST (75/77 ok; UN News and district:Mancherial:en failing; 3024 events, 135 uncovered+unseen with a source time since 17:55). add_repo tool not available; used existing clone. Extended WebSearch + fetch agent. Published 9: Telangana Global Summit security 3,786 police (NewsMeter 18:48 + Andhra Jyothy + PTI, confirmed); MHSRB final list 1,898 MPHA(F) (Andhra Prabha 17:15 + Oneindia, confirmed); Yadagirigutta Ayyappa Giri Pradakshina (TT 18:26, single); Adilabad broccoli farmer (TT 18:37, single); Tummala low-water Yasangi crops, Rythu Nestham (Andhra Jyothy 16:38, single); TRAI outage compensation rules (DC 18:55, single); India Q2 CAD 2% of GDP (Hans India/IANS 18:30, single); Israel Eisenkot coalition deal (Tribune/ANI 18:22 + AFP + Times of Israel, confirmed; politics - sensitive); Ford to end German car production (Yahoo/Reuters 16:24, single). Single source, not published: Telangana SIR re-verification 460 of 73.39 lakh ASDD names (TT only; election roll); Sharmila on central vacancies (PTI wire only - DC and ThePrint). Old: V6 Tummala June 2026. Duplicates of earlier cards: Hyderabad cold (NewsMeter), Tekkali wind turbines, rare-disease drug, AP panchayat phase-3 security, IIIT-H garbage AI. Not opened: CNBC Ford (client error), Investing.com/Reuters CAD (rate limit). Not attempted this run: KTR vs TDP MP remarks, AP common skill curriculum (The Hindu), Gudipet truck death, Adilabad and 12-year-old suicide reports, HMTV Sangareddy/Tandur items, IAS transfers. Pre-existing check_news ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched. No district searches."
+  },
+  {
+   "window": "2026-12-01T19:05:00+05:30/2026-12-01T19:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 13,
+   "published": 5,
+   "late": 5,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 11:05 Dec 1. Feeds 19:15 IST (71/75 ok; 2697 events, 262 uncovered+unseen since 17:30). add_repo tool not available; used existing clone. Extended WebSearch + fetch agent. Published 5: Wardhannapet car-lorry crash, 2 Ayyappa devotees dead (TT 18:13 + Hans India + HMTV + AP7AM, confirmed; injured 4 vs 3 noted); Gadwal TG SAFE 800 misbranded paracetamol (Siasat 19:03, single); India enters high HDI, rank 127/193 (UNDP official + ANI); Tata Sons Rs 23,000 cr for Air India (ThePrint/PTI 16:45 + StartupTalky, claim - sourced); West Bank church attacks (BBC 17:14 + Reuters + CBS, confirmed). Single source, not published: Kyiv attack/UK residence (AP wire only); Nimrah Cafe closure (Siasat, details awaited). Old: Khammam MP hand pumps (May 2026 pages); NTR unanimous sarpanches (Hans 00:29, before lookback); AP Maoist-free (March 2026 pages). Not opened: The Hindu AP common skill curriculum, The Hindu Maoists wiped out, The Hindu Khammam MP 38 pumps. 8 district searches (Nalgonda, Kurnool, Karimnagar, Tirupati, Nizamabad, Visakhapatnam, Siddipet/Sangareddy, Guntur/Nellore) returned only tag pages. Pre-existing check_news ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched."
   }
  ],
  "seen": [
@@ -9143,6 +9143,116 @@
    "url": "https://dailypioneer.com/india/iiit-hyderabad-ai-system-track-garbage-dumping-hotspots-sangareddy",
    "d": "2026-12-01",
    "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/two-devotees-die-in-warangal-road-accident-four-injured",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/two-ayyappa-devotees-killed-four-injured-in-warangal-road-accident-1147489",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/khammam/warangal-khammam-highway-accident-two-ayyappa-devotees-killed-three-injured-219350",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/tg-safe-seizes-800-misbranded-paracetamol-tablets-in-gadwal-raid-3591297/",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.undp.org/india/news/india-enters-high-human-development-category-first-time-ranks-127-out-193-countries",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://theprint.in/economy/tata-sons-throws-rs-23000-cr-lifeline-to-loss-making-air-india/3114291/",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.yahoo.com/news/world/articles/israeli-extremists-set-fire-churches-113606220.html",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.arabnews.com/world/uk-summons-russian-diplomat-after-british-diplomatic-residence-in-kyiv-damaged-by-drone-fragments-3014767",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/nimrah-cafe-closed-after-tg-safe-raids-bakeries-across-hyderabad-3591304/",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/khammam-mp-sanctions-344-lakh-mplads-funds-for-hand-pumps-1954563",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/panchayat-elections-5-sarpanches-87-ward-members-elected-unanimously-in-ntr-district-ahead-of-third-phase-of-polling/article71764890.ece",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPczdXRGl4anQxcURJX3FGOHAzSTYycXAtTGhmOHRwbWNUVWZYYUlPVzBvenhPSlR5VXJDSFFWd1I3ZXdiZzB5RXAtU0NJa1ItNV9hVjhhLU10LWFLVzNvZzZiZU01X2wzYmt6Y2Y0TXUxOVU2S0U4bnlSM1l2UWJpWlVDSUdHZGItc1hqMnRHMmhId19xN3lCTGhUX29tN1Jpb0ZUX3dwaFNkTHZFYzBRSlRvOFhWdndJYmhuLWk0QWhuTDNrckhwX3NreXVfYkFRcjYxSUJQVGZ0c19lZ3BNdEV1ZmMybngzQUxBSzhncW0wNU5wTHVSbmpQNUFRRjNYbEZMQzJzQXNRYkpRd0RRdml0WktHVHdJSEHSAaACQVVfeXFMTTlXekl5UjFzNjBxZi1zTzBlRUZWMFBSdWhvc0hLS3l5Vmx2Um9TLTVQNy05eXlZdDNrbXRzOElRLWlRbnp3QWhHUUpnRUFXTC1vUFZzdm1mV1c4RENablpjQWZJY2ZJUU5Ca0ZrZlVTOVZMY2VaRWR3UjlXSXFqNlA1bS1qV1VyRkFYS2R3cjZySWtqQlEyZGt3V3RFUkpGa3B3LVRLUENTTjR4eTZYX2hDd2FVZHczNWRTb0g1NGpLa3hHTEx0QmxfYU95VFVPSndKOTd6Y0xmSWEwNVB2aWpQVXRTSjZiSF9kQWhWeWRfTmU1cUlSS3lzTGtnaTRUX2V0aFBtSWl3cHBoS1A5bHFpeDA0THN2YTdPMEI1X2dj?oc=5",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/khammam-mp-sanctions-3420-lakh-from-mplads-funds-for-38-hand-pumps/article71765301.ece",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcERMbDlUdzlYN2hERjA1WHZZTEFjbnV6UDlEaG9hYlBXdFNGSTVFUXpXUG1IaHZpcUpIejA0bmdrdWRUWS1BUFZaUklfWDN6emZDZWRIUG4wSVdHdThjMHpCVVd5VEhoTG9qS05EaVRJRElZWE5zb29UMWIzcnRaZWw5OC1tdDRMTU56eGNmTGw0ZWZwRkFQZkZWdVVEQzVBRUl2U3BMQzJFdjZDLUF1YjVFdnBNQ0pHcGRhMFd5cVBoUdIBxwFBVV95cUxNU0JXY1NZQ1p0ZUM1ZzU1aXVSWGVPaGdqMncwT3hxWWE3WEFoMTNnOFJJbk9RY29RZGJ3LVp2TmhGOWxuSXhYWjhhMjBRU2ZZNEU4LTRxNFFnSVFHb2dxWDJIZXJWUDk1ZEotbW8wMC0xVE9ZX2FyWEEtNGM0Mzh2UGJnanJPVHRrTWNSLUxKN1BYTTZmbml0bndWZjZ3MHdNZ3pTVWpkVC1TajRPRzNXMFlhb01aRlllRE1NbVBwcktTeXhaOGow?oc=5",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRVZyM3E3VEoyMlJ1SXN5a0lfbld1anF4TDlvdGUtUzNXeUtzSF94bnJSUFRuNkFDXy1VejRKUGZIeGNKT1lCNE8xN1NzSWhkUjYxZ0QxNUJDVnZMaWVPcG1xZWRYSjhORnFFUG5TcUNFM1dKaWMwOHl6WE1nNWJDS19hR1diVW44a2RiUVBSZHM1dUxmcDVtX0Y1eUlSRC1iTlcyd1h4N2JaSzJ2VVZDUEZ4YmgxNG1ZVVJBbUZVTQ?oc=5",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYVlIbEZ4MkE0LVJrMUhwMUZwUHo0dm1mZTZoWUdpd05TRmNUMzJtYWxIczVzQkI3SzVxcl9kTWlLcjFqV2MtVmhNQ1huSzBfdjN1RXQxTjNOcUx0aHFVcUtqenI5UnRLRnlXTGJpRDJzd0ppaDRlUjJ4cTlvQlZlR2dEazdUcWREcXFXbm5mNFFkRjNkb0FCTkRhWUJGdHkxMGdqNGtaTDd1elM3YXEyazJDOHZ6c3J3OEVXcDRkay1yNlJYcFUzSFRIMG5BdnVLX3ZRTFpqcnFOd9IB3wFBVV95cUxPWGRJTVlxXzFHXzFRZXRUSXg4NkxJZlQ3dlNwTlJVVG5CT2xMWmI2VWZnUExFdGVjOWVlRldjbTBjbU1xTXdUbE5pLVRQcmZ1aERfUzZtQ2xGcEZWOEdGbTR0YTNiTmJKVTJBSm9mTTl1SXY1a1E1dmtaTWhGT1hOQkNiYjFZdDcxOG5DZDVkTFNDMFpHYkpRV2c0SUhERVpxV1o1Y0s4TWV3YTNuaU5KTVZfNmx4TWlYT3MwMTF6MEhMZUdrWlF6akJkdHlCb3VwMWpvOFRJTGZuUWpKSFRF?oc=5",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdW5ZRUpyUWhSQmo4a2JXaG0wQ3o1bHFJY2ZSNU8wcDRETVNKWEppdDdPOGRwN1FxX2JiS2NFVHFsNldOYmtDSVFGc0dWWFVOS29DazZLS2gwb1h5aHpxWFZhWUJFcHEwcWdxUXZPQ0loUTVLbndsS1VMRExBTS1oOXh3YWlNVThvVkp3RnUtLXRYUFZFdW1SNlJnUFB5cDA1YmZiSnpOZkZFb0w5WXdSeDEzUjRmUEdkcEcybUVoNNIBxgFBVV95cUxNTEJQc0hmUnJSanZqNDVPbzdnUlB2Y2pNeF9oM2xtbmo0OWZaSXBGUW9iV0F0Ukx2NVVxckR5Y1BHNEN5M0ZNZVpBd3VVN2s0WXpZRXVrSFE0S1BEckdvNUJkRUtXd2JSUDFlZjlXakFoLUREeDlxWHhTdjh0ajctMG1SZGRoUDEwbldhTWxiZnFfV05RQTJkZVgyV2dreTRFWU1WMGlGbEVUYUowS0kzcXRtMUhwbHBVWWxDNWJULWIxMnV0Tmc?oc=5",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXI1Q1lOQTRhMVkwYVFBbUFaR25Ia18xLU94TUVHc3RfZ1p3YmgxQ0hDZHF5MXota0NSdUZWN3hpeTI5QTVHVzVoMHNvU2NLMTN5eW93R085blpiREU1NGZDNTJhQUtiZGtIcm9OY1JMdjg1djl4dk01QkJ5UF80WEN2QWhQc05zZ2JQQjVjYlVWalY3OUtuaExuX0lPZjVyRnhnY3pB?oc=5",
+   "d": "2026-12-01",
+   "w": "2026-12-01T19:35:00+05:30"
   }
  ]
 }
