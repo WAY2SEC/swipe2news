@@ -3453,7 +3453,7 @@ const TOUR_KEY='mysTour1';
 
 /* owner's one-off flash card on the main screen (tools/announce.json → item.pop), shown once per reader (26 Nov 2026: trademark update) */
 async function annPop(){ try{
-  if($('annPop')||$('onb')&&!$('onb').hidden||$('mysTour')||(typeof tourPending==='function'&&tourPending())||view!=='home') return; // never on top of the My Swipe tour
+  if($('annPop')||$('onb')&&!$('onb').hidden||$('mysTour')||(typeof ntPending==='function'&&ntPending())||(typeof tourPending==='function'&&tourPending())||view!=='home') return; // never on top of the My Swipe tour
   const r=await fetch('tools/announce.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'}); if(!r.ok) return;
   const now=new Date(Date.now()+5.5*3600e3).toISOString().slice(0,16), q=new URLSearchParams(location.search).get('pop');
   const it=((await r.json()).items||[]).find(x=>x.pop&&(q?x.id===q:(now>=(x.from||'')&&now<=(x.to||'9999')&&!store.get('pop.'+x.id,0))));
@@ -3500,6 +3500,80 @@ function startTour(force){
   document.body.appendChild(o); requestAnimationFrame(()=>o.classList.add('on'));
   try{ store.set(TOUR_KEY,Date.now()); const u=new URL(location.href); if(u.searchParams.has('mys')){ u.searchParams.delete('mys'); history.replaceState(history.state,'',u.pathname+u.search+u.hash); } }catch(e){} // once per phone: seen as soon as it shows, even if not finished
   addEventListener('resize',tourPlace); tourShow(0); return true; }
+/* ---------- "What's new" tour (owner, 1 Dec 2026) ----------
+   Shown once to readers who already had the app, the first time they open it after this update (until 8 Dec 2026 IST).
+   New readers get the welcome steps instead. Same spotlight look as the My Swipe tour (it reuses the #mysTour styles);
+   while it shows, the My Swipe tour and the daily pop-up wait. Steps whose part is not on the current card are skipped.
+   ?tour=new shows it again (for checking). GA4: tour_new {step, action: view | skip | done}. */
+const NT_KEY='newTour20261201', NT_UNTIL='2026-12-08T23:59:59+05:30';
+const NTX={
+ te:{tag:'కొత్తది',next:'తర్వాత',done:'సరే, అర్థమైంది',skip:'మూసివేయండి',s:[
+  ['✨ ఈరోజు Swipe2News కొత్తగా!','ఐదు చిన్న మార్పులు – 20 సెకన్లలో చూడండి.'],
+  ['కొత్త కింది బార్','‹ వెనక్కి · వార్త నంబర్ / My Swipe · ముందుకు › – అన్నీ ఒకే బార్‌లో.'],
+  ['ఒక్క టచ్‌లో','సేవ్ · ఫోటోగా డౌన్‌లోడ్ · షేర్ · నేరుగా WhatsAppకి.'],
+  ['పెద్ద అక్షరాలు','వార్త అక్షరాలు పెద్దగా, 60 పదాల సారాంశం పూర్తిగా కనిపిస్తుంది.'],
+  ['ఒకే లింక్','మూలం + పూర్తి వార్త – ఒక్క టచ్‌లో.'],
+  ['మా కొత్త లుక్','Know More. Scroll Less. – హ్యాపీ రీడింగ్!']]},
+ en:{tag:'What’s new',next:'Next',done:'Got it',skip:'Close',s:[
+  ['✨ Swipe2News is new today!','5 quick changes – take a 20-second look.'],
+  ['New bottom bar','‹ Previous · story count / My Swipe · Next › – all in one bar.'],
+  ['One tap away','Save · download as a photo · share · send straight to WhatsApp.'],
+  ['Bigger text','Story text is bigger, and the full 60-word summary always shows.'],
+  ['One link','Source + full story – in a single tap.'],
+  ['Our new look','Know More. Scroll Less. – happy reading!']]},
+ hi:{tag:'नया',next:'आगे',done:'समझ गया',skip:'बंद करें',s:[
+  ['✨ आज Swipe2News नया है!','5 छोटे बदलाव – 20 सेकंड में देखें।'],
+  ['नया नीचे का बार','‹ पिछली · ख़बर नंबर / My Swipe · अगली › – सब एक बार में।'],
+  ['एक टच में','सेव · फ़ोटो डाउनलोड · शेयर · सीधे WhatsApp पर।'],
+  ['बड़े अक्षर','ख़बर के अक्षर बड़े, 60 शब्दों का पूरा सार हमेशा दिखेगा।'],
+  ['एक लिंक','स्रोत + पूरी ख़बर – एक टच में।'],
+  ['हमारा नया रूप','Know More. Scroll Less. – पढ़ने का आनंद लें!']]}};
+const ntC=()=>cards[cur];
+const NT_STEPS=[
+  {el:()=>ntC(), big:1},
+  {el:()=>ntC()&&ntC().querySelector('.dock')},
+  {el:()=>ntC()&&[...ntC().querySelectorAll('.dock .ca.dact')]},
+  {el:()=>ntC()&&ntC().querySelector('.text .sum')},
+  {el:()=>ntC()&&ntC().querySelector('.srcfull')},
+  {el:()=>document.querySelector('header #homeLogo'), last:1}];
+let ntI=0, ntRect=null;
+function ntForce(){ try{ return new URLSearchParams(location.search).get('tour')==='new'; }catch(e){ return false; } }
+function ntPending(){ try{ return ntForce() || (!firstRun && !store.get(NT_KEY,0) && Date.now()<new Date(NT_UNTIL).getTime()); }catch(e){ return false; } }
+function ntGA(step,action){ try{ window.gtag&&gtag('event','tour_new',{step,action}); }catch(e){} }
+function ntBox(x){ const a=(Array.isArray(x)?x:[x]).filter(e=>e&&e.getClientRects().length); if(!a.length) return null;
+  const rs=a.map(e=>e.getBoundingClientRect()); const l=Math.min(...rs.map(r=>r.left)), t=Math.min(...rs.map(r=>r.top)), r=Math.max(...rs.map(r=>r.right)), b=Math.max(...rs.map(r=>r.bottom));
+  return {left:l,top:t,right:r,bottom:b,width:r-l,height:b-t}; }
+function ntPlace(){ const o=$('mysTour'); if(!o||!ntRect) return; const r=ntRect, pad=6, big=NT_STEPS[ntI]&&NT_STEPS[ntI].big;
+  const hole=o.querySelector('.trh'), bub=o.querySelector('.trb'), ar=o.querySelector('.tra');
+  Object.assign(hole.style,{left:(r.left-pad)+'px',top:(r.top-pad)+'px',width:(r.width+pad*2)+'px',height:(r.height+pad*2)+'px'});
+  const bw=Math.min(innerWidth-24,360); bub.style.width=bw+'px'; const bh=bub.offsetHeight;
+  if(big){ bub.style.left=((innerWidth-bw)/2)+'px'; bub.style.top=Math.max(12,(innerHeight-bh)/2)+'px'; ar.style.display='none'; return; }
+  ar.style.display=''; const below=r.top<innerHeight*0.45;
+  bub.style.left=Math.max(12,Math.min(innerWidth-bw-12,r.left+r.width/2-bw/2))+'px';
+  bub.style.top=(below?Math.min(innerHeight-bh-12,r.bottom+pad+46):Math.max(12,r.top-pad-46-bh))+'px';
+  ar.style.left=(r.left+r.width/2-14)+'px'; ar.style.top=(below?r.bottom+pad+6:r.top-pad-38)+'px'; ar.classList.toggle('up',below); }
+function ntEnd(how){ store.set(NT_KEY,Date.now()); ntGA(ntI+1,how); const o=$('mysTour'); if(o){ o.classList.remove('on'); setTimeout(()=>o.remove(),250); } removeEventListener('resize',ntResize); ntRect=null; }
+function ntResize(){ const st=NT_STEPS[ntI]; if(st) ntRect=ntBox(st.el()); ntPlace(); }
+function ntShow(i){ const o=$('mysTour'); if(!o) return; let st=NT_STEPS[i], box=st&&ntBox(st.el());
+  while(st&&!box&&!st.last){ i++; st=NT_STEPS[i]; box=st&&ntBox(st.el()); } // this card has no such part: skip the step
+  if(!st||!box){ ntEnd('done'); return; }
+  ntI=i; ntRect=box; const T=NTX[TLG()?'en':LG()]||NTX.te, [h,p]=T.s[i], n=NT_STEPS.length;
+  const b=o.querySelector('.trb');
+  b.innerHTML=`<div class="trt"><span>${esc(T.tag)} · ${i+1}/${n}</span><button type="button" class="trx" aria-label="${esc(T.skip)}">×</button></div><b>${esc(h)}</b><p>${esc(p)}</p>
+    <div class="trd">${NT_STEPS.map((_,k)=>`<i class="${k===i?'on':''}"></i>`).join('')}<button type="button" class="trn">${esc(st.last?T.done:T.next)}</button></div>`;
+  b.querySelector('.trx').onclick=()=>ntEnd('skip');
+  b.querySelector('.trn').onclick=()=>{ if(st.last){ ntEnd('done'); return; } ntShow(i+1); };
+  ntGA(i+1,'view'); ntPlace(); requestAnimationFrame(ntPlace); }
+function ntStart(){
+  if(!ntPending()||view!=='home'||!cards.length||$('mysTour')||$('annPop')) return false;
+  if(($('onb')&&!$('onb').hidden)||($('tut')&&!$('tut').hidden)) return false;
+  try{ mysWBClose(); }catch(e){}
+  const o=document.createElement('div'); o.id='mysTour'; o.className='ntour'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true');
+  o.innerHTML='<i class="trh"></i><i class="tra" aria-hidden="true"><svg viewBox="0 0 28 32" width="28" height="32"><path d="M14 2v24M4 17l10 11 10-11" fill="none" stroke="#F5A23A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></i><div class="trb"></div>';
+  o.addEventListener('click',e=>{ if(e.target===o){ const n=o.querySelector('.trn'); if(n) n.click(); } }); // tap on the dark area = next
+  document.body.appendChild(o); requestAnimationFrame(()=>o.classList.add('on'));
+  try{ store.set(NT_KEY,Date.now()); if(ntForce()){ const u=new URL(location.href); u.searchParams.delete('tour'); history.replaceState(history.state,'',u.pathname+u.search+u.hash); } }catch(e){} // once per phone
+  addEventListener('resize',ntResize); ntShow(0); return true; }
 /* ---------- Catch up and come back (owner, 26 Nov 2026) ----------
    1) The welcome-back card offers "from where you stopped" or "new stories"; choosing new stories remembers the reader's card (MYS.ret).
    2) The live "new stories" button while reading does the same.
@@ -4279,7 +4353,7 @@ async function load(){
     if(q.has('sharecard') && LIST[cur]){ const b=await timeout(prepCard(),8000); if(b) showCardImage(b, shareText(LIST[cur]), ''); } }
   else if(q.has('dates') && !load.done){ load.done=1; openDates(); }
   else if(q.has('saved') && !load.done){ load.done=1; setView('saved'); }
-  else if(!load.done && !qs){ load.done=1; setTimeout(()=>{ if(!startTour()) mysWelcome(); },700); } // first open after the update: My Swipe tour; later: welcome back (once a session)
+  else if(!load.done && !qs){ load.done=1; setTimeout(()=>{ if(ntStart()) return; if(!startTour()) mysWelcome(); },ntPending()?1500:700); } // first open after the update: My Swipe tour; later: welcome back (once a session)
 }
 load();
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible' && $('sheet').hidden && view==='home') load(); });
