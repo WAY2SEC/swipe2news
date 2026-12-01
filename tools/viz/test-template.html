@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swipe2News Look D Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: the app itself, nothing around it.
+   IDEA: a phone feed of infographic cards in Look D, swiped one at a time.
+   PICTURE: the cards; Share opens the real 1080-wide export.
+   COLOUR and TYPE: white cards on a warm grey ground, plum bar, category colours in charts.
+   LAYOUT: app bar, one card per screen, swipe sideways, bottom counter. */
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#F1EFEC;font-family:'Noto Sans Telugu',Inter,sans-serif;color:#24212A;overflow:hidden}
+.app{height:100%;max-width:480px;margin:0 auto;display:flex;flex-direction:column;background:#F1EFEC}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#fff;border-bottom:1px solid #EAE5E2}
+.bar img.i{width:36px;height:36px;border-radius:9px}.bar img.w{height:34px;width:auto}
+.bar .t{margin-left:auto;font:600 12px Inter;color:#4A0E3F;background:#F4ECF2;padding:4px 10px;border-radius:999px}
+.feed{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.feed::-webkit-scrollbar{display:none}
+.slot{flex:0 0 100%;scroll-snap-align:start;overflow-y:auto;padding:12px 12px 20px}
+.foot{display:flex;align-items:center;justify-content:space-between;padding:6px 12px 10px;background:#fff;border-top:1px solid #EAE5E2;font:500 13px Inter;color:#5F5A63}
+.foot button{all:unset;cursor:pointer;width:48px;height:44px;display:grid;place-items:center;color:#4A0E3F;font-size:22px;border-radius:12px}
+.foot button:focus-visible,.sz button:focus-visible{outline:2px solid #F5A23A}
+.sz{display:flex;gap:4px}.sz button{all:unset;cursor:pointer;min-width:44px;height:36px;display:grid;place-items:center;border-radius:10px;font:600 13px Inter;color:#4A0E3F;border:1px solid #E6DFE4}
+.sz button[aria-pressed=true]{background:#4A0E3F;color:#fff}
+.sheet{position:fixed;inset:0;background:rgba(20,10,18,.88);display:none;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;padding:16px;overflow-y:auto;z-index:9}
+.sheet.on{display:flex}
+.sheet .tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.sheet .tabs button,.sheet .x{all:unset;cursor:pointer;min-height:44px;padding:0 14px;border-radius:12px;background:#fff;font:600 14px Inter;color:#4A0E3F;display:flex;align-items:center}
+.sheet .tabs button[aria-pressed=true]{background:#F5A23A;color:#3A1A00}
+.sheet>p{margin:0;color:#fff;font-size:13px;text-align:center;max-width:420px}
+.pv{overflow:hidden;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,.35);flex:none}.pv>div{transform-origin:0 0;width:1080px}
+/* export frame */
+.xf{width:1080px;display:flex;flex-direction:column;font-family:'Noto Sans Telugu',Inter,sans-serif;overflow:hidden}
+.xf .xh{display:flex;align-items:center;gap:20px;padding:44px 64px 0}.xf .xh img.i{width:96px;height:96px;border-radius:22px}.xf .xh img.w{height:92px;width:auto}
+.xf .xh .d{margin-left:auto;font-size:26px;font-weight:500;text-align:right}
+.xf .xb{flex:1;display:flex;flex-direction:column;justify-content:center;gap:30px;padding:30px 64px}
+.xf .xc{font-size:28px;font-weight:600}.xf .xt{margin:0;font-size:58px;line-height:1.3;font-weight:700;text-wrap:balance}
+.xf .xp{margin:0;font-size:32px;line-height:1.55}.xf .xs{display:flex;justify-content:space-between;font-size:25px}
+.xf .xft{background:#4A0E3F;color:#FFFDF5;display:flex;align-items:center;gap:28px;padding:30px 64px}
+.xf .xft img{width:170px;height:170px;background:#fff;border-radius:16px;padding:12px}
+.xf .xft .a{font-size:38px;font-weight:700}.xf .xft .b{font-size:26px;opacity:.9;margin-top:6px;font-family:Inter}
+</style>
+<style id="s2ncss"></style>
+</head>
+<body>
+<div class="app">
+<div class="bar"><img class="i" src="__ICON__" alt=""><img class="w" src="__WM__" alt="swipe2news. Know More. Scroll Less."><span class="t">TEST · Look D</span></div>
+<div class="feed" id="feed" tabindex="0" aria-label="News cards, swipe sideways"></div>
+<div class="foot"><button type="button" id="pv" aria-label="Previous">‹</button><span id="ct">1 / 12</span><div class="sz" id="sz"></div><button type="button" id="nx" aria-label="Next">›</button></div>
+</div>
+<div class="sheet" id="sheet" role="dialog" aria-label="Share image preview">
+<div class="tabs" id="tabs"></div>
+<p>WhatsApp / Instagram: 1080 × 1440 · Status / Story: 1080 × 1920. Test only: the live app will save this image.</p>
+<div class="pv" id="pvbox"><div id="xbox"></div></div>
+<button type="button" class="x" id="close">మూసివేయండి · Close</button>
+</div>
+<script>__ENGINE__</script>
+<script>
+{
+const DATA=__DATA__;
+const IMG={wm:"__WMX__",icon:"__ICONX__",qr:"__QR__"};
+document.getElementById('s2ncss').textContent=S2NViz.CSS;
+const feed=document.getElementById('feed');let k=1,cur=0,H=1440;
+try{k=+localStorage.getItem('s2nk')||1}catch(e){}
+function draw(){const w=Math.min(window.innerWidth,480)-24;
+  feed.innerHTML=DATA.map((s,i)=>'<div class="slot">'+S2NViz.card(s,'D',{width:w,scale:k})+'</div>').join('');
+  feed.querySelectorAll('.s2n-act button').forEach((b,j)=>{const i=Math.floor(j/4),n=j%4;if(n>=2)b.addEventListener('click',()=>openShare(i))});
+  document.getElementById('sz').innerHTML=[[1,'aA'],[1.15,'aA+'],[1.3,'aA++']].map(([v,l])=>'<button type="button" data-k="'+v+'" aria-pressed="'+(v===k)+'">'+l+'</button>').join('');
+  document.querySelectorAll('#sz button').forEach(b=>b.addEventListener('click',()=>{k=+b.dataset.k;try{localStorage.setItem('s2nk',k)}catch(e){};draw();go(cur)}))}
+function go(i){cur=Math.max(0,Math.min(DATA.length-1,i));feed.scrollTo({left:cur*feed.clientWidth});ct()}
+function ct(){document.getElementById('ct').textContent=(cur+1)+' / '+DATA.length}
+feed.addEventListener('scroll',()=>{cur=Math.round(feed.scrollLeft/feed.clientWidth);ct()},{passive:true});
+document.getElementById('pv').addEventListener('click',()=>go(cur-1));
+document.getElementById('nx').addEventListener('click',()=>go(cur+1));
+feed.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+function xframe(s,Hh,kk){const T=S2NViz.theme('D',s.viz.cat);
+  const c=S2NViz.chart(s.viz,'D',{width:872,scale:kk,cat:s.viz.cat});
+  return '<div class="xf" style="height:'+Hh+'px;background:'+T.panel+';color:'+T.ink+'">'+
+   '<div class="xh"><img class="i" src="'+IMG.icon+'" alt=""><img class="w" src="'+IMG.wm+'" alt="swipe2news. Know More. Scroll Less."><div class="d" style="color:'+T.muted+'">'+s.time.replace(' · ','<br>')+'</div></div>'+
+   '<div class="xb"><div class="xc" style="color:'+T.catc+'">'+s.cat+'</div><h2 class="xt" style="color:'+T.head+'">'+s.h+'</h2>'+
+   '<div style="background:#fff;border:2px solid '+T.line+';border-radius:28px;padding:32px 40px;display:flex;flex-direction:column;gap:22px">'+
+   '<div style="display:flex;justify-content:space-between;gap:16px;align-items:center;font-size:30px;font-weight:600"><span>'+s.viz.title+'</span>'+S2NViz.statusChip(s.viz.status,2)+'</div>'+c.svg+
+   '<div style="font-size:23px;color:'+T.muted+';display:flex;flex-wrap:wrap;gap:4px 22px"><span>కాలం: '+s.viz.period+'</span><span>యూనిట్: '+s.viz.unit+'</span><span>ఆధారం: '+s.viz.source+'</span>'+(s.viz.note?'<span style="flex-basis:100%">'+s.viz.note+'</span>':'')+'</div></div>'+
+   '<p class="xp">'+s.summary+'</p><div class="xs" style="color:'+T.muted+'"><span>మూలం: '+s.src+'</span><span style="color:'+T.head+';font-weight:600">పూర్తి వార్త swipe2news.com లో →</span></div></div>'+
+   '<div class="xft"><div style="flex:1"><div class="a">మీ ఊరి వార్తలు మీ చేతిలో!</div><div class="b">Know More. Scroll Less. · swipe2news.com · @swipe2newsapp</div></div><img src="'+IMG.qr+'" alt="QR code to swipe2news.com"></div></div>'}
+function fit(box,s,Hh){for(let kk=3.4;kk>=1.3;kk-=0.1){box.innerHTML=xframe(s,Hh,kk);if(box.firstChild.scrollHeight<=Hh+1)return}
+  for(let kk=2.2;kk>=1.2;kk-=0.1){box.innerHTML=xframe(s,Hh,kk);const p=box.querySelector('.xp');if(p)p.remove();if(box.firstChild.scrollHeight<=Hh+1)return}}
+let shareI=0;
+function openShare(i){shareI=i;document.getElementById('sheet').classList.add('on');renderShare()}
+function renderShare(){const sc=Math.min((window.innerWidth-32)/1080,(window.innerHeight-200)/H);
+  document.getElementById('tabs').innerHTML=[[1440,'WhatsApp · Instagram'],[1920,'Status · Story']].map(([h,l])=>'<button type="button" data-h="'+h+'" aria-pressed="'+(h===H)+'">'+l+'</button>').join('');
+  document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>{H=+b.dataset.h;renderShare()}));
+  const box=document.getElementById('xbox'),pv=document.getElementById('pvbox');box.style.transform='scale('+sc+')';pv.style.width=1080*sc+'px';pv.style.height=H*sc+'px';fit(box,DATA[shareI],H)}
+document.getElementById('close').addEventListener('click',()=>document.getElementById('sheet').classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('sheet').classList.remove('on')});
+let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{draw();go(cur)},150)});
+draw();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{draw();go(cur)});
+}
+</script>
+</body>
+</html>
