@@ -937,6 +937,7 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .s2n .bkw .adisc{flex-basis:100%}
 /* headline: always one line (standard) — shrinks to fit, "…" only if a headline is still too long */
 .s2n .text h2.one{white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
+.s2n .text h2.two{white-space:normal!important;overflow:visible;text-overflow:clip;line-height:1.3!important;text-wrap:balance}
 
 /* number + meaning: one line, ONE font and size ("23+ మృతులు (అధికారుల ప్రకారం)"); number orange, words cream */
 .s2n .bkw{column-gap:7px!important}
@@ -1461,6 +1462,7 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 :root[data-fsz="l"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:21px!important}
 .story.s2n .text .more{display:none!important}
 .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{text-align:justify;text-justify:inter-word;hyphens:none;text-wrap:pretty}
+.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum.rag{text-align:start!important}
 .s2n .srow:has(.srcfull) .aic .ail{display:none!important}.s2n .srow:has(.srcfull) .aic .ais{display:inline!important}.s2n .srow:has(.srcfull) .srcb>small{flex:none}
 .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .srow{margin-top:auto!important;padding-top:6px}
 .s2n .srcb{display:flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto}
@@ -2558,9 +2560,18 @@ function spaceFill(c){ const sp=c.querySelector('.spacer[data-sp]'); if(!sp) ret
   if(!c.hidden && !spaceSeen.has(i+k)){ spaceSeen.add(i+k); try{ window.gtag&&gtag('event','space_view',{space:k}); }catch(e){} }
   a.onclick=e=>{ try{ window.gtag&&gtag('event','space_click',{space:k}); }catch(_){}
     if(!p.paid && SPACE_TX[p.k].view){ e.preventDefault(); setView(SPACE_TX[p.k].view); } }; }
+/* text standard (owner, 1 Dec 2026): story text is justified only when it looks even. If any line (except the last) would need
+   more than 15% of its width spread between words, the whole summary stays left-aligned instead – no wide gaps between words. */
+function sumAlign(sm){ if(!sm||!sm.textContent.trim()) return; sm.classList.remove('rag'); sm.style.textAlign='left';
+  const r=document.createRange(); r.selectNodeContents(sm); const W=sm.clientWidth; if(!W) { sm.style.textAlign=''; return; }
+  const L=[]; for(const q of r.getClientRects()){ if(q.width<1) continue; const k=Math.round(q.top); const l=L.find(x=>Math.abs(x.t-k)<4); if(l){ l.l=Math.min(l.l,q.left); l.r=Math.max(l.r,q.right); } else L.push({t:k,l:q.left,r:q.right}); }
+  L.sort((a,b)=>a.t-b.t); const box=sm.getBoundingClientRect(); let worst=0;
+  for(let i=0;i<L.length-1;i++) worst=Math.max(worst,(box.left+W-L[i].r)/W);
+  sm.style.textAlign=''; if(worst>0.15) sm.classList.add('rag'); }
 function oneLine(c){ const h=c.querySelector('.s2n .text h2'); if(!h) return; h.style.fontSize=''; h.classList.add('one');
   let f=parseFloat(getComputedStyle(h).fontSize); const w=h.clientWidth; if(!w) return;
   while(h.scrollWidth>w&&f>18){ f-=0.5; h.style.fontSize=f+'px'; }
+  h.classList.remove('two'); if(h.scrollWidth>w+1){ h.classList.remove('one'); h.classList.add('two'); h.style.fontSize='20px'; } /* text standard 1 Dec 2026: a headline is never cut with "…" */
   h.title=h.textContent; }
 function statFit(c){ const b=c.querySelector('.s2n .bkw'); if(!b) return; const a=b.querySelector('.stat'), l=b.querySelector('.statl'); if(!a||!l) return;
   a.style.fontSize=l.style.fontSize=''; ['white-space','display','-webkit-line-clamp','-webkit-box-orient','line-height'].forEach(k=>l.style.removeProperty(k)); let f=parseFloat(getComputedStyle(a).fontSize)||22;
@@ -2599,7 +2610,7 @@ function fit(c){ // make the card fit the screen: hide the least important parts
       /* the 60-word summary comes first: drop extras (key points, what next, why it matters) before cutting a single word of it */
       const ex5=[...tx.querySelectorAll('.kpts,.w3.nx,.w3.why,.w3l')]; ex5.forEach(e=>e.style.display=''); for(const e of ex5){ if(!over()) break; e.style.display='none'; }
       /* owner 1 Dec 2026: the 60-word summary must show in full – start big (18px) and step the font down until it all fits */
-      { const fs0=parseFloat(getComputedStyle(sm5).fontSize)||18; sm5.style.removeProperty('font-size'); let fz=fs0; /* short story: grow the text (up to 22px) to use the empty space */ if(!over()){ let g=fs0; while(g<22){ g+=0.5; sm5.style.setProperty('font-size',g+'px','important'); if(over()){ g-=0.5; sm5.style.setProperty('font-size',g+'px','important'); break; } } fz=g; } while(over()&&fz>15){ fz-=0.5; sm5.style.setProperty('font-size',fz+'px','important'); sm5.style.setProperty('line-height','1.5','important'); } }
+      { const fs0=parseFloat(getComputedStyle(sm5).fontSize)||18; sm5.style.removeProperty('font-size'); let fz=fs0; /* short story: grow the text (up to 20px; text standard 1 Dec 2026) to use the empty space */ if(!over()){ let g=fs0; while(g<20){ g+=0.5; sm5.style.setProperty('font-size',g+'px','important'); if(over()){ g-=0.5; sm5.style.setProperty('font-size',g+'px','important'); break; } } fz=g; } while(over()&&fz>15){ fz-=0.5; sm5.style.setProperty('font-size',fz+'px','important'); sm5.style.setProperty('line-height','1.5','important'); } }
       if(over()) c.classList.add('f60');
       if(over()){ const lh=parseFloat(getComputedStyle(sm5).lineHeight)||24; const room=sm5.offsetHeight-(tx.scrollHeight-tx.clientHeight)-2; const n=Math.max(2,Math.floor(room/lh));
         const mo5=tx.querySelector('.more'); if(mo5){ mo5.hidden=false; } const n2=Math.max(2,Math.floor((room-(mo5?mo5.offsetHeight+7:0))/lh));
@@ -2612,6 +2623,7 @@ function fit(c){ // make the card fit the screen: hide the least important parts
           let k=Math.max(1,have); sm5.style.webkitLineClamp=String(k); while(k<40){ sm5.style.webkitLineClamp=String(k+1); if(over()||sm5.offsetHeight<(k+1)*lh-4){ sm5.style.webkitLineClamp=String(k); break; } k++; }
           if(k<=have){ sm5.textContent=cut; if(ok){ sm5.style.display=''; sm5.style.webkitLineClamp=''; sm5.style.overflow=''; } else sm5.style.webkitLineClamp=String(n2); } }catch(e){} }
       else { const mo5=tx.querySelector('.more'); if(mo5) mo5.hidden=true; } }
+    try{ sumAlign(tx.querySelector('.sum')); }catch(e){}
     if(c===cards[cur] && window.fsPlace) setTimeout(fsPlace,0); return; }
   for(const t of ['t1','t2','t3','t4']){ if(!over()) break; c.classList.add(t); }
   /* still too tall (big phone font / long story): shorten the summary line by line, keep source + label + buttons visible */
