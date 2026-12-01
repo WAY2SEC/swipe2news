@@ -1433,7 +1433,7 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 :root[data-fsz="s"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:16.5px!important}
 :root[data-fsz="l"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:21px!important}
 .story.s2n .text .more{display:none!important}
-.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{text-align:justify;text-justify:inter-word;hyphens:none}
+.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{text-align:justify;text-justify:inter-word;hyphens:none;text-wrap:pretty}
 .s2n .srow:has(.srcfull) .aic .ail{display:none!important}.s2n .srow:has(.srcfull) .aic .ais{display:inline!important}.s2n .srow:has(.srcfull) .srcb>small{flex:none}
 .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .srow{margin-top:auto!important;padding-top:6px}
 .s2n .srcb{display:flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto}
@@ -1447,6 +1447,28 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 #homeLogo .lockup{height:37px;width:auto;display:block}
 :root[data-theme="dark"] #homeLogo .lockup{content:url(brand/wordmark-tagline-light-88.png)}
 @media (max-width:380px){#homeLogo .lockup{height:34px}#homeLogo .hicon{width:32px!important;height:32px!important}}
+
+/* owner 1 Dec 2026: single floating bottom bar (his picture) – replaces the button row + old dock on news cards */
+.s2n .cfoot.dock.dock2{display:flex!important;align-items:center;gap:4px;margin:6px 10px 8px!important;min-height:58px!important;padding:6px 8px!important;border-radius:30px;background:linear-gradient(180deg,#4A0E3F,#2E0827)!important;box-shadow:0 8px 22px rgba(46,8,39,.35);overflow:hidden}
+.s2n .cfoot.dock.dock2 .dprog{top:auto;bottom:0}
+.s2n .cfoot.dock.dock2 .dprev{flex:none;width:40px;height:40px}
+.s2n .cfoot.dock.dock2 .dcw{flex:none;margin:0;padding:2px 4px;align-items:center}
+.s2n .cfoot.dock.dock2 .dcount{font-size:12px}.s2n .cfoot.dock.dock2 .dcount b{font-size:15px}
+.s2n .cfoot.dock.dock2 .mysl{color:#F5A23A;font:800 10px/1 'Outfit',sans-serif;display:inline-flex;align-items:center;gap:2px}
+.s2n .cfoot.dock.dock2 .dsep{flex:none;width:1px;height:30px;background:rgba(255,253,245,.22);margin:0 2px}
+.s2n .cfoot.dock.dock2 .ca{all:unset;flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;color:#FFFDF5;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.s2n .cfoot.dock.dock2 .ca span{font:700 10px/1.1 'Noto Sans Telugu','Outfit',sans-serif;color:rgba(255,253,245,.92);white-space:nowrap}
+.s2n .cfoot.dock.dock2 .ca.sv.on svg{fill:#F5A23A;stroke:#F5A23A}
+.s2n .cfoot.dock.dock2 .ca.dwa{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#25D366;box-shadow:0 4px 12px rgba(37,211,102,.35);margin-left:2px}
+.s2n .cfoot.dock.dock2 .dnext{flex:none;width:42px;height:42px;padding:0;border-radius:50%;display:grid;place-items:center;margin-left:6px}
+.s2n .cfoot.dock.dock2 .dnext span{display:none}
+.s2n .cfoot.dock.dock2 .dhome,.s2n .cfoot.dock.dock2 .navtag{display:none!important}
+/* the old separate button row goes away where the bar carries the buttons */
+.story.s2n:has(.dock2)>.cacts:not(.jacts){display:none!important}
+/* cards without story buttons (jobs, promos…) keep only ‹ count › */
+.story.s2n:not(:has(>.cacts:not(.jacts))) .dock2 .dact{display:none!important}
+.story.s2n:not(:has(>.cacts:not(.jacts))) .dock2 .dcw{margin-right:auto}
+:root[data-theme="dark"] .s2n .cfoot.dock.dock2{background:linear-gradient(180deg,#3A0A31,#1E0519)!important}
 </style>
 </head>
 <body>
@@ -2377,11 +2399,19 @@ const NAV=(()=>{ try{ const q=new URLSearchParams(location.search).get('nav'); i
 const NAVTX={te:{prev:'మునుపటి',next:'తర్వాత',read:'పూర్తిగా చదవండి',front:'ముందు వైపుకు',home:'హోమ్',kp:'ముఖ్యాంశాలు'},en:{prev:'Previous',next:'Next',read:'Read more',front:'Back to front',home:'Home',kp:'Key points'},hi:{prev:'पिछली',next:'अगली',read:'पूरा पढ़ें',front:'सामने की ओर',home:'होम',kp:'मुख्य बातें'}};
 try{ localStorage.removeItem('w2s.dock'); const dv=new URLSearchParams(location.search).get('dock'); if(dv&&dv!=='a') document.documentElement.dataset.dock=dv; }catch(e){} // style A for everyone; ?dock=b|c only to look at the other styles
 const NT=k=>(NAVTX[TLG()?'en':LG()]||NAVTX.te)[k];
-function dockHTML(){ const ic=d=>`<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-  return `<div class="cfoot navf dock"><i class="dprog"></i>
-  <div class="dl"><button class="navp dprev" type="button" aria-label="${NT('prev')}">${ic('<path d="M15 6l-6 6 6 6"/>')}</button><span class="dcw" role="button" tabindex="0"><span class="dcount"></span><small class="mysl">${MYS_ICON}my swipe</small></span></div>
-  <div class="dc"><button class="navh dhome" type="button" aria-label="${NT('home')}">${ic('<path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/>')}</button><span class="navtag"><span class="tk"><span>swipe2news<i class="kd">.</i>&nbsp;&nbsp;·&nbsp;&nbsp;Know More<i class="kd">.</i> Scroll Less<i class="kd">.</i>&nbsp;&nbsp;·&nbsp;&nbsp;</span><span aria-hidden="true">swipe2news<i class="kd">.</i>&nbsp;&nbsp;·&nbsp;&nbsp;Know More<i class="kd">.</i> Scroll Less<i class="kd">.</i>&nbsp;&nbsp;·&nbsp;&nbsp;</span></span></span></div>
-  <div class="dr"><button class="navn dnext" type="button" aria-label="${NT('next')}"><span>${NT('next')}</span>${ic('<path d="M9 6l6 6-6 6"/>')}</button></div></div>`; }
+function dockHTML(){ const ic=(d,w)=>`<svg viewBox="0 0 24 24" width="${w||20}" height="${w||20}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  /* owner 1 Dec 2026: one floating bar – ‹ · count/MySwipe · Save · Download · Share · WhatsApp · › (the separate button row is gone, so the story text gets the room) */
+  const dl=({te:'డౌన్‌లోడ్',en:'Download',hi:'डाउनलोड'})[LG()]||'Download';
+  return `<div class="cfoot navf dock dock2"><i class="dprog"></i>
+  <button class="navp dprev" type="button" aria-label="${NT('prev')}">${ic('<path d="M15 6l-6 6 6 6"/>',18)}</button>
+  <span class="dcw" role="button" tabindex="0"><span class="dcount"></span><small class="mysl">${MYS_ICON}MySwipe</small></span>
+  <i class="dsep"></i>
+  <button class="ca sv dact" type="button" aria-label="${U('save')}">${ic('<path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>',19)}<span>${U('save')}</span></button>
+  <button class="ca dl dact" type="button" aria-label="${dl}">${ic('<path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>',19)}<span>${dl}</span></button>
+  <button class="ca sh dact" type="button" aria-label="${U('share')}">${ic('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>',19)}<span>${U('share')}</span></button>
+  <i class="dsep dact"></i>
+  <button class="ca wa dact dwa" type="button" aria-label="WhatsApp"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="#fff" d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.4 28.6l6.4-1.7A12.7 12.7 0 1 0 16 3.2zm0 23.2a10.5 10.5 0 0 1-5.4-1.5l-.4-.2-3.8 1 1-3.7-.2-.4A10.5 10.5 0 1 1 16 26.4zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3c.2.2 2.2 3.4 5.4 4.8 2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></button>
+  <button class="navn dnext" type="button" aria-label="${NT('next')}">${ic('<path d="M9 6l6 6-6 6"/>',20)}</button></div>`; }
 function navFootHTML(){ return `<div class="cfoot navf"><button class="navp" type="button" aria-label="${NT('prev')}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>${NT('prev')}</button>${NAV?`<button class="navh" type="button" aria-label="${NT('home')}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>${NT('home')}</button><span class="navtag"><span class="tk"><span>swipe2news<i class="kd">.</i>&nbsp;&nbsp;·&nbsp;&nbsp;Know More<i class="kd">.</i> Scroll Less<i class="kd">.</i>&nbsp;&nbsp;·&nbsp;&nbsp;</span><span aria-hidden="true">swipe2news<i class="kd">.</i>&nbsp;&nbsp;·&nbsp;&nbsp;Know More<i class="kd">.</i> Scroll Less<i class="kd">.</i>&nbsp;&nbsp;·&nbsp;&nbsp;</span></span></span>`:`<span>Know More<i class="kd">.</i> Scroll Less<i class="kd">.</i></span>`}<button class="navn" type="button" aria-label="${NT('next')}">${NT('next')}<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>`; }
 function footHTML(){ return NAV?dockHTML():navFootHTML(); }
 function footHTMLold(){ const l=LG(); return `<div class="cfoot"><span>Know More<i class="kd">.</i> Scroll Less<i class="kd">.</i></span><button class="pnext sw" type="button"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><b class="swl">${esc({te:'తర్వాత వార్త కోసం స్వైప్ చేయండి',en:'Swipe left for next story',hi:'अगली खबर के लिए स्वाइप करें'}[l])}</b><b class="sws">${esc({te:'స్వైప్ చేయండి',en:'Swipe left',hi:'स्वाइप करें'}[l])}</b></button></div>`; }
