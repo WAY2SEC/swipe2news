@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T16:35:00+05:30",
+ "cutoff": "2026-12-01T17:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-28T23:35:00+05:30/2026-11-29T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 6,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Night window. Lookback from 15:35 Nov 28. Feeds 04:45 IST (77/77 ok; 2790 uncovered, 823 TG/AP). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch opened. Published 6: Telangana Today + Siasat Borabanda murder-plot case six held (23:43, sensitive, confirmed, police-attributed, no names), Telangana Today + Oneindia LB Nagar Rs 3.20 cr house robbery (00:46, sensitive, confirmed), Deccan Chronicle + Siasat/PTI Revanth to Delhi on delimitation bill (23:42, confirmed), Deccan Chronicle NDSA first Polavaram inspection (00:12, single), Deccan Chronicle President Murmu winter stay expected Dec second week (23:20, single, forecast), Deccan Chronicle T-Works/Taiwan two MoUs (23:28, single). Duplicates: Keshampet three children (card 28 Nov), AP panchayat phase 2 polling (card 17:35), Legal AI Stack (card 17:05), Mahalakshmi gas Aadhaar (card 20:35). Skipped: Myanmar airstrikes (France 24 refused by robots, CTV/AFP body not readable; sensitive, not cross-checked). Not surfaced: Prakasam accident four dead (search returned only older accidents). Not attempted (left for next runs): Mancherial Karthika lamp death, Navodaya exam, NTR polling stations, Srikakulam theft recovery, Ongole dacoity arrests, bonded labour rescues, RRR south land acquisition, DGP Nizamabad, asst professor posts, Jalna-Tirupati trains, LA earthquake, and other overnight items. No district searches this run. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-29T05:05:00+05:30/2026-11-29T05:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 1,
    "gaps": "Lookback from 08:05 Dec 1. Feeds 16:23 IST (73/75 ok; 2925 events). add_repo tool not available; used existing clone. Typed feed URLs refused (PROVENANCE_REQUIRED); only search-returned links opened. Published 3: Ghatkesar commuters seek 4 more MMTS trains (TT 15:52, single, claim); India power use up 11% in Nov (Business Standard/PTI 15:48 + DH, NewsBytes); UN rights report on Israeli war crimes in Lebanon (Al Jazeera 14:47 + France 24, RTE; sensitive, claim). Skipped: Jagadish Reddy Krishna white paper (TT only, party claim – single source); Hyderabad carpenter-woman murder conspiracy (TT single, sensitive, not opened); Kurnool father-child death (TV9 single, sensitive); Estonia border (TT/Al Jazeera not opened); OHCHR and Deccan Herald (site errors). Review: Crisil FY27 GDP 7.3% (no publication time on Free Press Journal page). Delimitation Bill vote result not published: no opened page reported the result. No district searches."
+  },
+  {
+   "window": "2026-12-01T16:35:00+05:30/2026-12-01T17:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 4,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 08:35 Dec 1. Feeds 16:47 IST (74/77 ok; UN News, district:Mancherial, district:East Godavari:en failing; 3038 events, 186 uncovered+unseen first seen since 15:45). add_repo tool not available; used existing clone. WebFetch via fetch agent on searched links. Published 4: Khelo India torch relay flagged off (NewsMeter 15:56 + UNI 16:55, confirmed); KNRUHS PG free exit till Dec 6 (TT 16:29, single); MEA says India-US trade pact talks at advanced stage (Tribune/ANI 15:07 + Business Standard/PTI 16:55, confirmed); Kim-Xi talks in Beijing (Tribune/ANI 14:42, single). Single source, not published: HC quashes case against 4 over Sangareddy pro-Palestine protest (Siasat 16:44, court/protest – sensitive). Duplicate theme: Hans India AP/TG cold and drizzle (weather carded; IMD 12:55 release has no cold-wave warning for AP/TG). Skipped: AIRF Vijayawada convention (Andhra Jyothy page not found in search; only July notice). Not opened: UPI Kim visit (4xx). Delimitation Bill vote result not published: no search result reported it. Not attempted: Hyderabad student UAE honour (Siasat, not found), Khammam land re-survey (HMTV/Disha), Vizag Instamart vigilance raid (BigTV single), Khammam bus-tipper crash (Eenadu), Peddapuram gas stove shop blast (Andhra Jyothy), Seethakka on KTR (party claims), PIB Maharishi fellowship IIMR. No district searches; feed-driven."
   }
  ],
  "seen": [
@@ -8918,6 +8918,51 @@
    "url": "https://www.freepressjournal.in/business/crisil-raises-indias-gdp-growth-forecast-to-73-from-7-warns-of-inflation-and-cost-pressures-in-second-half",
    "d": "2026-12-01",
    "w": "review"
+  },
+  {
+   "url": "https://newsmeter.in/do-you-know/telangana-flags-off-khelo-india-youth-games-2026-with-torch-relay-across-33-districts-780400",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/sports/sports-telangana-kiyg-01spd12/263028",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/knruhs-announces-free-exit-for-pg-courses",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/bilateral-agreement/india-us-bilateral-trade-agreement-reaches-advanced-stage-as-talks-continue-in-delhi-mea",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.business-standard.com/amp/economy/news/india-us-trade-deal-at-advanced-stage-as-negotiators-hold-fresh-talks-mea-126120100762_1.html",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/bilateral-talks/chinese-president-xi-jinping-holds-talks-with-north-korean-leader-kim-jong-un",
+   "d": "2026-12-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.freepressjournal.in/world/diplomacy-takes-centre-stage-as-xi-jinping-meets-kim-jong-un-during-beijing-state-visit",
+   "d": "2026-12-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/hc-quashes-case-against-4-over-pro-palestine-protest-in-sangareddy-3591050/",
+   "d": "2026-12-01",
+   "w": "single-source"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/weather-alert-cold-wave-to-hit-ap-and-telangana-1147516",
+   "d": "2026-12-01",
+   "w": "duplicate"
   }
  ]
 }
