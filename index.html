@@ -2543,7 +2543,7 @@ function fit(c){ // make the card fit the screen: hide the least important parts
       /* the 60-word summary comes first: drop extras (key points, what next, why it matters) before cutting a single word of it */
       const ex5=[...tx.querySelectorAll('.kpts,.w3.nx,.w3.why,.w3l')]; ex5.forEach(e=>e.style.display=''); for(const e of ex5){ if(!over()) break; e.style.display='none'; }
       /* owner 1 Dec 2026: the 60-word summary must show in full – start big (18px) and step the font down until it all fits */
-      { const fs0=parseFloat(getComputedStyle(sm5).fontSize)||18; sm5.style.removeProperty('font-size'); let fz=fs0; while(over()&&fz>15){ fz-=0.5; sm5.style.setProperty('font-size',fz+'px','important'); sm5.style.setProperty('line-height','1.5','important'); } }
+      { const fs0=parseFloat(getComputedStyle(sm5).fontSize)||18; sm5.style.removeProperty('font-size'); let fz=fs0; /* short story: grow the text (up to 22px) to use the empty space */ if(!over()){ let g=fs0; while(g<22){ g+=0.5; sm5.style.setProperty('font-size',g+'px','important'); if(over()){ g-=0.5; sm5.style.setProperty('font-size',g+'px','important'); break; } } fz=g; } while(over()&&fz>15){ fz-=0.5; sm5.style.setProperty('font-size',fz+'px','important'); sm5.style.setProperty('line-height','1.5','important'); } }
       if(over()) c.classList.add('f60');
       if(over()){ const lh=parseFloat(getComputedStyle(sm5).lineHeight)||24; const room=sm5.offsetHeight-(tx.scrollHeight-tx.clientHeight)-2; const n=Math.max(2,Math.floor(room/lh));
         const mo5=tx.querySelector('.more'); if(mo5){ mo5.hidden=false; } const n2=Math.max(2,Math.floor((room-(mo5?mo5.offsetHeight+7:0))/lh));
