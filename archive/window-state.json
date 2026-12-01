@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T14:05:00+05:30",
+ "cutoff": "2026-12-01T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-28T21:05:00+05:30/2026-11-28T21:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 13:05 Nov 28. Feeds 21:18 IST (75/75 ok; 2771 uncovered, 812 TG/AP). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch opened. Published 2: Deccan Chronicle Baoli Art Sangam stepwell biennale Dec 1-Jan 10 (19:33, single, routine), Telangana Today Chinna Jeeyar certificates/Rs 2.27 lakh cheque at Nava women centre Paloncha (19:47, single, routine). Duplicates: HMDA auctions no bids (card 27 Nov), Krishna poll-duty absentees (card 27 Nov), Congress CMs delimitation meet (card 16:05). Skipped old: DC Medaram mini jatara Feb 17-20 (27 Sep; V6 19:49 copy not surfaced), TT Governor NSS anti-drug pledge (29 Oct; The Hindu 20:52 not surfaced). Single source (sensitive, not published): Siasat UoH Equal Opportunity Cell probing alleged casteist remarks by history professor (20:35). Not published: Pauri Garhwal Uttarakhand gorge accident 7 dead (Daily Jagran 16:58 + India TV; other state, no TG/AP link). Not surfaced/opened: The Hindu Jai Raj Ispat Kurnool (aggregators only), Disha Jagan-Amaravati counter (fetch error), HYDRAA DRF rescue (sensitive, single outlet), TT Burgudem train death (single, sensitive), V6 LB Nagar Rs 3.20 cr theft, The Hindu Nellore rice Rs 1.37 cr, Krishna organ donation, Kamchatka M6.7 quake (no outlet page). One district search only. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-28T21:35:00+05:30/2026-11-28T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 05:35 Dec 1. Feeds 13:58 IST (75/77 ok; 2905 events, 1049 uncovered+unseen in lookback, 223 TG/AP). add_repo tool not available; used existing clone. Published 4: Google plans hardware unit + logistics hub in Vizag after meeting Lokesh (AP7AM 13:27 + TV9 + 10TV; no MoU signing or investment figure reported); ED searches 3 premises in Warangal/Hyderabad in Naxal funding case (ThePrint-PTI 13:47 + Asianet-ANI 14:00; sensitive, accused not named, allegations attributed); Nellore corporation second prize IEEE Smart Cities Contest 2026 (DC 12:58 + AndhraPravasi; HMTV first reported 28 Nov - today's article is the minister's reaction); AP HC: 5+ years continuous absence = deemed resignation (Live Law 13:49, single, routine; teacher not named). Not opened (feed links refused by fetch, permission timed out): TT/Siasat Taipei-Delhi flights, TT Hyderabad boy Dhruv at Barca APAC Cup, Siasat 37 of 75 summit MoUs, TT KTR/BRS delimitation red line, TT Kishan Reddy on delimitation, TT farmers on drought programme; Kalinga TV ED story (site error). Not attempted: HC PG counselling relief, Sattupalli palm oil factory, Khammam CPI protest, Anantapur leopard, Vijayawada slum feature, world events. No district searches; feed-driven. Builder lang pages/index/sitemap.xml not committed."
+  },
+  {
+   "window": "2026-12-01T14:05:00+05:30/2026-12-01T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 06:05 Dec 1. Feeds 14:17 IST (74/75 ok, UN News failing; 2967 events, ~1100 uncovered+unseen in lookback). add_repo tool not available; used existing clone. Published 2: Bandlaguda murder - wife and associate arrested (Siasat 14:13 + IND Today 14:11, police press note; sensitive, confirmed, no names; new development of 27 Nov card, which is no longer in news.json); ACB surprise checks at RTC Hospital Tarnaka (DC 14:14, single, routine, no one named). Skipped as old: DC Rajendranagar agri-varsity VC protest (11 Nov), DC Metro Phase 2 (12 Nov), Siasat El Nino mild winter (12 Nov), DC Kotia polls (19 Oct), Hans Guntur poll arrangements (17 Nov). Not found by search: The Hindu El Nino Andhra winter (14:04), The Hindu Metro turns nine (12:33), ET Greenko Pinnapuram output (13:40), Indian Express HC PG counselling relief; site:thehindu.com searches rejected by proxy. District searches (Nizamabad, Khammam, Karimnagar, Guntur, Nellore, Mahabubnagar, Eluru/West Godavari, Medak/Sangareddy) returned only tag pages; DC Khammam/Nizamabad/Guntur listings had no 1 Dec items. Builder lang pages/index/sitemap.xml not committed."
   }
  ],
  "seen": [
@@ -8643,6 +8643,61 @@
    "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/continuous-5-year-absence-counts-as-deemed-resignation-for-govt-employees-andhra-pradesh-high-court-560745",
    "d": "2026-12-01",
    "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/bandlaguda-hammer-murder-wife-alleged-boyfriend-arrested-3590954/",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://indtoday.com/hyderabad-murder-wife-carpenter-held-in-bandlaguda-case/",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-acb-conducts-surprise-checks-at-rtc-hospital-in-tarnaka-2009710",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/rajendranagar-students-stage-midnight-protest-demand-case-against-agriculture-university-vc-prof-aldas-janaiah-2003386",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/hyderabad-old-city-metro-works-to-begin-soon-ajith-reddy-2003793",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/cold-spell-in-telangana-to-ease-up-el-nino-to-bring-mild-winter-3575823/",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-officials-to-hold-civic-polls-in-kotia-villages-despite-odisha-ministers-threats-1997267",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/guntur/elaborate-arrangements-for-mtmc-ponnuru-municipality-and-gram-panchayat-elections-in-guntur-district-collector-cm-sai-kanth-varma-1143011",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/bandlaguda-hammer-murder-wife-alleged-boyfriend-arrested-3590954/",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHhuOTE1YnZfWWdQSDdxTEJlTWxZZlpkZ0kwMi1KdGJvb0JFTENNQzlPU0VqOGtHX2VZSmdmSXNsbER4Q2FqcjdGOUVHVGNKZExobXMwTWlOdTRIZ2RjVERJWm5CWGRaNEtSZDhRSWNzNkJ3ZFd6X081amtPWEVDdEE1MlpzbmNKM0hHdDd1QTd5Z9IBlwFBVV95cUxNRWVXN0pFVXJOdWNpYjNndFhzMVBOSEZVemtIcEdMSXRtWmg2UnNMdjdqNENPYUtpTnhTS3ktMHd2NF96LVFjcXVwQUNkUVIyVExUMkNsQzQwSkNBeHpWWmk0WEJqX2RidWJ3Rk5ZOHV1OERCcUhDbkNlQXBnMWpkQWdaUElmZUlFalJtTjFvLW84TE8wQlow?oc=5",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTmdqYUVHSHhnUTRvTnFka09hQ1RzeWVxekhteDVkd0hmMV9mclNkVVJ0RzdLemhuYml5bm95NEhIbGhLU2E2aW1zZjl4cVoxOXMwT2EtMk80QWwtUTBsV2d1c1VZR01mWEdhd053aWdPMFN0WXBEdGRkTDlrYzk2dlhKMXBObG9EQUt6WmNRQVE5ak9fMzlVNHZXLWNGT01oVVhVNHJiU18xc3ZDMzdsZVR3Y0R6MHNHSjVEMk5wOUtOZllMcXM5UEFBc9IB0AFBVV95cUxOQVVpM0x6VFlXS2hwT2l5b3FyZ0xPVWhVN19rU1JraE9DZWt4MV9EYWFDVGsyOTlrUHcwVmJyUHQyeksxNUswRFc0OEE3c1drY2hDTi1NZllHSDF5UkVOdnEzdWpGTFlFb1p6STRsVnVNLTkyUzJlckZmOUQ1ejNVcjJIc1k2V2VlMER2Y3g4T1FpaHdkbGt6YWNBT1dtbThfckw4UDFncUVTeU9NQkdINk1EMkhYNW1xUW1lX3RVOTdHWTBCRzA2Mm9Ec01Pd2tJ?oc=5",
+   "d": "2026-12-01",
+   "w": "2026-12-01T14:35:00+05:30"
   }
  ]
 }
