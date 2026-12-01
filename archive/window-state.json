@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-01T05:05:00+05:30",
+ "cutoff": "2026-12-01T05:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-28T12:05:00+05:30/2026-11-28T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 4,
-   "review": 1,
-   "gaps": "Lookback from 04:05 Nov 28. Feeds 12:17 IST (75/75 ok; 2792 uncovered, 811 TG/AP; 260 recent events not yet seen). add_repo not available; used existing clone and web-fetch helper; only URLs surfaced by WebSearch open. Published 2: Telangana Today (IANS) weekly markets snap 4-week gain (11:52, single; FII inflows TT 11:13 folded in as duplicate), BBC/Yahoo + Anadolu Peru military helicopter crash 8 dead (09:49, confirmed, sensitive). Single source, not published: Telangana Today (PTI) Pawan Kalyan backs delimitation (11:13; Disha/ETV not opened, Eenadu refused), Andhrajyothy DGP Rs 75 lakh aid to 18 surrendered Maoists (11:47), Reuters Bisleri second unsafe sample (wire only; TT/PTI prosecution story not surfaced). Skipped old: DC Pawan delimitation (25 Mar 2026), TT Nagarkurnool spurious urea (Aug 2025), Adda247 TG 526 assistant professor posts (20 Nov), Telangana Tribune climate conclave (5 Nov). Review (no time): GKToday climate conclave Dec 7-9. Not opened: Sakshi Education 526 posts, Disha Pawan, NST/WAM/report.az Peru. Not surfaced: NewsMeter abortion-pill warning, Tribune ICT Academy-Google AP, Hyderabad Mail Khajaguda Rock Walk, Siasat streetlights. District searches (Nalgonda, Karimnagar, Guntur, Tirupati) returned only tag pages. Builder lang pages/index/sitemap reverted."
-  },
   {
    "window": "2026-11-28T12:35:00+05:30/2026-11-28T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 15:35 Nov 30. Feeds branch stale (last built 23:42 IST Nov 30, 77/77 ok; 2894 uncovered, 927 TG/AP) - used it for events up to 23:42 plus search fallback. add_repo tool not available; used existing clone. Only search-result links could be fetched (feed/typed URLs: PROVENANCE_REQUIRED). Published 6: Telangana Nov GST record Rs 4,794 cr (Deccan Chronicle 23:06, single); Raptadu attack survivor discharged (South First 22:12 + Pioneer 16:35 + Siasat, confirmed, sensitive, no names); Vizag water supply disruption Dec 1 (Yo! Vizag 18:58, single); Andhra University Making India Employable award (DC 23:21 + Hans India 02:36, confirmed); GHMC Prajavani 55 complaints (Siasat 17:39, single); Anthropic delays next AI model (TechCrunch 21:29 IST + Al Jazeera, confirmed). Duplicates: two Hyderabad children get AHDS drug (Siasat 19:51) = 15:05 card; Kim Jong Un enters China (SBS) = 07:35 Nov 30 card, not updated. Skipped outside lookback: India women hockey ACT title (Nov 28), Hyderabad cold wave (Siasat 10:14), DBN-Telangana BharatNet pact (Nov 6-7). Not opened (The Hindu/Telangana Today/Guardian direct links refused): Bhoodan Board PIL, inter-district swimming, Warangal hospital delay report, Warangal food inspector bribe (single source, sensitive), Governor at Jagtial, Telangana 9C cold, BC Commission quota, LA storm. No overnight (after 00:00 Dec 1) TG/AP stories found in search index. District searches: 0. Builder lang pages/index/sitemap not committed."
+  },
+  {
+   "window": "2026-12-01T05:05:00+05:30/2026-12-01T05:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 3,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 21:05 Nov 30. Feeds 05:18 IST (75/75 ok; 2911 uncovered, 920 TG/AP; most in-window events already handled by earlier editions). add_repo tool not available; used existing clone. WebFetch only via helper agent. Published 3: Telangana 23% rainfall deficit Jun-Nov (Deccan Chronicle 00:14, single); AP CID Rs 7 cr job fraud, no names (DC 23:15 + The420 05:04, confirmed, sensitive; outlets differ on names of arrested); Chabahar/Jask blasts (Siasat 00:57 + News.az, confirmed, sensitive). Single source, not published: Handri-Neeva canal two Adoni men missing at Pattikonda (Hans India 00:40; Eenadu copy not fetchable); southern Saudi explosions/Houthi claim (Siasat 01:27 only; APA hit was September; Al Jazeera 1 Dec liveblog refused). Skipped: Poniki seed germination (search hits are older articles). Not in search index: Rayalaseema final-phase panchayat polls (The Hindu), Governor at Jagtial mango units, TU contract faculty postcard protest (DC), Suryapet inmate SI story (TOI), Eenadu Kurnool/Kadapa items. District searches: 8 (Nalgonda, Nizamabad, Guntur, Tirupati, Warangal, Srikakulam/Vizianagaram, Karimnagar, Nellore/Ongole) - only tag pages, no dated stories. Builder lang pages/index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7208,6 +7208,41 @@
    "url": "https://www.communicationstoday.co.in/dbn-to-roll-out-amended-bharatnet-programme-in-telangana/",
    "d": "2026-12-01",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-records-23-rainfall-deficit-first-weak-monsoon-in-five-years-2009554",
+   "d": "2026-12-01",
+   "w": "2026-12-01T05:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cid-asks-victims-to-approach-it-in-7-crore-job-fraud-case-2009515",
+   "d": "2026-12-01",
+   "w": "2026-12-01T05:35"
+  },
+  {
+   "url": "https://the420.in/andhra-pradesh-cid-launches-hunt-in-%E2%82%B97-crore-job-fraud-racket-two-arrested/",
+   "d": "2026-12-01",
+   "w": "2026-12-01T05:35"
+  },
+  {
+   "url": "https://www.siasat.com/explosions-heard-in-irans-chabahar-jask-homes-damaged-3590620/",
+   "d": "2026-12-01",
+   "w": "2026-12-01T05:35"
+  },
+  {
+   "url": "https://news.az/news/explosions-reported-in-southeastern-iranian-cities-of-chabahar-and-jask",
+   "d": "2026-12-01",
+   "w": "2026-12-01T05:35"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/search-ops-launched-to-trace-two-men-swept-away-in-handri-neeva-canal-1147316",
+   "d": "2026-12-01",
+   "w": "single"
+  },
+  {
+   "url": "https://www.siasat.com/powerful-explosions-fires-reported-in-southern-saudi-arabia-3590642/",
+   "d": "2026-12-01",
+   "w": "single"
   }
  ]
 }
