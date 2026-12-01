@@ -937,6 +937,8 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .s2n .bkw .adisc{flex-basis:100%}
 /* headline: always one line (standard) — shrinks to fit, "…" only if a headline is still too long */
 .s2n .text h2.one{white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
+.s2n .text .gapad{position:relative;flex:none;margin:auto 0 0;--gx:0px;--gr:0px}.s2n .text .gapad .spb{color:#fff;background:var(--spg);text-decoration:none}
+.s2n .text h2.two{white-space:normal!important;overflow:visible;text-overflow:clip;line-height:1.3!important;text-wrap:balance}
 
 /* number + meaning: one line, ONE font and size ("23+ మృతులు (అధికారుల ప్రకారం)"); number orange, words cream */
 .s2n .bkw{column-gap:7px!important}
@@ -2528,6 +2530,11 @@ const SPACE_TX={
   en:['Today\'s Janadhwani e-paper','Ready by 5:30 am · read it like a paper','Read now'],
   hi:['आज का जनध्वनि ई-पेपर','सुबह 5:30 तक तैयार · अख़बार की तरह पढ़ें','पढ़ें'],
   link:()=>'/epaper/'},
+ gap:{ic:'📢',g:'linear-gradient(135deg,#2E0827 0%,#6E2361 100%)',ac:'#F5A23A',
+  te:['మీ వ్యాపారం, సేవకు ఇక్కడ ప్రచారం','📲 WhatsApp 70326 56422 · మమ్మల్ని సంప్రదించండి','సంప్రదించండి'],
+  en:['Promote your business or service here','📲 WhatsApp 70326 56422 · contact us','Contact us'],
+  hi:['अपने व्यापार या सेवा का यहाँ प्रचार करें','📲 WhatsApp 70326 56422 · हमसे संपर्क करें','संपर्क करें'],
+  link:()=>{ const l=TLG()?'en':LG(); return 'https://wa.me/'+CONFIG.TIP_WHATSAPP+'?text='+encodeURIComponent(((PC.ads[l]||PC.ads.te).q)); }},
  share:{ic:'🤝',g:'linear-gradient(135deg,#3B1C6E 0%,#5B2BA0 60%,#7A45C9 100%)',ac:'#E2D4FF',
   te:['Swipe2News ని 5 మందికి పంపండి','మీ వాళ్లకూ వేగంగా వార్తలు','WhatsAppలో పంపండి'],
   en:['Share Swipe2News with 5 friends','Short news you can check, for your people too','Share on WhatsApp'],
@@ -2558,9 +2565,39 @@ function spaceFill(c){ const sp=c.querySelector('.spacer[data-sp]'); if(!sp) ret
   if(!c.hidden && !spaceSeen.has(i+k)){ spaceSeen.add(i+k); try{ window.gtag&&gtag('event','space_view',{space:k}); }catch(e){} }
   a.onclick=e=>{ try{ window.gtag&&gtag('event','space_click',{space:k}); }catch(_){}
     if(!p.paid && SPACE_TX[p.k].view){ e.preventDefault(); setView(SPACE_TX[p.k].view); } }; }
+/* text standard (owner, 1 Dec 2026): story text is always a neat block (justified, edge to edge) but never with wide gaps between words.
+   The app tries the text a little smaller (down to 2px less, not below 15px) and with a hair of letter spacing, and keeps the setting
+   where every line (except the last) is fullest – so justify only has to add a little space between words. */
+function sumSlack(sm){ sm.style.textAlign='left'; const r=document.createRange(); r.selectNodeContents(sm); const W=sm.clientWidth, box=sm.getBoundingClientRect(); const L=[];
+  for(const q of r.getClientRects()){ if(q.width<1) continue; const k=Math.round(q.top); const l=L.find(x=>Math.abs(x.t-k)<4); if(l) l.r=Math.max(l.r,q.right); else L.push({t:k,r:q.right}); }
+  L.sort((a,b)=>a.t-b.t); let w=0; for(let i=0;i<L.length-1;i++) w=Math.max(w,(box.left+W-L[i].r)/W); sm.style.textAlign=''; return w; }
+function sumAlign(sm,over){ if(!sm||!sm.textContent.trim()||!sm.clientWidth) return; sm.classList.remove('rag'); sm.style.removeProperty('letter-spacing');
+  const f0=parseFloat(getComputedStyle(sm).fontSize)||18, sc=(w,f)=>w+(f0-f)*0.02; /* bigger letters win when the lines are about as full */
+  let best={w:sumSlack(sm),f:f0,ls:0}; best.s=sc(best.w,f0); if(best.w<=0.06) return;
+  for(let f=Math.min(20,f0+1.5); f>=Math.max(15,f0-2)-0.01; f-=0.25){ for(const ls of [0,0.15,0.3,-0.15]){
+    sm.style.setProperty('font-size',f+'px','important'); sm.style.setProperty('letter-spacing',ls+'px');
+    if(over&&over()) continue; const w=sumSlack(sm), v=sc(w,f); if(v<best.s-0.003) best={w,f,ls,s:v}; } }
+  sm.style.setProperty('font-size',best.f+'px','important'); sm.style.setProperty('letter-spacing',best.ls+'px'); }
+/* owner 1 Dec 2026: when a story card still has empty space under the text, it shows a "promote your business / contact us"
+   bar there (paid ads for the reader's district come first, when there are any). Nothing is shown when there is no room. */
+function gapAd(c,tx,over){ const old=tx.querySelector('.gapad'); if(old) old.remove(); const C=CONFIG.SPACE; if(!C||!C.on) return;
+  const sr=tx.querySelector('.srow'); if(!sr||!sr.previousElementSibling) return;
+  let prev=sr.previousElementSibling; while(prev&&(prev.hidden||getComputedStyle(prev).display==='none')) prev=prev.previousElementSibling; if(!prev) return;
+  const free=sr.getBoundingClientRect().top-prev.getBoundingClientRect().bottom-8; if(free<40) return;
+  const i=LIST.indexOf(LIST.find((x,k)=>cards[k]===c)), s=LIST[i]||{}; const pl=(prefs&&prefs.place)||'', now=Date.now();
+  const ads=(C.ADS||[]).filter(a=>(!a.until||now<new Date(a.until+'T23:59:59+05:30').getTime())&&(!a.places||!a.places.length||a.places.includes(pl)||a.places.includes(s.place)));
+  /* never next to sad or sensitive news: deaths, crime, accidents, disasters, court, fraud */
+  const sx=[s.cat,s.h,s.pic,s.en&&s.en.h,s.en&&s.en.cat].join(' ');
+  if(/మృతి|మరణ|హత్య|నేరం|ప్రమాద|ఆత్మహత్య|అత్యాచార|దాడి|అరెస్ట్|మోసం|కోర్టు|వరద|తుపాను|విషాద|condolence|crime|court|cyber|death|dead|died|killed|murder|accident|suicide|rape|assault|arrest|fraud|flood|cyclone|मौत|हत्या|हादसा|अपराध|गिरफ्तार/i.test(sx)) return;
+  const p=ads.length?{paid:ads[(i>>1)%ads.length]}:{k:'gap'};
+  const w=document.createElement('div'); w.className='gapad'; w.style.height=Math.min(free,132)+'px'; sr.before(w);
+  let ok=false; for(const size of ['full','slim','mini']){ w.style.height=Math.min(free,132)+'px'; w.innerHTML=spaceHTML(p,size); const el=w.firstElementChild; if(el.scrollHeight>el.offsetHeight+1) continue; w.style.height=el.offsetHeight+'px'; if(!(over&&over())){ ok=true; break; } }
+  if(!ok){ w.remove(); return; }
+  const a=w.querySelector('a'); if(a) a.addEventListener('click',()=>{ try{ window.gtag&&gtag('event','space_click',{space:p.paid?'ad:'+p.paid.id:'gap',at:'story'}); }catch(_){} }); }
 function oneLine(c){ const h=c.querySelector('.s2n .text h2'); if(!h) return; h.style.fontSize=''; h.classList.add('one');
   let f=parseFloat(getComputedStyle(h).fontSize); const w=h.clientWidth; if(!w) return;
   while(h.scrollWidth>w&&f>18){ f-=0.5; h.style.fontSize=f+'px'; }
+  h.classList.remove('two'); if(h.scrollWidth>w+1){ h.classList.remove('one'); h.classList.add('two'); h.style.fontSize='20px'; } /* text standard 1 Dec 2026: a headline is never cut with "…" */
   h.title=h.textContent; }
 function statFit(c){ const b=c.querySelector('.s2n .bkw'); if(!b) return; const a=b.querySelector('.stat'), l=b.querySelector('.statl'); if(!a||!l) return;
   a.style.fontSize=l.style.fontSize=''; ['white-space','display','-webkit-line-clamp','-webkit-box-orient','line-height'].forEach(k=>l.style.removeProperty(k)); let f=parseFloat(getComputedStyle(a).fontSize)||22;
@@ -2586,6 +2623,7 @@ function locFit(c){ const m=c.querySelector('.s2n .text .meta'); if(!m) return; 
 function srcFit(c){ const r=c.querySelector('.s2n .srow'); if(!r) return; r.classList.remove('tight','tight2'); const a=r.querySelector('.srcb a,.srcb b'); const cut=()=>a&&a.scrollWidth>a.clientWidth+1; if(cut()) r.classList.add('tight'); if(cut()){ r.classList.remove('tight'); r.classList.add('tight2'); } }
 function phShape(c){ c.querySelectorAll('.bnr img.ph').forEach(im=>{ const go=()=>{ const b=im.parentElement.getBoundingClientRect(); if(!im.naturalWidth||!b.height) return; const tall=im.naturalWidth/im.naturalHeight < b.width/b.height; im.classList.toggle('tall',tall); im.classList.toggle('wide',!tall); }; if(im.complete) go(); else im.addEventListener('load',go,{once:true}); }); }
 function fit(c){ // make the card fit the screen: hide the least important parts first
+  try{ c.querySelectorAll('.gapad').forEach(e=>e.remove()); }catch(e){}
   try{ phShape(c); }catch(e){}
   if(c.classList.contains('dly')){ try{ dlyFit(c); }catch(e){} return; }
   if(c.classList.contains('wxs')){ try{ wxFit(c); }catch(e){} return; }
@@ -2599,7 +2637,7 @@ function fit(c){ // make the card fit the screen: hide the least important parts
       /* the 60-word summary comes first: drop extras (key points, what next, why it matters) before cutting a single word of it */
       const ex5=[...tx.querySelectorAll('.kpts,.w3.nx,.w3.why,.w3l')]; ex5.forEach(e=>e.style.display=''); for(const e of ex5){ if(!over()) break; e.style.display='none'; }
       /* owner 1 Dec 2026: the 60-word summary must show in full – start big (18px) and step the font down until it all fits */
-      { const fs0=parseFloat(getComputedStyle(sm5).fontSize)||18; sm5.style.removeProperty('font-size'); let fz=fs0; /* short story: grow the text (up to 22px) to use the empty space */ if(!over()){ let g=fs0; while(g<22){ g+=0.5; sm5.style.setProperty('font-size',g+'px','important'); if(over()){ g-=0.5; sm5.style.setProperty('font-size',g+'px','important'); break; } } fz=g; } while(over()&&fz>15){ fz-=0.5; sm5.style.setProperty('font-size',fz+'px','important'); sm5.style.setProperty('line-height','1.5','important'); } }
+      { const fs0=parseFloat(getComputedStyle(sm5).fontSize)||18; sm5.style.removeProperty('font-size'); let fz=fs0; /* short story: grow the text (up to 20px; text standard 1 Dec 2026) to use the empty space */ if(!over()){ let g=fs0; while(g<20){ g+=0.5; sm5.style.setProperty('font-size',g+'px','important'); if(over()){ g-=0.5; sm5.style.setProperty('font-size',g+'px','important'); break; } } fz=g; } while(over()&&fz>15){ fz-=0.5; sm5.style.setProperty('font-size',fz+'px','important'); sm5.style.setProperty('line-height','1.5','important'); } }
       if(over()) c.classList.add('f60');
       if(over()){ const lh=parseFloat(getComputedStyle(sm5).lineHeight)||24; const room=sm5.offsetHeight-(tx.scrollHeight-tx.clientHeight)-2; const n=Math.max(2,Math.floor(room/lh));
         const mo5=tx.querySelector('.more'); if(mo5){ mo5.hidden=false; } const n2=Math.max(2,Math.floor((room-(mo5?mo5.offsetHeight+7:0))/lh));
@@ -2612,6 +2650,8 @@ function fit(c){ // make the card fit the screen: hide the least important parts
           let k=Math.max(1,have); sm5.style.webkitLineClamp=String(k); while(k<40){ sm5.style.webkitLineClamp=String(k+1); if(over()||sm5.offsetHeight<(k+1)*lh-4){ sm5.style.webkitLineClamp=String(k); break; } k++; }
           if(k<=have){ sm5.textContent=cut; if(ok){ sm5.style.display=''; sm5.style.webkitLineClamp=''; sm5.style.overflow=''; } else sm5.style.webkitLineClamp=String(n2); } }catch(e){} }
       else { const mo5=tx.querySelector('.more'); if(mo5) mo5.hidden=true; } }
+    try{ sumAlign(tx.querySelector('.sum'),over); }catch(e){}
+    try{ gapAd(c,tx,over); }catch(e){}
     if(c===cards[cur] && window.fsPlace) setTimeout(fsPlace,0); return; }
   for(const t of ['t1','t2','t3','t4']){ if(!over()) break; c.classList.add(t); }
   /* still too tall (big phone font / long story): shorten the summary line by line, keep source + label + buttons visible */
