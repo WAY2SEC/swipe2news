@@ -1,20 +1,20 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 40 to fix · 8 to look at · 0 fixed automatically
-- ERROR: #1 "తెలంగాణ సమ్మిట్‌తో లక్ష ఉద్యోగాలు": headline is too long for ONE line on the card (380px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+## news.json: 60 stories · 41 to fix · 8 to look at · 0 fixed automatically
+- ERROR: #1 "సమ్మిట్‌తో లక్ష ఉద్యోగాలే లక్ష్యం": headline is too long for ONE line on the card (380px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #2 "సిగ్నల్ లేని దారి తెస్తాం: సీపీ": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #3 "గాలి నుంచి తాగునీరు: సీఎం ఆరా": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #4 "ఖార్కివ్‌పై దాడి: 6 మంది మృతి": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #5 "ఎగవేత పరిమితి పెంపుకు ప్రతిపాదన": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #6 "ఏపీ జాలర్లకు 6 వరకు హెచ్చరిక లేదు": headline is too long for ONE line on the card (380px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #7 "సీజేఐ: హక్కులు మెజారిటీవి కావు": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #6 "6వ తేదీ వరకు వేటకు హెచ్చరిక లేదు": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #7 "హక్కులు మెజారిటీకి లొంగవు: సీజేఐ": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #9 "విదేశీ వర్సిటీలకు తెలంగాణ విధానం": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #10 "మాదాపూర్: 62 కట్టడాల కూల్చివేత": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #11 "ఐఓఏ అధ్యక్షుడిగా గగన్ నారంగ్": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #12 "ఎకరానికి ₹10 వేలు కోరిన రైతులు": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #15 "ఓయూలో హనీవెల్ శిక్షణ కేంద్రం": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #16 "ఓయూ క్రీడా పోటీల తేదీలు ఖరారు": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #17 "ఓయూ అథ్లెటిక్స్‌లో హయత్‌నగర్": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #17 "అథ్లెటిక్స్ విజేత హయత్‌నగర్ కాలేజీ": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #18 "కారిడార్ల భూమికి ₹835 కోట్లు": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #19 "డీలిమిటేషన్‌పై 6న కేబినెట్ భేటీ": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #22 "యంగిస్తాన్ వ్యవస్థాపకుడికి గుర్తింపు": headline is too long for ONE line on the card (414px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
@@ -28,7 +28,7 @@
 - ERROR: #39 "ఫాక్స్ సాగర్ పరిశ్రమలపై హైడ్రా సర్వే": headline is too long for ONE line on the card (414px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #40 "రాయలసీమ రైలు లైన్లపై కొత్త నివేదిక": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #42 "ఇన్వెస్ట్ తెలంగాణకు 150 బస్సులు": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #44 "జాతీయ చెస్‌లో సాయి శ్రీజ ముందు": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #44 "జాతీయ చెస్‌లో సాయి శ్రీజ గెలుపు": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #46 "హైదరాబాద్‌లో మరో 3 చోట్ల లులు": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #48 "ఖేలో ఇండియా పనులు 75% పూర్తి": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #49 "నాంపల్లిలో ట్రాఫిక్ కమాండ్ సెంటర్": headline is too long for ONE line on the card (380px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
@@ -36,13 +36,14 @@
 - ERROR: #51 "ఆరోగ్యశ్రీ ₹800 కోట్లు కోరిన వైద్యులు": headline is too long for ONE line on the card (426px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #52 "హైదరాబాద్‌కు 7 విదేశీ వర్సిటీలు": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #53 "సరూర్‌నగర్ చెరువు పనులు మొదలు": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #54 "చూపులేని 150 మందికి ఏఐ అద్దాలు": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #55 "ఖేలో ఇండియాకు ఓయూ ట్రాక్ సిద్ధం": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #56 "టై గ్లోబల్ బోర్డులో రాజేష్ పగడాల": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #58 "నిమ్స్ విద్యార్థినికి బంగారు పతకం": headline is too long for ONE line on the card (380px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #59 "పర్మిట్లపై సీఎంను కలిసిన ఆపరేటర్లు": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #60 "జియో, యాక్సెంచర్ కొత్త ఏఐ సంస్థ": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - CHECK: #4 "ఖార్కివ్‌పై దాడి: 6 మంది మృతి": picture line is long (38 letters) – keep stat + statl short so it fits one line
-- CHECK: #6 "ఏపీ జాలర్లకు 6 వరకు హెచ్చరిక లేదు": picture line is long (37 letters) – keep stat + statl short so it fits one line
+- CHECK: #6 "6వ తేదీ వరకు వేటకు హెచ్చరిక లేదు": picture line is long (37 letters) – keep stat + statl short so it fits one line
 - CHECK: #22 "యంగిస్తాన్ వ్యవస్థాపకుడికి గుర్తింపు": picture line is long (43 letters) – keep stat + statl short so it fits one line
 - CHECK: #30 "ఏపీ వైద్య పీజీలో 92% పాస్": picture line is long (36 letters) – keep stat + statl short so it fits one line
 - CHECK: #43 "పెన్షన్ దయ కాదు: హైకోర్టు": picture line is long (35 letters) – keep stat + statl short so it fits one line
@@ -51,5 +52,5 @@
 - CHECK: #56 "టై గ్లోబల్ బోర్డులో రాజేష్ పగడాల": picture line is long (36 letters) – keep stat + statl short so it fits one line
 
 ### Pictures needed (create in your image tool, send to Claude)
-- **Industry & Factories** – 4 story(ies), e.g. "తెలంగాణ సమ్మిట్‌తో లక్ష ఉద్యోగాలు". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
+- **Industry & Factories** – 4 story(ies), e.g. "సమ్మిట్‌తో లక్ష ఉద్యోగాలే లక్ష్యం". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
 - **Labour Strike / Workers' Protest** – 2 story(ies), e.g. "ట్యాంకర్‌ను ఆపిన ఈయూ నౌకాదళం". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Peaceful group of workers in helmets and work clothes gathered outside a factory or mine gate holding blank placards and plain red flags, seen from behind or at a distance. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents. Calm, non-violent. Top 15% plain plum sky. No readable text on placards, no faces in close-up, no logos, no watermark.
