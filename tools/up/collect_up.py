@@ -141,9 +141,13 @@ def main():
         e["dist"] = dists(e["title"] + " " + " ".join(x["desc"] for x in e["sources"]))
         e["n"] = len(e["sources"])
     events.sort(key=lambda e: (e["n"] >= 3, e["first"]), reverse=True)
+    # UP: Google News brings ~1,500 items a run; never let it push out the outlets' own feeds (real article links).
+    direct = [e for e in events if any(x["kind"] == "direct" for x in e["sources"])]
+    rest = [e for e in events if e not in direct]
+    events = sorted(direct + rest[:max(0, 450 - len(direct))], key=lambda e: (e["n"] >= 3, e["first"]), reverse=True)
     os.makedirs(out, exist_ok=True)
     ok = sum(1 for s in status if s["ok"])
-    json.dump({"updated": NOW.astimezone(WAT).isoformat(timespec="minutes"), "feeds_ok": ok, "feeds": len(status), "events": events[:300]},
+    json.dump({"updated": NOW.astimezone(WAT).isoformat(timespec="minutes"), "feeds_ok": ok, "feeds": len(status), "events": events[:600]},
               open(os.path.join(out, "latest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(sorted(status, key=lambda s: (not s["ok"], s["name"])), open(os.path.join(out, "status.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{ok}/{len(status)} feeds OK · {len(items)} stories in the last {KEEP_H} h · {len(events)} events · {sum(1 for e in events if e['n'] >= 3)} carried by 3+ outlets")
