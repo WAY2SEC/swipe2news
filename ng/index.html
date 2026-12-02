@@ -185,6 +185,8 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 .flash.on .fl-bar i{width:100%;transition:width 2.5s linear}
 .fl-bar span{position:relative}
 @media (prefers-reduced-motion:reduce){.flash,.fl-img{transition:opacity .2s}.flash.on .fl-bar i{transition:width 2.5s linear}}
+.meta .mcat{font:700 12.5px var(--ui);color:var(--plum)}
+.pic.has .shade{display:none}
 /* bottom dock – India style floating pill (owner, 2 Dec 2026) */
 .dock{position:relative;flex:none;display:flex;align-items:center;gap:6px;margin:6px 12px max(8px,env(safe-area-inset-bottom));padding:6px;background:var(--deep);border-radius:999px;box-shadow:0 8px 22px rgba(46,8,39,.3);overflow:hidden}
 .dock:before{content:"";position:absolute;left:0;bottom:0;height:3px;width:var(--prog,0%);background:var(--apricot);transition:width .25s}
@@ -527,12 +529,12 @@ function card(s){
   const isNew=M.prevVisit&&new Date(s.pub).getTime()>M.prevVisit;
   const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), PIC=own?'/art/ng/'+esc(s.pic):(LK?'/art/ng/lib/'+LK:''), CR=own?s.cr:(LK?(LIB_AI.has(LK)?'AI-made picture':LIB_LOGO.has(LK)?'':'File photo'+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):'');
   return `<article class="card" id="card">
-    <div class="pic${PIC?' has'+(LIB_LOGO.has(LK)?' lg':''):''}">${PIC?`<picture><source srcset="${PIC}.webp" type="image/webp"><img class="ph" src="${PIC}.jpg" alt=""></picture>${LIB_LOGO.has(LK)?'':'<i class="shade"></i>'}${CR?`<span class="cr">${esc(CR)}</span>`:''}`:'<img class="mark" src="/art/logo.svg" alt="">'}<span class="pill">${esc(s.cat)}</span>
-      <div class="num"><b>${esc(s.stat)}</b><span>${esc(s.statl)}</span></div><i class="dot"></i></div>
+    <div class="pic${PIC?' has'+(LIB_LOGO.has(LK)?' lg':''):''}">${PIC?`<picture><source srcset="${PIC}.webp" type="image/webp"><img class="ph" src="${PIC}.jpg" alt=""></picture>${LIB_LOGO.has(LK)?'':'<i class="shade"></i>'}${CR?`<span class="cr">${esc(CR)}</span>`:''}`:'<img class="mark" src="/art/logo.svg" alt="">'}
+      <i class="dot"></i></div>
     <div class="body">
       <div class="ctl"><span>🕒 ${mins} min read</span><span class="sp"></span><button type="button" id="aa" aria-label="Text size">aA</button><button type="button" id="say" aria-pressed="false">▷ Listen</button><a class="rep" href="mailto:swipe2news@gmail.com?subject=${encodeURIComponent('Report – Nigeria story '+id)}&body=${encodeURIComponent('Story: '+s.h+'\n'+share+'\n\nWhat is wrong:\n')}" data-act aria-label="Report a problem with this story" title="Report a problem">⚑</a></div>
       <h1>${esc(s.h)}</h1>
-      <div class="meta"><span>${esc(when(s))}</span>${s.lbl?`<span class="lbl ${esc(s.lbl)}">${LBL[s.lbl]||esc(s.lbl)}</span>`:''}${isNew?'<span class="new">NEW</span>':''}</div>
+      <div class="meta"><span>${esc(when(s))}</span>${s.cat?`<span class="mcat">${esc(String(s.cat).replace(/^Nigeria\s*·\s*/,"")||s.cat)}</span>`:""}${s.lbl?`<span class="lbl ${esc(s.lbl)}">${LBL[s.lbl]||esc(s.lbl)}</span>`:''}${isNew?'<span class="new">NEW</span>':''}</div>
       ${s.wd?`<p class="wdn">⚠️ <b>Withdrawn.</b> ${esc((s.corr&&s.corr.en)||'This story was withdrawn because it could not be confirmed.')}</p>`:`<p class="sum">${esc(s.p)}</p>`}
       ${!s.wd&&s.corr&&s.corr.en?`<p class="corr">✏️ <b>Corrected ${esc(s.corr.at||'')}:</b> ${esc(s.corr.en)}</p>`:''}
 </div>
