@@ -1,20 +1,7 @@
 {
 "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
-"cutoff": "2026-12-02T07:05:00+05:30",
+"cutoff": "2026-12-02T07:35:00+05:30",
 "runs": [
-{
-"window": "2026-11-29T14:05:00+05:30/2026-11-29T14:35:00+05:30",
-"status": "completed-with-gaps",
-"eligible": 4,
-"published": 2,
-"late": 2,
-"sensitive": 0,
-"corrected": 0,
-"duplicates": 4,
-"skipped": 4,
-"review": 0,
-"gaps": "Lookback from 06:05 Nov 29. Feeds 14:17 IST (75/75 ok; 2714 uncovered, 734 TG/AP). add_repo not available; used existing clone and web-fetch helper. Published 2: Nizamabad DGP review (Hans 07:25 + HMTV 28 Nov, confirmed); Cyberabad 70,000 dead ends (NewsMeter 13:14, single). Duplicates already on app though feed said uncovered: LB Nagar Rs 3.2 cr robbery, Tangutur toll accident, Mahalakshmi gas Aadhaar, India 246 all-out Test. Skipped: AP phase-2 panchayat polls (no final turnout/results on pages read, incidents already on 10:05 card), cold-wave articles (TT 26 Oct, Hyderabad Mail Nov 2025, Munsif undated), Deeksha Diwas (only previews; preview card exists). Not surfaced by search: egg racket (NDTV), Governor cycle rally, strays free care, 526 asst professors, Sircilla elderly woman death (single). Builder lang pages/index/sitemap reverted."
-},
 {
 "window": "2026-11-29T14:35:00+05:30/2026-11-29T15:05:00+05:30",
 "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
 "skipped": 1,
 "review": 0,
 "gaps": "Lookback from 22:35 Dec 1. Feeds 06:44 IST (77/77 ok; 2963 events, 861 TG/AP uncovered). add_repo tool not available; used existing clone. Published 2: HMDA Khanamet plots auction Dec 14 (Hans 00:58, single); Delhi Toofans beat Telugu Black Hawks 3-1 (Telangana Today 01:09, single). Single source (sensitive, not published): Lokesh orders police in Kotia (DC 00:00; Statesman refused, OrissaPost page is from 3 Nov). Duplicates of earlier cards: Nirmal workers HC, TG 26 districts HIV Surakshit, SIR deadline Dec 5, summit security, Andaman low, petrol sales, AP panchayat 3rd phase, health hub. Not opened: feed URLs typed directly are refused in cloud (The Hindu 12 industrial policies, The Hindu Vasantham Vizag, France24/Guardian California storm, Al Jazeera UNGA vote); searches found no page for AP HC EWS certificates (TOI), DRDO chief (The Hindu), TG second richest (DC), 64% degree seats (TOI), Jaggaiahpet tiger (Hans), Godavari water (Hans). Those stay unseen for the next run."
+},
+{
+"window": "2026-12-02T07:05:00+05:30/2026-12-02T07:35:00+05:30",
+"status": "completed-with-gaps",
+"eligible": 7,
+"published": 5,
+"late": 5,
+"sensitive": 2,
+"corrected": 0,
+"duplicates": 0,
+"skipped": 2,
+"review": 0,
+"gaps": "Lookback from 23:05 Dec 1. Feeds 07:17 IST (75 ok; 2786 events, 805 TG/AP uncovered). add_repo tool not available; used existing clone. Published 5: LS passes delimitation/women's quota bills 363-166 (Hans 03:45 + Outlook, Daily Excelsior; confirmed, sensitive); Adoni father booked for 4-yr-old daughter's death (Hans 03:28 + ETV, TV9; confirmed, sensitive, no names); Pulichinthala crocodile dies in net (DC 00:55, single); International tribal summit at Global Summit (DC 00:23 + Hans 04:30; dates differ Dec 7-8 vs 7-9, country count differs - both attributed); 3 lakh women to welcome Modi in Tirupati Dec 4 (Hans 01:22 + DC). Skipped old: commercial LPG +Rs20 (Dec 1 daytime). 8 district searches (Nalgonda, Karimnagar/Warangal, Nizamabad/Adilabad, Srikakulam/Vizianagaram, Guntur/Nellore/Kadapa, Khammam/Mahabubnagar/Siddipet, Khammam TE, Anantapur TE) returned only tag pages, no new articles. Not attempted (time): TG SAFE bakery raids (10TV), Mahalakshmi gas (10TV), Illuru 450 voters HC (DC), India-Bangladesh 1971 remarks, SC DGP norms (Hans), Kamareddy tipper minor (single, sensitive)."
 }
 ],
 "seen": [
@@ -8348,6 +8348,66 @@
 "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/lokesh-orders-police-deployment-in-kotia-to-protect-tribal-residents-2009874",
 "d": "2026-12-02",
 "w": "single"
+},
+{
+"url": "https://www.thehansindia.com/news/cities/new-delhi/7-months-after-defeatls-adopts-delimitation-bill-1147691",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://outlookindia.com/national/delimitation-bill-passed-latest-update-50-percent-lok-sabha-seat-increase-womens-reservation-2026",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://www.dailyexcelsior.com/ls-passes-delimitation-linked-womens-quota-bill-after-drama-india-bloc-split",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://www.thehansindia.com/news/cities/kurnool/father-accused-of-killing-four-year-old-daughter-with-cyanide-1147688",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://www.etvbharat.com/te/state/a-father-murdered-his-daughter-by-giving-cyanide-to-her-due-to-disputes-with-wife-aps26120102293",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://tv9telugu.com/andhra-pradesh/kurnool-father-allegedly-kills-4-year-old-daughter-by-mixing-cyanide-in-water-confesses-after-a-month-in-adoni-1970854.html",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://www.deccanchronicle.com/southern-states/telangana/crocodile-caught-in-fishermens-net-dies-at-pulichinthala-2009901",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://www.deccanchronicle.com/southern-states/telangana/international-tribal-summit-to-be-part-of-global-summit-2009889",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://www.thehansindia.com/news/cities/hyderabad/international-tribal-fest-to-hog-limelight-at-global-summit-1147698",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://www.thehansindia.com/news/cities/tirupathi/3-lakh-women-to-give-grand-welcome-to-modi-in-tirupati-1147631",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/3-lakh-women-to-welcome-modi-in-tirupati-on-dec-4-2009808",
+"d": "2026-12-02",
+"w": "published"
+},
+{
+"url": "https://www.businesstoday.in/latest/economy/story/commercial-lpg-price-hike-december-2026-19-kg-cylinder-rates-570392-2026-12-01",
+"d": "2026-12-02",
+"w": "skipped"
 }
 ]
 }
