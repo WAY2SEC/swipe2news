@@ -1457,10 +1457,10 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 
 /* owner 1 Dec 2026: no heading on the photo, bigger story text, one link (source + full story), no empty gap above the buttons */
 .story.s2n.hasph .bkw .stat,.story.s2n.hasph .bkw .statl{display:none!important}
-.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:20px!important;line-height:1.55!important}
-@media (max-height:780px){.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:18.5px!important;line-height:1.52!important}}
-:root[data-fsz="s"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:18px!important}
-:root[data-fsz="l"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:22px!important}
+.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:18px!important;line-height:1.58!important}
+@media (max-height:780px){.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:17px!important;line-height:1.52!important}}
+:root[data-fsz="s"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:16.5px!important}
+:root[data-fsz="l"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:21px!important}
 .story.s2n .text .more{display:none!important}
 .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{text-align:justify;text-justify:inter-word;hyphens:none;text-wrap:pretty}
 .s2n .srow:has(.srcfull) .aic .ail{display:none!important}.s2n .srow:has(.srcfull) .aic .ais{display:inline!important}.s2n .srow:has(.srcfull) .srcb>small{flex:none}
@@ -1504,10 +1504,6 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .s2n .text .gapad .spb.mini .spi{width:24px;height:24px;font-size:13px;border-radius:7px}
 .s2n .text .gapad .spb.mini .spt b{font-size:12.5px;line-height:1.25}
 .s2n .text .gapad .spb.mini .spc{padding:5px 8px;font-size:11px}
-
-/* balanced, justified story lines (sumBalance) */
-.s2n .text .sum.bal .jl{display:block;text-align:justify;text-align-last:justify;white-space:normal}
-.s2n .text .sum.bal .jl.jlast{text-align-last:auto}
 </style>
 </head>
 <body>
@@ -2581,34 +2577,10 @@ function spaceFill(c){ const sp=c.querySelector('.spacer[data-sp]'); if(!sp) ret
 function sumSlack(sm){ sm.style.textAlign='left'; const r=document.createRange(); r.selectNodeContents(sm); const W=sm.clientWidth, box=sm.getBoundingClientRect(); const L=[];
   for(const q of r.getClientRects()){ if(q.width<1) continue; const k=Math.round(q.top); const l=L.find(x=>Math.abs(x.t-k)<4); if(l) l.r=Math.max(l.r,q.right); else L.push({t:k,r:q.right}); }
   L.sort((a,b)=>a.t-b.t); let w=0; for(let i=0;i<L.length-1;i++) w=Math.max(w,(box.left+W-L[i].r)/W); sm.style.textAlign=''; return w; }
-/* owner 2 Dec 2026 ("standard like image 1, not image 2"): balanced line breaks so justified lines never show wide gaps.
-   Words are measured, breaks chosen to keep every line about equally full (no extra lines), then each line is justified. */
-function sumBalance(sm,over){ try{ if(!sm||!sm.clientWidth||sm.style.webkitLineClamp) return false;
-  const full=sm.textContent.replace(/\s+/g,' ').trim(); if(!full) return false; const words=full.split(' '); if(words.length<6) return false;
-  sm.style.removeProperty('letter-spacing'); const cs=getComputedStyle(sm); const cv=sumBalance.c||(sumBalance.c=document.createElement('canvas').getContext('2d'));
-  cv.font=`${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`; const W=sm.clientWidth-parseFloat(cs.paddingLeft||0)-parseFloat(cs.paddingRight||0), lim=W-1;
-  const pr=document.createElement('span'); pr.style.cssText='position:absolute;left:-9999px;top:0;white-space:pre;visibility:hidden'; sm.appendChild(pr);
-  const mw=s=>{ pr.textContent=s; return pr.getBoundingClientRect().width; }; /* measured in the page itself (same font, spacing, shaping) */
-  const wd=words.map(mw), sp=mw('a a')-mw('aa'), n=words.length; pr.remove();
-  let g=1, lw=-sp; for(let i=0;i<n;i++){ if(lw+sp+wd[i]>lim&&lw>0){ g++; lw=wd[i]; } else lw+=sp+wd[i]; }
-  const best=new Array(n+1).fill(Infinity), brk=new Array(n+1).fill(0), cnt=new Array(n+1).fill(0); best[n]=0;
-  for(let i=n-1;i>=0;i--){ let w=-sp; for(let j=i;j<n;j++){ w+=sp+wd[j]; if(w>lim&&j>i) break; const last=j===n-1, sl=(W-w)/W, cost=(last?0:sl*sl*sl*1e4)+best[j+1]+40;
-    if(cost<best[i]||(cost===best[i]&&cnt[j+1]+1<cnt[i])){ best[i]=cost; brk[i]=j+1; cnt[i]=cnt[j+1]+1; } } }
-  if(!isFinite(best[0])||cnt[0]>g+1){ sumBalance.why='cnt '+cnt[0]+' g '+g; return false; } /* one extra line allowed when it removes wide gaps; over() below makes sure it still fits */
-  const L=[]; let mx=0; for(let i=0;i<n;i=brk[i]){ L.push(words.slice(i,brk[i]).join(' ')); if(brk[i]<n){ let w=-sp; for(let k=i;k<brk[i];k++) w+=sp+wd[k]; mx=Math.max(mx,(W-w)/W); } }
-  if(sumBalance.max&&mx>sumBalance.max) return false;
-  sm.innerHTML=L.map((l,k)=>`<span class="jl${k===L.length-1?' jlast':''}">${esc(l)}</span>`).join(' '); sm.classList.add('bal');
-  if((over&&over())||[...sm.children].some(x=>x.getClientRects().length>1||x.offsetHeight>parseFloat(cs.lineHeight)*1.5)){ sumBalance.why='fit'; sm.classList.remove('bal'); sm.textContent=full; return false; }
-  /* lines that are still loose: spread part of the space between letters, so word gaps stay small */
-  try{ const seg=window.Intl&&Intl.Segmenter?new Intl.Segmenter('te',{granularity:'grapheme'}):null; const pr2=document.createElement('span'); pr2.style.cssText='position:absolute;left:-9999px;top:0;white-space:pre;visibility:hidden';
-    [...sm.children].forEach((x,k,a)=>{ if(k===a.length-1) return; sm.appendChild(pr2); pr2.textContent=x.textContent; const w=pr2.getBoundingClientRect().width; pr2.remove(); const sl=W-w; if(sl/W<=0.07) return;
-      const nch=seg?[...seg.segment(x.textContent)].length:Math.round(x.textContent.length/2); const ls=Math.min(1.4,(sl*0.55)/Math.max(8,nch)); x.style.letterSpacing=ls.toFixed(2)+'px';
-      if(x.getClientRects().length>1) x.style.letterSpacing=''; }); }catch(e){}
-  sm.classList.add('bal'); return true; }catch(e){ return false; } }
 function sumAlign(sm,over){ if(!sm||!sm.textContent.trim()||!sm.clientWidth) return; sm.classList.remove('rag'); sm.style.removeProperty('letter-spacing');
   const f0=parseFloat(getComputedStyle(sm).fontSize)||18, sc=(w,f)=>w+(f0-f)*0.02; /* bigger letters win when the lines are about as full */
   let best={w:sumSlack(sm),f:f0,ls:0}; best.s=sc(best.w,f0); if(best.w<=0.06) return;
-  for(let f=f0; f>=f0-0.01; f-=0.25){ /* owner 2 Dec 2026: one text size for all cards – only letter spacing is tuned */ for(const ls of [0,0.15,0.3,-0.15]){
+  for(let f=Math.min(20,f0+1.5); f>=Math.max(15,f0-2)-0.01; f-=0.25){ for(const ls of [0,0.15,0.3,-0.15]){
     sm.style.setProperty('font-size',f+'px','important'); sm.style.setProperty('letter-spacing',ls+'px');
     if(over&&over()) continue; const w=sumSlack(sm), v=sc(w,f); if(v<best.s-0.003) best={w,f,ls,s:v}; } }
   sm.style.setProperty('font-size',best.f+'px','important'); sm.style.setProperty('letter-spacing',best.ls+'px'); }
@@ -2671,7 +2643,7 @@ function fit(c){ // make the card fit the screen: hide the least important parts
       /* the 60-word summary comes first: drop extras (key points, what next, why it matters) before cutting a single word of it */
       const ex5=[...tx.querySelectorAll('.kpts,.w3.nx,.w3.why,.w3l')]; ex5.forEach(e=>e.style.display=''); for(const e of ex5){ if(!over()) break; e.style.display='none'; }
       /* owner 1 Dec 2026: the 60-word summary must show in full – start big (18px) and step the font down until it all fits */
-      { const fs0=parseFloat(getComputedStyle(sm5).fontSize)||18; sm5.style.removeProperty('font-size'); let fz=fs0; /* owner 2 Dec 2026: the SAME text size on every card – no growing; spare room goes to the business-promotion bar (gapAd) */ while(over()&&fz>15){ fz-=0.5; sm5.style.setProperty('font-size',fz+'px','important'); sm5.style.setProperty('line-height','1.5','important'); } }
+      { const fs0=parseFloat(getComputedStyle(sm5).fontSize)||18; sm5.style.removeProperty('font-size'); let fz=fs0; /* short story: grow the text (up to 20px; text standard 1 Dec 2026) to use the empty space */ if(!over()){ let g=fs0; while(g<20){ g+=0.5; sm5.style.setProperty('font-size',g+'px','important'); if(over()){ g-=0.5; sm5.style.setProperty('font-size',g+'px','important'); break; } } fz=g; } while(over()&&fz>15){ fz-=0.5; sm5.style.setProperty('font-size',fz+'px','important'); sm5.style.setProperty('line-height','1.5','important'); } }
       if(over()) c.classList.add('f60');
       if(over()){ const lh=parseFloat(getComputedStyle(sm5).lineHeight)||24; const room=sm5.offsetHeight-(tx.scrollHeight-tx.clientHeight)-2; const n=Math.max(2,Math.floor(room/lh));
         const mo5=tx.querySelector('.more'); if(mo5){ mo5.hidden=false; } const n2=Math.max(2,Math.floor((room-(mo5?mo5.offsetHeight+7:0))/lh));
@@ -2684,10 +2656,7 @@ function fit(c){ // make the card fit the screen: hide the least important parts
           let k=Math.max(1,have); sm5.style.webkitLineClamp=String(k); while(k<40){ sm5.style.webkitLineClamp=String(k+1); if(over()||sm5.offsetHeight<(k+1)*lh-4){ sm5.style.webkitLineClamp=String(k); break; } k++; }
           if(k<=have){ sm5.textContent=cut; if(ok){ sm5.style.display=''; sm5.style.webkitLineClamp=''; sm5.style.overflow=''; } else sm5.style.webkitLineClamp=String(n2); } }catch(e){} }
       else { const mo5=tx.querySelector('.more'); if(mo5) mo5.hidden=true; } }
-    try{ const sb=tx.querySelector('.sum'); if(sb&&sb.classList.contains('bal')){ sb.textContent=sb.textContent.replace(/\s+/g,' ').trim(); sb.classList.remove('bal'); } const f0=parseFloat(getComputedStyle(sb).fontSize)||20; let okb=false; /* try the card size first; only if a line would still gap widely, go down by at most 1px */
-      for(const df of [0]){ if(df) sb.style.setProperty('font-size',(f0-df)+'px','important'); sumBalance.max=0; if(sumBalance(sb,over)){ okb=true; break; } }
-      sumBalance.max=0; if(!okb){ sb.style.setProperty('font-size',f0+'px','important'); if(!sumBalance(sb,over)) sumAlign(sb,over); }
-      /* balancing can free a line: bring back the "why it matters" box if it now fits */ for(const e of tx.querySelectorAll('.w3.why,.w3.nx')){ if(e.style.display==='none'){ e.style.display=''; if(over()) e.style.display='none'; } } }catch(e){}
+    try{ sumAlign(tx.querySelector('.sum'),over); }catch(e){}
     try{ gapAd(c,tx,over); }catch(e){}
     if(c===cards[cur] && window.fsPlace) setTimeout(fsPlace,0); return; }
   for(const t of ['t1','t2','t3','t4']){ if(!over()) break; c.classList.add(t); }
