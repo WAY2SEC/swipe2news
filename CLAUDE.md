@@ -21,3 +21,16 @@ The Swipe2News News Card Design System is locked. No future feature, bug fix, la
 - Any proposed change to the design system must first be shown to the owner as a separate preview, and must get the owner's approval.
 - Before committing any change to `index.html`, run `python3 tools/check_card_style.py`. It must print OK. Never run `--relock` without the owner's approval.
 - Never deploy card-layout changes to production before the owner approves the previews.
+
+## Telugu language (mandatory)
+
+Every Telugu headline, summary or caption — news, reporter stories, daily cards, pushes — must follow **[TELUGU_EDITORIAL_STANDARD.md](TELUGU_EDITORIAL_STANDARD.md)** (owner, 3 Dec 2026).
+
+Key points:
+- Simple, natural, correctly spelled Telugu for ordinary readers; no word-for-word translation.
+- Headline says who did what (about 5–10 words); no vague words, no clickbait, no unneeded English.
+- Never change facts: a proposal stays a proposal, an allegation stays an allegation; keep attribution.
+- Three passes before publishing (editor → proofreader → senior check against the source); unsure → don't publish, report it.
+- `tools/check_news.py` blocks and repairs known misspellings from `tools/telugu_spell.py`; add new recurring mistakes there.
+- Summary stays about 40 words (36–44) for the locked card design; do not change UI, fonts or alignment.
+

@@ -11,6 +11,12 @@ Exit code 1 when a story still has a blocking problem (ERROR), so the newsroom f
 import json, re, sys, os
 HARD_WORDS = {'పట్టివేత': 'పట్టుకున్నారు', 'స్వాధీనం': 'పట్టుకున్నారు', 'లభ్యం': 'దొరికింది', 'నిలిపివేత': 'ఆపేశారు', 'పునరుద్ధరణ': 'మళ్లీ మొదలు', 'ఉల్లంఘన': 'నిబంధనలు పాటించలేదు', 'తొలగింపునకు': 'తీసేయాలని', 'జననం': 'పుట్టారు', 'ఆచూకీ': 'దొరికింది / కనిపించలేదు', 'నిమిత్తం': 'కోసం', 'పరిశీలన': 'చూశారు / తనిఖీ', 'ప్రారంభోత్సవం': 'ప్రారంభం', 'శంకుస్థాపన': 'పనులకు పునాది', 'వేర్పాటు': 'విడిగా ఉన్న', 'ఉపసంహరణ': 'వెనక్కి తీసుకున్నారు', 'దుర్మరణం': 'మృతి', 'అస్వస్థత': 'అనారోగ్యం', 'ఆకస్మిక': 'హఠాత్తుగా', 'సమీక్షా సమావేశం': 'సమీక్ష'}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from telugu_spell import SPELL, FORMAL  # TELUGU_EDITORIAL_STANDARD.md (owner 3 Dec 2026)
+TE_FIELDS = ('h', 'p', 'stat', 'statl', 'why', 'next', 'cat')
+NO_WHO = re.compile(r'(పట్టుకున్నారు|పట్టారు|కూల్చేశారు|కూల్చారు)$')
+EN_WORDS = re.compile(r'(^|\s)(ప్లాన్|డిమాండ్|ఓకే)(\s|$)')
+TE_HITS = {}  # word -> count, written to tools/reports/telugu-errors.md
 PIC_RX = re.compile(r'^(c|o|i|n|s|cv|w|d|e|m)/([a-z0-9-]+)$')
 def pic_ok(pc):
     if pc == 'logo': return True  # owner 24 Nov 2026: no exact picture → our logo card
@@ -69,6 +75,29 @@ def check(d, fix=False):
         pl = len((s.get('stat') or '') + (s.get('statl') or ''))
         if pl > 34:
             warns.append(f'{tag}: picture line is long ({pl} letters) – keep stat + statl short so it fits one line')
+        # 2b) Telugu spelling and headline clarity (TELUGU_EDITORIAL_STANDARD.md)
+        for k in TE_FIELDS:
+            v = s.get(k)
+            if not isinstance(v, str): continue
+            bad = [w for w in SPELL if w in v]
+            for w in bad:
+                TE_HITS[w] = TE_HITS.get(w, 0) + 1
+            if bad and fix:
+                for w in bad: v = v.replace(w, SPELL[w])
+                s[k] = v; fixed.append(f'{tag}: spelling corrected in {k}: ' + ', '.join(f'{w}→{SPELL[w]}' for w in bad))
+            elif bad:
+                errs.append(f'{tag}: spelling mistake in {k}: ' + ', '.join(f'{w} → {SPELL[w]}' for w in bad))
+        h = (s.get('h') or '').strip(); p = (s.get('p') or '').strip()
+        if NO_WHO.search(h):
+            warns.append(f'{tag}: headline does not say WHO did it – e.g. "…పట్టుకున్న పోలీసులు" or "…వద్ద 9 కిలోల గంజాయి"')
+        if '..' in h or '!!' in h:
+            warns.append(f'{tag}: ".." / "!!" in the headline – use a comma')
+        m = EN_WORDS.search(h)
+        if m:
+            warns.append(f'{tag}: English word "{m.group(2)}" in the headline – say it in Telugu (ప్రణాళిక / కోరారు / ఆమోదం)')
+        fm = [f'{w} → {e}' for w, e in FORMAL.items() if w in h]
+        if fm:
+            warns.append(f'{tag}: bookish Telugu in the headline – say it simply: ' + '; '.join(fm))
         # 3) summary
         n = len(p.split())
         if not p:
@@ -200,6 +229,24 @@ def main():
             lines.append('\n### Pictures needed (create in your image tool, send to Claude)')
             for k, v, hits in pn:
                 lines.append(f'- **{v["title"]}** – {len(hits)} story(ies), e.g. "{hits[0][:50]}". Prompt: {v["prompt"]}')
+    if TE_HITS:
+        lines.append('\n### Telugu spelling mistakes found (add new ones to tools/telugu_spell.py)')
+        lines += [f'- {w} → {SPELL[w]}: {n}' for w, n in sorted(TE_HITS.items(), key=lambda x: -x[1])]
+        try:
+            log = 'tools/reports/telugu-errors.md'
+            old = open(log, encoding='utf-8').read().splitlines() if os.path.exists(log) else []
+            cnt = {}
+            for ln in old:
+                mm = re.match(r'^\| (.+?) \| (.+?) \| (\d+) \|$', ln)
+                if mm: cnt[mm.group(1)] = int(mm.group(3))
+            for w, n in TE_HITS.items(): cnt[w] = cnt.get(w, 0) + n
+            rows = ['# Telugu spelling mistakes caught (running count)', '',
+                    'Written by tools/check_news.py. Words that keep coming back need a newsroom rule, not only a fix.', '',
+                    '| wrong | right | times |', '|---|---|---|']
+            rows += [f'| {w} | {SPELL.get(w, "?")} | {n} |' for w, n in sorted(cnt.items(), key=lambda x: -x[1])]
+            open(log, 'w', encoding='utf-8').write('\n'.join(rows) + '\n')
+        except Exception:
+            pass
     out = '\n'.join(lines)
     print(out)
     if rep:
