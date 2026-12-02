@@ -7,9 +7,6 @@ on:
   schedule:
     - cron: '5,35 * * * *'
   workflow_dispatch:
-  push:
-    branches: [mh-edition]   # TEMP: test runs from the staging branch (remove before merge)
-    paths: ['tools/mh/**', '.github/workflows/feeds-mh.yml']
 
 permissions:
   contents: write

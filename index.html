@@ -30,6 +30,7 @@ addEventListener('unhandledrejection',function(e){var r=e&&e.reason;errs.push('a
 setTimeout(box,12000);setTimeout(box,25000);})();
 </script>
 <script>/* S2N edition: India and Nigeria readers each see only their own news (owner 27 Nov 2026). Anyone in Nigeria gets Nigeria, everyone else India. Owner: ?admin=both (off: ?admin=off) – also gives this page its own home-screen app. */(function(){try{var P='in',ls=localStorage,q=new URLSearchParams(location.search),A='s2n.admin',E='s2n.ed';if(q.get('admin')==='both')ls.setItem(A,'1');if(q.get('admin')==='off')ls.removeItem(A);if(ls.getItem(A)==='1'){var mf=document.querySelector('link[rel=manifest]'),own='/owner/'+(P==='in'?'in':'ng')+'.webmanifest';if(mf)mf.href=own;else document.write('<link rel=manifest href='+own+'>');return;}if(/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent))return;var go=function(c){var u=(P!=='ng'&&c==='NG')?'/ng/'+(q.has('source')?'?source='+encodeURIComponent(q.get('source')):''):(P!=='in'&&c!=='NG')?'/':'';if(u){window.__s2nGo=1;location.replace(u);}};ls.removeItem(E);var ng=function(){go('NG');};var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}if(tz==='Africa/Lagos')return ng();if(tz==='Asia/Kolkata'||tz==='Asia/Calcutta')return go('IN');var g=(ls.getItem('s2n.geo')||'').split('|');if(g[0]&&Date.now()-(+g[1]||0)<3*864e5)return g[0]==='NG'?ng():go(g[0]);fetch('https://get.geojs.io/v1/ip/country.json').then(function(r){return r.json();}).then(function(j){var c=String(j.country||'').toUpperCase();if(c){ls.setItem('s2n.geo',c+'|'+Date.now());if(c==='NG')ng();else go(c);}}).catch(function(){if(P!=='in')location.replace('/');});}catch(e){}})();</script>
+<script>/* S2N region (owner 2 Dec 2026): each reader sees only their own state's news. A reader who chose Maharashtra (s2n.region=MH, or a Maharashtra district in settings) opens /mh/. ?region=TG|AP|IN|MH sets it. Story and section links are never redirected. */(function(){try{if(window.__s2nGo)return;var ls=localStorage,q=new URLSearchParams(location.search),r=(q.get('region')||'').toUpperCase();if(/^(TG|AP|IN|MH)$/.test(r)){ls.setItem('s2n.region',r);ls.setItem('s2n.regionAt',String(Date.now()));}if(ls.getItem('s2n.admin')==='1'&&r!=='MH')return;if(/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent))return;var reg=ls.getItem('s2n.region');if(!reg){try{var p=JSON.parse(ls.getItem('w2s.prefs')||'null');if(p&&/^(mh-|st-MH$)/.test(p.place||''))reg='MH';}catch(e){}}if(reg!=='MH'||r==='ASK')return;if(['s','d','dates','saved','sec','q','build','sharecard','tip','jobs','l','wishes','mys','cards'].some(function(k){return q.has(k);}))return;var keep=[];['source','lang','welcome'].forEach(function(k){if(q.has(k))keep.push(k+'='+encodeURIComponent(q.get(k)));});window.__s2nGo=1;location.replace('/mh/'+(keep.length?'?'+keep.join('&'):''));}catch(e){}})();</script>
 <script>
 /* 5:30–9:00 am India time: everyone opening swipe2news.com (website or installed app) gets the Morning Briefing first, once per visit.
    Other times: phones and the installed app open the swipe cards; laptops and desktops get the news website. */
@@ -1785,12 +1786,13 @@ function localScore(s){ const v=(prefs.village||'').trim(); let sc=0;
   const myst=stOfPlace(prefs.place); if(stateOf(s)===myst && myst!=='TG') sc+=1;
   return sc; }
 const localFirst0 = l => l.map((s,i)=>[s,localScore(s),i]).sort((a,b)=>b[1]-a[1]||a[2]-b[2]).map(x=>x[0]);
-/* all-states mix (user, 9 Nov 2026): 4 Telugu-state cards (TG + AP, plus India/world news and the reader's own state),
-   then 1 card from another state, repeat. Leftovers go at the end. */
+/* own state only (owner 2 Dec 2026, replaces the 9 Nov all-states mix): a reader sees Telugu-state (TG + AP), India and
+   world news and their own state's news – never another state's local news (a Hyderabad reader gets no Maharashtra news). */
 const HOME_RUN = 4;
 function statesMix(l){ const myst=stOfPlace(prefs.place), home=[], other=[];
   l.forEach(s=>{ const st=stateOf(s); (!st||st==='TG'||st==='AP'||st===myst ? home : other).push(s); });
   if(!other.length||!home.length) return l;
+  return home; // other states' stories are left out
   const out=[]; let h=0,o=0;
   while(h<home.length||o<other.length){ for(let k=0;k<HOME_RUN&&h<home.length;k++) out.push(home[h++]); if(o<other.length) out.push(other[o++]); }
   return out; }
@@ -3493,7 +3495,7 @@ const TOUR_KEY='mysTour1';
 
 /* owner's one-off flash card on the main screen (tools/announce.json → item.pop), shown once per reader (26 Nov 2026: trademark update) */
 async function annPop(){ try{
-  if($('annPop')||$('onb')&&!$('onb').hidden||$('mysTour')||(typeof ntPending==='function'&&ntPending())||(typeof tourPending==='function'&&tourPending())||view!=='home') return; // never on top of the My Swipe tour
+  if($('annPop')||$('onb')&&!$('onb').hidden||$('rgn')&&!$('rgn').hidden||$('mysTour')||(typeof ntPending==='function'&&ntPending())||(typeof tourPending==='function'&&tourPending())||view!=='home') return; // never on top of the My Swipe tour
   const r=await fetch('tools/announce.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'}); if(!r.ok) return;
   const now=new Date(Date.now()+5.5*3600e3).toISOString().slice(0,16), q=new URLSearchParams(location.search).get('pop');
   const it=((await r.json()).items||[]).find(x=>x.pop&&(q?x.id===q:(now>=(x.from||'')&&now<=(x.to||'9999')&&!store.get('pop.'+x.id,0))));
@@ -3532,7 +3534,7 @@ function tourShow(i){ const st=TOUR_STEPS[i], T=TT(), o=$('mysTour'); if(!st||!o
     tourPlace(); },st.before?380:0); }
 function startTour(force){
   if(!force&&!tourPending()) return false; if(view!=='home'||!cards.length||$('mysTour')) return false;
-  if(($('onb')&&!$('onb').hidden)||($('tut')&&!$('tut').hidden)) return false;   // first-time readers: the welcome steps come first, the tour next time
+  if(($('onb')&&!$('onb').hidden)||($('tut')&&!$('tut').hidden)||($('rgn')&&!$('rgn').hidden)) return false;   // first-time readers: the welcome steps come first, the tour next time
   mysWBClose();
   const o=document.createElement('div'); o.id='mysTour'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true');
   o.innerHTML='<i class="trh"></i><i class="tra" aria-hidden="true"><svg viewBox="0 0 28 32" width="28" height="32"><path d="M14 2v24M4 17l10 11 10-11" fill="none" stroke="#F5A23A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></i><div class="trb"></div>';
@@ -3606,7 +3608,7 @@ function ntShow(i){ const o=$('mysTour'); if(!o) return; let st=NT_STEPS[i], box
   ntGA(i+1,'view'); ntPlace(); requestAnimationFrame(ntPlace); }
 function ntStart(){
   if(!ntPending()||view!=='home'||!cards.length||$('mysTour')||$('annPop')) return false;
-  if(($('onb')&&!$('onb').hidden)||($('tut')&&!$('tut').hidden)) return false;
+  if(($('onb')&&!$('onb').hidden)||($('tut')&&!$('tut').hidden)||($('rgn')&&!$('rgn').hidden)) return false;
   try{ mysWBClose(); }catch(e){}
   const o=document.createElement('div'); o.id='mysTour'; o.className='ntour'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true');
   o.innerHTML='<i class="trh"></i><i class="tra" aria-hidden="true"><svg viewBox="0 0 28 32" width="28" height="32"><path d="M14 2v24M4 17l10 11 10-11" fill="none" stroke="#F5A23A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></i><div class="trb"></div>';
@@ -4665,5 +4667,82 @@ setTimeout(alertInvite, 60000);
   document.addEventListener('click',e=>{ const g=e.target.closest('.gal'); if(!g) return; e.stopPropagation(); e.preventDefault(); const r=g.getBoundingClientRect(); step(g,(e.clientX-r.left)<r.width/3?-1:1); g._t=Date.now(); },true);
   setInterval(()=>{ document.querySelectorAll('.gal').forEach(g=>{ const r=g.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight||r.right<0||r.left>innerWidth) return; if(Date.now()-(g._t||0)<6000) return; step(g,1); }); },3000);
 })();
-</script></body>
+</script><style>
+/* "Where are you?" – asked once to every reader, new or old (owner 2 Dec 2026): each reader sees only their own state's news */
+#rgn{position:fixed;inset:0;z-index:70;background:#FFFDF5;overflow-y:auto;font-family:var(--body),'Noto Sans Devanagari',system-ui,sans-serif;color:#16120E}
+#rgn[hidden]{display:none}
+#rgn .rw{max-width:480px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 16px max(20px,env(safe-area-inset-bottom));display:grid;gap:12px}
+#rgn .rb{display:flex;align-items:center;gap:9px;color:#4A0E3F;font:800 20px 'Outfit',sans-serif}#rgn .rb img{width:34px;height:34px;border-radius:9px}#rgn .rb i{color:#F5A23A;font-style:normal}
+#rgn h2{font-size:27px;line-height:1.2;color:#4A0E3F;margin:4px 0 0}#rgn h2 small{display:block;font-size:15px;font-weight:600;color:#6A5E52;margin-top:6px;line-height:1.45}
+#rgn button{font:inherit;cursor:pointer}
+#rgn .rgps{display:flex;align-items:center;gap:12px;min-height:58px;padding:0 16px;border:0;border-radius:16px;background:linear-gradient(135deg,#FBC77A,#F5A23A);color:#2E0827;font-weight:800;font-size:17px;text-align:left}
+#rgn .rgps small{display:block;font-size:12.5px;font-weight:600;opacity:.8}#rgn .rgps.busy{opacity:.65}
+#rgn .rsug{display:none;gap:10px;border:2px solid #1F7A4D;background:#E7F3EC;border-radius:16px;padding:12px 14px}#rgn .rsug.on{display:grid}
+#rgn .rsug b{font-size:17px;color:#1F7A4D}#rgn .rsug div{display:flex;gap:8px}
+#rgn .rsug button{flex:1;height:46px;border-radius:12px;border:1.5px solid #ECE3D6;background:#fff;font-weight:800}#rgn .rsug .y{background:#1F7A4D;border-color:#1F7A4D;color:#fff}
+#rgn .rcur{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;padding:0 16px;border:2px solid #4A0E3F;border-radius:16px;background:#F6EEF3;color:#4A0E3F;font-weight:800;font-size:16px;text-align:left}
+#rgn .rsec{font-size:12px;font-weight:800;letter-spacing:.08em;color:#4A0E3F;text-transform:uppercase;margin-top:4px}
+#rgn .rst{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#rgn .rst button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:76px;padding:12px 14px;border:1.5px solid #ECE3D6;border-radius:16px;background:#fff;text-align:left;font-weight:800;font-size:18px;color:#16120E}
+#rgn .rst button small{font-size:13px;font-weight:600;color:#6A5E52}
+#rgn .rst button.mh{border-color:#F5C98A;background:#FFF4E0}
+#rgn .rnote{font-size:12.5px;line-height:1.5;color:#6A5E52;text-align:center}
+</style>
+<script>
+/* S2N region chooser (owner 2 Dec 2026: "ask the select your state and district – someone sitting in Hyderabad should not get
+   Maharashtra news"). Asked ONCE to every reader who has not chosen yet (new and old readers alike):
+   📍 location only SUGGESTS (nearest district HQ – the reader confirms); GPS can be refused and network location in India is
+   often a whole state off, so the reader's own tap decides. Saved on the phone as s2n.region (TG · AP · MH · IN).
+   Telangana / AP → the app's own district list (as before). Maharashtra → /mh/ (Marathi + English, district-first).
+   Testing: /?region=ask shows it again. Never shown on story/section links, the build, or to search engines. */
+(function(){try{
+  var q=new URLSearchParams(location.search), ls=localStorage;
+  // Maharashtra picked in the ☰ settings state list → the Maharashtra app (its own district list, Marathi + English)
+  document.addEventListener('click',function(e){ if(e.target.closest&&e.target.closest('#states [data-k="MH"]')){ e.stopPropagation(); try{ ls.setItem('s2n.region','MH'); ls.setItem('s2n.regionAt',String(Date.now())); }catch(x){} location.href='/mh/'; } },true);
+  if(q.get('region')==='ask'){ ls.removeItem('s2n.region'); }
+  if(ls.getItem('s2n.region')||q.has('build')||window.__s2nGo) return;
+  if(/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent)) return;
+  if(['s','d','dates','saved','sharecard','tip','l','mys'].some(function(k){return q.has(k);})) return;
+  var MH=[["ahilyanagar",19.09,74.74,"अहिल्यानगर"],["akola",20.7,77.0,"अकोला"],["amravati",20.93,77.75,"अमरावती"],["sambhajinagar",19.88,75.34,"छत्रपती संभाजीनगर"],["beed",18.99,75.76,"बीड"],["bhandara",21.17,79.65,"भंडारा"],["buldhana",20.53,76.18,"बुलढाणा"],["chandrapur",19.96,79.3,"चंद्रपूर"],["dharashiv",18.18,76.04,"धाराशिव"],["dhule",20.9,74.77,"धुळे"],["gadchiroli",20.18,80.0,"गडचिरोली"],["gondia",21.46,80.19,"गोंदिया"],["hingoli",19.72,77.15,"हिंगोली"],["jalgaon",21.0,75.56,"जळगाव"],["jalna",19.84,75.88,"जालना"],["kolhapur",16.7,74.24,"कोल्हापूर"],["latur",18.4,76.56,"लातूर"],["mumbai",18.94,72.83,"मुंबई शहर"],["mumbaisuburban",19.12,72.85,"मुंबई उपनगर"],["nagpur",21.15,79.09,"नागपूर"],["nanded",19.15,77.31,"नांदेड"],["nandurbar",21.37,74.24,"नंदुरबार"],["nashik",20.0,73.79,"नाशिक"],["palghar",19.7,72.77,"पालघर"],["parbhani",19.27,76.77,"परभणी"],["pune",18.52,73.86,"पुणे"],["raigad",18.64,72.87,"रायगड"],["ratnagiri",16.99,73.3,"रत्नागिरी"],["sangli",16.85,74.58,"सांगली"],["satara",17.68,74.02,"सातारा"],["sindhudurg",16.12,73.69,"सिंधुदुर्ग"],["solapur",17.66,75.91,"सोलापूर"],["thane",19.2,72.97,"ठाणे"],["wardha",20.74,78.6,"वर्धा"],["washim",20.11,77.13,"वाशिम"],["yavatmal",20.39,78.12,"यवतमाळ"]];
+  var P=(typeof prefs!=='undefined'&&prefs)?prefs:{}, cur=P.place||'';
+  var curSt=/^ap-/.test(cur)?'AP':(typeof PLACES!=='undefined'&&PLACES.some(function(p){return p[0]===cur&&p[0]!=='TS';}))?'TG':'';
+  function save(r){ try{ ls.setItem('s2n.region',r); ls.setItem('s2n.regionAt',String(Date.now())); window.gtag&&gtag('event','region_set',{r:r}); }catch(e){} }
+  function done(){ var o=document.getElementById('rgn'); if(o) o.hidden=true; }
+  function toMH(d){ save('MH'); location.href='/mh/'+(d?'?d='+d:''); }
+  function toTGAP(st,k){ save(st); done();
+    if(k){ try{ locSet(k,'region'); }catch(e){} return; }
+    try{ openSheet(); var b=document.querySelector('#states [data-k="'+st+'"]'); if(b) b.click(); }catch(e){} }
+  function near(lat,lng){ var best=null,bd=1e9,cos=Math.cos(lat*Math.PI/180),f=function(k,a,b,st,n){ var d=Math.hypot((a-lat)*111,(b-lng)*111*cos); if(d<bd){ bd=d; best={k:k,st:st,n:n}; } };
+    try{ for(var k in DHQ){ f(k,DHQ[k][0],DHQ[k][1],/^ap-/.test(k)?'AP':'TG',placeName(k)); } }catch(e){}
+    MH.forEach(function(x){ f(x[0],x[1],x[2],'MH',x[3]); }); return best&&bd<120?best:null; }
+  var curName=''; try{ curName=curSt?placeName(cur):''; }catch(e){}
+  var o=document.createElement('section'); o.id='rgn'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true'); o.setAttribute('aria-label','Where are you?');
+  o.innerHTML='<div class="rw"><div class="rb"><img src="/art/logo.svg" alt="">swipe2news<i>.</i></div>'
+   +'<h2>మీరు ఎక్కడ ఉన్నారు? <span style="white-space:nowrap">· Where are you?</span><small>మీ రాష్ట్రం, మీ జిల్లా వార్తలు మాత్రమే చూపిస్తాం. · We show only your state\'s news, your district first.</small></h2>'
+   +(curName?'<button type="button" class="rcur" id="rgCur">✓ '+curName+' – కొనసాగించండి · Continue</button>':'')
+   +'<button type="button" class="rgps" id="rgGps"><span style="font-size:24px">📍</span><span><span id="rgGpsT">నా లొకేషన్ వాడండి · Use my location</span><small>దగ్గరి జిల్లా సూచిస్తాం – మీరు నిర్ధారించండి · We suggest, you confirm</small></span></button>'
+   +'<div class="rsug" id="rgSug"><b id="rgSugT"></b><div><button type="button" class="y" id="rgYes">అవును · Yes</button><button type="button" id="rgNo">వేరేది · Other</button></div></div>'
+   +'<div class="rsec">మీ రాష్ట్రం ఎంచుకోండి · Choose your state</div>'
+   +'<div class="rst"><button type="button" data-st="TG">తెలంగాణ<small>Telangana · 33 జిల్లాలు</small></button><button type="button" data-st="AP">ఆంధ్రప్రదేశ్<small>Andhra Pradesh · 26 జిల్లాలు</small></button>'
+   +'<button type="button" class="mh" data-st="MH">महाराष्ट्र<small>Maharashtra · मराठी / English</small></button><button type="button" data-st="IN">ఇతర రాష్ట్రం<small>Other state · India news</small></button></div>'
+   +'<p class="rnote">తర్వాత ☰ మెనూలో మార్చుకోవచ్చు · You can change it later in the ☰ menu.</p></div>';
+  function show(){ if(document.getElementById('rgn')) return; (document.querySelector('.shell')||document.body).appendChild(o);
+    o.addEventListener('click',function(e){ var b=e.target.closest('[data-st]'); if(!b) return; var st=b.dataset.st;
+      if(st==='MH') return toMH(''); if(st==='IN'){ save('IN'); done(); return; } toTGAP(st,curSt===st?cur:''); });
+    var c=document.getElementById('rgCur'); if(c) c.onclick=function(){ save(curSt); done(); };
+    document.getElementById('rgNo').onclick=function(){ document.getElementById('rgSug').classList.remove('on'); };
+    document.getElementById('rgGps').onclick=function(){ var b=this, t=document.getElementById('rgGpsT'); if(!navigator.geolocation) return;
+      b.classList.add('busy'); t.textContent='వెతుకుతోంది… · Finding…';
+      navigator.geolocation.getCurrentPosition(function(p){ b.classList.remove('busy'); t.textContent='నా లొకేషన్ వాడండి · Use my location';
+          var r=near(p.coords.latitude,p.coords.longitude);
+          if(!r){ try{ toast('దగ్గర్లో జిల్లా దొరకలేదు – రాష్ట్రం ఎంచుకోండి · Pick your state below'); }catch(e){} return; }
+          document.getElementById('rgSugT').textContent=r.st==='MH'?'📍 तुम्ही '+r.n+' जिल्ह्यात आहात असे दिसते · Maharashtra':'📍 మీరు '+r.n+' జిల్లాలో ఉన్నట్టున్నారు';
+          document.getElementById('rgYes').onclick=function(){ if(r.st==='MH') toMH(r.k); else toTGAP(r.st,r.k); };
+          document.getElementById('rgSug').classList.add('on'); },
+        function(){ b.classList.remove('busy'); t.textContent='నా లొకేషన్ వాడండి · Use my location'; try{ toast('లొకేషన్ దొరకలేదు – రాష్ట్రం ఎంచుకోండి · Pick your state below'); }catch(e){} },
+        {enableHighAccuracy:false,timeout:12000,maximumAge:600000}); }; }
+  setTimeout(show,600);
+}catch(e){}})();
+</script>
+</body>
 </html>
