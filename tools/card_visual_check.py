@@ -74,7 +74,10 @@ MEASURE = """() => { const c=cards[cur], tx=c.querySelector('.text'), h=c.queryS
     bAlign:cs(s).textAlign, bLs:cs(s).letterSpacing, clamped:s.scrollHeight>s.clientHeight+1||cs(s).webkitLineClamp!=='none',
     ell:/…$/.test(s.textContent.trim()), ratio:r(bn).width/r(bn).height, textBottom:r(tx).bottom, dockTop:dk?r(dk).top:1e9,
     sideways:c.scrollWidth>c.clientWidth+1, scrolls:tx.scrollHeight>tx.clientHeight+1, faded:tx.classList.contains('ncmore'),
-    padL:parseFloat(cs(tx).paddingLeft) }; }"""
+    padL:parseFloat(cs(tx).paddingLeft),
+    src:(()=>{ const sr=c.querySelector('.text>.srow'), sn=sr&&sr.querySelector('.sn'), fn=sr&&sr.querySelector('.fn'), lb=sr&&sr.querySelector('.srcb>small'), T=r(tx);
+      const vis=e=>{ if(!e) return false; const b=r(e); return cs(e).display!=='none'&&cs(e).visibility!=='hidden'&&b.width>0&&b.top>=T.top-1&&b.bottom<=T.bottom+1&&b.bottom<=(dk?r(dk).top:1e9)+0.5; };
+      return {row:vis(sr), name:vis(sn)&&sn.scrollWidth<=sn.clientWidth+1, link:vis(fn), label:vis(lb)}; })() }; }"""
 
 
 def check(m, lang, fsz):
@@ -95,6 +98,8 @@ def check(m, lang, fsz):
     if m["sideways"]: e.append("sideways overflow")
     if m["scrolls"] and not m["faded"]: e.append("long text scrolls without the 'more below' fade")
     if abs(m["padL"] - 18) > 0.5: e.append(f"side padding {m['padL']}")
+    for k, v in m["src"].items():  # owner 2 Dec 2026: source and full-story link always visible
+        if not v: e.append(f"source row: {k} hidden or cut")
     return e
 
 

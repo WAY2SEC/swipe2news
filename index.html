@@ -1531,12 +1531,20 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .story.nc>.text>.sum+.w3l{margin-bottom:0!important}
 .story.nc>.text .more{display:none!important}
 .story.nc>.text>.srow{margin:var(--nc-b-gap) 0 0!important;flex:none}
+/* owner 2 Dec 2026: the source and the full-story link are never hidden – the row stays pinned at the bottom of the
+   reading area while a long story scrolls, and its source name and label are never cut or dropped */
+.story.nc>.text>.srow{position:sticky;bottom:-12px;z-index:2;padding:8px 0 12px!important;margin-bottom:-12px!important;background:var(--nc-paper);box-shadow:calc(-1 * var(--nc-pad)) 0 0 var(--nc-paper),var(--nc-pad) 0 0 var(--nc-paper);flex-wrap:wrap!important;row-gap:6px!important}
+.story.nc>.text>.srow .srcb{flex-wrap:wrap!important;justify-content:flex-start!important;height:auto!important;min-height:28px;row-gap:6px}
+.story.nc>.text>.srow .srcb>small{display:inline!important}
+.story.nc>.text>.srow .srcb .srcfull{flex-wrap:wrap;row-gap:6px}
+.story.nc>.text>.srow .srcb .sn{overflow:visible!important;text-overflow:clip!important;white-space:normal!important;max-width:none!important}
+.story.nc>.text>.srow .srcb .fn{display:inline-flex!important;visibility:visible!important}
 .story.nc>.text>.srow .srcb,.story.nc>.text>.srow .srcb a,.story.nc>.text>.srow .srcb small{font-size:calc(var(--nc-m) * var(--nc-k))!important}
 .story.nc>.text>.rpt{margin-top:var(--nc-src-gap)!important;flex:none}
 .story.nc>.text>.gapad{margin-top:var(--nc-src-gap);flex:none}
-/* more text below: a soft fade at the bottom of the reading area, so nothing looks cut */
-.story.nc>.text.ncmore::after{content:"";position:sticky;bottom:-12px;display:block;flex:none;height:30px;margin:-30px calc(-1 * var(--nc-pad)) -12px;background:linear-gradient(rgba(255,253,245,0),var(--nc-paper));pointer-events:none}
-:root[data-theme="dark"] .story.nc>.text.ncmore::after{background:linear-gradient(rgba(28,18,25,0),var(--nc-paper))}
+/* more text below: a soft fade just above the pinned source row, so nothing looks cut */
+.story.nc>.text.ncmore>.srow::before{content:"";position:absolute;left:calc(-1 * var(--nc-pad));right:calc(-1 * var(--nc-pad));bottom:100%;height:30px;background:linear-gradient(rgba(255,253,245,0),var(--nc-paper));pointer-events:none}
+:root[data-theme="dark"] .story.nc>.text.ncmore>.srow::before{background:linear-gradient(rgba(28,18,25,0),var(--nc-paper))}
 </style>
 </head>
 <body>

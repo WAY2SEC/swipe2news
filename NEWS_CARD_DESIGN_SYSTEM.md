@@ -87,6 +87,9 @@ The top row, headline, body and source line share the same left edge. No extra e
   - A sideways swipe always turns the card.
   - A vertical drag on a long story scrolls its text first. At the top or bottom of the text, the same drag turns the card, as before.
 - Nothing is cut silently. The summary always appears in full. Optional extras ("Why it matters", "What next", key points) are shown only when they fit.
+- **The source and full-story link are never hidden** (owner, 2 Dec 2026):
+  - The source row (AI chip · "మూలం / Source:" · source name · "పూర్తి వార్త / Full story") stays pinned at the bottom of the reading area while a long story scrolls. The fade showing more text sits just above it.
+  - The "Source:" label, the source name and the full-story link are never dropped or cut with "…". On narrow screens the row wraps onto a second line.
 
 ## 7. Brand (unchanged by this system)
 

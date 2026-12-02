@@ -34,6 +34,9 @@ REQUIRED = [
     ':root[data-fsz="s"]{--nc-k:.9}', ':root[data-fsz="l"]{--nc-k:1.15}',
     # picture + alignment
     "aspect-ratio:3/2", "text-align:left!important", "letter-spacing:normal!important",
+    # source + full-story link never hidden (owner, 2 Dec 2026)
+    ".story.nc>.text>.srow{position:sticky;bottom:-12px", ".story.nc>.text>.srow .srcb>small{display:inline!important}",
+    ".story.nc>.text>.srow .srcb .fn{display:inline-flex!important",
 ]
 
 NEWS_SEL = re.compile(r"\.story\.nc|\.story\.s2n:not\(\.promo2\):not\(\.house\):not\(\.locq\):not\(\.mandi\)")
