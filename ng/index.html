@@ -39,8 +39,8 @@ header{display:flex;align-items:center;gap:10px;padding:10px 14px 8px;padding-to
 .menub{width:40px;height:40px;border-radius:12px;border:1.5px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--plum)}
 /* cards */
 main{flex:1;position:relative;overflow:hidden;padding:4px 10px 0}
-.card{position:absolute;inset:4px 10px 0;display:flex;flex-direction:column;background:#fff;border-radius:22px 22px 0 0;overflow:hidden;box-shadow:0 6px 24px rgba(46,8,39,.12);touch-action:pan-y;transition:transform .28s ease,opacity .28s ease}
-.pic{position:relative;flex:0 0 30%;min-height:118px;background:var(--plum);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card{position:absolute;inset:4px 10px 0;display:flex;flex-direction:column;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 6px 24px rgba(46,8,39,.12);touch-action:pan-y;transition:transform .28s ease,opacity .28s ease}
+.pic{position:relative;flex:0 0 37%;min-height:150px;background:var(--plum);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .pic .mark{width:78px;height:78px;border-radius:20px;box-shadow:0 0 0 2px rgba(255,253,245,.55)}
 .pic .dot{position:absolute;right:14px;bottom:14px;width:22px;height:22px;border-radius:6px;background:url(/art/logo.svg) center/cover;opacity:.9}
 .pic .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
@@ -101,9 +101,9 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 .wxd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.wxd div{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px;text-align:center;font:700 13px var(--ui)}.wxd div span{display:block;font-size:24px}
 .fx{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font:800 16px var(--ui)}.fx small{font:600 12px var(--ui);color:var(--muted)}
 .note{font:500 12px/1.5 var(--ui);color:var(--muted)}
-@media (max-height:760px){ .pic{flex-basis:25%;min-height:104px} .pic .mark{width:60px;height:60px;border-radius:16px} .num b{font-size:19px} .num span{font-size:14px}
+@media (max-height:760px){ .pic{flex-basis:33%;min-height:130px} .pic .mark{width:60px;height:60px;border-radius:16px} .num b{font-size:19px} .num span{font-size:14px}
   header{padding-top:max(7px,env(safe-area-inset-top));padding-bottom:6px} p.sum{line-height:1.5} .acts button,.acts a{min-height:46px} .acts .wa{min-height:36px}
-  .dock{padding-top:7px} .dock .prev{width:40px;height:40px} .home{width:42px;height:42px} .dock .next{height:42px} .gcard h2{font-size:40px} .gcard .sub{font-size:17px} }
+  .dock .prev,.dock .next,.dwa{width:40px;height:40px} .mys{height:40px} .gcard h2{font-size:40px} .gcard .sub{font-size:17px} }
 /* 3 tabs under the header (owner 27 Nov 2026) */
 .etabs{flex:none;display:flex;gap:4px;margin:0 12px 6px;padding:4px;border-radius:16px;background:#2E0827;box-shadow:0 4px 14px rgba(46,8,39,.18)}
 .etabs button{flex:1 1 auto;min-width:0;height:36px;padding:0 6px;border:0;border-radius:12px;background:transparent;color:#FFFDF5;font:700 13px var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .2s,color .2s}
@@ -165,19 +165,20 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 /* India-style deck: the card under the top one, and the throw */
 .card.under{z-index:0;pointer-events:none}.card.top{z-index:2}.card.ghost{z-index:3;pointer-events:none}
 .card{will-change:transform;backface-visibility:hidden}
-/* bottom dock */
-.dock{position:relative;display:flex;align-items:center;gap:10px;margin:0 10px;padding:9px 10px max(10px,env(safe-area-inset-bottom));background:var(--deep);border-radius:0 0 22px 22px}
-.dock:before{content:"";position:absolute;left:0;top:0;height:3px;width:var(--prog,0%);background:var(--apricot);box-shadow:0 0 10px var(--apricot);transition:width .25s}
-.dock .prev{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font:800 20px var(--ui);cursor:pointer}
-.dock .prev:disabled{opacity:.35}
-.mys{display:flex;flex-direction:column;align-items:flex-start;border:0;background:none;color:#fff;cursor:pointer;padding:0 2px}
-.mys b{font:800 16px/1 var(--ui)}.mys b small{font:700 12px var(--ui);opacity:.7}
-.mys span{display:flex;align-items:center;gap:4px;margin-top:3px;font:700 11px/1 var(--ui);color:var(--apricot)}
-.mid{flex:1;min-width:0;display:flex;justify-content:center;overflow:hidden}
-.mq{white-space:nowrap;font:700 13px var(--ui);color:#F5EBDD;animation:mq 9s linear infinite}
-@keyframes mq{0%{transform:translateX(60%)}100%{transform:translateX(-100%)}}
-.home{width:46px;height:46px;border-radius:50%;border:0;background:var(--cream);color:var(--plum);font-size:20px;cursor:pointer;box-shadow:0 0 0 3px rgba(245,162,58,.35)}
-.dock .next{flex:none;height:46px;padding:0 20px;border:0;border-radius:999px;background:var(--apricot);color:var(--deep);font:800 15px var(--ui);cursor:pointer}
+/* bottom dock – India style floating pill (owner, 2 Dec 2026) */
+.dock{position:relative;flex:none;display:flex;align-items:center;gap:6px;margin:6px 12px max(8px,env(safe-area-inset-bottom));padding:6px;background:var(--deep);border-radius:999px;box-shadow:0 8px 22px rgba(46,8,39,.3);overflow:hidden}
+.dock:before{content:"";position:absolute;left:0;bottom:0;height:3px;width:var(--prog,0%);background:var(--apricot);transition:width .25s}
+.dock .prev,.dock .next{width:44px;height:44px;flex:none;border-radius:50%;border:0;display:grid;place-items:center;font:800 24px/1 var(--ui);cursor:pointer}
+.dock .prev{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2)}.dock .prev:disabled{opacity:.35}
+.dock .next{background:var(--apricot);color:var(--deep)}
+.mys{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;height:44px;padding:0 10px;border:1.5px solid rgba(245,162,58,.75);border-radius:14px;background:rgba(255,255,255,.06);color:#fff;cursor:pointer}
+.mys b{font:800 15px/1 var(--ui)}.mys b small{font:700 11px var(--ui);opacity:.7}
+.mys span{margin-top:3px;font:700 10px/1 var(--ui);color:var(--apricot)}
+.dicons{flex:1;min-width:0;display:flex;justify-content:space-evenly}
+.dicons button{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;background:none;color:#F5EBDD;cursor:pointer;padding:2px 4px}
+.dicons svg{width:21px;height:21px}.dicons small{font:700 9.5px var(--ui);opacity:.85}.dicons [aria-pressed=true]{color:var(--apricot)}.dicons button:disabled{opacity:.3}
+.dwa{flex:none;width:44px;height:44px;border-radius:50%;background:#0E7A3E;display:grid;place-items:center}
+.mid,.mq,.home{display:none}
 .empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font:600 15px/1.6 var(--ui);color:var(--muted)}
 /* sheets */
 .sheet{position:fixed;inset:0;background:rgba(32,33,36,.45);display:flex;align-items:flex-end;justify-content:center;z-index:9}
@@ -256,9 +257,11 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 <main id="stage"><div class="empty">Loading Nigeria news…</div></main>
 <div class="dock" id="dock">
   <button class="prev" id="prev" type="button" aria-label="Previous story">‹</button>
-  <button class="mys" id="mysBtn" type="button" aria-label="My Swipe"><b id="count"></b><span>▤ my swipe</span></button>
-  <div class="mid" id="mid"><span class="mq">· Know More. Scroll Less. · Your Community. Your Country. Your World.</span></div>
-  <button class="next" id="next" type="button">Next ›</button>
+  <button class="mys" id="mysBtn" type="button" aria-label="My Swipe"><b id="count"></b><span>▤ MySwipe</span></button>
+  <div class="dicons"><button type="button" id="sv" aria-label="Save" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg><small>Save</small></button><button type="button" id="sh" aria-label="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><small>Share</small></button></div>
+  <a class="dwa" id="dWa" href="https://wa.me/" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg width="22" height="22" viewBox="0 0 32 32"><path fill="#fff" d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.4 28.6l6.4-1.7A12.7 12.7 0 1 0 16 3.2zm6.2 15.2c-.3-.2-2-1-2.3-1.1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6a.6.6 0 0 0 0-.5c0-.2-.7-1.8-1-2.4s-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.4z"/></svg></a>
+  <span id="mid" hidden></span>
+  <button class="next" id="next" type="button" aria-label="Next story">›</button>
 </div>
 
 <!-- ☰ menu: Find what matters (same as India) -->
@@ -495,9 +498,6 @@ function card(s){
 </div>
     <div class="srcbar"><div class="srcl">Source: <b>${esc(s.src)}</b>${VS[s.vs]?` <i class="vs">${VS[s.vs]}</i>`:''}${Array.isArray(s.srcs)&&s.srcs.length?` · also ${s.srcs.slice(0,3).map(x=>`<a class="also" href="${esc(x.u)}" target="_blank" rel="noopener" data-act>${esc(x.n)}</a>`).join(', ')}`:''}</div>
       ${/^https?:\/\//.test(s.url||'')?`<a class="orig" href="${esc(s.url)}" target="_blank" rel="noopener" data-act>Read original source <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>`:''}</div>
-    <div class="acts"><button type="button" id="sv" aria-pressed="${SAVED.includes(id)}">${ICO.save}${SAVED.includes(id)?'Saved':'Save'}</button>
-      <button type="button" id="sh">${ICO.share}Share</button>
-      <a class="wa" href="https://wa.me/?text=${encodeURIComponent(s.h+'\n'+share)}" target="_blank" rel="noopener" data-act>${ICO.wa}WhatsApp</a></div>
   </article>`; }
 let readT=null;
 function markRead(s){ const k=sid(s); if(!M.read[k]){ M.read[k]=Date.now(); M.hist.push({k,h:s.h,t:Date.now()}); saveM(); } }
@@ -512,7 +512,10 @@ function show(dir){
   if(TAB==='jobs'){ const jn=list.filter(x=>x.job).length, jp=list.slice(0,i+1).filter(x=>x.job).length; $('count').innerHTML=s.job?`${jp}<small>/${jn}</small>`:`– <small>/${jn}</small>`; $('dock').style.setProperty('--prog',(jn?jp/jn*100:0)+'%'); }
   else $('count').innerHTML=!isNews(s)?`– <small>/${n}</small>`:`${pos}<small>/${n}</small>`;
   if(TAB!=='jobs') $('dock').style.setProperty('--prog',(n?pos/n*100:0)+'%');
-  $('prev').disabled=i===0; $('next').textContent=i===list.length-1?'Start again ↺':'Next ›';
+  $('prev').disabled=i===0; $('next').textContent=i===list.length-1?'↺':'›';
+  { const nw=isNews(s); $('sv').disabled=!nw; $('sh').disabled=!nw&&!s.job; $('sv').setAttribute('aria-pressed',String(nw&&SAVED.includes(sid(s))));
+    const u=nw?location.origin+'/ng/s/'+sid(s)+'.html':s.job?s.job.url:'https://swipe2news.com/ng/', tx=nw?s.h:s.job?'💼 '+s.job.t:'Swipe2News Nigeria – Know More. Scroll Less.';
+    $('dWa').href='https://wa.me/?text='+encodeURIComponent(tx+'\n'+u); if(!nw){ $('sv').onclick=null; $('sh').onclick=s.job?()=>{ if(navigator.share) navigator.share({title:tx,url:u}).catch(()=>{}); else { navigator.clipboard&&navigator.clipboard.writeText(u); toast('Link copied'); } }:null; } }
   // 🏠 back to the newest story (hidden on the first card, where the moving tagline shows)
   $('mid').innerHTML=i>1?'<button class="home" id="homeB" type="button" aria-label="Back to the newest story">🏠</button>':'<span class="mq">· Know More. Scroll Less. · Your Community. Your Country. Your World.</span>';
   if($('homeB')) $('homeB').onclick=()=>{ i=0; show(-1); };
@@ -520,6 +523,7 @@ function show(dir){
   if(s.pick&&$('pickSt')) $('pickSt').onclick=()=>$('stBtn').click();
   if(isNews(s)){ const k=sid(s); M.seen[k]=Date.now(); M.last=k; saveM(); readT=setTimeout(()=>markRead(s),6000);
     $('sv').onclick=()=>{ const on=SAVED.includes(k); SAVED=on?SAVED.filter(x=>x!==k):[k].concat(SAVED).slice(0,100); LS.set('saved',SAVED); markRead(s); show(0); toast(on?'Removed from saved':'🔖 Saved'); };
+    $('dWa').onclick=()=>markRead(s);
     $('sh').onclick=()=>{ markRead(s); const u=location.origin+'/ng/s/'+k+'.html'; if(navigator.share) navigator.share({title:s.h,text:s.h,url:u}).catch(()=>{}); else { navigator.clipboard&&navigator.clipboard.writeText(u); toast('Link copied'); } };
     $('aa').onclick=()=>{ FS=FS>=18?15:FS===15?16:18; LS.set('fs',FS); document.documentElement.style.setProperty('--fs',FS+'px'); fitCard($('card')); toast('Text size '+(FS===15?'small':FS===16?'normal':'large')); };
     $('say').onclick=()=>{ if(speaking) return stopSay(); markRead(s); say([s.h+'. '+s.p],()=>{}); $('say').setAttribute('aria-pressed','true'); $('say').textContent='■ Stop'; };
@@ -531,7 +535,7 @@ function show(dir){
 function fitCard(c){ const b=c.querySelector('.body'); if(!b) return; const h1=b.querySelector('h1'), p=b.querySelector('p.sum'); if(!p) return;
   let f=FS; c.style.removeProperty('--fs');
   while(b.scrollHeight>b.clientHeight+2&&f>13){ f-=.5; c.style.setProperty('--fs',f+'px'); }
-  if(b.scrollHeight>b.clientHeight+2){ const pic=c.querySelector('.pic'); if(pic) pic.style.flexBasis='20%'; } }
+  if(b.scrollHeight>b.clientHeight+2){ const pic=c.querySelector('.pic'); if(pic) pic.style.flexBasis='26%'; } }
 addEventListener('resize',()=>{ const c=$('card'); if(c) fitCard(c); });
 function tabUI(){ document.querySelectorAll('#tabs [data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===TAB))); $('tabLoc').textContent=STATE?STATE.replace('FCT ',''):'Local'; }
 function setTab(t){ TAB=t; tabUI(); if(t!=='you') sec='all'; build(false); show(0); }
