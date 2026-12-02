@@ -1,0 +1,34 @@
+name: Maharashtra feeds
+
+# Maharashtra edition: reads Marathi + English Maharashtra news sites + Google News (tools/mh/feeds.json) with tools/mh/collect_mh.py
+# and keeps the newest list on the separate branch "feeds-mh" (latest.json + status.json). The Maharashtra newsroom task
+# reads it there. No AI, no secrets; never writes main, news.json, editions/ or the India "feeds" branch or feeds-ng.
+on:
+  schedule:
+    - cron: '5,35 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [mh-edition]   # TEMP: test runs from the staging branch (remove before merge)
+    paths: ['tools/mh/**', '.github/workflows/feeds-mh.yml']
+
+permissions:
+  contents: write
+
+concurrency: { group: feeds-mh, cancel-in-progress: true }
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: python3 tools/mh/collect_mh.py /tmp/feeds-mh
+      - name: Publish to the feeds-mh branch (one commit, replaced each time)
+        run: |
+          cd /tmp/feeds-mh
+          git init -q -b feeds-mh
+          git config user.name "Swipe2News Bot"; git config user.email news-bot@swipe2news.invalid
+          git add latest.json status.json
+          git commit -qm "Maharashtra feeds $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feeds-mh
