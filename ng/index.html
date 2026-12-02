@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Swipe2News"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <script>/* S2N edition: India and Nigeria readers each see only their own news (owner 27 Nov 2026). Anyone in Nigeria gets Nigeria, everyone else India. Owner: ?admin=both (off: ?admin=off) – also gives this page its own home-screen app. */(function(){try{var P='ng',ls=localStorage,q=new URLSearchParams(location.search),A='s2n.admin',E='s2n.ed';if(q.get('admin')==='both')ls.setItem(A,'1');if(q.get('admin')==='off')ls.removeItem(A);if(ls.getItem(A)==='1'){var mf=document.querySelector('link[rel=manifest]'),own='/owner/'+(P==='in'?'in':'ng')+'.webmanifest';if(mf)mf.href=own;else document.write('<link rel=manifest href='+own+'>');return;}if(/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent))return;var go=function(c){var u=(P!=='ng'&&c==='NG')?'/ng/':(P!=='in'&&c!=='NG')?'/':'';if(u){window.__s2nGo=1;location.replace(u);}};ls.removeItem(E);var ng=function(){go('NG');};var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}if(tz==='Africa/Lagos')return ng();if(tz==='Asia/Kolkata'||tz==='Asia/Calcutta')return go('IN');var g=(ls.getItem('s2n.geo')||'').split('|');if(g[0]&&Date.now()-(+g[1]||0)<3*864e5)return g[0]==='NG'?ng():go(g[0]);fetch('https://get.geojs.io/v1/ip/country.json').then(function(r){return r.json();}).then(function(j){var c=String(j.country||'').toUpperCase();if(c){ls.setItem('s2n.geo',c+'|'+Date.now());if(c==='NG')ng();else go(c);}}).catch(function(){if(P!=='in')location.replace('/');});}catch(e){}})();</script>
 <style>
 /* Swipe2News Nigeria – same layout as the India app (owner, 26 Nov 2026): brand bar with ✨ Today + ☰ menu,
@@ -828,13 +828,23 @@ async function loadJobs(){ try{ const r=await fetch('/editions/ng/jobs.json',{ca
   if($('jobsN')) $('jobsN').textContent=JOBS.filter(j=>!j.gov).length+' vacancies'; if(ALL.length){ build(true); show(0); } }catch(e){} }
 
 /* data */
-function use(d){ ALL=(d&&d.stories)||[]; build(false); const want=q.get('s'); if(want){ const was=UNREAD; UNREAD=false; build(false); UNREAD=was; const k=list.findIndex(s=>isNews(s)&&sid(s)===want); if(k>=0) i=k; } bubble(); show(0); }
+function use(d,keep){ ALL=(d&&d.stories)||[]; build(!!keep); const want=q.get('s'); if(want&&!keep){ const was=UNREAD; UNREAD=false; build(false); UNREAD=was; const k=list.findIndex(s=>isNews(s)&&sid(s)===want); if(k>=0) i=k; } bubble(); if(!DBUSY) show(0); }
+/* any network, 2G to 5G (owner, 2 Dec 2026): the saved news shows at once; fresh news is fetched quietly with retries.
+   First-ever open on a slow line shows a friendly "loading" note instead of a blank screen. */
 async function load(){
   let cached=null; try{ cached=JSON.parse(localStorage.getItem(KEY)||'null'); }catch(e){}
   if(cached) use(cached);
-  try{ const r=await fetch(FEED,{cache:'no-cache'}); if(!r.ok) throw 0; const d=await r.json(); try{ localStorage.setItem(KEY,JSON.stringify(d)); }catch(e){} if(!cached||cached.updated!==d.updated) use(d); }
-  catch(e){ if(!cached) $('stage').innerHTML='<div class="empty">Could not load the news. Check your internet and try again.</div>'; else toast('Offline – showing saved news'); }
+  const slow=setTimeout(()=>{ if(!ALL.length) $('stage').innerHTML='<div class="empty">📶 Slow network – loading today\'s news…<br><small>It will open by itself, please wait.</small></div>'; },3500);
+  for(let k=0;k<4;k++){
+    try{ const ac=new AbortController(), to=setTimeout(()=>ac.abort(),[20000,30000,45000,60000][k]);
+      const r=await fetch(FEED,{cache:'no-cache',signal:ac.signal}); clearTimeout(to); if(!r.ok) throw 0; const d=await r.json();
+      clearTimeout(slow); try{ localStorage.setItem(KEY,JSON.stringify(d)); }catch(e){} if(!cached||cached.updated!==d.updated) use(d,!!cached); return; }
+    catch(e){ if(!navigator.onLine) break; await new Promise(z=>setTimeout(z,[1500,4000,8000][k]||0)); }
+  }
+  clearTimeout(slow);
+  if(!cached) $('stage').innerHTML='<div class="empty">No internet right now.<br><small>We will load the news as soon as you are back online.</small></div>'; else toast('Offline – showing saved news');
 }
+addEventListener('online',()=>{ if(!ALL.length) load(); });
 $('prev').onclick=()=>deck(-1); $('next').onclick=()=>deck(1);
 addEventListener('keydown',e=>{ if(e.key==='ArrowRight') go(1); if(e.key==='ArrowLeft') go(-1); if(e.key==='Escape'){ closeAll(); } });
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible'&&ALL.length){ build(true); show(0); } });

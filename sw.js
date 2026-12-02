@@ -1,6 +1,6 @@
 // Swipe2News service worker: keeps the app working offline (villages, weak signal).
 // Pages and news: network first, but fall back to the saved copy after 4 s. Fonts and pictures: saved copy first.
-const CACHE = 's2n-v2290'; // when this changes, run tools/bump_app.py (or put the same name in OneSignalSDKWorker.js): Safari only updates the worker when OneSignalSDKWorker.js itself changes
+const CACHE = 's2n-v2291'; // when this changes, run tools/bump_app.py (or put the same name in OneSignalSDKWorker.js): Safari only updates the worker when OneSignalSDKWorker.js itself changes
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'logo.png', 'logo-light.png', 'qr.png', 'icon-192.png', 'icon-512.png',
   'news.json', 'mandi.json', 'mandi.js?v=2', 'mandi/', 'morning/', 'archive/index.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, {cache: 'reload'})).catch(() => 0))))); self.skipWaiting(); });
@@ -42,10 +42,12 @@ self.addEventListener('fetch', e => {
   }
   // The app itself (home page + its scripts): open instantly from the saved copy and refresh it quietly.
   // New versions still arrive: every release changes this file, the new worker saves the new app and the page reloads once.
-  if ((req.mode === 'navigate' && (u.pathname === '/' || u.pathname === '/index.html')) || /\.js$/.test(u.pathname)) {
-    const key = req.mode === 'navigate' ? './' : req;
+  // Nigeria app (/ng/) too: opens at once on 2G or with no signal (owner, 2 Dec 2026)
+  const ngApp = req.mode === 'navigate' && (u.pathname === '/ng/' || u.pathname === '/ng/index.html');
+  if ((req.mode === 'navigate' && (u.pathname === '/' || u.pathname === '/index.html')) || ngApp || /\.js$/.test(u.pathname)) {
+    const key = ngApp ? '/ng/' : req.mode === 'navigate' ? './' : req;
     e.respondWith(caches.match(key, {ignoreSearch: req.mode === 'navigate'}).then(c => {
-      const net = fetch(req.mode === 'navigate' ? './' : req.url, {cache: 'no-cache', credentials: 'same-origin'})
+      const net = fetch(ngApp ? '/ng/' : req.mode === 'navigate' ? './' : req.url, {cache: 'no-cache', credentials: 'same-origin'})
         .then(r => { if (r && r.ok) { const copy = r.clone(); return caches.open(CACHE).then(x => x.put(key, copy)).then(() => r); } return r; });
       if (c) { e.waitUntil(net.catch(() => 0)); return c; }
       return net.catch(() => fresh(req, 4000));
