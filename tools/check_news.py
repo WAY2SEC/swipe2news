@@ -17,6 +17,23 @@ TE_FIELDS = ('h', 'p', 'stat', 'statl', 'why', 'next', 'cat')
 NO_WHO = re.compile(r'(పట్టుకున్నారు|పట్టారు|కూల్చేశారు|కూల్చారు)$')
 EN_WORDS = re.compile(r'(^|\s)(ప్లాన్|డిమాండ్|ఓకే)(\s|$)')
 TE_HITS = {}  # word -> count, written to tools/reports/telugu-errors.md
+
+# Headline must fit ONE line on the card (owner 3 Dec 2026). Measured in the card font: Noto Sans Telugu 22px, weight 600
+# (NEWS_CARD_DESIGN_SYSTEM.md). 320px = text width on a 375px-wide phone. Falls back to ~11.5px per letter without raqm.
+HEAD_MAX_PX = 320
+_HFONT = None
+def head_px(h):
+    global _HFONT
+    h = str(h or '')
+    try:
+        from PIL import ImageFont, features
+        if _HFONT is None:
+            if not features.check('raqm'): raise RuntimeError('no raqm')
+            _HFONT = ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'NotoSansTelugu.ttf'), 22, layout_engine=ImageFont.Layout.RAQM)
+            _HFONT.set_variation_by_axes([600, 100])
+        return round(_HFONT.getlength(h))
+    except Exception:
+        return round(len(h) * 11.5)
 PIC_RX = re.compile(r'^(c|o|i|n|s|cv|w|d|e|m)/([a-z0-9-]+)$')
 def pic_ok(pc):
     if pc == 'logo': return True  # owner 24 Nov 2026: no exact picture → our logo card
@@ -60,8 +77,9 @@ def check(d, fix=False):
         # 2) headline
         if not h:
             errs.append(f'#{i+1}: headline missing')
-        if len(h) > 40:
-            warns.append(f'{tag}: headline is {len(h)} characters – may not fit one line (keep ≤ 38)')
+        hw = head_px(h)
+        if hw > HEAD_MAX_PX:
+            errs.append(f'{tag}: headline is too long for ONE line on the card ({hw}px, max {HEAD_MAX_PX}px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)')
         if re.search(r'[:]|అని సంస్థ|అని పోలీసులు|ప్రకారం$', str(s.get('statl') or '')):
             warns.append(f'{tag}: picture line has a tail ("{s.get("statl")}") – write one natural phrase')
         hard = [f'{w} → {e}' for w, e in HARD_WORDS.items() if w in h or w in str(s.get('statl') or '')]

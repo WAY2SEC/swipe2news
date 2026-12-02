@@ -296,7 +296,7 @@ Village to World.
   - Known misspellings from `tools/telugu_spell.py` are an ERROR. `--fix` repairs them automatically.
   - Unclear headlines are a CHECK: no subject ("…పట్టుకున్నారు"), "..", and English words that have a common Telugu word.
   - Every hit is counted in `tools/reports/telugu-errors.md`. Repeated mistakes go into the dictionary.
-- **Headline length:** clarity comes first. Aim for one line (about 32–38 Telugu letters). A clear headline may take two lines: the card puts it on two lines and never cuts it (2 Dec 2026 fix).
+- **Headline length (owner 3 Dec 2026, replaces the 2 Dec rule):** ONE line only, never a second line – like Way2News / Inshorts. Limit 320px in the card font (about 4–6 words, ~25 Telugu letters); `tools/check_news.py` blocks longer ones. Stay clear inside that limit: place + what happened, who did it where it fits.
 - **Summary length:** keep **about 40 words (36–44)**. That is what fits the locked card design, and it stays within the standard's "40–60 where appropriate".
 - **Verb style:** a verb is fine and easy to read, but say WHO: "గంజాయి పట్టుకున్న కస్టమ్స్" ✓, "శంషాబాద్‌లో ప్రయాణికుడి వద్ద 9 కిలోల గంజాయి" ✓, not a bare "…గంజాయి పట్టుకున్నారు". The short news forms from §6 ("కూల్చివేత", "పెంపు", "విడుదల") are fine.
 - **Short forms:** avoid long letter-chains a reader can't say in one go. Write "నియామక పరీక్షలు" or "పబ్లిక్ సర్వీస్ కమిషన్", not "టీజీపీఎస్సీ". ఏసీబీ, ఆర్టీసీ, సీఎం are fine.
