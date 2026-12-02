@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Swipe2News தமிழ்நாடு – உங்கள் மாவட்டச் செய்திகள்</title>
+<meta name="description" content="தமிழ்நாட்டில் உங்கள் மாவட்டச் செய்திகள் சுருக்கமாக – ஸ்வைப் செய்து படியுங்கள். Chennai and Tamil Nadu news by district, in Tamil and English.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Swipe2News தமிழ்நாடு">
+<meta property="og:title" content="Swipe2News தமிழ்நாடு – உங்கள் மாவட்டச் செய்திகள்"><meta property="og:description" content="சென்னை, தமிழ்நாட்டுச் செய்திகள் சுருக்கமாக – ஸ்வைப் செய்து படியுங்கள்.">
+<meta property="og:url" content="https://swipe2news.com/tn/"><meta property="og:image" content="https://swipe2news.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4A0E3F">
+<link rel="icon" href="/art/logo.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Swipe2News"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>/* S2N Tamil Nadu edition (owner 2 Dec 2026): readers who chose a Tamil Nadu district live here (s2n.region=TN). No redirect away from this page: anyone may open it; the welcome asks where they are. Owner: ?admin=both gives this page its own home-screen app. */(function(){try{var ls=localStorage,q=new URLSearchParams(location.search);if(q.get('admin')==='both')ls.setItem('s2n.admin','1');if(q.get('admin')==='off')ls.removeItem('s2n.admin');if(ls.getItem('s2n.admin')==='1'){var mf=document.querySelector('link[rel=manifest]');if(mf)mf.href='/owner/in.webmanifest';}}catch(e){}})();</script>
+<style>
+/* Swipe2News Nigeria – same layout as the India app (owner, 26 Nov 2026): brand bar with ✨ Today + ☰ menu,
+   full-height cards with an action bar, bottom dock (‹ · my swipe counter · moving tagline · 🏠 · Next ›). */
+:root{--plum:#4A0E3F;--deep:#2E0827;--apricot:#F5A23A;--orange:#F07B1D;--cream:#FFFDF5;--paper:#F5EBDD;--ink:#202124;--muted:#6B6160;--green:#0E7A3E;--line:#E8DDD0;
+  --ui:'Outfit',system-ui,sans-serif;--tx:'Noto Sans',system-ui,sans-serif;--fs:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--paper);color:var(--ink);font-family:var(--tx);-webkit-tap-highlight-color:transparent;overscroll-behavior:none;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{display:flex;flex-direction:column;max-width:520px;margin:0 auto;height:100vh;height:100dvh}
+button{font:inherit;color:inherit}
+/* top bar */
+header{display:flex;align-items:center;gap:10px;padding:10px 14px 8px;padding-top:max(10px,env(safe-area-inset-top));background:var(--cream)}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--plum)}
+.brand img{width:34px;height:34px;border-radius:9px}
+.brand b{display:block;font:800 21px/1 var(--ui);letter-spacing:-.02em}.brand b i{color:var(--apricot);font-style:normal}
+.brand small{display:inline-flex;align-items:center;gap:4px;margin-top:3px;font:800 10px/1 var(--ui);letter-spacing:.14em;color:#fff;background:#0E7A3E;border-radius:5px;padding:3px 6px}
+.today{margin-left:auto;position:relative;display:flex;align-items:center;gap:6px;height:38px;padding:0 14px;border:0;border-radius:999px;background:linear-gradient(135deg,#FBC77A,var(--apricot));color:var(--deep);font:800 14px var(--ui);box-shadow:0 0 14px rgba(245,162,58,.55);cursor:pointer}
+.today .bub{position:absolute;top:-7px;right:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--plum);color:#fff;font:800 11px/20px var(--ui);text-align:center}
+.today .bub:empty{display:none}
+.menub{width:40px;height:40px;border-radius:12px;border:1.5px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--plum)}
+/* cards */
+main{flex:1;position:relative;overflow:hidden;padding:4px 10px 0}
+.card{position:absolute;inset:4px 10px 0;display:flex;flex-direction:column;background:#fff;border-radius:22px 22px 0 0;overflow:hidden;box-shadow:0 6px 24px rgba(46,8,39,.12);touch-action:pan-y;transition:transform .28s ease,opacity .28s ease}
+.pic{position:relative;flex:0 0 30%;min-height:118px;background:var(--plum);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pic .mark{width:78px;height:78px;border-radius:20px;box-shadow:0 0 0 2px rgba(255,253,245,.55)}
+.pic .dot{position:absolute;right:14px;bottom:14px;width:22px;height:22px;border-radius:6px;background:url(/art/logo.svg) center/cover;opacity:.9}
+.pic .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.pic.lg{background:#FFFDF5}.pic.lg .ph{object-fit:contain;padding:10px 0 34px}.pic.lg .num b{color:var(--plum)}.pic.lg .num span{color:var(--ink)}
+.pic .shade{position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(transparent,rgba(46,8,39,.85))}
+.pic .cr{position:absolute;top:14px;right:12px;font:600 10px var(--ui);color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;max-width:55%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{position:absolute;top:12px;left:12px;background:rgba(255,253,245,.94);color:var(--plum);border-radius:999px;padding:5px 11px;font:700 12px var(--ui)}
+.num{position:absolute;left:14px;right:44px;bottom:12px;display:flex;align-items:baseline;gap:8px;white-space:nowrap;overflow:hidden}
+.num b{font:800 22px var(--ui);color:var(--apricot)}.num span{font:700 15px var(--ui);color:#fff;overflow:hidden;text-overflow:ellipsis}
+.body{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;padding:9px 15px 6px;display:flex;flex-direction:column;gap:7px}.body::-webkit-scrollbar{display:none}
+.ctl{display:flex;align-items:center;gap:8px;font:600 13px var(--ui);color:var(--muted)}
+.ctl .sp{flex:1}
+.ctl button{height:30px;border-radius:999px;border:1.5px solid var(--plum);background:#fff;color:var(--plum);font:800 13px var(--ui);padding:0 12px;cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--plum);color:#fff}
+h1{font:700 calc(var(--fs) + 4px)/1.28 var(--ui);color:var(--ink);letter-spacing:-.01em}
+.meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font:600 13px var(--ui);color:var(--muted)}
+.lbl{border-radius:6px;padding:2px 8px;font:800 11px var(--ui);letter-spacing:.06em}
+.lbl.fact{background:var(--green);color:#fff}.lbl.claim{background:var(--apricot);color:var(--deep)}.lbl.opinion{border:1.5px solid #9A918C;color:#5E5652}.lbl.forecast{background:#1F5FA8;color:#fff}
+.new{background:var(--orange);color:#fff;border-radius:6px;padding:2px 7px;font:800 11px var(--ui)}
+p.sum{font:400 var(--fs)/1.55 var(--tx);color:var(--ink)}
+.src{display:flex;justify-content:space-between;align-items:center;gap:10px;font:600 13px var(--ui);color:var(--muted);border-top:1px solid var(--line);padding-top:9px;margin-top:auto}
+.src a{color:var(--plum);font-weight:800;text-decoration:none;white-space:nowrap}
+.src>span{min-width:0;line-height:1.45}.src b{color:var(--ink)}.src .vs{font-style:normal;color:#0E7A3E;font-weight:700}.src a.also{font-weight:700;color:var(--muted);text-decoration:underline}
+.ctl a.rep{display:grid;place-items:center;height:30px;width:32px;border:1.5px solid var(--line);border-radius:99px;color:var(--muted);text-decoration:none;font-size:14px}
+.srcbar{flex:none;display:flex;align-items:center;gap:10px;margin:0 15px 8px;padding-top:8px;border-top:1px solid var(--line)}
+.srcl{flex:1;min-width:0;font:600 12px/1.4 var(--ui);color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.srcl b{color:var(--ink)}.srcl .vs{font-style:normal;color:#0E7A3E;font-weight:700}.srcl a{color:var(--muted);font-weight:700}
+a.orig{flex:none;display:flex;align-items:center;gap:6px;padding:9px 12px;border:1.5px solid var(--plum);border-radius:12px;color:var(--plum);font:800 13px var(--ui);text-decoration:none;white-space:nowrap}
+p.corr{font:600 13px/1.45 var(--ui);color:#7a4b00;background:#FFF4E0;border-radius:10px;padding:7px 10px}
+p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius:10px;padding:10px 12px}
+.acts{flex:none;display:flex;align-items:stretch;margin:0 12px 8px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.acts button,.acts a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:50px;border:0;background:#fff;color:var(--plum);font:700 12px var(--ui);text-decoration:none;cursor:pointer}
+.acts > *+*{border-left:1px solid var(--line)}
+.acts svg{width:21px;height:21px}
+.acts [aria-pressed=true]{color:var(--orange)}
+.acts .wa{flex:1.5;flex-direction:row;gap:7px;margin:8px;border-radius:999px;background:#0E7A3E;color:#fff;font:800 14px var(--ui);min-height:40px;border:0!important}
+/* greeting card */
+.gcard{background:var(--deep);justify-content:flex-start}
+.gcard .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
+.gcard .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,253,245,.94) 0%,rgba(255,253,245,.82) 46%,rgba(255,253,245,0) 72%)}
+.gcard.night .sh{background:linear-gradient(180deg,rgba(18,14,48,.92) 0%,rgba(18,14,48,.72) 46%,rgba(18,14,48,0) 72%)}
+.gcard .gt{position:relative;padding:22px 22px 0;display:flex;flex-direction:column;gap:6px}
+.gcard .lg{display:flex;align-items:center;gap:10px;margin:0 auto 14px}.gcard .lg img{width:46px;height:46px;border-radius:12px}
+.gcard .lg b{display:block;font:800 26px var(--ui);color:var(--plum);letter-spacing:-.02em}.gcard .lg b i{color:var(--apricot);font-style:normal}
+.gcard .lg small{display:block;font:600 13px var(--ui);color:var(--deep)}
+.gcard h2{font:800 46px/1.02 var(--ui);color:var(--deep);letter-spacing:-.02em}
+.gcard h2 em{display:block;color:var(--orange);font-style:italic}.gcard h2 em span{font-style:normal}
+.gcard .ul{width:150px;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--orange),var(--apricot));margin:4px 0 10px}
+.gcard .sub{border-left:4px solid var(--orange);padding-left:12px;font:700 19px/1.35 var(--ui);color:var(--deep);max-width:300px}
+.gcard.night h2,.gcard.night .sub,.gcard.night .lg b,.gcard.night .lg small{color:#fff}
+.gcard .hint{position:absolute;left:0;right:0;bottom:0;padding:16px;text-align:center;font:800 15px var(--ui);color:#fff;background:linear-gradient(transparent,rgba(46,8,39,.85))}
+.scard{background:var(--cream)}.shd{display:flex;align-items:center;gap:12px;padding:18px 16px;background:linear-gradient(135deg,#5A1450,var(--deep));color:#fff}
+.shd .ico{width:52px;height:52px;border-radius:16px;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font:800 26px var(--ui)}
+.shd b{display:block;font:800 22px var(--ui)}.shd small{font:600 13px var(--ui);color:#F5EBDD}
+.sbody{flex:1;overflow-y:auto;padding:12px 14px;display:grid;gap:8px;align-content:start}
+.jb{display:block;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:10px 12px;text-decoration:none;color:var(--ink);font:700 14px/1.35 var(--ui)}
+.jb small{display:block;margin-top:3px;font:600 12px var(--ui);color:var(--muted)}.jb .g{display:inline-block;margin-right:6px;border-radius:5px;padding:1px 6px;background:#0E7A3E;color:#fff;font:800 10px var(--ui)}
+.wxnow{display:flex;align-items:center;gap:14px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:14px}.wxnow .e{font-size:46px}.wxnow b{font:800 40px var(--ui);color:var(--plum)}.wxnow small{display:block;font:600 13px var(--ui);color:var(--muted)}
+.wxd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.wxd div{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px;text-align:center;font:700 13px var(--ui)}.wxd div span{display:block;font-size:24px}
+.fx{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font:800 16px var(--ui)}.fx small{font:600 12px var(--ui);color:var(--muted)}
+.note{font:500 12px/1.5 var(--ui);color:var(--muted)}
+@media (max-height:760px){ .pic{flex-basis:25%;min-height:104px} .pic .mark{width:60px;height:60px;border-radius:16px} .num b{font-size:19px} .num span{font-size:14px}
+  header{padding-top:max(7px,env(safe-area-inset-top));padding-bottom:6px} p.sum{line-height:1.5} .acts button,.acts a{min-height:46px} .acts .wa{min-height:36px}
+  .dock{padding-top:7px} .dock .prev{width:40px;height:40px} .home{width:42px;height:42px} .dock .next{height:42px} .gcard h2{font-size:40px} .gcard .sub{font-size:17px} }
+/* 3 tabs under the header (owner 27 Nov 2026) */
+.etabs{flex:none;display:flex;gap:4px;margin:0 12px 6px;padding:4px;border-radius:16px;background:#2E0827;box-shadow:0 4px 14px rgba(46,8,39,.18)}
+.etabs button{flex:1 1 auto;min-width:0;height:36px;padding:0 6px;border:0;border-radius:12px;background:transparent;color:#FFFDF5;font:700 13px var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .2s,color .2s}
+.etabs button.el{color:#F5A23A}
+.etabs button[aria-selected=true]{background:#FFFDF5;color:var(--plum);box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.etabs button.el[aria-selected=true]{background:#F5A23A;color:#2E0827}
+.etabs .vdot{width:8px;height:8px;border-radius:50%;background:#0E7A3E;box-shadow:0 0 0 2px #FFFDF5;flex:none}
+@media (max-height:760px){ .etabs button{height:32px;font-size:13px} .etabs{margin-bottom:4px} }
+/* Nigeria Decides 2027 card */
+.ecard{background:linear-gradient(160deg,#5A1450,var(--deep));color:#FFFDF5;overflow-y:auto}
+.ecard .eh{padding:18px 18px 4px;position:relative}.ecard .kick{font:800 11px var(--ui);letter-spacing:2.2px;color:#F5A23A}
+.ecard .flag{position:absolute;right:16px;top:16px;width:42px;height:28px;border-radius:5px;background:linear-gradient(90deg,#0E7A3E 33%,#fff 33% 66%,#0E7A3E 66%)}
+.ecard .ebig{font:800 72px/1 var(--ui);margin-top:10px;color:#FFFDF5}.ecard .ebig small{font:700 20px var(--ui);margin-left:6px}
+.ecard .lead{font:600 15px/1.4 var(--ui);margin-top:4px}
+.ecard .two{display:flex;gap:8px;padding:12px 18px}.ecard .two div{flex:1;background:rgba(255,253,245,.12);border-radius:12px;padding:9px 11px}.ecard .two b{display:block;font:800 17px var(--ui);color:#F5A23A}.ecard .two span{font:600 11.5px var(--ui)}
+.ecard .kd{margin:4px 18px 0;padding:12px 14px;background:#FFFDF5;color:var(--ink);border-radius:14px}
+.ecard .kd h3{font:800 11px var(--ui);letter-spacing:1.5px;color:var(--muted);margin-bottom:8px}
+.ecard .kd li{list-style:none;position:relative;padding:0 0 9px 18px;font:700 13px var(--ui)}.ecard .kd li:before{content:'';position:absolute;left:0;top:4px;width:9px;height:9px;border-radius:50%;background:#F5A23A}.ecard .kd li.dn:before{background:#0E7A3E}
+.ecard .kd li span{display:block;font:500 12px var(--ui);color:var(--muted)}
+.ecard .foot{padding:10px 18px 16px;font:600 12px var(--ui);opacity:.9}.ecard .foot a{color:#F5A23A}
+.pcard{background:var(--cream);align-items:center;justify-content:center;text-align:center;padding:24px}.pcard .ico{font-size:44px}.pcard h2{font:800 22px var(--ui);color:var(--plum);margin:10px 0 6px}.pcard p{color:var(--muted);font:500 15px/1.5 var(--ui);margin-bottom:16px}
+/* ⚽ football bar (owner 27 Nov 2026) */
+.fbar[hidden],.fbub[hidden]{display:none!important}
+.fbar{flex:none;display:flex;align-items:center;gap:8px;margin:0 12px 6px;height:34px;padding:0 6px 0 4px;border:0;border-radius:12px;background:linear-gradient(90deg,#0E7A3E,#0B5E30);color:#fff;overflow:hidden;cursor:pointer;box-shadow:0 3px 10px rgba(14,122,62,.25)}
+.fbar .fb-l{flex:none;width:26px;height:26px;border-radius:50%;background:#FFFDF5;display:grid;place-items:center;font-size:15px}
+.fbar .fb-run{flex:1;min-width:0;white-space:nowrap;overflow:hidden;font:700 13px var(--ui);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 92%,transparent)}
+.fbar .fb-run>span{display:inline-block;padding-left:100%;animation:fbm var(--fbd,30s) linear infinite}
+.fbar .fb-go{flex:none;font:800 18px var(--ui);opacity:.85}
+.fbar i{font-style:normal;margin:0 14px;opacity:.55}.fbar b{color:#F5A23A}.fbar .lv{display:inline-block;background:#E53935;color:#fff;border-radius:5px;padding:0 5px;font:800 10px var(--ui);margin-right:5px;animation:fbp 1.2s ease-in-out infinite}
+@keyframes fbm{from{transform:translateX(0)}to{transform:translateX(-100%)}}@keyframes fbp{50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.fbar .fb-run{overflow-x:auto;scrollbar-width:none}.fbar .fb-run>span{animation:none;padding-left:0}}
+@media (max-height:760px){.fbar{height:30px;margin-bottom:4px}}
+.fbt{display:flex;gap:6px;margin:2px 0 4px}.fbt button{flex:1;height:34px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:700 13px var(--ui)}.fbt button[aria-pressed=true]{background:#0E7A3E;border-color:#0E7A3E;color:#fff}
+.fbg{font:800 11px var(--ui);letter-spacing:1.3px;color:var(--muted);margin:10px 0 2px;text-transform:uppercase}
+.fbm{display:grid;grid-template-columns:52px 1fr auto 1fr;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 10px}
+.fbm.ng{border-color:#0E7A3E;box-shadow:0 0 0 1.5px #0E7A3E inset}
+.fbm .tm{font:700 11.5px var(--ui);color:var(--muted);line-height:1.2}.fbm .tm.lv{color:#E53935}
+.fbm .hn{text-align:right;font:700 13.5px var(--ui)}.fbm .an{font:700 13.5px var(--ui)}
+.fbm .sc{min-width:52px;text-align:center;font:800 16px var(--ui);background:var(--paper);border-radius:8px;padding:3px 6px}
+.fbm .nj{grid-column:2/5;font:600 11.5px var(--ui);color:#0E7A3E}
+.fbal{display:flex;align-items:center;gap:10px;background:#E7F3EC;border-radius:12px;padding:10px 12px;font:600 13px var(--ui)}.fbal b{display:block;font:800 14px var(--ui)}.fbo{display:flex;flex-wrap:wrap;gap:6px}.fbo button{height:32px;padding:0 12px;border-radius:999px;border:1.5px solid #0E7A3E;background:#fff;color:#0E7A3E;font:700 12.5px var(--ui)}.fbo button[aria-pressed=true]{background:#0E7A3E;color:#fff}
+.fbal button.x{margin-left:auto;flex:none;white-space:nowrap;height:34px;padding:0 14px;border-radius:999px;border:0;background:#0E7A3E;color:#fff;font:800 13px var(--ui)}.fbal button.on{background:#fff;color:#0E7A3E;border:1.5px solid #0E7A3E}
+/* floating live-score bubble (like a live score pop-up) – drag it anywhere, tap for scores, × hides it for this match */
+.fbub{position:fixed;right:10px;top:205px;z-index:8;width:min(300px,calc(100vw - 20px));padding:12px 64px 12px 18px;border-radius:24px;background:#4A0E3F;color:#fff;box-shadow:0 10px 28px rgba(46,8,39,.35);touch-action:none;user-select:none;cursor:grab}
+.fbub .fbt1{display:flex;align-items:center;gap:7px;font:800 11.5px var(--ui);letter-spacing:.4px}.fbub .fbt1 i{width:9px;height:9px;border-radius:50%;background:#4ADE80;animation:fbp 1.4s ease-in-out infinite}
+.fbub b{display:block;font:800 20px var(--ui);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fbub b small{font:800 13px var(--ui);margin-right:7px;letter-spacing:.5px}
+.fbub em{display:block;font:500 13px var(--ui);font-style:normal;opacity:.85;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fbub .fbs{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:#F5A23A;display:grid;place-items:center}.fbub .fbs img{width:28px;height:28px;border-radius:8px}
+.fbub .fbbr{margin-left:auto;font:800 11px 'Outfit',var(--ui);letter-spacing:0;opacity:.9;text-transform:none}.fbub .fbbr u{color:#F5A23A;text-decoration:none}
+.fbub .fbx{position:absolute;top:-7px;left:-7px;width:22px;height:22px;border-radius:50%;background:#2E0827;border:1.5px solid #fff;color:#fff;font:700 14px/19px var(--ui);text-align:center}
+.jcard{background:var(--cream)}.jtop{display:flex;align-items:center;gap:12px;padding:18px 16px;background:linear-gradient(135deg,#0E7A3E,#0B5E30);color:#fff}
+.jtop .jico{font-size:30px}.jtop b{display:block;font:800 18px var(--ui)}.jtop small{font:600 12.5px var(--ui);opacity:.9}.jgov{margin-left:auto;background:#F5A23A;color:#2E0827;font:800 11px var(--ui);padding:4px 9px;border-radius:7px}
+.jbody{flex:1;min-height:0;overflow-y:auto;padding:18px 18px 10px;display:flex;flex-direction:column;gap:12px}
+.jt{font:800 calc(var(--fs) + 6px)/1.3 var(--ui);color:var(--ink)}.jco{font:700 15px var(--ui);color:var(--plum)}
+.jwarn{margin-top:auto;font:600 13px/1.45 var(--ui);color:#7a4b00;background:#FFF4E0;border-radius:12px;padding:10px 12px}
+.jacts{flex:none;display:flex;gap:8px;padding:0 14px 12px}.jacts a{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;height:48px;border-radius:14px;text-decoration:none;font:800 15px var(--ui)}
+.jgo{background:var(--plum);color:#fff}.jwa{flex:0 0 38%!important;background:#0E7A3E;color:#fff}
+.jlead{font:700 18px/1.4 var(--ui);color:var(--ink)}.jtips{list-style:none;display:grid;gap:9px;font:500 15px/1.4 var(--ui)}.jfoot{flex:none;padding:0 16px 14px;font:500 12px var(--ui);color:var(--muted)}
+/* India-style deck: the card under the top one, and the throw */
+.card.under{z-index:0;pointer-events:none}.card.top{z-index:2}.card.ghost{z-index:3;pointer-events:none}
+.card{will-change:transform;backface-visibility:hidden}
+/* bottom dock */
+.dock{position:relative;display:flex;align-items:center;gap:10px;margin:0 10px;padding:9px 10px max(10px,env(safe-area-inset-bottom));background:var(--deep);border-radius:0 0 22px 22px}
+.dock:before{content:"";position:absolute;left:0;top:0;height:3px;width:var(--prog,0%);background:var(--apricot);box-shadow:0 0 10px var(--apricot);transition:width .25s}
+.dock .prev{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font:800 20px var(--ui);cursor:pointer}
+.dock .prev:disabled{opacity:.35}
+.mys{display:flex;flex-direction:column;align-items:flex-start;border:0;background:none;color:#fff;cursor:pointer;padding:0 2px}
+.mys b{font:800 16px/1 var(--ui)}.mys b small{font:700 12px var(--ui);opacity:.7}
+.mys span{display:flex;align-items:center;gap:4px;margin-top:3px;font:700 11px/1 var(--ui);color:var(--apricot)}
+.mid{flex:1;min-width:0;display:flex;justify-content:center;overflow:hidden}
+.mq{white-space:nowrap;font:700 13px var(--ui);color:#F5EBDD;animation:mq 9s linear infinite}
+@keyframes mq{0%{transform:translateX(60%)}100%{transform:translateX(-100%)}}
+.home{width:46px;height:46px;border-radius:50%;border:0;background:var(--cream);color:var(--plum);font-size:20px;cursor:pointer;box-shadow:0 0 0 3px rgba(245,162,58,.35)}
+.dock .next{flex:none;height:46px;padding:0 20px;border:0;border-radius:999px;background:var(--apricot);color:var(--deep);font:800 15px var(--ui);cursor:pointer}
+.empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font:600 15px/1.6 var(--ui);color:var(--muted)}
+/* sheets */
+.sheet{position:fixed;inset:0;background:rgba(32,33,36,.45);display:flex;align-items:flex-end;justify-content:center;z-index:9}
+.sheet[hidden]{display:none}
+.sheet>div{width:100%;max-width:520px;max-height:92dvh;overflow-y:auto;background:var(--cream);border-radius:22px 22px 0 0;padding:18px 16px max(18px,env(safe-area-inset-bottom));display:grid;gap:10px}
+.sheet h2{font:800 19px var(--ui);color:var(--plum)}.sheet p{font:500 14px/1.5 var(--ui);color:var(--muted)}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:12px 14px;font:700 15px var(--ui);color:var(--ink);cursor:pointer}
+.opt small{display:block;font:500 13px var(--ui);color:var(--muted)}.opt[aria-current=true]{border-color:var(--plum);box-shadow:0 0 0 2px var(--plum) inset}
+.opt:disabled{opacity:.55;cursor:default}
+.pri{justify-content:center;background:var(--apricot)!important;border-color:var(--apricot)!important;color:var(--deep)!important}
+/* full-screen menu (same as India "Find what matters.") */
+.full{position:fixed;inset:0;z-index:8;background:var(--paper);overflow-y:auto;padding:max(12px,env(safe-area-inset-top)) 16px 30px}
+.full[hidden]{display:none}
+.full .in{max-width:520px;margin:0 auto;display:grid;gap:14px}
+.mtop{display:flex;align-items:center;gap:10px}.mtop .brand{margin-right:auto}
+.circ{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;color:var(--ink);cursor:pointer}
+.hello{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font:700 17px var(--ui);color:var(--plum)}
+.hello button{border:0;border-radius:999px;background:#FCE3BC;color:var(--deep);font:700 13px var(--ui);padding:5px 11px;cursor:pointer}
+.big{font:800 32px/1.1 var(--ui);color:var(--ink);letter-spacing:-.02em}.big i{color:var(--apricot);font-style:normal}
+.box{border:1.5px solid var(--line);background:var(--cream);border-radius:16px;padding:10px 14px;font:600 13px var(--ui);color:var(--muted)}.box b{display:block;color:var(--ink);font:800 14px var(--ui)}
+.srch{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:#fff;border-radius:18px;padding:0 14px;height:54px}
+.srch input{flex:1;border:0;outline:0;background:none;font:600 16px var(--ui);color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.pick{display:flex;align-items:center;gap:8px;height:44px;padding:0 14px;border:1.5px solid var(--line);background:#fff;border-radius:14px;font:800 15px var(--ui);color:var(--ink);cursor:pointer}
+.hero{position:relative;overflow:hidden;border-radius:22px;padding:20px 18px;color:#fff;background:radial-gradient(circle at 85% 10%,rgba(245,162,58,.35),transparent 40%),linear-gradient(135deg,#5A1450,var(--deep))}
+.hero h3{font:800 30px/1.1 var(--ui)}.hero p{margin:6px 0 16px;font:600 14px var(--ui);color:#F5EBDD}
+.hero .row button{height:46px;border-radius:14px;border:0;padding:0 18px;font:800 16px var(--ui);cursor:pointer}
+.hero .go{background:linear-gradient(135deg,#FBC77A,var(--apricot));color:var(--deep)}.hero .ls{background:none;color:#fff}
+.sec{font:800 14px var(--ui);letter-spacing:.08em;color:var(--plum);text-transform:uppercase;margin-top:4px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{display:flex;align-items:center;gap:12px;min-height:60px;padding:0 14px;border:1.5px solid var(--line);background:#fff;border-radius:16px;font:800 16px var(--ui);color:var(--ink);cursor:pointer;text-align:left;text-decoration:none}
+.tile small{display:block;font:600 12px var(--ui);color:var(--muted)}.tile:disabled{opacity:.6;cursor:default}
+.lst{display:grid;border-top:1px solid var(--line)}
+.lst button,.lst a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 2px;border:0;border-bottom:1px solid var(--line);background:none;font:700 16px var(--ui);color:var(--ink);text-align:left;cursor:pointer;text-decoration:none}
+.lst button span{color:var(--muted);font-weight:600;font-size:13px}
+.res{display:grid;gap:8px}.res button{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:10px 12px;text-align:left;font:700 14px var(--ui);cursor:pointer}
+.res small{display:block;color:var(--muted);font-weight:600;margin-top:2px}
+/* my swipe */
+.mylogo{display:flex;align-items:center;gap:8px;font:800 22px var(--ui);color:var(--plum)}.mylogo i{color:var(--apricot);font-style:normal}
+.mylogo svg{width:30px;height:30px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.stats div{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center;font:600 11px var(--ui);color:var(--muted)}
+.stats b{display:block;font:800 20px var(--ui);color:var(--plum)}
+.tabs{display:flex;gap:6px}.tabs button{flex:1;height:36px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:700 13px var(--ui);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.grid button{aspect-ratio:1;border-radius:9px;border:0;background:#EDE5DA;font:700 11px var(--ui);color:var(--muted);cursor:pointer}
+.grid .r{background:#D7EEDC;color:var(--green)}.grid .s{box-shadow:0 0 0 2px #CDBFAE inset}.grid .c{background:var(--apricot);color:var(--deep)}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:10px;font:700 15px var(--ui)}
+.sw input{width:46px;height:26px;accent-color:var(--plum)}
+.hist{display:grid;gap:8px}.hist button{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:8px 10px;text-align:left;font:700 13px var(--ui);cursor:pointer}
+.hist small{color:var(--muted);font-weight:600}
+/* welcome */
+.wel{position:fixed;inset:0;z-index:20;background:#3A0A31;display:flex;flex-direction:column;align-items:center;gap:10px;padding:max(12px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));overflow-y:auto}
+.wel[hidden]{display:none}.wel img{width:100%;max-width:420px;max-height:68vh;object-fit:contain;border-radius:18px}
+.wel button{width:100%;max-width:420px;min-height:48px;border-radius:14px;border:0;font:800 16px var(--ui);cursor:pointer}
+.wel .go{background:var(--apricot);color:var(--deep)}.wel .al{background:#fff;color:var(--plum)}
+.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--deep);color:#fff;font:600 14px var(--ui);padding:10px 16px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+/* ---- Tamil Nadu edition additions (2 Dec 2026, from the Maharashtra edition) ---- */
+:root{--ui:'Outfit','Noto Sans Tamil',system-ui,sans-serif;--tx:'Noto Sans','Noto Sans Tamil',system-ui,sans-serif;--saf:#F07B1D}
+html[lang=ta] h1,html[lang=ta] .sum{line-height:1.6}
+html[lang=ta] h1{font-size:calc(var(--fs) + 2px)}
+.brand small.tn{background:linear-gradient(90deg,#F07B1D,#E2561B);letter-spacing:.04em;font-size:11px}
+.lng{display:flex;gap:4px;padding:3px;border-radius:999px;background:#EFE4D6}.lng button{border:0;border-radius:999px;padding:6px 12px;background:none;font:800 13px var(--ui);color:var(--plum);cursor:pointer}
+.lng button[aria-pressed=true]{background:var(--plum);color:#fff}
+/* greeting without a photo */
+.gcard.tn{background:radial-gradient(circle at 80% 12%,rgba(245,162,58,.45),transparent 45%),linear-gradient(165deg,#FFF6E8 0%,#FCE3BC 55%,#F5A23A 100%)}
+.gcard.tn.night{background:radial-gradient(circle at 80% 12%,rgba(245,162,58,.25),transparent 45%),linear-gradient(165deg,#2E0827,#4A0E3F 60%,#6B2A5E)}
+.gcard.tn .sh{display:none}.gcard.tn .gt{padding-top:34px}
+.gcard.tn .gdist{margin-top:16px;display:inline-flex;align-self:flex-start;gap:6px;border-radius:999px;background:rgba(74,14,63,.1);color:var(--plum);font:800 14px var(--ui);padding:7px 13px}
+.gcard.tn.night .gdist{background:rgba(255,255,255,.14);color:#fff}
+.gcard.tn .hint{background:linear-gradient(transparent,rgba(46,8,39,.7))}
+/* welcome: where are you? */
+.wel.tn{background:var(--paper);color:var(--ink);align-items:stretch;gap:12px;padding-top:max(16px,env(safe-area-inset-top))}
+.wel.tn>*{width:100%;max-width:520px;margin:0 auto}
+.wtop{display:flex;align-items:center;gap:10px}.wtop .brand{margin-right:auto}
+.wel.tn h2{font:800 28px/1.15 var(--ui);color:var(--plum);letter-spacing:-.01em}.wel.tn h2 small{display:block;margin-top:6px;font:600 15px/1.45 var(--ui);color:var(--muted);letter-spacing:0}
+.wel.tn button{width:auto;min-height:0;max-width:none}
+.wgps{display:flex;align-items:center;gap:12px;width:100%!important;min-height:58px!important;padding:0 16px;border-radius:16px!important;background:linear-gradient(135deg,#FBC77A,var(--apricot))!important;color:var(--deep)!important;font:800 17px var(--ui)!important;text-align:left}
+.wgps small{display:block;font:600 12.5px var(--ui);opacity:.8}.wgps.busy{opacity:.7}
+.wsug{display:none;border:2px solid var(--green);background:#E7F3EC;border-radius:16px;padding:12px 14px;gap:10px}
+.wsug.on{display:grid}.wsug b{font:800 17px var(--ui);color:var(--green)}
+.wsug .row button{flex:1;height:46px;border-radius:12px!important;border:0;font:800 15px var(--ui)!important}
+.wsug .yes{background:var(--green)!important;color:#fff!important}.wsug .no{background:#fff!important;color:var(--ink)!important;border:1.5px solid var(--line)!important}
+.wsr{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:0 14px;height:52px}
+.wsr input{flex:1;border:0;outline:0;background:none;font:600 16px var(--ui)}
+.wlist{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.wlist button{display:block;width:100%!important;text-align:left;border:1.5px solid var(--line)!important;background:#fff!important;border-radius:14px!important;padding:11px 12px!important;font:800 15px var(--ui)!important;color:var(--ink)!important}
+.wlist button small{display:block;font:600 12px var(--ui);color:var(--muted);margin-top:2px}
+.wlist button.all{grid-column:1/-1;background:#FFF4E0!important;border-color:#F5C98A!important}
+.wlist button[aria-current=true]{border-color:var(--plum)!important;box-shadow:0 0 0 2px var(--plum) inset}
+.wfoot{font:600 13px/1.5 var(--ui);color:var(--muted);text-align:center;padding-bottom:8px}
+.wfoot a{color:var(--plum);font-weight:800}
+.wsec{font:800 12px var(--ui);letter-spacing:.08em;color:var(--plum);text-transform:uppercase;margin-top:4px}
+.cdist{display:flex;align-items:center;gap:8px;justify-content:center;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="/tn/" aria-label="Swipe2News Tamil Nadu"><img src="/art/logo.svg" alt=""><span><b>swipe2news<i>.</i></b><small class="tn" data-t="badge">தமிழ்நாடு</small></span></a>
+  <button class="today" id="today" type="button" aria-label="Today"><span data-t="today">✨ இன்று</span><span class="bub" id="bub"></span></button>
+  <button class="menub" id="menuBtn" type="button" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+<nav class="etabs" id="tabs" role="tablist" aria-label="News sections">
+  <button type="button" role="tab" data-tab="you" aria-selected="true" data-t="tabYou">உங்களுக்காக</button>
+  <button type="button" role="tab" data-tab="local" aria-selected="false">📍 <span id="tabLoc"></span></button>
+  <button type="button" role="tab" data-tab="state" aria-selected="false" data-t="tabState">தமிழ்நாடு</button>
+</nav>
+<main id="stage"><div class="empty" data-t="loading">செய்திகள் வருகின்றன…</div></main>
+<div class="dock" id="dock">
+  <button class="prev" id="prev" type="button" aria-label="Previous story">‹</button>
+  <button class="mys" id="mysBtn" type="button" aria-label="My Swipe"><b id="count"></b><span>▤ my swipe</span></button>
+  <div class="mid" id="mid"></div>
+  <button class="next" id="next" type="button"></button>
+</div>
+
+<!-- ☰ menu -->
+<div class="full" id="menu" hidden role="dialog" aria-modal="true" aria-label="Menu"><div class="in">
+  <div class="mtop"><a class="brand" href="/tn/"><img src="/art/logo.svg" alt=""><span><b>swipe2news<i>.</i></b><small class="tn" data-t="badge">தமிழ்நாடு</small></span></a>
+    <button class="circ" id="profBtn" type="button" aria-label="Settings"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
+    <button class="circ" id="menuX" type="button" aria-label="Close">✕</button></div>
+  <div class="hello"><span id="hi"></span><button type="button" id="nameBtn"></button></div>
+  <div class="big" data-t="find">முக்கியமானதைத் தெரிந்துகொள்ளுங்கள்<i>.</i></i></div>
+  <label class="srch"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B6160" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" autocomplete="off"></label>
+  <div class="res" id="res"></div>
+  <div class="row"><button class="pick" id="stBtn" type="button">📍 <span id="stName"></span> ⌄</button><div class="lng" id="lngM"><button type="button" data-l="ta">தமிழ்</button><button type="button" data-l="en">English</button></div></div>
+  <div class="hero"><h3 data-t="h5">5 செய்திகள்.<br>ஒரு நிமிடம்.</h3><p data-t="h5s">உங்கள் மாவட்டம் · தமிழ்நாடு</p>
+    <div class="row"><button class="go" id="go5" type="button" data-t="start">படிக்கத் தொடங்குங்கள்</button><button class="ls" id="ls5" type="button" data-t="listen5">▷ கேளுங்கள்</button></div></div>
+  <div class="sec" data-t="svc">சேவைகள்</div>
+  <div class="tiles">
+    <button class="tile" type="button" id="tSaved">🔖<span><span data-t="saved">சேமித்தவை</span><small id="savedN"></small></span></button>
+    <button class="tile" type="button" id="tAlerts">🔔<span><span data-t="alerts">செய்தி அறிவிப்புகள்</span><small id="alN"></small></span></button>
+    <button class="tile" type="button" data-svc="wx">⛅<span><span data-t="wx">வானிலை</span><small id="wxN"></small></span></button>
+    <a class="tile" href="/?region=ask" id="toTe">🗺️<span><span data-t="other">வேறு மாநிலம்</span><small data-t="otherS">தெலங்கானா · ஆந்திரப் பிரதேசம்</small></span></a>
+  </div>
+  <div class="sec" data-t="topics">தலைப்பு வாரியாகச் செய்திகள்</div>
+  <div class="lst" id="topics"></div>
+  <div class="sec" data-t="comm">சமூகம்</div>
+  <div class="lst">
+    <a id="invite" href="#" target="_blank" rel="noopener"><span data-t="invite">Swipe2News-ஐ நண்பர்களுக்கு அனுப்புங்கள்</span> <span>→</span></a>
+    <a href="mailto:swipe2news@gmail.com?subject=Tamil%20Nadu%20news%20tip"><span data-t="tip">உங்கள் பகுதிச் செய்தியை அனுப்புங்கள்</span> <span>→</span></a>
+    <a href="/editorial-policy.html"><span data-t="policy">செய்திகளை எப்படிச் சரிபார்க்கிறோம்</span> <span>→</span></a>
+  </div>
+  <p style="font:500 12px/1.6 var(--ui);color:var(--muted)" data-t="about">Swipe2News தமிழ்நாடு: எங்கள் சொந்த வார்த்தைகளில் சுருக்கமான செய்திகள், மூல ஆதாரமும் முழுச் செய்திக்கான இணைப்பும் உடன். FACT, CLAIM, OPINION குறிகள் எது உறுதியானது என்பதைக் காட்டும்.</p>
+</div></div>
+
+<div class="sheet" id="pSheet" hidden role="dialog" aria-modal="true" aria-labelledby="pT"><div>
+  <h2 id="pT" data-t="settings">அமைப்புகள்</h2>
+  <label class="opt" style="display:grid;gap:6px"><span data-t="yname">உங்கள் பெயர்</span><input id="nm" maxlength="30" style="height:44px;border:1.5px solid var(--line);border-radius:12px;padding:0 12px;font:600 16px var(--ui)"></label>
+  <div class="opt" style="justify-content:space-between"><span data-t="lang">மொழி</span><div class="lng" id="lngP"><button type="button" data-l="ta">தமிழ்</button><button type="button" data-l="en">English</button></div></div>
+  <div class="opt" style="justify-content:space-between"><span data-t="tsize">எழுத்தின் அளவு</span><span class="tabs" style="width:170px" id="fsT"><button type="button" data-fs="15">A</button><button type="button" data-fs="16">A</button><button type="button" data-fs="18" style="font-size:16px">A</button></span></div>
+  <label class="opt sw"><span data-t="hideRead">படித்த செய்திகளை மறை</span><input type="checkbox" id="unreadOnly"></label>
+  <button class="opt" type="button" id="alSet">🔔 <span data-t="alerts">செய்தி அறிவிப்புகள்</span><small id="alSt"></small></button>
+  <button class="opt" type="button" id="clr" data-t="clear">🧹 படித்த வரலாற்றை அழி</button>
+  <button class="opt pri" type="button" data-close data-t="save">சேமி</button>
+</div></div>
+<div class="sheet" id="vSheet" hidden role="dialog" aria-modal="true" aria-labelledby="vT"><div>
+  <h2 id="vT"></h2><div id="vBody" style="display:grid;gap:8px"></div>
+  <button class="opt pri" type="button" data-close data-t="close">மூடு</button>
+</div></div>
+<div class="sheet" id="tSheet" hidden role="dialog" aria-modal="true" aria-labelledby="tT"><div>
+  <h2 id="tT" data-t="todayT">✨ இன்று உங்களுக்காக</h2>
+  <p id="tSub"></p>
+  <div class="res" id="top5"></div>
+  <div class="row"><button class="opt pri" style="flex:1" type="button" id="tGo" data-t="start">படிக்கத் தொடங்குங்கள்</button><button class="opt" style="flex:1;justify-content:center" type="button" id="tLs" data-t="listenAll">▷ அனைத்தையும் கேளுங்கள்</button></div>
+</div></div>
+<div class="sheet" id="mSheet" hidden role="dialog" aria-modal="true" aria-labelledby="mT"><div>
+  <div class="mylogo" id="mT"><svg viewBox="0 0 32 32"><rect x="6" y="4" width="18" height="22" rx="4" fill="#F5A23A"/><rect x="10" y="8" width="18" height="22" rx="4" fill="#4A0E3F"/><path d="M14 15h10M14 19h7" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>my swipe<i>.</i></div>
+  <p>Your News. Your Pace. Your Swipe.</p>
+  <div class="stats" id="mStats"></div>
+  <div class="tabs" id="mTabs"><button type="button" data-t="all" aria-pressed="true"></button><button type="button" data-t="unread"></button><button type="button" data-t="new"></button><button type="button" data-t="hist"></button></div>
+  <div id="mBody"></div>
+  <label class="sw"><span data-t="onlyUnread">படிக்காத செய்திகள் மட்டும்</span><input type="checkbox" id="unreadOnly2"></label>
+  <div class="row"><button class="opt" style="flex:1;justify-content:center" type="button" id="mStop"></button><button class="opt pri" style="flex:1" type="button" id="mNext"></button></div>
+  <button class="opt" style="justify-content:center" type="button" id="mStart" data-t="fromStart">தொடக்கத்திலிருந்து</button>
+</div></div>
+<div class="sheet" id="ask" hidden role="dialog" aria-modal="true" aria-labelledby="askT"><div>
+  <h2 id="askT" data-t="askT">🔔 உங்கள் மாவட்டச் செய்தி அறிவிப்புகள் வேண்டுமா?</h2>
+  <p data-t="askP">காலை, மதியம், மாலை, இரவு – ஒவ்வொரு முறையும் ஒரு முக்கியச் செய்தி, தமிழ்நாட்டுச் செய்திகள் மட்டும். எப்போது வேண்டுமானாலும் நிறுத்தலாம்.</p>
+  <button class="opt pri" type="button" id="askYes" data-t="askYes">அறிவிப்புகளை இயக்கு</button>
+  <button class="opt" type="button" id="askNo" style="justify-content:center" data-t="notNow">இப்போது வேண்டாம்</button>
+</div></div>
+
+<!-- welcome: where are you? (first open, after installing, and when changing district) -->
+<div class="wel tn" id="wel" hidden role="dialog" aria-modal="true" aria-labelledby="welT">
+  <div class="wtop"><span class="brand"><img src="/art/logo.svg" alt=""><span><b>swipe2news<i>.</i></b><small class="tn" data-t="badge">தமிழ்நாடு</small></span></span><div class="lng" id="lngW"><button type="button" data-l="ta">தமிழ்</button><button type="button" data-l="en">English</button></div></div>
+  <h2 id="welT"><span data-t="welH">வணக்கம் 👋 நீங்கள் எங்கே இருக்கிறீர்கள்?</span><small data-t="welS">உங்கள் மாவட்டத்தைத் தேர்ந்தெடுங்கள் – அந்த மாவட்டச் செய்திகள் முதலில், பிறகு தமிழ்நாட்டின் மற்ற செய்திகள். வேறு மாநிலச் செய்திகள் வராது.</small></h2>
+  <button type="button" class="wgps" id="wGps"><span style="font-size:24px">📍</span><span><span id="wGpsT" data-t="gps">என் இருப்பிடத்தைப் பயன்படுத்து</span><small data-t="gpsS">அருகிலுள்ள மாவட்டத்தைப் பரிந்துரைப்போம் – நீங்கள் உறுதிசெய்யுங்கள்</small></span></button>
+  <div class="wsug" id="wSug"><b id="wSugT"></b><div class="row"><button type="button" class="yes" id="wYes"></button><button type="button" class="no" id="wNo" data-t="choose">வேறொன்றைத் தேர்ந்தெடு</button></div></div>
+  <label class="wsr"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B6160" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="wQ" type="search" autocomplete="off"></label>
+  <div class="wsec" data-t="pickD">உங்கள் மாவட்டத்தைத் தேர்ந்தெடுங்கள்</div>
+  <div class="wlist" id="wList"></div>
+  <p class="wfoot"><span data-t="notTN">தமிழ்நாட்டுக்கு வெளியே இருக்கிறீர்களா?</span> <a href="/?region=ask" id="wTe" data-t="toTe">தெலங்கானா / ஆந்திரச் செய்திகள் →</a></p>
+</div>
+<div class="sheet" id="ios" hidden role="dialog" aria-modal="true" aria-labelledby="iosT"><div>
+  <h2 id="iosT">📲 Add Swipe2News to your iPhone</h2>
+  <p style="color:var(--ink);font-weight:600">1. Tap <b>Share</b> ⬆️ in Safari<br>2. Tap <b>Add to Home Screen</b><br>3. Tap <b>Add</b>, then open Swipe2News from your Home Screen</p>
+  <button class="opt pri" type="button" id="iosOk">OK</button>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+/* Swipe2News Tamil Nadu (owner, 2 Dec 2026; built from the Maharashtra page). Reads /editions/tn/news.json (same format as /news.json: Tamil text,
+   English in s.en{…}; each story has dist:[district keys] – empty = all Tamil Nadu).
+   The reader's district decides the news: that district first, then the rest of Tamil Nadu. No other state's news.
+   Same layout as the India and Nigeria apps: ✨ Today, ☰ menu, action bar, dock with My Swipe (phone only). */
+(function(){
+const FEED='/editions/tn/news.json', KEY='s2n.tn.feed';
+const D=[["ariyalur","அரியலூர்","Ariyalur",11.14,79.08,["Jayankondam","Sendurai","ஜெயங்கொண்டம்"]],["chengalpattu","செங்கல்பட்டு","Chengalpattu",12.69,79.98,["Tambaram","Pallavaram","Chromepet","Mahabalipuram","Mamallapuram","Kelambakkam","Guduvanchery","Maraimalai Nagar","Madurantakam","Kovalam","Thiruporur","Vandalur","Urapakkam","தாம்பரம்","பல்லாவரம்","குரோம்பேட்டை","மாமல்லபுரம்","மதுராந்தகம்","கேளம்பாக்கம்","கூடுவாஞ்சேரி","வண்டலூர்"]],["chennai","சென்னை","Chennai",13.08,80.27,["Madras","T Nagar","T. Nagar","Adyar","Anna Nagar","Velachery","Guindy","Mylapore","Egmore","Tondiarpet","Perambur","Royapuram","Kodambakkam","Vadapalani","Ashok Nagar","Saidapet","Teynampet","Nungambakkam","Triplicane","Sholinganallur","Perungudi","Thoraipakkam","Porur","Ambattur","Madhavaram","Tiruvottiyur","Ennore","Manali","Valasaravakkam","Alandur","Koyambedu","Marina","Besant Nagar","Kilpauk","Chetpet","Purasawalkam","Washermenpet","Vyasarpadi","Kolathur","Villivakkam","Medavakkam","Pallikaranai","OMR","ECR","சென்னை","மெட்ராஸ்","தி.நகர்","அடையாறு","அண்ணா நகர்","வேளச்சேரி","கிண்டி","மயிலாப்பூர்","எழும்பூர்","தண்டையார்பேட்டை","பெரம்பூர்","ராயபுரம்","கோடம்பாக்கம்","வடபழனி","சைதாப்பேட்டை","நுங்கம்பாக்கம்","திருவல்லிக்கேணி","சோழிங்கநல்லூர்","போரூர்","அம்பத்தூர்","மாதவரம்","திருவொற்றியூர்","எண்ணூர்","கோயம்பேடு","மெரினா","பெருங்குடி","பள்ளிக்கரணை"]],["coimbatore","கோயம்புத்தூர்","Coimbatore",11.02,76.96,["Kovai","Pollachi","Mettupalayam","Sulur","Valparai","Gandhipuram","Peelamedu","Singanallur","Thudiyalur","கோவை","பொள்ளாச்சி","மேட்டுப்பாளையம்","சூலூர்","வால்பாறை","காந்திபுரம்"]],["cuddalore","கடலூர்","Cuddalore",11.75,79.75,["Chidambaram","Neyveli","Virudhachalam","Vriddhachalam","Panruti","Parangipettai","சிதம்பரம்","நெய்வேலி","விருத்தாசலம்","பண்ருட்டி"]],["dharmapuri","தர்மபுரி","Dharmapuri",12.13,78.16,["Hogenakkal","Harur","Palacode","Pennagaram","ஒகேனக்கல்","அரூர்","பாலக்கோடு","பென்னாகரம்"]],["dindigul","திண்டுக்கல்","Dindigul",10.36,77.98,["Kodaikanal","Palani","Oddanchatram","Natham","Vedasandur","கொடைக்கானல்","பழனி","ஒட்டன்சத்திரம்","நத்தம்"]],["erode","ஈரோடு","Erode",11.34,77.72,["Gobichettipalayam","Gobi","Bhavani","Sathyamangalam","Perundurai","Anthiyur","கோபிசெட்டிபாளையம்","கோபி","பவானி","சத்தியமங்கலம்","பெருந்துறை"]],["kallakurichi","கள்ளக்குறிச்சி","Kallakurichi",11.74,78.96,["Ulundurpet","Sankarapuram","Chinnasalem","உளுந்தூர்பேட்டை","சங்கராபுரம்","சின்னசேலம்"]],["kanchipuram","காஞ்சிபுரம்","Kanchipuram",12.83,79.7,["Kancheepuram","Kanchi","Sriperumbudur","Oragadam","Walajabad","Kundrathur","Uthiramerur","Parandur","காஞ்சி","ஸ்ரீபெரும்புதூர்","ஒரகடம்","வாலாஜாபாத்","குன்றத்தூர்","உத்திரமேரூர்","பரந்தூர்"]],["kanyakumari","கன்னியாகுமரி","Kanyakumari",8.18,77.41,["Kanniyakumari","Nagercoil","Marthandam","Colachel","Kuzhithurai","Padmanabhapuram","நாகர்கோவில்","மார்த்தாண்டம்","குளச்சல்","குழித்துறை","குமரி"]],["karur","கரூர்","Karur",10.96,78.08,["Kulithalai","Aravakurichi","Pugalur","குளித்தலை","அரவக்குறிச்சி","புகளூர்"]],["krishnagiri","கிருஷ்ணகிரி","Krishnagiri",12.52,78.21,["Hosur","Denkanikottai","Uthangarai","Pochampalli","ஓசூர்","தேன்கனிக்கோட்டை","ஊத்தங்கரை"]],["madurai","மதுரை","Madurai",9.93,78.12,["Melur","Thirumangalam","Usilampatti","Vadipalayam","Alanganallur","Avaniyapuram","Palamedu","Thiruparankundram","மேலூர்","திருமங்கலம்","உசிலம்பட்டி","அலங்காநல்லூர்","அவனியாபுரம்","பாலமேடு","திருப்பரங்குன்றம்"]],["mayiladuthurai","மயிலாடுதுறை","Mayiladuthurai",11.1,79.65,["Mayavaram","Sirkazhi","Sirkali","Tharangambadi","Tranquebar","Poompuhar","சீர்காழி","தரங்கம்பாடி","பூம்புகார்"]],["nagapattinam","நாகப்பட்டினம்","Nagapattinam",10.77,79.84,["Nagai","Velankanni","Vedaranyam","Kodiyakarai","Point Calimere","நாகை","வேளாங்கண்ணி","வேதாரண்யம்","கோடியக்கரை"]],["namakkal","நாமக்கல்","Namakkal",11.22,78.17,["Tiruchengode","Rasipuram","Paramathi Velur","Kolli Hills","Kollimalai","திருச்செங்கோடு","ராசிபுரம்","கொல்லிமலை"]],["nilgiris","நீலகிரி","Nilgiris",11.41,76.7,["The Nilgiris","Ooty","Udhagamandalam","Coonoor","Kotagiri","Gudalur","Mudumalai","ஊட்டி","உதகமண்டலம்","குன்னூர்","கோத்தகிரி","கூடலூர்","முதுமலை"]],["perambalur","பெரம்பலூர்","Perambalur",11.23,78.88,["Kunnam","Veppanthattai","குன்னம்"]],["pudukkottai","புதுக்கோட்டை","Pudukkottai",10.38,78.82,["Aranthangi","Illupur","Viralimalai","Alangudi","அறந்தாங்கி","விராலிமலை","ஆலங்குடி"]],["ramanathapuram","ராமநாதபுரம்","Ramanathapuram",9.37,78.83,["Ramnad","Rameswaram","Paramakudi","Mandapam","Dhanushkodi","Pamban","Keezhakarai","ராமேஸ்வரம்","ராமேசுவரம்","பரமக்குடி","மண்டபம்","தனுஷ்கோடி","பாம்பன்"]],["ranipet","ராணிப்பேட்டை","Ranipet",12.93,79.33,["Arakkonam","Walajapet","Sholinghur","Arcot","அரக்கோணம்","வாலாஜாபேட்டை","சோளிங்கர்","ஆற்காடு"]],["salem","சேலம்","Salem",11.66,78.15,["Yercaud","Attur","Mettur","Omalur","Edappadi","ஏற்காடு","ஆத்தூர்","மேட்டூர்","ஓமலூர்","எடப்பாடி"]],["sivaganga","சிவகங்கை","Sivaganga",9.85,78.48,["Karaikudi","Devakottai","Manamadurai","Keezhadi","Keeladi","காரைக்குடி","தேவகோட்டை","மானாமதுரை","கீழடி"]],["tenkasi","தென்காசி","Tenkasi",8.96,77.3,["Courtallam","Kutralam","Sankarankovil","Kadayanallur","Puliyangudi","குற்றாலம்","சங்கரன்கோவில்","கடையநல்லூர்","புளியங்குடி"]],["thanjavur","தஞ்சாவூர்","Thanjavur",10.79,79.14,["Tanjore","Thanjai","Kumbakonam","Pattukkottai","Papanasam","Orathanadu","தஞ்சை","கும்பகோணம்","பட்டுக்கோட்டை","பாபநாசம்"]],["theni","தேனி","Theni",10.01,77.48,["Bodinayakanur","Bodi","Cumbum","Periyakulam","Andipatti","Vaigai Dam","போடிநாயக்கனூர்","போடி","கம்பம்","பெரியகுளம்","ஆண்டிபட்டி","வைகை அணை"]],["thoothukudi","தூத்துக்குடி","Thoothukudi",8.76,78.13,["Tuticorin","Tiruchendur","Kovilpatti","Kayalpattinam","Ettayapuram","திருச்செந்தூர்","கோவில்பட்டி","காயல்பட்டினம்"]],["tiruchirappalli","திருச்சிராப்பள்ளி","Tiruchirappalli",10.79,78.7,["Trichy","Tiruchi","Tiruchirapalli","Srirangam","Manapparai","Thuraiyur","Lalgudi","Musiri","திருச்சி","ஸ்ரீரங்கம்","மணப்பாறை","துறையூர்","லால்குடி","முசிறி"]],["tirunelveli","திருநெல்வேலி","Tirunelveli",8.71,77.76,["Nellai","Palayamkottai","Ambasamudram","Nanguneri","Valliyur","Koodankulam","Kudankulam","Cheranmahadevi","நெல்லை","பாளையங்கோட்டை","அம்பாசமுத்திரம்","நாங்குநேரி","வள்ளியூர்","கூடங்குளம்"]],["tirupathur","திருப்பத்தூர்","Tirupathur",12.5,78.57,["Vaniyambadi","Ambur","Jolarpet","Natrampalli","வாணியம்பாடி","ஆம்பூர்","ஜோலார்பேட்டை"]],["tiruppur","திருப்பூர்","Tiruppur",11.11,77.34,["Tirupur","Udumalaipettai","Udumalpet","Dharapuram","Palladam","Avinashi","Kangeyam","உடுமலைப்பேட்டை","உடுமலை","தாராபுரம்","பல்லடம்","அவிநாசி","காங்கேயம்"]],["tiruvallur","திருவள்ளூர்","Tiruvallur",13.14,79.91,["Thiruvallur","Avadi","Poonamallee","Ponneri","Gummidipoondi","Tiruttani","Thiruthani","Minjur","Pulicat","Pazhaverkadu","Thiruverkadu","Tiruverkadu","Pattabiram","Thirumazhisai","Kattupalli","ஆவடி","பூந்தமல்லி","பொன்னேரி","கும்மிடிப்பூண்டி","திருத்தணி","மீஞ்சூர்","பழவேற்காடு","திருவேற்காடு"]],["tiruvannamalai","திருவண்ணாமலை","Tiruvannamalai",12.23,79.07,["Thiruvannamalai","Arani","Arni","Cheyyar","Polur","Vandavasi","Chengam","ஆரணி","செய்யாறு","போளூர்","வந்தவாசி","செங்கம்"]],["tiruvarur","திருவாரூர்","Tiruvarur",10.77,79.64,["Thiruvarur","Mannargudi","Thiruthuraipoondi","Needamangalam","Kodavasal","மன்னார்குடி","திருத்துறைப்பூண்டி","நீடாமங்கலம்"]],["vellore","வேலூர்","Vellore",12.92,79.13,["Katpadi","Gudiyatham","Pernambut","Anaicut","காட்பாடி","குடியாத்தம்","பேர்ணாம்பட்டு"]],["viluppuram","விழுப்புரம்","Viluppuram",11.94,79.49,["Villupuram","Tindivanam","Gingee","Senji","Marakkanam","Vanur","திண்டிவனம்","செஞ்சி","மரக்காணம்","வானூர்"]],["virudhunagar","விருதுநகர்","Virudhunagar",9.58,77.96,["Sivakasi","Rajapalayam","Srivilliputhur","Aruppukottai","Sattur","சிவகாசி","ராஜபாளையம்","ஸ்ரீவில்லிபுத்தூர்","அருப்புக்கோட்டை","சாத்தூர்"]]];
+const DK=k=>D.find(x=>x[0]===k);
+const $=id=>document.getElementById(id), esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const q=new URLSearchParams(location.search);
+const LS={get(k,d){ try{ const v=localStorage.getItem('s2n.tn.'+k); return v==null?d:JSON.parse(v); }catch(e){ return d; } }, set(k,v){ try{ localStorage.setItem('s2n.tn.'+k,JSON.stringify(v)); }catch(e){} }};
+let LANG=q.get('lang')==='en'||q.get('lang')==='ta'?q.get('lang'):LS.get('lang','ta');
+let DIST=LS.get('dist',null); // 'tn-chennai' or '' (all Tamil Nadu); null = not chosen yet
+if(q.get('d')&&DK(q.get('d').replace(/^tn-/,''))) DIST='tn-'+q.get('d').replace(/^tn-/,'');
+const T={
+ ta:{badge:'தமிழ்நாடு',today:'✨ இன்று',tabYou:'உங்களுக்காக',tabState:'தமிழ்நாடு',loading:'செய்திகள் வருகின்றன…',find:'முக்கியமானதைத் தெரிந்துகொள்ளுங்கள்<i>.</i>',h5:'5 செய்திகள்.<br>ஒரு நிமிடம்.',h5s:'உங்கள் மாவட்டம் · தமிழ்நாடு',start:'படிக்கத் தொடங்குங்கள்',listen5:'▷ கேளுங்கள்',svc:'சேவைகள்',saved:'சேமித்தவை',alerts:'செய்தி அறிவிப்புகள்',wx:'வானிலை',other:'வேறு மாநிலம்',otherS:'தெலங்கானா · ஆந்திரப் பிரதேசம்',topics:'தலைப்பு வாரியாகச் செய்திகள்',comm:'சமூகம்',invite:'Swipe2News-ஐ நண்பர்களுக்கு அனுப்புங்கள்',tip:'உங்கள் பகுதிச் செய்தியை அனுப்புங்கள்',policy:'செய்திகளை எப்படிச் சரிபார்க்கிறோம்',
+  about:'Swipe2News தமிழ்நாடு: எங்கள் சொந்த வார்த்தைகளில் சுருக்கமான செய்திகள், மூல ஆதாரமும் முழுச் செய்திக்கான இணைப்பும் உடன். FACT, CLAIM, OPINION குறிகள் எது உறுதியானது என்பதைக் காட்டும்.',settings:'அமைப்புகள்',yname:'உங்கள் பெயர்',lang:'மொழி',tsize:'எழுத்தின் அளவு',hideRead:'படித்த செய்திகளை மறை',clear:'🧹 படித்த வரலாற்றை அழி',save:'சேமி',close:'மூடு',todayT:'✨ இன்று உங்களுக்காக',listenAll:'▷ அனைத்தையும் கேளுங்கள்',onlyUnread:'படிக்காத செய்திகள் மட்டும்',fromStart:'தொடக்கத்திலிருந்து',
+  askT:'🔔 உங்கள் மாவட்டச் செய்தி அறிவிப்புகள் வேண்டுமா?',askP:'காலை, மதியம், மாலை, இரவு – ஒவ்வொரு முறையும் ஒரு முக்கியச் செய்தி, தமிழ்நாட்டுச் செய்திகள் மட்டும். எப்போது வேண்டுமானாலும் நிறுத்தலாம்.',askYes:'அறிவிப்புகளை இயக்கு',notNow:'இப்போது வேண்டாம்',
+  welH:'வணக்கம் 👋 நீங்கள் எங்கே இருக்கிறீர்கள்?',welS:'உங்கள் மாவட்டத்தைத் தேர்ந்தெடுங்கள் – அந்த மாவட்டச் செய்திகள் முதலில், பிறகு தமிழ்நாட்டின் மற்ற செய்திகள். வேறு மாநிலச் செய்திகள் வராது.',gps:'என் இருப்பிடத்தைப் பயன்படுத்து',gpsS:'அருகிலுள்ள மாவட்டத்தைப் பரிந்துரைப்போம் – நீங்கள் உறுதிசெய்யுங்கள்',choose:'வேறொன்றைத் தேர்ந்தெடு',pickD:'உங்கள் மாவட்டத்தைத் தேர்ந்தெடுங்கள்',notTN:'தமிழ்நாட்டுக்கு வெளியே இருக்கிறீர்களா?',toTe:'தெலங்கானா / ஆந்திரச் செய்திகள் →',
+  all:'அனைத்தும்',unread:'படிக்காதவை',new:'புதியவை',hist:'வரலாறு',wholeTN:'தமிழ்நாடு முழுவதும்',wholeS:'38 மாவட்டங்களும்',search:'தமிழ்நாட்டுச் செய்திகளில் தேடு',wsearch:'மாவட்டம் அல்லது ஊரைத் தேடுங்கள் (எ.கா. சென்னை, தாம்பரம்)',finding:'இருப்பிடத்தைக் கண்டறிகிறோம்…',
+  think:n=>`📍 நீங்கள் ${n} மாவட்டத்தில் இருப்பதாகத் தெரிகிறது`,yes:n=>`ஆம், ${n}`,farTN:'நீங்கள் தமிழ்நாட்டுக்கு வெளியே இருப்பதாகத் தெரிகிறது – கீழே மாவட்டத்தைத் தேர்ந்தெடுங்கள்',noLoc:'இருப்பிடம் கிடைக்கவில்லை – கீழே மாவட்டத்தைத் தேர்ந்தெடுங்கள்',set:n=>`📍 ${n} தேர்வானது · இந்த மாவட்டச் செய்திகள் முதலில்`,
+  next:'அடுத்து ›',again:'மீண்டும் தொடங்கு ↺',min:'நிமிட வாசிப்பு',listen:'▷ கேளுங்கள்',stop:'■ நிறுத்து',src:'ஆதாரம்',orig:'மூலச் செய்தி',sv:'சேமி',svd:'சேமிக்கப்பட்டது',share:'பகிர்',first:'இதுதான் முதல் செய்தி',allRead:'அனைத்தும் படித்தாகிவிட்டது 🎉 – எல்லாச் செய்திகளையும் மீண்டும் காட்டுகிறோம்',
+  noLocal:n=>`${n} மாவட்டத்தின் புதிய செய்திகள் இன்னும் இல்லை`,noLocalP:'சிறிது நேரத்தில் மீண்டும் பாருங்கள் – அதுவரை தமிழ்நாட்டுச் செய்திகளைப் படியுங்கள்.',chDist:'📍 மாவட்டத்தை மாற்று',none:'இங்கே இன்னும் செய்திகள் இல்லை – சிறிது நேரத்தில் வாருங்கள்.',offline:'இணையம் இல்லை – சேமித்த செய்திகளைக் காட்டுகிறோம்',noNet:'செய்திகளை ஏற்ற முடியவில்லை. இணைய இணைப்பைச் சரிபார்க்கவும்.',
+  greet:{morning:['காலை வணக்கம்','☀️','இன்றைய முக்கியச் செய்திகள் உங்களுக்காக.'],afternoon:['மதிய வணக்கம்','🌤️','இன்றைய புதிய செய்திகளும் தகவல்களும்.'],evening:['மாலை வணக்கம்','🌆','இன்று தமிழ்நாட்டில் நடந்தவை.'],night:['இனிய இரவு','🌙','தூங்கும் முன் இன்றைய செய்திகளின் ஒரு பார்வை.']},gHint:'இன்றைய செய்திகளுக்கு ஸ்வைப் செய்யுங்கள் ›',
+  hello:{morning:'காலை வணக்கம்',afternoon:'மதிய வணக்கம்',evening:'மாலை வணக்கம்',night:'இனிய இரவு'},tellName:'உங்கள் பெயரைச் சொல்லுங்கள் ›',editName:'பெயரை மாற்று ›',stories:n=>`${n} செய்திகள்`,todayN:n=>`இன்று ${n} செய்திகள். குறைவாக ஸ்க்ரோல், அதிகமாகத் தெரிந்துகொள்.`,
+  savedNone:'இன்னும் எதுவும் சேமிக்கவில்லை – கார்டில் 🔖 சேமி அழுத்துங்கள்',savedOld:'சேமித்த செய்திகள் 2 நாட்களுக்கு மேல் பழையவை.',savedT:'சேமித்த செய்திகள்',noFound:'செய்தி கிடைக்கவில்லை.',reading5:'▷ 5 செய்திகளைப் படிக்கிறோம்',
+  stats:['செய்திகள்','படித்தவை','மீதி','முடிந்தது'],newSince:'கடைசி வருகைக்குப் பின் புதியவை',noRead:'இன்னும் எதுவும் படிக்கவில்லை.',nothing:'இங்கே எதுவும் இல்லை.',where:'நிறுத்திய இடம்',nextU:'அடுத்த படிக்காத செய்தி',cleared:'படித்த வரலாறு அழிக்கப்பட்டது',sure:'அழிக்க மீண்டும் அழுத்துங்கள்',removed:'சேமித்தவற்றிலிருந்து நீக்கப்பட்டது',savedOk:'🔖 சேமிக்கப்பட்டது',copied:'இணைப்பு நகலெடுக்கப்பட்டது',
+  alOn:'இயக்கத்தில் ✓',alOff:'இயக்க அழுத்துங்கள்',alOnL:'இயக்கத்தில் – காலை, மதியம், மாலை, இரவு',alIos:'முதலில் ஆப்பை முகப்புத் திரையில் சேருங்கள்',alDone:'🔔 அறிவிப்புகள் இயக்கப்பட்டன – தமிழ்நாட்டுச் செய்திகள் மட்டும்',alBlocked:'அறிவிப்புகள் தடுக்கப்பட்டுள்ளன – அமைப்புகளில் swipe2news.com-க்கு அனுமதி கொடுங்கள்',alNA:'இந்த உலாவியில் அறிவிப்புகள் கிடைக்காது',alAlready:'🔔 அறிவிப்புகள் இயக்கத்தில் உள்ளன ✓',
+  wxT:'⛅ வானிலை',wxS:'இன்றும் அடுத்த 3 நாட்களும்',wxSrc:'ஆதாரம்: Open-Meteo',wxErr:'இப்போது ஏற்ற முடியவில்லை. இணைய இணைப்பைச் சரிபார்க்கவும்.',hum:'ஈரப்பதம்',wind:'காற்று',rain:'மழை வாய்ப்பு',
+  vs:{official:'✔ அதிகாரப்பூர்வ ஆதாரம்',confirmed:'✔ 2+ ஊடகங்கள் உறுதிசெய்தன',editor:'✔ ஆசிரியர் சரிபார்த்தது',owner:'✔ Swipe2News'},also:'மேலும்',corr:'திருத்தம்',wd:'திரும்பப் பெறப்பட்டது.',wdP:'இந்தச் செய்தியை உறுதிசெய்ய முடியாததால் திரும்பப் பெற்றோம்.',lbl:{fact:'FACT',claim:'CLAIM',opinion:'OPINION',forecast:'FORECAST'},nw:'புதிது',
+  tsz:['சிறியது','இயல்பு','பெரியது'],tszT:'எழுத்தின் அளவு ',inviteT:'தமிழ்நாட்டுச் செய்திகள் 60 வார்த்தைகளில் – Swipe2News. குறைவாக ஸ்க்ரோல், அதிகமாகத் தெரிந்துகொள். https://swipe2news.com/tn/',
+  TP:{all:'அனைத்துச் செய்திகள்',politics:'அரசியல்',government:'அரசு & திட்டங்கள்',city:'நகரம்',farm:'விவசாயம்',crime:'குற்றம் & நீதிமன்றம்',business:'தொழில் & பொருளாதாரம்',health:'சுகாதாரம்',education:'கல்வி & வேலை',weather:'வானிலை',transport:'போக்குவரத்து',sports:'விளையாட்டு',culture:'கலாச்சாரம்',india:'இந்தியா'}},
+ en:{badge:'TAMIL NADU',today:'✨ Today',tabYou:'For You',tabState:'Tamil Nadu',loading:'Loading news…',find:'Find what matters<i>.</i>',h5:'5 stories.<br>One minute.',h5s:'Your district · Tamil Nadu',start:'Start reading',listen5:'▷ Listen instead',svc:'Services',saved:'Saved',alerts:'News alerts',wx:'Weather',other:'Another state',otherS:'Telangana · Andhra Pradesh',topics:'News by topic',comm:'Community',invite:'Share Swipe2News with friends',tip:'Send news from your area',policy:'How we check news',
+  about:'Swipe2News Tamil Nadu: short summaries in our own words, with the source and a link to the full story. FACT, CLAIM and OPINION labels show what is confirmed.',settings:'Settings',yname:'Your name',lang:'Language',tsize:'Text size',hideRead:"Hide stories I've read",clear:'🧹 Clear my reading history',save:'Save',close:'Close',todayT:'✨ Today for you',listenAll:'▷ Listen to all',onlyUnread:'Show only unread stories',fromStart:'From the start',
+  askT:'🔔 Get news alerts for your district?',askP:'One top story in the morning, afternoon, evening and night – Tamil Nadu news only. Turn off any time.',askYes:'Turn on alerts',notNow:'Not now',
+  welH:'Hello 👋 Where are you?',welS:'Pick your district – its news comes first, then the rest of Tamil Nadu. No news from other states.',gps:'Use my location',gpsS:"We'll suggest the nearest district – you confirm",choose:'Pick another',pickD:'Choose your district',notTN:'Not in Tamil Nadu?',toTe:'Telangana / Andhra Pradesh news →',
+  all:'All',unread:'Unread',new:'New',hist:'History',wholeTN:'All Tamil Nadu',wholeS:'All 38 districts',search:'Search Tamil Nadu news',wsearch:'Search a district or town (e.g. Chennai, Tambaram)',finding:'Finding your location…',
+  think:n=>`📍 We think you're in ${n}`,yes:n=>`Yes, ${n}`,farTN:'You seem to be outside Tamil Nadu – pick a district below',noLoc:"Couldn't get your location – pick a district below",set:n=>`📍 ${n} set · its news comes first`,
+  next:'Next ›',again:'Start again ↺',min:'min read',listen:'▷ Listen',stop:'■ Stop',src:'Source',orig:'Read original source',sv:'Save',svd:'Saved',share:'Share',first:'This is the first story',allRead:'All read 🎉 – showing every story again',
+  noLocal:n=>`No new ${n} stories yet`,noLocalP:'Check again soon – meanwhile, read the Tamil Nadu news.',chDist:'📍 Change district',none:'No stories here yet – come back soon.',offline:'Offline – showing saved news',noNet:'Could not load the news. Check your internet and try again.',
+  greet:{morning:['Good Morning','☀️',"Here are today's top stories for you."],afternoon:['Good Afternoon','🌤️',"Catch up on today's latest news and updates."],evening:['Good Evening','🌆',"Here's what made headlines in Tamil Nadu today."],night:['Good Night','🌙','A last look at today before you sleep.']},gHint:"Swipe for today's top stories ›",
+  hello:{morning:'Good morning',afternoon:'Good afternoon',evening:'Good evening',night:'Good night'},tellName:'Tell us your name ›',editName:'Edit name ›',stories:n=>`${n} stor${n===1?'y':'ies'}`,todayN:n=>`${n} stories today. Know More. Scroll Less.`,
+  savedNone:'No saved stories yet – tap 🔖 Save on a card',savedOld:'Your saved stories are older than 2 days.',savedT:'Saved stories',noFound:'No stories found.',reading5:'▷ Reading 5 stories',
+  stats:['stories','read','unread','done'],newSince:'new since your last visit',noRead:'No stories read yet.',nothing:'Nothing here.',where:'Where I stopped',nextU:'Next unread',cleared:'Reading history cleared',sure:'Tap again to clear',removed:'Removed from saved',savedOk:'🔖 Saved',copied:'Link copied',
+  alOn:'On ✓',alOff:'Tap to turn on',alOnL:'On – morning, afternoon, evening, night',alIos:'Add the app to your Home Screen first',alDone:'🔔 Alerts on – Tamil Nadu news only',alBlocked:'Alerts are blocked – allow notifications for swipe2news.com in settings',alNA:'Alerts are not available in this browser',alAlready:'🔔 Alerts are on ✓',
+  wxT:'⛅ Weather',wxS:'Today and 3 days',wxSrc:'Source: Open-Meteo',wxErr:'Could not load right now. Check your internet.',hum:'Humidity',wind:'Wind',rain:'Rain chance',
+  vs:{official:'✔ Official source',confirmed:'✔ Confirmed by 2+ outlets',editor:'✔ Editor checked',owner:'✔ Swipe2News'},also:'also',corr:'Corrected',wd:'Withdrawn.',wdP:'This story was withdrawn because it could not be confirmed.',lbl:{fact:'FACT',claim:'CLAIM',opinion:'OPINION',forecast:'FORECAST'},nw:'NEW',
+  tsz:['small','normal','large'],tszT:'Text size ',inviteT:'Tamil Nadu news in 60 words – Swipe2News. Know More. Scroll Less. https://swipe2news.com/tn/',
+  TP:{all:'All stories',politics:'Politics',government:'Government & schemes',city:'City',farm:'Farming',crime:'Crime & courts',business:'Business',health:'Health',education:'Education & jobs',weather:'Weather',transport:'Transport',sports:'Sports',culture:'Culture',india:'India'}}};
+const L=k=>{ const v=T[LANG][k]; return v==null?T.en[k]:v; };
+const dn=k=>{ if(!k) return L('wholeTN'); const d=DK(k.replace(/^tn-/,'')); return d?(LANG==='ta'?d[1]:d[2]):''; };
+function applyLang(){ document.documentElement.lang=LANG==='ta'?'ta':'en';
+  document.querySelectorAll('[data-t]').forEach(e=>{ const v=T[LANG][e.dataset.t]; if(typeof v==='string') e.innerHTML=v; });
+  document.querySelectorAll('.lng button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===LANG)));
+  $('q').placeholder=L('search'); $('wQ').placeholder=L('wsearch'); }
+function setLang(l){ if(l===LANG) return; LANG=l; LS.set('lang',l); applyLang(); tabUI(); if(!$('wel').hidden) wList(); build(true); show(0); if(!$('menu').hidden) hello(); try{ OneSignalDeferred.push(OS=>{ if(ALON) tag(OS); }); }catch(e){} }
+document.addEventListener('click',e=>{ const b=e.target.closest('.lng [data-l]'); if(b) setLang(b.dataset.l); });
+
+let ALL=[], list=[], i=0, sec='all', TAB='you';
+const M=Object.assign({read:{},seen:{},hist:[],last:'',visit:0,prevVisit:0},LS.get('mys',{}));
+M.prevVisit=M.visit||0; M.visit=Date.now();
+const saveM=()=>{ M.hist=M.hist.slice(-150); const cut=Date.now()-7*864e5; for(const k in M.read) if(M.read[k]<cut) delete M.read[k]; for(const k in M.seen) if(M.seen[k]<cut) delete M.seen[k]; LS.set('mys',M); };
+let SAVED=LS.get('saved',[]), FS=LS.get('fs',16), NAME=LS.get('name',''), UNREAD=LS.get('unread',true);
+document.documentElement.style.setProperty('--fs',FS+'px');
+const isNews=s=>!!s&&!s.greet&&!s.svc&&!s.pick;
+function sid(s){ let h=5381; const t=(s.url||'')+'|'+(s.h||''); for(let k=0;k<t.length;k++) h=((h<<5)+h+t.charCodeAt(k))|0; return (h>>>0).toString(36); }
+// the reader's language: Tamil text in the story itself, English in s.en
+function tx(s){ if(LANG!=='en'||!s.en||typeof s.en!=='object') return s; return Object.assign({},s,s.en); }
+function when(s){ try{ return new Date(s.pub).toLocaleString(LANG==='ta'?'ta-IN':'en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Asia/Kolkata'}); }catch(e){ return (s.d||'')+' '+(s.t||''); } }
+function toast(m){ const t=$('toast'); t.textContent=m; t.classList.add('on'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('on'),2200); }
+function hour(){ return +new Date().toLocaleString('en-GB',{hour:'2-digit',hour12:false,timeZone:'Asia/Kolkata'}); }
+function slot(){ const h=hour(); return h>=5&&h<12?'morning':h>=12&&h<17?'afternoon':h>=17&&h<21?'evening':'night'; }
+const inDist=s=>!!DIST&&Array.isArray(s.dist)&&s.dist.includes(DIST);
+const tnOnly=s=>!s.st||s.st==='TN'||s.st==='IN'; // never another state's story
+
+/* the card list: greeting first, the reader's district first, then the rest of Tamil Nadu (newest first) */
+function build(keep){
+  const cur=keep&&list[i]&&isNews(list[i])?sid(list[i]):'';
+  const base=ALL.filter(tnOnly);
+  if(TAB==='local'){ const L_=DIST?base.filter(inDist):[]; list=L_.length?L_:[{pick:DIST?'none':'choose'}]; i=cur?Math.max(0,list.findIndex(s=>isNews(s)&&sid(s)===cur)):0; return; }
+  let Ls=sec==='all'?base.slice():base.filter(s=>(s.sec||[]).includes(sec));
+  if(TAB==='state') Ls=Ls.filter(s=>s.st!=='IN');
+  else if(DIST){ const a=Ls.filter(inDist), b=Ls.filter(s=>!inDist(s)); Ls=a.concat(b); }
+  if(UNREAD){ const u=Ls.filter(s=>!M.read[sid(s)]||sid(s)===cur); if(u.length) Ls=u; else if(Ls.length) toast(L('allRead')); }
+  if(sec==='all'&&TAB==='you'&&Ls.length>10) Ls.splice(10,0,{svc:'wx'});
+  list=(sec==='all'&&TAB==='you'&&Ls.length?[{greet:slot()}]:[]).concat(Ls);
+  i=cur?Math.max(0,list.findIndex(s=>isNews(s)&&sid(s)===cur)):0;
+}
+const ICO={save:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>',
+  share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>',
+  wa:'<svg width="18" height="18" viewBox="0 0 32 32"><path fill="#fff" d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.4 28.6l6.4-1.7A12.7 12.7 0 1 0 16 3.2zm6.2 15.2c-.3-.2-2-1-2.3-1.1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6a.6.6 0 0 0 0-.5c0-.2-.7-1.8-1-2.4s-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.4z"/></svg>'};
+const shareURL=k=>location.origin+'/tn/?s='+k;
+function card(s0){
+  if(s0.svc){ return `<article class="card scard" id="card"><div class="shd"><span class="ico">⛅</span><div><b>${esc(L('wx'))}</b><small>${esc(dn(DIST||'tn-chennai'))} · ${esc(L('wxS'))}</small></div></div><div class="sbody" id="svcBody"><p class="sum" style="color:var(--muted)">…</p></div>
+      <button class="opt pri" type="button" style="margin:0 14px 14px;width:auto" data-svc="wx">${esc(L('wxT'))} ›</button></article>`; }
+  if(s0.pick){ const n=dn(DIST); return `<article class="card pcard" id="card"><div class="ico">📍</div><h2>${s0.pick==='none'?esc(L('noLocal')(n)):esc(L('pickD'))}</h2>
+      <p>${esc(L('noLocalP'))}</p><button class="opt pri" type="button" id="pickSt" style="width:auto;padding:0 22px">${esc(L('chDist'))}</button></article>`; }
+  if(s0.greet){ const G=L('greet')[s0.greet];
+    return `<article class="card gcard tn ${s0.greet}" id="card"><div class="gt"><div class="lg"><img src="/art/logo.svg" alt=""><div><b>swipe2news<i>.</i></b><small>Know More. Scroll Less.</small></div></div>
+    <h2>${esc(G[0])}${NAME?',':''}<em>${NAME?esc(NAME)+'!':(LANG==='ta'?'தமிழ்நாடு!':'Tamil Nadu!')} <span>${G[1]}</span></em></h2><div class="ul"></div><p class="sub">${esc(G[2])}</p>
+    <span class="gdist">📍 ${esc(dn(DIST))}</span></div>
+    <div class="hint">${esc(L('gHint'))}</div></article>`; }
+  const s=tx(s0), id=sid(s0), share=shareURL(id), mins=Math.max(1,Math.round(((s.p||'').split(/\s+/).length+(s.h||'').split(/\s+/).length)/180));
+  const isNew=M.prevVisit&&new Date(s.pub).getTime()>M.prevVisit, own=s.pic&&s.pic!=='logo', PIC=own?'/art/'+esc(s.pic):'';
+  const VS=L('vs'), LB=L('lbl');
+  return `<article class="card" id="card">
+    <div class="pic${PIC?' has':''}">${PIC?`<picture><source srcset="${PIC}.webp" type="image/webp"><img class="ph" src="${PIC}.jpg" alt=""></picture><i class="shade"></i>${s.cr?`<span class="cr">${esc(s.cr)}</span>`:''}`:'<img class="mark" src="/art/logo.svg" alt="">'}<span class="pill">${esc(s.cat)}</span>
+      <div class="num"><b>${esc(s.stat)}</b><span>${esc(s.statl)}</span></div><i class="dot"></i></div>
+    <div class="body">
+      <div class="ctl"><span>🕒 ${mins} ${esc(L('min'))}</span><span class="sp"></span><button type="button" id="aa" aria-label="Text size">aA</button><button type="button" id="say" aria-pressed="false">${esc(L('listen'))}</button><a class="rep" href="mailto:swipe2news@gmail.com?subject=${encodeURIComponent('Report – Tamil Nadu story '+id)}&body=${encodeURIComponent('Story: '+s.h+'\n'+share+'\n\nWhat is wrong:\n')}" data-act aria-label="Report a problem" title="Report a problem">⚑</a></div>
+      <h1>${esc(s.h)}</h1>
+      <div class="meta"><span>${esc(when(s))}</span>${s.lbl?`<span class="lbl ${esc(s.lbl)}">${LB[s.lbl]||esc(s.lbl)}</span>`:''}${isNew?`<span class="new">${esc(L('nw'))}</span>`:''}</div>
+      ${s0.wd?`<p class="wdn">⚠️ <b>${esc(L('wd'))}</b> ${esc((s0.corr&&(s0.corr[LANG]||s0.corr.en))||L('wdP'))}</p>`:`<p class="sum">${esc(s.p)}</p>`}
+      ${!s0.wd&&s0.corr&&(s0.corr[LANG]||s0.corr.en)?`<p class="corr">✏️ <b>${esc(L('corr'))} ${esc(s0.corr.at||'')}:</b> ${esc(s0.corr[LANG]||s0.corr.en)}</p>`:''}
+    </div>
+    <div class="srcbar"><div class="srcl">${esc(L('src'))}: <b>${esc(s.src)}</b>${VS[s.vs]?` <i class="vs">${VS[s.vs]}</i>`:''}${Array.isArray(s.srcs)&&s.srcs.length?` · ${esc(L('also'))} ${s.srcs.slice(0,3).map(x=>`<a class="also" href="${esc(x.u)}" target="_blank" rel="noopener" data-act>${esc(x.n)}</a>`).join(', ')}`:''}</div>
+      ${/^https?:\/\//.test(s.url||'')?`<a class="orig" href="${esc(s.url)}" target="_blank" rel="noopener" data-act>${esc(L('orig'))} <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>`:''}</div>
+    <div class="acts"><button type="button" id="sv" aria-pressed="${SAVED.includes(id)}">${ICO.save}${esc(SAVED.includes(id)?L('svd'):L('sv'))}</button>
+      <button type="button" id="sh">${ICO.share}${esc(L('share'))}</button>
+      <a class="wa" href="https://wa.me/?text=${encodeURIComponent(s.h+'\n'+share)}" target="_blank" rel="noopener" data-act>${ICO.wa}WhatsApp</a></div>
+  </article>`; }
+let readT=null;
+function markRead(s){ const k=sid(s); if(!M.read[k]){ M.read[k]=Date.now(); M.hist.push({k,h:tx(s).h,t:Date.now()}); saveM(); } }
+function show(dir){
+  const st=$('stage'); stopSay(); clearTimeout(readT);
+  if(!list.length){ st.innerHTML=`<div class="empty">${esc(L('none'))}</div>`; $('count').textContent=''; return; }
+  if(i>=list.length) i=0;
+  const s=list[i]; st.innerHTML=card(s); const c=$('card');
+  if(NOSLIDE){ NOSLIDE=false; dir=0; }
+  if(dir){ c.style.transform=`translateX(${dir*40}px)`; c.style.opacity='.3'; requestAnimationFrame(()=>{ c.style.transform=''; c.style.opacity=''; }); }
+  const n=list.filter(isNews).length, pos=list.slice(0,i+1).filter(isNews).length;
+  $('count').innerHTML=!isNews(s)?`– <small>/${n}</small>`:`${pos}<small>/${n}</small>`;
+  $('dock').style.setProperty('--prog',(n?pos/n*100:0)+'%');
+  $('prev').disabled=i===0; $('next').textContent=i===list.length-1?L('again'):L('next');
+  $('mid').innerHTML=i>1?'<button class="home" id="homeB" type="button" aria-label="Back to the newest story">🏠</button>':'<span class="mq">· Know More. Scroll Less. · Your District. Your State. Your Swipe.</span>';
+  if($('homeB')) $('homeB').onclick=()=>{ i=0; show(-1); };
+  if(s.svc) svcFill();
+  if(s.pick&&$('pickSt')) $('pickSt').onclick=()=>openWel();
+  if(isNews(s)){ const k=sid(s), S=tx(s); M.seen[k]=Date.now(); M.last=k; saveM(); readT=setTimeout(()=>markRead(s),6000);
+    $('sv').onclick=()=>{ const on=SAVED.includes(k); SAVED=on?SAVED.filter(x=>x!==k):[k].concat(SAVED).slice(0,100); LS.set('saved',SAVED); markRead(s); show(0); toast(on?L('removed'):L('savedOk')); };
+    $('sh').onclick=()=>{ markRead(s); const u=shareURL(k); if(navigator.share) navigator.share({title:S.h,text:S.h,url:u}).catch(()=>{}); else { navigator.clipboard&&navigator.clipboard.writeText(u); toast(L('copied')); } };
+    $('aa').onclick=()=>{ FS=FS>=18?15:FS===15?16:18; LS.set('fs',FS); document.documentElement.style.setProperty('--fs',FS+'px'); toast(L('tszT')+L('tsz')[FS===15?0:FS===16?1:2]); };
+    $('say').onclick=()=>{ if(speaking) return stopSay(); markRead(s); say([S.h+'. '+S.p],()=>{}); $('say').setAttribute('aria-pressed','true'); $('say').textContent=L('stop'); };
+    c.querySelectorAll('[data-act]').forEach(a=>a.addEventListener('click',()=>markRead(s)));
+  }
+  swipe(c);
+}
+function tabUI(){ document.querySelectorAll('#tabs [data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===TAB))); $('tabLoc').textContent=DIST?dn(DIST):(LANG==='ta'?'மாவட்டம்':'District'); }
+function setTab(t){ TAB=t; tabUI(); if(t!=='you') sec='all'; build(false); show(0); }
+$('tabs').onclick=e=>{ const b=e.target.closest('[data-tab]'); if(b&&b.dataset.tab!==TAB) setTab(b.dataset.tab); };
+function go(d){ if(!list.length) return; const n=i+d; if(n<0) return; i=n>=list.length?0:n; if(n>=list.length){ build(false); } show(d); }
+let DBUSY=false, NOSLIDE=false, ACX=null;
+function pop(back){ try{ if(!ACX){ const A=window.AudioContext||window.webkitAudioContext; if(!A) return; ACX=new A(); } if(ACX.state==='suspended') ACX.resume();
+  const a=ACX, t=a.currentTime+.005, o=a.createOscillator(), g=a.createGain(); o.type='sine'; o.frequency.setValueAtTime(back?520:420,t); o.frequency.exponentialRampToValueAtTime(back?260:900,t+.08);
+  g.gain.setValueAtTime(.0001,t); g.gain.exponentialRampToValueAtTime(.09,t+.008); g.gain.exponentialRampToValueAtTime(.0001,t+.08); o.connect(g).connect(a.destination); o.start(t); o.stop(t+.1); }catch(e){} }
+function buzz(){ try{ navigator.vibrate&&navigator.vibrate(10); }catch(e){} }
+function throwT(el,p,axis){ el.style.transition='none'; el.style.transformOrigin='50% 120%';
+  el.style.transform=p<=0?'':(axis==='y'?`translateY(${-p*115}%) rotate(${p*4}deg)`:`translateX(${-p*118}%) rotate(${-p*16}deg)`); }
+function anim(el,from,to,axis,done){ const ms=Math.round(110+250*Math.abs(to-from)), t0=performance.now(), ease=x=>1-Math.pow(1-x,3);
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){ throwT(el,to,axis); return done(); }
+  (function step(now){ const k=Math.min(1,(now-t0)/ms); throwT(el,from+(to-from)*ease(k),axis); if(k<1) requestAnimationFrame(step); else done(); })(t0); }
+function ghostHTML(s){ return card(s).replace(/ id="/g,' data-gid="').replace('class="card','class="card ghost'); }
+function under(){ const st=$('stage'); let u=st.querySelector('.card.under'); const nx=list[(i+1)%list.length];
+  if(!nx||list.length<2){ if(u) u.remove(); return null; }
+  if(!u||u.dataset.k!==String((i+1)%list.length)){ if(u) u.remove(); st.insertAdjacentHTML('afterbegin',ghostHTML(nx).replace('card ghost','card under')); u=st.querySelector('.card.under'); u.dataset.k=String((i+1)%list.length); }
+  return u; }
+function deck(d,from,axis){ axis=axis||'x'; if(DBUSY||!list.length) return; const n=i+d;
+  if(n<0){ const c=$('card'); if(c) anim(c,from||0,0,axis,()=>{ c.style.transform=''; }); toast(L('first')); return; }
+  const c=$('card'); if(!c){ go(d); return; } DBUSY=true; pop(d<0); buzz();
+  if(d>0){ under(); anim(c,from||0,1,axis,()=>{ DBUSY=false; NOSLIDE=true; go(d); }); }
+  else { const st=$('stage'); st.insertAdjacentHTML('beforeend',ghostHTML(list[n])); const g=st.lastElementChild; throwT(g,from==null?1:from,axis);
+    anim(g,from==null?1:from,0,axis,()=>{ DBUSY=false; NOSLIDE=true; go(d); }); } }
+function swipe(c){ c.classList.add('top'); setTimeout(under,350);
+  const st=$('stage'); let s0=null;
+  const scroller=(el,dy)=>{ for(let n=el;n&&n!==c;n=n.parentElement){ if(n.scrollHeight>n.clientHeight+4&&/(auto|scroll)/.test(getComputedStyle(n).overflowY)){
+      const top=n.scrollTop<=0, bot=n.scrollTop+n.clientHeight>=n.scrollHeight-2; if((dy>0&&!top)||(dy<0&&!bot)) return true; } } return false; };
+  const start=(x,y,el)=>{ if(DBUSY||(el&&el.closest('input,select,textarea'))) return; s0={x,y,t:performance.now(),el,axis:'',ghost:null,p:0,fwd:true,hist:[[performance.now(),x,y]]}; };
+  const move=(x,y,ev)=>{ if(!s0) return; const dx=x-s0.x, dy=y-s0.y, now=performance.now(); s0.hist.push([now,x,y]); while(s0.hist.length>2&&now-s0.hist[0][0]>120) s0.hist.shift();
+    if(!s0.axis){ if(Math.hypot(dx,dy)<8) return; s0.axis=Math.abs(dx)>=Math.abs(dy)*0.9?'x':'y';
+      if(s0.axis==='y'&&scroller(s0.el,dy)){ s0=null; return; }        // let the text scroll
+      s0.fwd=s0.axis==='x'?dx<0:dy>0;
+      if(s0.fwd) under(); else if(i>0){ st.insertAdjacentHTML('beforeend',ghostHTML(list[i-1])); s0.ghost=st.lastElementChild; throwT(s0.ghost,1,s0.axis); } }
+    if(ev&&ev.cancelable) ev.preventDefault();
+    const size=s0.axis==='x'?c.clientWidth:c.clientHeight, dist=s0.axis==='x'?dx:dy;
+    const f=Math.max(0,Math.min(1,(s0.fwd?(s0.axis==='x'?-dist:dist):(s0.axis==='x'?dist:-dist))/size));
+    s0.p=s0.fwd?f:1-f; if(s0.fwd) throwT(c,s0.p,s0.axis); else if(s0.ghost) throwT(s0.ghost,s0.p,s0.axis); };
+  const end=(x,y)=>{ if(!s0) return; const d=s0; s0=null; if(!d.axis) return;
+    const dist=d.axis==='x'?x-d.x:y-d.y, h=d.hist[0], vel=(d.axis==='x'?x-h[1]:y-h[2])/Math.max(1,performance.now()-h[0]);
+    const go_=Math.abs(dist)>(d.axis==='x'?c.clientWidth:c.clientHeight)*0.13||(Math.abs(vel)>0.3&&Math.sign(vel)===Math.sign(dist));
+    c.dataset.dragged='1'; setTimeout(()=>{ delete c.dataset.dragged; },60);
+    if(d.fwd){ if(go_) deck(1,d.p,d.axis); else anim(c,d.p,0,d.axis,()=>{ c.style.transform=''; }); }
+    else { const g=d.ghost; if(!g){ toast(L('first')); return; }
+      if(go_){ DBUSY=true; pop(true); buzz(); anim(g,d.p,0,d.axis,()=>{ DBUSY=false; NOSLIDE=true; go(-1); }); }
+      else anim(g,d.p,1,d.axis,()=>g.remove()); } };
+  c.addEventListener('touchstart',e=>{ const t=e.touches[0]; start(t.clientX,t.clientY,e.target); },{passive:true});
+  c.addEventListener('touchmove',e=>{ const t=e.touches[0]; move(t.clientX,t.clientY,e); },{passive:false});
+  c.addEventListener('touchend',e=>{ const t=e.changedTouches[0]; end(t.clientX,t.clientY); });
+  c.addEventListener('touchcancel',()=>{ if(s0){ const d=s0; s0=null; c.style.transform=''; if(d.ghost) d.ghost.remove(); } });
+  c.addEventListener('pointerdown',e=>{ if(e.pointerType==='mouse') start(e.clientX,e.clientY,e.target); });
+  c.addEventListener('pointermove',e=>{ if(e.pointerType==='mouse') move(e.clientX,e.clientY,null); });
+  c.addEventListener('pointerup',e=>{ if(e.pointerType==='mouse') end(e.clientX,e.clientY); });
+  c.addEventListener('click',e=>{ if(c.dataset.dragged){ e.preventDefault(); e.stopPropagation(); } },true); }
+function jumpTo(k){ sec='all'; TAB='you'; tabUI(); let at=list.findIndex(s=>isNews(s)&&sid(s)===k); if(at<0){ const was=UNREAD; UNREAD=false; build(false); UNREAD=was; at=list.findIndex(s=>isNews(s)&&sid(s)===k); } i=Math.max(0,at); closeAll(); show(0); }
+
+/* listen (the phone's own voice: Tamil or English) */
+let speaking=false;
+function say(parts,done){ if(!('speechSynthesis' in window)){ toast('🔇'); return; }
+  speechSynthesis.cancel(); speaking=true; let k=0; const V=speechSynthesis.getVoices(), want=LANG==='ta'?/^ta/i:/en[-_]IN/i;
+  const v=V.find(x=>want.test(x.lang))||(LANG==='ta'?null:V.find(x=>/^en/i.test(x.lang)));
+  const next=()=>{ if(!speaking) return; if(k>=parts.length){ speaking=false; resetSay(); done&&done(); return; } const u=new SpeechSynthesisUtterance(parts[k++]); if(v) u.voice=v; u.lang=v?v.lang:(LANG==='ta'?'ta-IN':'en-IN'); u.rate=1; u.onend=next; u.onerror=()=>{ speaking=false; resetSay(); }; speechSynthesis.speak(u); };
+  next(); }
+function resetSay(){ const b=$('say'); if(b){ b.setAttribute('aria-pressed','false'); b.textContent=L('listen'); } }
+function stopSay(){ if(speaking&&'speechSynthesis' in window) speechSynthesis.cancel(); speaking=false; resetSay(); }
+
+/* ☰ menu */
+const sheets=['menu','pSheet','tSheet','mSheet','vSheet'];
+function closeAll(){ sheets.forEach(x=>$(x).hidden=true); }
+const tps=()=>Object.keys(T.en.TP).filter(k=>k==='all'||ALL.some(s=>(s.sec||[]).includes(k)));
+function hello(){ $('hi').textContent=L('hello')[slot()]+(NAME?', '+NAME:'')+' 👋'; $('nameBtn').textContent=NAME?L('editName'):L('tellName');
+  $('stName').textContent=dn(DIST); $('savedN').textContent=L('stories')(SAVED.length); $('wxN').textContent=dn(DIST||'tn-chennai'); alUI();
+  const base=ALL.filter(tnOnly);
+  $('topics').innerHTML=tps().map(k=>`<button type="button" data-tp="${k}">${esc(L('TP')[k])}<span>${k===sec?'✓ ':''}${k==='all'?base.length:base.filter(s=>(s.sec||[]).includes(k)).length} ›</span></button>`).join('');
+  $('invite').href='https://wa.me/?text='+encodeURIComponent(L('inviteT')); }
+$('menuBtn').onclick=()=>{ hello(); $('q').value=''; $('res').innerHTML=''; $('menu').hidden=false; };
+$('menuX').onclick=()=>{ $('menu').hidden=true; };
+$('topics').onclick=e=>{ const b=e.target.closest('[data-tp]'); if(!b) return; sec=b.dataset.tp; TAB='you'; tabUI(); build(false); closeAll(); show(0); toast(L('TP')[sec]); };
+const row=s=>{ const S=tx(s); return `<button type="button" data-k="${sid(s)}">${esc(S.h)}<small>${esc(S.cat)} · ${esc(when(s))}</small></button>`; };
+$('q').oninput=()=>{ const w=$('q').value.trim().toLowerCase(); if(w.length<2){ $('res').innerHTML=''; return; }
+  const r=ALL.filter(tnOnly).filter(s=>{ const S=tx(s), E=s.en||{}; return [s.h,s.p,s.cat,s.src,E.h,E.p,(s.dist||[]).map(dn).join(' ')].join(' ').toLowerCase().includes(w); }).slice(0,12);
+  $('res').innerHTML=r.length?r.map(row).join(''):`<p>${esc(L('noFound'))}</p>`; };
+$('res').onclick=e=>{ const b=e.target.closest('[data-k]'); if(b) jumpTo(b.dataset.k); };
+$('stBtn').onclick=()=>openWel();
+$('nameBtn').onclick=()=>{ $('profBtn').click(); setTimeout(()=>$('nm').focus(),50); };
+$('profBtn').onclick=()=>{ $('nm').value=NAME; $('nm').placeholder=LANG==='ta'?'எ.கா. கார்த்திக்':'e.g. Karthik'; $('unreadOnly').checked=UNREAD; fsUI(); alUI(); $('pSheet').hidden=false; };
+function fsUI(){ $('fsT').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.fs===FS)); }
+$('fsT').onclick=e=>{ const b=e.target.closest('[data-fs]'); if(!b) return; FS=+b.dataset.fs; LS.set('fs',FS); document.documentElement.style.setProperty('--fs',FS+'px'); fsUI(); };
+$('pSheet').addEventListener('click',e=>{ if(e.target===$('pSheet')||e.target.closest('[data-close]')){ NAME=$('nm').value.trim().slice(0,30); LS.set('name',NAME);
+  const u=$('unreadOnly').checked; if(u!==UNREAD){ UNREAD=u; LS.set('unread',UNREAD); build(true); } $('pSheet').hidden=true; hello(); show(0); } });
+$('clr').onclick=()=>{ if($('clr').dataset.sure){ M.read={}; M.seen={}; M.hist=[]; saveM(); build(false); show(0); toast(L('cleared')); $('clr').textContent=L('clear'); delete $('clr').dataset.sure; }
+  else { $('clr').dataset.sure='1'; $('clr').textContent=L('sure'); } };
+['tSheet','mSheet','vSheet'].forEach(x=>$(x).addEventListener('click',e=>{ if(e.target===$(x)||e.target.closest('[data-close]')) $(x).hidden=true; }));
+const top5=()=>{ const base=ALL.filter(tnOnly), a=DIST?base.filter(inDist):[]; return a.concat(base.filter(s=>!a.includes(s))).slice(0,5); };
+$('go5').onclick=()=>{ sec='all'; TAB='you'; tabUI(); build(false); i=list.length>1?1:0; closeAll(); show(1); };
+$('ls5').onclick=()=>{ closeAll(); toast(L('reading5')); say(top5().map((s,k)=>{ const S=tx(s); return (k+1)+'. '+S.h+'. '+S.p; })); };
+$('tSaved').onclick=()=>{ if(!SAVED.length) return toast(L('savedNone')); const S=ALL.filter(s=>SAVED.includes(sid(s)));
+  $('res').innerHTML=`<p><b>${esc(L('savedT'))}</b></p>`+(S.length?S.map(row).join(''):`<p>${esc(L('savedOld'))}</p>`); };
+$('tAlerts').onclick=()=>{ closeAll(); bellClick(); };
+
+/* ✨ Today */
+function bubble(){ const n=M.prevVisit?ALL.filter(tnOnly).filter(s=>new Date(s.pub).getTime()>M.prevVisit).length:0; $('bub').textContent=n?(n>99?'99+':n):''; }
+$('today').onclick=()=>{ const today=new Date().toLocaleDateString('en-GB',{timeZone:'Asia/Kolkata'});
+  const n=ALL.filter(tnOnly).filter(s=>new Date(s.pub).toLocaleDateString('en-GB',{timeZone:'Asia/Kolkata'})===today).length;
+  $('tSub').textContent=L('hello')[slot()]+(NAME?', '+NAME:'')+'! '+L('todayN')(n);
+  $('top5').innerHTML=top5().map((s,k)=>{ const S=tx(s); return `<button type="button" data-k="${sid(s)}">${k+1}. ${esc(S.h)}<small>${esc(S.cat)} · ${esc(when(s))}</small></button>`; }).join('');
+  $('tSheet').hidden=false; $('bub').textContent=''; };
+$('top5').onclick=e=>{ const b=e.target.closest('[data-k]'); if(b) jumpTo(b.dataset.k); };
+$('tGo').onclick=()=>$('go5').click(); $('tLs').onclick=()=>$('ls5').click();
+
+/* My Swipe */
+let mTab='all';
+function mys(){ const A=ALL.filter(tnOnly), tot=A.length, rd=A.filter(s=>M.read[sid(s)]).length, nw=M.prevVisit?A.filter(s=>new Date(s.pub).getTime()>M.prevVisit).length:0, SX=L('stats');
+  $('mStats').innerHTML=`<div><b>${tot}</b>${SX[0]}</div><div><b>${rd}</b>${SX[1]}</div><div><b>${tot-rd}</b>${SX[2]}</div><div><b>${tot?Math.round(rd/tot*100):0}%</b>${SX[3]}</div>`+(nw?`<div style="grid-column:1/-1"><b style="display:inline;font-size:15px">${nw}</b> ${esc(L('newSince'))}</div>`:'');
+  $('mTabs').querySelectorAll('button').forEach(b=>{ b.setAttribute('aria-pressed',b.dataset.t===mTab); b.textContent=L(b.dataset.t); });
+  const cur=list[i]&&isNews(list[i])?sid(list[i]):'';
+  if(mTab==='hist'){ const H=M.hist.slice().reverse();
+    $('mBody').innerHTML=H.length?'<div class="hist">'+H.slice(0,40).map(x=>`<button type="button" data-k="${x.k}">✓ ${esc(x.h)}<small>${new Date(x.t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})}</small></button>`).join('')+'</div>':`<p>${esc(L('noRead'))}</p>`; }
+  else { const Lx=A.map((s,k)=>({s,k:sid(s),n:k+1})).filter(x=>mTab==='all'||(mTab==='unread'&&!M.read[x.k])||(mTab==='new'&&M.prevVisit&&new Date(x.s.pub).getTime()>M.prevVisit));
+    $('mBody').innerHTML=Lx.length?'<div class="grid">'+Lx.map(x=>`<button type="button" data-k="${x.k}" class="${x.k===cur?'c':M.read[x.k]?'r':M.seen[x.k]?'s':''}" title="${esc(tx(x.s).h)}">${M.read[x.k]&&x.k!==cur?'✓':x.n}</button>`).join('')+'</div>':`<p>${esc(L('nothing'))}</p>`; }
+  const stopAt=A.findIndex(s=>sid(s)===M.last), nx=A.findIndex((s,k)=>k>stopAt&&!M.read[sid(s)]);
+  $('mStop').textContent=L('where')+(stopAt>=0?' · '+(stopAt+1):''); $('mStop').disabled=stopAt<0; $('mStop').dataset.k=stopAt>=0?M.last:'';
+  $('mNext').textContent=L('nextU')+(nx>=0?' · '+(nx+1):''); $('mNext').disabled=nx<0; $('mNext').dataset.k=nx>=0?sid(A[nx]):'';
+  $('unreadOnly2').checked=UNREAD; }
+$('mysBtn').onclick=()=>{ mys(); $('mSheet').hidden=false; };
+$('mTabs').onclick=e=>{ const b=e.target.closest('[data-t]'); if(b){ mTab=b.dataset.t; mys(); } };
+$('mBody').onclick=e=>{ const b=e.target.closest('[data-k]'); if(b) jumpTo(b.dataset.k); };
+$('mStop').onclick=()=>{ if($('mStop').dataset.k) jumpTo($('mStop').dataset.k); };
+$('mNext').onclick=()=>{ if($('mNext').dataset.k) jumpTo($('mNext').dataset.k); };
+$('mStart').onclick=()=>{ sec='all'; TAB='you'; tabUI(); build(false); closeAll(); show(0); };
+$('unreadOnly2').onchange=()=>{ UNREAD=$('unreadOnly2').checked; LS.set('unread',UNREAD); build(true); mys(); show(0); };
+
+/* weather for the reader's district HQ (Open-Meteo, free, no key) */
+const WMO=c=>{ const ta=LANG==='ta'; return c===0?['☀️',ta?'வெயில்':'Sunny']:c<=2?['🌤️',ta?'ஓரளவு மேகமூட்டம்':'Partly cloudy']:c===3?['☁️',ta?'மேகமூட்டம்':'Cloudy']:c<=48?['🌫️',ta?'பனிமூட்டம்':'Hazy / foggy']:c<=57?['🌦️',ta?'தூறல்':'Drizzle']:c<=67?['🌧️',ta?'மழை':'Rain']:c<=82?['🌧️',ta?'விட்டு விட்டு மழை':'Showers']:['⛈️',ta?'இடியுடன் மழை':'Thunderstorm']; };
+async function wx(){ const k=(DIST||'tn-chennai').replace(/^tn-/,''), d=DK(k), ck=LS.get('wx',null);
+  if(ck&&ck.k===k&&Date.now()-ck.t<30*60000) return ck;
+  const u=`https://api.open-meteo.com/v1/forecast?latitude=${d[3]}&longitude=${d[4]}&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FKolkata&forecast_days=4`;
+  const r={k,t:Date.now(),d:await (await fetch(u)).json()}; LS.set('wx',r); return r; }
+function wxHTML(r,full){ const c=r.d.current, Dd=r.d.daily, [e,w]=WMO(c.weather_code);
+  let h=`<div class="wxnow"><span class="e">${e}</span><div><b>${Math.round(c.temperature_2m)}°C</b><small>${esc(dn('tn-'+r.k))} · ${w}</small><small>${esc(L('hum'))} ${c.relative_humidity_2m}% · ${esc(L('wind'))} ${Math.round(c.wind_speed_10m)} km/h</small></div></div>`;
+  h+='<div class="wxd">'+[1,2,3].map(k=>{ const [ee]=WMO(Dd.weather_code[k]); return `<div><span>${ee}</span>${new Date(Dd.time[k]+'T12:00').toLocaleDateString(LANG==='ta'?'ta-IN':'en-GB',{weekday:'short'})}<br>${Math.round(Dd.temperature_2m_max[k])}° / ${Math.round(Dd.temperature_2m_min[k])}°<br><small style="color:var(--muted)">💧 ${Dd.precipitation_probability_max[k]??0}%</small></div>`; }).join('')+'</div>';
+  if(full) h+=`<p class="note">${Math.round(Dd.temperature_2m_max[0])}° / ${Math.round(Dd.temperature_2m_min[0])}° · ${esc(L('rain'))} ${Dd.precipitation_probability_max[0]??0}%</p>`;
+  return h+`<p class="note">${esc(L('wxSrc'))} · ${new Date(r.t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})} IST</p>`; }
+async function svcFill(){ const b=$('svcBody'); if(!b) return; try{ const r=await wx(); if($('svcBody')===b) b.innerHTML=wxHTML(r,false); }catch(e){ b.innerHTML=`<p class="note">${esc(L('wxErr'))}</p>`; } }
+async function openSvc(){ closeAll(); $('vT').textContent=L('wxT'); $('vBody').innerHTML='<p class="note">…</p>'; $('vSheet').hidden=false;
+  try{ $('vBody').innerHTML=wxHTML(await wx(),true); }catch(e){ $('vBody').innerHTML=`<p class="note">${esc(L('wxErr'))}</p>`; } }
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-svc]'); if(b) openSvc(); });
+
+/* data */
+function use(d){ ALL=((d&&d.stories)||[]).filter(s=>s&&s.h); build(false); const want=q.get('s'); if(want){ const was=UNREAD; UNREAD=false; build(false); UNREAD=was; const k=list.findIndex(s=>isNews(s)&&sid(s)===want); if(k>=0) i=k; } bubble(); show(0); }
+async function load(){
+  let cached=null; try{ cached=JSON.parse(localStorage.getItem(KEY)||'null'); }catch(e){}
+  if(cached) use(cached);
+  try{ const r=await fetch(FEED,{cache:'no-cache'}); if(!r.ok) throw 0; const d=await r.json(); try{ localStorage.setItem(KEY,JSON.stringify(d)); }catch(e){} if(!cached||cached.updated!==d.updated) use(d); }
+  catch(e){ if(!cached) $('stage').innerHTML=`<div class="empty">${esc(L('noNet'))}</div>`; else toast(L('offline')); }
+}
+$('prev').onclick=()=>deck(-1); $('next').onclick=()=>deck(1);
+addEventListener('keydown',e=>{ if(!$('wel').hidden) return; if(e.key==='ArrowRight') go(1); if(e.key==='ArrowLeft') go(-1); if(e.key==='Escape'){ closeAll(); } });
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible'&&ALL.length){ build(true); show(0); } });
+
+/* welcome: where are you? Location only SUGGESTS the nearest district; the reader confirms. Saved on this phone:
+   s2n.tn.dist (district) + s2n.region=TN (the India app then opens Tamil Nadu news for this reader). */
+function near(lat,lng){ let best=null,bd=1e9; D.forEach(x=>{ const dy=(x[3]-lat)*111, dx=(x[4]-lng)*111*Math.cos(lat*Math.PI/180), d=Math.hypot(dx,dy); if(d<bd){ bd=d; best=x; } }); return {d:best,km:bd}; }
+function wList(){ const w=$('wQ').value.trim().toLowerCase();
+  const hit=x=>!w||[x[1],x[2]].concat(x[5]).some(n=>n.toLowerCase().includes(w));
+  const L_=D.filter(hit).sort((a,b)=>(LANG==='ta'?a[1].localeCompare(b[1],'ta'):a[2].localeCompare(b[2])));
+  $('wList').innerHTML=(w?'':`<button type="button" class="all" data-d="" aria-current="${DIST===''}">🗺️ ${esc(L('wholeTN'))}<small>${esc(L('wholeS'))}</small></button>`)
+    +L_.map(x=>{ const al=w?x[5].find(n=>n.toLowerCase().includes(w)&&!x[1].toLowerCase().includes(w)&&!x[2].toLowerCase().includes(w)):''; return `<button type="button" data-d="tn-${x[0]}" aria-current="${DIST==='tn-'+x[0]}">${esc(LANG==='ta'?x[1]:x[2])}<small>${esc(al?al+' → ':'')}${esc(LANG==='ta'?x[2]:x[1])}</small></button>`; }).join('')
+    +(L_.length?'':`<p class="note" style="grid-column:1/-1">${esc(L('noFound'))}</p>`); }
+function openWel(){ closeAll(); $('wQ').value=''; $('wSug').classList.remove('on'); wList(); $('wel').hidden=false; $('wel').scrollTop=0; }
+const APP=q.get('source')==='android', WK=APP?'s2n.tn.welcomed.app':'s2n.tn.welcomed';
+function pickDist(k,how){ DIST=k; LS.set('dist',k); try{ localStorage.setItem(WK,'1'); localStorage.setItem('s2n.tn.welcomed','1'); localStorage.setItem('s2n.region','TN'); localStorage.setItem('s2n.regionAt',String(Date.now())); }catch(e){}
+  try{ window.gtag&&gtag('event','mh_district',{how,d:k||'all'}); }catch(e){}
+  $('wel').hidden=true; TAB='you'; sec='all'; tabUI(); build(false); show(0); toast(L('set')(dn(k)));
+  try{ OneSignalDeferred.push(OS=>{ if(ALON) tag(OS); }); }catch(e){}
+  if(pushOK&&Notification.permission==='default'&&Date.now()-LS.get('asked',0)>3*864e5) setTimeout(()=>{ if($('wel').hidden) $('ask').hidden=false; },1200); }
+$('wList').onclick=e=>{ const b=e.target.closest('[data-d]'); if(b) pickDist(b.dataset.d,'list'); };
+$('wQ').oninput=wList;
+$('wGps').onclick=()=>{ const b=$('wGps'); if(!navigator.geolocation){ toast(L('noLoc')); return; }
+  b.classList.add('busy'); $('wGpsT').textContent=L('finding');
+  navigator.geolocation.getCurrentPosition(p=>{ b.classList.remove('busy'); $('wGpsT').textContent=L('gps');
+      const r=near(p.coords.latitude,p.coords.longitude);
+      if(!r.d||r.km>90){ toast(L('farTN')); $('wQ').focus(); return; }
+      const k='tn-'+r.d[0]; $('wSugT').textContent=L('think')(dn(k)); $('wYes').textContent=L('yes')(dn(k)); $('wYes').onclick=()=>pickDist(k,'gps');
+      $('wSug').classList.add('on'); $('wSug').scrollIntoView({block:'nearest'}); },
+    ()=>{ b.classList.remove('busy'); $('wGpsT').textContent=L('gps'); toast(L('noLoc')); },
+    {enableHighAccuracy:false,timeout:12000,maximumAge:600000}); };
+$('wNo').onclick=()=>{ $('wSug').classList.remove('on'); $('wQ').focus(); };
+$('wTe').onclick=()=>{ try{ localStorage.setItem('s2n.region','TG'); localStorage.setItem('s2n.regionAt',String(Date.now())); }catch(e){} };
+$('toTe').onclick=$('wTe').onclick;
+let first=false; try{ first=(DIST===null&&!q.get('s'))||q.get('welcome')==='1'||(APP&&!localStorage.getItem(WK)); }catch(e){} // a shared story link opens straight away
+
+/* alerts (OneSignal, same app as India): tagged edition=tn, lang, dist – Tamil Nadu alerts only */
+const onSite=['swipe2news.com','www.swipe2news.com'].includes(location.hostname);
+const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const STANDALONE=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const pushOK=onSite&&'serviceWorker' in navigator&&'Notification' in window;
+window.OneSignalDeferred=window.OneSignalDeferred||[];
+const tag=OS=>{ try{ OS.User.addTags({edition:'tn',lang:LANG,dist:DIST||''}); }catch(e){} };
+let ALON=pushOK&&Notification.permission==='granted';
+function alUI(){ $('alN').textContent=ALON?L('alOn'):L('alOff'); $('alSt').textContent=ALON?L('alOnL'):(IOS&&!STANDALONE?L('alIos'):L('alOff')); }
+let osLoaded=false;
+function loadOS(){ if(osLoaded||!pushOK) return; osLoaded=true;
+  const s=document.createElement('script'); s.src='https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js'; s.defer=true; document.head.appendChild(s);
+  OneSignalDeferred.push(async function(OS){
+    await OS.init({ appId:'4f354e28-c33a-4836-8a3a-f25d58b2ba49', serviceWorkerPath:'OneSignalSDKWorker.js', serviceWorkerParam:{ scope:'/' } });
+    ALON=OS.Notifications.permission; alUI();
+    OS.Notifications.addEventListener('permissionChange',p=>{ ALON=p; alUI(); if(p) tag(OS); });
+    if(OS.Notifications.permission) tag(OS);
+  }); }
+const iosGuide=()=>{ $('ios').hidden=false; LS.set('ios',Date.now()); };
+$('iosOk').onclick=()=>{ $('ios').hidden=true; };
+if(ALON) loadOS();
+function askAlerts(){ $('ask').hidden=true; LS.set('asked',Date.now());
+  if(!pushOK){ if(IOS&&!STANDALONE) iosGuide(); else toast(L('alNA')); return; } loadOS();
+  if(Notification.permission==='denied'){ toast(L('alBlocked')); return; }
+  OneSignalDeferred.push(async function(OS){ try{ await OS.Notifications.requestPermission(); }catch(e){} if(OS.Notifications.permission){ ALON=true; alUI(); tag(OS); toast(L('alDone')); } }); }
+function bellClick(){ if(ALON) return toast(L('alAlready')); if(!pushOK&&IOS) return iosGuide(); askAlerts(); }
+$('alSet').onclick=()=>{ $('pSheet').hidden=true; bellClick(); };
+$('askYes').onclick=askAlerts;
+$('askNo').onclick=()=>{ $('ask').hidden=true; LS.set('asked',Date.now()); };
+let swipes=0; const _go=go; go=function(d){ _go(d); swipes++;
+  const free=()=>sheets.every(x=>$(x).hidden)&&$('ask').hidden&&$('ios').hidden&&$('wel').hidden;
+  if(swipes===3&&onSite&&IOS&&!STANDALONE&&Date.now()-LS.get('ios',0)>14*864e5&&free()) iosGuide();
+  if(swipes===2&&pushOK&&Notification.permission==='default'&&Date.now()-LS.get('asked',0)>7*864e5&&free()) $('ask').hidden=false; };
+
+applyLang(); tabUI();
+if(first) openWel(); else if(DIST!==null){ try{ localStorage.setItem('s2n.region','TN'); }catch(e){} }
+if(DIST===null) DIST='';
+load();
+})();
+</script>
+</body>
+</html>

@@ -26,8 +26,13 @@ DIST = json.load(open(os.path.join(HERE, "..", "..", "editions", "tn", "district
 def dists(text):
     out = []
     for d in DIST:
-        for n in [d["en"], d["ta"]] + d["alias"]:
-            if n and re.search(r"(?<![\w\u0B80-\u0BFF])" + re.escape(n) + r"(?![a-zA-Z])", text, re.I):
+        names = [d["en"], d["ta"]] + d["alias"]
+        names += [n[:-2] + "த்" for n in names if n.endswith("ம்")]   # Tamil case ending: சேலம் → சேலத்தில்
+        for n in names:
+            # English names match case-sensitively (so the verb "erode" or "Winston-Salem" don't count); Tamil names may
+            # take case endings (சென்னையில்), so only the start is anchored.
+            if n and re.search(r"(?<![\w\u0B80-\u0BFF-])" + re.escape(n) + r"(?![a-zA-Z])", text, 0 if n.isascii() else re.I) \
+                    and not re.search(r"(?:North|Winston|New)[\s-]" + re.escape(n), text):
                 out.append(d["k"]); break
     return out[:3]
 

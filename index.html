@@ -30,7 +30,7 @@ addEventListener('unhandledrejection',function(e){var r=e&&e.reason;errs.push('a
 setTimeout(box,12000);setTimeout(box,25000);})();
 </script>
 <script>/* S2N edition: India and Nigeria readers each see only their own news (owner 27 Nov 2026). Anyone in Nigeria gets Nigeria, everyone else India. Owner: ?admin=both (off: ?admin=off) – also gives this page its own home-screen app. */(function(){try{var P='in',ls=localStorage,q=new URLSearchParams(location.search),A='s2n.admin',E='s2n.ed';if(q.get('admin')==='both')ls.setItem(A,'1');if(q.get('admin')==='off')ls.removeItem(A);if(ls.getItem(A)==='1'){var mf=document.querySelector('link[rel=manifest]'),own='/owner/'+(P==='in'?'in':'ng')+'.webmanifest';if(mf)mf.href=own;else document.write('<link rel=manifest href='+own+'>');return;}if(/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent))return;var go=function(c){var u=(P!=='ng'&&c==='NG')?'/ng/'+(q.has('source')?'?source='+encodeURIComponent(q.get('source')):''):(P!=='in'&&c!=='NG')?'/':'';if(u){window.__s2nGo=1;location.replace(u);}};ls.removeItem(E);var ng=function(){go('NG');};var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}if(tz==='Africa/Lagos')return ng();if(tz==='Asia/Kolkata'||tz==='Asia/Calcutta')return go('IN');var g=(ls.getItem('s2n.geo')||'').split('|');if(g[0]&&Date.now()-(+g[1]||0)<3*864e5)return g[0]==='NG'?ng():go(g[0]);fetch('https://get.geojs.io/v1/ip/country.json').then(function(r){return r.json();}).then(function(j){var c=String(j.country||'').toUpperCase();if(c){ls.setItem('s2n.geo',c+'|'+Date.now());if(c==='NG')ng();else go(c);}}).catch(function(){if(P!=='in')location.replace('/');});}catch(e){}})();</script>
-<script>/* S2N region (owner 2 Dec 2026): each reader sees only their own state's news. A reader who chose Maharashtra (s2n.region=MH, or a Maharashtra district in settings) opens /mh/. ?region=TG|AP|IN|MH sets it. Story and section links are never redirected. */(function(){try{if(window.__s2nGo)return;var ls=localStorage,q=new URLSearchParams(location.search),r=(q.get('region')||'').toUpperCase();if(/^(TG|AP|IN|MH)$/.test(r)){ls.setItem('s2n.region',r);ls.setItem('s2n.regionAt',String(Date.now()));}if(ls.getItem('s2n.admin')==='1'&&r!=='MH')return;if(/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent))return;var reg=ls.getItem('s2n.region');if(!reg){try{var p=JSON.parse(ls.getItem('w2s.prefs')||'null');if(p&&/^(mh-|st-MH$)/.test(p.place||''))reg='MH';}catch(e){}}if(reg!=='MH'||r==='ASK')return;if(['s','d','dates','saved','sec','q','build','sharecard','tip','jobs','l','wishes','mys','cards'].some(function(k){return q.has(k);}))return;var keep=[];['source','lang','welcome'].forEach(function(k){if(q.has(k))keep.push(k+'='+encodeURIComponent(q.get(k)));});window.__s2nGo=1;location.replace('/mh/'+(keep.length?'?'+keep.join('&'):''));}catch(e){}})();</script>
+<script>/* S2N region (owner 2 Dec 2026): each reader sees only their own state's news. A reader who chose Maharashtra (s2n.region=MH, or a Maharashtra district in settings) opens /mh/; Tamil Nadu (s2n.region=TN, or a Tamil Nadu district) opens /tn/. ?region=TG|AP|IN|MH|TN sets it. Story and section links are never redirected. */(function(){try{if(window.__s2nGo)return;var ls=localStorage,q=new URLSearchParams(location.search),r=(q.get('region')||'').toUpperCase();if(/^(TG|AP|IN|MH|TN)$/.test(r)){ls.setItem('s2n.region',r);ls.setItem('s2n.regionAt',String(Date.now()));}if(ls.getItem('s2n.admin')==='1'&&r!=='MH'&&r!=='TN')return;if(/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent))return;var reg=ls.getItem('s2n.region');if(!reg){try{var p=JSON.parse(ls.getItem('w2s.prefs')||'null');if(p&&/^(mh-|st-MH$)/.test(p.place||''))reg='MH';else if(p&&/^(tn-|st-TN$)/.test(p.place||''))reg='TN';}catch(e){}}if((reg!=='MH'&&reg!=='TN')||r==='ASK')return;if(['s','d','dates','saved','sec','q','build','sharecard','tip','jobs','l','wishes','mys','cards'].some(function(k){return q.has(k);}))return;var keep=[];['source','lang','welcome'].forEach(function(k){if(q.has(k))keep.push(k+'='+encodeURIComponent(q.get(k)));});window.__s2nGo=1;location.replace((reg==='TN'?'/tn/':'/mh/')+(keep.length?'?'+keep.join('&'):''));}catch(e){}})();</script>
 <script>
 /* 5:30–9:00 am India time: everyone opening swipe2news.com (website or installed app) gets the Morning Briefing first, once per visit.
    Other times: phones and the installed app open the swipe cards; laptops and desktops get the news website. */
@@ -4669,7 +4669,7 @@ setTimeout(alertInvite, 60000);
 })();
 </script><style>
 /* "Where are you?" – asked once to every reader, new or old (owner 2 Dec 2026): each reader sees only their own state's news */
-#rgn{position:fixed;inset:0;z-index:70;background:#FFFDF5;overflow-y:auto;font-family:var(--body),'Noto Sans Devanagari',system-ui,sans-serif;color:#16120E}
+#rgn{position:fixed;inset:0;z-index:70;background:#FFFDF5;overflow-y:auto;font-family:var(--body),'Noto Sans Devanagari','Noto Sans Tamil',system-ui,sans-serif;color:#16120E}
 #rgn[hidden]{display:none}
 #rgn .rw{max-width:480px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 16px max(20px,env(safe-area-inset-bottom));display:grid;gap:12px}
 #rgn .rb{display:flex;align-items:center;gap:9px;color:#4A0E3F;font:800 20px 'Outfit',sans-serif}#rgn .rb img{width:34px;height:34px;border-radius:9px}#rgn .rb i{color:#F5A23A;font-style:normal}
@@ -4686,35 +4686,40 @@ setTimeout(alertInvite, 60000);
 #rgn .rst button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:76px;padding:12px 14px;border:1.5px solid #ECE3D6;border-radius:16px;background:#fff;text-align:left;font-weight:800;font-size:18px;color:#16120E}
 #rgn .rst button small{font-size:13px;font-weight:600;color:#6A5E52}
 #rgn .rst button.mh{border-color:#F5C98A;background:#FFF4E0}
+#rgn .rst button[data-st=IN]{grid-column:1/-1;min-height:60px}
 #rgn .rnote{font-size:12.5px;line-height:1.5;color:#6A5E52;text-align:center}
 </style>
 <script>
 /* S2N region chooser (owner 2 Dec 2026: "ask the select your state and district – someone sitting in Hyderabad should not get
    Maharashtra news"). Asked ONCE to every reader who has not chosen yet (new and old readers alike):
    📍 location only SUGGESTS (nearest district HQ – the reader confirms); GPS can be refused and network location in India is
-   often a whole state off, so the reader's own tap decides. Saved on the phone as s2n.region (TG · AP · MH · IN).
-   Telangana / AP → the app's own district list (as before). Maharashtra → /mh/ (Marathi + English, district-first).
+   often a whole state off, so the reader's own tap decides. Saved on the phone as s2n.region (TG · AP · MH · TN · IN).
+   Telangana / AP → the app's own district list (as before). Maharashtra → /mh/ (Marathi + English, district-first). Tamil Nadu → /tn/ (Tamil + English, district-first).
    Testing: /?region=ask shows it again. Never shown on story/section links, the build, or to search engines. */
 (function(){try{
   var q=new URLSearchParams(location.search), ls=localStorage;
   // Maharashtra picked in the ☰ settings state list → the Maharashtra app (its own district list, Marathi + English)
   document.addEventListener('click',function(e){ if(e.target.closest&&e.target.closest('#states [data-k="MH"]')){ e.stopPropagation(); try{ ls.setItem('s2n.region','MH'); ls.setItem('s2n.regionAt',String(Date.now())); }catch(x){} location.href='/mh/'; } },true);
+  // Tamil Nadu picked in the ☰ settings state list → the Tamil Nadu app (its own district list, Tamil + English)
+  document.addEventListener('click',function(e){ if(e.target.closest&&e.target.closest('#states [data-k="TN"]')){ e.stopPropagation(); try{ ls.setItem('s2n.region','TN'); ls.setItem('s2n.regionAt',String(Date.now())); }catch(x){} location.href='/tn/'; } },true);
   if(q.get('region')==='ask'){ ls.removeItem('s2n.region'); }
   if(ls.getItem('s2n.region')||q.has('build')||window.__s2nGo) return;
   if(/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent)) return;
   if(['s','d','dates','saved','sharecard','tip','l','mys'].some(function(k){return q.has(k);})) return;
   var MH=[["ahilyanagar",19.09,74.74,"अहिल्यानगर"],["akola",20.7,77.0,"अकोला"],["amravati",20.93,77.75,"अमरावती"],["sambhajinagar",19.88,75.34,"छत्रपती संभाजीनगर"],["beed",18.99,75.76,"बीड"],["bhandara",21.17,79.65,"भंडारा"],["buldhana",20.53,76.18,"बुलढाणा"],["chandrapur",19.96,79.3,"चंद्रपूर"],["dharashiv",18.18,76.04,"धाराशिव"],["dhule",20.9,74.77,"धुळे"],["gadchiroli",20.18,80.0,"गडचिरोली"],["gondia",21.46,80.19,"गोंदिया"],["hingoli",19.72,77.15,"हिंगोली"],["jalgaon",21.0,75.56,"जळगाव"],["jalna",19.84,75.88,"जालना"],["kolhapur",16.7,74.24,"कोल्हापूर"],["latur",18.4,76.56,"लातूर"],["mumbai",18.94,72.83,"मुंबई शहर"],["mumbaisuburban",19.12,72.85,"मुंबई उपनगर"],["nagpur",21.15,79.09,"नागपूर"],["nanded",19.15,77.31,"नांदेड"],["nandurbar",21.37,74.24,"नंदुरबार"],["nashik",20.0,73.79,"नाशिक"],["palghar",19.7,72.77,"पालघर"],["parbhani",19.27,76.77,"परभणी"],["pune",18.52,73.86,"पुणे"],["raigad",18.64,72.87,"रायगड"],["ratnagiri",16.99,73.3,"रत्नागिरी"],["sangli",16.85,74.58,"सांगली"],["satara",17.68,74.02,"सातारा"],["sindhudurg",16.12,73.69,"सिंधुदुर्ग"],["solapur",17.66,75.91,"सोलापूर"],["thane",19.2,72.97,"ठाणे"],["wardha",20.74,78.6,"वर्धा"],["washim",20.11,77.13,"वाशिम"],["yavatmal",20.39,78.12,"यवतमाळ"]];
+  var TN=[["ariyalur",11.14,79.08,"அரியலூர்"],["chengalpattu",12.69,79.98,"செங்கல்பட்டு"],["chennai",13.08,80.27,"சென்னை"],["coimbatore",11.02,76.96,"கோயம்புத்தூர்"],["cuddalore",11.75,79.75,"கடலூர்"],["dharmapuri",12.13,78.16,"தர்மபுரி"],["dindigul",10.36,77.98,"திண்டுக்கல்"],["erode",11.34,77.72,"ஈரோடு"],["kallakurichi",11.74,78.96,"கள்ளக்குறிச்சி"],["kanchipuram",12.83,79.7,"காஞ்சிபுரம்"],["kanyakumari",8.18,77.41,"கன்னியாகுமரி"],["karur",10.96,78.08,"கரூர்"],["krishnagiri",12.52,78.21,"கிருஷ்ணகிரி"],["madurai",9.93,78.12,"மதுரை"],["mayiladuthurai",11.1,79.65,"மயிலாடுதுறை"],["nagapattinam",10.77,79.84,"நாகப்பட்டினம்"],["namakkal",11.22,78.17,"நாமக்கல்"],["nilgiris",11.41,76.7,"நீலகிரி"],["perambalur",11.23,78.88,"பெரம்பலூர்"],["pudukkottai",10.38,78.82,"புதுக்கோட்டை"],["ramanathapuram",9.37,78.83,"ராமநாதபுரம்"],["ranipet",12.93,79.33,"ராணிப்பேட்டை"],["salem",11.66,78.15,"சேலம்"],["sivaganga",9.85,78.48,"சிவகங்கை"],["tenkasi",8.96,77.3,"தென்காசி"],["thanjavur",10.79,79.14,"தஞ்சாவூர்"],["theni",10.01,77.48,"தேனி"],["thoothukudi",8.76,78.13,"தூத்துக்குடி"],["tiruchirappalli",10.79,78.7,"திருச்சிராப்பள்ளி"],["tirunelveli",8.71,77.76,"திருநெல்வேலி"],["tirupathur",12.5,78.57,"திருப்பத்தூர்"],["tiruppur",11.11,77.34,"திருப்பூர்"],["tiruvallur",13.14,79.91,"திருவள்ளூர்"],["tiruvannamalai",12.23,79.07,"திருவண்ணாமலை"],["tiruvarur",10.77,79.64,"திருவாரூர்"],["vellore",12.92,79.13,"வேலூர்"],["viluppuram",11.94,79.49,"விழுப்புரம்"],["virudhunagar",9.58,77.96,"விருதுநகர்"]];
   var P=(typeof prefs!=='undefined'&&prefs)?prefs:{}, cur=P.place||'';
   var curSt=/^ap-/.test(cur)?'AP':(typeof PLACES!=='undefined'&&PLACES.some(function(p){return p[0]===cur&&p[0]!=='TS';}))?'TG':'';
   function save(r){ try{ ls.setItem('s2n.region',r); ls.setItem('s2n.regionAt',String(Date.now())); window.gtag&&gtag('event','region_set',{r:r}); }catch(e){} }
   function done(){ var o=document.getElementById('rgn'); if(o) o.hidden=true; }
   function toMH(d){ save('MH'); location.href='/mh/'+(d?'?d='+d:''); }
+  function toTN(d){ save('TN'); location.href='/tn/'+(d?'?d='+d:''); }
   function toTGAP(st,k){ save(st); done();
     if(k){ try{ locSet(k,'region'); }catch(e){} return; }
     try{ openSheet(); var b=document.querySelector('#states [data-k="'+st+'"]'); if(b) b.click(); }catch(e){} }
   function near(lat,lng){ var best=null,bd=1e9,cos=Math.cos(lat*Math.PI/180),f=function(k,a,b,st,n){ var d=Math.hypot((a-lat)*111,(b-lng)*111*cos); if(d<bd){ bd=d; best={k:k,st:st,n:n}; } };
     try{ for(var k in DHQ){ f(k,DHQ[k][0],DHQ[k][1],/^ap-/.test(k)?'AP':'TG',placeName(k)); } }catch(e){}
-    MH.forEach(function(x){ f(x[0],x[1],x[2],'MH',x[3]); }); return best&&bd<120?best:null; }
+    MH.forEach(function(x){ f(x[0],x[1],x[2],'MH',x[3]); }); TN.forEach(function(x){ f(x[0],x[1],x[2],'TN',x[3]); }); return best&&bd<120?best:null; }
   var curName=''; try{ curName=curSt?placeName(cur):''; }catch(e){}
   var o=document.createElement('section'); o.id='rgn'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true'); o.setAttribute('aria-label','Where are you?');
   o.innerHTML='<div class="rw"><div class="rb"><img src="/art/logo.svg" alt="">swipe2news<i>.</i></div>'
@@ -4724,11 +4729,12 @@ setTimeout(alertInvite, 60000);
    +'<div class="rsug" id="rgSug"><b id="rgSugT"></b><div><button type="button" class="y" id="rgYes">అవును · Yes</button><button type="button" id="rgNo">వేరేది · Other</button></div></div>'
    +'<div class="rsec">మీ రాష్ట్రం ఎంచుకోండి · Choose your state</div>'
    +'<div class="rst"><button type="button" data-st="TG">తెలంగాణ<small>Telangana · 33 జిల్లాలు</small></button><button type="button" data-st="AP">ఆంధ్రప్రదేశ్<small>Andhra Pradesh · 26 జిల్లాలు</small></button>'
-   +'<button type="button" class="mh" data-st="MH">महाराष्ट्र<small>Maharashtra · मराठी / English</small></button><button type="button" data-st="IN">ఇతర రాష్ట్రం<small>Other state · India news</small></button></div>'
+   +'<button type="button" class="mh" data-st="MH">महाराष्ट्र<small>Maharashtra · मराठी / English</small></button><button type="button" class="mh" data-st="TN">தமிழ்நாடு<small>Tamil Nadu · தமிழ் / English</small></button>'
+   +'<button type="button" data-st="IN">ఇతర రాష్ట్రం<small>Other state · India news</small></button></div>'
    +'<p class="rnote">తర్వాత ☰ మెనూలో మార్చుకోవచ్చు · You can change it later in the ☰ menu.</p></div>';
   function show(){ if(document.getElementById('rgn')) return; (document.querySelector('.shell')||document.body).appendChild(o);
     o.addEventListener('click',function(e){ var b=e.target.closest('[data-st]'); if(!b) return; var st=b.dataset.st;
-      if(st==='MH') return toMH(''); if(st==='IN'){ save('IN'); done(); return; } toTGAP(st,curSt===st?cur:''); });
+      if(st==='MH') return toMH(''); if(st==='TN') return toTN(''); if(st==='IN'){ save('IN'); done(); return; } toTGAP(st,curSt===st?cur:''); });
     var c=document.getElementById('rgCur'); if(c) c.onclick=function(){ save(curSt); done(); };
     document.getElementById('rgNo').onclick=function(){ document.getElementById('rgSug').classList.remove('on'); };
     document.getElementById('rgGps').onclick=function(){ var b=this, t=document.getElementById('rgGpsT'); if(!navigator.geolocation) return;
@@ -4736,8 +4742,8 @@ setTimeout(alertInvite, 60000);
       navigator.geolocation.getCurrentPosition(function(p){ b.classList.remove('busy'); t.textContent='నా లొకేషన్ వాడండి · Use my location';
           var r=near(p.coords.latitude,p.coords.longitude);
           if(!r){ try{ toast('దగ్గర్లో జిల్లా దొరకలేదు – రాష్ట్రం ఎంచుకోండి · Pick your state below'); }catch(e){} return; }
-          document.getElementById('rgSugT').textContent=r.st==='MH'?'📍 तुम्ही '+r.n+' जिल्ह्यात आहात असे दिसते · Maharashtra':'📍 మీరు '+r.n+' జిల్లాలో ఉన్నట్టున్నారు';
-          document.getElementById('rgYes').onclick=function(){ if(r.st==='MH') toMH(r.k); else toTGAP(r.st,r.k); };
+          document.getElementById('rgSugT').textContent=r.st==='MH'?'📍 तुम्ही '+r.n+' जिल्ह्यात आहात असे दिसते · Maharashtra':r.st==='TN'?'📍 நீங்கள் '+r.n+' மாவட்டத்தில் இருப்பதாகத் தெரிகிறது · Tamil Nadu':'📍 మీరు '+r.n+' జిల్లాలో ఉన్నట్టున్నారు';
+          document.getElementById('rgYes').onclick=function(){ if(r.st==='MH') toMH(r.k); else if(r.st==='TN') toTN(r.k); else toTGAP(r.st,r.k); };
           document.getElementById('rgSug').classList.add('on'); },
         function(){ b.classList.remove('busy'); t.textContent='నా లొకేషన్ వాడండి · Use my location'; try{ toast('లొకేషన్ దొరకలేదు – రాష్ట్రం ఎంచుకోండి · Pick your state below'); }catch(e){} },
         {enableHighAccuracy:false,timeout:12000,maximumAge:600000}); }; }

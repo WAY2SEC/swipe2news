@@ -11,7 +11,7 @@ last 6 hours are checked (use --all for every story). Exit code 1 when something
 import datetime as dt, json, re, sys
 
 N = 6
-WORD = re.compile(r"[\wఀ-౿ऀ-ॿ']+", re.U)
+WORD = re.compile(r"[\wఀ-౿ऀ-ॿ\u0B80-\u0BFF']+", re.U)
 
 
 def words(t):
