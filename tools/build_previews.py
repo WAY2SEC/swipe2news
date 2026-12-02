@@ -134,7 +134,8 @@ def page(sid, s, kind, img, has_card, target, desc, related):
         body = (f'<p class="alead">{e(s.get("p"))}</p>' +
                 ('<ul class="pts">' + "".join(f"<li>{e(x)}</li>" for x in pts) + "</ul>" if pts else "") +
                 (f'<p class="why"><small>ఇది ఎందుకు ముఖ్యం?</small>{e(s.get("why"))}</p>' if s.get("why") else ""))
-        src = f'<p class="src">మూలం: {e(s.get("src"))}' + (f' · <a href="{e(s.get("url"))}" target="_blank" rel="noopener nofollow">పూర్తి వార్త చదవండి →</a>' if s.get("url") else "") + "</p>"
+        # owner 2 Dec 2026: the source NAME links to the original report; this page is our full story
+        src = ('<p class="src">మూలం: ' + (f'<a href="{e(s.get("url"))}" target="_blank" rel="noopener nofollow">{e(s.get("src"))} ↗</a>' if s.get("url") else e(s.get("src"))) + "</p>")
         # who prepared it + other languages (AdSense / reader trust, 11 Nov 2026)
         if s.get("local") or s.get("rep"):
             by = f'✍️ {e(s.get("repn") or "Swipe2News రిపోర్టర్")} · Swipe2News రిపోర్టర్{(" · " + e(s.get("loc"))) if s.get("loc") else ""} · ఎడిటర్ ఆమోదించిన స్థానిక వార్త'
