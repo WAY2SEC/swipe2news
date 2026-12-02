@@ -557,7 +557,7 @@ function show(dir){
   $('prev').disabled=i===0; $('next').textContent=i===list.length-1?'↺':'›';
   { const nw=isNews(s); $('sv').disabled=!nw; $('sh').disabled=!nw&&!s.job; $('sv').setAttribute('aria-pressed',String(nw&&SAVED.includes(sid(s))));
     const u=nw?location.origin+'/ng/s/'+sid(s)+'.html':s.job?s.job.url:'https://swipe2news.com/ng/', tx=nw?s.h:s.job?'💼 '+s.job.t:'Swipe2News Nigeria – Know More. Scroll Less.';
-    $('dWa').href='https://wa.me/?text='+encodeURIComponent(tx+'\n'+u); if(!nw){ $('sv').onclick=null; $('sh').onclick=s.job?()=>{ if(navigator.share) navigator.share({title:tx,url:u}).catch(()=>{}); else { navigator.clipboard&&navigator.clipboard.writeText(u); toast('Link copied'); } }:null; } }
+    $('dWa').href='https://wa.me/?text='+encodeURIComponent(tx+'\n'+u); if(!nw){ $('dWa').onclick=null; $('sv').onclick=null; $('sh').onclick=s.job?()=>{ if(navigator.share) navigator.share({title:tx,url:u}).catch(()=>{}); else { navigator.clipboard&&navigator.clipboard.writeText(u); toast('Link copied'); } }:null; } }
   // 🏠 back to the newest story (hidden on the first card, where the moving tagline shows)
   $('mid').innerHTML=i>1?'<button class="home" id="homeB" type="button" aria-label="Back to the newest story">🏠</button>':'<span class="mq">· Know More. Scroll Less. · Your Community. Your Country. Your World.</span>';
   if($('homeB')) $('homeB').onclick=()=>{ i=0; show(-1); };
@@ -565,7 +565,7 @@ function show(dir){
   if(s.pick&&$('pickSt')) $('pickSt').onclick=()=>$('stBtn').click();
   if(isNews(s)){ const k=sid(s); M.seen[k]=Date.now(); M.last=k; saveM(); readT=setTimeout(()=>markRead(s),6000);
     $('sv').onclick=()=>{ const on=SAVED.includes(k); SAVED=on?SAVED.filter(x=>x!==k):[k].concat(SAVED).slice(0,100); LS.set('saved',SAVED); markRead(s); show(0); toast(on?'Removed from saved':'🔖 Saved'); };
-    $('dWa').onclick=()=>markRead(s);
+    $('dWa').onclick=e=>{ markRead(s); waPhoto(s,e); };
     $('sh').onclick=()=>{ markRead(s); const u=location.origin+'/ng/s/'+k+'.html'; if(navigator.share) navigator.share({title:s.h,text:s.h,url:u}).catch(()=>{}); else { navigator.clipboard&&navigator.clipboard.writeText(u); toast('Link copied'); } };
     $('aa').onclick=()=>{ FS=FS>=18?15:FS===15?16:18; LS.set('fs',FS); document.documentElement.style.setProperty('--fs',FS+'px'); fitCard($('card')); toast('Text size '+(FS===15?'small':FS===16?'normal':'large')); };
     $('say').onclick=()=>{ if(speaking) return stopSay(); markRead(s); say([s.h+'. '+s.p],()=>{}); $('say').setAttribute('aria-pressed','true'); $('say').textContent='■ Stop'; };
@@ -579,6 +579,46 @@ function fitCard(c){ const b=c.querySelector('.body'); if(!b) return; const h1=b
   while(b.scrollHeight>b.clientHeight+2&&f>13){ f-=.5; c.style.setProperty('--fs',f+'px'); }
   if(b.scrollHeight>b.clientHeight+2){ const pic=c.querySelector('.pic'); if(pic) pic.style.flexBasis='26%'; } }
 addEventListener('resize',()=>{ const c=$('card'); if(c) fitCard(c); });
+
+/* WhatsApp photo share (owner, 2 Dec 2026): tapping WhatsApp makes a 1080×1350 story picture (photo + headline + summary
+   + Swipe2News bar) and sends it straight into WhatsApp with the headline and link as the caption (Android share sheet,
+   WhatsApp first). Phones that can't share pictures fall back to the normal WhatsApp link. */
+function loadImg(src){ return new Promise((ok,no)=>{ const im=new Image(); im.onload=()=>ok(im); im.onerror=no; im.src=src; }); }
+function wrap(x,txt,maxW,maxL){ const w=String(txt||'').split(/\s+/), L=[]; let line='';
+  for(const word of w){ const tst=line?line+' '+word:word; if(x.measureText(tst).width>maxW&&line){ L.push(line); line=word; if(L.length===maxL) break; } else line=tst; }
+  if(L.length<maxL&&line) L.push(line); if(L.length===maxL&&w.join(' ').length>L.join(' ').length) L[maxL-1]=L[maxL-1].replace(/\s*\S*$/,'')+'…'; return L; }
+async function storyImage(s){
+  const W=1080,H=1350,c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
+  try{ await document.fonts.ready; }catch(e){}
+  x.fillStyle='#FFFDF5'; x.fillRect(0,0,W,H);
+  const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), src=own?'/art/ng/'+s.pic+'.jpg':(LK?'/art/ng/lib/'+LK+'.jpg':'');
+  const PH=560;
+  if(src){ try{ const im=await loadImg(src); const r=Math.max(W/im.width,PH/im.height), iw=im.width*r, ih=im.height*r;
+      if(LIB_LOGO.has(LK)){ x.fillStyle='#FFFDF5'; x.fillRect(0,0,W,PH); const r2=Math.min(W*.8/im.width,PH*.85/im.height); x.drawImage(im,(W-im.width*r2)/2,(PH-im.height*r2)/2,im.width*r2,im.height*r2); }
+      else { x.save(); x.beginPath(); x.rect(0,0,W,PH); x.clip(); x.drawImage(im,(W-iw)/2,(PH-ih)*.3,iw,ih); x.restore(); } }catch(e){ x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); } }
+  else { x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); try{ const lg=await loadImg('/icon-512.png'); x.drawImage(lg,W/2-110,PH/2-110,220,220); }catch(e){} }
+  const cr=own?s.cr:(LK?(LIB_AI.has(LK)?'AI-made picture':LIB_LOGO.has(LK)?'':'File photo'):'');
+  if(cr){ x.font='600 24px "Noto Sans",sans-serif'; const tw=x.measureText(cr).width; x.fillStyle='rgba(0,0,0,.5)'; x.fillRect(W-tw-56,24,tw+32,44); x.fillStyle='#fff'; x.fillText(cr,W-tw-40,55); }
+  let y=PH+70; x.fillStyle='#4A0E3F'; x.font='800 28px Outfit,"Noto Sans",sans-serif';
+  const meta=[String(s.cat||'Nigeria').replace(/^Nigeria\s*·\s*/,'')||'Nigeria', when(s)].join('  ·  '); x.fillText(meta.toUpperCase(),60,y); y+=26;
+  x.fillStyle='#202124'; x.font='800 56px Outfit,"Noto Sans",sans-serif'; for(const l of wrap(x,s.h,W-120,3)){ y+=66; x.fillText(l,60,y); }
+  y+=26; x.fillStyle='#3b3b3b'; x.font='400 34px "Noto Sans",sans-serif'; for(const l of wrap(x,s.p,W-120,(H-170-y)/48|0)){ y+=48; x.fillText(l,60,y); }
+  x.fillStyle='#777'; x.font='600 26px "Noto Sans",sans-serif'; x.fillText('Source: '+(s.src||''),60,H-150);
+  x.fillStyle='#4A0E3F'; x.fillRect(0,H-118,W,118);
+  try{ const lg=await loadImg('/icon-192.png'); x.drawImage(lg,50,H-98,78,78); }catch(e){}
+  x.fillStyle='#FFFDF5'; x.font='800 46px Outfit,sans-serif'; x.fillText('swipe2news',148,H-52); const sw=x.measureText('swipe2news').width; x.fillStyle='#F5A23A'; x.fillText('.',148+sw,H-52);
+  x.font='600 24px Outfit,sans-serif'; x.fillText('Know More. Scroll Less.',150,H-22);
+  x.font='800 26px Outfit,sans-serif'; const lt='swipe2news.com/ng', lw=x.measureText(lt).width; x.fillStyle='#0E7A3E'; x.fillRect(W-lw-90,H-88,lw+40,58); x.fillStyle='#fff'; x.fillText(lt,W-lw-70,H-50);
+  return new Promise(r=>c.toBlob(r,'image/jpeg',.86)); }
+window.__storyImg=async k=>{ const s=ALL[k]; const b=await storyImage(s); return await new Promise(r=>{ const fr=new FileReader(); fr.onload=()=>r(fr.result); fr.readAsDataURL(b); }); };
+async function waPhoto(s,e){
+  const u=location.origin+'/ng/s/'+sid(s)+'.html', text=s.h+'\n\nRead more: '+u+'\n\n– Swipe2News Nigeria · Know More. Scroll Less.';
+  if(!(navigator.canShare&&window.File)) return;       // old phone: the normal WhatsApp link opens
+  e.preventDefault(); toast('Preparing picture…');
+  try{ const b=await storyImage(s), f=new File([b],'swipe2news-'+sid(s)+'.jpg',{type:'image/jpeg'});
+    if(!navigator.canShare({files:[f]})) throw 0;
+    await navigator.share({files:[f],text,title:s.h}); }
+  catch(err){ if(err&&err.name==='AbortError') return; location.href='https://wa.me/?text='+encodeURIComponent(text); } }
 function tabUI(){ document.querySelectorAll('#tabs [data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===TAB))); $('tabLoc').textContent=STATE?STATE.replace('FCT ',''):'Local'; }
 function setTab(t){ TAB=t; tabUI(); if(t!=='you') sec='all'; build(false); show(0); }
 tabUI();
@@ -808,7 +848,7 @@ function fbBubble(){ const el=$('fbub'), L=FB.filter(m=>m.state==='in'&&!FBH.inc
            ['#stage','Swipe like a deck','Swipe left or down for the next story, right or up to go back. Works on every card, also jobs.'],
            ['#stage .card.top:not(.gcard) .pic','Bigger pictures','Every story now has a bigger picture, chosen for the news.'],
            ['#dock','New bottom bar','Back · MySwipe · Save · Share · WhatsApp · Next – all in one place.'],
-           ['#dWa','Share on WhatsApp','Your friends now see the story’s picture in the WhatsApp preview.']];
+           ['#dWa','Share on WhatsApp','Tap WhatsApp to send the story as a picture with its link – pick WhatsApp in the list.']];
   let k=0; const o=document.createElement('div'); o.id='ntour'; document.body.appendChild(o);
   const draw=()=>{ const [sel,h,p]=S[k], el=document.querySelector(sel); if(!el){ k++; return k<S.length?draw():end(); }
     const r=el.getBoundingClientRect(), pad=6, below=r.top+r.height/2<innerHeight/2;
