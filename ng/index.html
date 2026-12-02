@@ -25,7 +25,8 @@
   --ui:'Outfit',system-ui,sans-serif;--tx:'Noto Sans',system-ui,sans-serif;--fs:16px}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;overflow:hidden;background:var(--paper);color:var(--ink);font-family:var(--tx);-webkit-tap-highlight-color:transparent;overscroll-behavior:none;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{display:flex;flex-direction:column;max-width:520px;margin:0 auto;height:100vh;height:100dvh}
+body{display:flex;flex-direction:column;max-width:520px;margin:0 auto;height:100vh;height:var(--appH,100dvh)}
+main{min-height:0}
 button{font:inherit;color:inherit}
 /* top bar */
 header{display:flex;align-items:center;gap:10px;padding:10px 14px 8px;padding-top:max(10px,env(safe-area-inset-top));background:var(--cream)}
@@ -884,5 +885,9 @@ let swipes=0; const _go=go; go=function(d){ _go(d); swipes++;
 load(); loadJobs();
 })();
 </script>
+<script>/* keep the app exactly inside the visible screen, above the phone's navigation bar (same as the India app) */
+(function(){ function fitH(){ try{ var h=(window.visualViewport&&visualViewport.height)||innerHeight; document.documentElement.style.setProperty('--appH',Math.round(h)+'px'); window.scrollTo(0,0); }catch(e){} }
+  fitH(); addEventListener('resize',fitH); addEventListener('orientationchange',function(){setTimeout(fitH,300)}); addEventListener('pageshow',fitH);
+  if(window.visualViewport) visualViewport.addEventListener('resize',fitH); setTimeout(fitH,500); setTimeout(fitH,1500); })();</script>
 </body>
 </html>
