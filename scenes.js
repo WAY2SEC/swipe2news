@@ -464,7 +464,9 @@ const ART_TOPIC=[
  [/విద్యుత్|కరెంట్|ఫీడర్|ట్రాన్స్‌?ఫార్మర్|సబ్‌?స్టేషన్|\bpower\b|electricity|बिजली/i,'e/transformer-repair'],
  [/కేబినెట్|మంత్రివర్గ|\bcabinet\b|कैबिनेट/i,'e/government-press-briefing'],
  [/క్వాంటమ్|\bquantum\b|పరిశోధన|\bresearch\b/i,'e/scientific-research'],
- [/సమ్మిట్|\bsummit\b|పెట్టుబడ/i,'e/logo-invest-telangana'],
+ [/(?:తెలంగాణ|Telangana|तेलंगाना).{0,40}(?:సమ్మిట్|summit|समिट)|(?:సమ్మిట్|summit|समिट).{0,40}(?:తెలంగాణ|Telangana|तेलंगाना)|ఇన్వెస్ట్\s?తెలంగాణ|Invest\s?Telangana/i,'e/logo-invest-telangana'], // owner 2 Dec 2026: TG summit logo ONLY for Telangana summit news
+ [/(?:ఏపీ|ఆంధ్ర|అమరావతి|Andhra|Amaravati|आंध्र).{0,80}(?:పెట్టుబడ|సమ్మిట్|invest|summit|निवेश)|(?:పెట్టుబడ|సమ్మిట్|invest|summit|निवेश).{0,80}(?:ఏపీ|ఆంధ్ర|అమరావతి|Andhra|Amaravati|आंध्र)/i,'e/amaravati-construction'], // AP investment news
+ [/సమ్మిట్|\bsummit\b|పెట్టుబడ|\binvestment|निवेश/i,'e/industrial-production'], // other investment news (pictures.md)
  [/బీచ్|తీరం|తీర\s?ప్రాంత|సముద్ర|\bbeach\b|coast/i,'e/coastal-fishing-harbour'], // not 'తీర' alone: it is inside 'తీర్పు' (verdict)
  [/క్రీడ|పోటీలు|టోర్నమెంట్|\bsports?\b|tournament|खेल/i,'e/rural-sports-ground'],
  [/పన్ను|ట్యాక్స్|\btax\b|कर/i,'e/digital-citizen-service-centre'],
