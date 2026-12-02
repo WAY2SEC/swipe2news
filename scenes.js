@@ -1107,6 +1107,30 @@ const ART_NOFLAG={'artificial-intelligence':'software-work','bank-loan-consultat
     return a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
 
+/* owner 2 Dec 2026 ("This image is wrong"): a golf story got a Hyderabad landmark because the player was from Hyderabad,
+   and a medicine-shop raid got a hospital ward. (1) Sports stories never get a place or other non-sports picture: a sports picture already chosen
+   stays, otherwise a picture of that sport, otherwise our logo card. (2) Raid / seizure / licence-case stories never get a hospital or pharmacy
+   picture (no picture of the raid itself exists, so our logo card). Runs before same-day rotation. */
+(function(){ const _ap=artPlan;
+  const SPORT=/క్రీడ|క్రికెట్|గోల్ఫ్|టోర్నీ|టోర్నమెంట్|కబడ్డీ|హాకీ|ఫుట్‌?బాల్|బ్యాడ్మింటన్|టెన్నిస్|చెస్|అథ్లెటిక్స్|పరుగు\s?పందెం|\bsports?\b|\bgolf\b|cricket|tournament|kabaddi|hockey|football|badminton|tennis|chess|athletics|खेल|गोल्फ|क्रिकेट/i;
+  const SPORT_OK=/^e\/(archery|walking-campaign|athletics-race|badminton-tournament|chess-tournament|cricket-match|field-hockey|football-practice|kabaddi-match|rural-sports-ground|volleyball-match|wrestling-training|cycling-city|cycling-group|running-campaign)$/;
+  const SPORT_PIC={'e/cricket-match':/క్రికెట్|ఐపీఎల్|cricket|\bIPL\b|क्रिकेट/i,'e/kabaddi-match':/కబడ్డీ|kabaddi|कबड्डी/i,
+    'e/volleyball-match':/వాలీబాల్|volleyball/i,'e/field-hockey':/హాకీ|hockey|हॉकी/i,'e/football-practice':/ఫుట్‌?బాల్|football|फुटबॉल/i,
+    'e/badminton-tournament':/బ్యాడ్మింటన్|badminton/i,'e/wrestling-training':/రెజ్లింగ్|కుస్తీ|wrestling|कुश्ती/i,
+    'e/athletics-race':/అథ్లెటిక్స్|పరుగు\s?పందెం|మారథాన్|athletics|marathon|sprint/i,'e/rural-sports-ground':/చెస్|టెన్నిస్|స్నూకర్|బాక్సింగ్|chess|tennis|snooker|boxing/i};
+  const RAID=/(?:షాపు|దుకాణ|ఫార్మసీ|క్లినిక్|మెడికల్|ల్యాబ్)\S*\s?.{0,25}దాడి|సీజ్|స్వాధీనం|పట్టుకు|లైసెన్స్\s?లేకుండా|కేసు\s?(?:నమోదు|పెట్ట)|\braid|\bseiz|unlicen[cs]ed|\bbooked\b|छापा|जब्त/i;
+  const CARE=/^e\/(hospital-ward|hospital-outpatient-queue|hospital-bed-shortage|primary-health-centre|public-health-coverage-desk|pharmacy-medicine-supply)$/;
+  artPlan=function(s){ const a=_ap(s); if(!s||!a) return a; const o=s._orig||s;
+    if(a.bg&&/^e\/(photo|logo|party)-/.test(a.bg)) return a; // real photos / official logos chosen on purpose
+    const cat=[o.cat||'',(o.en&&o.en.cat)||'',[].concat(o.sec||[]).join(' ')].join(' ');
+    if(SPORT.test(cat)&&!(a.bg&&SPORT_OK.test(a.bg))){ const t=[o.h,o.p,o.statl,cat,(o.en&&o.en.h)||''].join(' ');
+      for(const k in SPORT_PIC){ if(SPORT_PIC[k].test(t)) return {m:'land',bg:k}; }
+      return {m:'logo'}; }
+    if(a.bg&&CARE.test(a.bg)){ const t=[o.h,o.statl,(o.en&&o.en.h)||'',(o.en&&o.en.statl)||''].join(' ').replace(/‌|‍/g,'');
+      if(RAID.test(t)) return {m:'logo'}; }
+    return a; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
 /* ===== Editorial Image Protection Policy (EDITORIAL_IMAGE_POLICY.md, owner 2 Dec 2026) =====
    1. Retired pictures: AI scenes that show a real organisation's livery as if involved in an incident are never used.
    2. Same-day rotation: two stories on the same day never share one AI picture when the library has a similar one

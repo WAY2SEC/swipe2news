@@ -6,6 +6,8 @@ Every NEW story must carry `"pic"` – the picture that matches its MAIN EVENT (
 Ask: "Would a reader seeing only this picture guess the right topic?" If two fit, take the more specific one (n/, i/, s/, cv/ before c/).
 Never pick by one word in the summary (FSSAI ≠ AI, "restore power" in a hostel protest ≠ electricity). Deaths/killings → n/condolence (never a happy picture).
 District pictures (d/…) are landmarks: use them only for general local news, temples, travel or culture of that district – not for crime, health, accidents.
+Sports (owner 2 Dec 2026): never a place landmark because a player is from that city (golf in Chandigarh ≠ Hyderabad Tank Bund). Use the picture of that sport (e/cricket-match, e/kabaddi-match, e/volleyball-match, e/field-hockey, e/football-practice, e/badminton-tournament, e/wrestling-training, e/athletics-race, e/chess-tournament, e/archery) or `"pic":"logo"`. scenes.js enforces this.
+Raids, seizures and licence cases on medical shops, clinics or labs (owner 2 Dec 2026): never a hospital ward, patient or pharmacy-counter picture → `"pic":"logo"`. scenes.js enforces this.
 
 ## c/ – topic photos (safe default)
 - c/agriculture – wheat, leaves – farming, crops
