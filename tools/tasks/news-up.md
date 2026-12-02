@@ -74,7 +74,7 @@ neutrality, pictures, corrections. Where it is stricter, it wins.
 - `pub`: "YYYY-MM-DDTHH:MM+05:30" (outlet's time, IST), `d` "dd.mm.yyyy", `t` "HH:MM".
 - Fixed: `st` "UP" (or "IN" for India stories), `lang` "hi", `col` "--c-gov".
 - `pic`: "logo", or ONE vetted generic picture from `tools/up/pictures.txt` (only those names) as "e/<name>" when it
-  clearly fits (e.g. "e/court-hearing", "e/road-widening", "e/board-examination-hall"). Never Telangana/AP pictures,
+  clearly fits (e.g. "e/court-hearing", "e/flyover-construction", "e/board-examination-hall"). Never Telangana/AP pictures,
   never people's photos, never a scene picture on a death, accident with casualties or crime-victim story.
 
 ## 3b. Sensitive news – cross-check first
