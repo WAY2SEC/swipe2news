@@ -1,74 +1,14 @@
 {
- "note": "Kerala edition sources (2 Dec 2026). Malayalam + English outlets and Google News Kerala searches. Summaries in our own words + source link only; no copied text or photos. Not yet tested: the first collector run on the staging branch shows which work (status.json on branch feeds-kl); remove the failing ones.",
+ "note": "Kerala edition sources (2 Dec 2026). Malayalam + English outlets and Google News Kerala searches. Summaries in our own words + source link only; no copied text or photos. Checked by tools/kl/collect_kl.py (status.json on branch feeds-kl). First run 2 Dec: 22/38 worked; removed 15 direct feeds that failed (Manorama Online, Mathrubhumi, Madhyamam, News18 Malayalam, Samayam, Zee Malayalam, IE Malayalam, Kerala Kaumudi, Deshabhimani, Deccan Herald, HT, TOI Thiruvananthapuram). Their stories still come in through the Google News searches.",
  "direct": [
-  {
-   "name": "Manorama Online – Kerala",
-   "url": "https://www.manoramaonline.com/news/kerala.feeds.onmrss.xml",
-   "lang": "ml"
-  },
-  {
-   "name": "Manorama Online – Latest",
-   "url": "https://www.manoramaonline.com/news/latest-news.feeds.onmrss.xml",
-   "lang": "ml"
-  },
   {
    "name": "Onmanorama – Kerala",
    "url": "https://www.onmanorama.com/news/kerala.feeds.onmrss.xml",
    "lang": "en"
   },
   {
-   "name": "Mathrubhumi – Kerala",
-   "url": "https://www.mathrubhumi.com/cmlink/mathrubhumi-news-kerala-1.8774505",
-   "lang": "ml"
-  },
-  {
-   "name": "Mathrubhumi English – Kerala",
-   "url": "https://english.mathrubhumi.com/news/kerala/rss",
-   "lang": "en"
-  },
-  {
    "name": "Asianet News – Kerala",
    "url": "https://www.asianetnews.com/rss/kerala-news",
-   "lang": "ml"
-  },
-  {
-   "name": "News18 Malayalam – Kerala",
-   "url": "https://malayalam.news18.com/commonfeeds/v1/mal/rss/kerala.xml",
-   "lang": "ml"
-  },
-  {
-   "name": "Samayam Malayalam – Kerala",
-   "url": "https://malayalam.samayam.com/latest-news/kerala-news/rssfeedsection/66765052.cms",
-   "lang": "ml"
-  },
-  {
-   "name": "Indian Express Malayalam – Kerala",
-   "url": "https://malayalam.indianexpress.com/kerala-news/feed/",
-   "lang": "ml"
-  },
-  {
-   "name": "Zee Malayalam – Kerala",
-   "url": "https://zeenews.india.com/malayalam/rss/kerala-news.xml",
-   "lang": "ml"
-  },
-  {
-   "name": "Zee Malayalam",
-   "url": "https://zeenews.india.com/malayalam/rss/latest-news.xml",
-   "lang": "ml"
-  },
-  {
-   "name": "Madhyamam – Kerala",
-   "url": "https://www.madhyamam.com/kerala/rss",
-   "lang": "ml"
-  },
-  {
-   "name": "Kerala Kaumudi",
-   "url": "https://keralakaumudi.com/rss/latest.xml",
-   "lang": "ml"
-  },
-  {
-   "name": "Deshabhimani",
-   "url": "https://www.deshabhimani.com/rss/news",
    "lang": "ml"
   },
   {
@@ -102,23 +42,8 @@
    "lang": "en"
   },
   {
-   "name": "Times of India – Thiruvananthapuram",
-   "url": "https://timesofindia.indiatimes.com/rssfeeds/878156190.cms",
-   "lang": "en"
-  },
-  {
    "name": "Times of India – Kozhikode",
    "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128816762.cms",
-   "lang": "en"
-  },
-  {
-   "name": "Hindustan Times – Kerala",
-   "url": "https://www.hindustantimes.com/feeds/rss/india-news/kerala/rssfeed.xml",
-   "lang": "en"
-  },
-  {
-   "name": "Deccan Herald – Kerala",
-   "url": "https://www.deccanherald.com/india/kerala/rss",
    "lang": "en"
   }
  ],
@@ -130,6 +55,10 @@
   {
    "name": "Google News – Kerala",
    "url": "https://news.google.com/rss/search?q=Kerala%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News – Keralam",
+   "url": "https://news.google.com/rss/search?q=Keralam%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "name": "Google News – Kerala government",
