@@ -281,6 +281,11 @@ Village to World.
 
 ## How this applies at Swipe2News (owner approved 3 Dec 2026)
 
+> **Our advantage is not only short news: it is the easiest Telugu news to read and understand, whatever the reader's schooling.** (owner, 3 Dec 2026)
+
+- **No extra AI requests:** the three review stages run inside the same writing session that already produces the story. They are not three separate paid calls per card.
+- **The numbers are targets, not proven settings:** 5–10-word headline, summary length and the 95/100 score. They were tested against real stories first (3 Dec 2026). The card's ~40-word summary is the tested limit, so it stays. No prompt or checker can guarantee 100% correct spelling. The spelling list catches known mistakes, and a human spot-check is still needed.
+
 - **Who applies it:** every Claude newsroom session that writes or edits Telugu (news, reporter stories, daily cards, captions). There is no paid AI API in the pipeline, so this adds no cost.
 - **Three-stage review = three passes in the same session**, before `check_news.py`:
   1. editor: write h and p from the source
