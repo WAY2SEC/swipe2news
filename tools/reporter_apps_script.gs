@@ -22,8 +22,8 @@ const COLS = ['id','time','pin','reporter','district','place','lat','lng','headl
 const RCOLS = ['id','time','risk','headline','source','url','story','status','note','link'];
 // "Photos" (15 Nov 2026): OFFICIAL photos the editor attaches to a published story – government press releases (PIB, CMO, I&PR)
 // or a party's/leader's official handle, for ANY party. Each row keeps the credit and the source link the photo came from.
-const OCOLS = ['id','time','sid','headline','credit','person','party','srcurl','photo','status','note','link'];
-function photos_() { let r = sheet_('Photos'); if (!r) { r = book_().insertSheet('Photos'); r.appendRow(OCOLS); r.setFrozenRows(1); } return r; }
+const OCOLS = ['id','time','sid','headline','credit','person','party','srcurl','photo','status','note','link','licence']; // licence: permission basis (EDITORIAL_IMAGE_POLICY.md) – added as the last column so old rows still line up
+function photos_() { let r = sheet_('Photos'); if (!r) { r = book_().insertSheet('Photos'); r.appendRow(OCOLS); r.setFrozenRows(1); } else if (r.getLastColumn() < OCOLS.length) r.getRange(1, OCOLS.length).setValue(OCOLS[OCOLS.length - 1]); return r; }
 function prows_() { const v = photos_().getDataRange().getValues(); return v.slice(1).map((r, i) => { const o = { _row: i + 2 }; OCOLS.forEach((c, j) => o[c] = String(r[j])); return o; }); }
 function review_() { let r = sheet_('Review'); if (!r) { r = book_().insertSheet('Review'); r.appendRow(RCOLS); r.setFrozenRows(1); } return r; }
 function rrows_() {
@@ -159,12 +159,14 @@ function doPost(e) {
     if (b.action === 'offphoto' && b.key === EDITOR_KEY) {   // editor attaches an official photo to a published story
       const src = String(b.srcurl || ''); if (!/^https:\/\//.test(src)) return out_({ ok: false, error: 'source link (https) required' });
       if (!b.sid || !b.data || !b.credit) return out_({ ok: false, error: 'missing' });
+      const LIC = ['Official press release – media use', 'Written permission from the owner', 'Paid / written licence', 'Creative Commons / public domain (licence checked)'];
+      if (LIC.indexOf(String(b.licence || '')) < 0) return out_({ ok: false, error: 'permission basis required (a social-media post alone is not permission)' });
       const id = 'o' + Utilities.formatDate(new Date(), 'Asia/Kolkata', 'yyMMddHHmmss') + '-' + Math.floor(Math.random() * 900 + 100);
       const bytes = Utilities.base64Decode(String(b.data).replace(/^data:image\/\w+;base64,/, ''));
       if (bytes.length > 4 * 1024 * 1024) return out_({ ok: false, error: 'photo too big' });
       const f = folder_().createFile(Utilities.newBlob(bytes, 'image/jpeg', id + '.jpg'));
       photos_().appendRow([id, Utilities.formatDate(new Date(), 'Asia/Kolkata', 'dd.MM.yyyy HH:mm'), clean_(b.sid, 40), clean_(b.headline, 200),
-        clean_(b.credit, 80), clean_(b.person, 80), clean_(b.party, 60), src.slice(0, 500), f.getId(), 'approved', '', '']);
+        clean_(b.credit, 80), clean_(b.person, 80), clean_(b.party, 60), src.slice(0, 500), f.getId(), 'approved', '', '', String(b.licence)]);
       return out_({ ok: true, id: id });
     }
     if (b.action === 'offphotolist' && b.key === EDITOR_KEY) {

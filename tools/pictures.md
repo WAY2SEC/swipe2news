@@ -1,5 +1,7 @@
 # Swipe2News picture menu (field "pic")
 
+**Follow EDITORIAL_IMAGE_POLICY.md (repo root).** Retired: `e/bus-accident` (real TGSRTC livery on an AI crash) – use `e/bus-accident-2`. Same-day repeats are rotated automatically (`tools/rotate_pics.py`, field `artv`); still pick the exact `pic` for the story.
+
 Every NEW story must carry `"pic"` – the picture that matches its MAIN EVENT (headline + picture line). Read the story, then pick ONE key below.
 Ask: "Would a reader seeing only this picture guess the right topic?" If two fit, take the more specific one (n/, i/, s/, cv/ before c/).
 Never pick by one word in the summary (FSSAI ≠ AI, "restore power" in a hostel protest ≠ electricity). Deaths/killings → n/condolence (never a happy picture).

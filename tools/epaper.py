@@ -352,10 +352,12 @@ table.fmt td{{border-bottom:.5pt solid #E4D9CB;padding:1mm 0;vertical-align:top}
 </style></head><body>{''.join(pages)}
 <script src="/scenes.js"></script>
 <script>window.FILL={json.dumps(fill, ensure_ascii=False)};const S={json.dumps(stories, ensure_ascii=False)};
+/* EDITORIAL_IMAGE_POLICY: AI pictures say "AI చిత్రణ" (incidents: not a photo of this incident); real photos and logos are never called AI – they show their credit */
+function epCap(s,a){{ if(artIsReal(a.bg)) return (typeof ART_CREDIT!=='undefined'&&ART_CREDIT[a.bg])?'📷 '+ART_CREDIT[a.bg]:''; return artDisc(s); }}
 document.querySelectorAll('.page:not(:has(.secopen)) .cols').forEach(c=>{{ for(const st of c.querySelectorAll('.st')){{ const s=S.find(x=>x._k===st.dataset.sid); let a=null; try{{ a=s&&artPlan(s); }}catch(e){{}}
-  if(a&&a.bg){{ const h=st.querySelector('h2'); if(h) h.insertAdjacentHTML('beforebegin','<img class="pic" src="'+artBg(a.bg)+'" alt=""><small class="pcap">AI రూపొందించిన చిత్రం</small>'); break; }} }} }});
+  if(a&&a.bg){{ const h=st.querySelector('h2'); if(h) h.insertAdjacentHTML('beforebegin','<img class="pic" src="'+artBg(a.bg)+'" alt=""><small class="pcap">'+epCap(s,a)+'</small>'); break; }} }} }});
 document.querySelectorAll('.scene[data-sid]').forEach(el=>{{ const s=S.find(x=>x._k===el.dataset.sid); if(!s) return; let a=null; try{{ a=artPlan(s); }}catch(e){{}}
-  if(a&&a.bg){{ el.classList.add('photo'); el.insertAdjacentHTML('afterbegin','<img class="scimg" src="'+artBg(a.bg)+'" alt=""><i class="scsh"></i><small class="scai">AI రూపొందించిన చిత్రం</small>'); }}
+  if(a&&a.bg){{ el.classList.add('photo'); el.insertAdjacentHTML('afterbegin','<img class="scimg" src="'+artBg(a.bg)+'" alt=""><i class="scsh"></i><small class="scai">'+epCap(s,a)+'</small>'); }}
   else if(!a||a.m!=='logo') el.insertAdjacentHTML('afterbegin', sceneSVG(s,'ep')); }});
 {FIT_JS}</script></body></html>'''
 

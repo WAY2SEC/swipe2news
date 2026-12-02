@@ -126,21 +126,22 @@ async function renderPhoto(){
     <label>ఫోటోలో ఉన్నవారు<input type="text" id="pWho" maxlength="80" placeholder="ఉదా: సీఎం రేవంత్ రెడ్డి, ప్రధాని మోదీ"></label>
     <label>పార్టీ / పదవి<select id="pParty">${PARTIES.map(([g,l])=>`<optgroup label="${esc(g)}">${l.map(x=>`<option>${esc(x)}</option>`).join('')}</optgroup>`).join('')}</select><small>ప్రభుత్వ కార్యక్రమం అయితే "ప్రభుత్వం" ఎంచుకోండి. అన్ని పార్టీలకూ ఒకే నియమం.</small></label>
     <label>ఫోటో దొరికిన లింక్ (తప్పనిసరి)<input type="url" id="pSrc" placeholder="https://pib.gov.in/… లేదా అధికారిక పోస్ట్ లింక్"></label>
-    <label class="chk"><input type="checkbox" id="pOk"><span>ఇది అధికారికంగా మీడియా కోసం విడుదల చేసిన ఫోటో అని, ఎడిట్ చేయలేదని నిర్ధారిస్తున్నాను.</span></label>
+    <label>వాడే అనుమతి (తప్పనిసరి)<select id="pLic"><option value="">– ఎంచుకోండి –</option><option>Official press release – media use</option><option>Written permission from the owner</option><option>Paid / written licence</option><option>Creative Commons / public domain (licence checked)</option></select><small>సోషల్ మీడియా పోస్ట్ ఒక్కటే అనుమతి కాదు. Google Images, ఇతర వార్తా సంస్థల ఫోటోలు వాడకూడదు (EDITORIAL_IMAGE_POLICY.md).</small></label>
+    <label class="chk"><input type="checkbox" id="pOk"><span>ఇది అధికారికంగా మీడియా కోసం విడుదల చేసిన ఫోటో అని, ఎడిట్ చేయలేదని, వాటర్‌మార్క్/క్రెడిట్ తొలగించలేదని నిర్ధారిస్తున్నాను.</span></label>
     <button type="button" class="go" id="pGo" disabled>📤 ఫోటో పంపండి</button>
     <small>తర్వాతి రిపోర్టర్ రన్‌లో (గంటకు ఒకసారి) యాప్‌లో వస్తుంది.</small>
   </div>
   ${PHOTOS.length?PHOTOS.map(r=>`<article class="card"><div class="bd"><div class="meta"><span class="chip ${esc(r.status==='published'?'published':r.status==='rejected'?'rejected':'approved')}">${esc(r.status==='published'?'యాప్‌లో ఉంది':r.status==='rejected'?'వాడలేదు':'వరుసలో')}</span><span>🕒 ${esc(r.time)}</span><span>📷 ${esc(r.credit)}</span>${r.link?`<a href="${esc(r.link)}" target="_blank" rel="noopener">🔗 వార్త</a>`:''}</div><h3>${esc(r.headline)}</h3>${r.note?`<small style="color:var(--muted)">📝 ${esc(r.note)}</small>`:''}</div></article>`).join(''):''}`;
-  const chk=()=>{ $('pGo').disabled=!($('pSid').value&&$('pFile').files[0]&&/^https:\/\//.test($('pSrc').value.trim())&&$('pOk').checked); };
+  const chk=()=>{ $('pGo').disabled=!($('pSid').value&&$('pFile').files[0]&&/^https:\/\//.test($('pSrc').value.trim())&&$('pLic').value&&$('pOk').checked); };
   const fillCr=()=>{ if(/అధికారిక ఖాతా/.test($('pCr').value)&&!$('pCrN').value.trim()&&!/^ప్రభుత్వం|^రాజ్యాంగ|^ఇతర|^స్వతంత్ర/.test($('pParty').value)) $('pCrN').value=$('pParty').value.replace(/\s*\(.*\)$/,''); };
   $('pCr').addEventListener('change',fillCr); $('pParty').addEventListener('change',fillCr);
-  ['pSid','pFile','pSrc','pOk'].forEach(k=>$(k).addEventListener('input',chk));
+  ['pSid','pFile','pSrc','pOk','pLic'].forEach(k=>$(k).addEventListener('input',chk)); $('pLic').addEventListener('change',chk);
   $('pQ').addEventListener('input',()=>{ const q=$('pQ').value.trim().toLowerCase(); const sel=$('pSid'); const opts=NEWS.filter(x=>!q||((x.h||'')+' '+((x.en&&x.en.h)||'')+' '+(x.s||'')).toLowerCase().includes(q)); sel.innerHTML='<option value="">— '+opts.length+' వార్తలు —</option>'+opts.map(x=>`<option value="${esc(sidOf(x))}">${esc(x.h)}</option>`).join(''); chk(); }); $('pOk').addEventListener('change',chk);
   $('pFile').addEventListener('change',()=>{ const f=$('pFile').files[0]; if(f){ $('pPrev').src=URL.createObjectURL(f); $('pPrev').hidden=false; } chk(); });
   $('pGo').onclick=async()=>{ $('pGo').disabled=true; $('pGo').textContent='పంపుతోంది…';
     try{ const data=await shrink($('pFile').files[0]); const st=NEWS.find(x=>sidOf(x)===$('pSid').value)||{};
       const cr=[$('pCr').value,$('pCrN').value.trim()].filter(Boolean).join(' · ');
-      const j=await call({action:'offphoto',sid:$('pSid').value,headline:st.h||'',credit:cr,person:$('pWho').value.trim(),party:$('pParty').value.trim(),srcurl:$('pSrc').value.trim(),data});
+      const j=await call({action:'offphoto',sid:$('pSid').value,headline:st.h||'',credit:cr,person:$('pWho').value.trim(),party:$('pParty').value.trim(),srcurl:$('pSrc').value.trim(),licence:$('pLic').value,data});
       if(j.ok){ toast('✅ పంపారు – తర్వాతి రన్‌లో యాప్‌లో వస్తుంది'); renderPhoto(); } else { toast('కుదరలేదు: '+(j.error||'')); $('pGo').disabled=false; $('pGo').textContent='📤 ఫోటో పంపండి'; } }
     catch(e){ toast('ఇంటర్నెట్ సమస్య'); $('pGo').disabled=false; $('pGo').textContent='📤 ఫోటో పంపండి'; } };
 }

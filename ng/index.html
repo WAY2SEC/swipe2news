@@ -461,6 +461,8 @@ const ICO={save:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stro
    never people photos or sports pictures on crime, death or disaster stories (those get an agency logo or the logo card). */
 const LIB_CR={atiku:'Wikimedia Commons','lagos-house':'Wikimedia Commons',rail:'Wikimedia Commons',nafdac:'Wikimedia Commons'};
 const LIB_LOGO=new Set(['efcc','police','coat-of-arms','ncdc','nema','ncc','nnpc','immigration','frsc','inec','customs','cbn','nafdac']);
+/* EDITORIAL_IMAGE_POLICY (2 Dec 2026): generic scene photos – not the story's own event – are labelled "Representative image" */
+const LIB_REP=new Set(['airport','army','navy','airforce','nscdc','basketball','boxing','football','brt','city-road','lagos-traffic','farm','flood','fuel-station','hospital','market','naira','power','rail','refinery','port','school','stadium']);
 const LIB_AI=new Set(['lagos-skyline','ballot-box','okada-keke','party-meeting','vote-counting','campaign-rally','nollywood','mosque','church','nysc','generator','okada-keke-2']);
 const LEADERS=[['tinubu',/\b(Tinubu|President Bola)\b/],['shettima',/\bShettima\b/],['first-lady',/\b(Remi Tinubu|First Lady)\b/],['atiku',/\bAtiku\b/],['wike',/\bWike\b/],['soludo',/\bSoludo\b/],['elumelu',/\bElumelu\b/],['dangote',/\bAliko Dangote\b/]];
 const SENS=/\b(kill\w*|dead|death|dies|died|murder\w*|attack\w*|kidnap\w*|abduct\w*|bandit\w*|gunmen|rape\w*|explosion|blast|crash\w*|accident|fire|burn\w*|stab\w*|shot|shoot\w*|lynch\w*|suicide|corpse|bod(y|ies)|victims?|injur\w*)\b/i;
@@ -493,6 +495,22 @@ function artNG(s){ const h=s.h||'', all=h+' '+(s.p||''), sens=SENS.test(h)||s.lb
   const where=(s.cat||'')+' '+(s.loc||''); for(const [k,re] of PLACE) if(re.test(where)) return k;
   if(/\b(Federal Government|FG|minister|ministry|governor|Govt)\b/.test(h)) return 'coat-of-arms';
   return ''; }
+/* EDITORIAL_IMAGE_POLICY (2 Dec 2026): same-day rotation – two stories on one day do not share a library picture when a
+   similar one exists. Worked out from the whole feed (oldest story keeps its picture), so the app and the WhatsApp
+   preview builder (tools/ng/build_previews_ng.py, same feed, same code) always agree. */
+const NG_ROT_GROUPS=[['abuja','state-house','aso-rock','national-assembly'],['coat-of-arms','state-house','aso-rock','abuja'],
+  ['lagos-skyline','third-mainland','lagos-traffic','lagos-house'],['lagos-traffic','city-road','brt'],['campaign-rally','party-meeting','ballot-box'],
+  ['ballot-box','vote-counting','inec'],['naira','ngx','market'],['football','stadium','football-lookman'],['hospital','ncdc'],
+  ['okada-keke','okada-keke-2'],['church','mosque'],['port','port-harcourt'],['power','generator'],['fuel-station','refinery','nnpc'],['farm','market']];
+const NG_ROT={}; NG_ROT_GROUPS.forEach(g=>{ if(!NG_ROT[g[0]]) NG_ROT[g[0]]=g; });
+let NG_DAY=null;
+const _artNG0=artNG;
+function ngAssignDay(list){ const used={}, out=new Map(), rows=(list||[]).filter(s=>s&&s.h&&!(s.pic&&s.pic!=='logo'));
+  rows.slice().reverse().forEach(s=>{ let k=''; try{ k=_artNG0(s); }catch(e){} if(!k) return; const day=String(s.d||''), u=used[day]||(used[day]={});
+    let v=k; if(u[k]&&NG_ROT[k]){ const free=NG_ROT[k].find(x=>!u[x]); if(free) v=free; }
+    u[v]=(u[v]||0)+1; if(v!==k) out.set(s.h,v); });
+  NG_DAY=out; return out; }
+artNG=function(s){ const k=_artNG0(s); return (k&&NG_DAY&&s&&NG_DAY.has(s.h))?NG_DAY.get(s.h):k; };
 function card(s){
   if(s.jobhead){ const g=JOBS.filter(j=>j.gov).length, o=JOBS.length-g;
     return `<article class="card jcard jhead" id="card"><div class="jtop"><span class="jico">💼</span><div><b>Jobs in Nigeria</b><small>${JOBS.length?`${o} vacancies · ${g} government recruitment`:'Loading the latest vacancies…'}</small></div></div>
@@ -527,7 +545,7 @@ function card(s){
     <div class="hint">Swipe for today's top stories ›</div></article>`; }
   const id=sid(s), share=location.origin+'/ng/s/'+id+'.html', mins=Math.max(1,Math.round(((s.p||'').split(/\s+/).length+(s.h||'').split(/\s+/).length)/200));
   const isNew=M.prevVisit&&new Date(s.pub).getTime()>M.prevVisit;
-  const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), PIC=own?'/art/ng/'+esc(s.pic):(LK?'/art/ng/lib/'+LK:''), CR=own?s.cr:(LK?(LIB_AI.has(LK)?'AI-made picture':LIB_LOGO.has(LK)?'':'File photo'+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):'');
+  const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), PIC=own?'/art/ng/'+esc(s.pic):(LK?'/art/ng/lib/'+LK:''), CR=own?s.cr:(LK?(LIB_AI.has(LK)?'AI Illustration':LIB_LOGO.has(LK)?'':(LIB_REP.has(LK)?'Representative image':'File photo')+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):''); // EDITORIAL_IMAGE_POLICY: generic scenes say Representative image
   return `<article class="card" id="card">
     <div class="pic${PIC?' has'+(LIB_LOGO.has(LK)?' lg':''):''}">${PIC?`<picture><source srcset="${PIC}.webp" type="image/webp"><img class="ph" src="${PIC}.jpg" alt=""></picture>${LIB_LOGO.has(LK)?'':'<i class="shade"></i>'}${CR?`<span class="cr">${esc(CR)}</span>`:''}`:'<img class="mark" src="/art/logo.svg" alt="">'}
       <i class="dot"></i></div>
@@ -598,7 +616,7 @@ async function storyImage(s){   // 9:16 story picture (owner, 2 Dec 2026): photo
       else { const r=Math.max(W/im.width,PH/im.height), iw=im.width*r, ih=im.height*r; x.save(); x.beginPath(); x.rect(0,0,W,PH); x.clip(); x.drawImage(im,(W-iw)/2,(PH-ih)*.3,iw,ih); x.restore(); } }
     catch(e){ x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); } }
   else { x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); try{ const lg=await loadImg('/icon-512.png'); x.drawImage(lg,W/2-140,PH/2-140,280,280); }catch(e){} }
-  const cr=own?s.cr:(LK?(LIB_AI.has(LK)?'AI-made picture':LIB_LOGO.has(LK)?'':'File photo'):'');
+  const cr=own?s.cr:(LK?(LIB_AI.has(LK)?'AI Illustration':LIB_LOGO.has(LK)?'':(LIB_REP.has(LK)?'Representative image':'File photo')+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):'');
   if(cr){ x.font='600 26px "Noto Sans",sans-serif'; const tw=x.measureText(cr).width; x.fillStyle='rgba(0,0,0,.5)'; x.fillRect(W-tw-60,28,tw+34,48); x.fillStyle='#fff'; x.fillText(cr,W-tw-43,61); }
   // Swipe2News bar right after the picture
   const BY=PH, BH=130; x.fillStyle='#4A0E3F'; x.fillRect(0,BY,W,BH); x.fillStyle='#F5A23A'; x.fillRect(0,BY+BH-6,W,6);
@@ -875,7 +893,7 @@ async function loadJobs(){ try{ const r=await fetch('/editions/ng/jobs.json',{ca
   if($('jobsN')) $('jobsN').textContent=JOBS.filter(j=>!j.gov).length+' vacancies'; if(ALL.length){ build(true); show(0); } }catch(e){} }
 
 /* data */
-function use(d,keep){ ALL=(d&&d.stories)||[]; build(!!keep); const want=q.get('s'); if(want&&!keep){ const was=UNREAD; UNREAD=false; build(false); UNREAD=was; const k=list.findIndex(s=>isNews(s)&&sid(s)===want); if(k>=0) i=k; } bubble(); if(!DBUSY) show(0); }
+function use(d,keep){ ALL=(d&&d.stories)||[]; try{ ngAssignDay(ALL.map(s=>Object.assign({d:d.date},s))); }catch(e){} build(!!keep); const want=q.get('s'); if(want&&!keep){ const was=UNREAD; UNREAD=false; build(false); UNREAD=was; const k=list.findIndex(s=>isNews(s)&&sid(s)===want); if(k>=0) i=k; } bubble(); if(!DBUSY) show(0); }
 /* any network, 2G to 5G (owner, 2 Dec 2026): the saved news shows at once; fresh news is fetched quietly with retries.
    First-ever open on a slow line shows a friendly "loading" note instead of a blank screen. */
 async function load(){

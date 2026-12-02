@@ -1066,16 +1066,16 @@ const ART_NOFLAG={'artificial-intelligence':'software-work','bank-loan-consultat
 
 /* 30 Nov 2026: remaining logo cards → existing library pictures where the topic is clear */
 (function(){ const _ap=artPlan;
-  const R=[[/రైలు\s?(?:నుంచి|కింద|ప్రమాద)|train/i,'e/railway-accident-response'],[/ట్రాక్టర్|tractor/i,'e/tractor-accident'],
+  const R=[[/రైలు\s?(?:నుంచి|కింద|ప్రమాద)|\btrain\s?(?:accident|crash|collision|mishap)|\bderail|(?:hit|run\s?over|fell|falls?|fallen)\s(?:by|from|off)\s(?:a\s|the\s)?(?:moving\s)?train\b/i,'e/railway-accident-response'],[/ట్రాక్టర్|tractor/i,'e/tractor-accident'],
     [/(?:కారు|జీపు|వాహన|రోడ్డు|లోయ|ఘాట్)\s?(?:ప్రమాద|బోల్తా)|ప్రమాదాల్లో|ప్రమాదాలకు|road\s?accident/i,'e/road-accident-response'],
-    [/భౌతికకాయ|మృతదేహ|mortal\s?remains/i,'e/condolence-tribute'],[/మంటలు|కాలి\s?(?:బాలుడు|మృతి)|fire/i,'e/fire-service-response'],
+    [/భౌతికకాయ|మృతదేహ|mortal\s?remains/i,'e/condolence-tribute'],[/మంటలు|కాలి\s?(?:బాలుడు|మృతి)|\bfires?\b|\bblaze\b/i,'e/fire-service-response'],
     [/మెడికల్\s?కాలేజీ|medical\s?college/i,'e/hospital-ward'],[/పోలవరం|డ్యామ్|ప్రాజెక్టు\s?భద్రత|\bdam\b|Polavaram/i,'e/dam-nagarjuna-sagar'],
     [/ఉగ్రవాద|మావోయిస్ట|terrorist|maoist/i,'e/armed-forces-relief-work'],[/డ్రగ్స్|గంజాయి|మాదక|drugs|ganja/i,'e/drug-seizure'],
     [/మద్యం|ఎక్సైజ్|liquor|excise/i,'e/alcohol-and-addiction-counselling'],[/పులి|చిరుత|ఏనుగు|వన్యప్రాణ|tiger|leopard|wildlife|కప్ప|frog/i,'e/wildlife-rescue'],
-    [/పొగమంచు|చలి|fog|cold\s?wave/i,'e/winter-hyderabad'],[/వర్ష|rain/i,'e/heavy-monsoon-rain'],
+    [/పొగమంచు|చలి|fog|cold\s?wave/i,'e/winter-hyderabad'],[/వర్ష|\brains?\b|\brainfall\b|\bdownpour/i,'e/heavy-monsoon-rain'],
     [/జీడీపీ|ఆర్బీఐ|ఆర్‌బీఐ|వడ్డీ\s?రేట|బడ్జెట్|ఆదాయం|\bGDP\b|\bRBI\b|budget|interest\s?rate/i,'e/stock-market-movement'],
     [/ఐపీఎల్|\bIPL\b|క్రికెట్/i,'e/cricket-match'],[/చెస్|టెన్నిస్|స్నూకర్|బాక్సింగ్|chess|tennis|snooker|boxing/i,'e/rural-sports-ground'],
-    [/ఎన్నికల|ఎన్నిక|ప్రధానిగా|మేయర్‌?గా|election|polls/i,'e/election-counting'],[/వ్యోమగామి|అంతరిక్ష|astronaut|space/i,'e/space-rocket-launch'],
+    [/ఎన్నికల|ఎన్నిక|ప్రధానిగా|మేయర్‌?గా|\belections?\b|\bpolls?\b/i,'e/election-counting'],[/వ్యోమగామి|అంతరిక్ష|astronaut|\bspace\b|\bISRO\b/i,'e/space-rocket-launch'],
     [/ట్రాయ్|టెలికాం|ఎయిర్‌టెల్|\bTRAI\b|telecom/i,'e/mobile-network-coverage'],[/కోట్ల\s?పనులు|అభివృద్ధి\s?పనులు|భూసేకరణ|ఆర్‌ఆర్‌ఆర్|development\s?works/i,'e/road-widening'],
     [/మునిగి|నీట\s?మునిగ|ట్యాంక్‌?లో|drown/i,'e/lake-pollution'],[/కౌన్సెలింగ్|counselling/i,'e/entrance-exam-preparation']];
   artPlan=function(s){ const a=_ap(s); if(!s||(a&&a.m!=='logo'&&a.bg)) return a;
@@ -1106,3 +1106,106 @@ const ART_NOFLAG={'artificial-intelligence':'software-work','bank-loan-consultat
       return {m:'land',bg:artVar(bg,s.h)}; }
     return a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
+/* ===== Editorial Image Protection Policy (EDITORIAL_IMAGE_POLICY.md, owner 2 Dec 2026) =====
+   1. Retired pictures: AI scenes that show a real organisation's livery as if involved in an incident are never used.
+   2. Same-day rotation: two stories on the same day never share one AI picture when the library has a similar one
+      (jobs, crime, accidents, elections, hospitals…). The choice is saved on the story as "artv" by tools/rotate_pics.js
+      (check-news workflow), so the app, website, previews and e-paper all show the same picture.
+   3. Labels: "AI Illustration / AI చిత్రణ"; incident scenes say "not a photo of this incident". Real photos, official
+      logos and party symbols are never labelled AI. */
+const ART_RETIRED={'e/bus-accident':'e/bus-accident-2'}; // TGSRTC livery on an AI crash scene
+const ART_ROT_GROUPS=[
+  // [members, fallback members used only when every member is taken that day]
+  [['e/road-accident-response','e/road-accident-response-2','e/road-accident-response-3','e/road-accident-response-4','e/lorry-car-collision']],
+  [['e/bike-accident-village','e/auto-bike-accident'],['e/road-accident-response','e/road-accident-response-2','e/road-accident-response-3','e/road-accident-response-4']],
+  [['e/bike-accident'],['e/auto-bike-accident','e/road-accident-response','e/road-accident-response-2','e/road-accident-response-3']],
+  [['e/bus-accident-2'],['e/road-accident-response','e/road-accident-response-2','e/road-accident-response-3','e/road-accident-response-4']],
+  [['e/tractor-accident'],['e/road-accident-response','e/road-accident-response-2','e/road-accident-response-3']],
+  [['e/police-investigation','e/crime-scene-village','e/police-station'],['e/cctv-monitoring']],
+  [['e/house-burglary-investigation','e/drug-seizure','e/missing-person-search'],['e/police-investigation','e/police-station','e/crime-scene-village']],
+  [['e/acb-raid','e/cbi-investigation','e/corruption-investigation']],
+  [['e/cyber-fraud-complaint','e/cyber-fraud-phone','e/financial-scam-awareness']],
+  [['e/fire-service-response','e/fire-building-blaze']],
+  [['e/vehicle-fire-highway'],['e/fire-service-response','e/fire-building-blaze']],
+  [['e/flood-rescue','e/disaster-relief-camp','e/armed-forces-relief-work']],
+  [['e/remembrance-and-condolence','e/condolence-tribute']],
+  [['e/job-fair-interviews','e/office-hiring-interview','e/skill-training-workshop','e/factory-employment']],
+  [['e/recruitment-notification','e/government-exam-aspirants'],['e/job-fair-interviews','e/office-hiring-interview']],
+  [['e/board-examination-hall','e/entrance-exam-preparation']],
+  [['e/voting-day','e/electronic-voting']],
+  [['e/ballot-paper-vote'],['e/voting-day']],
+  [['e/parliament-new-building','e/parliament-old-building','e/parliament-lok-sabha','e/parliament-rajya-sabha','e/parliamentary-debate']],
+  [['e/telangana-assembly'],['e/state-assembly-session']],
+  [['e/hospital-ward','e/hospital-outpatient-queue','e/primary-health-centre']],
+  [['e/hospital-bed-shortage'],['e/hospital-ward','e/hospital-outpatient-queue']],
+  [['e/court-building','e/court-hearing','e/justice-scales'],['e/legal-aid-consultation']],
+  [['e/heavy-monsoon-rain','e/waterlogged-street']],
+  [['e/winter-hyderabad','e/winter-delhi-hyderabad','e/winter-india','e/winter-india-cities']],
+  [['e/school-classroom','e/government-school-classroom','e/digital-classroom']],
+  [['e/govt-school-teacher'],['e/school-classroom','e/government-school-classroom']],
+  [['e/paddy-procurement','e/paddy-procurement-te']],
+  [['e/rice-farmers','e/paddy-transplanting','e/tractor-ploughing']],
+  [['e/drinking-water-queue','e/water-tanker-supply','e/water-tanker-village']],
+  [['e/ration-shop-distribution','e/ration-shop-queue']],
+  [['e/neighbourhood-garbage-dump','e/waste-segregation','e/plastic-waste-collection']],
+  [['e/power-cut-at-home','e/transformer-repair','e/substation-repair']],
+  [['e/rupee-dollar','e/rupee-dollar-2']],
+  [['e/tirumala-queue','e/tirupati-pilgrim-queue']],
+  [['e/hitec-city','e/hitec-city-2']],
+  [['e/hyderabad-landmarks','e/charminar','e/tank-bund','e/hitec-city-2']],
+  [['e/bathukamma-festival','e/bathukamma-flowers','e/bathukamma-celebration']],
+  [['e/bonalu-procession','e/bonalu-women','e/bonalu-pothuraju']],
+  [['e/medaram-jatara','e/medaram-bangaram']],
+  [['e/child-marriage-pledge','e/child-marriage-pledge-2','e/child-marriage-pledge-3']],
+  [['e/public-health-coverage-desk'],['e/primary-health-centre','e/hospital-outpatient-queue','e/vaccination-clinic']],
+  [['e/coastal-fishing-harbour'],['e/fisheries-worker-safety','e/nellore-aquaculture']],
+  [['e/stock-market-movement'],['e/global-economic-uncertainty']],
+  [['e/college-lecturer'],['e/university-graduation']],
+  [['e/land-auction'],['e/land-record-verification','e/housing-and-real-estate']],
+  [['e/forest-conservation'],['e/tree-plantation']],
+  [['e/amaravati-construction'],['e/civil-construction']],
+  [['e/war-aid'],['e/humanitarian-aid','e/international-diplomacy']]
+];
+/* ART_ROT[key] = ordered alternatives for that key (itself first, then its group, then the group's fallbacks) */
+const ART_ROT=(()=>{ const R={}; ART_ROT_GROUPS.forEach(([m,fb])=>m.forEach((k,i)=>{ if(R[k]) return; R[k]=[...m.slice(i),...m.slice(0,i),...(fb||[]).filter(x=>!m.includes(x))]; })); return R; })();
+/* AI scenes of accidents, crime, police, fire, disasters, protests and elections – photo-like, so they always say
+   that they are not a photo of the incident (policy rule 7) */
+const ART_INCIDENT=/^e\/(.*accident.*|.*collision|vehicle-fire-highway|fire-building-blaze|fire-service-response|crime-scene-village|police-investigation|police-station|house-burglary-investigation|drug-seizure|missing-person-search|acb-raid|cbi-investigation|corruption-investigation|flood-rescue|building-collapse-rescue|earthquake-response|cyclone-coastal-warning|disaster-relief-camp|armed-forces-relief-work|industrial-safety-incident|electric-shock-field|fallen-tree-after-storm|unseasonal-hail-damage|bonded-labour-rescue|protest-dharna-chowk|teacher-vacancy-protest|political-campaign-rally|election-counting|voting-day|electronic-voting|ballot-paper-vote|election-office|unauthorized-sand-mining|wildlife-rescue)$/;
+/* real photos, official logos and party symbols: never labelled AI (their credit comes from art/credits.json / ART_CREDIT) */
+function artIsReal(bg){ return /^e\/(photo|logo|party)-/.test(String(bg||'')); }
+/* crime, accident, fire, disaster and death stories: when every similar picture is taken that day, the branded card (policy level 7)
+   is used instead of showing the same scene twice */
+function artLogoOk(bg){ return /^e\/(.*accident.*|.*collision|vehicle-fire-highway|fire-building-blaze|fire-service-response|crime-scene-village|police-investigation|police-station|house-burglary-investigation|drug-seizure|missing-person-search|cctv-monitoring|flood-rescue|building-collapse-rescue|earthquake-response|industrial-safety-incident|electric-shock-field|remembrance-and-condolence|condolence-tribute)$/.test(String(bg||'')); }
+function artStoryKey(s){ const o=(s&&s._orig)||s||{}; return String(o.url||'')+'|'+String(o.h||''); } // live-blog links carry several stories
+let artPlanBase=null;
+(function(){ const _ap=artPlan;
+  artPlanBase=_ap; // the picture before same-day rotation (used by tools/rotate_pics.js)
+  artPlan=function(s){ const a=_ap(s); if(!a||!a.bg) return a;
+    const base=ART_RETIRED[a.bg]||a.bg, o=(s&&s._orig)||s||{}, v=o.artv;
+    if(v==='logo'&&artLogoOk(base)) return {m:'logo'}; // every similar picture already used today (crime/accident/fire/disaster/death)
+    const bg=(v&&v!==base&&ART_ROT[base]&&ART_ROT[base].includes(v))?v:base; // saved variant only if it still fits this story
+    return bg===a.bg?a:Object.assign({},a,{bg}); };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
+/* Same-day rotation. list = stories (any order). Stories that already carry a valid "artv" keep it; the rest are filled
+   oldest first, so a story's picture never changes after readers have seen it. Returns {key: picture}. */
+function artAssignDay(list){
+  const used={}, out={}, ts=s=>{ const o=s._orig||s; return Date.parse(o.pub||o.t||'')||0; };
+  const rows=[]; (list||[]).forEach(s=>{ if(!s||typeof s!=='object'||s.kind||s.wd) return; const o=s._orig||s; if(typeof storyPhoto==='function'&&storyPhoto(o)) return;
+    let a=null; try{ a=artPlanBase(s); }catch(e){} if(!a||!a.bg||artIsReal(a.bg)) return;
+    const base=ART_RETIRED[a.bg]||a.bg; rows.push({s,o,base,day:String(o.d||''),key:artStoryKey(s)}); });
+  const take=(r,bg)=>{ const u=used[r.day]||(used[r.day]={}); u[bg]=(u[bg]||0)+1; out[r.key]=bg; };
+  const fits=r=>r.o.artv&&(r.o.artv===r.base||(ART_ROT[r.base]||[]).includes(r.o.artv)||(r.o.artv==='logo'&&artLogoOk(r.base)));
+  rows.filter(fits).sort((x,y)=>ts(x.s)-ts(y.s)).forEach(r=>{ const u=used[r.day]||{}; if(r.o.artv==='logo'||!u[r.o.artv]) take(r,r.o.artv); else r.o.artv=''; });
+  rows.filter(r=>!(r.key in out)).sort((x,y)=>ts(x.s)-ts(y.s)).forEach(r=>{ const u=used[r.day]||{}, alts=ART_ROT[r.base];
+    if(!u[r.base]){ take(r,r.base); return; }
+    if(!alts){ take(r,artLogoOk(r.base)?'logo':r.base); return; }
+    const free=alts.find(k=>!u[k]); take(r,free||(artLogoOk(r.base)?'logo':alts.reduce((b,k)=>(u[k]||0)<(u[b]||0)?k:b,alts[0]))); });
+  return out; }
+/* labels (policy §2 rule 5 and 7) */
+ART_DISC.te='AI చిత్రణ'; ART_DISC.en='AI Illustration'; ART_DISC.hi='AI चित्रण';
+ART_DISC_GOV.te='AI చిత్రణ · ప్రతీకాత్మకం, అధికారిక చిహ్నం/ఫోటో కాదు'; ART_DISC_GOV.en='AI Illustration · symbolic, not an official emblem or photo'; ART_DISC_GOV.hi='AI चित्रण · प्रतीकात्मक, आधिकारिक चिह्न/फ़ोटो नहीं';
+const ART_DISC_INC={te:'AI చిత్రణ · ఈ ఘటన ఫోటో కాదు',en:'AI Illustration · not a photo of this incident',hi:'AI चित्रण · इस घटना की फ़ोटो नहीं'};
+artDisc=function(s){ const L=(typeof LG==='function'?LG():'te'); let bg=''; try{ bg=(artPlan(s)||{}).bg||''; }catch(e){}
+  if(artIsReal(bg)) return ''; return ((ART_INCIDENT.test(bg)?ART_DISC_INC:ART_GOV.has(bg)?ART_DISC_GOV:ART_DISC)[L])||ART_DISC.te; };
+if(typeof window!=='undefined'){ window.artDisc=artDisc; window.artAssignDay=artAssignDay; window.artIsReal=artIsReal; }

@@ -59,10 +59,16 @@ tension, and any story that could harm a named private person.
 - No party logos or symbols, no AI-made faces or pictures of real politicians.
 
 ## 7. Pictures
-- Allowed: Swipe2News picture library (owner-made illustrations, shown with the "AI-generated illustration" label),
-  the Swipe2News logo card, owner photos, editor-uploaded official photos with their credit (`cr`/`imgcr`).
-- Never: news outlets' or agencies' photos, photos found on the web, AI pictures of real people or presented as real
-  events, India pictures on Nigeria cards (they show Indian scenes).
+Full rules: **EDITORIAL_IMAGE_POLICY.md** (repo root) – it wins over anything here.
+- Priority: verified own photo → official press photo (verified reuse) → licensed → verified CC/public domain →
+  Swipe2News AI library → infographic → Swipe2News logo card.
+- AI library pictures are labelled "AI Illustration / AI చిత్రణ"; accident, crime, police, disaster, protest and
+  election scenes say "AI చిత్రణ · ఈ ఘటన ఫోటో కాదు" (scenes.js does this automatically).
+- Same day, same picture: tools/rotate_pics.py (check-news workflow) gives similar stories different pictures and saves
+  the choice as "artv" – do not edit "artv" by hand.
+- Every photo keeps "imgcr", "imgsrc", "imglic", "imgver". Never: news outlets' or agencies' photos, photos found on the
+  web or in RSS feeds, removed watermarks, AI pictures of real people or presented as real events, India pictures on
+  Nigeria cards.
 
 ## 8. Read Original Source
 Every news card links the publisher's article with a "Read original source" button. Owner and reporter stories with

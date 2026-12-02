@@ -1686,7 +1686,7 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
   <div class="toast" id="toast" role="status"></div>
 </div>
 
-<script src="scenes.js?v=20261201a"></script>
+<script src="scenes.js?v=20261202p"></script>
 <script src="mandi.js?v=2"></script>
 <script>
 const CONFIG = {
@@ -2498,7 +2498,7 @@ function cardHTML(s,i){
     ${sceneSVG(s,'scene')}${Array.isArray(s.imgs)&&s.imgs.length>1?`<div class="gal" data-n="${s.imgs.length}">${s.imgs.filter(u=>/^photos\/[\w.-]+\.(jpe?g|png|webp)$/.test(u)).map((u,k)=>`<img src="/${esc(u)}" alt="" class="${k?'':'on'}" draggable="false"${k?' loading="lazy" fetchpriority="low" decoding="async"':''}>`).join('')}<div class="gdots">${s.imgs.map((u,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div><span class="gcnt">1/${s.imgs.length}</span></div>`:''}${/^videos\/[\w.-]+\.mp4$/.test(s.vid||'')?`<button class="vplay" type="button" data-vid="${esc(s.vid)}" aria-label="వీడియో చూడండి"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg><span>వీడియో చూడండి</span></button>`:''}
     <div class="ptop"><span class="bchip">${s.brk?'🔴 BREAKING · ':''}${esc(s.cat||U('news'))}</span></div>
     ${storyPhoto(s)&&s.imgcr?`<div class="pcr">📷 ${esc(({te:'ఫోటో',en:'Photo',hi:'फ़ोटो'})[LG()]||'ఫోటో')}: <b>${esc(s.imgcr)}</b></div>`:''}
-    <div class="bkw${statRev(s)?' rev':''}">${statRev(s)?`<div class="statl">${esc(s.statl)}</div><div class="stat">${esc(statTx(s))}</div>`:`<div class="stat">${esc(statTx(s))}</div><div class="statl">${esc(s.statl)}</div>`}${!storyPhoto(s)&&artPlan(s)&&artPlan(s).m!=='logo'&&!/^e\/(logo|photo)-/.test(artPlan(s).bg||'')&&!(artPlan(s).m==='plain'&&!artPlan(s).obj)?`<div class="adisc">${esc(artDisc(s))}</div>`:''}</div>
+    <div class="bkw${statRev(s)?' rev':''}">${statRev(s)?`<div class="statl">${esc(s.statl)}</div><div class="stat">${esc(statTx(s))}</div>`:`<div class="stat">${esc(statTx(s))}</div><div class="statl">${esc(s.statl)}</div>`}${!storyPhoto(s)&&artPlan(s)&&artPlan(s).m!=='logo'&&!/^e\/(logo|photo|party)-/.test(artPlan(s).bg||'')&&!(artPlan(s).m==='plain'&&!artPlan(s).obj)?`<div class="adisc">${esc(artDisc(s))}</div>`:''}</div>
     <span class="bmark"><img src="art/logo.svg" alt="">swipe2news<i>.</i><sup class="tm">™</sup></span>
   </div>
   <div class="text"${s._lang?` lang="${s._lang}"`:''}>
@@ -2965,7 +2965,7 @@ async function newsCard(s,mode){
     const bs=Math.max(CW/full.width,PH/full.height); ctx.filter='blur(22px) brightness(.7)'; ctx.drawImage(full,CX+(CW-full.width*bs)/2,PY+(PH-full.height*bs)/2,full.width*bs,full.height*bs); ctx.filter='none';
     const dw=full.width*sc, dh=full.height*sc; ctx.drawImage(full,CX+(CW-dw)/2,PY+(PH-dh)/2,dw,dh); hasPh=true; }
   else { try{ hasPh=await drawStoryPhoto(ctx,s,CX,PY,CW,PH); }catch(e){} if(!hasPh){ try{ hasArt=await drawArtPlan(ctx,s,CX,PY,CW,PH,1); }catch(e){} } }
-  if(hasArt){ const ap_=artPlan(s)||{}; if(ap_.m!=='logo'&&!/^e\/(logo|photo)-/.test(ap_.bg||'')){ const g=ctx.createLinearGradient(0,PY+PH-90,0,PY+PH); g.addColorStop(0,'rgba(20,4,17,0)'); g.addColorStop(1,'rgba(20,4,17,.75)'); ctx.fillStyle=g; ctx.fillRect(CX,PY+PH-90,CW,90); ctx.font=`500 24px ${TE}`; ctx.fillStyle='rgba(255,253,245,.9)'; ctx.fillText(artDisc(s),CX+30,PY+PH-28); } }
+  if(hasArt){ const ap_=artPlan(s)||{}; if(ap_.m!=='logo'&&!/^e\/(logo|photo|party)-/.test(ap_.bg||'')){ const g=ctx.createLinearGradient(0,PY+PH-90,0,PY+PH); g.addColorStop(0,'rgba(20,4,17,0)'); g.addColorStop(1,'rgba(20,4,17,.75)'); ctx.fillStyle=g; ctx.fillRect(CX,PY+PH-90,CW,90); ctx.font=`500 24px ${TE}`; ctx.fillStyle='rgba(255,253,245,.9)'; ctx.fillText(artDisc(s),CX+30,PY+PH-28); } }
   ctx.restore();
   if(CAP){ const ct='📷 '+(({te:'ఫోటో',en:'Photo',hi:'फ़ोटो'})[LG()]||'ఫోటో')+': '+String(s.imgcr).slice(0,70); ctx.font=`600 ${ins?22:26}px ${TE}`; ctx.fillStyle='rgba(255,253,245,.9)'; ctx.textBaseline='middle'; ctx.fillText(ct,CX+30,PY+PH+CAP/2-3,CW-60); ctx.textBaseline='alphabetic'; } // owner 1 Dec 2026: credit never covers the picture
   ctx.restore();
@@ -3176,7 +3176,7 @@ async function cardImage(s){
   const hasPh=await drawStoryPhoto(ctx,s,cx,cy,CW,PH);
   if(!hasPh){
     const hasArt=await drawArtPlan(ctx,s,cx,cy,CW,PH);
-    if(hasArt){ const ap_=artPlan(s)||{}; if(ap_.m!=='logo'&&!/^e\/(logo|photo)-/.test(ap_.bg||'')&&!(ap_.m==='plain'&&!ap_.obj)){ ctx.font=`600 22px ${TE}`; ctx.fillStyle='rgba(255,253,245,.75)'; ctx.textAlign='right'; ctx.fillText(artDisc(s),cx+CW-IN,cy+PH-20); ctx.textAlign='left'; } }
+    if(hasArt){ const ap_=artPlan(s)||{}; if(ap_.m!=='logo'&&!/^e\/(logo|photo|party)-/.test(ap_.bg||'')&&!(ap_.m==='plain'&&!ap_.obj)){ ctx.font=`600 22px ${TE}`; ctx.fillStyle='rgba(255,253,245,.75)'; ctx.textAlign='right'; ctx.fillText(artDisc(s),cx+CW-IN,cy+PH-20); ctx.textAlign='left'; } }
     else try{ const art=await loadImg('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(sceneSVG(s,'cv'))); ctx.globalAlpha=.22; ctx.drawImage(art,cx,cy+PH-420,CW,420); ctx.globalAlpha=1; }catch(e){}
     const st=statTx(s), te=/[ఀ-౿]/.test(st); let fs=te?110:130;
     const setF=()=>{ ctx.font=te?`800 ${fs}px ${TE}`:`400 ${fs}px ${DI}`; }; setF();

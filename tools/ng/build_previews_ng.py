@@ -37,12 +37,31 @@ def lib_pics(stories):
     try:
         html = open(os.path.join(ROOT, "ng/index.html"), encoding="utf-8").read()
         a = html.index("const LIB_CR="); b = html.index("function card(s){", a)
-        js = "var window={};" + html[a:b] + "\nconst S=JSON.parse(require('fs').readFileSync(0,'utf8'));process.stdout.write(JSON.stringify(S.map(s=>{try{return artNG(s)||''}catch(e){return ''}})));"
+        js = "var window={};" + html[a:b] + "\nconst S=JSON.parse(require('fs').readFileSync(0,'utf8'));try{ngAssignDay(S)}catch(e){};process.stdout.write(JSON.stringify(S.map(s=>{try{return artNG(s)||''}catch(e){return ''}})));"
         with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as f: f.write(js)
         r = subprocess.run(["node", f.name], input=json.dumps(stories), capture_output=True, text=True, timeout=60)
         return json.loads(r.stdout) if r.returncode == 0 else []
     except Exception as e:
         print("lib pictures skipped:", e); return []
+
+
+def _lib_sets():
+    """LIB_AI / LIB_LOGO / LIB_REP / LIB_CR from ng/index.html – one source for card and preview labels."""
+    import re
+    html = open(os.path.join(ROOT, "ng/index.html"), encoding="utf-8").read()
+    st = lambda n: set(re.findall(r"'([^']+)'", (re.search(r"const " + n + r"=new Set\(\[(.*?)\]\)", html) or [None, ""])[1]))
+    m = re.search(r"const LIB_CR=\{(.*?)\};", html)
+    cr = dict(re.findall(r"'?([\w-]+)'?:'([^']+)'", m.group(1))) if m else {}
+    return st("LIB_AI"), st("LIB_LOGO"), st("LIB_REP"), cr
+
+
+def pic_label(s):
+    pic = s.get("pic") or ""
+    if not pic.startswith("lib/"): return s.get("cr") or ""
+    k = pic[4:]; ai, logo, rep, cr = _lib_sets()
+    if k in ai: return "AI Illustration"
+    if k in logo: return ""
+    return ("Representative image" if k in rep else "File photo") + (" · " + cr[k] if k in cr else "")
 
 
 def card(s, k):
@@ -59,7 +78,15 @@ def card(s, k):
         nw = int(H * r); box = ((W - nw) // 2, 0, (W - nw) // 2 + nw, H)
     else:
         nh = int(W / r); top = int((H - nh) * 0.25); box = (0, top, W, top + nh)
-    im.crop(box).resize((1200, 630), Image.LANCZOS).save(out, quality=84, optimize=True)
+    im = im.crop(box).resize((1200, 630), Image.LANCZOS)
+    lab = pic_label(s)
+    if lab:  # EDITORIAL_IMAGE_POLICY: the preview picture carries the same label as the card (AI / representative / credit)
+        from PIL import ImageDraw, ImageFont
+        try: f = ImageFont.truetype(os.path.join(ROOT, "tools/fonts/Outfit-SemiBold.ttf"), 26)
+        except Exception: f = ImageFont.load_default()
+        dr = ImageDraw.Draw(im, "RGBA"); tw = dr.textlength(lab, font=f)
+        dr.rounded_rectangle((20, 630 - 66, 20 + tw + 32, 630 - 20), 10, fill=(0, 0, 0, 140)); dr.text((36, 630 - 60), lab, font=f, fill=(255, 255, 255, 235))
+    im.save(out, quality=84, optimize=True)
     return True
 
 
@@ -110,7 +137,7 @@ def main():
     os.makedirs(os.path.join(ROOT, "ng/s"), exist_ok=True); os.makedirs(os.path.join(ROOT, "ng/cards"), exist_ok=True)
     keep = set()
     st = [s for s in d.get("stories", []) if s.get("h")]
-    global LIB; LIB = {id(s): k for s, k in zip(st, lib_pics(st)) if k}
+    global LIB; LIB = {id(s): k for s, k in zip(st, lib_pics([dict({'d': d.get('date', '')}, **x) for x in st])) if k}
     for s in d.get("stories", []):
         if not s.get("h"): continue
         k = sid(s); keep.add(k)
