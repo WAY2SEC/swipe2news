@@ -446,7 +446,7 @@ function build(keep){
   if(STATE){ const a=L.filter(inState), b=L.filter(s=>!inState(s)); L=a.concat(b); }
   if(UNREAD){ const u=L.filter(s=>!M.read[sid(s)]||sid(s)===cur); if(u.length) L=u; else if(L.length) toast('All read 🎉 – showing every story again'); }
   if(sec==='all'){ const ins=[[5,'jobs'],[10,'wx'],[15,'ngn']]; for(let k=ins.length-1;k>=0;k--){ const [at,v]=ins[k]; if(L.length>at&&(v!=='jobs'||JOBS.length)) L.splice(at,0,{svc:v}); } }
-  list=(sec==='all'&&L.length?[{greet:slot()}]:[]).concat(L);
+  list=L; // greeting card removed from the feed (owner, 2 Dec 2026) – the welcome flash greets readers instead
   i=cur?Math.max(0,list.findIndex(s=>isNews(s)&&sid(s)===cur)):0;
 }
 const ICO={save:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>',
