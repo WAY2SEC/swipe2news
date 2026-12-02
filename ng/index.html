@@ -171,6 +171,19 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 .nt-box small{font:800 11px var(--ui);color:#F5A23A}.nt-box b{display:block;font:800 18px var(--ui);margin:4px 0}.nt-box p{font:500 14px/1.45 var(--ui);opacity:.92}
 .nt-box div{display:flex;justify-content:space-between;margin-top:12px}.nt-box button{height:38px;padding:0 16px;border-radius:999px;border:0;font:800 14px var(--ui);cursor:pointer}
 .nt-skip{background:transparent;color:#F5EBDD}.nt-go{background:#F5A23A;color:#2E0827}
+/* smart welcome flash */
+.flash{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,var(--fa,#4A0E3F),var(--fb,#2E0827));opacity:0;transition:opacity .35s ease;overflow:hidden;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) calc(env(safe-area-inset-bottom) + 64px) env(safe-area-inset-left)}
+.flash.on{opacity:1}.flash.off{opacity:0}.flash[hidden]{display:none}
+.fl-bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(28px) saturate(1.1);opacity:.75;transform:scale(1.1)}
+.fl-img{position:relative;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:0;box-shadow:0 18px 50px rgba(0,0,0,.25);transform:scale(.985);transition:transform 2.6s ease-out}
+.flash.on .fl-img{transform:scale(1)}
+@media (min-aspect-ratio:10/16){.fl-img{border-radius:18px}}
+.fl-bar{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom) + 16px);transform:translateX(-50%);width:min(280px,72vw);height:38px;border-radius:999px;background:rgba(46,8,39,.82);color:#FFFDF5;display:flex;align-items:center;justify-content:center;overflow:hidden;font:700 13px 'Outfit',system-ui,sans-serif;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.fl-bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#F5A23A,#F7B65E);opacity:.9}
+.flash.on .fl-bar i{width:100%;transition:width 2.5s linear}
+.fl-bar span{position:relative}
+@media (prefers-reduced-motion:reduce){.flash,.fl-img{transition:opacity .2s}.flash.on .fl-bar i{transition:width 2.5s linear}}
 /* bottom dock – India style floating pill (owner, 2 Dec 2026) */
 .dock{position:relative;flex:none;display:flex;align-items:center;gap:6px;margin:6px 12px max(8px,env(safe-area-inset-bottom));padding:6px;background:var(--deep);border-radius:999px;box-shadow:0 8px 22px rgba(46,8,39,.3);overflow:hidden}
 .dock:before{content:"";position:absolute;left:0;bottom:0;height:3px;width:var(--prog,0%);background:var(--apricot);transition:width .25s}
@@ -247,6 +260,26 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 </style>
 </head>
 <body>
+<!-- Smart welcome flash (owner, 2 Dec 2026): time-based greeting (WAT), once per greeting period per day, 2.5 s, tap to skip.
+     Not shown to brand-new readers (they get the welcome screen), on shared-story links, or when the page is redirecting. -->
+<div class="flash" id="flash" hidden aria-label="Welcome"><div class="fl-bg" id="flBg"></div><img class="fl-img" id="flImg" alt="">
+  <div class="fl-bar"><i id="flProg"></i><span id="flTxt">Opening your news…</span></div></div>
+<script>(function(){ try{
+  if(window.__s2nGo) return; const q=new URLSearchParams(location.search); if(q.get('s')||q.get('fb')) return;
+  const APP=q.get('source')==='android', ls=localStorage; if(!ls.getItem(APP?'s2n.ng.welcomed.app':'s2n.ng.welcomed')) return; // first open: welcome screen instead
+  const now=new Date(), wat=new Date(now.getTime()+(now.getTimezoneOffset()+60)*60000), h=wat.getHours();
+  const slot=h>=5&&h<12?'morning':h>=12&&h<17?'afternoon':h>=17&&h<21?'evening':'night';
+  const day=new Date(wat.getTime()-(h<5?864e5:0)), key=day.getFullYear()+'-'+(day.getMonth()+1)+'-'+day.getDate()+'|'+slot; // night runs past midnight
+  if(ls.getItem('s2n.ng.flash')===key) return; ls.setItem('s2n.ng.flash',key);
+  const f=document.getElementById('flash'), im=document.getElementById('flImg'), src='/art/ng/flash/'+slot+'.webp';
+  const BG={morning:['#E9C9A3','#1F6B3A'],afternoon:['#CFD8E6','#5A1450'],evening:['#E8B48C','#1F6B3A'],night:['#3B0F3A','#1E2A2C']}[slot];
+  f.style.setProperty('--fa',BG[0]); f.style.setProperty('--fb',BG[1]); document.getElementById('flBg').style.backgroundImage='url('+src+')';
+  im.src=src; im.alt={morning:'Good Morning',afternoon:'Good Afternoon',evening:'Good Evening',night:'Good Night'}[slot]+' – Swipe2News Nigeria';
+  f.hidden=false; f.className='flash '+slot; requestAnimationFrame(()=>requestAnimationFrame(()=>f.classList.add('on')));
+  let gone=false; const close=()=>{ if(gone) return; gone=true; f.classList.remove('on'); f.classList.add('off'); setTimeout(()=>{ f.remove(); },380); };
+  window.__flashClose=close; f.addEventListener('click',close); f.addEventListener('touchstart',close,{passive:true});
+  setTimeout(close,2500); setTimeout(close,2900); // never longer than 3 s
+}catch(e){ const f=document.getElementById('flash'); if(f) f.remove(); } })();</script>
 <header>
   <a class="brand" href="/ng/" aria-label="Swipe2News Nigeria"><img src="/art/logo.svg" alt=""><span><b>swipe2news<i>.</i></b><small>🇳🇬 NIGERIA</small></span></a>
   <button class="today" id="today" type="button" aria-label="Today for you">✨ Today<span class="bub" id="bub"></span></button>
@@ -782,9 +815,11 @@ function fbBubble(){ const el=$('fbub'), L=FB.filter(m=>m.state==='in'&&!FBH.inc
       <div><button type="button" class="nt-skip">Skip</button><button type="button" class="nt-go">${k===S.length-1?'Got it 🎉':'Next →'}</button></div></div>`;
     o.querySelector('.nt-go').onclick=()=>{ k++; k<S.length?draw():end(); }; o.querySelector('.nt-skip').onclick=end; };
   const end=()=>{ LS.set('tour1202',true); o.remove(); };
-  const wait=()=>{ if(!$('wel')||$('wel').hidden){ if(document.querySelector('#stage .card')) return setTimeout(draw,600); } setTimeout(wait,700); };
+  const wait=()=>{ if((!$('wel')||$('wel').hidden)&&!$('flash')){ if(document.querySelector('#stage .card')) return setTimeout(draw,600); } setTimeout(wait,700); };
   wait(); addEventListener('resize',()=>{ if(document.body.contains(o)) draw(); });
 })();
+/* keep all four greeting pictures on the phone (service-worker cache) so the flash works offline */
+setTimeout(()=>{ try{ if(!(navigator.connection&&navigator.connection.saveData)) ['morning','afternoon','evening','night'].forEach(n=>fetch('/art/ng/flash/'+n+'.webp').catch(()=>{})); }catch(e){} },8000);
 loadFB(); setInterval(()=>{ if(!document.hidden) loadFB(); },60000);
 if(q.get('fb')) setTimeout(()=>$('fbar').click(),900);
 
