@@ -1,8 +1,9 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 0 to fix · 10 to look at · 0 fixed automatically
+## news.json: 60 stories · 0 to fix · 11 to look at · 0 fixed automatically
 - CHECK: #4 "ఖార్కివ్ బస్టాండ్‌పై దాడి: 6 మంది మృతి": picture line is long (38 letters) – keep stat + statl short so it fits one line
 - CHECK: #6 "ఏపీ తీరంలో 6 వరకు జాలర్లకు హెచ్చరిక లేదు": picture line is long (37 letters) – keep stat + statl short so it fits one line
+- CHECK: #9 "తెలంగాణలో విదేశీ వర్సిటీ క్యాంపస్‌లకు త్": headline is 51 characters – may not fit one line (keep ≤ 38)
 - CHECK: #22 "యంగిస్తాన్ వ్యవస్థాపకుడికి గుర్తింపు": picture line is long (43 letters) – keep stat + statl short so it fits one line
 - CHECK: #23 "వైఎంసీఏ బాస్కెట్‌బాల్ ఫైనల్‌కు నిజాం, రై": headline is 44 characters – may not fit one line (keep ≤ 38)
 - CHECK: #30 "ఏపీ వైద్య కాలేజీల్లో 92 శాతం పీజీ పాస్": picture line is long (36 letters) – keep stat + statl short so it fits one line
