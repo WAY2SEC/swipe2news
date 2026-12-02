@@ -20,20 +20,22 @@ TE_HITS = {}  # word -> count, written to tools/reports/telugu-errors.md
 
 # Headline must fit ONE line on the card (owner 3 Dec 2026). Measured in the card font: Noto Sans Telugu 22px, weight 600
 # (NEWS_CARD_DESIGN_SYSTEM.md). 320px = text width on a 375px-wide phone. Falls back to ~11.5px per letter without raqm.
+# Same rule for English (Inter 21px/600, optical size 14 as Google Fonts serves it) and Hindi (Noto Sans Devanagari 22px/600).
 HEAD_MAX_PX = 320
-_HFONT = None
-def head_px(h):
-    global _HFONT
+_HFONTS = {}
+_HSPEC = {'te': ('NotoSansTelugu.ttf', 22, [600, 100], 11.5), 'en': ('Inter.ttf', 21, [14, 600], 11.2), 'hi': ('NotoSansDevanagari.ttf', 22, [600, 100], 11.0)}
+def head_px(h, lang='te'):
     h = str(h or '')
+    fn, size, axes, per = _HSPEC.get(lang, _HSPEC['te'])
     try:
         from PIL import ImageFont, features
-        if _HFONT is None:
+        if lang not in _HFONTS:
             if not features.check('raqm'): raise RuntimeError('no raqm')
-            _HFONT = ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'NotoSansTelugu.ttf'), 22, layout_engine=ImageFont.Layout.RAQM)
-            _HFONT.set_variation_by_axes([600, 100])
-        return round(_HFONT.getlength(h))
+            f = ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', fn), size, layout_engine=ImageFont.Layout.RAQM)
+            f.set_variation_by_axes(axes); _HFONTS[lang] = f
+        return round(_HFONTS[lang].getlength(h))
     except Exception:
-        return round(len(h) * 11.5)
+        return round(len(h) * per)
 PIC_RX = re.compile(r'^(c|o|i|n|s|cv|w|d|e|m)/([a-z0-9-]+)$')
 def pic_ok(pc):
     if pc == 'logo': return True  # owner 24 Nov 2026: no exact picture → our logo card
@@ -80,6 +82,10 @@ def check(d, fix=False):
         hw = head_px(h)
         if hw > HEAD_MAX_PX:
             errs.append(f'{tag}: headline is too long for ONE line on the card ({hw}px, max {HEAD_MAX_PX}px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)')
+        for lg in ('en', 'hi'):
+            lh = (s.get(lg) or {}).get('h') if isinstance(s.get(lg), dict) else None
+            if lh and head_px(lh, lg) > HEAD_MAX_PX:
+                errs.append(f'{tag}: {lg} headline "{lh}" is too long for ONE line ({head_px(lh, lg)}px, max {HEAD_MAX_PX}px) – shorten it (owner 3 Dec 2026: one line in every language)')
         if re.search(r'[:]|అని సంస్థ|అని పోలీసులు|ప్రకారం$', str(s.get('statl') or '')):
             warns.append(f'{tag}: picture line has a tail ("{s.get("statl")}") – write one natural phrase')
         hard = [f'{w} → {e}' for w, e in HARD_WORDS.items() if w in h or w in str(s.get('statl') or '')]
