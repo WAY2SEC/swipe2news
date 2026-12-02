@@ -1,0 +1,34 @@
+name: Tamil Nadu feeds
+
+# Tamil Nadu edition: reads Tamil + English Tamil Nadu news sites + Google News (tools/tn/feeds.json) with tools/tn/collect_tn.py
+# and keeps the newest list on the separate branch "feeds-tn" (latest.json + status.json). The Tamil Nadu newsroom task
+# reads it there. No AI, no secrets; never writes main, news.json, editions/ or the India "feeds" branch feeds-ng or feeds-tn.
+on:
+  schedule:
+    - cron: '20,50 * * * *'
+  workflow_dispatch:
+  push:   # staging only: test run when the Tamil Nadu sources change on the tn-edition branch (remove at go-live)
+    branches: [tn-edition]
+    paths: ['tools/tn/feeds.json', 'tools/tn/collect_tn.py']
+
+permissions:
+  contents: write
+
+concurrency: { group: feeds-tn, cancel-in-progress: true }
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: python3 tools/tn/collect_tn.py /tmp/feeds-tn
+      - name: Publish to the feeds-tn branch (one commit, replaced each time)
+        run: |
+          cd /tmp/feeds-tn
+          git init -q -b feeds-tn
+          git config user.name "Swipe2News Bot"; git config user.email news-bot@swipe2news.invalid
+          git add latest.json status.json
+          git commit -qm "Tamil Nadu feeds $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feeds-tn
