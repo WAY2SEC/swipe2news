@@ -165,6 +165,12 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 /* India-style deck: the card under the top one, and the throw */
 .card.under{z-index:0;pointer-events:none}.card.top{z-index:2}.card.ghost{z-index:3;pointer-events:none}
 .card{will-change:transform;backface-visibility:hidden}
+.nt-hole{position:fixed;z-index:60;border-radius:18px;box-shadow:0 0 0 9999px rgba(20,4,18,.72),0 0 0 3px #F5A23A;pointer-events:none;transition:all .25s}
+#ntour{position:fixed;inset:0;z-index:59}
+.nt-box{position:fixed;left:16px;right:16px;z-index:61;max-width:440px;margin:0 auto;background:#4A0E3F;color:#fff;border-radius:20px;padding:14px 16px;box-shadow:0 12px 32px rgba(0,0,0,.4)}
+.nt-box small{font:800 11px var(--ui);color:#F5A23A}.nt-box b{display:block;font:800 18px var(--ui);margin:4px 0}.nt-box p{font:500 14px/1.45 var(--ui);opacity:.92}
+.nt-box div{display:flex;justify-content:space-between;margin-top:12px}.nt-box button{height:38px;padding:0 16px;border-radius:999px;border:0;font:800 14px var(--ui);cursor:pointer}
+.nt-skip{background:transparent;color:#F5EBDD}.nt-go{background:#F5A23A;color:#2E0827}
 /* bottom dock – India style floating pill (owner, 2 Dec 2026) */
 .dock{position:relative;flex:none;display:flex;align-items:center;gap:6px;margin:6px 12px max(8px,env(safe-area-inset-bottom));padding:6px;background:var(--deep);border-radius:999px;box-shadow:0 8px 22px rgba(46,8,39,.3);overflow:hidden}
 .dock:before{content:"";position:absolute;left:0;bottom:0;height:3px;width:var(--prog,0%);background:var(--apricot);transition:width .25s}
@@ -177,7 +183,7 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 .dicons{flex:1;min-width:0;display:flex;justify-content:space-evenly}
 .dicons button{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;background:none;color:#F5EBDD;cursor:pointer;padding:2px 4px}
 .dicons svg{width:21px;height:21px}.dicons small{font:700 9.5px var(--ui);opacity:.85}.dicons [aria-pressed=true]{color:var(--apricot)}.dicons button:disabled{opacity:.3}
-.dwa{flex:none;width:44px;height:44px;border-radius:50%;background:#0E7A3E;display:grid;place-items:center}
+.dwa{flex:none;width:44px;height:44px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 0 0 2px rgba(255,255,255,.15)}.dwa svg{width:27px;height:27px}
 .mid,.mq,.home{display:none}
 .empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font:600 15px/1.6 var(--ui);color:var(--muted)}
 /* sheets */
@@ -757,6 +763,27 @@ function fbBubble(){ const el=$('fbub'), L=FB.filter(m=>m.state==='in'&&!FBH.inc
     const x=Math.min(innerWidth-el.offsetWidth-4,Math.max(4,ox+dx)), y=Math.min(innerHeight-el.offsetHeight-4,Math.max(4,oy+dy)); Object.assign(el.style,{left:x+'px',top:y+'px',right:'auto',bottom:'auto'}); });
   el.addEventListener('pointerup',()=>{ if(sx==null) return; sx=null; if(moved){ const r=el.getBoundingClientRect(); LS.set('fbpos',[Math.round(r.left),Math.round(r.top)]); } else $('fbar').click(); });
   $('fbx').onclick=e=>{ e.stopPropagation(); FBH=FBH.concat(el.dataset.id).slice(-30); LS.set('fbhide',FBH); el.hidden=true; toast('Live score hidden for this match'); };
+})();
+
+/* What's new tour – only on 2 Dec 2026 (WAT), once per phone (owner: "tour should be only today, not daily") */
+(function(){ const DAY='2026-12-02'; let today=''; try{ today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Lagos'}); }catch(e){}
+  if(today!==DAY||LS.get('tour1202',false)) return;
+  const S=[['#tabs','New: 4 tabs','For You · Election ’27 · Local · and the new 💼 Jobs tab – one job per card.'],
+           ['#stage','Swipe like a deck','Swipe left or down for the next story, right or up to go back. Works on every card, also jobs.'],
+           ['#stage .card.top:not(.gcard) .pic','Bigger pictures','Every story now has a bigger picture, chosen for the news.'],
+           ['#dock','New bottom bar','Back · MySwipe · Save · Share · WhatsApp · Next – all in one place.'],
+           ['#dWa','Share on WhatsApp','Your friends now see the story’s picture in the WhatsApp preview.']];
+  let k=0; const o=document.createElement('div'); o.id='ntour'; document.body.appendChild(o);
+  const draw=()=>{ const [sel,h,p]=S[k], el=document.querySelector(sel); if(!el){ k++; return k<S.length?draw():end(); }
+    const r=el.getBoundingClientRect(), pad=6, below=r.top+r.height/2<innerHeight/2;
+    o.innerHTML=`<div class="nt-hole" style="left:${r.left-pad}px;top:${r.top-pad}px;width:${r.width+pad*2}px;height:${r.height+pad*2}px"></div>
+      <div class="nt-box" style="${below?`top:${Math.min(innerHeight-190,r.bottom+14)}px`:`bottom:${Math.min(innerHeight-190,innerHeight-r.top+14)}px`}">
+      <small>✨ What's new today · ${k+1}/${S.length}</small><b>${h}</b><p>${p}</p>
+      <div><button type="button" class="nt-skip">Skip</button><button type="button" class="nt-go">${k===S.length-1?'Got it 🎉':'Next →'}</button></div></div>`;
+    o.querySelector('.nt-go').onclick=()=>{ k++; k<S.length?draw():end(); }; o.querySelector('.nt-skip').onclick=end; };
+  const end=()=>{ LS.set('tour1202',true); o.remove(); };
+  const wait=()=>{ if(!$('wel')||$('wel').hidden){ if(document.querySelector('#stage .card')) return setTimeout(draw,600); } setTimeout(wait,700); };
+  wait(); addEventListener('resize',()=>{ if(document.body.contains(o)) draw(); });
 })();
 loadFB(); setInterval(()=>{ if(!document.hidden) loadFB(); },60000);
 if(q.get('fb')) setTimeout(()=>$('fbar').click(),900);

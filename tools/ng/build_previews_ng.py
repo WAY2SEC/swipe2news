@@ -30,6 +30,21 @@ def sid(s):  # same id as the app (djb2 over url|h, base36)
         if not n: return out
 
 
+def lib_pics(stories):
+    """The same picture the app shows on the card (art/ng/lib, chosen by artNG() in ng/index.html – owner 2 Dec 2026:
+    WhatsApp previews must show the actual picture). Runs that JS function with node; empty if node is missing."""
+    import re, subprocess, tempfile
+    try:
+        html = open(os.path.join(ROOT, "ng/index.html"), encoding="utf-8").read()
+        a = html.index("const LIB_CR="); b = html.index("function card(s){", a)
+        js = "var window={};" + html[a:b] + "\nconst S=JSON.parse(require('fs').readFileSync(0,'utf8'));process.stdout.write(JSON.stringify(S.map(s=>{try{return artNG(s)||''}catch(e){return ''}})));"
+        with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as f: f.write(js)
+        r = subprocess.run(["node", f.name], input=json.dumps(stories), capture_output=True, text=True, timeout=60)
+        return json.loads(r.stdout) if r.returncode == 0 else []
+    except Exception as e:
+        print("lib pictures skipped:", e); return []
+
+
 def card(s, k):
     """1200x630 crop of the story photo (top-weighted so faces stay in)."""
     out = os.path.join(ROOT, "ng/cards", k + ".jpg")
@@ -94,9 +109,13 @@ def main():
     d = json.load(open(os.path.join(ROOT, "editions/ng/news.json"), encoding="utf-8"))
     os.makedirs(os.path.join(ROOT, "ng/s"), exist_ok=True); os.makedirs(os.path.join(ROOT, "ng/cards"), exist_ok=True)
     keep = set()
+    st = [s for s in d.get("stories", []) if s.get("h")]
+    global LIB; LIB = {id(s): k for s, k in zip(st, lib_pics(st)) if k}
     for s in d.get("stories", []):
         if not s.get("h"): continue
         k = sid(s); keep.add(k)
+        if not (s.get("pic") and s["pic"] != "logo") and LIB.get(id(s)):
+            s = dict(s, pic="lib/" + LIB[id(s)])
         img = f"/ng/cards/{k}.jpg" if (s.get("pic") and s["pic"] != "logo" and card(s, k)) else "/art/ng/og.jpg"
         body = page(s, k, img)
         p = os.path.join(ROOT, "ng/s", k + ".html")
