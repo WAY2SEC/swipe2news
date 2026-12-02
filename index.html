@@ -1504,6 +1504,9 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .s2n .text .gapad .spb.mini .spi{width:24px;height:24px;font-size:13px;border-radius:7px}
 .s2n .text .gapad .spb.mini .spt b{font-size:12.5px;line-height:1.25}
 .s2n .text .gapad .spb.mini .spc{padding:5px 8px;font-size:11px}
+
+/* owner 2 Dec 2026: phones narrower than 400px – Save / Download / Share show icons only (labels were overlapping) */
+@media (max-width:399px){.cfoot.dock2 .ca.dact>span{display:none!important}}
 </style>
 </head>
 <body>
@@ -2603,7 +2606,7 @@ function gapAd(c,tx,over){ const old=tx.querySelector('.gapad'); if(old) old.rem
 function oneLine(c){ const h=c.querySelector('.s2n .text h2'); if(!h) return; h.style.fontSize=''; h.classList.add('one');
   let f=parseFloat(getComputedStyle(h).fontSize); const w=h.clientWidth; if(!w) return;
   while(h.scrollWidth>w&&f>18){ f-=0.5; h.style.fontSize=f+'px'; }
-  h.classList.remove('two'); if(h.scrollWidth>w+1){ h.classList.remove('one'); h.classList.add('two'); h.style.fontSize='20px'; } /* text standard 1 Dec 2026: a headline is never cut with "…" */
+  h.classList.remove('two'); if(h.scrollWidth>w){ h.classList.remove('one'); h.classList.add('two'); h.style.fontSize='20px'; } /* text standard 1 Dec 2026: a headline is never cut with "…" */
   h.title=h.textContent; }
 function statFit(c){ const b=c.querySelector('.s2n .bkw'); if(!b) return; const a=b.querySelector('.stat'), l=b.querySelector('.statl'); if(!a||!l) return;
   a.style.fontSize=l.style.fontSize=''; ['white-space','display','-webkit-line-clamp','-webkit-box-orient','line-height'].forEach(k=>l.style.removeProperty(k)); let f=parseFloat(getComputedStyle(a).fontSize)||22;
@@ -2652,7 +2655,7 @@ function fit(c){ // make the card fit the screen: hide the least important parts
         for(let k=parts.length-1;k>=1;k--){ sm5.textContent=parts.slice(0,k).join('').trim(); if(sm5.scrollHeight<=n2*lh+2){ ok=true; break; } }
         if(!ok){ sm5.textContent=full; sm5.style.display='-webkit-box'; sm5.style.webkitBoxOrient='vertical'; sm5.style.overflow='hidden'; sm5.style.webkitLineClamp=String(n2); }
         /* owner 1 Dec 2026: no empty gap – if more lines fit than the cut above shows, fill the space line by line */
-        try{ const have=Math.round(sm5.offsetHeight/lh); const cut=sm5.textContent; sm5.textContent=full; sm5.style.display='-webkit-box'; sm5.style.webkitBoxOrient='vertical'; sm5.style.overflow='hidden';
+        if(!ok) try{ const have=Math.round(sm5.offsetHeight/lh); const cut=sm5.textContent; sm5.textContent=full; sm5.style.display='-webkit-box'; sm5.style.webkitBoxOrient='vertical'; sm5.style.overflow='hidden';
           let k=Math.max(1,have); sm5.style.webkitLineClamp=String(k); while(k<40){ sm5.style.webkitLineClamp=String(k+1); if(over()||sm5.offsetHeight<(k+1)*lh-4){ sm5.style.webkitLineClamp=String(k); break; } k++; }
           if(k<=have){ sm5.textContent=cut; if(ok){ sm5.style.display=''; sm5.style.webkitLineClamp=''; sm5.style.overflow=''; } else sm5.style.webkitLineClamp=String(n2); } }catch(e){} }
       else { const mo5=tx.querySelector('.more'); if(mo5) mo5.hidden=true; } }
