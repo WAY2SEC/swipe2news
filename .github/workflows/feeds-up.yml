@@ -1,0 +1,36 @@
+name: Uttar Pradesh feeds
+
+# Uttar Pradesh edition (PREVIEW, owner 2 Dec 2026: not live until the owner approves): reads Hindi + English UP news
+# sites + Google News (tools/up/feeds.json) with tools/up/collect_up.py and keeps the newest list on the separate branch
+# "feeds-up" (latest.json + status.json). The UP newsroom task reads it there. No AI, no secrets; never writes main,
+# news.json, editions/ or the India "feeds", "feeds-ng" or "feeds-mh" branches.
+# While the edition is a preview it also runs on pushes to the up-edition branch, so the feeds can be tested.
+on:
+  schedule:
+    - cron: '20,50 * * * *'
+  push:
+    branches: [up-edition]
+    paths: ['tools/up/**', '.github/workflows/feeds-up.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: feeds-up, cancel-in-progress: true }
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: python3 tools/up/collect_up.py /tmp/feeds-up
+      - name: Publish to the feeds-up branch (one commit, replaced each time)
+        run: |
+          cd /tmp/feeds-up
+          git init -q -b feeds-up
+          git config user.name "Swipe2News Bot"; git config user.email news-bot@swipe2news.invalid
+          git add latest.json status.json
+          git commit -qm "Uttar Pradesh feeds $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feeds-up
