@@ -521,12 +521,18 @@ function show(dir){
   if(isNews(s)){ const k=sid(s); M.seen[k]=Date.now(); M.last=k; saveM(); readT=setTimeout(()=>markRead(s),6000);
     $('sv').onclick=()=>{ const on=SAVED.includes(k); SAVED=on?SAVED.filter(x=>x!==k):[k].concat(SAVED).slice(0,100); LS.set('saved',SAVED); markRead(s); show(0); toast(on?'Removed from saved':'🔖 Saved'); };
     $('sh').onclick=()=>{ markRead(s); const u=location.origin+'/ng/s/'+k+'.html'; if(navigator.share) navigator.share({title:s.h,text:s.h,url:u}).catch(()=>{}); else { navigator.clipboard&&navigator.clipboard.writeText(u); toast('Link copied'); } };
-    $('aa').onclick=()=>{ FS=FS>=18?15:FS===15?16:18; LS.set('fs',FS); document.documentElement.style.setProperty('--fs',FS+'px'); toast('Text size '+(FS===15?'small':FS===16?'normal':'large')); };
+    $('aa').onclick=()=>{ FS=FS>=18?15:FS===15?16:18; LS.set('fs',FS); document.documentElement.style.setProperty('--fs',FS+'px'); fitCard($('card')); toast('Text size '+(FS===15?'small':FS===16?'normal':'large')); };
     $('say').onclick=()=>{ if(speaking) return stopSay(); markRead(s); say([s.h+'. '+s.p],()=>{}); $('say').setAttribute('aria-pressed','true'); $('say').textContent='■ Stop'; };
     c.querySelectorAll('[data-act]').forEach(a=>a.addEventListener('click',()=>markRead(s)));
   }
-  swipe(c);
+  fitCard(c); swipe(c);
 }
+/* fit the story to the card like the India app: smaller text step by step until it fits (never below 13px), so no text is cut off */
+function fitCard(c){ const b=c.querySelector('.body'); if(!b) return; const h1=b.querySelector('h1'), p=b.querySelector('p.sum'); if(!p) return;
+  let f=FS; c.style.removeProperty('--fs');
+  while(b.scrollHeight>b.clientHeight+2&&f>13){ f-=.5; c.style.setProperty('--fs',f+'px'); }
+  if(b.scrollHeight>b.clientHeight+2){ const pic=c.querySelector('.pic'); if(pic) pic.style.flexBasis='20%'; } }
+addEventListener('resize',()=>{ const c=$('card'); if(c) fitCard(c); });
 function tabUI(){ document.querySelectorAll('#tabs [data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===TAB))); $('tabLoc').textContent=STATE?STATE.replace('FCT ',''):'Local'; }
 function setTab(t){ TAB=t; tabUI(); if(t!=='you') sec='all'; build(false); show(0); }
 tabUI();
@@ -549,13 +555,13 @@ function anim(el,from,to,axis,done){ const ms=Math.round(110+250*Math.abs(to-fro
 function ghostHTML(s){ return card(s).replace(/ id="/g,' data-gid="').replace('class="card','class="card ghost'); }
 function under(){ const st=$('stage'); let u=st.querySelector('.card.under'); const nx=list[(i+1)%list.length];
   if(!nx||list.length<2){ if(u) u.remove(); return null; }
-  if(!u||u.dataset.k!==String((i+1)%list.length)){ if(u) u.remove(); st.insertAdjacentHTML('afterbegin',ghostHTML(nx).replace('card ghost','card under')); u=st.querySelector('.card.under'); u.dataset.k=String((i+1)%list.length); }
+  if(!u||u.dataset.k!==String((i+1)%list.length)){ if(u) u.remove(); st.insertAdjacentHTML('afterbegin',ghostHTML(nx).replace('card ghost','card under')); u=st.querySelector('.card.under'); u.dataset.k=String((i+1)%list.length); fitCard(u); }
   return u; }
 function deck(d,from,axis){ axis=axis||'x'; if(DBUSY||!list.length) return; const n=i+d;
   if(n<0){ const c=$('card'); if(c) anim(c,from||0,0,axis,()=>{ c.style.transform=''; }); toast('This is the first story'); return; }
   const c=$('card'); if(!c){ go(d); return; } DBUSY=true; pop(d<0); buzz();
   if(d>0){ under(); anim(c,from||0,1,axis,()=>{ DBUSY=false; NOSLIDE=true; go(d); }); }
-  else { const st=$('stage'); st.insertAdjacentHTML('beforeend',ghostHTML(list[n])); const g=st.lastElementChild; throwT(g,from==null?1:from,axis);
+  else { const st=$('stage'); st.insertAdjacentHTML('beforeend',ghostHTML(list[n])); const g=st.lastElementChild; fitCard(g); throwT(g,from==null?1:from,axis);
     anim(g,from==null?1:from,0,axis,()=>{ DBUSY=false; NOSLIDE=true; go(d); }); } }
 function swipe(c){ c.classList.add('top'); setTimeout(under,350);
   const st=$('stage'); let s0=null;
@@ -566,7 +572,7 @@ function swipe(c){ c.classList.add('top'); setTimeout(under,350);
     if(!s0.axis){ if(Math.hypot(dx,dy)<8) return; s0.axis=Math.abs(dx)>=Math.abs(dy)*0.9?'x':'y';
       if(s0.axis==='y'&&scroller(s0.el,dy)){ s0=null; return; }        // let the text scroll
       s0.fwd=s0.axis==='x'?dx<0:dy>0;
-      if(s0.fwd) under(); else if(i>0){ st.insertAdjacentHTML('beforeend',ghostHTML(list[i-1])); s0.ghost=st.lastElementChild; throwT(s0.ghost,1,s0.axis); } }
+      if(s0.fwd) under(); else if(i>0){ st.insertAdjacentHTML('beforeend',ghostHTML(list[i-1])); s0.ghost=st.lastElementChild; fitCard(s0.ghost); throwT(s0.ghost,1,s0.axis); } }
     if(ev&&ev.cancelable) ev.preventDefault();
     const size=s0.axis==='x'?c.clientWidth:c.clientHeight, dist=s0.axis==='x'?dx:dy;
     const f=Math.max(0,Math.min(1,(s0.fwd?(s0.axis==='x'?-dist:dist):(s0.axis==='x'?dist:-dist))/size));
