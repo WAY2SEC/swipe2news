@@ -1457,10 +1457,10 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 
 /* owner 1 Dec 2026: no heading on the photo, bigger story text, one link (source + full story), no empty gap above the buttons */
 .story.s2n.hasph .bkw .stat,.story.s2n.hasph .bkw .statl{display:none!important}
-.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:18px!important;line-height:1.58!important}
-@media (max-height:780px){.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:17px!important;line-height:1.52!important}}
-:root[data-fsz="s"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:16.5px!important}
-:root[data-fsz="l"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:21px!important}
+.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:20px!important;line-height:1.55!important}
+@media (max-height:780px){.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:18.5px!important;line-height:1.52!important}}
+:root[data-fsz="s"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:18px!important}
+:root[data-fsz="l"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:22px!important}
 .story.s2n .text .more{display:none!important}
 .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{text-align:justify;text-justify:inter-word;hyphens:none;text-wrap:pretty}
 .s2n .srow:has(.srcfull) .aic .ail{display:none!important}.s2n .srow:has(.srcfull) .aic .ais{display:inline!important}.s2n .srow:has(.srcfull) .srcb>small{flex:none}
@@ -1502,7 +1502,7 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 /* owner 2 Dec 2026: compact one-row business bar so it fits small leftover gaps too */
 .s2n .text .gapad .spb.mini{padding:3px 6px 3px 4px;column-gap:7px;border-radius:11px}
 .s2n .text .gapad .spb.mini .spi{width:24px;height:24px;font-size:13px;border-radius:7px}
-.s2n .text .gapad .spb.mini .spt b{font-size:12.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.s2n .text .gapad .spb.mini .spt b{font-size:12.5px;line-height:1.25}
 .s2n .text .gapad .spb.mini .spc{padding:5px 8px;font-size:11px}
 </style>
 </head>
@@ -2537,9 +2537,9 @@ const SPACE_TX={
   hi:['आज का जनध्वनि ई-पेपर','सुबह 5:30 तक तैयार · अख़बार की तरह पढ़ें','पढ़ें'],
   link:()=>'/epaper/'},
  gap:{ic:'📢',g:'linear-gradient(135deg,#2E0827 0%,#6E2361 100%)',ac:'#F5A23A',
-  te:['మీ వ్యాపారం, సేవకు ఇక్కడ ప్రచారం','📲 WhatsApp 70326 56422 · మమ్మల్ని సంప్రదించండి','సంప్రదించండి'],
-  en:['Promote your business or service here','📲 WhatsApp 70326 56422 · contact us','Contact us'],
-  hi:['अपने व्यापार या सेवा का यहाँ प्रचार करें','📲 WhatsApp 70326 56422 · हमसे संपर्क करें','संपर्क करें'],
+  te:['మీ వ్యాపార ప్రకటనల కోసం ఇక్కడ సంప్రదించండి.','📲 WhatsApp 70326 56422','WhatsApp'],
+  en:['Advertise your business here. Contact us.','📲 WhatsApp 70326 56422','WhatsApp'],
+  hi:['अपने व्यापार का विज्ञापन यहाँ दें। हमसे संपर्क करें।','📲 WhatsApp 70326 56422','WhatsApp'],
   link:()=>{ const l=TLG()?'en':LG(); return 'https://wa.me/'+CONFIG.TIP_WHATSAPP+'?text='+encodeURIComponent(((PC.ads[l]||PC.ads.te).q)); }},
  share:{ic:'🤝',g:'linear-gradient(135deg,#3B1C6E 0%,#5B2BA0 60%,#7A45C9 100%)',ac:'#E2D4FF',
   te:['Swipe2News ని 5 మందికి పంపండి','మీ వాళ్లకూ వేగంగా వార్తలు','WhatsAppలో పంపండి'],
