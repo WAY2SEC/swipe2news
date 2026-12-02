@@ -106,7 +106,7 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
   .dock{padding-top:7px} .dock .prev{width:40px;height:40px} .home{width:42px;height:42px} .dock .next{height:42px} .gcard h2{font-size:40px} .gcard .sub{font-size:17px} }
 /* 3 tabs under the header (owner 27 Nov 2026) */
 .etabs{flex:none;display:flex;gap:4px;margin:0 12px 6px;padding:4px;border-radius:16px;background:#2E0827;box-shadow:0 4px 14px rgba(46,8,39,.18)}
-.etabs button{flex:1;min-width:0;height:36px;border:0;border-radius:12px;background:transparent;color:#FFFDF5;font:700 13.5px var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .2s,color .2s}
+.etabs button{flex:1 1 auto;min-width:0;height:36px;padding:0 6px;border:0;border-radius:12px;background:transparent;color:#FFFDF5;font:700 13px var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .2s,color .2s}
 .etabs button.el{color:#F5A23A}
 .etabs button[aria-selected=true]{background:#FFFDF5;color:var(--plum);box-shadow:0 1px 4px rgba(0,0,0,.25)}
 .etabs button.el[aria-selected=true]{background:#F5A23A;color:#2E0827}
@@ -126,6 +126,7 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 .ecard .foot{padding:10px 18px 16px;font:600 12px var(--ui);opacity:.9}.ecard .foot a{color:#F5A23A}
 .pcard{background:var(--cream);align-items:center;justify-content:center;text-align:center;padding:24px}.pcard .ico{font-size:44px}.pcard h2{font:800 22px var(--ui);color:var(--plum);margin:10px 0 6px}.pcard p{color:var(--muted);font:500 15px/1.5 var(--ui);margin-bottom:16px}
 /* ⚽ football bar (owner 27 Nov 2026) */
+.fbar[hidden],.fbub[hidden]{display:none!important}
 .fbar{flex:none;display:flex;align-items:center;gap:8px;margin:0 12px 6px;height:34px;padding:0 6px 0 4px;border:0;border-radius:12px;background:linear-gradient(90deg,#0E7A3E,#0B5E30);color:#fff;overflow:hidden;cursor:pointer;box-shadow:0 3px 10px rgba(14,122,62,.25)}
 .fbar .fb-l{flex:none;width:26px;height:26px;border-radius:50%;background:#FFFDF5;display:grid;place-items:center;font-size:15px}
 .fbar .fb-run{flex:1;min-width:0;white-space:nowrap;overflow:hidden;font:700 13px var(--ui);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 92%,transparent)}
@@ -153,6 +154,17 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 .fbub .fbs{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:#F5A23A;display:grid;place-items:center}.fbub .fbs img{width:28px;height:28px;border-radius:8px}
 .fbub .fbbr{margin-left:auto;font:800 11px 'Outfit',var(--ui);letter-spacing:0;opacity:.9;text-transform:none}.fbub .fbbr u{color:#F5A23A;text-decoration:none}
 .fbub .fbx{position:absolute;top:-7px;left:-7px;width:22px;height:22px;border-radius:50%;background:#2E0827;border:1.5px solid #fff;color:#fff;font:700 14px/19px var(--ui);text-align:center}
+.jcard{background:var(--cream)}.jtop{display:flex;align-items:center;gap:12px;padding:18px 16px;background:linear-gradient(135deg,#0E7A3E,#0B5E30);color:#fff}
+.jtop .jico{font-size:30px}.jtop b{display:block;font:800 18px var(--ui)}.jtop small{font:600 12.5px var(--ui);opacity:.9}.jgov{margin-left:auto;background:#F5A23A;color:#2E0827;font:800 11px var(--ui);padding:4px 9px;border-radius:7px}
+.jbody{flex:1;min-height:0;overflow-y:auto;padding:18px 18px 10px;display:flex;flex-direction:column;gap:12px}
+.jt{font:800 calc(var(--fs) + 6px)/1.3 var(--ui);color:var(--ink)}.jco{font:700 15px var(--ui);color:var(--plum)}
+.jwarn{margin-top:auto;font:600 13px/1.45 var(--ui);color:#7a4b00;background:#FFF4E0;border-radius:12px;padding:10px 12px}
+.jacts{flex:none;display:flex;gap:8px;padding:0 14px 12px}.jacts a{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;height:48px;border-radius:14px;text-decoration:none;font:800 15px var(--ui)}
+.jgo{background:var(--plum);color:#fff}.jwa{flex:0 0 38%!important;background:#0E7A3E;color:#fff}
+.jlead{font:700 18px/1.4 var(--ui);color:var(--ink)}.jtips{list-style:none;display:grid;gap:9px;font:500 15px/1.4 var(--ui)}.jfoot{flex:none;padding:0 16px 14px;font:500 12px var(--ui);color:var(--muted)}
+/* India-style deck: the card under the top one, and the throw */
+.card.under{z-index:0;pointer-events:none}.card.top{z-index:2}.card.ghost{z-index:3;pointer-events:none}
+.card{will-change:transform;backface-visibility:hidden}
 /* bottom dock */
 .dock{position:relative;display:flex;align-items:center;gap:10px;margin:0 10px;padding:9px 10px max(10px,env(safe-area-inset-bottom));background:var(--deep);border-radius:0 0 22px 22px}
 .dock:before{content:"";position:absolute;left:0;top:0;height:3px;width:var(--prog,0%);background:var(--apricot);box-shadow:0 0 10px var(--apricot);transition:width .25s}
@@ -235,8 +247,9 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 </header>
 <nav class="etabs" id="tabs" role="tablist" aria-label="News sections">
   <button type="button" role="tab" data-tab="you" aria-selected="true">For You</button>
-  <button type="button" role="tab" data-tab="elec" aria-selected="false" class="el"><i class="vdot"></i>Election 2027</button>
+  <button type="button" role="tab" data-tab="elec" aria-selected="false" class="el"><i class="vdot"></i>Election ’27</button>
   <button type="button" role="tab" data-tab="local" aria-selected="false">📍 <span id="tabLoc">Local</span></button>
+  <button type="button" role="tab" data-tab="jobs" aria-selected="false">💼 Jobs</button>
 </nav>
 <button class="fbar" id="fbar" type="button" hidden aria-label="Football scores"><span class="fb-l">⚽</span><span class="fb-run" id="fbRun"></span><span class="fb-go">›</span></button>
 <div class="fbub" id="fbub" hidden role="button" tabindex="0" aria-label="Live match score"><span class="fbx" id="fbx" aria-label="Hide">×</span><div class="fbt1"><i></i>LIVE · FOOTBALL<span class="fbbr">swipe2news<u>.</u></span></div><b id="fbS"></b><em id="fbN"></em><span class="fbs"><img src="/art/logo.svg" alt="Swipe2News"></span></div>
@@ -369,7 +382,7 @@ const saveM=()=>{ M.hist=M.hist.slice(-150); const cut=Date.now()-7*864e5; for(c
 let SAVED=LS.get('saved',[]), FS=LS.get('fs',16), NAME=LS.get('name',''), STATE=LS.get('state',''), UNREAD=LS.get('unread',true);
 document.documentElement.style.setProperty('--fs',FS+'px');
 
-const isNews=s=>!!s&&!s.greet&&!s.svc&&!s.elec&&!s.pick;
+const isNews=s=>!!s&&!s.greet&&!s.svc&&!s.elec&&!s.pick&&!s.job&&!s.jobhead;
 const ELX=/\b(INEC|elections?|electoral|2027 polls?|governorship|presidential (poll|race|candidate|election)|primar(y|ies)|PVCs?|voters?|BVAS|IReV|campaigns?|running mate|manifesto)\b/i;
 const isElec=s=>(s.sec||[]).includes('election')||ELX.test((s.h||'')+' '+(s.p||''));
 let JOBS=[], JUP='';
@@ -384,6 +397,8 @@ const inState=s=>STATE&&((s.loc||'')+' '+(s.cat||'')+' '+(s.h||'')).toLowerCase(
 function build(keep){
   const cur=keep&&list[i]&&isNews(list[i])?sid(list[i]):'';
   if(TAB==='elec'){ let L=ALL.filter(isElec); list=[{elec:1}].concat(L); i=cur?Math.max(0,list.findIndex(s=>isNews(s)&&sid(s)===cur)):0; return; }
+  if(TAB==='jobs'){ const G=JOBS.filter(j=>j.gov), O=JOBS.filter(j=>!j.gov), L=[]; for(let a=0,b=0;a<G.length||b<O.length;){ if(a<G.length) L.push(G[a++]); for(let k=0;k<3&&b<O.length;k++) L.push(O[b++]); }
+    list=[{jobhead:1}].concat(L.map(j=>({job:j}))); i=0; if(!JOBS.length) loadJobs(); return; }
   if(TAB==='local'){ const L=STATE?ALL.filter(inState):[]; list=L.length?L:[{pick:STATE?'none':'choose'}]; i=cur?Math.max(0,list.findIndex(s=>isNews(s)&&sid(s)===cur)):0; return; }
   let L=sec==='all'?ALL.slice():ALL.filter(s=>(s.sec||[]).includes(sec));
   if(STATE){ const a=L.filter(inState), b=L.filter(s=>!inState(s)); L=a.concat(b); }
@@ -434,6 +449,17 @@ function artNG(s){ const h=s.h||'', all=h+' '+(s.p||''), sens=SENS.test(h)||s.lb
   if(/\b(Federal Government|FG|minister|ministry|governor|Govt)\b/.test(h)) return 'coat-of-arms';
   return ''; }
 function card(s){
+  if(s.jobhead){ const g=JOBS.filter(j=>j.gov).length, o=JOBS.length-g;
+    return `<article class="card jcard jhead" id="card"><div class="jtop"><span class="jico">💼</span><div><b>Jobs in Nigeria</b><small>${JOBS.length?`${o} vacancies · ${g} government recruitment`:'Loading the latest vacancies…'}</small></div></div>
+      <div class="jbody"><p class="jlead">Swipe for today's jobs – one job per card.</p><ul class="jtips"><li>🏛️ <b>GOVT</b> cards are public-sector recruitment</li><li>🔗 Tap <b>View & apply</b> to open the job on its own site</li><li>⚠️ Never pay anyone to get a job</li></ul>
+      <button class="opt pri" type="button" data-svc="jobs">🔍 Search all jobs</button></div>
+      <p class="jfoot">Titles and links from MyJobMag, Hot Nigerian Jobs, Jobzilla, Jobs in Nigeria and news reports${JUP?' · updated '+esc(JUP.slice(11,16))+' WAT':''}</p></article>`; }
+  if(s.job){ const j=s.job, when=(()=>{ try{ return new Date(j.time).toLocaleString('en-GB',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Africa/Lagos'}); }catch(e){ return ''; } })();
+    const wa='https://wa.me/?text='+encodeURIComponent('💼 '+j.t+'\n'+j.url+'\n\nMore jobs on Swipe2News Nigeria: https://swipe2news.com/ng/');
+    return `<article class="card jcard" id="card"><div class="jtop"><span class="jico">${j.gov?'🏛️':'💼'}</span><div><b>${j.gov?'Government recruitment':'Job vacancy'}</b><small>${esc(j.src)}${when?' · '+esc(when):''}</small></div>${j.gov?'<span class="jgov">GOVT</span>':''}</div>
+      <div class="jbody"><h1 class="jt">${esc(j.t)}</h1>${j.co?`<p class="jco">🏢 ${esc(j.co)}</p>`:''}
+      <p class="jwarn">⚠️ Apply only on the official or trusted site. Never pay money to get a job.</p></div>
+      <div class="jacts"><a class="jgo" href="${esc(j.url)}" target="_blank" rel="noopener">View & apply ↗</a><a class="jwa" href="${wa}" target="_blank" rel="noopener">${ICO.wa} Share</a></div></article>`; }
   if(s.svc){ const T={jobs:['💼','Jobs in Nigeria','Latest vacancies and recruitment','See all jobs ›'],wx:['⛅','Weather','<span id="wxP">'+esc(STATE||'Lagos')+'</span> today','Full forecast ›'],ngn:['₦','Naira today','Exchange rates','All rates ›']}[s.svc];
     return `<article class="card scard" id="card"><div class="shd"><span class="ico">${T[0]}</span><div><b>${T[1]}</b><small>${T[2]}</small></div></div><div class="sbody" id="svcBody"><p class="sum" style="color:var(--muted)">Loading…</p></div>
       <button class="opt pri" type="button" style="margin:0 14px 14px;width:auto" data-svc="${s.svc}">${T[3]}</button></article>`; }
@@ -480,10 +506,12 @@ function show(dir){
   if(!list.length){ st.innerHTML='<div class="empty">No stories here yet – come back soon.</div>'; $('count').textContent=''; return; }
   if(i>=list.length) i=0;
   const s=list[i]; st.innerHTML=card(s); const c=$('card');
+  if(NOSLIDE){ NOSLIDE=false; dir=0; }
   if(dir){ c.style.transform=`translateX(${dir*40}px)`; c.style.opacity='.3'; requestAnimationFrame(()=>{ c.style.transform=''; c.style.opacity=''; }); }
   const n=list.filter(isNews).length, pos=list.slice(0,i+1).filter(isNews).length;
-  $('count').innerHTML=!isNews(s)?`– <small>/${n}</small>`:`${pos}<small>/${n}</small>`;
-  $('dock').style.setProperty('--prog',(n?pos/n*100:0)+'%');
+  if(TAB==='jobs'){ const jn=list.filter(x=>x.job).length, jp=list.slice(0,i+1).filter(x=>x.job).length; $('count').innerHTML=s.job?`${jp}<small>/${jn}</small>`:`– <small>/${jn}</small>`; $('dock').style.setProperty('--prog',(jn?jp/jn*100:0)+'%'); }
+  else $('count').innerHTML=!isNews(s)?`– <small>/${n}</small>`:`${pos}<small>/${n}</small>`;
+  if(TAB!=='jobs') $('dock').style.setProperty('--prog',(n?pos/n*100:0)+'%');
   $('prev').disabled=i===0; $('next').textContent=i===list.length-1?'Start again ↺':'Next ›';
   // 🏠 back to the newest story (hidden on the first card, where the moving tagline shows)
   $('mid').innerHTML=i>1?'<button class="home" id="homeB" type="button" aria-label="Back to the newest story">🏠</button>':'<span class="mq">· Know More. Scroll Less. · Your Community. Your Country. Your World.</span>';
@@ -504,19 +532,61 @@ function setTab(t){ TAB=t; tabUI(); if(t!=='you') sec='all'; build(false); show(
 tabUI();
 $('tabs').onclick=e=>{ const b=e.target.closest('[data-tab]'); if(b&&b.dataset.tab!==TAB) setTab(b.dataset.tab); };
 function go(d){ if(!list.length) return; const n=i+d; if(n<0) return; i=n>=list.length?0:n; if(n>=list.length){ build(false); } show(d); }
-function swipe(c){   // finger: touch events (a sideways move is ours, up/down stays a scroll); mouse: pointer events
-  let x0=null,y0=0,dx=0,dir='';
-  const start=(x,y,el)=>{ if(el&&el.closest('a,button,input,label')) return; x0=x; y0=y; dx=0; dir=''; };
-  const move=(x,y,ev)=>{ if(x0===null) return; dx=x-x0; const dy=y-y0;
-    if(!dir&&(Math.abs(dx)>8||Math.abs(dy)>8)) dir=Math.abs(dx)>Math.abs(dy)?'h':'v';
-    if(dir==='h'){ if(ev&&ev.cancelable) ev.preventDefault(); c.style.transition='none'; c.style.transform=`translateX(${dx*.7}px) rotate(${dx/70}deg)`; } };
-  const end=()=>{ if(x0===null) return; x0=null; c.style.transition=''; c.style.transform=''; if(dir==='h'){ if(dx<-50) go(1); else if(dx>50) go(-1); } };
+/* India-style swipe (owner, 2 Dec 2026): the card is thrown off the deck like the Telugu app –
+   ← left or ↓ down = next story, → right or ↑ up = previous story. The next card waits underneath, a soft pop + tiny vibration.
+   Works on every card (news, jobs, weather, greeting): a drag that starts on a link or button still swipes; a tap still opens it.
+   Long text inside a card scrolls first; the swipe takes over at its top/bottom edge. */
+let DBUSY=false, NOSLIDE=false, ACX=null;
+function pop(back){ try{ if(!ACX){ const A=window.AudioContext||window.webkitAudioContext; if(!A) return; ACX=new A(); } if(ACX.state==='suspended') ACX.resume();
+  const a=ACX, t=a.currentTime+.005, o=a.createOscillator(), g=a.createGain(); o.type='sine'; o.frequency.setValueAtTime(back?520:420,t); o.frequency.exponentialRampToValueAtTime(back?260:900,t+.08);
+  g.gain.setValueAtTime(.0001,t); g.gain.exponentialRampToValueAtTime(.09,t+.008); g.gain.exponentialRampToValueAtTime(.0001,t+.08); o.connect(g).connect(a.destination); o.start(t); o.stop(t+.1); }catch(e){} }
+function buzz(){ try{ navigator.vibrate&&navigator.vibrate(10); }catch(e){} }
+function throwT(el,p,axis){ el.style.transition='none'; el.style.transformOrigin='50% 120%';
+  el.style.transform=p<=0?'':(axis==='y'?`translateY(${-p*115}%) rotate(${p*4}deg)`:`translateX(${-p*118}%) rotate(${-p*16}deg)`); }
+function anim(el,from,to,axis,done){ const ms=Math.round(110+250*Math.abs(to-from)), t0=performance.now(), ease=x=>1-Math.pow(1-x,3);
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){ throwT(el,to,axis); return done(); }
+  (function step(now){ const k=Math.min(1,(now-t0)/ms); throwT(el,from+(to-from)*ease(k),axis); if(k<1) requestAnimationFrame(step); else done(); })(t0); }
+function ghostHTML(s){ return card(s).replace(/ id="/g,' data-gid="').replace('class="card','class="card ghost'); }
+function under(){ const st=$('stage'); let u=st.querySelector('.card.under'); const nx=list[(i+1)%list.length];
+  if(!nx||list.length<2){ if(u) u.remove(); return null; }
+  if(!u||u.dataset.k!==String((i+1)%list.length)){ if(u) u.remove(); st.insertAdjacentHTML('afterbegin',ghostHTML(nx).replace('card ghost','card under')); u=st.querySelector('.card.under'); u.dataset.k=String((i+1)%list.length); }
+  return u; }
+function deck(d,from,axis){ axis=axis||'x'; if(DBUSY||!list.length) return; const n=i+d;
+  if(n<0){ const c=$('card'); if(c) anim(c,from||0,0,axis,()=>{ c.style.transform=''; }); toast('This is the first story'); return; }
+  const c=$('card'); if(!c){ go(d); return; } DBUSY=true; pop(d<0); buzz();
+  if(d>0){ under(); anim(c,from||0,1,axis,()=>{ DBUSY=false; NOSLIDE=true; go(d); }); }
+  else { const st=$('stage'); st.insertAdjacentHTML('beforeend',ghostHTML(list[n])); const g=st.lastElementChild; throwT(g,from==null?1:from,axis);
+    anim(g,from==null?1:from,0,axis,()=>{ DBUSY=false; NOSLIDE=true; go(d); }); } }
+function swipe(c){ c.classList.add('top'); setTimeout(under,350);
+  const st=$('stage'); let s0=null;
+  const scroller=(el,dy)=>{ for(let n=el;n&&n!==c;n=n.parentElement){ if(n.scrollHeight>n.clientHeight+4&&/(auto|scroll)/.test(getComputedStyle(n).overflowY)){
+      const top=n.scrollTop<=0, bot=n.scrollTop+n.clientHeight>=n.scrollHeight-2; if((dy>0&&!top)||(dy<0&&!bot)) return true; } } return false; };
+  const start=(x,y,el)=>{ if(DBUSY||(el&&el.closest('input,select,textarea'))) return; s0={x,y,t:performance.now(),el,axis:'',ghost:null,p:0,fwd:true,hist:[[performance.now(),x,y]]}; };
+  const move=(x,y,ev)=>{ if(!s0) return; const dx=x-s0.x, dy=y-s0.y, now=performance.now(); s0.hist.push([now,x,y]); while(s0.hist.length>2&&now-s0.hist[0][0]>120) s0.hist.shift();
+    if(!s0.axis){ if(Math.hypot(dx,dy)<8) return; s0.axis=Math.abs(dx)>=Math.abs(dy)*0.9?'x':'y';
+      if(s0.axis==='y'&&scroller(s0.el,dy)){ s0=null; return; }        // let the text scroll
+      s0.fwd=s0.axis==='x'?dx<0:dy>0;
+      if(s0.fwd) under(); else if(i>0){ st.insertAdjacentHTML('beforeend',ghostHTML(list[i-1])); s0.ghost=st.lastElementChild; throwT(s0.ghost,1,s0.axis); } }
+    if(ev&&ev.cancelable) ev.preventDefault();
+    const size=s0.axis==='x'?c.clientWidth:c.clientHeight, dist=s0.axis==='x'?dx:dy;
+    const f=Math.max(0,Math.min(1,(s0.fwd?(s0.axis==='x'?-dist:dist):(s0.axis==='x'?dist:-dist))/size));
+    s0.p=s0.fwd?f:1-f; if(s0.fwd) throwT(c,s0.p,s0.axis); else if(s0.ghost) throwT(s0.ghost,s0.p,s0.axis); };
+  const end=(x,y)=>{ if(!s0) return; const d=s0; s0=null; if(!d.axis) return;
+    const dist=d.axis==='x'?x-d.x:y-d.y, h=d.hist[0], vel=(d.axis==='x'?x-h[1]:y-h[2])/Math.max(1,performance.now()-h[0]);
+    const go_=Math.abs(dist)>(d.axis==='x'?c.clientWidth:c.clientHeight)*0.13||(Math.abs(vel)>0.3&&Math.sign(vel)===Math.sign(dist));
+    c.dataset.dragged='1'; setTimeout(()=>{ delete c.dataset.dragged; },60);
+    if(d.fwd){ if(go_) deck(1,d.p,d.axis); else anim(c,d.p,0,d.axis,()=>{ c.style.transform=''; }); }
+    else { const g=d.ghost; if(!g){ toast('This is the first story'); return; }
+      if(go_){ DBUSY=true; pop(true); buzz(); anim(g,d.p,0,d.axis,()=>{ DBUSY=false; NOSLIDE=true; go(-1); }); }
+      else anim(g,d.p,1,d.axis,()=>g.remove()); } };
   c.addEventListener('touchstart',e=>{ const t=e.touches[0]; start(t.clientX,t.clientY,e.target); },{passive:true});
   c.addEventListener('touchmove',e=>{ const t=e.touches[0]; move(t.clientX,t.clientY,e); },{passive:false});
-  c.addEventListener('touchend',end); c.addEventListener('touchcancel',end);
+  c.addEventListener('touchend',e=>{ const t=e.changedTouches[0]; end(t.clientX,t.clientY); });
+  c.addEventListener('touchcancel',()=>{ if(s0){ const d=s0; s0=null; c.style.transform=''; if(d.ghost) d.ghost.remove(); } });
   c.addEventListener('pointerdown',e=>{ if(e.pointerType==='mouse') start(e.clientX,e.clientY,e.target); });
   c.addEventListener('pointermove',e=>{ if(e.pointerType==='mouse') move(e.clientX,e.clientY,null); });
-  c.addEventListener('pointerup',e=>{ if(e.pointerType==='mouse') end(); }); c.addEventListener('pointerleave',e=>{ if(e.pointerType==='mouse') end(); }); }
+  c.addEventListener('pointerup',e=>{ if(e.pointerType==='mouse') end(e.clientX,e.clientY); });
+  c.addEventListener('click',e=>{ if(c.dataset.dragged){ e.preventDefault(); e.stopPropagation(); } },true); }
 function jumpTo(k){ sec='all'; TAB='you'; tabUI(); let at=list.findIndex(s=>isNews(s)&&sid(s)===k); if(at<0){ const was=UNREAD; UNREAD=false; build(false); UNREAD=was; at=list.findIndex(s=>isNews(s)&&sid(s)===k); } i=Math.max(0,at); closeAll(); show(0); }
 
 /* listen (phone's own voice, English) */
@@ -692,7 +762,7 @@ async function load(){
   try{ const r=await fetch(FEED,{cache:'no-cache'}); if(!r.ok) throw 0; const d=await r.json(); try{ localStorage.setItem(KEY,JSON.stringify(d)); }catch(e){} if(!cached||cached.updated!==d.updated) use(d); }
   catch(e){ if(!cached) $('stage').innerHTML='<div class="empty">Could not load the news. Check your internet and try again.</div>'; else toast('Offline – showing saved news'); }
 }
-$('prev').onclick=()=>go(-1); $('next').onclick=()=>go(1);
+$('prev').onclick=()=>deck(-1); $('next').onclick=()=>deck(1);
 addEventListener('keydown',e=>{ if(e.key==='ArrowRight') go(1); if(e.key==='ArrowLeft') go(-1); if(e.key==='Escape'){ closeAll(); } });
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible'&&ALL.length){ build(true); show(0); } });
 
