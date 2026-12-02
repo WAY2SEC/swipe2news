@@ -587,28 +587,33 @@ function loadImg(src){ return new Promise((ok,no)=>{ const im=new Image(); im.on
 function wrap(x,txt,maxW,maxL){ const w=String(txt||'').split(/\s+/), L=[]; let line='';
   for(const word of w){ const tst=line?line+' '+word:word; if(x.measureText(tst).width>maxW&&line){ L.push(line); line=word; if(L.length===maxL) break; } else line=tst; }
   if(L.length<maxL&&line) L.push(line); if(L.length===maxL&&w.join(' ').length>L.join(' ').length) L[maxL-1]=L[maxL-1].replace(/\s*\S*$/,'')+'…'; return L; }
-async function storyImage(s){
-  const W=1080,H=1350,c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
+async function storyImage(s){   // 9:16 story picture (owner, 2 Dec 2026): photo · Swipe2News bar · headline + summary
+  const W=1080,H=1920,c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
   try{ await document.fonts.ready; }catch(e){}
   x.fillStyle='#FFFDF5'; x.fillRect(0,0,W,H);
   const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), src=own?'/art/ng/'+s.pic+'.jpg':(LK?'/art/ng/lib/'+LK+'.jpg':'');
-  const PH=560;
-  if(src){ try{ const im=await loadImg(src); const r=Math.max(W/im.width,PH/im.height), iw=im.width*r, ih=im.height*r;
-      if(LIB_LOGO.has(LK)){ x.fillStyle='#FFFDF5'; x.fillRect(0,0,W,PH); const r2=Math.min(W*.8/im.width,PH*.85/im.height); x.drawImage(im,(W-im.width*r2)/2,(PH-im.height*r2)/2,im.width*r2,im.height*r2); }
-      else { x.save(); x.beginPath(); x.rect(0,0,W,PH); x.clip(); x.drawImage(im,(W-iw)/2,(PH-ih)*.3,iw,ih); x.restore(); } }catch(e){ x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); } }
-  else { x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); try{ const lg=await loadImg('/icon-512.png'); x.drawImage(lg,W/2-110,PH/2-110,220,220); }catch(e){} }
+  const PH=820;
+  if(src){ try{ const im=await loadImg(src);
+      if(LIB_LOGO.has(LK)){ x.fillStyle='#FFFDF5'; x.fillRect(0,0,W,PH); const r2=Math.min(W*.75/im.width,PH*.8/im.height); x.drawImage(im,(W-im.width*r2)/2,(PH-im.height*r2)/2,im.width*r2,im.height*r2); }
+      else { const r=Math.max(W/im.width,PH/im.height), iw=im.width*r, ih=im.height*r; x.save(); x.beginPath(); x.rect(0,0,W,PH); x.clip(); x.drawImage(im,(W-iw)/2,(PH-ih)*.3,iw,ih); x.restore(); } }
+    catch(e){ x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); } }
+  else { x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); try{ const lg=await loadImg('/icon-512.png'); x.drawImage(lg,W/2-140,PH/2-140,280,280); }catch(e){} }
   const cr=own?s.cr:(LK?(LIB_AI.has(LK)?'AI-made picture':LIB_LOGO.has(LK)?'':'File photo'):'');
-  if(cr){ x.font='600 24px "Noto Sans",sans-serif'; const tw=x.measureText(cr).width; x.fillStyle='rgba(0,0,0,.5)'; x.fillRect(W-tw-56,24,tw+32,44); x.fillStyle='#fff'; x.fillText(cr,W-tw-40,55); }
-  let y=PH+70; x.fillStyle='#4A0E3F'; x.font='800 28px Outfit,"Noto Sans",sans-serif';
-  const meta=[String(s.cat||'Nigeria').replace(/^Nigeria\s*·\s*/,'')||'Nigeria', when(s)].join('  ·  '); x.fillText(meta.toUpperCase(),60,y); y+=26;
-  x.fillStyle='#202124'; x.font='800 56px Outfit,"Noto Sans",sans-serif'; for(const l of wrap(x,s.h,W-120,3)){ y+=66; x.fillText(l,60,y); }
-  y+=26; x.fillStyle='#3b3b3b'; x.font='400 34px "Noto Sans",sans-serif'; for(const l of wrap(x,s.p,W-120,(H-170-y)/48|0)){ y+=48; x.fillText(l,60,y); }
-  x.fillStyle='#777'; x.font='600 26px "Noto Sans",sans-serif'; x.fillText('Source: '+(s.src||''),60,H-150);
-  x.fillStyle='#4A0E3F'; x.fillRect(0,H-118,W,118);
-  try{ const lg=await loadImg('/icon-192.png'); x.drawImage(lg,50,H-98,78,78); }catch(e){}
-  x.fillStyle='#FFFDF5'; x.font='800 46px Outfit,sans-serif'; x.fillText('swipe2news',148,H-52); const sw=x.measureText('swipe2news').width; x.fillStyle='#F5A23A'; x.fillText('.',148+sw,H-52);
-  x.font='600 24px Outfit,sans-serif'; x.fillText('Know More. Scroll Less.',150,H-22);
-  x.font='800 26px Outfit,sans-serif'; const lt='swipe2news.com/ng', lw=x.measureText(lt).width; x.fillStyle='#0E7A3E'; x.fillRect(W-lw-90,H-88,lw+40,58); x.fillStyle='#fff'; x.fillText(lt,W-lw-70,H-50);
+  if(cr){ x.font='600 26px "Noto Sans",sans-serif'; const tw=x.measureText(cr).width; x.fillStyle='rgba(0,0,0,.5)'; x.fillRect(W-tw-60,28,tw+34,48); x.fillStyle='#fff'; x.fillText(cr,W-tw-43,61); }
+  // Swipe2News bar right after the picture
+  const BY=PH, BH=130; x.fillStyle='#4A0E3F'; x.fillRect(0,BY,W,BH); x.fillStyle='#F5A23A'; x.fillRect(0,BY+BH-6,W,6);
+  try{ const lg=await loadImg('/icon-192.png'); x.drawImage(lg,50,BY+24,82,82); }catch(e){}
+  x.fillStyle='#FFFDF5'; x.font='800 50px Outfit,sans-serif'; x.fillText('swipe2news',152,BY+72); const sw=x.measureText('swipe2news').width; x.fillStyle='#F5A23A'; x.fillText('.',152+sw,BY+72);
+  x.font='600 25px Outfit,sans-serif'; x.fillText('Know More. Scroll Less.',154,BY+106);
+  x.font='800 26px Outfit,sans-serif'; const lt='NIGERIA', lw=x.measureText(lt).width; x.fillStyle='#0E7A3E'; x.fillRect(W-lw-100,BY+38,lw+50,52); x.fillStyle='#fff'; x.fillText(lt,W-lw-75,BY+73);
+  // story text
+  let y=BY+BH+80; x.fillStyle='#4A0E3F'; x.font='800 30px Outfit,"Noto Sans",sans-serif';
+  x.fillText([String(s.cat||'Nigeria').replace(/^Nigeria\s*·\s*/,'')||'Nigeria', when(s)].join('  ·  ').toUpperCase(),60,y); y+=20;
+  x.fillStyle='#202124'; x.font='800 64px Outfit,"Noto Sans",sans-serif'; for(const l of wrap(x,s.h,W-120,4)){ y+=76; x.fillText(l,60,y); }
+  y+=34; x.fillStyle='#3b3b3b'; x.font='400 38px "Noto Sans",sans-serif'; for(const l of wrap(x,s.p,W-120,Math.max(2,(H-190-y)/56|0))){ y+=56; x.fillText(l,60,y); }
+  x.fillStyle='#e8dccb'; x.fillRect(60,H-150,W-120,2);
+  x.fillStyle='#777'; x.font='600 28px "Noto Sans",sans-serif'; x.fillText('Source: '+(s.src||''),60,H-96);
+  x.fillStyle='#4A0E3F'; x.font='800 30px Outfit,sans-serif'; const u='swipe2news.com/ng'; x.fillText(u,W-60-x.measureText(u).width,H-96);
   return new Promise(r=>c.toBlob(r,'image/jpeg',.86)); }
 window.__storyImg=async k=>{ const s=ALL[k]; const b=await storyImage(s); return await new Promise(r=>{ const fr=new FileReader(); fr.onload=()=>r(fr.result); fr.readAsDataURL(b); }); };
 async function waPhoto(s,e){
