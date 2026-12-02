@@ -87,7 +87,7 @@ setTimeout(chk,2000);document.addEventListener('visibilitychange',function(){if(
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <!-- 27 Nov 2026: fonts no longer block the app from starting (slow networks waited 12 s+ on the font file); text shows in the phone font, then switches -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"></noscript>
 <style>
 @font-face{font-family:'Archivo Black';src:url(/tools/fonts/Outfit-ExtraBold.ttf) format('truetype');font-display:swap}
 /* ===== tokens: Editorial White (light) / Midnight Pro (dark) ===== */
@@ -802,7 +802,6 @@ html.rdr #feed:has(>.ssr)::after{content:'Know More. Scroll Less.';position:abso
 .s2n .bnr .aquiet{position:absolute;inset:0;pointer-events:none;background:radial-gradient(62% 55% at 100% 0,rgba(46,8,39,.86),rgba(46,8,39,.5) 45%,rgba(46,8,39,0))}
 .s2n .bnr img.aob{width:34%!important;max-height:28%!important;top:14%!important;right:8px!important}
 /* number-led header: nothing to illustrate, so a shorter header with a bigger number */
-.story.s2n.numled>.panel.bnr{flex:0 0 auto!important;min-height:150px!important;max-height:190px!important}
 .s2n.numled .bkw .stat{font-size:40px!important}.story.s2n.numled>.text{flex:1 1 auto!important}.s2n.numled .bkw{background:none!important}
 .s2n .bnr img.ahero{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);width:82%;max-height:62%;object-fit:contain;filter:drop-shadow(0 12px 16px rgba(0,0,0,.45));pointer-events:none}
 .s2n .bnr img.awx{width:70%;max-height:50%;top:40%}
@@ -958,15 +957,12 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .s2n .bnr img.ph,.s2n .bnr img.art2,.s2n .bnr img.aland,.s2n .bnr img.adim{object-fit:contain!important;object-position:50% 50%!important;transform:none!important}
 .story.s2n.hasph>.panel.bnr,.s2n.hasph .bnr{background:#4A0E3F!important}
 /* picture 42% / news 58% (reviewer, 14 Nov 2026): picture = half the card, text = the other half */
-.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.panel.bnr{flex:0 0 36%!important;height:36%!important;min-height:36%!important;max-height:36%!important}
-.story.s2n.numled>.panel.bnr{flex:0 0 36%!important;min-height:36%!important;max-height:36%!important}
 .story.s2n.numled>.text{flex:1 1 0!important}
 .s2n.numled .bkw .stat,.s2n.numled .bkw .statl{font-size:26px!important}
 .story.s2n>.text{flex:1 1 0!important;min-height:0}
 /* in the 50/50 card the picture has room: the number line and the swipe bar always stay; only the summary gets shorter */
 .story.s2n.t4 .cfoot{display:flex!important}
 .story.s2n.t4 .bkw .stat,.story.s2n.t4 .bkw .statl{display:block!important}
-.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:16px;line-height:1.55}
 .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .kpts{display:none!important}
 .s2n.sjob .jd{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:2px 0 0;font-size:14px;line-height:1.45}.s2n.sjob .jd dt{color:#6B5A63;font-weight:700;white-space:nowrap}.s2n.sjob .jd dd{margin:0;color:#202124;font-weight:600;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .s2n .cacts.jacts{display:flex!important;align-items:center;gap:6px;margin:8px 10px 0;padding:6px 6px 6px 8px!important;border:1px solid #EADBE4!important;border-radius:20px;background:#FBF4F8}
@@ -992,7 +988,6 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.spacer{display:none!important}
 .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi) .bnr img.ahero{width:92%!important;max-height:72%!important;top:46%!important}
 .story.s2n .cfoot>span{white-space:nowrap}
-@media (max-height:780px){.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:15px;line-height:1.5}.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text{gap:5px!important;padding-top:10px!important}}
 @media (min-width:380px){.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text>.ctxrow{align-self:flex-end;margin-top:calc(-1 * (19px + 7px));line-height:19px}}
 
 /* Previous/Next in the bottom bar (live); Home button + Today-for-you sheet (live) */
@@ -1457,14 +1452,8 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 
 /* owner 1 Dec 2026: no heading on the photo, bigger story text, one link (source + full story), no empty gap above the buttons */
 .story.s2n.hasph .bkw .stat,.story.s2n.hasph .bkw .statl{display:none!important}
-.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:18px!important;line-height:1.58!important}
-@media (max-height:780px){.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:17px!important;line-height:1.52!important}}
-:root[data-fsz="s"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:16.5px!important}
-:root[data-fsz="l"] .story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{font-size:21px!important}
 .story.s2n .text .more{display:none!important}
-.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .sum{text-align:justify;text-justify:inter-word;hyphens:none;text-wrap:pretty}
 .s2n .srow:has(.srcfull) .aic .ail{display:none!important}.s2n .srow:has(.srcfull) .aic .ais{display:inline!important}.s2n .srow:has(.srcfull) .srcb>small{flex:none}
-.story.s2n:not(.promo2):not(.house):not(.locq):not(.mandi)>.text .srow{margin-top:auto!important;padding-top:6px}
 .s2n .srcb{display:flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto}
 .s2n .srcb .srcfull{display:flex;align-items:center;gap:8px;min-width:0;text-decoration:none;color:#4A0E3F}
 .s2n .srcb .srcfull .sn{color:inherit;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;font-weight:800;text-decoration:underline;text-underline-offset:3px}
@@ -1504,6 +1493,50 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .s2n .text .gapad .spb.mini .spi{width:24px;height:24px;font-size:13px;border-radius:7px}
 .s2n .text .gapad .spb.mini .spt b{font-size:12.5px;line-height:1.25}
 .s2n .text .gapad .spb.mini .spc{padding:5px 8px;font-size:11px}
+</style>
+<style id="news-card-design-system">
+/* ==========================================================================
+   Swipe2News™ News Card Design System V1.0 — LOCKED (owner approval 2 Dec 2026)
+   Single source of truth for every news card (.story.nc). Rules: NEWS_CARD_DESIGN_SYSTEM.md
+   Do not change any value here without the owner's explicit approval of a preview.
+   ========================================================================== */
+:root{
+  --nc-k:1;                                     /* reader text size: aA small .9 · normal 1 · large 1.15 */
+  --nc-font:'Noto Sans Telugu','Nirmala UI','Gautami',sans-serif;
+  --nc-h:1.375rem; --nc-hw:600; --nc-hl:1.5;    /* Telugu headline 22px / 600 / 1.5 */
+  --nc-b:1.125rem; --nc-bl:1.65;                /* Telugu body 18px / 400 / 1.65 */
+  --nc-m:.8125rem;                              /* Telugu source + time 13px */
+  --nc-pad:18px; --nc-img-gap:14px; --nc-cat-gap:8px; --nc-h-gap:12px; --nc-b-gap:12px; --nc-src-gap:12px;
+  --nc-ink:#202124; --nc-body:#2E2E33; --nc-muted:#5F5A62; --nc-paper:#FFFDF5;
+}
+:root[lang="en"],.story.nc .text[lang="en"]{--nc-font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans',sans-serif;--nc-h:1.3125rem;--nc-hl:1.35;--nc-b:1.0625rem;--nc-bl:1.55;--nc-m:.75rem}
+:root[lang="hi"],.story.nc .text[lang="hi"]{--nc-font:'Noto Sans Devanagari','Noto Sans',sans-serif}
+:root[lang="ta"],.story.nc .text[lang="ta"]{--nc-font:'Noto Sans Tamil','Noto Sans',sans-serif}
+:root[lang="kn"],.story.nc .text[lang="kn"]{--nc-font:'Noto Sans Kannada','Noto Sans',sans-serif}
+:root[data-fsz="s"]{--nc-k:.9}
+:root[data-fsz="l"]{--nc-k:1.15}
+:root[data-theme="dark"]{--nc-ink:#F1ECE2;--nc-body:#E4DCD0;--nc-muted:#B9AAB3;--nc-paper:var(--card)}
+/* picture: fixed 3:2 box, space reserved before the image loads */
+.story.nc>.panel.bnr{flex:none!important;box-sizing:border-box!important;width:100%;aspect-ratio:3/2;height:auto!important;min-height:0!important;max-height:none!important}
+/* reading area: takes the rest of the card and scrolls; text never shrinks, is never cut, never sits under the bottom bar */
+.story.nc>.spacer{display:none!important}
+.story.nc>.text{flex:1 1 auto!important;min-height:0!important;overflow-y:auto!important;overscroll-behavior:contain;scrollbar-width:none;padding:var(--nc-img-gap) var(--nc-pad) 12px!important;gap:0!important;font-family:var(--nc-font)}
+.story.nc>.text::-webkit-scrollbar{display:none}
+.story.nc>.text>.meta{margin:0 0 var(--nc-cat-gap)!important}
+.story.nc>.text>h2{margin:0 0 6px!important;font-family:var(--nc-font)!important;font-size:calc(var(--nc-h) * var(--nc-k))!important;font-weight:var(--nc-hw)!important;font-style:normal!important;line-height:var(--nc-hl)!important;letter-spacing:normal!important;word-spacing:normal!important;text-align:left!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;display:block!important;-webkit-line-clamp:unset!important;max-height:none!important;color:var(--nc-ink)!important;overflow-wrap:break-word}
+.story.nc>.text>.sline{margin:0 0 var(--nc-h-gap)!important;font-size:calc(var(--nc-m) * var(--nc-k))!important}
+.story.nc>.text>.sum{margin:0!important;font-family:var(--nc-font)!important;font-size:calc(var(--nc-b) * var(--nc-k))!important;font-weight:400!important;font-style:normal!important;line-height:var(--nc-bl)!important;letter-spacing:normal!important;word-spacing:normal!important;text-align:left!important;text-justify:auto!important;hyphens:manual!important;white-space:normal!important;display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;max-height:none!important;color:var(--nc-body)!important;opacity:1!important;overflow-wrap:break-word}
+.story.nc>.text>.sum *{font:inherit!important;color:inherit!important}
+.story.nc>.text>.w3l,.story.nc>.text>.w3,.story.nc>.text>.kpts,.story.nc>.text>.docbtn{margin-top:var(--nc-b-gap)!important}
+.story.nc>.text>.sum+.w3l{margin-bottom:0!important}
+.story.nc>.text .more{display:none!important}
+.story.nc>.text>.srow{margin:var(--nc-b-gap) 0 0!important;flex:none}
+.story.nc>.text>.srow .srcb,.story.nc>.text>.srow .srcb a,.story.nc>.text>.srow .srcb small{font-size:calc(var(--nc-m) * var(--nc-k))!important}
+.story.nc>.text>.rpt{margin-top:var(--nc-src-gap)!important;flex:none}
+.story.nc>.text>.gapad{margin-top:var(--nc-src-gap);flex:none}
+/* more text below: a soft fade at the bottom of the reading area, so nothing looks cut */
+.story.nc>.text.ncmore::after{content:"";position:sticky;bottom:-12px;display:block;flex:none;height:30px;margin:-30px calc(-1 * var(--nc-pad)) -12px;background:linear-gradient(rgba(255,253,245,0),var(--nc-paper));pointer-events:none}
+:root[data-theme="dark"] .story.nc>.text.ncmore::after{background:linear-gradient(rgba(28,18,25,0),var(--nc-paper))}
 </style>
 </head>
 <body>
@@ -2481,6 +2514,8 @@ function footHTML(){ return NAV?dockHTML():navFootHTML(); }
 function footHTMLold(){ const l=LG(); return `<div class="cfoot"><span>Know More<i class="kd">.</i> Scroll Less<i class="kd">.</i></span><button class="pnext sw" type="button"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><b class="swl">${esc({te:'తర్వాత వార్త కోసం స్వైప్ చేయండి',en:'Swipe left for next story',hi:'अगली खबर के लिए स्वाइप करें'}[l])}</b><b class="sws">${esc({te:'స్వైప్ చేయండి',en:'Swipe left',hi:'स्वाइप करें'}[l])}</b></button></div>`; }
 const W3TX={te:{wh:'ఏం జరిగింది',why:'ఎందుకు ముఖ్యం',nx:'తర్వాత ఏంటి'},en:{wh:'What happened',why:'Why it matters',nx:'What next'},hi:{wh:'क्या हुआ',why:'क्यों अहम',nx:'आगे क्या'}};
 const W3=k=>(W3TX[TLG()?'en':LG()]||W3TX.te)[k];
+/* News Card Design System V1.0: plain text only on news cards – no HTML tags, inline styles, manual line breaks or extra spaces from the feed */
+function ncTx(x){ return String(x==null?'':x).replace(/<[^>]*>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/[\u00A0\u2000-\u200A\u202F\u205F\u3000]/g,' ').replace(/\s+/g,' ').trim(); }
 function cardHTML(s,i){
   if(s.kind==='promo') return promoHTML(s,i);
   if(s.kind==='job') return jobHTML(s,i);
@@ -2493,7 +2528,7 @@ function cardHTML(s,i){
   const where=[...new Set([s.loc, s.place&&s.place!=='TS'&&s.place!=='IN' ? placeName(s.place) : (s.st&&s.st!=='TG'&&s.st!=='IN' ? placeLabel('st-'+s.st) : '')].filter(Boolean).map(x=>String(x).replace(/^మొత్తం\s*/,'')).map(locTx))].filter(Boolean).join(', '); // 'మొత్తం ఆంధ్రప్రదేశ్' was cut to 'మొత్తం ఆంధ్రప్రదే' on small screens
   const ph = !!(storyPhoto(s)||artImg(s));
   const read = /^https?:\/\//.test(s.url||'') ? `<a class="read" href="${esc(s.url)}" target="_blank" rel="noopener">${U('full')}</a>` : '';
-  return `<article class="story s2n${ph?' hasph':''}${(()=>{const a=!storyPhoto(s)&&artPlan(s);return a&&a.m==='plain'&&!a.obj?' numled':''})()}" aria-label="${U('news')} ${i+1}" style="--hl:#4A0E3F;--hl-ink:#4A0E3F">
+  return `<article class="story s2n nc${ph?' hasph':''}${(()=>{const a=!storyPhoto(s)&&artPlan(s);return a&&a.m==='plain'&&!a.obj?' numled':''})()}" aria-label="${U('news')} ${i+1}" style="--hl:#4A0E3F;--hl-ink:#4A0E3F">
   <div class="panel bnr">
     ${sceneSVG(s,'scene')}${Array.isArray(s.imgs)&&s.imgs.length>1?`<div class="gal" data-n="${s.imgs.length}">${s.imgs.filter(u=>/^photos\/[\w.-]+\.(jpe?g|png|webp)$/.test(u)).map((u,k)=>`<img src="/${esc(u)}" alt="" class="${k?'':'on'}" draggable="false"${k?' loading="lazy" fetchpriority="low" decoding="async"':''}>`).join('')}<div class="gdots">${s.imgs.map((u,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div><span class="gcnt">1/${s.imgs.length}</span></div>`:''}${/^videos\/[\w.-]+\.mp4$/.test(s.vid||'')?`<button class="vplay" type="button" data-vid="${esc(s.vid)}" aria-label="వీడియో చూడండి"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg><span>వీడియో చూడండి</span></button>`:''}
     <div class="ptop"><span class="bchip">${s.brk?'🔴 BREAKING · ':''}${esc(s.cat||U('news'))}</span></div>
@@ -2503,9 +2538,9 @@ function cardHTML(s,i){
   </div>
   <div class="text"${s._lang?` lang="${s._lang}"`:''}>
     <div class="meta"><span><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>${readMins(s)} ${U('min')}</span>${where?`<span class="mloc"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>${esc(where)}</span>`:''}<button class="tsz" type="button" aria-label="అక్షరాల సైజు · Text size">aA</button><button class="lis" type="button"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>${U('listen')} ${listenSecs(s)}</button></div>
-    <h2 class="${(s.h||'').length<=45?'hs':(s.h||'').length<=75?'hm':'hl'}">${esc(s.h)}</h2>
+    <h2 class="${(s.h||'').length<=45?'hs':(s.h||'').length<=75?'hm':'hl'}">${esc(ncTx(s.h))}</h2>
     <div class="sline">${(s.d||s.t)?`<span class="stime"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>${whenTxt(s)}</span>`:''}</div>${ctxLabel(s)?`<div class="ctxrow">${ctxLabel(s)}</div>`:''}
-    ${(s.why||s.next)?`<div class="w3l">${esc(W3('wh'))}</div>`:''}<p class="sum">${esc(s.p)}</p>${s.doc?`<a class="docbtn" href="${esc(s.doc)}" download target="_blank" rel="noopener">📋 ${esc(((LG()!=='te'&&(s._orig||s)[LG()]&&(s._orig||s)[LG()].docl)||(s._orig||s).docl)||({te:'పూర్తి టైమ్ టేబుల్ · డౌన్‌లోడ్',en:'Full timetable · Download',hi:'पूरी समय-सारणी · डाउनलोड'})[LG()]||'Full timetable · Download')}</a>`:''}${s.why?`<div class="w3 why"><b>${esc(W3('why'))}</b><span>${esc(s.why)}</span></div>`:''}${s.next?`<div class="w3 nx"><b>${esc(W3('nx'))}</b><span>${esc(s.next)}</span></div>`:''}<a class="more" hidden href="/s/${sid(s)}">${esc({te:'పూర్తిగా చదవండి ›',en:'Read more ›',hi:'पूरा पढ़ें ›'}[LG()]||'')}</a>${Array.isArray(s.pts)&&s.pts.length?`<ul class="kpts">${s.pts.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${corrNote(s)}
+    ${(s.why||s.next)?`<div class="w3l">${esc(W3('wh'))}</div>`:''}<p class="sum">${esc(ncTx(s.p))}</p>${s.doc?`<a class="docbtn" href="${esc(s.doc)}" download target="_blank" rel="noopener">📋 ${esc(((LG()!=='te'&&(s._orig||s)[LG()]&&(s._orig||s)[LG()].docl)||(s._orig||s).docl)||({te:'పూర్తి టైమ్ టేబుల్ · డౌన్‌లోడ్',en:'Full timetable · Download',hi:'पूरी समय-सारणी · डाउनलोड'})[LG()]||'Full timetable · Download')}</a>`:''}${s.why?`<div class="w3 why"><b>${esc(W3('why'))}</b><span>${esc(s.why)}</span></div>`:''}${s.next?`<div class="w3 nx"><b>${esc(W3('nx'))}</b><span>${esc(s.next)}</span></div>`:''}<a class="more" hidden href="/s/${sid(s)}">${esc({te:'పూర్తిగా చదవండి ›',en:'Read more ›',hi:'पूरा पढ़ें ›'}[LG()]||'')}</a>${Array.isArray(s.pts)&&s.pts.length?`<ul class="kpts">${s.pts.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${corrNote(s)}
     <div class="srow">${aiChip()}<span class="srcb"><small>${esc({te:'మూలం:',en:'Source:',hi:'स्रोत:'}[LG()]||'Source:')}</small><span class="srcfull">${/^https?:\/\//.test(s.url||'')?`<a class="sn" href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.src)}</a>`:`<span class="sn">${esc(s.src)}</span>`}<a class="fn" href="/s/${sid(s)}.html">${esc({te:'పూర్తి వార్త',en:'Full story',hi:'पूरी खबर'}[LG()]||'Full story')} <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></span></span></div>
     <a class="rpt" href="/trust.html?ref=S2N-${esc(sid(s))}&h=${encodeURIComponent(s.h||'')}&u=${encodeURIComponent(storyLink(s))}#grievance">⚠️ ${esc({te:'తప్పు ఉందా? తెలియజేయండి',en:'Spotted a mistake? Tell us',hi:'गलती दिखी? बताएँ'}[LG()]||'తప్పు ఉందా? తెలియజేయండి')}</a>
   </div>
@@ -2587,20 +2622,25 @@ function sumAlign(sm,over){ if(!sm||!sm.textContent.trim()||!sm.clientWidth) ret
 /* owner 1 Dec 2026: when a story card still has empty space under the text, it shows a "promote your business / contact us"
    bar there (paid ads for the reader's district come first, when there are any). Nothing is shown when there is no room. */
 function gapAd(c,tx,over){ const old=tx.querySelector('.gapad'); if(old) old.remove(); const C=CONFIG.SPACE; if(!C||!C.on) return;
-  const sr=tx.querySelector('.srow'); if(!sr||!sr.previousElementSibling) return;
-  let prev=sr.previousElementSibling; while(prev&&(prev.hidden||getComputedStyle(prev).display==='none')) prev=prev.previousElementSibling; if(!prev) return;
-  const free=sr.getBoundingClientRect().top-prev.getBoundingClientRect().bottom-8; if(free<40) return;
+  const nc=c.classList.contains('nc'); const sr=tx.querySelector('.srow'); let free;
+  if(nc){ /* V1.0 card: the bar goes at the end of the reading area, only into real empty space – it never pushes the story into scrolling */
+    if(tx.scrollHeight>tx.clientHeight+1) return; free=tx.clientHeight-tx.scrollHeight-12; }
+  else { if(!sr||!sr.previousElementSibling) return;
+    let prev=sr.previousElementSibling; while(prev&&(prev.hidden||getComputedStyle(prev).display==='none')) prev=prev.previousElementSibling; if(!prev) return;
+    free=sr.getBoundingClientRect().top-prev.getBoundingClientRect().bottom-8; }
+  if(free<40) return;
   const i=LIST.indexOf(LIST.find((x,k)=>cards[k]===c)), s=LIST[i]||{}; const pl=(prefs&&prefs.place)||'', now=Date.now();
   const ads=(C.ADS||[]).filter(a=>(!a.until||now<new Date(a.until+'T23:59:59+05:30').getTime())&&(!a.places||!a.places.length||a.places.includes(pl)||a.places.includes(s.place)));
   /* never next to sad or sensitive news: deaths, crime, accidents, disasters, court, fraud */
   const sx=[s.cat,s.h,s.pic,s.en&&s.en.h,s.en&&s.en.cat].join(' ');
   if(/మృతి|మరణ|హత్య|నేరం|ప్రమాద|ఆత్మహత్య|అత్యాచార|దాడి|అరెస్ట్|మోసం|కోర్టు|వరద|తుపాను|విషాద|condolence|crime|court|cyber|death|dead|died|killed|murder|accident|suicide|rape|assault|arrest|fraud|flood|cyclone|मौत|हत्या|हादसा|अपराध|गिरफ्तार/i.test(sx)) return;
   const p=ads.length?{paid:ads[(i>>1)%ads.length]}:{k:'gap'};
-  const w=document.createElement('div'); w.className='gapad'; w.style.height=Math.min(free,132)+'px'; sr.before(w);
+  const w=document.createElement('div'); w.className='gapad'; w.style.height=Math.min(free,132)+'px'; if(nc) tx.append(w); else sr.before(w);
   let ok=false; for(const size of ['full','slim','mini']){ w.style.height=Math.min(free,132)+'px'; w.innerHTML=spaceHTML(p,size); const el=w.firstElementChild; if(el.scrollHeight>el.offsetHeight+1) continue; w.style.height=el.offsetHeight+'px'; if(!(over&&over())){ ok=true; break; } }
   if(!ok){ w.remove(); return; }
   const a=w.querySelector('a'); if(a) a.addEventListener('click',()=>{ try{ window.gtag&&gtag('event','space_click',{space:p.paid?'ad:'+p.paid.id:'gap',at:'story'}); }catch(_){} }); }
-function oneLine(c){ const h=c.querySelector('.s2n .text h2'); if(!h) return; h.style.fontSize=''; h.classList.add('one');
+function oneLine(c){ const h=c.querySelector('.s2n .text h2'); if(!h) return; h.style.fontSize='';
+  if(c.classList.contains('nc')){ h.classList.remove('one','two'); return; } /* V1.0: headlines wrap naturally, never shrink */ h.classList.add('one');
   let f=parseFloat(getComputedStyle(h).fontSize); const w=h.clientWidth; if(!w) return;
   while(h.scrollWidth>w&&f>18){ f-=0.5; h.style.fontSize=f+'px'; }
   h.classList.remove('two'); if(h.scrollWidth>w+1){ h.classList.remove('one'); h.classList.add('two'); h.style.fontSize='20px'; } /* text standard 1 Dec 2026: a headline is never cut with "…" */
@@ -2628,11 +2668,27 @@ function dlyFit(c){ const b=c.querySelector('.dbody'); if(!b) return; const els=
 function locFit(c){ const m=c.querySelector('.s2n .text .meta'); if(!m) return; m.querySelectorAll('span').forEach(sp=>{ if(!sp.querySelector('circle[r="2.5"]')) return; sp.style.display=''; if(sp.scrollWidth>sp.clientWidth+1||sp.getBoundingClientRect().right>m.getBoundingClientRect().right+1) sp.style.display='none'; }); }
 function srcFit(c){ const r=c.querySelector('.s2n .srow'); if(!r) return; r.classList.remove('tight','tight2'); const a=r.querySelector('.srcb a,.srcb b'); const cut=()=>a&&a.scrollWidth>a.clientWidth+1; if(cut()) r.classList.add('tight'); if(cut()){ r.classList.remove('tight'); r.classList.add('tight2'); } }
 function phShape(c){ c.querySelectorAll('.bnr img.ph').forEach(im=>{ const go=()=>{ const b=im.parentElement.getBoundingClientRect(); if(!im.naturalWidth||!b.height) return; const tall=im.naturalWidth/im.naturalHeight < b.width/b.height; im.classList.toggle('tall',tall); im.classList.toggle('wide',!tall); }; if(im.complete) go(); else im.addEventListener('load',go,{once:true}); }); }
+/* News Card Design System V1.0 (locked): the summary is shown in full at the approved size – never resized, justified,
+   letter-spaced or cut. Longer stories scroll inside the reading area. Optional extras show only when they fit. */
+function ncMore(tx){ if(tx) tx.classList.toggle('ncmore', tx.scrollTop+tx.clientHeight < tx.scrollHeight-2); }
+function ncFit(c){ const tx=c.querySelector('.text'); if(!tx) return;
+  c.classList.remove('t1','t2','t3','t4','f60'); oneLine(c); srcFit(c); statFit(c); locFit(c);
+  const bn=c.querySelector('.panel.bnr'); if(bn){ ['min-height','max-height','flex'].forEach(k=>bn.style.removeProperty(k)); }
+  const sm=tx.querySelector('.sum'); if(sm){ if(sm.dataset.full) sm.textContent=sm.dataset.full;
+    ['font-size','line-height','letter-spacing','display','overflow','-webkit-line-clamp','-webkit-box-orient'].forEach(k=>sm.style.removeProperty(k)); sm.style.webkitLineClamp=''; }
+  const mo=tx.querySelector('.more'); if(mo) mo.hidden=true;
+  const over=()=>tx.scrollHeight>tx.clientHeight+1;
+  const ex=['.kpts','.w3.nx','.w3.why','.w3l'].map(q=>tx.querySelector(q)).filter(Boolean); /* least important first */
+  ex.forEach(e=>e.style.display=''); for(const e of ex){ if(!over()) break; e.style.display='none'; }
+  try{ gapAd(c,tx,over); }catch(e){}
+  ncMore(tx);
+  if(c===cards[cur] && window.fsPlace) setTimeout(fsPlace,0); }
 function fit(c){ // make the card fit the screen: hide the least important parts first
   try{ c.querySelectorAll('.gapad').forEach(e=>e.remove()); }catch(e){}
   try{ phShape(c); }catch(e){}
   if(c.classList.contains('dly')){ try{ dlyFit(c); }catch(e){} return; }
   if(c.classList.contains('wxs')){ try{ wxFit(c); }catch(e){} return; }
+  if(c.classList.contains('nc')){ ncFit(c); return; }
   oneLine(c); srcFit(c); statFit(c); locFit(c); c.classList.remove('t1','t2','t3','t4','f60');
   const tx=c.querySelector('.text');
   const over = () => c.scrollHeight > c.clientHeight + 1 || (tx && tx.scrollHeight > tx.clientHeight + 1);
@@ -2809,13 +2865,16 @@ function snapBack(){ const d=DR; DR=null; const c=cards[cur]; if(!d){ if(c) unbe
   busy=true; turn(d.el, d.p, d.fwd?0:1, d.axis, ()=>{ if(!d.fwd) d.el.hidden=true; else { const nx=cards[cur+1]; if(nx){ nx.hidden=true; unbend(nx); } } unbend(d.el); if(c) unbend(c); busy=false; }); }
 let drag=null; const feedEl=$('feed');
 feedEl.addEventListener('pointerdown',e=>{ if(!cards.length||e.target.closest('a,button,.dcw')) return; if(busy) finishTurn(); if(busy) return; acx();
-  drag={x:e.clientX,y:e.clientY,t:Date.now(),axis:null,id:e.pointerId,hist:[[performance.now(),e.clientX,e.clientY]]}; });
+  drag={x:e.clientX,y:e.clientY,t:Date.now(),axis:null,id:e.pointerId,hist:[[performance.now(),e.clientX,e.clientY]],sc:e.target.closest&&e.target.closest('.story.nc>.text')}; });
 let dragRaf=0;
 feedEl.addEventListener('pointermove',e=>{
   if(!drag||e.pointerId!==drag.id) return;
   const dx=e.clientX-drag.x, dy=e.clientY-drag.y;
   const hn=performance.now(); drag.hist.push([hn,e.clientX,e.clientY]); while(drag.hist.length>2&&hn-drag.hist[0][0]>120) drag.hist.shift();
+  if(drag.scroll){ drag.sc.scrollTop=drag.st0-dy; ncMore(drag.sc); return; }
   if(!drag.axis){ if(Math.hypot(dx,dy)<7) return; drag.axis=Math.abs(dx)>=Math.abs(dy)*0.9?'x':'y'; try{feedEl.setPointerCapture(e.pointerId)}catch(_){}
+    /* V1.0: a vertical drag on a long story scrolls its text first; at the top or bottom edge it turns the card as before */
+    const sc=drag.sc; if(drag.axis==='y' && sc && sc.scrollHeight>sc.clientHeight+1 && (dy<0 ? sc.scrollTop+sc.clientHeight<sc.scrollHeight-1 : sc.scrollTop>0)){ drag.scroll=true; drag.st0=sc.scrollTop+dy; sc.scrollTop=drag.st0-dy; return; }
     const fwd = drag.axis==='x' ? dx<0 : dy>0;
     const el = fwd ? cards[cur] : cards[cur-1];
     DR = el ? {el, fwd, axis:drag.axis, p: fwd?0:1} : null;
@@ -2828,7 +2887,7 @@ feedEl.addEventListener('pointermove',e=>{
 });
 function endDrag(e){
   if(!drag||e.pointerId!==drag.id) return;
-  const d=drag; drag=null; if(!d.axis){ if(Date.now()-d.t<450) fsTap(); return; }
+  const d=drag; drag=null; if(d.scroll) return; if(!d.axis){ if(Date.now()-d.t<450) fsTap(); return; }
   const dx=e.clientX-d.x, dy=e.clientY-d.y, dt=Math.max(1,Date.now()-d.t);
   if(dragRaf){ cancelAnimationFrame(dragRaf); dragRaf=0; if(DR) bend(DR.el,DR.p,DR.axis); }
   const h0=d.hist[0], ht=Math.max(1,performance.now()-h0[0]), vel=((d.axis==='x'?e.clientX-h0[1]:e.clientY-h0[2]))/ht; // px per ms, last ~120 ms
@@ -2841,6 +2900,7 @@ function endDrag(e){
   if(!busy && DR) snapBack(); // go() refused (first/last card)
 }
 feedEl.addEventListener('pointerup',endDrag);
+feedEl.addEventListener('scroll',e=>{ const t=e.target; if(t&&t.matches&&t.matches('.story.nc>.text')) ncMore(t); },true);
 feedEl.addEventListener('pointercancel',e=>{ if(drag&&e.pointerId===drag.id){drag=null;snapBack();} });
 { const b=$('sndToggle'); const draw=()=>{ b.setAttribute('aria-pressed',String(SND)); b.textContent=SND?'ఆన్':'ఆఫ్'; }; draw();
   b.onclick=()=>{ SND=!SND; try{localStorage.setItem('w2s.turnSound',SND?'1':'0')}catch(e){} draw(); if(SND){ acx(); pop(false); } }; }
