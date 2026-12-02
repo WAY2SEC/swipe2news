@@ -35,6 +35,7 @@ jobs:
         run: |
           git config user.name "Swipe2News Bot"; git config user.email news-bot@swipe2news.invalid
           git add news.json archive tools/reports/news-check.md tools/reports/image-check.md farm.json
+          [ -f tools/reports/telugu-errors.md ] && git add tools/reports/telugu-errors.md
           git diff --cached --quiet && exit 0
           git commit -m "Story check: automatic repairs and report"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
