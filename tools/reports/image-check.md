@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-03.json
 
-**119 error(s), 5 warning(s)**
+**119 error(s), 7 warning(s)**
 
 ## Errors
 
@@ -128,6 +128,8 @@ Files: news.json, archive/2026-12-03.json
 
 ## Warnings
 
+- photo without verification status (imgver): ఆత్మ కమిటీ ప్రమాణ స్వీకారంలో విప్ బీర్ల ఐలయ్య
+- photo without verification status (imgver): జనంతో ప్రమాణ స్వీకారానికి ఆత్మ డైరెక్టర్ మహేష్
 - photo without verification status (imgver): ఆత్మ చైర్మన్ పిక్క శ్రీనివాస్‌కు సన్మానం
 - 03.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 03.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
