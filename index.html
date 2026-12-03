@@ -1730,7 +1730,7 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
   <div class="toast" id="toast" role="status"></div>
 </div>
 
-<script src="scenes.js?v=20261202q"></script>
+<script src="scenes.js?v=20261203a"></script>
 <script src="mandi.js?v=2"></script>
 <script>
 const CONFIG = {
@@ -3004,65 +3004,67 @@ function rrect(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,
    picture on top with place pill, date and the number line (one line) · brand band · headline (one line) · summary · source + read more · footer with QR.
    mode 'full' = 9:16 phone screen 2160x3840 (WhatsApp, Status, social) · 'insta' = 4:5 2160x2700 (photo download). */
 async function newsCard(s,mode){
-  /* owner 1 Dec 2026: new WhatsApp card design (his reference) – rounded header with place + date, framed photo,
-     logo row, headline with orange underline, justified full text, source row, rounded footer with QR in orange brackets */
+  /* owner 3 Dec 2026 (his IMG_8215 reference): full-width picture on top with category pill + date pill, small brand line,
+     ONE-line headline, date + label chip, justified story, "ఇది ఎందుకు ముఖ్యం?" box, source + read-more, slim dark footer
+     with QR. Replaces the 1 Dec framed design ("bottom QR takes too much space"). */
   try{ await document.fonts.ready; }catch(e){}
-  const W=1080, H=mode==='insta'?1350:1920, ins=mode==='insta';
-  const PLUM='#4A1040', DEEP='#2E0827', AP='#F5A33B', CR='#FFFDF5', BG='#FAF5EC', INK='#2B2B2E';
+  const ins=mode==='insta', W=1080, H=ins?1350:1920;
+  const PLUM='#4A0E3F', DEEP='#2E0827', AP='#F5A23A', CR='#FFFDF5', BG='#FFFCF6', INK='#2B2B2E', GREY='#6B5A63';
   const TE="'Noto Sans Telugu','Nirmala UI','Gautami','Noto Sans Devanagari',sans-serif", OU="'Outfit',"+"'Noto Sans Telugu',sans-serif";
   const K=2, c=document.createElement('canvas'), ctx=c.getContext('2d'); c.width=W*K; c.height=H*K; ctx.setTransform(K,0,0,K,0,0); ctx.imageSmoothingQuality='high';
-  const M=40, CX=M, CW=W-2*M, HB=ins?80:96, FH=ins?220:290, BX=66, TW=W-2*BX, CAP=(storyPhoto(s)&&s.imgcr)?(ins?40:48):0;
-  const BRH=ins?100:118, HS0=ins?50:58;
-  // measure the text first: the picture takes whatever height is left
+  const L=LG(), BX=ins?56:60, TW=W-2*BX, FH=ins?150:180, BRH=ins?78:96, SRC=ins?70:84;
   const mc=document.createElement('canvas').getContext('2d');
-  let hs=HS0; mc.font=`800 ${hs}px ${TE}`; let hl=wrap(mc,s.h||'',TW); while(hl.length>2&&hs>40){ hs-=2; mc.font=`800 ${hs}px ${TE}`; hl=wrap(mc,s.h||'',TW); } hl=hl.slice(0,3);
-  const headH=hl.length*hs*1.32+30;
-  let ps=ins?36:44, LH, bl, PIC; const SRC=ins?70:86, GAPS=24+headH+22+18+SRC+22+M;
-  const picMin=ins?280:340, picMax=ins?600:820;
-  do{ mc.font=`400 ${ps}px ${TE}`; LH=ps*1.6; bl=wrap(mc,s.p||'',TW); PIC=H-M-HB-BRH-GAPS-bl.length*LH-FH-M; if(PIC>=picMin) break; ps-=2; }while(ps>=34);
+  // headline: ONE line (owner 3 Dec 2026) – shrink a little if needed; two lines only if it still cannot fit
+  let hs=ins?54:62; const hmin=ins?38:42; mc.font=`800 ${hs}px ${TE}`; while(mc.measureText(s.h||'').width>TW&&hs>hmin){ hs-=1; mc.font=`800 ${hs}px ${TE}`; }
+  const hl=mc.measureText(s.h||'').width>TW?wrap(mc,s.h||'',TW).slice(0,2):[s.h||''];
+  const HLH=hs*1.3, DTH=ins?56:66;
+  // date "2 డిసెంబర్ 2026" + label chip
+  let dtx=''; { const m=/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/.exec(String(s.d||'')); if(m){ const mn=((MON_AB[L]||MON_AB.en)[+m[2]-1]||[])[1]||(MON_AB.te[+m[2]-1]||[])[1]||''; dtx=`${+m[1]} ${mn} ${m[3]}`; } else dtx=String(s.d||''); }
+  let lk=''; try{ lk=lblOf(s); }catch(e){} const chip=lk&&lk!=='fact'&&LBL[lk]?(LBL[lk][L]||LBL[lk].en):'';
+  // body + why box: measure, then the picture takes what is left
+  const why=String(s.why||'').trim(), WHT=({te:'ఇది ఎందుకు ముఖ్యం?',en:'Why it matters?',hi:'यह क्यों ज़रूरी है?'})[L]||'Why it matters?';
+  const WP=ins?28:34, WLH=WP*1.5, WIN=ins?36:44;
+  const picMin=ins?520:560, picMax=ins?680:920, fixed=BRH+16+hl.length*HLH+DTH+SRC+FH+(ins?20:30);
+  let ps=ins?34:42, LH, bl, wl=[], useWhy=!!why&&!ins, PIC, whyH=0; // Insta 4:5: no why box, so the picture gets room
+  for(;;){ mc.font=`400 ${ps}px ${TE}`; LH=ps*1.6; bl=wrap(mc,s.p||'',TW);
+    whyH=0; if(useWhy){ mc.font=`500 ${WP}px ${TE}`; wl=wrap(mc,why,TW-2*WIN+16); whyH=(ins?26:30)+WP*1.4+12+wl.length*WLH+(ins?22:28)+(ins?22:30); }
+    PIC=H-fixed-bl.length*LH-whyH; if(PIC>=picMin) break;
+    if(ps>(ins?30:36)){ ps-=2; continue; } if(useWhy){ useWhy=false; ps=ins?34:42; continue; } break; }
   PIC=Math.max(picMin,Math.min(picMax,PIC));
   ctx.fillStyle=BG; ctx.fillRect(0,0,W,H);
-  // 1) header + photo as one rounded card
-  const TY=M, PY=TY+HB, R=40;
-  ctx.save(); rrect(ctx,CX,TY,CW,HB+PIC,R); ctx.clip();
-  ctx.fillStyle=PLUM; ctx.fillRect(CX,TY,CW,HB+PIC);
-  // orange sweep in the top-right corner
-  ctx.fillStyle=AP; ctx.beginPath(); ctx.moveTo(CX+CW-120,TY); ctx.lineTo(CX+CW,TY); ctx.lineTo(CX+CW,TY+90); ctx.quadraticCurveTo(CX+CW-10,TY+12,CX+CW-120,TY); ctx.fill();
-  // photo
+  // 1) picture, full width
+  ctx.fillStyle=DEEP; ctx.fillRect(0,0,W,PIC);
   let hasPh=false, hasArt=false, full=null; try{ const sp=storyPhoto(s); if(sp) full=await loadImg(sp); }catch(e){ full=null; }
-  const PH=PIC-CAP; ctx.save(); rrect(ctx,CX+6,PY,CW-12,PH-6,R-6); ctx.clip();
-  if(full){ ctx.fillStyle=DEEP; ctx.fillRect(CX,PY,CW,PH); const sc=Math.max(CW/full.width,PH/full.height)>1.22*Math.min(CW/full.width,PH/full.height)?Math.min(CW/full.width,PH/full.height):Math.max(CW/full.width,PH/full.height);
-    // blurred fill behind, whole photo in front (no half-cropped faces)
-    const bs=Math.max(CW/full.width,PH/full.height); ctx.filter='blur(22px) brightness(.7)'; ctx.drawImage(full,CX+(CW-full.width*bs)/2,PY+(PH-full.height*bs)/2,full.width*bs,full.height*bs); ctx.filter='none';
-    const dw=full.width*sc, dh=full.height*sc; ctx.drawImage(full,CX+(CW-dw)/2,PY+(PH-dh)/2,dw,dh); hasPh=true; }
-  else { try{ hasPh=await drawStoryPhoto(ctx,s,CX,PY,CW,PH); }catch(e){} if(!hasPh){ try{ hasArt=await drawArtPlan(ctx,s,CX,PY,CW,PH,1); }catch(e){} } }
-  if(hasArt){ const ap_=artPlan(s)||{}; if(ap_.m!=='logo'&&!/^e\/(logo|photo|party)-/.test(ap_.bg||'')){ const g=ctx.createLinearGradient(0,PY+PH-90,0,PY+PH); g.addColorStop(0,'rgba(20,4,17,0)'); g.addColorStop(1,'rgba(20,4,17,.75)'); ctx.fillStyle=g; ctx.fillRect(CX,PY+PH-90,CW,90); ctx.font=`500 24px ${TE}`; ctx.fillStyle='rgba(255,253,245,.9)'; ctx.fillText(artDisc(s),CX+30,PY+PH-28); } }
-  ctx.restore();
-  if(CAP){ const ct='📷 '+(({te:'ఫోటో',en:'Photo',hi:'फ़ोटो'})[LG()]||'ఫోటో')+': '+String(s.imgcr).slice(0,70); ctx.font=`600 ${ins?22:26}px ${TE}`; ctx.fillStyle='rgba(255,253,245,.9)'; ctx.textBaseline='middle'; ctx.fillText(ct,CX+30,PY+PH+CAP/2-3,CW-60); ctx.textBaseline='alphabetic'; } // owner 1 Dec 2026: credit never covers the picture
-  ctx.restore();
-  // header text: 📍 place · category | 📅 date · time
-  ctx.textBaseline='middle'; const hy=TY+HB/2+2;
-  const pin=(x,y)=>{ ctx.fillStyle=CR; ctx.beginPath(); ctx.arc(x,y-6,13,Math.PI,0); ctx.quadraticCurveTo(x+13,y+6,x,y+20); ctx.quadraticCurveTo(x-13,y+6,x-13,y-6); ctx.fill(); ctx.fillStyle=PLUM; ctx.beginPath(); ctx.arc(x,y-6,5,0,7); ctx.fill(); };
-  const cal=(x,y)=>{ ctx.strokeStyle=CR; ctx.lineWidth=3; rrect(ctx,x-16,y-14,32,30,5); ctx.stroke(); ctx.beginPath(); ctx.moveTo(x-16,y-5); ctx.lineTo(x+16,y-5); ctx.moveTo(x-8,y-20); ctx.lineTo(x-8,y-10); ctx.moveTo(x+8,y-20); ctx.lineTo(x+8,y-10); ctx.stroke(); ctx.fillStyle=CR; for(let i=0;i<3;i++) for(let j=0;j<2;j++) ctx.fillRect(x-10+i*8,y+1+j*7,4,4); };
-  const dt=[s.d,s.t].filter(Boolean).join(' · ');
-  ctx.font=`800 ${ins?32:36}px ${OU}`; const dw=dt?ctx.measureText(dt).width:0; const dx=CX+CW-44-dw;
-  if(dt){ cal(dx-34,hy); ctx.fillStyle=CR; ctx.fillText(dt,dx,hy); }
-  const divx=dt?dx-80:CX+CW-40; if(dt){ ctx.fillStyle='rgba(255,253,245,.55)'; ctx.fillRect(divx,hy-26,3,52); }
-  const pill=(s.brk?'🔴 ':'')+(s.cat||U('news')); pin(CX+48,hy); ctx.fillStyle=CR; ctx.font=`800 ${ins?32:38}px ${TE}`; ctx.fillText(pill,CX+76,hy,divx-CX-76-24);
-  // 2) logo row
-  let y=PY+PIC+18; const iy=y+BRH/2;
-  try{ const ic=await loadImg('icon-512.png'); const IS=ins?66:80; ctx.save(); rrect(ctx,BX-6,iy-IS/2,IS,IS,18); ctx.clip(); ctx.drawImage(ic,BX-6,iy-IS/2,IS,IS); ctx.restore(); }catch(e){}
-  const lx=BX+(ins?76:92); ctx.font=`800 ${ins?48:58}px ${OU}`; ctx.fillStyle=PLUM; ctx.fillText('swipe2news',lx,iy); const ww=ctx.measureText('swipe2news').width; ctx.fillStyle=AP; ctx.fillText('.',lx+ww,iy);
-  { const pw=ctx.measureText('.').width; ctx.font=`700 18px ${OU}`; ctx.fillStyle=PLUM; ctx.fillText('™',lx+ww+pw+2,iy-20); }
-  ctx.font=`italic 600 ${ins?30:34}px ${OU}`; const tg='Know More. Scroll Less.', tw=ctx.measureText(tg).width, tx=W-BX-tw;
-  ctx.fillStyle='rgba(74,14,63,.45)'; ctx.fillRect(tx-30,iy-30,3,60); ctx.fillStyle=PLUM; ctx.fillText(tg,tx,iy);
-  y+=BRH; ctx.fillStyle='#D9CCD4'; ctx.fillRect(BX-14,y,W-2*BX+28,2); y+=24;
-  // 3) headline + orange underline
-  ctx.textBaseline='top'; ctx.font=`800 ${hs}px ${TE}`; ctx.fillStyle=PLUM; hl.forEach(t=>{ ctx.fillText(t,BX,y); y+=hs*1.32; });
-  y+=8; ctx.fillStyle=AP; rrect(ctx,BX,y,130,7,3.5); ctx.fill(); y+=22;
-  // 4) body: full text, balanced breaks, justified
-  ctx.font=`400 ${ps}px ${TE}`; ctx.fillStyle=INK; const srcTop=H-M-FH-22-SRC;
-  let maxL=Math.max(1,Math.floor((srcTop-12-y)/LH)); let lines=bl;
+  // owner 3 Dec 2026: picture fills the whole width – no blurred sides, no colour shade on it
+  if(full){ const cov=Math.max(W/full.width,PIC/full.height), dw=full.width*cov, dh=full.height*cov; let fy=0.3; try{ fy=photoFocus(s); }catch(e){}
+    ctx.drawImage(full,(W-dw)/2,Math.min(0,Math.max(PIC-dh,PIC*0.4-fy*dh)),dw,dh); hasPh=true; }
+  else { try{ hasPh=await drawStoryPhoto(ctx,s,0,0,W,PIC,true); }catch(e){} if(!hasPh){ try{ hasArt=await drawArtPlan(ctx,s,0,0,W,PIC,2); }catch(e){} } }
+  // top pills: category (plum, orange edge) · date (grey)
+  ctx.textBaseline='middle'; const PY=ins?34:44, PHH=ins?60:72, pf=ins?30:34;
+  const pill=(s.brk?'🔴 ':'')+(s.cat||U('news')); ctx.font=`800 ${pf}px ${TE}`; const pw=Math.min(W*0.6,ctx.measureText(pill).width+64);
+  ctx.fillStyle=PLUM; rrect(ctx,46,PY,pw,PHH,PHH/2); ctx.fill(); ctx.strokeStyle=AP; ctx.lineWidth=3; rrect(ctx,46,PY,pw,PHH,PHH/2); ctx.stroke();
+  ctx.fillStyle=CR; ctx.fillText(pill,46+32,PY+PHH/2+1,pw-64);
+  if(dtx){ ctx.font=`600 ${pf}px ${TE}`; const dw=ctx.measureText(dtx).width+56; ctx.fillStyle='rgba(70,64,68,.88)'; rrect(ctx,W-46-dw,PY,dw,PHH,PHH/2); ctx.fill(); ctx.fillStyle=CR; ctx.fillText(dtx,W-46-dw+28,PY+PHH/2+1); }
+  // credit / AI label, bottom-left of the picture
+  const lowTx=(t,sz)=>{ ctx.save(); ctx.font=`600 ${sz}px ${TE}`; ctx.shadowColor='rgba(0,0,0,.75)'; ctx.shadowBlur=8; ctx.shadowOffsetY=2; const tw_=Math.min(W-92,ctx.measureText(t).width), ph_=sz+18, py_=PIC-(ins?30:38)-ph_/2; ctx.shadowColor='transparent'; ctx.fillStyle='rgba(20,4,17,.62)'; rrect(ctx,34,py_,tw_+24,ph_,ph_/2); ctx.fill(); ctx.fillStyle='rgba(255,253,245,.95)'; ctx.fillText(t,46,PIC-(ins?30:38),W-92); ctx.restore(); }; // small dark pill only behind the label, never over the picture
+  if(storyPhoto(s)&&s.imgcr) lowTx((({te:'ఫోటో',en:'Photo',hi:'फ़ोटो'})[L]||'ఫోటో')+': '+String(s.imgcr).slice(0,60),ins?24:28);
+  else if(hasArt){ const ap_=artPlan(s)||{}; if(ap_.m!=='logo'&&!/^e\/(logo|photo|party)-/.test(ap_.bg||'')) lowTx(artDisc(s),ins?24:28); }
+  else if(!full&&hasPh){ try{ const ap_=artPlan(s), cr=ap_&&typeof ART_CREDIT!=='undefined'&&ART_CREDIT[ap_.bg]; if(cr) lowTx((({te:'ఫోటో',en:'Photo',hi:'फ़ोटो'})[L]||'ఫోటో')+': '+cr,ins?24:28); }catch(e){} }
+  ctx.fillStyle=AP; ctx.fillRect(0,PIC,W,ins?4:5);
+  // 2) brand line
+  let y=PIC+BRH/2+4; ctx.font=`800 ${ins?44:52}px ${OU}`; ctx.fillStyle=PLUM; ctx.fillText('swipe2news',BX,y); const ww=ctx.measureText('swipe2news').width; ctx.fillStyle=AP; ctx.fillText('.',BX+ww,y);
+  { const pw_=ctx.measureText('.').width; ctx.font=`700 ${ins?18:20}px ${OU}`; ctx.fillStyle=PLUM; ctx.fillText('™',BX+ww+pw_-4,y-(ins?16:19)); } // owner 3 Dec 2026: TM on the brand name
+  { ctx.font=`700 ${ins?26:30}px ${OU}`; const tg='Know More. Scroll Less.', tw=ctx.measureText(tg).width; ctx.fillStyle=PLUM; ctx.fillText(tg,W-BX-tw,y); }
+  y=PIC+BRH+16;
+  // 3) headline (one line)
+  ctx.textBaseline='top'; ctx.font=`800 ${hs}px ${TE}`; ctx.fillStyle=PLUM; hl.forEach(t=>{ ctx.fillText(t,BX,y); y+=HLH; });
+  // 4) date + label chip
+  ctx.textBaseline='middle'; const dy=y+DTH/2-4; ctx.font=`500 ${ins?32:38}px ${TE}`; ctx.fillStyle=GREY; ctx.fillText(dtx,BX,dy); let cx0=BX+(dtx?ctx.measureText(dtx).width+28:0);
+  if(chip){ ctx.font=`700 ${ins?24:28}px ${TE}`; const cw=ctx.measureText(chip).width+36, chh=ins?40:48; ctx.strokeStyle=GREY; ctx.lineWidth=2.5; rrect(ctx,cx0,dy-chh/2,cw,chh,10); ctx.stroke(); ctx.fillStyle='#4B3F47'; ctx.fillText(chip,cx0+18,dy+1); }
+  y+=DTH;
+  // 5) story: balanced breaks, justified (last line left)
+  ctx.textBaseline='top'; ctx.font=`400 ${ps}px ${TE}`; ctx.fillStyle=INK;
+  const srcTop=H-FH-SRC; const bodyEnd=srcTop-whyH-(ins?6:10), bodyTop=y; let maxL=Math.max(1,Math.floor((bodyEnd-y)/LH)), lines=bl;
   try{ const W_=(s.p||'').split(/\s+/).filter(Boolean), wd=W_.map(v=>ctx.measureText(v).width), sw=ctx.measureText(' ').width, n=W_.length;
     const best=new Array(n+1).fill(Infinity), brk=new Array(n+1).fill(0); best[n]=0;
     for(let i=n-1;i>=0;i--){ let lw=-sw; for(let j=i;j<n;j++){ lw+=wd[j]+sw; if(lw>TW) break; const sl=TW-lw, cost=(j===n-1?0:sl*sl)+best[j+1]+1; if(cost<best[i]){ best[i]=cost; brk[i]=j+1; } } }
@@ -3072,26 +3074,23 @@ async function newsCard(s,mode){
     if(last) ctx.fillText(t,BX,y); else { const sum=w.reduce((a,v)=>a+ctx.measureText(v).width,0), sp=(TW-sum)/(w.length-1);
       if(sp>ctx.measureText(' ').width*9) ctx.fillText(t,BX,y); else { let x0=BX; w.forEach(v=>{ ctx.fillText(v,x0,y); x0+=ctx.measureText(v).width+sp; }); } }
     y+=LH; });
-  // 5) source row with mic
-  ctx.textBaseline='middle'; ctx.fillStyle='#D9CCD4'; ctx.fillRect(BX-14,srcTop,W-2*BX+28,2);
-  const sy=srcTop+SRC/2+4, mr=ins?24:28; ctx.fillStyle='#FBE3CF'; ctx.beginPath(); ctx.arc(BX+mr-6,sy,mr,0,7); ctx.fill();
-  { const mx=BX+mr-6; ctx.fillStyle=PLUM; rrect(ctx,mx-6,sy-15,12,20,6); ctx.fill(); ctx.strokeStyle=PLUM; ctx.lineWidth=2.5; ctx.beginPath(); ctx.arc(mx,sy-2,10,0.15*Math.PI,0.85*Math.PI); ctx.stroke(); ctx.beginPath(); ctx.moveTo(mx,sy+8); ctx.lineTo(mx,sy+14); ctx.stroke(); }
-  const lab=({te:'మూలం: ',en:'Source: ',hi:'स्रोत: '})[LG()]||'Source: '; const sx=BX+2*mr+10;
-  ctx.font=`500 ${ins?30:34}px ${TE}`; ctx.fillStyle='#4B3F47'; ctx.fillText(lab,sx,sy); const lw2=ctx.measureText(lab).width;
-  ctx.font=`800 ${ins?30:34}px ${TE}`; ctx.fillStyle=INK; ctx.fillText(s.src||'Swipe2News',sx+lw2,sy,W-BX-sx-lw2);
-  // 6) footer card with QR in orange brackets
-  const FY=H-M-FH; ctx.save(); rrect(ctx,CX,FY,CW,FH,R); ctx.clip(); ctx.fillStyle=PLUM; ctx.fillRect(CX,FY,CW,FH);
-  ctx.fillStyle=AP; ctx.beginPath(); ctx.moveTo(CX,FY); ctx.lineTo(CX+130,FY); ctx.quadraticCurveTo(CX+20,FY+8,CX,FY+80); ctx.fill(); ctx.restore();
-  const QS=ins?160:224, QP=12, QB=QS+2*QP, qx=CX+CW-40-QB, qy=FY+(FH-QB)/2;
-  const qdiv=qx-46; ctx.fillStyle='rgba(255,253,245,.45)'; ctx.fillRect(qdiv,FY+40,3,FH-80);
-  const midx=(CX+qdiv)/2; ctx.textAlign='center';
-  ctx.font=`800 ${ins?42:50}px ${TE}`; ctx.fillStyle=CR; ctx.fillText(({te:'మీ ఊరి వార్తలు మీ చేతిలో!',en:'Your local news in your hand!',hi:'आपके इलाके की खबरें आपके हाथ में!'})[LG()]||'',midx,FY+FH/2-56,qdiv-CX-40);
-  ctx.font=`italic 600 ${ins?32:40}px ${OU}`; ctx.fillStyle='rgba(255,253,245,.92)'; ctx.fillText('Village to World',midx,FY+FH/2+2);
-  { ctx.font=`800 ${ins?28:34}px ${OU}`; const ft='Free News App', fw=ctx.measureText(ft).width+44, fy=FY+FH/2+60; ctx.fillStyle=AP; rrect(ctx,midx-fw/2,fy-24,fw,48,24); ctx.fill(); ctx.fillStyle=DEEP; ctx.fillText(ft,midx,fy+1); } // owner 1 Dec 2026
-  ctx.textAlign='left';
-  try{ const q=await loadImg('brand/qr-share.png'); ctx.fillStyle='#fff'; rrect(ctx,qx,qy,QB,QB,16); ctx.fill(); ctx.imageSmoothingEnabled=false; ctx.drawImage(q,qx+QP,qy+QP,QS,QS); ctx.imageSmoothingEnabled=true;
-    ctx.strokeStyle=AP; ctx.lineWidth=6; ctx.lineCap='round'; const o=12, L=30, x0=qx-o, y0=qy-o, x1=qx+QB+o, y1=qy+QB+o;
-    [[x0,y0+L,x0,y0,x0+L,y0],[x1-L,y0,x1,y0,x1,y0+L],[x0,y1-L,x0,y1,x0+L,y1],[x1-L,y1,x1,y1,x1,y1-L]].forEach(a=>{ ctx.beginPath(); ctx.moveTo(a[0],a[1]); ctx.lineTo(a[2],a[3]); ctx.lineTo(a[4],a[5]); ctx.stroke(); }); ctx.lineCap='butt'; }catch(e){}
+  // 6) why box
+  if(useWhy&&whyH){ const bh=whyH-(ins?22:30), by=Math.min(srcTop-whyH, y+(ins?14:20)); ctx.fillStyle='#F3EADF'; rrect(ctx,BX,by,TW,bh,22); ctx.fill(); ctx.fillStyle=AP; ctx.fillRect(BX,by,8,bh);
+    let wy=by+(ins?26:30); ctx.font=`800 ${WP+4}px ${TE}`; ctx.fillStyle=PLUM; ctx.fillText('💡 '+WHT,BX+WIN,wy); wy+=WP*1.4+12;
+    ctx.font=`500 ${WP}px ${TE}`; ctx.fillStyle='#3A3236'; wl.forEach(t=>{ ctx.fillText(t,BX+WIN,wy); wy+=WLH; }); }
+  // 7) source + read more
+  ctx.textBaseline='middle'; const sy=srcTop+SRC/2-4; const lab=({te:'మూలం: ',en:'Source: ',hi:'स्रोत: '})[L]||'Source: ';
+  ctx.font=`600 ${ins?32:36}px ${TE}`; ctx.fillStyle=GREY; ctx.fillText(lab,BX,sy); const lw=ctx.measureText(lab).width;
+  const rd=({te:'పూర్తి వార్త చదవండి →',en:'Read full story →',hi:'पूरी खबर पढ़ें →'})[L]||'Read full story →'; ctx.font=`800 ${ins?30:34}px ${TE}`; const rw=ctx.measureText(rd).width;
+  ctx.font=`700 ${ins?32:36}px ${TE}`; ctx.fillStyle=GREY; ctx.fillText(s.src||'Swipe2News',BX+lw,sy,TW-lw-rw-30);
+  ctx.font=`800 ${ins?30:34}px ${TE}`; ctx.fillStyle=PLUM; ctx.fillText(rd,W-BX-rw,sy);
+  // 8) slim footer with QR
+  const FY=H-FH; ctx.fillStyle='#2A0A24'; ctx.fillRect(0,FY,W,FH);
+  const QS=ins?104:128, QP=10, QB=QS+2*QP, qx=W-BX-QB, qy=FY+(FH-QB)/2;
+  ctx.font=`800 ${ins?32:36}px ${TE}`; ctx.fillStyle=CR; const f1=({te:'మీ ఊరి వార్తలు మీ చేతిలో! · ',en:'Your local news in your hand! · ',hi:'आपके इलाके की खबरें आपके हाथ में! · '})[L]||''; ctx.fillText(f1,BX,FY+FH/2-24,qx-BX-30); const f1w=Math.min(ctx.measureText(f1).width,qx-BX-30);
+  ctx.fillStyle=CR; ctx.fillText(({te:'ఉచిత యాప్',en:'Free app',hi:'मुफ़्त ऐप'})[L]||'Free app',BX+f1w,FY+FH/2-24,Math.max(60,qx-BX-30-f1w));
+  ctx.font=`700 ${ins?26:30}px ${OU}`; ctx.fillStyle=AP; ctx.fillText('swipe2news.com · @swipe2newsapp',BX,FY+FH/2+28);
+  try{ const q=await loadImg('brand/qr-share.png'); ctx.fillStyle='#fff'; rrect(ctx,qx,qy,QB,QB,14); ctx.fill(); ctx.imageSmoothingEnabled=false; ctx.drawImage(q,qx+QP,qy+QP,QS,QS); ctx.imageSmoothingEnabled=true; }catch(e){}
   ctx.textBaseline='alphabetic';
   let url=''; try{ url=c.toDataURL('image/jpeg',0.96); }catch(e){}
   const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',0.96)); if(blob&&url) blob.dataURL=url; return blob;

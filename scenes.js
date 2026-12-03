@@ -338,12 +338,13 @@ if(typeof window!=='undefined') window.phFit=phFit;
 function photoFocus(s){ const f=parseFloat(s&&s.imgfy); return f>=0&&f<=1?f:0.3; }
 function storyPhoto(s){ const p=String((s&&s.img)||''); return /^photos\/[A-Za-z0-9._-]+\.(jpe?g|png|webp)$/.test(p) ? '/'+p : ''; }
 /* draws the story photo into a canvas box (cover crop, faces kept in view) with a dark shade for the text; false if none */
-async function drawStoryPhoto(ctx,s,x,y,w,h){
+async function drawStoryPhoto(ctx,s,x,y,w,h,clean){ /* clean: share card – whole picture, no blur, no shade (owner 3 Dec 2026) */
   const src=storyPhoto(s); if(!src) return false;
   try{ const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src;});
     const sc=Math.max(w/im.width,h/im.height), dw=im.width*sc, dh=im.height*sc;
     ctx.save(); ctx.beginPath(); ctx.rect(x,y,w,h); ctx.clip();
     const fy=photoFocus(s), top=Math.min(0,Math.max(h-dh,h*0.4-fy*dh)); const fx=(parseFloat(s&&s.imgfx)>=0&&parseFloat(s.imgfx)<=1)?parseFloat(s.imgfx):0.5, left=Math.min(0,Math.max(w-dw,w*0.5-fx*dw)); ctx.drawImage(im,x+left,y+top,dw,dh);
+    if(clean){ ctx.restore(); return true; }
     if(dh>h*1.35||dw>w*1.35){ /* photo much taller or wider than the box: blurred copy behind, whole photo on top (owner 27 Nov 2026: show the full photo) */
       try{ ctx.save(); ctx.filter='blur(28px)'; ctx.drawImage(im,x+left-20,y+top-20,dw+40,dh+40); ctx.restore(); }catch(e){}
       ctx.fillStyle='rgba(12,14,22,.5)'; ctx.fillRect(x,y,w,h);
@@ -775,7 +776,7 @@ async function drawArtPlan(ctx,s,x,y,w,h,fill){
   const L=src=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src;});
   // share photos: 2560px HD pictures (sharp when zoomed); fall back to the normal picture if the HD one is missing
   const LB=k=>/^e\//.test(k)?L(artBg(k,1)):L('/art/hd/'+(/^(?:w|n|i|cv|s)\//.test(k)?k:'d/'+k)+'.webp').catch(()=>L(artBg(k,1))); // e/ library has no HD copies: go straight to the original
-  const cover=(im)=>{ ctx.fillStyle='#4A0E3F'; ctx.fillRect(x,y,w,h); if(fill){ const sc=Math.max(w/im.width,h/im.height),dw=im.width*sc,dh=im.height*sc; ctx.drawImage(im,x+(w-dw)/2,y+h-dh,dw,dh); return; } const sc=Math.min(w/im.width,h/im.height),dw=im.width*sc,dh=im.height*sc; ctx.drawImage(im,x+(w-dw)/2,y+(h-dh)/2,dw,dh); }; // fit the whole picture, plum around it
+  const cover=(im)=>{ ctx.fillStyle='#4A0E3F'; ctx.fillRect(x,y,w,h); if(fill){ const sc=Math.max(w/im.width,h/im.height),dw=im.width*sc,dh=im.height*sc; ctx.drawImage(im,x+(w-dw)/2,fill===2?y+(h-dh)*0.45:y+h-dh,dw,dh); return; } /* fill 2 = share card: keep the middle of the picture (owner 3 Dec 2026: Instagram picture cut badly) */ const sc=Math.min(w/im.width,h/im.height),dw=im.width*sc,dh=im.height*sc; ctx.drawImage(im,x+(w-dw)/2,y+(h-dh)/2,dw,dh); }; // fit the whole picture, plum around it
   const contain=(im,cx,cy,mw,mh)=>{ const sc=Math.min(mw/im.width,mh/im.height),dw=im.width*sc,dh=im.height*sc; ctx.drawImage(im,cx-dw/2,cy-dh/2,dw,dh); };
   const stripes=()=>{ ctx.fillStyle='#3A0A31'; ctx.fillRect(x,y,w,h); ctx.strokeStyle='#40103A'; ctx.lineWidth=28; for(let k=-h;k<w+h;k+=56){ ctx.beginPath(); ctx.moveTo(x+k,y); ctx.lineTo(x+k+h,y+h); ctx.stroke(); } };
   try{ ctx.save(); ctx.beginPath(); ctx.rect(x,y,w,h); ctx.clip();
@@ -786,7 +787,7 @@ async function drawArtPlan(ctx,s,x,y,w,h,fill){
       if(a.obj){ ctx.shadowColor='rgba(0,0,0,.45)'; ctx.shadowBlur=30; ctx.shadowOffsetY=18; contain(await L('/art/o/full/'+a.obj+'.webp'),x+w/2,y+h*.40,w*.7,h*.5); ctx.shadowColor='transparent'; } }
     else if(a.m==='logo'){ const rg=ctx.createRadialGradient(x+w/2,y+h*.42,10,x+w/2,y+h*.42,w*.7); rg.addColorStop(0,'#6B2A5E'); rg.addColorStop(1,'#3A0A31'); ctx.fillStyle=rg; ctx.fillRect(x,y,w,h); const lg=await L('/art/logo-tm.png'); const sz=Math.min(h*.7,w*.56), lx=x+(w-sz)/2, ly=y+h*.45-sz/2; ctx.shadowColor='rgba(0,0,0,.45)'; ctx.shadowBlur=34; ctx.shadowOffsetY=14; ctx.drawImage(lg,lx,ly,sz,sz); ctx.shadowColor='transparent'; } // owner 26 Nov 2026: TM logo on no-picture cards
     else { cover(await LB(a.bg),.5); if(a.wx){ ctx.shadowColor='rgba(20,4,17,.5)'; ctx.shadowBlur=20; ctx.shadowOffsetY=10; contain(await L('/art/o/full/'+a.wx+'.webp'),x+w*.8,y+h*.2,w*.3,h*.22); ctx.shadowColor='transparent'; } if(a.m==='landobj'){ ctx.shadowColor='rgba(20,4,17,.55)'; ctx.shadowBlur=24; ctx.shadowOffsetY=14; contain(await L('/art/o/full/'+a.obj+'.webp'),x+w*.8,y+h*.3,w*.32,h*.26); ctx.shadowColor='transparent'; } }
-    if(a.m!=='logo'&&!(a.bg&&/^e\/photo-/.test(a.bg))){ const g=ctx.createLinearGradient(0,y,0,y+h); g.addColorStop(0,'rgba(46,8,39,.5)'); g.addColorStop(.22,'rgba(46,8,39,0)'); g.addColorStop(.5,'rgba(46,8,39,0)'); g.addColorStop(.72,'rgba(46,8,39,.85)'); g.addColorStop(1,'rgba(46,8,39,.97)'); ctx.fillStyle=g; ctx.fillRect(x,y,w,h); }
+    if(fill!==2&&a.m!=='logo'&&!(a.bg&&/^e\/photo-/.test(a.bg))){ const g=ctx.createLinearGradient(0,y,0,y+h); g.addColorStop(0,'rgba(46,8,39,.5)'); g.addColorStop(.22,'rgba(46,8,39,0)'); g.addColorStop(.5,'rgba(46,8,39,0)'); g.addColorStop(.72,'rgba(46,8,39,.85)'); g.addColorStop(1,'rgba(46,8,39,.97)'); ctx.fillStyle=g; ctx.fillRect(x,y,w,h); }
     ctx.restore(); return true; }catch(e){ ctx.restore(); return false; }
 }
 function sceneSVG(s, cls){
