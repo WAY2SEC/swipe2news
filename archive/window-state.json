@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-03T10:35:00+05:30",
+ "cutoff": "2026-12-03T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-30T17:35:00+05:30/2026-11-30T18:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 5,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 09:35 Nov 30. Feeds 17:57 IST (77/77 ok; 2842 uncovered, 924 TG/AP). add_repo tool not available; used existing clone. Published 5: minority overseas scholarship applications Dec 1-31, up to Rs 20 lakh (Siasat 17:30, single); 22 Sankranti special trains from Charlapalli, Jan 8-23 2027 (Oneindia Telugu 17:08, single; zone not named - Oneindia says South Coast, Andhra Jyothy Nov 28 says South Central; Disha page failed); Sridhar Babu - SC/ST priority in Industrial Policy 2.0 (DC 16:53 + NewsMeter 17:48, confirmed; NewsMeter subsidy list not attributed, left out; pic logo); CM Revanth asks Congress MPs to argue on Delimitation Bill (DC 11:17 + PTI via ThePrint 11:47, confirmed, claim, late-found); Sensex +1,681 to 85,021, best November in 21 years (IANS via Telangana Today 17:32, single, IANS 16:02). No new development: AP urban body counting - DC live blog last entry 16:06, no SEC final tally (India TV page pre-count only). Not searched this run: district rotation, Hussain Sagar Khelo India rowing, Peddireddy land resumption, Sirpur HC status quo, Khammam POCSO sentence (names accused). Builder lang pages/index/sitemap not committed."
-  },
   {
    "window": "2026-11-30T18:05:00+05:30/2026-11-30T18:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 3 Dec 02:05. Feeds 10:11 IST (77/77 ok; 3130 events, 911 uncovered in lookback and not seen, 218 TG/AP). add_repo tool not available; used existing clone. Published 0. Duplicates: TG SAFE Rs 10.94 lakh Hanumakonda medicines (same raid carded 2 Dec 20:35 from Siasat); Tirupati PM visit traffic curbs/drone ban (in 08:05 Tirupati schools card). Skipped: Ponguleti meeting collectors on land resurvey (Andhra Jyothy live 06:17) - thin, no permalink, the live URL is already used by the Sunnam Cheruvu card; Ponguleti vs KTR remarks and Lokesh panchayat-win claim (political claims, single source); AP re-polling (sources differ, single); Rajya Sabha delimitation vote preview (wait for result); film ticket hike (entertainment). Old: Hans 'NDA-backed sweep GP 1.0' is 27 Nov; Telangana Today 'American firms eye Hyderabad' is May 2023. Not opened (fetch permission refused): The Hindu HMR 60 coaches tender, TT TN low-pressure rain, The Hindu HC bind-over release, TT food inflation, The Hindu bonded labour rescues; Eenadu/NewsBytes US financial firms 2,700 jobs (Google links only); TOI HC no virtual appearance in contempt (Google link only). District searches (Nalgonda, Kurnool, Khammam, Visakhapatnam, Karimnagar, Nizamabad, Guntur, Anantapur) returned only tag pages."
+  },
+  {
+   "window": "2026-12-03T10:35:00+05:30/2026-12-03T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 1,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 3 Dec 02:35. Feeds 10:11 IST, not rebuilt since the last run (77/77 ok; 3130 events, 874 uncovered in lookback and not seen, 202 TG/AP). add_repo and WebFetch tools not available; used existing clone and a fetch helper. Published 1: Telangana life expectancy 71 years, women 73.7, men 68.6 (Telangana Today 10:12, single, routine data). Duplicate: NewsMeter cold, Adilabad 8.7 C (cold card at 06:35). Old: Hans 'Toli Mudda' (only a Deccan Chronicle page of 28 Sep found); Nellore defence cluster 1,000 acres (TOI 09:49, first reported 1 Dec). Not found in search (no article link): RBI renames AP office (BW Businessworld), AP Rs 44 interest per Rs 100 borrowed (NIE), 87% TG govt schools with computers (NIE), APSRTC ITI apprentices (Samayam). No district searches this run. build_previews also rewrote index.html, en/hi/te index and sitemap.xml - left uncommitted per the task's file list."
   }
  ],
  "seen": [
@@ -8513,6 +8513,46 @@
    "url": "https://telanganatoday.com/more-american-firms-eye-happening-hyderabad",
    "d": "03.12.2026",
    "w": "2026-12-03T10:35"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-women-outlive-men-by-5-1-years",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tholi-mudda-to-ensure-nutrition-for-anganwadi-children-seethakka-1991378",
+   "d": "2026-12-03",
+   "w": "old"
+  },
+  {
+   "url": "https://newsmeter.in/regional/telangana/cold-conditions-prevail-across-telangana-adilabad-coldest-at-87c-hyderabad-settles-at-16c-780519",
+   "d": "2026-12-03",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPektoN0lmWTUxRmNsX0Y2S2R6S0Zpa1VZdHlEUHRwdmphX0lIaC1IRWFvamp4N2t6dzRZRTFKR2VaanM1VUNhMlRmVUw2eHpxUVB0UXJUNlkyVHQ1eTE4MzAyVFh5REFXa0R5N3VLX0J6amN3am0yc0FXcGtqWUdQYmhmVWFxb19xaDBibkRVUzJJZFlrRGpMWTh6T0ZCM2Q4ejQyM0hSbHJIdVVXN3ZiTNIBsAFBVV95cUxPektoN0lmWTUxRmNsX0Y2S2R6S0Zpa1VZdHlEUHRwdmphX0lIaC1IRWFvamp4N2t6dzRZRTFKR2VaanM1VUNhMlRmVUw2eHpxUVB0UXJUNlkyVHQ1eTE4MzAyVFh5REFXa0R5N3VLX0J6amN3am0yc0FXcGtqWUdQYmhmVWFxb19xaDBibkRVUzJJZFlrRGpMWTh6T0ZCM2Q4ejQyM0hSbHJIdVVXN3ZiTA?oc=5",
+   "d": "2026-12-03",
+   "w": "old"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnkySmE3VDhTMV9GZy05UXlEUWJvSG1WejZOcnBWTDVBelRfYVU4T2dvUmhmSjZHZ01FdGFMYmhEREJUb1BORUk5VU1HT1pwSGN4WUJQcFJDa3VtNWFwc1ZnZFFGb3JIWW91blBWUzZlZEs2Q294eEJqdGZiZllxb2l5NkJNNFcyM2M5ODJIamZPc1JqdmQyU3c1dXJOUDhLdFc3dmxoLVlyN2fSAbABQVVfeXFMT3pLaDdJZlk1MUZjbF9GNktkektGaWtVWXR5RFB0cHZqYV9JSGgtSEVhb2pqeDdrenc0WUUxSkdlWmpzNVVDYTJUZlVMNnh6cVFQdFFyVDZZMlR0NXkxODMwMlRYeURBV2tEeTd1S19Cempjd2ptMnNBV3BrallHUGJoZlVhcW9fcWgwYm5EVVMySWRZa0RqTFk4ek9GQjNkOHo0MjNIUmxySHVVVzd2Ykw?oc=5",
+   "d": "2026-12-03",
+   "w": "old"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQk05SkhqcXJacHRheXdQdG81OTYwb3o5UUk3UHFoU0YtTlpzcjdhTTNZVzd4OUxuSUZFdGJoRVYyTmJIc2R1RTJobmxUWW9LVm1EU2QxeG1MWFZTampiNk03R2ctczhLcy1nOXZZVjhnWWQtOVhjSXRVZzlreHQ2NVZ3cUloWDQyZ3hYVm1YS2gyQ1VHcXc?oc=5",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNm5QVlVuVVhGUzk5NTc4ZkpvaDZraENVaUh5cE1sYjFFOHRYanczU1hqa19fRDZmdTUtb1dKdkY1cGFvM0x1RlhRbGdSZFA4Z0xCMlVUMkpnUzFkM0Q4M1pBcXZwS00yak9IcmNBaGdNZmstYTh1TEMyZGY0d0Q1MndnTzNfcWVpeTFQdjNJLU1uQkVfRW9kaC1MWGI4WUo4OFF6bVRfZURSTXg5ZXBOT1hRYXZPd3o0MXFXZVIxN0lJdzg1NTEzUEVpRFlzX0NGVmc?oc=5",
+   "d": "2026-12-03",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPcUxwcUlVXzc5cEpzZG5haWREWnczeEhRajZweDE2S3BzajdFbmJBYlk5SUZvU1hlaHcyaFctVGowdF8ySVNrenVmZWlYeWVHNGhFNktLZFFQU0FLanZ3dDFtTHZ1dm9CMlJaVkJXZ09mUzJ4U2pUYTZYMUhPOGgyVW9Qc0U0LVpUT3BMb0RjTmV5MjhUNGF1WkR6QjJUSERxSmtSUVFWVGl5a0lhdzZrQm1XNjZUN0w4UmF0WUdfLXF5NlplRzJ1QWNqTlVhM2c3Sm9TSnAxdmg2YWJvaUwtWVRZdm53Q0M2NmR5OG9wNC05aEk4TWJsN0VHV1BBdWhyZ3REeV9QMEZtR2NOd09jWFFoSW84TTl4V2NHdEZZX0RZaDJkdFp0OGZSYVhDeVU4N3fSAbcCQVVfeXFMUGpnYjVVTmt4OUtvYWMwbk1XanhtMGMzWFJIcElSZUktbS1aN0R2ODI5bGwxWHpSaV9qQVY3c1FHUi1NN3RGcHVYT2EyQ1hpdml1SHZlNV9OeVJJbUIyLU9ianZvSkE1Nzd3ZzBkMzBGcmFGT0xIcXd6QWJPRWVMU0xHODY2WTNWbFNRb25FUG8yZ2thRXh0Y0Y3TmFkTFNCR09sQ0F2Y01ZdC11SVMyMU5tc2U1eVZ4WjJwWkdlZ3UzX2paS3VXZEpjVlZkakp1R0hVS1lpVVFzazhFS3JzV3JHbWpwS2RTNllkT0ttR2dGRHpNUFB2S1ItZE9WSjZXZ3J1VFAtOWFPd3l6N0xlZlg0MXNYTXEta291djBWaGZFcW5CMjJCbS16UlJyTXdfM1dTQ0ZveEk?oc=5",
+   "d": "2026-12-03",
+   "w": "old"
   }
  ]
 }
