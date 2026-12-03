@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-03.json
 
-**119 error(s), 11 warning(s)**
+**168 error(s), 13 warning(s)**
 
 ## Errors
 
@@ -125,12 +125,63 @@ Files: news.json, archive/2026-12-03.json
 - credits.json jobs/nextracker: missing/unknown status
 - credits.json jobs/beml: missing/unknown status
 - credits.json jobs/vizagport: missing/unknown status
+- credits.json jobs/kbsbank: missing/unknown status
+- credits.json jobs/saraswatbank: missing/unknown status
+- credits.json jobs/finobank: missing/unknown status
+- credits.json jobs/nsdlbank: missing/unknown status
+- credits.json jobs/csbbank: missing/unknown status
+- credits.json jobs/dcbbank: missing/unknown status
+- credits.json jobs/federalbank: missing/unknown status
+- credits.json jobs/idfcfirstbank: missing/unknown status
+- credits.json jobs/karnatakabank: missing/unknown status
+- credits.json jobs/kotakbank: missing/unknown status
+- credits.json jobs/nainitalbank: missing/unknown status
+- credits.json jobs/rblbank: missing/unknown status
+- credits.json jobs/apgrameenabank: missing/unknown status
+- credits.json jobs/telanganagrameenabank: missing/unknown status
+- credits.json jobs/bihargraminbank: missing/unknown status
+- credits.json jobs/chhattisgarhgraminbank: missing/unknown status
+- credits.json jobs/himachalgraminbank: missing/unknown status
+- credits.json jobs/jkgrameenbank: missing/unknown status
+- credits.json jobs/keralagrameenabank: missing/unknown status
+- credits.json jobs/manipurruralbank: missing/unknown status
+- credits.json jobs/meghalayaruralbank: missing/unknown status
+- credits.json jobs/mizoramruralbank: missing/unknown status
+- credits.json jobs/rajasthangraminbank: missing/unknown status
+- credits.json jobs/rrbemblem: missing/unknown status
+- credits.json jobs/bankofmaharashtra: missing/unknown status
+- credits.json jobs/canarabank: missing/unknown status
+- credits.json jobs/centralbankofindia: missing/unknown status
+- credits.json jobs/indianoverseasbank: missing/unknown status
+- credits.json jobs/pnb: missing/unknown status
+- credits.json jobs/ucobank: missing/unknown status
+- credits.json jobs/unionbank: missing/unknown status
+- credits.json jobs/capitalsfb: missing/unknown status
+- credits.json jobs/janasfb: missing/unknown status
+- credits.json jobs/ujjivansfb: missing/unknown status
+- credits.json jobs/utkarshsfb: missing/unknown status
+- credits.json jobs/ai/job-ai-1: missing/unknown status
+- credits.json jobs/ai/job-ai-2: missing/unknown status
+- credits.json jobs/ai/job-ai-3: missing/unknown status
+- credits.json jobs/ai/job-ai-4: missing/unknown status
+- credits.json e/sankranti-kites-charminar: missing/unknown status
+- credits.json e/sankranti-manja-spools: missing/unknown status
+- credits.json e/sankranti-rangoli-gobbemma: missing/unknown status
+- credits.json e/sankranti-pongali-pot: missing/unknown status
+- credits.json e/kodi-pandalu: missing/unknown status
+- credits.json e/sankranti-gangireddu: missing/unknown status
+- credits.json e/flight-takeoff-sunset: missing/unknown status
+- credits.json e/aircraft-at-gate: missing/unknown status
+- credits.json e/flight-window-view: missing/unknown status
+- credits.json e/airport-terminal-passengers: missing/unknown status
 
 ## Warnings
 
 - photo without verification status (imgver): ఆత్మ కమిటీ ప్రమాణ స్వీకారంలో విప్ బీర్ల ఐలయ్య
 - photo without verification status (imgver): జనంతో ప్రమాణ స్వీకారానికి ఆత్మ డైరెక్టర్ మహేష్
 - photo without verification status (imgver): ఆత్మ చైర్మన్ పిక్క శ్రీనివాస్‌కు సన్మానం
+- 03.12.2026: e/stock-market-movement used 2× (no similar picture left in the library – consider adding one)
+- 03.12.2026: e/imports-and-exports used 2× (no similar picture left in the library – consider adding one)
 - 03.12.2026: e/election-office used 3× (no similar picture left in the library – consider adding one)
 - 03.12.2026: e/land-record-verification used 2× (no similar picture left in the library – consider adding one)
 - 03.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
