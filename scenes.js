@@ -1196,7 +1196,7 @@ const ART_ROT_GROUPS=[
 const ART_ROT=(()=>{ const R={}; ART_ROT_GROUPS.forEach(([m,fb])=>m.forEach((k,i)=>{ if(R[k]) return; R[k]=[...m.slice(i),...m.slice(0,i),...(fb||[]).filter(x=>!m.includes(x))]; })); return R; })();
 /* AI scenes of accidents, crime, police, fire, disasters, protests and elections – photo-like, so they always say
    that they are not a photo of the incident (policy rule 7) */
-const ART_INCIDENT=/^e\/(.*accident.*|.*collision|vehicle-fire-highway|fire-building-blaze|fire-service-response|crime-scene-village|police-investigation|police-station|house-burglary-investigation|drug-seizure|missing-person-search|acb-raid|cbi-investigation|corruption-investigation|flood-rescue|building-collapse-rescue|earthquake-response|cyclone-coastal-warning|disaster-relief-camp|armed-forces-relief-work|industrial-safety-incident|electric-shock-field|fallen-tree-after-storm|unseasonal-hail-damage|bonded-labour-rescue|protest-dharna-chowk|teacher-vacancy-protest|political-campaign-rally|election-counting|voting-day|electronic-voting|ballot-paper-vote|election-office|unauthorized-sand-mining|wildlife-rescue)$/;
+const ART_INCIDENT=/^e\/(.*accident.*|.*collision|vehicle-fire-highway|fire-building-blaze|fire-service-response|crime-scene-village|police-investigation|police-station|house-burglary-investigation|drug-seizure|missing-person-search|acb-raid|cbi-investigation|corruption-investigation|flood-rescue|building-collapse-rescue|earthquake-response|cyclone-coastal-warning|disaster-relief-camp|armed-forces-relief-work|industrial-safety-incident|electric-shock-field|fallen-tree-after-storm|unseasonal-hail-damage|bonded-labour-rescue|protest-dharna-chowk|teacher-vacancy-protest|political-campaign-rally|election-counting|voting-day|electronic-voting|ballot-paper-vote|election-office|unauthorized-sand-mining|wildlife-rescue|kodi-pandalu)$/;
 /* real photos, official logos and party symbols: never labelled AI (their credit comes from art/credits.json / ART_CREDIT) */
 function artIsReal(bg){ return /^e\/(photo|logo|party)-/.test(String(bg||'')); }
 /* crime, accident, fire, disaster and death stories: when every similar picture is taken that day, the branded card (policy level 7)
@@ -1237,4 +1237,24 @@ if(typeof window!=='undefined'){ window.artDisc=artDisc; window.artAssignDay=art
 
 /* owner 3 Dec 2026 ("for this news remove the image"): a story with "noart": true shows no picture at all – just our logo card.
    This wrapper runs last, so no topic rule can bring a picture back. */
+/* owner 3 Dec 2026: Sankranti AI pictures (kites over Charminar, manja spools, rangoli with gobbemmalu, pongali pot, plus the
+   older village-festival one) and a kodi pandalu (cockfight) picture. Kite stories get kite pictures, muggulu stories the rangoli,
+   other Sankranti/Pongal stories rotate all five. Cockfight stories are labelled "not a photo of this incident".
+   Leader photos and official logos still win; death/suicide stories untouched. */
+(function(){ const _ap=artPlan;
+  try{ ART_VAR['e/sankranti-kites']=['e/sankranti-kites-charminar','e/sankranti-manja-spools'];
+       ART_VAR['e/sankranti-all']=['e/sankranti-kites-charminar','e/sankranti-rangoli-gobbemma','e/sankranti-pongali-pot','e/sankranti-manja-spools','e/sankranti-gangireddu','e/sankranti-village-festival']; }catch(e){}
+  const R=[[/కోడి\s?పంద[ెేా]|కోడిపంద[ెేా]|పుంజుల\s?పోట|cock\s?-?fight|मुर्गा?\s?लड़ाई|मुर्गों की लड़ाई/i,'e/kodi-pandalu'],
+    [/గాలిపట|పతంగ|మాంజా|kite|manja|पतंग|मांझा/i,'e/sankranti-kites'],
+    [/గంగిరెద్దు|గంగిరెద్దుల|gangireddu|gangi\s?reddu/i,'e/sankranti-gangireddu'],
+    [/ముగ్గు|రంగోలి|గొబ్బెమ్మ|rangoli|muggu|रंगोली/i,'e/sankranti-rangoli-gobbemma'],
+    [/సంక్రాంతి|సంక్రాంతి|భోగి|కనుమ|పొంగల్|పొంగలి|sankranti|sankranthi|pongal|bhogi|kanuma|संक्रांति|पोंगल|लोहड़ी/i,'e/sankranti-all']];
+  artPlan=function(s){ const a=_ap(s); if(!s) return a;
+    if(a&&a.bg&&/^e\/(?:photo-|logo-)/.test(a.bg)) return a;
+    const t=[s.h,s.statl,(s.en&&s.en.h)||'',s.cat||''].join(' ').replace(/‌|‍/g,'');
+    if(/ఆత్మహత్య|suicide|आत्महत्या|మృతి|మరణ|died|death|killed/i.test(t)) return a;
+    for(const [rx,bg] of R){ if(rx.test(t)) return {m:'land',bg:artVar(bg,s.h)}; }
+    return a; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
 (function(){ const _ap=artPlan; artPlan=function(s){ if(s&&s.noart) return {m:'logo'}; return _ap(s); }; if(typeof window!=='undefined') window.artPlan=artPlan; })();
