@@ -2,11 +2,132 @@
 
 Files: news.json, archive/2026-12-03.json
 
-**0 error(s), 4 warning(s)**
+**119 error(s), 3 warning(s)**
+
+## Errors
+
+- credits.json jobs/wipro: missing/unknown status
+- credits.json jobs/tcs: missing/unknown status
+- credits.json jobs/infosys: missing/unknown status
+- credits.json jobs/accenture: missing/unknown status
+- credits.json jobs/hcl: missing/unknown status
+- credits.json jobs/qualcomm: missing/unknown status
+- credits.json jobs/paytm: missing/unknown status
+- credits.json jobs/doordash: missing/unknown status
+- credits.json jobs/3m: missing/unknown status
+- credits.json jobs/marriott: missing/unknown status
+- credits.json jobs/swiggy: missing/unknown status
+- credits.json jobs/zomato: missing/unknown status
+- credits.json jobs/hdfcbank: missing/unknown status
+- credits.json jobs/icicibank: missing/unknown status
+- credits.json jobs/axisbank: missing/unknown status
+- credits.json jobs/relianceindustrieslimited: missing/unknown status
+- credits.json jobs/airtel: missing/unknown status
+- credits.json jobs/jio: missing/unknown status
+- credits.json jobs/google: missing/unknown status
+- credits.json jobs/apple: missing/unknown status
+- credits.json jobs/intel: missing/unknown status
+- credits.json jobs/nvidia: missing/unknown status
+- credits.json jobs/cisco: missing/unknown status
+- credits.json jobs/dell: missing/unknown status
+- credits.json jobs/hp: missing/unknown status
+- credits.json jobs/samsung: missing/unknown status
+- credits.json jobs/uber: missing/unknown status
+- credits.json jobs/netflix: missing/unknown status
+- credits.json jobs/meta: missing/unknown status
+- credits.json jobs/sap: missing/unknown status
+- credits.json jobs/byjus: missing/unknown status
+- credits.json jobs/tata: missing/unknown status
+- credits.json jobs/mahindra: missing/unknown status
+- credits.json jobs/zoho: missing/unknown status
+- credits.json jobs/phonepe: missing/unknown status
+- credits.json jobs/razorpay: missing/unknown status
+- credits.json jobs/vmware: missing/unknown status
+- credits.json jobs/broadcom: missing/unknown status
+- credits.json jobs/amd: missing/unknown status
+- credits.json jobs/siemens: missing/unknown status
+- credits.json jobs/bosch: missing/unknown status
+- credits.json jobs/shell: missing/unknown status
+- credits.json jobs/hsbc: missing/unknown status
+- credits.json jobs/goldmansachs: missing/unknown status
+- credits.json jobs/barclays: missing/unknown status
+- credits.json jobs/deutschebank: missing/unknown status
+- credits.json jobs/americanexpress: missing/unknown status
+- credits.json jobs/visa: missing/unknown status
+- credits.json jobs/mastercard: missing/unknown status
+- credits.json jobs/paypal: missing/unknown status
+- credits.json jobs/boeing: missing/unknown status
+- credits.json jobs/airbus: missing/unknown status
+- credits.json jobs/airindia: missing/unknown status
+- credits.json jobs/indigo: missing/unknown status
+- credits.json jobs/emirates: missing/unknown status
+- credits.json jobs/lufthansa: missing/unknown status
+- credits.json jobs/unilever: missing/unknown status
+- credits.json jobs/cocacola: missing/unknown status
+- credits.json jobs/gsk: missing/unknown status
+- credits.json jobs/abbott: missing/unknown status
+- credits.json jobs/lg: missing/unknown status
+- credits.json jobs/sony: missing/unknown status
+- credits.json jobs/xiaomi: missing/unknown status
+- credits.json jobs/oneplus: missing/unknown status
+- credits.json jobs/vivo: missing/unknown status
+- credits.json jobs/oppo: missing/unknown status
+- credits.json jobs/lenovo: missing/unknown status
+- credits.json jobs/asus: missing/unknown status
+- credits.json jobs/acer: missing/unknown status
+- credits.json jobs/nokia: missing/unknown status
+- credits.json jobs/ericsson: missing/unknown status
+- credits.json jobs/huawei: missing/unknown status
+- credits.json jobs/target: missing/unknown status
+- credits.json jobs/ikea: missing/unknown status
+- credits.json jobs/starbucks: missing/unknown status
+- credits.json jobs/mcdonalds: missing/unknown status
+- credits.json jobs/kfc: missing/unknown status
+- credits.json jobs/bmw: missing/unknown status
+- credits.json jobs/toyota: missing/unknown status
+- credits.json jobs/honda: missing/unknown status
+- credits.json jobs/hyundai: missing/unknown status
+- credits.json jobs/suzuki: missing/unknown status
+- credits.json jobs/ford: missing/unknown status
+- credits.json jobs/volkswagen: missing/unknown status
+- credits.json jobs/tesla: missing/unknown status
+- credits.json jobs/vodafone: missing/unknown status
+- credits.json jobs/sbi: missing/unknown status
+- credits.json jobs/bankofbaroda: missing/unknown status
+- credits.json jobs/punjabsindbank: missing/unknown status
+- credits.json jobs/eximbank: missing/unknown status
+- credits.json jobs/sidbi: missing/unknown status
+- credits.json jobs/iocl: missing/unknown status
+- credits.json jobs/cpcl: missing/unknown status
+- credits.json jobs/bhel: missing/unknown status
+- credits.json jobs/nhpc: missing/unknown status
+- credits.json jobs/dvc: missing/unknown status
+- credits.json jobs/apslprb: missing/unknown status
+- credits.json jobs/appsc: missing/unknown status
+- credits.json jobs/indianrailways: missing/unknown status
+- credits.json jobs/iith: missing/unknown status
+- credits.json jobs/uoh: missing/unknown status
+- credits.json jobs/jntuh: missing/unknown status
+- credits.json jobs/bhu: missing/unknown status
+- credits.json jobs/csir: missing/unknown status
+- credits.json jobs/icar: missing/unknown status
+- credits.json jobs/amazon: missing/unknown status
+- credits.json jobs/amgen: missing/unknown status
+- credits.json jobs/sanofi: missing/unknown status
+- credits.json jobs/novartis: missing/unknown status
+- credits.json jobs/msd: missing/unknown status
+- credits.json jobs/drreddys: missing/unknown status
+- credits.json jobs/statestreet: missing/unknown status
+- credits.json jobs/concentrix: missing/unknown status
+- credits.json jobs/aveva: missing/unknown status
+- credits.json jobs/hyland: missing/unknown status
+- credits.json jobs/zetaglobal: missing/unknown status
+- credits.json jobs/nextracker: missing/unknown status
+- credits.json jobs/beml: missing/unknown status
+- credits.json jobs/vizagport: missing/unknown status
 
 ## Warnings
 
-- 02.12.2026: e/hitec-city used 2× (no similar picture left in the library – consider adding one)
 - 02.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
 - 02.12.2026: e/university-graduation used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
