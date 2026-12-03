@@ -599,6 +599,7 @@ html.rdr #feed:has(>.ssr)::after{content:'Know More. Scroll Less.';position:abso
 :root[data-theme="dark"] .nav .nb[aria-current="true"],:root[data-theme="dark"] .place{color:#F5A23A}
 
 .join-box img.jlogo{height:40px;width:auto}
+.s2n .bnr img.jaipic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 
 /* ===== Swipe2News v5.1 card (matches the design canvas) ===== */
 .dockwrap{display:none!important}
@@ -2009,6 +2010,11 @@ function jobNameCard(s){ // no logo file yet: clean HD name card (company name +
   const e=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]); const fs=o.length>26?64:o.length>18?78:92;
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000"><rect width="1500" height="1000" rx="60" fill="#fff"/><circle cx="750" cy="380" r="190" fill="#4A0E3F"/><circle cx="750" cy="380" r="190" fill="none" stroke="#F5A23A" stroke-width="14"/><text x="750" y="380" dy=".35em" text-anchor="middle" font-family="Outfit,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-weight="800" font-size="${ini.length>2?130:160}" fill="#FFFDF5">${e(ini)}</text><text x="750" y="720" text-anchor="middle" font-family="Outfit,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-weight="800" font-size="${fs}" fill="#1F1F24">${e(o)}</text></svg>`;
   return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg); }
+const JOB_AI=['art/jobs/ai/job-ai-1.webp','art/jobs/ai/job-ai-2.webp','art/jobs/ai/job-ai-3.webp','art/jobs/ai/job-ai-4.webp'], _jobAiN={}, _jobAiK={};
+function jobAiPic(s){ // owner 3 Dec 2026: jobs without a logo rotate 4 AI pictures so the same one does not repeat in a day
+  const day=String(s.d||s.last||'').slice(0,10), k=(s.h||'')+'|'+(s.org||'');
+  if(!(k in _jobAiK)){ _jobAiN[day]=(_jobAiN[day]||0); _jobAiK[k]=JOB_AI[_jobAiN[day]++%JOB_AI.length]; }
+  return _jobAiK[k]; }
 function jobHTML(s,i){ // job card in the same design as the news cards (owner, 14 Nov 2026): jobs illustration, number line, one-line headline
   const dl=daysLeft(s);
   const left = dl===null ? '' : dl===0 ? J('today') : dl<=SOON_DAYS ? J('few')(dl) : J('more')(dl);
@@ -2019,10 +2025,10 @@ function jobHTML(s,i){ // job card in the same design as the news cards (owner, 
   const where=[s.loc, s.place && !['TS','IN'].includes(s.place) ? (s.place==='AP'?'ఆంధ్రప్రదేశ్':placeName(s.place)) : ''].filter(Boolean).join(', ');
   return `<article class="story s2n hasph sjob" aria-label="ఉద్యోగం ${i+1}" style="--hl:#4A0E3F;--hl-ink:#4A0E3F">
   <div class="panel bnr">
-    <i class="apl2"></i><img class="ahero acat jlogo" src="${esc(jobLogo(s)||jobNameCard(s))}" alt="${esc(s.org||'')}" decoding="async"><i class="phs"></i>
+    ${jobLogo(s)?`<i class="apl2"></i><img class="ahero acat jlogo" src="${esc(jobLogo(s))}" alt="${esc(s.org||'')}" decoding="async"><i class="phs"></i>`:`<img class="jaipic" src="${esc(jobAiPic(s))}" alt="" decoding="async"><i class="phs"></i>`}
     <div class="ptop"><span class="bchip">${esc(s.cat)}</span></div>
     ${dl!==null&&dl<=SOON_DAYS?`<div class="jsoon"><i></i><b>⏰ ${esc(dl===0?ST('d0'):dl===1?ST('d1'):ST('dn')(dl))}</b><small>${esc(ST('sub'))}</small></div>`:''}
-    <div class="bkw"><div class="stat">${esc(st)}</div><div class="statl">${esc(sl)}</div></div>
+    <div class="bkw"><div class="stat">${esc(st)}</div><div class="statl">${esc(sl)}</div>${jobLogo(s)?'':`<div class="adisc">${esc(({te:'AI చిత్రణ',en:'AI Illustration',hi:'AI चित्रण'})[LG()]||'AI చిత్రణ')}</div>`}</div>
     <span class="bmark"><img src="art/logo.svg" alt="">swipe2news<i>.</i><sup class="tm">™</sup></span>
   </div>
   <div class="text"${s._lang?` lang="${s._lang}"`:''}>
