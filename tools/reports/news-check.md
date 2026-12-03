@@ -1,7 +1,6 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 100 to fix · 6 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (1 older ones stay in archive/) so phones load it fast
+## news.json: 60 stories · 97 to fix · 6 to look at · 0 fixed automatically
 - ERROR: #1 "బాటిల్ నీళ్లపై కఠిన నిబంధనలు": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #1 "బాటిల్ నీళ్లపై కఠిన నిబంధనలు": en headline "Bottled water rules tightened" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #3 "చంద్రబాబుతో మహిళా నేతల భేటీ": hi headline "महिला प्रतिनिधियों से मिले नायडू" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -99,9 +98,6 @@
 - ERROR: #59 "గవర్నర్‌కు స్థానిక ఎన్నికల నివేదిక": hi headline "राज्यपाल को चुनाव रिपोर्ट सौंपी" is too long for ONE line (341px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #60 "దివ్యాంగులకు విద్యార్థుల పరికరాలు": headline is too long for ONE line on the card (380px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #60 "దివ్యాంగులకు విద్యార్థుల పరికరాలు": hi headline "दिव्यांगों के लिए छात्रों के उपकरण" is too long for ONE line (374px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "వాణిజ్య చర్చలు సానుకూలం: కేంద్రం": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "వాణిజ్య చర్చలు సానుకూలం: కేంద్రం": en headline "India-US trade talks 'positive'" is too long for ONE line (347px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "వాణిజ్య చర్చలు సానుకూలం: కేంద్రం": hi headline "अमेरिका से व्यापार वार्ता सकारात्मक" is too long for ONE line (385px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - CHECK: #16 "ద్వారపూడి వద్ద ఆగిన గూడ్స్ రైలు": picture line is long (35 letters) – keep stat + statl short so it fits one line
 - CHECK: #17 "ఎన్‌క్రిప్షన్ మార్చాలన్న టెక్ సంస్థలు": picture line is long (37 letters) – keep stat + statl short so it fits one line
 - CHECK: #24 "తెలంగాణ కొత్త పారిశ్రామిక విధానం": picture line is long (35 letters) – keep stat + statl short so it fits one line
