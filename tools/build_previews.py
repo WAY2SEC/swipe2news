@@ -190,7 +190,7 @@ def page(sid, s, kind, img, has_card, target, desc, related):
 {'<meta name="robots" content="noindex">' if s.get("wd") else '<meta name="robots" content="max-image-preview:large">'}<meta name="description" content="{e(desc)}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Swipe2News™ · Know More. Scroll Less.">
 <meta property="og:title" content="{e(title)} | Swipe2News™">
-<meta property="og:description" content="{e(og_line(s.get("p") or desc))} · swipe2news.com · Know More. Scroll Less.">
+<meta property="og:description" content="Swipe2News{(", " + e((s.get("loc") or "").split(",")[-1].strip())) if s.get("loc") else ""}: {e(og_line(s.get("p") or desc))}">
 <link rel="canonical" href="{SITE}/s/{sid}">
 <meta property="og:url" content="{SITE}/s/{sid}">
 <meta property="og:image" content="{e(img.replace(IMG, SITE))}"><meta property="og:image:secure_url" content="{e(img.replace(IMG, SITE))}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image" content="{e(img)}">
@@ -475,7 +475,7 @@ def main():
                     url = pg.evaluate("(s)=>ogImage(s)", s)
                     with open(img_path, "wb") as f: f.write(base64.b64decode(url.split(",", 1)[1]))
                     made += 1
-                img = f"{IMG}/cards/{sid}.jpg?v=3"  # v=2 (26 Nov 2026): pictures in previews; makes WhatsApp fetch the new card
+                img = f"{IMG}/cards/{sid}.jpg?v=4"  # v=2 (26 Nov 2026): pictures in previews; makes WhatsApp fetch the new card
             if kind == "job":
                 target = f"/?jobs=1&s={sid}"
                 desc = " · ".join(x for x in [s.get("posts") and f"{s['posts']} పోస్టులు", s.get("last") and f"చివరి తేదీ {s['last']}", s.get("org")] if x)
