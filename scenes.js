@@ -1257,4 +1257,17 @@ if(typeof window!=='undefined'){ window.artDisc=artDisc; window.artAssignDay=art
     return a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
 
+/* owner 3 Dec 2026: 4 flight/airport AI pictures. Airport stories rotate them with the older airport picture; flight stories
+   (విమానం, flights, airlines, IndiGo…) get them too, except crash/emergency/death stories, which keep their incident picture or logo card. */
+(function(){ const _ap=artPlan;
+  try{ ART_VAR['e/airport-travel']=['e/airport-travel','e/airport-terminal-passengers','e/flight-takeoff-sunset','e/aircraft-at-gate','e/flight-window-view']; }catch(e){}
+  artPlan=function(s){ const a=_ap(s); if(!s) return a;
+    if(a&&a.bg&&/^e\/(?:photo-|logo-)/.test(a.bg)) return a;
+    const t=[s.h,s.statl,(s.en&&s.en.h)||'',s.cat||''].join(' ').replace(/‌|‍/g,'');
+    if(/కూలి|ప్రమాద|అత్యవసర\s?ల్యాండ|మృతి|మరణ|బాంబు|హైజాక్|crash|emergency\s?landing|accident|died|death|killed|bomb|hijack|दुर्घटना/i.test(t)) return a;
+    if(a&&a.bg==='e/airport-travel') return {...a,bg:artVar('e/airport-travel',s.h)};
+    if(/విమాన|ఎయిర్\s?(?:లైన్|ఇండియా)|ఇండిగో|flights?\b|airlines?\b|\bIndiGo\b|Air\s?India|aviation|हवाई\s?(?:जहाज|यात्रा)|उड़ान/i.test(t)) return {m:'land',bg:artVar('e/airport-travel',s.h)};
+    return a; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
 (function(){ const _ap=artPlan; artPlan=function(s){ if(s&&s.noart) return {m:'logo'}; return _ap(s); }; if(typeof window!=='undefined') window.artPlan=artPlan; })();

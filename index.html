@@ -1732,7 +1732,7 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
   <div class="toast" id="toast" role="status"></div>
 </div>
 
-<script src="scenes.js?v=20261203c"></script>
+<script src="scenes.js?v=20261203d"></script>
 <script src="mandi.js?v=2"></script>
 <script>
 const CONFIG = {
@@ -3626,8 +3626,9 @@ function tourShow(i){ const st=TOUR_STEPS[i], T=TT(), o=$('mysTour'); if(!st||!o
     b.querySelector('.trx').onclick=()=>{ tourEnd(); };
     b.querySelector('.trn').onclick=()=>{ if(st.last){ tourEnd(); return; } if(st.go) st.go(); setTimeout(()=>tourShow(i+1), st.go?420:60); };
     tourPlace(); },st.before?380:0); }
+const TOURS_OFF=true; // owner 3 Dec 2026: "stop the tours in app for now" – no what's-new / My Swipe tours unless forced (?mys / ?tour=new)
 function startTour(force){
-  if(!force&&!tourPending()) return false; if(view!=='home'||!cards.length||$('mysTour')) return false;
+  if(!force&&(TOURS_OFF&&!new URLSearchParams(location.search).has('mys')||!tourPending())) return false; if(view!=='home'||!cards.length||$('mysTour')) return false;
   if(($('onb')&&!$('onb').hidden)||($('tut')&&!$('tut').hidden)) return false;   // first-time readers: the welcome steps come first, the tour next time
   mysWBClose();
   const o=document.createElement('div'); o.id='mysTour'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true');
@@ -3700,7 +3701,7 @@ function ntShow(i){ const o=$('mysTour'); if(!o) return; let st=NT_STEPS[i], box
   b.querySelector('.trx').onclick=()=>ntEnd('skip');
   b.querySelector('.trn').onclick=()=>{ if(st.last){ ntEnd('done'); return; } ntShow(i+1); };
   ntGA(i+1,'view'); ntPlace(); requestAnimationFrame(ntPlace); }
-function ntStart(){
+function ntStart(){ if(TOURS_OFF&&!ntForce()) return false;
   if(!ntPending()||view!=='home'||!cards.length||$('mysTour')||$('annPop')) return false;
   if(($('onb')&&!$('onb').hidden)||($('tut')&&!$('tut').hidden)) return false;
   try{ mysWBClose(); }catch(e){}
