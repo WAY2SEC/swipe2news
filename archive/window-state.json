@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-03T12:35:00+05:30",
+ "cutoff": "2026-12-03T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-30T19:35:00+05:30/2026-11-30T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 4,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 11:35 Nov 30. Feeds 19:51 IST (76/77 ok, France 24 403; 2904 uncovered, 972 TG/AP). add_repo tool not available; used existing clone. Direct feed URLs (12 The Hindu/Telangana Today links) refused by fetch (permission timeout) - only search-result links open. Published 4: Rampally alprazolam unit, 30 kg, 6 arrested (South First 19:57 + NewsMeter 19:02, confirmed; skipped as single source at 19:35); CM Naidu pensions at Dharmavaram/Yelamanchili, bamboo basket (ap7am 18:16 + IANS + UNI, confirmed); Malkajgiri police verifying 1,809 people with records (Deccan Chronicle 13:24, single); 3 Telangana players in India U-18 softball Asia Cup team (Telangana Today 19:37, single). Duplicates: Naidu tributes to Rayapati (death card of Nov 29); Bhogapuram first flight (Nov 27). Not opened: The Hindu final-phase polls in 522 Rayalaseema panchayats, banks closed in 4 Visakhapatnam mandals Dec 2, 31 unanimous sarpanches West Godavari, Hussain Sagar Khelo India rowing, Greenko Pinnapuram, B. Kothakota chairperson, Vivek skill curriculum, Nellimarla VMRDA funds. Not done: district rotation searches. Builder lang pages/index/sitemap not committed."
-  },
   {
    "window": "2026-11-30T20:05:00+05:30/2026-11-30T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 3 Dec 04:05. Feeds 12:18 IST (72/75 ok; 2900 events, 247 TG/AP uncovered in lookback and not seen). add_repo tool not available; used existing clone; WebFetch via web-fetch agent. Published 2: Kuppam elephant attack, farmer dies, CM Rs 10 lakh aid (Telangana Today/IANS 11:52 + Andhra Jyothy 11:03, confirmed, sensitive - victim not named); Jeedimetla pharma unit generator fire, no injuries (Siasat 11:53, single). Old: Suryapet tiger from AP (DC 2 Dec 11:29, TT 2 Dec 13:19, Siasat 2 Dec 18:21 - before lookback). Not opened (no article in search): NH-216H Rs 694 cr widening (NewsMeter/HT Telugu), Hyderabad CCTV auto e-challans (Vaartha/Samayam), Naidu air-to-water (Eenadu only), Eluru panchayat polling (ETV), Medchal Thar killing (TV9/HMTV). No district searches this run. build_previews also rewrote index.html, en/hi/te index and sitemap.xml - left uncommitted per the task's file list."
+  },
+  {
+   "window": "2026-12-03T12:35:00+05:30/2026-12-03T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 4,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 3 Dec 04:35. Feeds 12:41 IST (76/77 ok, Times of India failing; 3002 events, 98 TG/AP uncovered since 10:30 and not seen). add_repo tool not available; used existing clone; pages read via web-fetch agent. Published 4: AP panchayat results NDA-backed 9,146 of 13,132 (Telangana Today/IANS 12:13 + ETV Bharat 12:10, confirmed, sensitive); TG government pleaders honoraria hike GO 532 (NTV Telugu 12:34, single); Ibrahimpatnam adulterated milk, 1 arrested (Telangana Today 10:58 + Deccan Chronicle 12:01, confirmed, sensitive - accused not named, quantity differs 195 vs 95 litres and said so); Flipkart names Rohit Bhagat CEO (Business Standard 10:56 + Investing.com, confirmed). Duplicate: PM Tirupati visit Dec 4 (DC/PTI 12:07) - already in 1 and 2 Dec cards. Old: Hans India panchayat phase 1 (27 Nov), land resurvey (28 Nov); Hans India phase-3 interim tally (02:00) superseded. Not opened: Deccan Herald PM visit page (site error), NH-216H Rs 694 cr (no article in search), Piramal Rs 465.5 cr, jewellery shop theft, Council strength 60 (no current article in search). Not attempted: Kamareddy family deaths, Jagan press meet, Karimnagar vehicle auction, AAP MP suspension, Palhinha. No district searches this run. build_previews also rewrote index.html, en/hi/te index and sitemap.xml - left uncommitted per the task's file list."
   }
  ],
  "seen": [
@@ -8083,6 +8083,96 @@
    "url": "https://www.siasat.com/tiger-strays-into-suryapet-from-andhra-villagers-told-to-stay-in-3592035/",
    "d": "2026-12-03",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/tdp-wins-8327-sarpanch-posts-in-andhra-pradesh-panchayat-polls",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://www.etvbharat.com/en/state/tdp-bjp-jana-senaalliance-sweeps-third-phase-of-panchayat-elections-in-andhra-pradesh-enn26120301435",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://ntvtelugu.com/telangana-news/telangana-government-pleaders-honorarium-hike-go-532-1041344.html",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/milk-adulteration-racket-busted-in-hyderabad-owner-arrested",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/malkajgiri-police-busts-adulterated-milk-racket-in-ibrahimpatnam-1-held-2010343",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://www.business-standard.com/companies/news/flipkart-rohit-bhagat-executive-chair-ceo-kalyan-krishnamurthy-126120300272_1.html",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://www.investing.com/news/stock-market-news/walmartowned-flipkart-appoints-rohit-bhagat-as-group-ceo-and-executive-chair-93CH-5063319",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/modi-to-visit-tirupati-on-dec-4-for-dgps-meet-ap-govt-plans-grand-reception-2010348",
+   "d": "2026-12-03",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/tdp-led-nda-sweeps-majority-of-gram-panchayats-in-andhra-polls-1146299",
+   "d": "2026-12-03",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/land-resurvey-to-set-national-benchmark-ponguleti-srinivas-reddy-1146417",
+   "d": "2026-12-03",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/nda-dominates-in-gp-3rd-phase-polls-1148008",
+   "d": "2026-12-03",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnAtNDFta2YtOEhfX2tkYmJ4czl1QXJKZzFfTmp3REh4dVNNN2h0bEhIZ3FzSm9DRXVPbUVreF95bTdXNzViZTgwX2lMclBxdjhpWEpOYjRLMm1yNmhJTnFIMldvcmhNeWVCaG9maVRUdmhtNUVtTWhJaUh5SG9IYWhGR1JEWWdXV2hSUXlNbw?oc=5",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/flipkart-names-rohit-bhagat-as-new-ceo",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sM0hURGh5VWpVQTAyekFOWS11bnpWY0JtV0I0REt6MktfRmtiVkZqS282endtTWtTOGNhSHAtTXluYUwxVkV0OUFrWXE0THpsc0FQLU1LNWN4SjJDR0h6MEI1VHFiRmVuWktXZXlsVXdXNUU?oc=5",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWhtbTBPSmdmWG02U2pfcHg0cVZtZm1rZl9NMGFGSUFLbmlrOUxKb1ZNSDZ6Vmc5OTVHRS01NjRCb195QXV3TERfeEJYMUtpVks4NTdqMmNraWM2ejRDenZ2eVUwUUpCX1BwcTNVcVc1QTVEOElZT0E3MjFfazVHVmVyajZ6TzNfVDdwUWVJbHhvdTg?oc=5",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTUtNDFVbk5YMXBueHBSMkUwckd4MUQ1bTc5akxoWENUajQ2bndEV2QtRXcwVGhIZ3doWlNhM25ablF5QTYzdDlNRjJ4bVdTVWFxZTR1RWpKZG1sVko4cVg3dnRuYW45d0FvYXVsOU1GUWUxTnFpcHhRR1N6MVF0WmdYYWtzXzc0UjBlcDh5N3hVbUJLV2ZJMTIyVDFSUHQ2V2toOU5vSlRPa3JYelE4WktubDNPQdIBuwFBVV95cUxNQm5yTERNQnZMenNsdllDekp2Umg5eW15bGliMHhmYU1MdUU3S3FOVjV5Y3BJSmlubldjWmQ4NWRGdXdWbXBtek1GTFVSVi0yVGxvelI3d2FldG5sZ1NhaVNBenYxZVJLdHRaUzhhUHVzNDZ2RDJGbTZZVWdNS3RaZE1BQjNKdnYxQmFPX0ZxMHczWU9Nc1g4QS1ERm9WTGVqekV4QXdKQ2d1WDh6dURET1FTMDl5REpOVEc4?oc=5",
+   "d": "2026-12-03",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjJBdWRINFlxXzBVYjUyZ2c4OWFxREh1QXIzX2F6dlJOcjJfT0dPSHEwajZOVDY2M1RYaVVCYVVualFBUlJIYVNVb2pfU3Q5NmNaQW5JdXg3THhWOXdSckpLRF9jSF92NjdwNFo4cm5RT3lSUWpQVlUyVEFUYjBidXlYX0tWQTNQVlFJUXlvTGlTdC1qdy1VQWpBWQ?oc=5",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFNjMkZNQlhIWFB5RGJieUQxOE5qc1RIMExmUHctb1pVOGJUVFhvQ1hZZ0ZmdENiTGl6blZfMW5GeHlmUHVMeURwZEpLR1c5SGJ2UjdCNDYxZ3FRZ0JHaGVLM1VRS1JCcDVtSVVITk56TEozMEVsU0N6WGFxcWhjZEplb2NhblFrNEw3NmFxNUVfS2RfWlFNSllfQWNDT0pWMDczdtIBqgFBVV95cUxPVU4yODZkbG02Y1dFVmhEWUJ2M3U2aDgxeUladHF3U1I0dHZDWlVCZkFtSFRVU1pESThtWEU3OUh4ajNCb2ZrWTBNVzkyaHVpSHZzZ2MyU1ZWaWphSDZvSS1fMHY2ZkxEaU5ISUV5OG03ckhvaDZyS1A1S05nYU56SkZ5cGpYTldyd1ktR2VBei1kYl9qREx4a3hZRUF0c3I4ajUxRkMxcDE1dw?oc=5",
+   "d": "2026-12-03",
+   "w": "published"
   }
  ]
 }
