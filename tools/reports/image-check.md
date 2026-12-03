@@ -129,6 +129,6 @@ Files: news.json, archive/2026-12-03.json
 ## Warnings
 
 - 03.12.2026: e/housing-and-real-estate used 2× (no similar picture left in the library – consider adding one)
-- 02.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
+- 02.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
