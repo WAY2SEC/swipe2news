@@ -26,6 +26,17 @@ PROMO_ON = True
 PROMO_HTML = ('<a class="w2promo" href="https://whatsapp.com/channel/0029Vb9nNd8CBtxIYFryH138" target="_blank" rel="noopener">'
   '<img src="/promo/swipe2news-promo.jpg" alt="Swipe2News – మీ ఊరి వార్తలు ఇప్పుడే మీ చేతిలో! WhatsApp ఛానెల్‌లో జాయిన్ అవ్వండి" loading="lazy" width="1199" height="1312"></a>') if PROMO_ON else ''
 
+
+def og_line(p):
+    """owner 3 Dec 2026: link preview = one line of the news (first sentence, cut at a word), then site + slogan."""
+    import re as _re
+    p = _re.sub(r"\s+", " ", (p or "")).strip()
+    m = _re.match(r"(.+?[.!?।])(\s|$)", p)
+    one = m.group(1) if m else p
+    if len(one) > 120:
+        one = one[:120].rsplit(" ", 1)[0] + "…"
+    return one
+
 def load(p, d):
     try:
         with open(os.path.join(ROOT, p), encoding="utf-8") as f: return json.load(f)
@@ -177,9 +188,9 @@ def page(sid, s, kind, img, has_card, target, desc, related):
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{e(title)} | Swipe2News</title>
 {'<meta name="robots" content="noindex">' if s.get("wd") else '<meta name="robots" content="max-image-preview:large">'}<meta name="description" content="{e(desc)}">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Swipe2News">
-<meta property="og:title" content="{e(title)}">
-<meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Swipe2News™ · Know More. Scroll Less.">
+<meta property="og:title" content="{e(title)} | Swipe2News™">
+<meta property="og:description" content="{e(og_line(s.get("p") or desc))} · swipe2news.com · Know More. Scroll Less.">
 <link rel="canonical" href="{SITE}/s/{sid}">
 <meta property="og:url" content="{SITE}/s/{sid}">
 <meta property="og:image" content="{e(img.replace(IMG, SITE))}"><meta property="og:image:secure_url" content="{e(img.replace(IMG, SITE))}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image" content="{e(img)}">
