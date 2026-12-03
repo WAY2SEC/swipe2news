@@ -1234,3 +1234,7 @@ const ART_DISC_INC={te:'AI చిత్రణ · ఈ ఘటన ఫోటో క�
 artDisc=function(s){ const L=(typeof LG==='function'?LG():'te'); let bg=''; try{ bg=(artPlan(s)||{}).bg||''; }catch(e){}
   if(artIsReal(bg)) return ''; return ((ART_INCIDENT.test(bg)?ART_DISC_INC:ART_GOV.has(bg)?ART_DISC_GOV:ART_DISC)[L])||ART_DISC.te; };
 if(typeof window!=='undefined'){ window.artDisc=artDisc; window.artAssignDay=artAssignDay; window.artIsReal=artIsReal; }
+
+/* owner 3 Dec 2026 ("for this news remove the image"): a story with "noart": true shows no picture at all – just our logo card.
+   This wrapper runs last, so no topic rule can bring a picture back. */
+(function(){ const _ap=artPlan; artPlan=function(s){ if(s&&s.noart) return {m:'logo'}; return _ap(s); }; if(typeof window!=='undefined') window.artPlan=artPlan; })();
