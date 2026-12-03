@@ -3062,10 +3062,11 @@ async function newsCard(s,mode){
   else if(hasArt){ const ap_=artPlan(s)||{}; if(ap_.m!=='logo'&&!/^e\/(logo|photo|party)-/.test(ap_.bg||'')) lowTx(artDisc(s),ins?24:28); }
   else if(!full&&hasPh){ try{ const ap_=artPlan(s), cr=ap_&&typeof ART_CREDIT!=='undefined'&&ART_CREDIT[ap_.bg]; if(cr) lowTx((({te:'ఫోటో',en:'Photo',hi:'फ़ोटो'})[L]||'ఫోటో')+': '+cr,ins?24:28); }catch(e){} }
   ctx.fillStyle=AP; ctx.fillRect(0,PIC,W,ins?4:5);
-  // 2) brand line
-  let y=PIC+BRH/2+4; ctx.font=`800 ${ins?44:52}px ${OU}`; ctx.fillStyle=PLUM; ctx.fillText('swipe2news',BX,y); const ww=ctx.measureText('swipe2news').width; ctx.fillStyle=AP; ctx.fillText('.',BX+ww,y);
-  { const pw_=ctx.measureText('.').width; ctx.font=`700 ${ins?18:20}px ${OU}`; ctx.fillStyle=PLUM; ctx.fillText('™',BX+ww+pw_-4,y-(ins?16:19)); } // owner 3 Dec 2026: TM on the brand name
-  { ctx.font=`700 ${ins?26:30}px ${OU}`; const tg='Know More. Scroll Less.', tw=ctx.measureText(tg).width; ctx.fillStyle=PLUM; ctx.fillText(tg,W-BX-tw,y); }
+  // 2) brand line – owner 3 Dec 2026: the official logo files (icon + "swipe2news." with "Know More. Scroll Less."), drawn inside the cream band, never over the photo
+  { ctx.save(); ctx.textBaseline='alphabetic'; ctx.fillStyle=CR||'#FFFDF5'; ctx.fillRect(0,PIC+(ins?4:5),W,BRH-(ins?4:5)); const bh=BRH-(ins?26:30), by=PIC+(ins?4:5)+((BRH-(ins?4:5))-bh)/2;
+    let x=BX; try{ const ic=await loadImg('brand/app-icon-glow-tm-192.png'); ctx.save(); rrect(ctx,x,by,bh,bh,bh*0.22); ctx.clip(); ctx.drawImage(ic,x,by,bh,bh); ctx.restore(); x+=bh+14; }catch(e){}
+    try{ const lk=await loadImg('brand/wordmark-tagline.png'); const lh=bh, lw=lk.width*lh/lk.height; ctx.drawImage(lk,x,by,lw,lh); }catch(e){ ctx.font=`800 ${ins?44:52}px ${OU}`; ctx.fillStyle=PLUM; ctx.textBaseline='middle'; ctx.fillText('swipe2news.',x,by+bh/2); }
+    ctx.restore(); }
   y=PIC+BRH+16;
   // 3) headline (one line)
   ctx.textBaseline='top'; ctx.font=`800 ${hs}px ${TE}`; ctx.fillStyle=PLUM; hl.forEach(t=>{ ctx.fillText(t,BX,y); y+=HLH; });
