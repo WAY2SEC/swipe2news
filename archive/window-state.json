@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-03T08:35:00+05:30",
+ "cutoff": "2026-12-03T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-11-30T15:35:00+05:30/2026-11-30T16:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 1,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 07:35 Nov 30. Feeds 15:43 IST (75/77 ok: NTV Telugu, 10TV failing; 2659 uncovered, 808 TG/AP). add_repo tool not available; used existing clone. Published 1: Malkajgiri Municipal Corporation suspends Kapra ward office assistant commissioner over on-duty alcohol allegation (TT 15:42 + Deccan Chronicle 12:01, confirmed, officer not named). WebFetch refused 10 feed URLs typed directly (PROVENANCE_REQUIRED, not retried): TT real estate slowdown, TT Hockey5s squad, TT Tandavam Kuchipudi, TT Odissi Utsaav, The Hindu child-marriage pledges, Siasat Revanth-MPs, Siasat 300 cases, Siasat UAE crash aid, Siasat UAE prisoners, BBC Nvidia - left uncovered for the next run to open via search. Held for next window: Moinabad child drowning (TT published 16:07, after END; needs second source). Not opened: India Q2 GDP (ZeeBiz page error). Searches for Indiramma life insurance response (Disha), Warangal hospital/Konda Surekha (BigTV), Nirmal 2BHK protest (NT), KTR on delimitation (Vaartha), tiger Explorer (South First), Estonia border, India-US trade talks, asteroid student (ETV), Adani aviation returned no page from today. Builder lang pages/index/sitemap not committed."
-  },
   {
    "window": "2026-11-30T16:05:00+05:30/2026-11-30T16:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 7,
    "review": 0,
    "gaps": "Lookback from 3 Dec 00:05. Feeds 08:12 IST (76/77 ok; 3090 events, 815 uncovered in lookback, 179 TG/AP). add_repo tool not available; used existing clone. Published 2: AP extra ₹20,000 rooftop-solar subsidy for 7.5 lakh BC families under PM Surya Ghar (Andhra Jyothy 04:46 + NewsMeter 07:25 + 10TV 08:12, confirmed); radio artiste Sarada Srinivasan dies at 92 (Namasthe Telangana 01:29 + Andhra Jyothy 06:15, confirmed, sensitive-death, public figure). Skipped as old (event first reported before lookback): Suryapet tiger (DC 2 Dec 11:29, TT 13:19; Eenadu 05:41 follow-up), Ghatkesar/Pocharam student killed by car over money dispute (NewsMeter 2 Dec 14:45, NTV 19:48; NT 07:27 follow-up adds a CM-sticker/Congress-link claim from one outlet only), CCMB TB-bacteria study (AP7AM 2 Dec 15:38), CREDAI HC challenge to ₹8/sq ft environment fee (NewsMeter 2 Dec 16:20; Hans 03:14), Canada 125,000-file breach (Al Jazeera 2 Dec), Jagadish Reddy water-rights page found was July 2025. NOT CONFIRMED: Rajya Sabha vote on delimitation/women's quota bills - The Federal live 07:27 still shows debate, no result. Not opened: 107 police suspended (Eenadu only), Rangareddy 14-seat delimitation gain (TOI), RBI life expectancy (TOI), NC Hindu temple threat arrest (likely 2 Dec). District searches: 2 (Khammam, Guntur/Vijayawada) - tag pages only. build_previews also rewrote index.html, en/hi/te index and sitemap.xml - left uncommitted per the task's file list."
+  },
+  {
+   "window": "2026-12-03T08:35:00+05:30/2026-12-03T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 1,
+   "gaps": "Lookback from 3 Dec 00:35. Feeds 08:42 IST (74/77 ok; failing: UN News, ETV Bharat, topic:world news; 2910 events, 740 uncovered in lookback, 132 TG/AP). add_repo tool not available; used existing clone. Published 2: HC tells 3 IAS officers to appear 11 Dec for contempt charges over Khammam irrigation staff regularisation (NewsMeter 08:37 + Namasthe Telangana 01:32, confirmed; officers given by post, not name); Puttapaka (Yadadri) farmers' rasta roko over RRR land (V6 08:09 + Namasthe Telangana 02:39, confirmed; Rs 1.50 crore/acre demand is in V6 only). Duplicates: Hyderabad traffic command centre / 192 cameras / AI monitoring (NewsMeter 08:23, V6 07:59 - carded 2 Dec). Skipped: Telangana Today life-expectancy page is from 14 Dec 2025 (old); RBI life-expectancy items (TOI, Hyderabad Mail) not opened. Review (time not verifiable): CTET city slips, exam 12-13 Dec - Andhravilas shows 2 Dec 21:05 on page but metadata 3 Dec 07:35; Sakshi page refused. Not published (election result, no SEC figures; outlets differ): AP panchayat final tallies - TV9 says alliance 9,146, Andhra Jyothy 9,048. Not opened: Birmingham/Waikato campuses (Hyderabad Mail, ETV Bharat), Puri/TN/other-state items, special trains (AndhraPravasi), IRS 2027 (Storyboard18). No separate district searches this run. build_previews also rewrote index.html, en/hi/te index and sitemap.xml - left uncommitted per the task's file list."
   }
  ],
  "seen": [
@@ -8331,6 +8331,51 @@
   },
   {
    "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+   "d": "2026-12-03",
+   "w": "skipped"
+  },
+  {
+   "url": "https://newsmeter.in/nation/telangana-hc-summons-3-ias-officers-for-failing-to-implement-judicial-orders-780517",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/high-court-orders-three-ias-officers-to-appear-in-person-on-december-11-2574969",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/-rrr-land-acquisition-protest-yadadri-farmers-demand-land-return-or-%E2%82%B915-crore-compensation-per-acre-",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/protests-erupt-in-yadadri-bhuvanagiri-over-proposed-regional-ring-road-alignment-2575054",
+   "d": "2026-12-03",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/hyderabad-adds-192-cctv-cameras-wrong-side-driving-no-entry-violations-under-closer-watch-780514",
+   "d": "2026-12-03",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.v6velugu.com/traffic-regulation-with-ai-in-hyderabad",
+   "d": "2026-12-03",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-women-outlive-men-as-life-expectancy-jumps-by-5-years-the-new-demographic-reality",
+   "d": "2026-12-03",
+   "w": "skipped"
+  },
+  {
+   "url": "https://andhravilas.net/ctet-2026-exam-city-slips-released-admit-cards-soon/",
+   "d": "2026-12-03",
+   "w": "review"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/ap-panchayat-election-results-2026-tdp-janasena-bjp-alliance-wins-9146-panchayats-ysrcp-secures-3563-1971985.html",
    "d": "2026-12-03",
    "w": "skipped"
   }
