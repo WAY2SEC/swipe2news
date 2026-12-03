@@ -1,8 +1,8 @@
 # Image policy check
 
-Files: news.json, archive/2026-12-03.json
+Files: news.json
 
-**168 error(s), 24 warning(s)**
+**168 error(s), 5 warning(s)**
 
 ## Errors
 
@@ -177,28 +177,9 @@ Files: news.json, archive/2026-12-03.json
 
 ## Warnings
 
-- photo without verification status (imgver): ఆత్మ కమిటీ ప్రమాణ స్వీకారంలో విప్ బీర్ల ఐలయ్య
-- photo without verification status (imgver): జనంతో ప్రమాణ స్వీకారానికి ఆత్మ డైరెక్టర్ మహేష్
-- photo without verification status (imgver): ఆత్మ చైర్మన్ పిక్క శ్రీనివాస్‌కు సన్మానం
-- 03.12.2026: e/hanuman-hill-temple used 2× (no similar picture left in the library – consider adding one)
 - 03.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/traffic-congestion used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/election-counting used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/global-economic-uncertainty used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/food-manufacturing used 3× (no similar picture left in the library – consider adding one)
+- 03.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - 03.12.2026: e/senior-citizen-care used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/tank-bund used 2× (no similar picture left in the library – consider adding one)
 - 03.12.2026: e/maternal-health-visit used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/stock-market-movement used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/imports-and-exports used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/election-office used 3× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/land-record-verification used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/drought-water-scarcity used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/road-widening used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
-- 03.12.2026: e/housing-and-real-estate used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
