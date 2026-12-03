@@ -1,7 +1,6 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 109 to fix · 5 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (2 older ones stay in archive/) so phones load it fast
+## news.json: 60 stories · 106 to fix · 5 to look at · 0 fixed automatically
 - ERROR: #1 "ఆత్మ కమిటీ ప్రమాణ స్వీకారంలో విప్ బీర్ల ": headline is too long for ONE line on the card (518px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #1 "ఆత్మ కమిటీ ప్రమాణ స్వీకారంలో విప్ బీర్ల ": en headline "Whip Beerla Ilaiah attends ATMA committee swearing-in" is too long for ONE line (594px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #1 "ఆత్మ కమిటీ ప్రమాణ స్వీకారంలో విప్ బీర్ల ": hi headline "आत्मा समिति के शपथ ग्रहण में व्हिप बीरला ऐलय्या" is too long for ONE line (517px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -108,9 +107,6 @@
 - ERROR: #59 "ఇన్వెస్ట్ తెలంగాణలో రోబో ఫుట్‌బాల్": hi headline "इन्वेस्ट तेलंगाना में रोबोट फ़ुटबॉल" is too long for ONE line (385px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #60 "పాల్నాడు గ్రిడ్‌పై మంత్రి అభ్యంతరం": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #60 "పాల్నాడు గ్రిడ్‌పై మంత్రి అభ్యంతరం": hi headline "पालनाडु ग्रिड पर तेलंगाना की आपत्ति" is too long for ONE line (385px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "జనగామ కలెక్టర్‌కు హైకోర్టు పిలుపు": headline is too long for ONE line on the card (380px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "జనగామ కలెక్టర్‌కు హైకోర్టు పిలుపు": hi headline "जनगांव कलेक्टर हाईकोर्ट में तलब" is too long for ONE line (341px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #62 "కేజీబీవీల్లో 501 టీచర్ పోస్టులు": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - CHECK: #1 "ఆత్మ కమిటీ ప్రమాణ స్వీకారంలో విప్ బీర్ల ": picture line is long (57 letters) – keep stat + statl short so it fits one line
 - CHECK: #2 "జనంతో ప్రమాణ స్వీకారానికి ఆత్మ డైరెక్టర్": picture line is long (46 letters) – keep stat + statl short so it fits one line
 - CHECK: #10 "ఆత్మ చైర్మన్ పిక్క శ్రీనివాస్‌కు సన్మానం": picture line is long (37 letters) – keep stat + statl short so it fits one line
