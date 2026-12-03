@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-03.json
 
-**168 error(s), 20 warning(s)**
+**168 error(s), 24 warning(s)**
 
 ## Errors
 
@@ -180,6 +180,10 @@ Files: news.json, archive/2026-12-03.json
 - photo without verification status (imgver): ఆత్మ కమిటీ ప్రమాణ స్వీకారంలో విప్ బీర్ల ఐలయ్య
 - photo without verification status (imgver): జనంతో ప్రమాణ స్వీకారానికి ఆత్మ డైరెక్టర్ మహేష్
 - photo without verification status (imgver): ఆత్మ చైర్మన్ పిక్క శ్రీనివాస్‌కు సన్మానం
+- 03.12.2026: e/hanuman-hill-temple used 2× (no similar picture left in the library – consider adding one)
+- 03.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
+- 03.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
+- 03.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 03.12.2026: e/traffic-congestion used 2× (no similar picture left in the library – consider adding one)
 - 03.12.2026: e/election-counting used 2× (no similar picture left in the library – consider adding one)
 - 03.12.2026: e/global-economic-uncertainty used 2× (no similar picture left in the library – consider adding one)
