@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T12:35:00+05:30",
+ "cutoff": "2026-12-04T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T19:35:00+05:30/2026-12-01T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 8,
-   "late": 8,
-   "sensitive": 3,
-   "corrected": 0,
-   "duplicates": 6,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 11:35 Dec 1. Feeds 19:44 IST (76/77 ok; UN News failing; 3036 events, 184 uncovered+unseen since 18:30). add_repo tool not available; used existing clone. Feed URLs typed to the fetch agent are refused (PROVENANCE_REQUIRED) unless they also came out of a WebSearch; extended WebSearch + fetch agent worked. Published 8: Egg donor racket - IVF hospital employee arrested (Siasat 19:41 + South First 19:58, police, confirmed, no names); AP DGP Operation Trishul 2,391 sent for treatment (Andhra Jyothy 18:44 + HMTV, confirmed); HYDRAA survey of Fox Sagar industries (NewsMeter 19:25, single); ASI documents 658 Tirumala inscriptions (DC 19:16, single); Attapur police reunite missing mother (Siasat 19:25, single, no names); Amazon to shut India Kindle store (Reuters via Yahoo 19:04 + PTI via Federal, confirmed); Mauritania migrant boat, 100+ reported dead (Al Jazeera 19:11 + Reuters via Business Recorder, claim - toll from town officials/NGOs); Ebola vaccine trial in Congo (AP via WSLS 19:20 + Euronews, confirmed). Old/skipped: Telangana GCC policy (only a May 2026 page found); central drought team (10TV 07:10, before lookback; Eenadu district item not openable); Qiskit Fall Fest (Hans 03:21, before lookback). Duplicates of earlier cards: Delimitation Bill passed, praja darbar, commercial LPG, November GST, AP phase-3 poll security, MHSRB 1,898 jobs. Not opened: The Hindu AP common skill curriculum, Vizag Stone Fest, Maoists wiped out in AP, Adilabad cycling expedition (search gave only aggregators); Siasat Chandulal Baradari; BW Coal India (robots). Not attempted: Gudipet truck death, Adilabad suicide report, Mahabubnagar POCSO verdict, BRS vs agri varsity VC, Singapore Airlines-Air India, Disha/HMTV district items. Pre-existing check_news ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched. No district searches."
-  },
   {
    "window": "2026-12-01T20:05:00+05:30/2026-12-01T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 4 Dec 04:05. Feeds 12:18 IST (75/75 ok; 2914 events, 920 uncovered unseen since lookback start). add_repo tool not available; used existing clone; pages via web-fetch agent. Published 2: PM Modi Tirupati roadshow + Nari Shakti Harathi meeting at Daminedu (Telangana Today/IANS 12:11, single); HYDRAA Sunnam Cheruvu restored, CM to open Dec 5 (Siasat 12:15, single). Updated Odisha Balasore liquor card (09:05): toll 18, 50+ treated (Siasat/PTI 12:05; _sid kept). Duplicates: Anaparthi trains halt (3 Dec 23:05 card), Buildox RERA fines (3 Dec 05:05 card), Kamareddy wife killing (3 Dec 14:35 card), Vaartha East Godavari trains. Not opened (no article URL found by search; Google News links only): AP Assembly from Dec 7 (NewsBytes/Eenadu), TG KGBV 501 posts (Education Times), Rajini HC plea (NIE/TOI), AP 490 doctors late-attendance notices (Samayam), Christmas special trains (News18 Telugu), north Telangana cold (Vaartha), Indrajaal Ranger (ETV), digital ration cards (Sakshi). No district searches this run. build_previews index/lang/sitemap.xml changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T12:35:00+05:30/2026-12-04T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 4,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 4 Dec 04:35. Feeds 12:47 IST (77/77 ok; 3006 events, 2817 uncovered unseen; 227 first seen since 11:30 reviewed). add_repo tool not available; used existing clone; pages via web-fetch agent - feed URLs are refused (PROVENANCE_REQUIRED, 5 min lost) until a domain-restricted search returns them. Published 4: leopard on CCTV at Annaram near Shadnagar (Telangana Today 12:43 + Deccan Chronicle, confirmed); 30 students suspended for ragging at Mahabubnagar Govt Medical College (Deccan Chronicle 12:06, single); HC asks govt reply on Khanamet auction plea, next hearing Dec 22 (Siasat 12:24 + Deccan Chronicle, confirmed; petitioner not named; second parcel size differs between outlets so left out); HMDA Urban Connect QR seedling service from Dec 7 (Telangana Today 12:41, single). Duplicates of existing cards: Inter merger, Banjara Hills plot, BRS office (2 feed events), SADAREM. Not opened (no searchable URL or search proxy error): Starlink security conditions (Telangana Today), Chatrinaka fall death (Telangana Today, single source), Vaddiraju Ravichandra on attack on residence (Telangana Today), PM on 650 artefacts, Amaravati Quantum Valley (The Hindu), transformer blast at PM meeting (Telugu Post) - left unseen for the next run. rotate_pics gave the leopard card e/tree-plantation and the ragging card (pic logo) e/digital-classroom - near misses; artv not edited by hand. No district searches this run. build_previews index/lang/sitemap.xml changes reverted per task file list."
   }
  ],
  "seen": [
@@ -8918,6 +8918,91 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0kza1kzQTFNeEp6bkVCZkZuUm5oNk1ud3NWME9Qekt1RXRFVEp3Tk5xV0tBd1hXNWFreTRYQ3U0QUlPR3R1ODdMT1pocVBmLTIxS2dEaVJXdlc4UGcyUlNlZ2tzSzFRamlLVEhnQ1NPX1BUZzNOOEJtNjF6NlI5bS1MeHpDUQ?oc=5",
    "d": "2026-12-04",
    "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOGZOdF9qSmhJazdzRy03a2s0UFdJcGVOc0djZ1J1Z0RGMEZsdGZ4dFYzb0F2dDJCN2JWdEc1MmY0aGxJcDZNSE0xbHdCU05kNWhOVEpmUEZscXlMVHRBWmpnNVFHVzBaOUFpVHpyVGFkLTJadnlXMzhVTTNxUy0yZll5eU9FSHo1NXdsamQzdi1MOGgxR3hYS0lWcEhfbDVJMTJQWDJxOGZaZy12dF9LUWRveTFCSWxYb1UyN3Nnb2JzTjExY09JVEdwS0pqTUFHbFh5RTBFVUQyTmp2bEtRcXlnT2M5aFRCSVZJMkZBeUUtd3ZQYlHSAfwBQVVfeXFMTXdNc2dOcjJGUW1DV012Sm9uSnhqUzE4S1NiQWROTDY3X2VCS3N6VmY2clhXOXhUbzl2d3d4dWdaMklwYUVpUnM4cUVhaUU1Ui1ydThuUFlsVXdlZE11SFU4VVBLRWRuMGR1bWFabk54RGxqTzZZYTU1Qk5RQjhheTBGbWJ0LTcweVFfOENCZXJmd29fN0dBNFduX2NBMllyWUZJSEVsU19pWWxXbnhmNlk5TWZ0OVk4R0xrMVBYemZsX010VXdkbHFranZMUmFrM0ZNV3MyLWJXV2lvV3VQV1ZTMmh3MV9YYmFVOU9QYjFTMEJMVVQ2cHA5clNx?oc=5",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-issues-disability-certificates-to-nearly-one-lakh-people-this-year-through-sadarem/article71773609.ece",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM2dfZUdpekpuM3JUcy1DTURQVE96UWRNalZNdjVkSHZrU2lBUnNJSjdlbXJiSmM2UDRENWExM2NVQzA1dW9nT2RyeHRYQnNNRVFnTEJYUDRDZlZVWG16a1ZrbG9iNE9yblUzMi00eHNOckRlc0EzeHhfS2NhMkctUHQwU0RxM01hWU1yWjdSbUFtSXk0Z1lGS2x5OTNiZTBxMDNqS25OZGlzR2lXZTlYcDF1cjE3MVh6RThCczJCVDRTODFJZnFpQmhkWDnSAdIBQVVfeXFMUDgzSVhIejhmRzNsYXZGUXE3Q2s5WE1LZFZuQW13NjNmbmdrV3Z1RFpyT2lBcEJRTnZWVDl5Y19RZTlQQ2hqREUxdGk1dWl5VC1CaWh1dlpxWUwwcWJHcjNCSzQ0VWs4MG5iNUVkcWVuMjFoalBUMDF1ZUxuOW8wR005Y2RmcjBHVWVQX3R0NVVJcWhUY0UzaGY2amhFMkpTNG1ma09IeDNYQjVzdjBIejAxeEhFNW5PYnN3QjFOdmoyWWkyekw5VXY4UzZjd2ZwcGZR?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVm5Tci1zLWFZQ29FdUNKa1AxN3V4R3V2ZmszbEE0aGpTUmdDTU5UWTcxdVIwZ2NYRHNIaGJDMmFpeWY4aHhXdFRKTVdLN0xuanY3aGZycFo4UnFxWHJqem56N2pWZG81SDl2Sm5SZGFuZTZ5cnY2cWd6NUVVRkxnMTYzRDJnaHM3Qi1QVXlkSlY5M2QyYnlPbDRMQnlQeS1RenljWHdmRk5TMGtZV0M1TzBqTnQtemFtRUFITXhDMEpoYTA4MzBpWVd5QVXSAdIBQVVfeXFMTUVSTnZuMGx5NFozMUFZQWo0c0ZvZF9hb0lrTVlzRWdHd0I3ZUg5YkNpWndmNl8walZUajZNUmtIcU1FdjRVUWE5dUVRWS01UWYxRHEtMnhqc0lHV2Z3M05SUlFlTHRWcm5ncXdYeE1DcHpJRDBPV1BDYktlNTVaM3hDeGhraGg0Rm9hcG05MnFDY2w2VE5iWG9rck5oX1ZwZFZSSi1IYnhzd0dGVjFlN0QwcVZRUUc3V1VuOHNZNzQwdWtUakctVzZTMTVuVEtDVmZR?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hc-asks-telangana-govt-to-reply-to-plea-over-khanamet-land-auction-3593117/",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObHNiWmJ3S3dCSURUcU9TTFRKT0tFVmthUDdWR3owRjIyTE1EbTBUNmJSdkNGY24xWi1CWXpxTkFtUXlFbXVWNXlUdXZNRGZQb1BZVF91dVJNYk05MENyRFp2Y0dyR3FVT2dGSFZVVkE1WDAwR3I2M25lNU5tRndNSGlXVW5FWGNHb0FzVExxMnpobnVVTDExUzdHZ3pzYTDSAaQBQVVfeXFMTkxzVUVZODNoQy1LdGFjN3VCNjN1bjhZNWktNjZESUZ3ODRDVTFCZTAyV3V0U1RSdFVncFZBXzdSU1YwTkQ3bkZMd1JzRC05RnFWdi1xcFpMRmZ5TDhPdU9hb3RjMWxwQVpjNlpjeFNVcUpRLVR6UTlLdnJzNG52YkFnSVBZaFF0MVQyd3JoT3FLc2R3QzE3andqNHVvN2M0aXhha18?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hmda-to-launch-urban-connect-monday",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wdHF5aTF6bWtXeE8zSjRfVXJ6LW42R3dQckFfaS03OE0wc3J1X3BTdkNFbzdubGIwZXFKcEE5Yk5PWENyalFhdzZmVEtRQnFQdXNIMm5MOE4tLTRqQUF2NmU4NjU2MkJhbC1FWGtsbw?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/nsui-graffiti-brs-office-after-delimitation-bill-passed-in-parliament-3593015/",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzdmYVVTTUp1YmlzbFpVeTZONlMwYW1YYWVaSVdnNWcwX1ozRVZtLXpPTTl4eVMtbkdHZXIzdlByOW53RUhqUzF6QzdoRXV6aGVDV0JEM0RJSnQ4ZXhJa1JJaGY5NXVGXzNCcTVma2czS3ktLXBvM2NpR3JLWVVnUC1va091cDlHVzZhaA?oc=5",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnlfaDh1SmNNV3VEWlQ1VlhCa1lTb053a1pBWXZZZTBiWHY2azA5MUZLT3RsTkJ2QVk5NzNxdjRhVUFlZWg5bDREWm5GcENvcDBUTkJaZnRKeUYyc1Vxa2ZremJZazMtdmNKQkkyaG1SWXFJMDNaelZZZi0zdnZxbHV2TUxBRGNKNGpTVHFR?oc=5",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/youth-congress-nsui-activists-barge-into-brs-hq-write-slogans-against-party-for-supporting-bills/article71775880.ece",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBZDRkb18weTRLUHdfQjROckN3N0x6RmJCRFlVOGtGRXV0ekVBM1VZMHc3RG5IUHQza2VEQ1Y5ZXZ0Q0lnQjJJZkItdjhkay1RUmQtOTAyZmtodU1RV1dyUlVJLXg5STg?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/leopard-movement-in-shadnagar",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/leopard-sighting-sparks-panic-in-annaram-forest-officials-launch-surveillance-2010680",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/30-students-suspended-over-ragging-at-mahabubnagar-medical-college-2010695",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/khanamet-land-auction-hc-asks-govts-response-on-allegations-of-inclusion-of-private-property-2010573",
+   "d": "2026-12-04",
+   "w": "published"
   }
  ]
 }
