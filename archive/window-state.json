@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T14:05:00+05:30",
+ "cutoff": "2026-12-04T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T21:05:00+05:30/2026-12-01T21:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 4,
-   "late": 4,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 13:05 Dec 1. Feeds 21:14 IST (77/77 ok; 3107 events; 81 uncovered+unseen since 20:30, 26 TG/AP). add_repo tool not available; used existing clone. Published 4: Telangana SIR enumeration form deadline extended to Dec 5 (Siasat 21:00, single); AP Inter Tatkal fee deadline Dec 14 (DC 21:06, single); APSPDCL Rs 5 cr power setup for DGP-IGP meet at IISER Tirupati (DC 20:45 + UNI, confirmed); no new LPG connections in AP for 6 months (DC 20:37, single). Single-source sensitive, not published: Dhoolpet ganja arrest (TT, names accused); BRS vs Congress over map showing undivided AP (TT); YSRCP alleges political vendetta (The Hindu). Duplicates of earlier cards: AP municipal results (NDA 21 of 23 / Kavali), summit police security, AP commercial tax, Khelo India torch relay, Delimitation Bill. Not attempted (time): Chandrababu grievances (The Hindu), TGSPDCL geospatial award (Mana Telangana; search found no article), Sangareddy Surakshit award (Disha; search found none), Jagadish crop holiday (DC), Kotia tension (DC), AP employee promotions (BigTV), Guntur CA student missing (Eenadu, sensitive single). 1 district search (Nizamabad/Kamareddy) returned only tag pages. Pre-existing check_news ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched."
-  },
   {
    "window": "2026-12-01T21:35:00+05:30/2026-12-01T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 4 Dec 05:35. Feeds 13:41 IST (77/77 ok; 2993 events, 2881 uncovered; 61 first seen since 13:05 reviewed). add_repo tool not available; used existing clone; pages via web-fetch agent after search returned the URL (direct feed URLs refused, PROVENANCE_REQUIRED, 5 min lost). Published 2: AP Assembly session likely from Dec 7 to ratify women's quota/delimitation amendment (Deccan Chronicle 13:22 + NTV Telugu 11:39, confirmed, lbl claim; NTV states the date firmly, DC says under consideration, notifications pending - written as likely); Punjab & Haryana HC questions song in film Maatrubhumi (Siasat 13:37 citing LiveLaw, single; petitioner not named). Duplicates: Telangana Industrial Policy 2.0 Rs 6.3 lakh cr / 11 lakh jobs (The Hindu 13:21 and DC) - card published 3 Dec 22:05. Skipped as old: TGSRTC 150 summit buses (Telangana Today/DC, 2 Dec). Not published, single-source allegation against a named school principal: TSWR Bellampalli (Telangana Today). Not found by search (left unseen): land resurvey unique parcel ID (ETV Bharat), TGSRTC 140 buses (Hyderabad Mail), onion mandi prices (PIB), APSRTC 252 apprentices (only job sites), tiger at YTPS township (Namasthe Telangana), Ladakh hill council polls (other state, not fetched). No district searches this run. build_previews index/lang/sitemap.xml changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T14:05:00+05:30/2026-12-04T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 4 Dec 06:05. Feeds 14:16 IST (75/75 ok; 2904 events, 2784 uncovered; 64 first seen since 13:40 reviewed). add_repo tool not available; used existing clone; pages via web-fetch agent after search. Published 3: Srisailam sparsha darshan suspended Sat-Mon, ~5 h wait (HMTV 13:48, single); Sircilla weaver's Rama Koti shawl to Kondagattu (Vaartha 14:08, single); Rangareddy consumer commission orders FIITJEE refund Rs 3.25 lakh (Siasat 14:00 citing TOI, single; father not named). Duplicate: leopard near Annaram (Hans India 13:55) = 13:05 Shadnagar leopard card. Not published, single source opened (death, other state): Madan Mitra dies (Hans India 13:59; The Hindu/Mana Telangana not found by search). Not found by search: private junior colleges class 9-10 proposal withdrawn (ETV Bharat), Exam Prep Karo portal (PIB). Several domain-filtered searches rejected by proxy (HTTP 400). Most other new items were entertainment/clickbait/other-state politics. build_previews index/lang/sitemap.xml changes reverted per task file list."
   }
  ],
  "seen": [
@@ -8618,6 +8618,31 @@
    "url": "https://telanganatoday.com/tswr-bellampalli-girls-school-principal-draws-flak",
    "d": "2026-12-04",
    "w": "single-source"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kurnool/srisailam-temple-cancels-sparsha-darshan-amid-huge-rush-220509",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://vaartha.com/telangana/sircilla-weaver-veldi-hariprasad-ramakoti-shawl-kondagattu-anjaneya-swamy/814464/",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/fiitjee-told-to-refund-rs-3l-advance-payment-to-hyderabad-father-3593149/",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/leopard-spotted-near-annaram-in-ranga-reddy-1148375",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/national/former-west-bengal-minister-madan-mitra-dies-at-72-after-falling-ill-at-birthday-celebration-1148377",
+   "d": "2026-12-04",
+   "w": "single"
   }
  ]
 }
