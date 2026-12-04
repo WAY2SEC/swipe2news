@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T09:35:00+05:30",
+ "cutoff": "2026-12-04T10:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T16:35:00+05:30/2026-12-01T17:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 4,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 08:35 Dec 1. Feeds 16:47 IST (74/77 ok; UN News, district:Mancherial, district:East Godavari:en failing; 3038 events, 186 uncovered+unseen first seen since 15:45). add_repo tool not available; used existing clone. WebFetch via fetch agent on searched links. Published 4: Khelo India torch relay flagged off (NewsMeter 15:56 + UNI 16:55, confirmed); KNRUHS PG free exit till Dec 6 (TT 16:29, single); MEA says India-US trade pact talks at advanced stage (Tribune/ANI 15:07 + Business Standard/PTI 16:55, confirmed); Kim-Xi talks in Beijing (Tribune/ANI 14:42, single). Single source, not published: HC quashes case against 4 over Sangareddy pro-Palestine protest (Siasat 16:44, court/protest – sensitive). Duplicate theme: Hans India AP/TG cold and drizzle (weather carded; IMD 12:55 release has no cold-wave warning for AP/TG). Skipped: AIRF Vijayawada convention (Andhra Jyothy page not found in search; only July notice). Not opened: UPI Kim visit (4xx). Delimitation Bill vote result not published: no search result reported it. Not attempted: Hyderabad student UAE honour (Siasat, not found), Khammam land re-survey (HMTV/Disha), Vizag Instamart vigilance raid (BigTV single), Khammam bus-tipper crash (Eenadu), Peddapuram gas stove shop blast (Andhra Jyothy), Seethakka on KTR (party claims), PIB Maharishi fellowship IIMR. No district searches; feed-driven."
-  },
   {
    "window": "2026-12-01T17:05:00+05:30/2026-12-01T17:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 1,
    "gaps": "Lookback from 4 Dec 01:05. Feeds 09:15 IST (73/75 ok). add_repo tool not available; used existing clone; pages via web-fetch agent (slow; Al Jazeera, Telangana Today, ANI, UPI failed). Published 2: liquor firms' Rs 4,851 cr dues letter to CM (Oneindia Telugu 09:29, single, claim); Keeravani concert to close Invest Telangana summit Dec 9 (Deccan Chronicle 00:27, late, NIE 08:27 not opened). Single source (sensitive, not published): alleged Congress/Youth Congress attack on Telangana Bhavan and BRS MP Vaddiraju residence (Asianet/ANI only opened; Disha, NT not opened). Review: Navy Day greetings (DD News, no publication time). Duplicates: Kamareddy wife killing (covered 3 Dec), Ramoji HC (05:05), Anaparthi/railway grid fault trains (3 Dec), AAP MP Kang suspension (3 Dec event). Not opened: Rajini HC plea (NIE/TOI), Nvidia Megaspeed, Gonzalez return, Kondagattu VIP darshan (NIE). No district searches. build_previews index/sitemap/lang changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T09:35:00+05:30/2026-12-04T10:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 4,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 4 Dec 01:35. Feeds 09:47 IST (77/77 ok; 3038 events). add_repo tool not available; used existing clone; pages via web-fetch agent (Disha, ANI failed). Published 4: alleged attack on Telangana Bhavan (Telangana Today 09:36 + Deccan Chronicle/ANI + Namasthe Telangana + Mana Telangana, claim, no police/Congress response in reports); Vikarabad Mominpet killing over property (V6 07:55 + NTV + Deccan Chronicle, police-attributed, no names); tiger near 3 Palnadu villages (Deccan Chronicle 09:16, single; NewsMeter 3 Dec names different Machavaram-mandal villages); Jogipet nursing college opening Dec 5 (V6 08:44, single). Single source (sensitive, not published): India at UNSC on 20 seafarer deaths (IANS 09:07 + NationPress IANS copy only). Duplicates: Rs 6,000 disability pension remarks (same function as 3 Dec 22:05 card), Sunnam Cheruvu opening (3 Dec 09:35 card), Tirupati school holiday (older). Skipped as old: Kondagattu arjitha sevas (Deccan Chronicle 2 Dec 23:31). Not found by search: Vidadala Rajini HC plea (NIE/TOI), post-quantum cryptography deadline (ET). No district searches this run. build_previews index/sitemap/lang changes reverted per task file list."
   }
  ],
  "seen": [
@@ -8183,6 +8183,81 @@
    "url": "https://ddnews.gov.in/en/pm-modi-extends-navy-day-greetings-praises-personnel-for-safeguarding-maritime-frontiers/",
    "d": "2026-12-04",
    "w": "review"
+  },
+  {
+   "url": "https://telanganatoday.com/congress-workers-attack-telangana-bhavan",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/ktr-slams-rahul-gandhi-over-attack-on-telangana-bhavan-2010672",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.ntnews.com/news/vaddiraju-ravichandra-slams-congress-for-attacking-on-telangana-bhavan-2576107",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.manatelangana.news/telangana-breaking-news/attack-on-telangana-identity-brs-leaders-furious-1657621",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.v6velugu.com/younger-brother-demised-in-the-attack-of-elder-one-over-property-dispute",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/vikarabad-mominpet-brother-kills-younger-brother-property-dispute-devarampally-1041565.html",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/man-kills-younger-brother-over-property-dispute-in-vikarabad-2010670",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tiger-spotted-in-three-villages-in-palnadu-district-2010669",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://newsmeter.in/regional/andhra-pradesh/tiger-alert-andhra-issues-dos-and-donts-for-3-machavaram-villages-as-big-cat-roams-around-780529",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-government-focuses-on-nursing-education-rs-43-crore-nursing-college-in-jogipet-to-be-inaugurated-",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.v6velugu.com/divyangas-rs6-thousand-pensions-as-soon-as-possible-say-minister-adluri-lakshman",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/telangana/telangana-government-positive-on-separate-department-for-persons-with-disabilities-minister-adluri-laxman-kumar-promises-action-on-rs-6000-pension-780575",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/minister-adluri-lakshman-assures-efforts-to-implement-rupees-6000-monthly-pension-for-persons-with-disabilities-1582298.html",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.v6velugu.com/cm-revanth-reddy-to-inaugurate-sunnam-cheruvu-at-madapur-on-december-5th",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/kondagattu-temple-suspends-arjitha-sevas-till-december-29-2010238",
+   "d": "2026-12-04",
+   "w": "old"
   }
  ]
 }
