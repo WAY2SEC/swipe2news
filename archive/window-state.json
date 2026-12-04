@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T09:05:00+05:30",
+ "cutoff": "2026-12-04T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T16:05:00+05:30/2026-12-01T16:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 3,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 5,
-   "review": 1,
-   "gaps": "Lookback from 08:05 Dec 1. Feeds 16:23 IST (73/75 ok; 2925 events). add_repo tool not available; used existing clone. Typed feed URLs refused (PROVENANCE_REQUIRED); only search-returned links opened. Published 3: Ghatkesar commuters seek 4 more MMTS trains (TT 15:52, single, claim); India power use up 11% in Nov (Business Standard/PTI 15:48 + DH, NewsBytes); UN rights report on Israeli war crimes in Lebanon (Al Jazeera 14:47 + France 24, RTE; sensitive, claim). Skipped: Jagadish Reddy Krishna white paper (TT only, party claim – single source); Hyderabad carpenter-woman murder conspiracy (TT single, sensitive, not opened); Kurnool father-child death (TV9 single, sensitive); Estonia border (TT/Al Jazeera not opened); OHCHR and Deccan Herald (site errors). Review: Crisil FY27 GDP 7.3% (no publication time on Free Press Journal page). Delimitation Bill vote result not published: no opened page reported the result. No district searches."
-  },
   {
    "window": "2026-12-01T16:35:00+05:30/2026-12-01T17:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 4 Dec 00:35. Feeds 08:43 IST (76/77 ok, UN News failing; 3063 events, 709 uncovered unseen since lookback start). add_repo tool not available; used existing clone; pages read via web-fetch agent. Published 5: Wonderla 11-year-old girl's death, police case (TV9 08:09 + Telangana Today + Namasthe Telangana, confirmed, no names); Amit Shah reaches Tirupati for DGP conference (Deccan Chronicle 08:27, single); Hyderabad groundwater down 6-7 m (V6 07:06, single); Odisha Balasore 13 deaths, suspected spurious liquor, cause attributed (Siasat/PTI 08:07 + The Federal/PTI, figure from district collector); Trump signs permitting law (White House release, official). Duplicates: BigTV East Godavari trains (same event as 3 Dec NTV card), NTV Modi Tirupati schedule (visit already covered), NT cold wave (covered 06:35), Inter merger follow-up. Skipped as old: TTD homam tickets (AJ/Vaartha 3 Dec evening), NTV Farm-to-Fork expo (3 Dec 16:47). Not opened: Deccan Herald, CNBC, Axios (fetch failed). Not found by search: NIE 30 AI driving test tracks, AP MSME public issue/BSE MoU (Eenadu only), Nirmal depositors (search gave a Nagpur story - not TG), 45.75 lakh families insurance (V6), Rafale Marine/ENC. Delimitation seat projections (Hans India) skipped as speculative. No district searches this run. build_previews index/sitemap/lang changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T09:05:00+05:30/2026-12-04T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 2,
+   "review": 1,
+   "gaps": "Lookback from 4 Dec 01:05. Feeds 09:15 IST (73/75 ok). add_repo tool not available; used existing clone; pages via web-fetch agent (slow; Al Jazeera, Telangana Today, ANI, UPI failed). Published 2: liquor firms' Rs 4,851 cr dues letter to CM (Oneindia Telugu 09:29, single, claim); Keeravani concert to close Invest Telangana summit Dec 9 (Deccan Chronicle 00:27, late, NIE 08:27 not opened). Single source (sensitive, not published): alleged Congress/Youth Congress attack on Telangana Bhavan and BRS MP Vaddiraju residence (Asianet/ANI only opened; Disha, NT not opened). Review: Navy Day greetings (DD News, no publication time). Duplicates: Kamareddy wife killing (covered 3 Dec), Ramoji HC (05:05), Anaparthi/railway grid fault trains (3 Dec), AAP MP Kang suspension (3 Dec event). Not opened: Rajini HC plea (NIE/TOI), Nvidia Megaspeed, Gonzalez return, Kondagattu VIP darshan (NIE). No district searches. build_previews index/sitemap/lang changes reverted per task file list."
   }
  ],
  "seen": [
@@ -8158,6 +8158,31 @@
    "url": "https://www.thehansindia.com/news/cities/hyderabad/delimitation-effect-tg-likely-to-get-179-182-assembly-seats-26-ls-seats-1147696",
    "d": "2026-12-04",
    "w": "skipped"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/telangana-liquor-dues-liquor-companies-urge-telangana-government-to-clear-pending-dues-of-4-851-cr-517635.html",
+   "d": "2026-12-04",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/keeravani-sipligunj-to-perform-at-global-summit-2010620",
+   "d": "2026-12-04",
+   "w": "p"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/telangana-political-tensions-rise-as-congress-attacks-brs-headquarters-articleshow-em234lg",
+   "d": "2026-12-04",
+   "w": "single"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/ktr-slams-rahul-gandhi-over-alleged-attack-on-brs-headquarters-today-articleshow-58cp2y7",
+   "d": "2026-12-04",
+   "w": "single"
+  },
+  {
+   "url": "https://ddnews.gov.in/en/pm-modi-extends-navy-day-greetings-praises-personnel-for-safeguarding-maritime-frontiers/",
+   "d": "2026-12-04",
+   "w": "review"
   }
  ]
 }
