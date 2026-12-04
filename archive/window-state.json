@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T13:35:00+05:30",
+ "cutoff": "2026-12-04T14:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T20:35:00+05:30/2026-12-01T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 6,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 12:35 Dec 1. Feeds 20:43 IST (76/77 ok; 2982 events; 177 uncovered+unseen since 19:20, 39 TG/AP). add_repo tool not available; used existing clone. Published 6: Telangana LS seats 17->26 projection (Telangana Today 20:35, forecast, single); HMWSSB plan till 2047 (TT 20:38); Adilabad police medical camp at Chorgaon (TT 20:19); U-14 school cricket 708/2, batter 446 (TT 20:10, minors not named); GITAM admissions to 111 programmes (TT 16:50 + Hans India, confirmed); Oxford word of the year 'slopaganda' (Al Jazeera + AP, confirmed). Skipped: Zakir Naik declared fugitive economic offender (ThePrint/PTI 20:48 - story names an accused, policy forbids naming; India TV and ANI pages did not open); Shabad 8.8C (published 11:10, before lookback, already covered); Sankranti specials Oneindia (30 Nov, before lookback). Not opened: Disha Mummidivaram bakeries sealed (client error); The Hindu Chandrababu grievances (not found in search); ETV Bharat Sankranti trains; TOI Balmoor Venkat HC case. Duplicates of earlier cards: summit security, AP tax revenue, Ebola vaccine, Eisenkot, Air India funding. Many other uncovered events from 19:20 onward remain for the next run."
-  },
   {
    "window": "2026-12-01T21:05:00+05:30/2026-12-01T21:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 4 Dec 05:05. Feeds 13:16 IST (70/75 ok; 2886 events, 2778 uncovered; 69 first seen since 12:40 reviewed). add_repo tool not available; used existing clone; pages via web-fetch agent after domain-restricted search. Published 4: Bengaluru trains cancelled Jan-Mar incl. Visakhapatnam-Bengaluru 18509/18510 on Mar 15 (Andhra Jyothy 13:09, single); Starlink accepts India security conditions (Telangana Today/IANS 12:35, single); Modi says 650+ artefacts brought back, Lokmanthan Jaipur (Telangana Today/IANS 12:00, single); Guterres on seafarers' safety (Telangana Today/IANS 12:01, single). Skipped (old articles surfaced by search): TTD fake website (30 Jul 2026), IRCTC Divya Dakshin tour (Jun 2025), Modi 650 statues (23 Oct 2026). Not found by search (left unseen): AP/TG Transco IPO (Samayam), Sabarimala 10 special trains (News18 Telugu), Vemulawada Indiramma sarees (HMTV), Rs 4.5 cr diamonds at airport (Disha). Not published as single-source sensitive: NTR dist Ibrahimpatnam road death (DC), Chatrinaka fall death (TT). Political reactions to Telangana Bhavan attack (KTR, Kanimozhi, Vaddiraju) treated as follow-ups of 10:05 card. District searches (Nalgonda, Khammam, Guntur) returned only tag pages. build_previews index/lang/sitemap.xml changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T13:35:00+05:30/2026-12-04T14:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 4 Dec 05:35. Feeds 13:41 IST (77/77 ok; 2993 events, 2881 uncovered; 61 first seen since 13:05 reviewed). add_repo tool not available; used existing clone; pages via web-fetch agent after search returned the URL (direct feed URLs refused, PROVENANCE_REQUIRED, 5 min lost). Published 2: AP Assembly session likely from Dec 7 to ratify women's quota/delimitation amendment (Deccan Chronicle 13:22 + NTV Telugu 11:39, confirmed, lbl claim; NTV states the date firmly, DC says under consideration, notifications pending - written as likely); Punjab & Haryana HC questions song in film Maatrubhumi (Siasat 13:37 citing LiveLaw, single; petitioner not named). Duplicates: Telangana Industrial Policy 2.0 Rs 6.3 lakh cr / 11 lakh jobs (The Hindu 13:21 and DC) - card published 3 Dec 22:05. Skipped as old: TGSRTC 150 summit buses (Telangana Today/DC, 2 Dec). Not published, single-source allegation against a named school principal: TSWR Bellampalli (Telangana Today). Not found by search (left unseen): land resurvey unique parcel ID (ETV Bharat), TGSRTC 140 buses (Hyderabad Mail), onion mandi prices (PIB), APSRTC 252 apprentices (only job sites), tiger at YTPS township (Namasthe Telangana), Ladakh hill council polls (other state, not fetched). No district searches this run. build_previews index/lang/sitemap.xml changes reverted per task file list."
   }
  ],
  "seen": [
@@ -8588,6 +8588,36 @@
    "url": "https://telanganatoday.com/india-recovered-over-650-stolen-ancient-statues-in-12-years-modi",
    "d": "2026-12-04",
    "w": "2026-12-04T13:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-assembly-session-likely-from-dec-7-to-ratify-womens-reservation-bill-2010710",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/ap-assembly-sessions-from-december-7-delimitation-and-womens-reservation-bills-on-agenda-1041636.html",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/soldiers-celebrating-with-liquor-in-maatrubhumi-hc-raises-questions-3593176/",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-eyes-63-lakh-crore-investments-11-lakh-jobs-with-new-updated-policies/article71774181.ece",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tgsrtc-to-deploy-150-electric-buses-for-telangana-global-summit-2010190",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/tswr-bellampalli-girls-school-principal-draws-flak",
+   "d": "2026-12-04",
+   "w": "single-source"
   }
  ]
 }
