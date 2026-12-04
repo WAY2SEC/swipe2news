@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T14:35:00+05:30",
+ "cutoff": "2026-12-04T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T21:35:00+05:30/2026-12-01T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 13:35 Dec 1. Feeds 21:44 IST (76/77 ok, topic:India failing; 2930 events; 105 uncovered+unseen since 20:45, 19 TG/AP). add_repo tool not available; used existing clone. Pages open only when the URL came out of a search in this run; direct feed URLs timed out. Published 4: TG SAFE suspends FSSAI licences of 9 Hyderabad bakery/food units (Telangana Today 21:23 + South First, confirmed; businesses not named); agriculture university professor suspended after students' complaint (Siasat 21:36 + NT News + DC, confirmed, claim, sensitive, accused not named); India petrol use up 9.7% in November (Hans India 21:00 + NationPress, confirmed); Russia daytime attack on Cherkasy bridge and Kyiv, 5 dead in Kyiv per local authorities (BBC via MyJoyOnline 21:46 + Kyiv Post, confirmed, sensitive). Single source opened, not published: Schumer elected US Senate majority leader (PBS/AP opened; CNBC failed; Al Jazeera/Guardian not opened) - retry next run. Not opened: The Hindu ASDD list / 520 forms (only an aggregator copy in search), Disha Shabad layout plot auction, Mana Telangana TGSPDCL geospatial award. Skipped: AP DSC 2,721 posts (older notification, applications opened Nov 11). Duplicates of earlier cards: crop loan reschedule Dec 8, Kavali chairman, TRAI rules, Taipei flights. No district searches this run (time). build_previews also touched index.html/sitemap.xml/lang pages (not committed per rules). Pre-existing check_news ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched."
-  },
   {
    "window": "2026-12-01T22:05:00+05:30/2026-12-01T22:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 4 Dec 06:05. Feeds 14:16 IST (75/75 ok; 2904 events, 2784 uncovered; 64 first seen since 13:40 reviewed). add_repo tool not available; used existing clone; pages via web-fetch agent after search. Published 3: Srisailam sparsha darshan suspended Sat-Mon, ~5 h wait (HMTV 13:48, single); Sircilla weaver's Rama Koti shawl to Kondagattu (Vaartha 14:08, single); Rangareddy consumer commission orders FIITJEE refund Rs 3.25 lakh (Siasat 14:00 citing TOI, single; father not named). Duplicate: leopard near Annaram (Hans India 13:55) = 13:05 Shadnagar leopard card. Not published, single source opened (death, other state): Madan Mitra dies (Hans India 13:59; The Hindu/Mana Telangana not found by search). Not found by search: private junior colleges class 9-10 proposal withdrawn (ETV Bharat), Exam Prep Karo portal (PIB). Several domain-filtered searches rejected by proxy (HTTP 400). Most other new items were entertainment/clickbait/other-state politics. build_previews index/lang/sitemap.xml changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T14:35:00+05:30/2026-12-04T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 1,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 4 Dec 06:35. Feeds 14:43 IST (77/77 ok; 2974 events, 2853 uncovered; 105 first seen since 13:50 reviewed). add_repo tool not available; used existing clone. Direct feed URLs refused (PROVENANCE_REQUIRED, 5 min lost); pages opened via web-fetch agent after extended search returned the URL. Published 4: Sarov nuclear centre accident, 5 dead (BBC text via Yahoo 14:30; NBC/Al Jazeera headlines agree, NBC robots-blocked; confirmed); Jadcherla two sisters aged 7 and 5 found dead (Telangana Today 14:21 + INDToday; no names, family details left out; confirmed); Seeleru Maramma temple gold theft (Andhra Jyothy 10:58 + Deccan Chronicle 14:17; late-found; confirmed); RYP pickleball nationals Dec 18-20 in Telangana (Tribune/ANI 14:38; single; venue not named so place TS). Duplicates: PRTS tenders (The Hindu 14:18) = 3 Dec 13:35 card; AP Assembly Dec 7 (NewsMeter) = 14:05 card; BRS police complaint/KTR/TT pieces on Telangana Bhavan = 10:05 card (development, not rewritten). Skipped old: Bhadrachalam gram sabha MLA threat (Siasat 14:28) - event 2 Dec, first reported 2 Dec 17:54. Not opened: Kharge/Rahul Hyderabad visit Dec 5 (The Hindu not returned by search; Disha client error; aggregator had headline only); Hyderabad man held for filming neighbour (Siasat, not found by search, single source crime). Not attempted (time): SIM binding explainer, Andhra players in IPL auction list, delimitation statements. rotate_pics set artv automatically. build_previews index/lang/sitemap.xml changes reverted per task file list."
   }
  ],
  "seen": [
@@ -8643,6 +8643,126 @@
    "url": "https://www.thehansindia.com/news/national/former-west-bengal-minister-madan-mitra-dies-at-72-after-falling-ill-at-birthday-celebration-1148377",
    "d": "2026-12-04",
    "w": "single"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMksyR21zS0FUX3FmZHN3WEVmeDJMb1U4azBXbkdRdVFJVnBIdlVzeXpUOTR5TmNkaXlkUFk0RFA2UGJJUnl2QkMtNkpYeFVQRDI2WFVfeTAxN3dRY20yYzk1MVlYRFR5V29EQ05ESUZjdmdWRWdhZF85dlVyam1Fb1NZX1NpSE9WR0NqNzBhNzBFMFRyMDBON0dn?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHNMd1R4ZVMzcENucVBVdld5Y2F2a05lNUpxX2NkbjQ3VS1ma0hOd0Q5Zm1vTno2SU1lY3RMUmhfbGxPNkNyWldxelhIc2xGYng3QVl6UmJzaFgxZ3pXeGl6SE9nRGpIWlN5RzdybFRscU1SYnJ5bThlNTdyTHpWUmxCem9ZckUwZ2Q1aVdOSENnSDFwRUhN?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/two-children-found-dead-in-jadcherla",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNR281d0IwYzAtRWlzN2ZfS29iNFE2eV90bDBoVF9KMF9NMW85NjE5SV9HNU5vNHEwSDR2MGZuR0JHcndxZ1pnSXVKdXRiX1hhcDVuWEVfcHc5VXVSM3JTWGlLUzA0TWhIazlKZWhJVG8?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95Y0IwZ1Z1UFVzbVlyMVNvUHlMcWwwYmtRbFdYdklLVFVKa3ZYZEotNGhfYWRFN1BRMDktcGdsMmNhcDhoQl92ckVSOTlOVWlQNEFlTDk0eWlpV2h3Zm03aDBwd3Qza1otVEl6V3pISjY?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaUhKNnMzLTBDbVZLN2ktMXo1SVVPMFVBemNJRmgxLWtuMi1CN0NRQnVCMXljZmhSTmNGY3ZzdU1JaHYwUjR0ZjdrZ2VadHN5bkIwQklld1hPRUF5MWMxNGRRMGlfUFJkak5CLU5nc0JucTh5ZzgwWlgyeml2eWxiRG0zVjNPQTlETW5EYjg0eEkwNkl3eHpabElZOFZwWmhSNGwyR3JsTC1oTjVhWTBNVDIzSHRHLXdmbnpEZnlXem90MDEtNU9mYThyUWdFWmlKdEQ1WUlIeWpwQVlMWXBsT29R0gHnAUFVX3lxTE9jN25ycHZ4V29VUVdybFFiaU5VWkMtRC1uSzROdFk1NVRiQi1KRURCY1VjbGxsVWpYMUJLRmJFbGxJSEtqR0pfUG5vM19NeEs2clprYzBfdV9zdkQzanRLZnBEQUFJZVVPWHlPWnVkMGZndWgydndZZGVtaW9wd2ZVeU9fOGZaQzZnMmp6OTUyWkZlT3RlSENrVXNlMEdPd1BXOUp0d3NEZ0FjS0ktRUdndUZLSFJDVkkzazRVYm4ycXZKcnNIeEl2N0dlU19KczFOOTk3ZFNrNDg2YU9LWmdxTlgySXVxdw?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWFdFSlpkYnlhODRvNk1nZm1ORWcyUndsS3BsYTFLWTc0ZDZSSVJXQS1CTENydzlLOGVvTTVwWG51MUpxV2tOSURxb3RFb3JmRkVLVWdHejk3bU9MbTcxdnhJeEpBQmxyME9FdHNURF9DN1pFMEhrWmU3VG45c3R4TXJRWF9ON0laYjA5azE2SEExdjdJMGhFTmZRazc4V2toOGtheERMdGlIX3YtZUtUcElJQ05YZUxfb2pvMGoyd0VzZDgtZ3BZVzcxZUxqbTBrOWdoMzdR?oc=5",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.bbc.com/news/articles/c8zx9325q13eo",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://indtoday.com/jadcherla-death-case-two-sisters-found-dead/",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/sileru-maramma-temple-theft-erk-1582352.html",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/miscreants-loot-gold-ornaments-from-seeleru-maramma-temple-in-alluri-district-2010719",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/sports/telangana-to-host-8th-ryp-pickleball-national-ranking-championship-from-december-18/",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/revanth-directs-officials-to-expedite-tenders-for-personal-rapid-transit-system-in-hyderabad/article71772352.ece",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRmR3bVQtcjFmTzFJT1ZWWE5sci1QX200YWpsTUpiaG1uSGg2a09kMVh3V1hPTnRFOTZHTmpVY0VpQmt6UnVfUHVuT0dZMnNfWjZyd0NJOUY0YjZ0Q09tMDdCRFJ2VE1QNkp5eDhFSHVjR3ZvZzlVOHFNNlZNYTFPX0RSYVpMSWItTUZkemtLaE51XzVDT2FqejJHY3ctemJ1U1BhYm5IdW05NlJnb2ZTWm96aS1rNnhZNllfdVYtWQ?oc=5",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcjRNRkZHV19FSmg4ajhqM2hmWlBUX3FiSEtkWHpoRkFXQmlLdjlxejVtSzEzeG0tN3RKUUY1ejRjUzNOMDNyQmIyZHNSczBjN253TWlhQ1YwT2VDYmVkYkhyNktsRmNRaWJfSTFqaUo5Smh2MzNKQWl5SmVhS2tZNTdIVTBMeHZOQzcxN1d0NmxVb2E1X0N3RGVrVnFydjRuck44MHZybkJvR19waE12TnBMclZDSm9sWGhRQ2p2Qm1XVDM0WFpmTnQzZThSVlBGUUhpd0JNWlZxZk9WYm1Oeg?oc=5",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/revanth-s-seventh-guarantee-of-democracy-under-scrutiny-after-telangana-bhavan-attack",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcmZQN0lna1RmMjFZYXdzeGJpbFp4Yk1mOTc4bUl6aUpqU1B0SXZ3RUhSTTBDRll0T192cGdFTVFjYjJ5SnJOYTZ5RHRKWEFwMHBCbTlQS29YUDYzeUwybXRCNVJDeF92M1pmaWtFSEQ4dVlyQ01YbER1amNhMHhaQ1JEZl81M1VXNkVFOWlKc1hxODhrbXpVREMtSzJ3c3JJdFFvSFdnTzhWa3duRF9haWZ3?oc=5",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd202WEZ6eGFUSjN4ZHhhQXdmamhoYVl1UmtDMW9ZMEdhUGlmZTVyUEI4Y0xJZ2VjcGhzOXY0MHFvbGx1cXE4bEdscEhnMmdwUUkzclhzVFFrQkJRbXppZ2lRSm55SDJJS0UwU0JqdnZQMTRQQ0VsblI0dW10LVZfUTM1aHMtTW5STUtzWE9MbjdvbFFselktbEVFb25WdW5CNUVPTTh4ZlVDM0E1REF1ME9sSlhLcHBfTlZSbWtfcks?oc=5",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeTBtTGlFbk54aHdmbkZGMWNoUUZ4MnBhbEU5VlNNWExDNXdUM2JIVnh1SlY3cWhGWDY3M05NTGpqdlJzZmpMMEN5c1Q2X0dhQUs2N2REZEZmRkN6Sk1HUzZMcEpvVkRXUXFOcEVBZ25TNUc2YUUySFdOLTNGeG5pZkJvVVBZRjdvblo2OGN4ZjVTLWkwVHJqNVNFbmNkMWdrb2g5QV9wNjFjTzFadXIzdXdfZEkyNll1ck1ucS1oX3FpeHViekVyTnVNLXRObGlacnc3TXVpbHpBU1dz?oc=5",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/bhadrachalam-gram-sabha-turns-heated-as-mla-threatens-tribal-leader-3593206/",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3BSMVdZTXQwTnMtRHBmNUw3RHl4Q3FhZTI2Qmo1UVlseE9zZldQYWlNWlBtc2dHLVB3bjdjakdFMm81bGhQV09NU1RCZGNCekc1dTdoQmtBZzhDNl9fXzU4WmFWLVdmYU9mcG9Fczc4SHJZOF81Y3hndzVTWWhaMldrRGwyRFhOamotVWdnbVJZREVYcjdqTU9NVUd4UEtG0gGmAUFVX3lxTE43WEktVFZYdXJPbk9qaXp1czU3d3p6bHJkMGRGRlRYbUtSQWQ0d19sVS1IeUNBbXgyTWFiOFcwS2hnQ2dIcnNTcFZSalc3dEJ5YTllLTF1d1BMbG9ZRlVJM1JJODVnMWNmYXc2dThXU0t3aDRmUF9jbnhXNE9LWDhkdTVPWV9fYzJLS0E3NVF2SU1tSk9SUFotV1NzOXFreGZHTW1EUmc?oc=5",
+   "d": "2026-12-04",
+   "w": "skipped"
   }
  ]
 }
