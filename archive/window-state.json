@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T07:35:00+05:30",
+ "cutoff": "2026-12-04T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T14:35:00+05:30/2026-12-01T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 06:35 Dec 1. Feeds 14:42 IST (75/77 ok; 2950 events, 1085 uncovered+unseen in lookback, 256 TG/AP). add_repo tool not available; used existing clone. Fetch only opens links returned by an extended search; feed links typed directly were refused (permission not answered). Published 3: two arrested for running clinics without licence at MK Nagar, OU limits (DC 14:07 + Siasat 14:45; sensitive, accused and clinics not named, allegations attributed to police); Taipei-Delhi direct flights resume after 6 years (Tribune-ANI 09:37 + Siasat-IANS 13:24); UNDP Human Development Report 2026 (Al Jazeera 13:08 + UNDP release). Duplicates of earlier cards: Telangana SSC date sheet, IIIT-H waste-dumping AI tool, Telangana winter 9.2C. Not opened: The Hindu El Nino/AP winter, Hindu Hyderabad Metro at nine, Hindu Vijayawada slum feature, TT Hotel Yousufain, TT Dhruv Barca APAC Cup, TT PWL auction, India-US trade deal at G20 (TT/Siasat), Siasat 37 of 75 summit MoUs, Deccan Herald Taiwan flights. Not attempted: Palnadu crocodile, Hyderabad 7 kg silver theft (Disha, single), Karimnagar CPI protest (HMTV, single), Kollapur items, TGSPDCL startup challenge, CBN on Raptadu girl, KTR/Kishan Reddy delimitation statements. No district searches; feed-driven."
-  },
   {
    "window": "2026-12-01T15:05:00+05:30/2026-12-01T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 3 Dec 23:05. Feeds 07:10 IST (74/77 ok; 3030 events). add_repo tool not available; used existing clone; pages read via web-fetch agent. Published 3: AP sanctions 10,709 PMAY-U 2.0 houses (Andhra Jyothy 05:07 + NewsMeter Telugu 06:58 + Eenadu, confirmed); Ponguleti warns officials on land resurvey, 9-district review (V6 06:40, single); Telangana Tourism pavilion at IITM 2026 HITEX till Dec 5 (V6 07:02, single, logo picture). Not opened: The Hindu APSRTC outsourced workers (fetch blocked). Skipped as old: V6 July resurvey story, NT IITF pavilion (22 Nov). Not found by search (Google-only links): INS Vikrant at Visakhapatnam, CEA on AI data centres, RTC buses to Tirupati, assistant professor exam schedule, Tirupati police conference, AP seven MoUs, Ratnapur cricketer. District searches (Nalgonda, Kurnool, Visakhapatnam, Karimnagar) returned only tag pages/older items; fewer than 8 district searches. build_previews index/sitemap/lang changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T07:35:00+05:30/2026-12-04T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 0,
+   "published": 0,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 1,
+   "gaps": "Lookback from 3 Dec 23:35. Feeds 07:47 IST (76/77 ok, UN News failing; 3080 events, 910 TG/AP marked uncovered, 143 unseen local in lookback). add_repo tool not available; used existing clone; pages read via web-fetch agent. Nothing published: search did not return the fresh 07:00-07:45 items (V6 Hyderabad groundwater fall, V6 fake water-tax WhatsApp fraud, ETV Bharat agri expo at Invest Telangana summit, Samayam TTD homam tickets, HMTV single-digit temperatures, NewsMeter Telugu Rs 6,000 pension, 10TV AP rain alert, ETV Bharat Tirupati police conference, INS Vikrant at Visakhapatnam, Telangana Tourism referral offer) - left uncovered for the next run. Opened but old (skipped): Telangana Today groundwater (31 May 2025), ap7am/IANS agri investments (25 Nov), Gulte challan scam (20 Jan). Review (not opened, time unverified): Deccan Chronicle 'Telangana shivers as minimum dips to 9C'. Old search hits only for AP SEC candidate list (21 Oct), Khammam-Devarapalle black spot, Nizamabad science fair. Duplicates already on the app: Vertage GCC, Khammam canal breach. No district searches beyond these."
   }
  ],
  "seen": [
@@ -7978,6 +7978,26 @@
    "url": "https://www.ntnews.com/news/telangana-pavilion-showcases-states-rich-culture-and-traditional-products-at-iitf-2026-2566060",
    "d": "2026-12-04",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabads-groundwater-crisis-deepens-despite-rains-levels-dip-sharply-across-city",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.ap7am.com/en/140143/telangana-aims-to-become-global-destination-for-agricultural-investments",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.gulte.com/news/392536/new-scam-in-hyd-beware-dont-open-those-messages/amp",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-shivers-as-minimum-temperature-dips-to-9c-2009540",
+   "d": "2026-12-04",
+   "w": "review"
   }
  ]
 }
