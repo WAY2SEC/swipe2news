@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T15:05:00+05:30",
+ "cutoff": "2026-12-04T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T22:05:00+05:30/2026-12-01T22:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 14:05 Dec 1. Feeds 22:18 IST (75/75 ok; 2963 events; 55 uncovered+unseen since 21:30). add_repo tool not available; used existing clone. Direct feed URLs (The Hindu, BBC) blocked by WebFetch; only search-result URLs opened. Published 2: TTD AI CCTV upgrade in Tirumala (DC 21:41 + UNI, confirmed); AP common skill courses in 19 universities (DC 22:22, single). Updated Mauritania migrant boat card: toll 224 per Bargny official to BBC (via Yahoo), Reuters' earlier >100 kept as attributed. Skipped: International Stone Fest Vizag (announced 25 Nov, DC/Hello Vizag; old); Maoists wiped out in AP (The Hindu not opened, only aggregators - sensitive, not cross-checked); Chandrababu grievances (Hans India result was 13 Oct). Duplicates of earlier cards: ANM selection list, central drought team, India CAD, Hyderabad cold. Not attempted (time): Muttaram PACS resignations (HMTV), Sircilla Indiramma, VMC Singhnagar green space, Cheyutha pension, lawyers' boycott, Peddapalli boy death (sensitive), Ayyappa devotees accident (sensitive single), Schumer (search shows CBS 'reelected' - not opened). No district searches (time). Pre-existing check_news ERRORs on SSC schedule and Beerla Ilaiah cards left untouched."
-  },
   {
    "window": "2026-12-01T22:35:00+05:30/2026-12-01T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 4 Dec 06:35. Feeds 14:43 IST (77/77 ok; 2974 events, 2853 uncovered; 105 first seen since 13:50 reviewed). add_repo tool not available; used existing clone. Direct feed URLs refused (PROVENANCE_REQUIRED, 5 min lost); pages opened via web-fetch agent after extended search returned the URL. Published 4: Sarov nuclear centre accident, 5 dead (BBC text via Yahoo 14:30; NBC/Al Jazeera headlines agree, NBC robots-blocked; confirmed); Jadcherla two sisters aged 7 and 5 found dead (Telangana Today 14:21 + INDToday; no names, family details left out; confirmed); Seeleru Maramma temple gold theft (Andhra Jyothy 10:58 + Deccan Chronicle 14:17; late-found; confirmed); RYP pickleball nationals Dec 18-20 in Telangana (Tribune/ANI 14:38; single; venue not named so place TS). Duplicates: PRTS tenders (The Hindu 14:18) = 3 Dec 13:35 card; AP Assembly Dec 7 (NewsMeter) = 14:05 card; BRS police complaint/KTR/TT pieces on Telangana Bhavan = 10:05 card (development, not rewritten). Skipped old: Bhadrachalam gram sabha MLA threat (Siasat 14:28) - event 2 Dec, first reported 2 Dec 17:54. Not opened: Kharge/Rahul Hyderabad visit Dec 5 (The Hindu not returned by search; Disha client error; aggregator had headline only); Hyderabad man held for filming neighbour (Siasat, not found by search, single source crime). Not attempted (time): SIM binding explainer, Andhra players in IPL auction list, delimitation statements. rotate_pics set artv automatically. build_previews index/lang/sitemap.xml changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T15:05:00+05:30/2026-12-04T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 4 Dec 07:05. Feeds 15:19 IST (75/75 ok; 2777 uncovered, 769 TG/AP; ~90 first seen since 14:43 reviewed). add_repo tool not available; used existing clone. Published 2: Hyderabad police bust Bangladesh women trafficking ring, 2 held, 6 rescued incl. minor (Deccan Chronicle 14:51 + The News Mill/ANI 15:13; confirmed; police-sourced, no names; raid date differs between sources so left out); 8 students ill after eating wild fruits, Lakshmipuram, Karakagudem, Bhadradri (Deccan Chronicle 14:52; single; pic logo). Skipped old: Shree Cement Kadapa plant approval (CemNet 4 Dec, but same approval reported by Hans India 2 Dec 02:18, before lookback). ANI page client error. Not attempted (time): AP 36 MPP posts poll notification (Andhra Jyothy), delimitation statements (Ramchander Rao/Seethakka, single-source politics), Anakapalli slipper incident (single source, sensitive), Devarakonda mining protest (HMTV single), Imagicaaworld Hello Park, Air India probe. 8 district searches returned only tag pages. build_previews index/lang/sitemap.xml changes reverted per task file list."
   }
  ],
  "seen": [
@@ -8763,6 +8763,31 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3BSMVdZTXQwTnMtRHBmNUw3RHl4Q3FhZTI2Qmo1UVlseE9zZldQYWlNWlBtc2dHLVB3bjdjakdFMm81bGhQV09NU1RCZGNCekc1dTdoQmtBZzhDNl9fXzU4WmFWLVdmYU9mcG9Fczc4SHJZOF81Y3hndzVTWWhaMldrRGwyRFhOamotVWdnbVJZREVYcjdqTU9NVUd4UEtG0gGmAUFVX3lxTE43WEktVFZYdXJPbk9qaXp1czU3d3p6bHJkMGRGRlRYbUtSQWQ0d19sVS1IeUNBbXgyTWFiOFcwS2hnQ2dIcnNTcFZSalc3dEJ5YTllLTF1d1BMbG9ZRlVJM1JJODVnMWNmYXc2dThXU0t3aDRmUF9jbnhXNE9LWDhkdTVPWV9fYzJLS0E3NVF2SU1tSk9SUFotV1NzOXFreGZHTW1EUmc?oc=5",
    "d": "2026-12-04",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-police-bust-trafficking-racket-nab-2-and-rescue-6-bangladeshi-women-2010728",
+   "d": "2026-12-04",
+   "w": "2026-12-04T15:35"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/police-rescue-six-trafficked-bangladeshi-women-in-hyderabad-bust/",
+   "d": "2026-12-04",
+   "w": "2026-12-04T15:35"
+  },
+  {
+   "url": "https://www.aninews.in/news/national/general-news/telangana-hyderabad-police-bust-international-human-trafficking-racket-from-bangladesh-rescue-six-victims-including-one-minor16020261204150651/",
+   "d": "2026-12-04",
+   "w": "2026-12-04T15:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/bhadradri-kothagudem-eight-students-develop-vomiting-diarrhoea-after-eating-wild-fruits-2010729",
+   "d": "2026-12-04",
+   "w": "2026-12-04T15:35"
+  },
+  {
+   "url": "https://www.cemnet.com/News/story/182566/andhra-pradesh-clears-shree-cement-s-inr71-1bn-kadapa-plant.html",
+   "d": "2026-12-04",
+   "w": "2026-12-04T15:35"
   }
  ]
 }
