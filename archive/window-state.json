@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T06:35:00+05:30",
+ "cutoff": "2026-12-04T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T13:35:00+05:30/2026-12-01T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 4,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 05:35 Dec 1. Feeds 13:58 IST (75/77 ok; 2905 events, 1049 uncovered+unseen in lookback, 223 TG/AP). add_repo tool not available; used existing clone. Published 4: Google plans hardware unit + logistics hub in Vizag after meeting Lokesh (AP7AM 13:27 + TV9 + 10TV; no MoU signing or investment figure reported); ED searches 3 premises in Warangal/Hyderabad in Naxal funding case (ThePrint-PTI 13:47 + Asianet-ANI 14:00; sensitive, accused not named, allegations attributed); Nellore corporation second prize IEEE Smart Cities Contest 2026 (DC 12:58 + AndhraPravasi; HMTV first reported 28 Nov - today's article is the minister's reaction); AP HC: 5+ years continuous absence = deemed resignation (Live Law 13:49, single, routine; teacher not named). Not opened (feed links refused by fetch, permission timed out): TT/Siasat Taipei-Delhi flights, TT Hyderabad boy Dhruv at Barca APAC Cup, Siasat 37 of 75 summit MoUs, TT KTR/BRS delimitation red line, TT Kishan Reddy on delimitation, TT farmers on drought programme; Kalinga TV ED story (site error). Not attempted: HC PG counselling relief, Sattupalli palm oil factory, Khammam CPI protest, Anantapur leopard, Vijayawada slum feature, world events. No district searches; feed-driven. Builder lang pages/index/sitemap.xml not committed."
-  },
   {
    "window": "2026-12-01T14:05:00+05:30/2026-12-01T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 1,
    "gaps": "Lookback from 3 Dec 22:05. Feeds 06:16 IST (74/75 ok; 2933 events, 820 TG/AP uncovered; covered flag misses many published items). add_repo tool not available; used existing clone; pages read via web-fetch agent. Published 5 (all late-found): Medigadda expert panel inspection (DC 23:25, single, logo picture); Srisailam Bhramaramba 2.5 kg gold necklace (Andhra Jyothy 05:26, single); IMD dry till Dec 9, cooler nights from Dec 7 (DC 22:18, forecast); graduate MLC voter enrolment slow, final roll Dec 30 (DC 00:09, single); HC hears plea on video remand/police confessions (Hans 01:41 + NewsMeter, confirmed, petitioners not named, claim). Review (no publication time): Munsif Daily cooler nights. Not opened/not searched: Andhra HC Vidadala Rajini petition (TOI only via Google News; search found no article), AP repolling 85.13% (DC Google link; search found only old items), Explorer tiger enters Palnadu (follow-up to 3 Dec card, not updated), Oocyte probe SC relief (single, sensitive), Suryapet lorry-bus 5 injured (single, sensitive), Hyderabad cyber gang (Eenadu only), Inter integration (TOI; related cards exist). Duplicates: Modi Tirupati visit, Pushkaralu tours, Hyderabad phone recoveries, alcobev dues, NH-216H. 8 district searches returned only tag pages, no new items. build_previews index/sitemap/lang changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T06:35:00+05:30/2026-12-04T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 3 Dec 22:35. Feeds 06:49 IST (77/77 ok; 3038 events, 860 TG/AP marked uncovered, 137 unseen local in lookback). add_repo tool not available; used existing clone; pages read via web-fetch agent. Published 2: Telangana EV road-tax/registration waiver ends 31 Dec, no extension order yet (Andhra Jyothy 06:42, single; logo picture because e/electric-vehicle-charging is on the blocked list); CM Naidu to visit Anantapur on 9 Dec, passbooks at Vankarajukaluva (Andhra Jyothy 05:39, single). Not opened: TGPSC exam schedule (TV9 Telugu 06:44 not found in search; Sakshi Education page refused). Skipped as older: JSW Ramayapatnam port (cabinet nod was 28 Nov), seven automated driving test centres (search returned only 5 Nov story). Fresh 05:00-06:45 events from Eenadu/Sakshi/Andhra Jyothy/TOI (INS Vikrant at Visakhapatnam, CEA on AI data centres, RTC buses to Tirupati, Mainampadu hockey student, Union Bank drought loan letters) not yet indexed by search – left uncovered for the next run."
   }
  ],
  "seen": [
@@ -7918,6 +7918,26 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-to-stay-for-three-days-in-tirupati-from-dec-4-first-by-a-pm/article71773605.ece",
    "d": "2026-12-04",
    "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/will-telangana-continue-road-tax-and-registration-fee-exemption-for-electric-vehicles-1582320.html",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-cm-chandrababu-naidu-to-distribute-new-pattadar-passbooks-to-farmers-in-anantapur-1582299.html",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.maritimegateway.com/andhra-pradesh-clears-jsw-infrastructures-ramayapatnam-port-bid-formal-award-awaited/",
+   "d": "2026-12-04",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-to-get-automated-driving-test-tracks-at-six-locations",
+   "d": "2026-12-04",
+   "w": "skip"
   }
  ]
 }
