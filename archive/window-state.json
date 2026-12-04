@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T16:35:00+05:30",
+ "cutoff": "2026-12-04T17:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T23:35:00+05:30/2026-12-02T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 7,
-   "late": 7,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 5,
-   "review": 1,
-   "gaps": "Lookback from 15:35 Dec 1. Feeds branch last rebuilt 23:50 IST Dec 1 (68/77 ok; over 1 h old at run time) - used it for the 21:30-23:50 events plus search fallback. add_repo tool not available; used existing clone. Published 7: AP panchayat phase-3 polling today (DC 21:15 + Hans India 02:23, SEC figures, confirmed, election); 1,542 acres for Godavari Pushkaralu (DC 22:22 + Hans India, confirmed); 7 AP districts Surakshit HIV awards (DC 23:09 + Hans India, confirmed); Telangana 2.88 LMT paddy (DC 23:21, single); AP Project Drishti award (DC 23:36, single); Waddepally bund works pending (DC 23:37, single); AP per-capita income Rs 2.94 lakh, RBI handbook (DC 22:55, single; 'fourth' rank left out because the article lists Tamil Nadu at the same figure). Duplicate: DC TG Safe 15 tonnes = existing bakery-licences card. Skipped (before lookback): RAPP-8 criticality (AIR 07:47 Dec 1), IMD warmer winter AP (DC 30 Nov 23:34), GCC policy search hits (Siasat 17 Sep, Asianet 20 May; The Hindu not opened). Skipped (soft feature): Christmas events in Hyderabad (DC). Review: UN report on Israel/Lebanon (Al Jazeera time 09:17 without time zone, NPR refused; sensitive, one outlet opened). Not opened: The Hindu Vasantham 2026 Vizag, The Hindu 26 TG districts Surakshit, TOI 64% AP degree seats vacant. Not attempted: Huang testimony, Schumer, California storm, Telugu-outlet local items (HMTV, Disha, Andhra Jyothy), district searches. No post-midnight TG/AP items found in search beyond Hans India copies. build_previews also touched index.html/sitemap.xml/lang pages (not committed per rules)."
-  },
   {
    "window": "2026-12-02T05:05:00+05:30/2026-12-02T05:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 4 Dec 08:05. Feeds 16:12 IST (76/77 ok; 3011 uncovered, 987 TG/AP; 86 first seen since 15:40 reviewed). add_repo tool not available; used existing clone. Published 4: AP deputy mayor/vice-chairperson indirect polls moved Dec 5 -> Dec 9 (NTV 15:30 + 10TV 16:02; confirmed; sensitive-election, reason attributed to officials); Andhra reach maiden SMAT final, beat Punjab by 5 wkts (IANS 15:44 + Cricket Addictor; confirmed); Kazipet second ROB unfinished after 5 years (Telangana Today 15:49; single; party leaders' remarks left out); Aiza single window split opposed by farmers, Gadwal (HMTV 16:05; single). Duplicate: Seethakka 42,000 tanks (Siasat/V6, already 2 Dec card). Skipped old: Mahindra price hike (Hans India 01:36, before lookback). Not opened: Zee Business Kia/Audi hike (client error). Not attempted (time): NTPC Pudimadaka switchyard bids, Bihar Anant Singh custody, Islamophobic slur in Parliament (single, sensitive), solar 225 GW, Congress effigy protest (development of Telangana Bhavan card). District searches (Nizamabad, Karimnagar, Kurnool, Nellore, Adilabad, Srikakulam, Khammam, Gadwal) mostly returned tag pages. Rebased twice over owner Aler story and story-check commits; build_previews index/lang/sitemap.xml changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T16:35:00+05:30/2026-12-04T17:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 1,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 4 Dec 08:35. Feeds 16:44 IST (75/77 ok; 2881 uncovered, 859 TG/AP; 114 first seen since 16:00 reviewed). add_repo tool not available; used existing clone. Published 3: AP MPP president/vice-president indirect polls Dec 10 (Hans India 15:25 + Deccan Chronicle 16:16; confirmed; sensitive-election); UBI Mahabubnagar crop-loan rescheduling consent letters by Dec 8 (HMTV 16:07; single); Guruvayur flat blast, 2 dead (Pioneer/PTI 10:42 + Gulf News; confirmed; injured 4 vs 3 - both given; cause not established; late-found). Updated existing PM Tirupati roadshow card (_sid 1cmveh1) to say the roadshow was held (ThePrint/PTI 16:50 + earlier IANS); no corr entry (new development). Duplicate/old: NH-216H Rs 694 crore (published 3 Dec). Skipped: Odisha consumer commission coconut-oil fine (V6; other state, not major). Not opened: Siasat iPhone/soap refund (fetch permission not answered), ANI roadshow, Deccan Herald Guruvayur, The Hawk (client errors). Not found by search: Uttam letter to AP minister on 2 TMC (ETV Bharat). Not attempted (time): Telangana Bhavan follow-ups (Congress effigy, BRS complaint), SC interim protection in Hyderabad oocyte case (single, names accused), Sainik School application schedule, ASEAN free e-visa, Proddatur panchayat polling, Karimnagar burglary. No district searches this run. check_news moved trimmed stories into archive/2026-12-03.json by pub date. build_previews index/lang/sitemap.xml changes reverted per task file list."
   }
  ],
  "seen": [
@@ -8883,6 +8883,51 @@
    "url": "https://www.thehansindia.com/business/mahindra-joins-the-price-hike-club-suvs-to-cost-up-to-35-more-1148265",
    "d": "2026-12-04",
    "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/ap-sec-releases-schedule-for-mpp-posts-elections-to-be-held-on-10-december-1148396",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-notification-issued-for-election-of-36-mpp-posts-polls-on-dec-10-2010751",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/mahaboobnagar/mahabubnagar-ubi-urges-farmers-to-submit-consent-by-dec-8-220571",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://dailypioneer.com/india/two-killed-four-injured-in-blast-at-flat-near-guruvayur-temple",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://gulfnews.com/world/asia/india/kerala-apartment-blast-near-guruvayur-temple-kills-two-injures-three-1.500771221",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://theprint.in/india/pm-modi-holds-roadshow-in-tirupati/3117728/",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://newsonair.gov.in/govt-approves-%E2%82%B9694-crore-for-upgradation-of-47-km-nuzvid-laxmipuram-highway-in-andhra-pradesh/",
+   "d": "2026-12-04",
+   "w": "old"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/andhra-pradesh/centre-approves-rs-694-crore-47-km-nuzvid-laxmipuram-nh-216h-highway-upgradation-ap-780532",
+   "d": "2026-12-04",
+   "w": "old"
+  },
+  {
+   "url": "https://www.v6velugu.com/misleading-product-advertisements-odisha-consumer-court-slapsrs20-lakh-fine-on-e-commerce-platform-manufacturer",
+   "d": "2026-12-04",
+   "w": "skipped"
   }
  ]
 }
