@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T05:35:00+05:30",
+ "cutoff": "2026-12-04T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T12:35:00+05:30/2026-12-01T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 04:35 Dec 1. Feeds 12:40 IST (75/77 ok; 2898 events, 964 uncovered+unseen in lookback, 179 TG/AP). add_repo tool not available; used existing clone. Published 3: Governor opens Peddamma Thalli temple ceremony, Vikarabad (Andhra Prabha 12:38, single routine; Governor's full name from Sakshi/Disha feed headlines); Indiramma towers foundation + 97 sanction letters, Secunderabad Cantonment (DC 12:28, single); 14 kg silver Nandi donated to Srisailam (Sakshi 10:18 + HMTV). Duplicates: 490 Vizag doctors show-cause (= 30 Nov 23:05 card), NDA AP urban poll sweep (= 07:05 card; The Hindu totals 16/17 corporations, 99/106 municipalities not added). Skipped as older than lookback: SMAT Andhra beat Mumbai (TT/IANS 30 Nov 18:49), AP HIV decline (South First 30 Nov 18:31; TOI not opened); search for Warangal hospital OP returned only a 15 Oct article. Not opened: Siasat ATF price cut (feed link refused by fetch). Not attempted: Visakha Utsav, Nellore defence cluster, RBI Amaravati office, Hyderabad 21 junctions, rail-track solar, delimitation party statements, world events. No district searches; feed-driven. Builder lang pages/index not committed."
-  },
   {
    "window": "2026-12-01T13:05:00+05:30/2026-12-01T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 3 Dec 21:05. Feeds 05:14 IST (76/77 ok; 3091 events, 987 TG/AP marked uncovered but many already published - covered flag misses them). add_repo tool not available; used existing clone; pages read via web-fetch agent. Published 3: NSP canal releases stopped, 3.57+3.59 TMC (Namasthe Telangana 02:22, single); Nellore 73 uncertified LPG cylinders (DC 21:07, single); Invitation Cup women's cricket Karnataka beat Hyderabad by 49 runs (TT 21:17, single). Duplicates: Hyderabad police 1,402 phones (same drive as 7,736 card), PM Modi Tirumala/DGP meet (covered), alcobev dues (covered). Single source sensitive: Wonderla 11-year-old girl death (only Telangana Today opened; The Hindu version not found by search). Old/outside lookback: TT hot-air balloon (Jan 2026), EU visa curbs for Russians (Reuters ~18:37 IST), Hans tribal boy/Collector (older). Not opened: APPSC exams Dec 20 (The Hindu - only aggregators found), Jupally Haimendorf memorial (The Hindu - aggregator only), TG SAFE Jeedimetla, graduate voter enrolment (DC), Eenadu items (robots). Fewer than 8 district searches this run. build_previews index/sitemap/lang changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T05:35:00+05:30/2026-12-04T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 6,
+   "review": 1,
+   "gaps": "Lookback from 3 Dec 21:35. Feeds 05:43 IST (77/77 ok; 3104 events, 947 TG/AP marked uncovered, 792 in lookback incl. many already published). add_repo tool not available; used existing clone; pages read via web-fetch agents. Published 3: Sagar left canal breach at Tekulapally, Khammam (Mana Telangana 00:49 + Namasthe Telangana 01:53, confirmed); HC tells ECI to decide Telangana Rythu Samithi registration in 4 weeks (NT 01:12, single); six fans' padayatra to KCR's Erravalli residence (NT 04:42, single; walkers not named, logo picture). Single source sensitive, not published: BRS 'Nalgonda Nagara' Dec 10 / allegations on Sagar water to Palnadu (NT only). Old/outside lookback: Nuzvid-Laxmipuram NH-216H Rs 694 cr (OneIndia 3 Dec 14:50, NationPress 20:18; Andhra Jyothy 04:54 version not opened), AP SEC code lifted (search found only 8 Nov articles; AJ/Prajasakti 00:26 item not opened), Laxman coach for Zimbabwe ODIs (3 Dec 11:33, media report), Hyderabad automated driving test track (Siasat 3 Dec 13:37), DC Revanth summit review (28 Oct). Review (no publication time): Munsif Daily NH-216H. Not searched this run: most Sakshi/Andhra Jyothy/Eenadu district items, national Lok Adalat Dec 12, Kodad quiz students, Nvidia hearing, JSW Ramayapatnam. Fewer than 8 district searches. rotate_pics set artv e/justice-scales on the Rythu Samithi story. build_previews index/sitemap/lang changes reverted per task file list."
   }
  ],
  "seen": [
@@ -7828,6 +7828,51 @@
    "url": "https://www.yahoo.com/news/articles/eu-ministers-agree-further-tighten-130734101.html",
    "d": "2026-12-04",
    "w": "old"
+  },
+  {
+   "url": "https://www.manatelangana.news/telangana-breaking-news/breach-to-sagar-left-canal-in-khammam-1657612",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/major-breach-in-nagarjuna-sagar-left-canal-near-khammam-hundreds-of-cusecs-of-water-wasted-2575834",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/telangana-high-court-directs-election-commission-to-decide-on-telangana-rythu-samithi-party-registration-within-four-weeks-2575769",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/fans-undertake-padayatra-wishing-kcrs-return-as-telangana-chief-minister-2575992",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/brs-leaders-accuse-ap-of-diverting-nagarjuna-sagar-water-to-palnadu-ktr-to-lead-nalgonda-protest-on-december-10-2575908",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/nh-216h-centre-sanctions-rs-694-cr-to-upgrade-nuzvid-lakshmipuram-stretch-ahead-of-pm-modis-visit-517551.html",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.nationpress.com/national/gadkari-clears-694-cr-andhra-nh-216h-upgrade",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://munsifdaily.com/centre-sanctions-rs-694-crore-for-nuzvid/",
+   "d": "2026-12-04",
+   "w": "review"
+  },
+  {
+   "url": "https://www.outlookindia.com/sports/cricket/vvs-laxman-india-head-coach-zimbabwe-odi-series-report-gautam-gambhir",
+   "d": "2026-12-04",
+   "w": "skipped"
   }
  ]
 }
