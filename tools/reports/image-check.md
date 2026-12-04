@@ -178,7 +178,7 @@ Files: news.json, archive/2026-12-04.json
 ## Warnings
 
 - photo without verification status (imgver): మసీదు అధ్యక్షుడిగా బదురుద్దీన్
-- 04.12.2026: e/cricket-match used 3× (no similar picture left in the library – consider adding one)
+- 04.12.2026: e/cricket-match used 4× (no similar picture left in the library – consider adding one)
 - 04.12.2026: e/protest-dharna-chowk used 3× (no similar picture left in the library – consider adding one)
 - 04.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - 04.12.2026: e/election-office used 3× (no similar picture left in the library – consider adding one)
