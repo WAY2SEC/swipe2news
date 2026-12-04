@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-04.json
 
-**168 error(s), 5 warning(s)**
+**168 error(s), 7 warning(s)**
 
 ## Errors
 
@@ -178,6 +178,8 @@ Files: news.json, archive/2026-12-04.json
 ## Warnings
 
 - photo without verification status (imgver): మసీదు అధ్యక్షుడిగా బదురుద్దీన్
+- 04.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
+- 04.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
 - 04.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 04.12.2026: e/inflation-and-groceries used 2× (no similar picture left in the library – consider adding one)
 - 04.12.2026: e/alcohol-and-addiction-counselling used 2× (no similar picture left in the library – consider adding one)
