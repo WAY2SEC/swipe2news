@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T11:35:00+05:30",
+ "cutoff": "2026-12-04T12:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T18:35:00+05:30/2026-12-01T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 9,
-   "late": 7,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 10:35 Dec 1. Feeds 18:59 IST (75/77 ok; UN News and district:Mancherial:en failing; 3024 events, 135 uncovered+unseen with a source time since 17:55). add_repo tool not available; used existing clone. Extended WebSearch + fetch agent. Published 9: Telangana Global Summit security 3,786 police (NewsMeter 18:48 + Andhra Jyothy + PTI, confirmed); MHSRB final list 1,898 MPHA(F) (Andhra Prabha 17:15 + Oneindia, confirmed); Yadagirigutta Ayyappa Giri Pradakshina (TT 18:26, single); Adilabad broccoli farmer (TT 18:37, single); Tummala low-water Yasangi crops, Rythu Nestham (Andhra Jyothy 16:38, single); TRAI outage compensation rules (DC 18:55, single); India Q2 CAD 2% of GDP (Hans India/IANS 18:30, single); Israel Eisenkot coalition deal (Tribune/ANI 18:22 + AFP + Times of Israel, confirmed; politics - sensitive); Ford to end German car production (Yahoo/Reuters 16:24, single). Single source, not published: Telangana SIR re-verification 460 of 73.39 lakh ASDD names (TT only; election roll); Sharmila on central vacancies (PTI wire only - DC and ThePrint). Old: V6 Tummala June 2026. Duplicates of earlier cards: Hyderabad cold (NewsMeter), Tekkali wind turbines, rare-disease drug, AP panchayat phase-3 security, IIIT-H garbage AI. Not opened: CNBC Ford (client error), Investing.com/Reuters CAD (rate limit). Not attempted this run: KTR vs TDP MP remarks, AP common skill curriculum (The Hindu), Gudipet truck death, Adilabad and 12-year-old suicide reports, HMTV Sangareddy/Tandur items, IAS transfers. Pre-existing check_news ERRORs (summary >44 words) on SSC schedule and Beerla Ilaiah cards left untouched. No district searches."
-  },
   {
    "window": "2026-12-01T19:05:00+05:30/2026-12-01T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 4 Dec 03:05. Feeds 11:13 IST (77/77 ok; 3006 events, 867 uncovered unseen since lookback start). add_repo tool not available; used existing clone; pages via web-fetch agent (India TV refused). Published 1: PM Modi Dec 4-6 AP/TN tour, Tirumala prayers ~7 pm today (Siasat/IANS 07:45 citing official release; Ommcom carries same IANS copy, so vs single). Single source (election roll, not published): Hyderabad SIR - only 2,074 of 19.41 lakh deleted voters reapplied, final list Dec 22 (INDToday 10:46; Andhra Jyothy 08:53 in feed but no article URL found). Duplicates: Harish Rao/Telangana Bhavan reactions (10:05 card), 7,736 phones (3 Dec card), Ibrahimpatnam milk (3 Dec), infant-selling gang (3 Dec). Skipped as old: Kuno cheetah cubs (DC page dated 11 Apr 2026), forex reserves (27 Nov), Dharavi SC (2024/25), bonded-labour families (28 Nov), Bilkis Bano bail (16 Nov). Not found by search: Asifabad crocodile (Telugu Post), Kondagattu VIP darshan (NIE), TGPSC deputy secretary complaint (Hyderabad Mail), Navy Day RK Beach (V6), IT corridor Rs 53 lakh robbery (AP7AM), CCMB TB protein (The Hindu), Venezuela Gonzalez return (Al Jazeera/NIE), AP 7 MoUs (Vaartha), Ramayapatnam/JSW (Eenadu). No district searches this run. build_previews index/sitemap/lang changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T11:35:00+05:30/2026-12-04T12:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 4 Dec 03:35. Feeds 11:42 IST (76/77 ok; Mana Telangana failing; 2957 events, 901 uncovered unseen since lookback start). add_repo tool not available; used existing clone; pages via web-fetch agent (direct feed URLs refused until found by domain-restricted search). Published 4: DGP conference opened by Amit Shah in Tirupati (AP7AM 12:02, single); AP SADAREM tests/98,976 certificates, ABHA link proposal (NewsMeter Telugu 11:20, single); markets rally after RBI hike (Telangana Today/IANS 11:33, single); India-US air passengers down to 2.6 lakh, DGCA data (Siasat 10:36, single). Updated existing Palnadu tiger card (10:05) with school holiday in Piduguralla and Machavaram mandals (AP7AM 11:11) - added point + srcs, headline unchanged. Duplicates: LB Nagar Rs 3.20 cr robbery (2 Dec card), AP panchayat NDA results (3 Dec card), Naidu blended finance (05:05 card), BRS office defacing (10:05 card), PM on women's quota (3 Dec card). Skipped: Tiruchanur Brahmotsavams (only pages of 28 Oct/21 Nov found - old), RBI net capital inflows (same RBI briefing; FPI figures inconsistent in source), Mehmood Ali on reservation (party reaction, one retrievable source). Not found by search: MK Moinuddin death (INDToday), CCMB TB protein and AP neuro-monitoring study (The Hindu - fetch refused), Venezuela Gonzalez return, Mahindra price rise, Shadnagar tiger (Prabha News), Yadadri betting case (Gulte). rotate_pics gave the SADAREM card e/senior-citizen-care (near miss; artv not edited by hand). No district searches this run. build_previews index/sitemap/lang changes reverted per task file list."
   }
  ],
  "seen": [
@@ -8658,6 +8658,186 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVU1iSUl3QlNkRi1KZ1EwUVFGT0NNbFFCdTdHcjZ6MG9jd1R6bzY2YnVpNnlDWlNjTjc5X3pUUjV2SHdnQ19tR1l3Vnp4ekp1ZzFDcTFEQ3ZfSHBRcUZ0Vkk5eHQ0elZWRlllQjZ2cGMwVE9HejlUMjFwbW50SlpYUUlDRF9HOFVDZ1NTVUxaOV9Ub25aZEJvUXJpYWNYSGRUbm0yeU1PTjlzQUVaaWpMN2dR0gG_AUFVX3lxTFA0djd6NzBpellaaHc5bVdFcFhfeDJCY3JTa3AzOEl0YmJWcERGWTFNZkRuNElGNUZmeHZEMGhKLUUyNzRlRmpKWllLZ1I4cWJqS3NjMU1wQzFOVXk2dGs1T2szdTBWazFQVFVJcS1tbDJ4enJFT09EZ1ZEN0FBeGROYlVTd0VjY2p4YUJTTV9RMVQwRHJJaDdkV2wycjJGdy1hY2w0aGZxMzZNbE1FbWlFV2QtTHdGcjRFOFNoVS1J?oc=5",
    "d": "2026-12-04",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/889039/amit-shah-inaugurates-dgp-conference-on-national-security-in-tirupati",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/andhra-pradesh/ap-govt-speeds-up-sadarem-certificates-plans-integration-with-abha-health-accounts-780592",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/889034/palnadu-tiger-fear-school-holiday-declared-in-two-mandals-today",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/annual-brahmotsavams-at-tiruchanoor-from-dec-6-to-14-1144138",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/ankurarpanam-on-dec-5-to-mark-start-of-tiruchanoor-brahmotsavams-1136510",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://www.siasat.com/mehmood-ali-opposes-amit-shahs-stand-on-muslim-reservation-3593057/",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObV9adXRITDhzTnVLMHpsdndCTnJ4aFkzeXdoWld0VWxoWHRJN3M2eXUyVEdOMEdCMzR1ZGVkcFRMc0NkSkJuRV9hLU9OQWtMSzNBUGw4ZDIzWjk0RlhtdW04VFhHdndpNVA4cWk2eW0yazZISklVRGdUTm91Y1JNaUZIM015QVV1NVpSbFhFSGJ1Y2Vp0gGaAUFVX3lxTFBxOUJOUEVoVk5ZNURHM0otSEZ3NkoyUG1IbHh0dHhRdXQ4LVk1bzdJbTU0WFQyQldsNGlrMFRjTVJPeDVBeTFCbTUtVVh5SDlWV2ZxRkxyRFRjMnUxNVBiTnNONVp5b2doNkpIZC1KVlhCV09SS08zMHJHbzVDdlZDZWJSSFBFNkdmY3Zub2lwRDU5TVpFLTRLMUE?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNclRlUmI4aTE0S3ZTdjRsVHpjYkZPaG9PNTVGZEdBbnEzcE93VEFYNnFUZHBnVThJSnQzclhtYnFnX0dOc3BqOWktcHhJUi1mZmFvaHhNaWtVWF8wa21UQXNGWXN2UEVCYVBseE1JclhMWE4zelFpY3hBcE1PUGVXaWFfVnlOc1NIQXA5NTNsdVl3LUJjVTl3Y29oX0VvWm5lMVllY2FCMVd4am1VSjQ4UkE2VUZwam9tUHQ3bGh4MGRBM1g5bm0xSUM5TnNiejVHTGhNY0s4VzRHUUM3Z18yRmc2ZURoNzNGdXRibW8xd2xyNGFnQzRCN2xZSGFCVHV1TFlkRnlSWXZuMkJXcDAwMVNkRDVXekkwN2t2cXBvdjktZk9iUFFSLUZRZ3lROUVmN0VFR2ZadFA4WlR3SVE?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdzduVWw3c05HdVJRUEVTeUExZF90VmY3RW5PVzNyVnRPTExLM1Y1UC1BUk9lbHZWMDQ4MWU1Wk5jYkFwSi0zRk5QZlhrazIwY1hqTS0yd1F6aktPcXNGQUcxOVpFc3pHM0pCOTJnZFFCejRwUzJ4ZWdyc1hVZjhJcTBCdkFRSXlWNmNXcF81T0RJU1BuNjZyWHhvWXNGN1NqdzRVd3o1YkdMVUxVWkt2aVo0TGhuU19LNDVMLVJIeG40a0dtR3FGYU05bGV6UzVMcmFBZnRCUkM0dURlUXczV2xn0gHnAUFVX3lxTFBVSkxpaEs5b2l6TzJyRzdyYlllc0Vub3N3WnNsZGlQajRQQjEybEFqUXVCN0RkNjNxQ05VUFFUbkNXc1B6ZmpORElIRXg4ZHIyS1BIZ0ZOQlZxeG9HOWlCTXdJNVZkeFBCczlQelZGOTRualhaTHFvd0x1T21lRlloQkt3WDFXUElsZGMybXFBbnNmc2NIckRNXzNrb2lMUDdZUXgyblp6bEE4NjhHYUQ1NS03VWFYbGIycmRGb0xfNEkzNjBXSkgtcHNHZUcxcFFIY2NSeFM3OXlTcEkyN21tNWtoUEtNVQ?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUFyVE9FdG9Ka05WMTR0QjRjUWl3LXBMS1NETkpXM2JRcy1La1VsX1psS244bEpRY1BDLTZYd3ZxRmVjVGRIRmk1cmpFV1J6NXJDb04yNDVaQkdIUU9ESmp0THVrdXUySVBzeC1sTTJoS1BzbFNTakV3SzdIU1lwNTRxSFlENmRpaFc5QTFISTVYY1FXSlpBdzg0MnhSaFRtVU9uRjhGWjYyZVpMYWpBNUM5b1Q5bGNYcHc?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://www.siasat.com/tough-visa-rules-cut-india-us-passenger-traffic-to-covid-era-levels-3593016/",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUTZRT1dZSFlKb1FoM2lEV2tQeXR3aWFkQnFoOXdfbXNQaHBBMzRYNXgxaVhJQVNlRmFsN19Hb3lLNHpQUy1wLWVwSmViaVN5Unh3emNmTHVoeVJmY0hXVUZPdVlWMFdzNXhFQzdMUnc2SjdvbW5UVGp2eVVMRGZ4ZUtUUGVkS21hckZCSDQzTnBzMzN5TElIVFBfTlFlYXVx0gGmAUFVX3lxTE5LUVVEOHJrZUhCMUE0dnFJcGwzbE5zQUt1ZHBNcGV5aWdCWXRJdDN2SHNKMFM3QXJJQmxEb04tYlF3cU5JZFlLSHVxWjZiZjJ5cTVuLTZHQzhvMHliZzRvQzFtTHdJM0RwRkRiTWJLMkRCdDVJZUtfRUltTl9uUTE2aDJGWnBXQm5EelVjSXdSaFF3LXB4RDd1NkRzX0JTbFNXZWEwNlE?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://telanganatoday.com/rbi-governor-says-net-capital-inflows-reach-92-2-billion-usd-in-h1",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdG1iVGdnSHYzcjhMbmh5Y0tKbGxwV0FYWkNWSUxIc3lXV08wX21NSWVDVzdQMjlsTWJhV3B5dnk2SHVMWVhsT19YVHBLdG9fUnpRRjRMUG0wQ3A1c0UtQ1dnU0pkXy1wVnhGYk54aHAwamswY0M1WkJWSE9rWHpNWEpQd01hVkZzYWZKWnZMelFmQW1ZR25wTg?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcU5DcmpGVkNDal9WbnpPa2ZjZDJfWUhkS1oyYUNyWm4tM1RQUi1tY19BbmZMZ2ZKRVZMMFRKMG9kZ1duai02QVh6TjVaMWhielo3YU43cmlJYXJBd3V5U0pSSzBpM3hQVUIzdjRUejc4WlFyVFJEMnRnZ1QycFA3TWpFeGQ1U2Jhd3hJSTFJYXRfV3BBYjNVaHI0Um5wdDhyOG5BMmVQZmdFZ2FraldSek5LREl0VmNPUDZpOEticGJoRU1GZWhjWDhYOVk4aXVtREVCNVN4UWJYXzZad21vYWRtMkVHOW1mTU400gH4AUFVX3lxTFBGNnZjb2VZVkpMa0hLR0tHY2QyenEzRUd2YmpvZkFmVFhGYlIzYjlsTlNNQ3FNVFg0dDJjTjhVdC1wNUhodnphd1lGbVZmWTlQX2h0QXp4eWRoNHFVZUxwMVllUlZwZ0R6OUlvR0E4X3FIY0w5U2NiX01INmJkWDRZSXVIa29FNUh6OEczSmJRcTd2cGtXMGIxYVVoY3ZWUW9TQ1VFNUFua1lNU3ZhNkhCMFltdG5KbElPT3ZNNnk1UTRUU3drcFRfNW5uaVFUblVDNmMzVmZGTlpxWFp6eF9NTjZWczJLNnpsOHh5SW1CeUIxNnZNUFNF?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcnZDcXpPR2hrZjctX1hKUC0zaExsazRvbnNNMW9UaVVRd09jRFRFU01sN2I1U0g3SjVPQTdkM2lDeDR1WUVsV1lIdmN5ZkhiSVhVVGFEQ3Y3VDE0bTd5dU45QTZmNXZDNk5HVUVzanB3NWpVd04wcWJSUXo1aTZtaGdEUjNHY01DMzBNdUdBRHozNmxyRzh4ZFdJSHhpUERYb19wUGREdk1rb0JLeXM3MFZpQmVtdGRfNVpoT0hjUURDSGVTcC01ODBSN1BFNE1yT0NwWWNCX254Z3duU3JZVk1qSkhjRkNFNVNrLTlrNEQ5b3c?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMlhWYVJwNnhhTlliUUdhN2ZFY2JvbEp1Zzc0UG0yN0MyM1ZDY2dFLWRuVjhPY01ubGpLckcxRklnMWV5cW1GVU5sOWVPd0liZHJqRlNTaGlqZ285cmFRM1gwUmhLMFBzWTA2cllzX1ViUlZCQWFpVENsaHVRaEQwd0xXYjMyR05mdHNacXk3bzRtM0VFZ0JFWTBBQ1FBYlVDa0RiUUUwbEhsWXBxRVFGWGRjbEVjdVZfdDFnZlJ2OW5KaDFoVktGOUpic0ZhOFZQVXdIZDRKaW5YV3c4Ry1uWl9va1prVE1SX2Vhc3g4ckhZcmM20gH8AUFVX3lxTE1RSTl2d2ZTQ1l4bElWV1hVbmUwYVQ1NWNQVFloWEp3T3dKOXlhU2tzM3NSNExScF93NFpVdC1EYXA5VkRUZGFIRk9mMkM4dUpGUE1SQWdUeFRLbktzSEszVEdXYXBFSW1lcHBNdjduc29XS3k0bnlXdDFGdG5OVWNPT24yeE41XzFrOXpoUEl6T1MzbnlMb0VxNll5bDFqRWYxRG1GYUx3X0dHeWNpNVdQODRQNzdCVmJ0TkhrNkg1TkxoeVFob2JxNURtTEk3Zmx3NXczYVNld3lZR29KdXZvTmlTdVVhZk10WTFTa2ZUUHg2V1dPckZPSzg5NA?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXlCcU95RExoMXJvT0VfUHRHZDB2dVFSaHFCVjFzcHdGTEROUlMzbDgtZkM4Tm93MU5VV2RaRFdmakM0Qzk1NnZBWlR0ZDY3bzdEc01RRldNZ1M4VjJGbF9YOUd0YUlnczM2THlWRldkZWpGN3BWRmFrMTQxYVJmNFFXeE9reFkxM0M5Q3k5YmFFRVpGVVBjX1JNZw?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVVfTEJOOWY1T2xPT3BoQjZoU1dhdnVXNHhDT2FsNmVrdGV2Zmtvb19SS0tjcE5CaWlia01PVDVXbWNwd2R0X1pzdE84emhaM0h5QlNfYmt1WFh6RmZEemw3OU1BYVpnd1JMblBPSGFINlFvRzhoNzJmVVBmMThWRThUbENQeDQ3bHRUSUhPZVIzcU1Kc0xXcS1KQ3QxWGRKTkZvcTlPMDRtX3BCVWVlbEt4cmxqXzdVaEl6dU9sb0hYVVnSAcsBQVVfeXFMTkFTQTd0ZzloOTNVczFBOHRBQjYtSWUwZkFIWmUybi15aDhQQ0dZT3QydGJGNGZianZ3bmdnZ21nNnd3OElOMUkzSm9MUVhSLS1QVFkwS2RLTDJPdUN2S2IzTjctQzNNb1h0MFdfUTRRX0NyMTF1eVVCUlVjeEpBSzRtOEdYNFVHZUdQa1V1WEpvZnB6M29aSDJOTXhKcTV2Q2V4N1l1VXBIMy05eWk1SUJzdWR4Z3RfVzdWVHNScmpNSkZ0b25nQmZUS0U?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOThEcDh2SWFRZG1TaGNzRzQzQ2NhcXFXMTNYTDRPSlc2NVhIVXpBUEVya0RqalZIdDBOOXgzd2FudmZtUjJ6a2tVSDVUTXhLcG13NU5BV0dPeXQ1dG9RUmNhU2xucEcxYXFYVXVOalBnRzR3Z1gxYVU3VmUxeDUzcUlFUWthaWlvcWxwR051RHpndTNQLWpTV0RqQUdEMURIZzItWENkT1B0Z2prcmc5YkhOT05LVlNpQ1JjSUN3T0REMWdKOWh2SdIBzgFBVV95cUxPQlRNRExMd25uZk9RU0dhS3BhLXJUbllDaEF0UmFRT0p4NGEzdDRuTDE0TG9zdUhwdVd6VGdwYkR1OUg4bVM3dHR3R2hXLWF5TlZLUEh0TU4yUEM1LS1zYVp1b0FpcWRxdHl4LVYxMXY0S3hfS2tiOWZTcHhPQ2NMVTk2MU1tYzFpQ1o4eTJEWnhwVHVUM2liM0VQcVhTUElwY2ZNcjlPMS1lbWtIMDdKSGZyNnYta0ZWU3EyUDR6clZOaTdyY0lNclE0OTZWZw?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPREVTbm5WVTBXeW5RWUt6eHgyZ0tyVFg3REF2NmNHdVNPLXpHT2xDdWJHQURTUFlPNWktMjE1Y0JSTU9vY3lwTGRGbEFHaGo2SWFaQWhDQWZDUlNhQkJkbzRuUGl4MnJXVmVjUGliaEl6YTRLLVB5ejBsVExoV3A5ZDVfOXEwNlE5Nk9ubXZFZDAxMXFxMDIxYWRIZDNBUHRVQ016TTJhQUZHWklTcWM0bE1TU2NPQVFXWlJrSW5QR3JrZGJjc3gyODduWXU?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQi1UbnVpNEpPMng4RkZHY1NBbGY4a0RzWUpBY21GbWlxdjhDRmt6RGY5eDc5UWJNLXR3TGJ1N2NwemZjQlF3Q0E0M1BvQVc1emZaWjY1LUtJcElhaVB6OWo3a2hYbGJ6YU9FYVZaZDk5V1NPYWdib0l3eWt5MndOTjQ4OE5iWnBlNkNyTlpMV2c0X05WcFdfa245dGU1eGFjR0lpTHMzS1dtMmJ1UnR6YklERl9MZzRaNHZ4Q1pLd3pDQWp4M3FwWVZIUWtYaFluQVJpSFJiMllYa1gtZnFRSHlsWm9uRFZTenfSAe8BQVVfeXFMTkdyNDlGbDFqdzZqbHV5UGxLZWQzdVcwY21vcU5MMHI2UmY1ZHFxRDVoZGE2UlV2VUh0d003OFJjdl9INjRZV2gzU3E0OFEyQjd6dHJTb3dfZmh1TEt6ZXhzU1ExdDItVllEeXFqVFd1cFlWdjNLVER3YXpLSHBXVVdqLVF0WExVbFhuaG4xdmhrQzRsYlJVZkwxMGN5MWRibnViVkVRZzMtZmV4eVRKVnJJeUdOd2lNbnBoQlJUVU9EMm9VQmJ2cmZzVkVuSGVtWkJjTEZCUnJuTk1lbERFeXAtbE1uUDloa1pUeE52R2s?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQW5sb2dYRHBjaG40UFlrdjJpNWFXQUItelN0aG54QTN6Z1luZFhQNXBNYzJQazV3OFlEZWhwdUxrZWdjNGlUNk1Ga0VoNTZoODNqanBnc05VQTBodWxSVjdXVXdoYzY2aTFiQkhmSnFpcFVhbUZmZ3U2WjI1THdxck9laDl4UQ?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-to-look-beyond-overdrafts-to-blended-finance-green-bonds-naidu-tells-public-finance-summit/article71774012.ece",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://telanganatoday.com/women-s-representation-will-strengthen-democracy-modi",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdURsTS1kN0dKaXdTeFY0RmI3ekZ0Y25BenpTSGdwdFBrR3ozODdlNU1IaEhHdVFtMF9EU1lhelhkNGJUSnhIUXFBR3lFMkdvbHBzS3FVSVA4WjBRT0NvU0p5R2lzd2Q4R0ZXak5xUnlEaUtiX1hreWlHRFpSQlFQdVg4X0JUa0E?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZk0yN1czdVJDWFZtU3BRS0lvaXhHclIzaHZXMTlKWWVEVGNNU3pJU1pwVE00ZlVUVjlHUW1nQlhPbzFhN0pUVkxOeG9WSmEweHd1XzBVSkRhcVVlZjJ4R3QtVHRicFNWX3ExcHhVUWZTbXhJZlBJTWJta1NCY2c1MEUyNzVlMjE0UnVscTNGdkc3Y2U5a2liRkxXcmM0Uk82WVR3WUViVklhLVJ3dU9NTy1MUGR2bzFQME1YaVhYUWdRRzEwWFlnRW94SU5DRDkyalZXNzVPbTVVenVZQWxCX3JUbDVwaHN6cDczeUNIUllGcFNS?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1NSXzhLcWMtYW1kaVB5RFJ6RkJkamRqRHlvaHo3SlpyTV84RDFQVFUtWmc0TWJDMU5tRUdDRGR1aS1SeVlxYjlMMEhVczB5bFZaUFZEM0dDZUFwWUpKQXNoYkY4ajA2WC1zMjhmdFJybHpIZWRSTnZ0dzkxbXJTRVAxclBhQ05KWjdUcFhFXzFIdDQ3QzJ0N21Xako4ZElWX2Q0aWU5a2RHaHI3NlJnaFNlcw?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRmJnVnd1MWNMejhMTlZCSWJFbXIyMFBheEo5Q2JyMzhaRWVMWUs5Zi0wOTdZMHVxajVPMGg3OWNwMFE5RUhReUN5M1dfa0wxR040a2poNHdFOFBDd05kMFJnbXo5TnR3ajljME1XWnJDTzI5bGF4VFVabmJjQU1UdFVON2dqRUJTd1JRdGt6RVBfOVVxbG9OUTFpNnA5MGNES01IME1PY3BIVGF5YW1IX25SWUXSAboBQVVfeXFMTnc0MUI3XzNiZE1SYjdYZ1A3Qi1pWkFhQ2UtZEpyTG1fNXllcjlua2tPZnRmVWJvUmN1Wm1hRDJGTW1LQWhILTJhMWprc2U1eUU0Mjc3QkFITmtTTUVtTGF2ZHlLd21KTUlVZW54S2NxNUZPZi1FNGlCdGxqNlBkUG5UdW9ETnEzckx1bkN4UFlOVFhGVWhfWFdaMm10dms4WlNJdGROeHhwbEVRdUJBdWpfRmw0SWZRbVln?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcjRESFhXUnZBTFRWcDJnS2JZMG9UYTN5cXp1VDJMVzJKa3ZZTHI3a3o2M3JWTmFyc0N6aFNURmtGdU1Fa0ZwZVExNnJFMjZhaVg2c3NJbERpMDBxZVR2Q3hhMEZNWVo1a29yTmJwZlFNSXlTTnlKaGN4ODlwdUpUVXVXbHRTMkdXeTU3dFExVEg3LUNxdWNqdzRSQTZPNnN3MzY3LUtLTHM3a2tKNVlNVdIBsAFBVV95cUxPcjRESFhXUnZBTFRWcDJnS2JZMG9UYTN5cXp1VDJMVzJKa3ZZTHI3a3o2M3JWTmFyc0N6aFNURmtGdU1Fa0ZwZVExNnJFMjZhaVg2c3NJbERpMDBxZVR2Q3hhMEZNWVo1a29yTmJwZlFNSXlTTnlKaGN4ODlwdUpUVXVXbHRTMkdXeTU3dFExVEg3LUNxdWNqdzRSQTZPNnN3MzY3LUtLTHM3a2tKNVlNVQ?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91U0FFTERtc0NzeXFlQm9qV1FTNzVSXzBXVWt3aDlJZDRNSzlnczJYZ2ZhZmtYR1N0NTlsYnVKUi13a2NreU1uVWV5X2ZFanQ4SUdiSmtWaUZOa0dwNV9YSVNqUTA0Y3NaaVFqZGhaUGpxdE54MFBv?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://telanganatoday.com/markets-rally-after-rbi-rate-hike",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fVmprTGg2bnZCMTFGeGJqM2NHT3R4b0UwbmxSdWNIWFNKUk9BZ213U3YwazVtX2drUEtGa09tWm5zZEJoTEZPMDZvcl9HU1VHRHczeS1YUmtYY29ocFBaaW5GLTJrOG5sbTdQZQ?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX2VOaHBfTlgyal84SzZxOUVLV3lPODJsak5kSXF2bVdTZTJwYzZmdnY4TkJCdEUydk0tV2JxYTdBQVJfUldNcVVuTDRGUUU3Z1Z5eV9jNW5JVE9NVkNFWE92bGhrSng1eUVOVENVTm1EajR0MW1oSFZiUkFibk5OZURHVExYUWR2OS03N3VaSThQN2k5cGxzUHotWG1pMXFYRzA1OWhiYTV6RWdsUnMxYzNIcldLYUxoZkxHSndTRWkyNlNpcWpHTUpaM1daVWFvT2pHQVJnd3BxZWUyck5FNnR2SG1sTDTSAewBQVVfeXFMTVg0QmtIMzg2NmVwb1d4UmJhc1NOWTNsYVJkSzRKUXRXeXZ5M0VYMnRWZ0MzVDNUM0xnc09tQURqY1FteDdJck9LWjlBUV82VEdRNThmUmZWdjl4VFdXMnp3VjdwSG55bl9JZkxpZmlHNWhjdHpnMHhLMTFWU2c0Z0RULVBuMkFvUGV1WlBaSWVJY0JuQjRacVNyamZMLUVtT2lEYkUzY2FudVg0MlFIZG5FOFJrbHRxSDRCMWNZYXFxYUE5VXhmSkF0R3J1Y3RHbXIwLVpQTXJ0b1JUcFJ3ak8yRDBFTV9rZS05bWM?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUHFvdWVnMW9oRXB4aTVlVzg4SldZSkZhbnQtZmo4YW5yOTM4Z3hJSFYxOExfeUdhbTNaUEx5OGl5R0RlUU1uM0hBMXp5VXFHOUtjb2E1bmd3a0xscExNNWNxZlE3cXVwNTFoZmlJWXdUOGZ0SWJ2cG5KRFJ0SklvN0wxVlBwNDhiMkpOT2pJN2ZZaUdWTm9GUTF3REMtNlRjZDY2bXpEZTVGSmFvUWdsV0RfbjEzcDI4TXo2UU5ncDhDTi14VTJXbHNtbkEzTThYUF83S0dIeXRVZk1jZmgyS2ZGR0RTU0ROSk5JYdIB7AFBVV95cUxOUHFvdWVnMW9oRXB4aTVlVzg4SldZSkZhbnQtZmo4YW5yOTM4Z3hJSFYxOExfeUdhbTNaUEx5OGl5R0RlUU1uM0hBMXp5VXFHOUtjb2E1bmd3a0xscExNNWNxZlE3cXVwNTFoZmlJWXdUOGZ0SWJ2cG5KRFJ0SklvN0wxVlBwNDhiMkpOT2pJN2ZZaUdWTm9GUTF3REMtNlRjZDY2bXpEZTVGSmFvUWdsV0RfbjEzcDI4TXo2UU5ncDhDTi14VTJXbHNtbkEzTThYUF83S0dIeXRVZk1jZmgyS2ZGR0RTU0ROSk5JYQ?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT2hYZDMwNjJjcnRpN3Y3RzN6bm5PZHgyME52RS1fRGE0THQyU1ZQdEhMdzMyQkJ5YjFNSnJtTm41eVVIMVQtNnU3b3ZZM3VWV2VscUloM2l0Q0UwY1FsQlFCTTFfUi1OREJwakprRzBIaEhRd1hlbk85SEM2N1k1dC1rakVCNWVOSEVLSmFDd1VrNUdtcDlfai14cHB0RnIxdzBEQzBvQjBmckVQWWNGYjJaSzdaR1kxQWdRc2JvM3NuRFpGb3hxYUE2ZFMyM2pIQ3JCUlJCb1_SAd4BQVVfeXFMTkZlalBxc3FyTHVNaDF0c3Z6RDZNS2ttbU5pcTNCSUJtbkp4X3pwQUZjMUltWnFzMDBvYUpNU25tbzJwOXRDWVQtX0JhZ0FubTFVUDhXa19RUndNeEgyd2NMcUY0elRCNzJ2aVVWb1ZrZzBucDZhSDdwNV9UbERsVnNtUkM2cmIzSEdFa0x6SGkxcVE2MEFBYmQtS2p3UHdaZS1TU05nOWhva2JBdDY2RFdKdTl4ZW1KZmkyLUpyWklmMDdycVZiRmQzc0l6UWNHS25xRzlCcjJiel9kVERR?oc=5",
+   "d": "2026-12-04",
+   "w": "2026-12-04T12:05"
   }
  ]
 }
