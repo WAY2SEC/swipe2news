@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T16:05:00+05:30",
+ "cutoff": "2026-12-04T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T23:05:00+05:30/2026-12-01T23:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 15:05 Dec 1. Feeds 23:12 IST (76/77 ok, UN News failing; 3013 events). add_repo tool not available; used existing clone. Feed URLs given directly to WebFetch were blocked (permission/provenance); only search-result URLs opened, which cost time. Published 3: AP 2,391 drug users sent for counselling under Operation Trishul (DC 23:03, single, DGP statement); Zakir Naik declared fugitive economic offender by Mumbai PMLA court (Siasat/PTI 20:06 + AIR News, confirmed, sensitive); Swiss appeals court raises ex-Gambian minister Ousman Sonko's term to life (Al Jazeera 22:34 + Reuters via ThePrint, confirmed, sensitive). Not opened (only aggregator copies in search): The Hindu Udayagiri 1,006-acre defence cluster, The Hindu 'Maoists wiped out in AP' (sensitive), The Hindu EAGLE Force drug-case arrest. Skipped: Karnataka women drivers' Dec 13 bike-taxi stir (other state, not major); Telangana Today 'two fake doctors' search hit was a 2022 article (old). Duplicates of earlier cards: Lok Sabha women's quota/delimitation passage, TG per-capita/RBI, summit security. Not attempted (time): TDP membership target, AP per-capita 4th, Hensoldt, CJI roster ruling, California storm, Telugu fake-doctors arrest (Disha/Mana Telangana). No district searches (time). build_previews also touched index.html/sitemap.xml/lang pages (not committed per rules)."
-  },
   {
    "window": "2026-12-01T23:35:00+05:30/2026-12-02T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 4 Dec 07:35. Feeds 15:42 IST (76/77 ok; 2866 uncovered, 870 TG/AP; 123 first seen since 14:50 reviewed). add_repo tool not available; used existing clone. Published 3: BRS student/women's wing activists detained near Gandhi Bhavan (Telangana Today 15:34 + V6; confirmed; number detained not given; pic logo); footwear thrown at Jana Sena MLA's car, Lovapalem, Anakapalli (Namasthe Telangana 15:37 + V6 + Sakshi; confirmed; outlets differ on who protested – said so); Rs 45 crore ATC foundation at Kammeta, Chevella (HMTV 15:18 + V6; confirmed). Updated existing Odisha liquor card (_sid 18k0zgt): reports say 27 dead, official count 18 (Deccan Chronicle 15:25) or 21 (OdishaTV) – both given; no corr entry (new development, not a correction). Single source, not published: six detained under PD Act in Alwal minor assault case (Telangana Today 15:30); AP HC dismisses Vidadala Rajini plea on Chilakaluripet nomination records (Deccan Chronicle 15:27). Not opened: Amarinder Singh rejoins Congress (Statesman, ANI client error); Disha Daily pages client error. Not attempted (time): California floods (Guardian), RBI plastic currency note (Andhra Jyothy), AP 200-unit power scheme deadline (10TV), delimitation statements, Jubilee Hills land HC order (Samayam). No district searches this run. check_news moved 2 trimmed stories into archive/2026-12-03.json by pub date. build_previews index/lang/sitemap.xml changes reverted per task file list."
+  },
+  {
+   "window": "2026-12-04T16:05:00+05:30/2026-12-04T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 4 Dec 08:05. Feeds 16:12 IST (76/77 ok; 3011 uncovered, 987 TG/AP; 86 first seen since 15:40 reviewed). add_repo tool not available; used existing clone. Published 4: AP deputy mayor/vice-chairperson indirect polls moved Dec 5 -> Dec 9 (NTV 15:30 + 10TV 16:02; confirmed; sensitive-election, reason attributed to officials); Andhra reach maiden SMAT final, beat Punjab by 5 wkts (IANS 15:44 + Cricket Addictor; confirmed); Kazipet second ROB unfinished after 5 years (Telangana Today 15:49; single; party leaders' remarks left out); Aiza single window split opposed by farmers, Gadwal (HMTV 16:05; single). Duplicate: Seethakka 42,000 tanks (Siasat/V6, already 2 Dec card). Skipped old: Mahindra price hike (Hans India 01:36, before lookback). Not opened: Zee Business Kia/Audi hike (client error). Not attempted (time): NTPC Pudimadaka switchyard bids, Bihar Anant Singh custody, Islamophobic slur in Parliament (single, sensitive), solar 225 GW, Congress effigy protest (development of Telangana Bhavan card). District searches (Nizamabad, Karimnagar, Kurnool, Nellore, Adilabad, Srikakulam, Khammam, Gadwal) mostly returned tag pages. Rebased twice over owner Aler story and story-check commits; build_previews index/lang/sitemap.xml changes reverted per task file list."
   }
  ],
  "seen": [
@@ -8843,6 +8843,46 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-high-court-dismisses-ex-minister-vidadala-rajinis-petition-seeking-records-of-nomination-withdrawal-at-chilakaluripet-2010735",
    "d": "2026-12-04",
    "w": "skipped"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/vijayawada/ap-deputy-mayor-vice-chairperson-elections-postponed-to-december-9-1041722.html",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/ap-deputy-mayor-and-vice-chairperson-indirect-elections-postponed-to-december-9th-sn-1165913.html",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://ianslive.in/smat-2026-hebbar-rasheed-fifties-power-andhra-into-maiden-final-beat-punjab-by-five-wickets--20261204153323",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://cricketaddictor.com/cricket-news/andhra-reach-maiden-smat-final-after-crushing-punjab-set-up-title-clash-with-baroda-466740/",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/five-years-on-second-flyover-at-kazipet-in-hanamkonda-district-yet-to-be-completed",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/mahaboobnagar/farmers-oppose-split-of-single-window-society-220569",
+   "d": "2026-12-04",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-plans-restoration-of-42000-tanks-under-employment-guarantee-scheme-minister-seethakka-",
+   "d": "2026-12-04",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/business/mahindra-joins-the-price-hike-club-suvs-to-cost-up-to-35-more-1148265",
+   "d": "2026-12-04",
+   "w": "old"
   }
  ]
 }
