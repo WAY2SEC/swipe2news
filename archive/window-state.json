@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T08:05:00+05:30",
+ "cutoff": "2026-12-04T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T15:05:00+05:30/2026-12-01T15:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 07:05 Dec 1. Feeds 15:17 IST (73/75 ok; UN News and district:Narayanpet:en failing; 2945 events, 323 uncovered+unseen since 13:00). add_repo tool not available; used existing clone. WebFetch via fetch agent. Published 1: Hyderabad AINU doctors remove 272 kidney stones (TT 15:05 + TV9 Telugu 13:44, confirmed, pic logo). Skipped as outside lookback: DC AP panchayat phase III schedule (19 Nov), Hans NTR district and Kurnool phase-3 arrangements (00:29/00:55 Dec 1), Andhra Jyothy crop-loan consent deadline Dec 8 (05:49). Not opened: Disha crop-loan Dec 8 (fetch error), Hyderabad Mail Book Fair objections (not found), TT KTR red line, TT Kyiv drone strikes (no current result). Duplicates of themes already carded: KTR-Rahul delimitation remarks, Raptadu discharge, PMI, GST, Vikarabad fire. Delimitation Bill vote due 4 PM (after window). District searches (Adilabad/Nirmal/Mancherial, Srikakulam/Vizianagaram, Nalgonda, Anantapur/Kadapa, Warangal/Hanamkonda, Kurnool/Nandyal) returned only tag pages."
-  },
   {
    "window": "2026-12-01T15:35:00+05:30/2026-12-01T16:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 1,
    "gaps": "Lookback from 3 Dec 23:35. Feeds 07:47 IST (76/77 ok, UN News failing; 3080 events, 910 TG/AP marked uncovered, 143 unseen local in lookback). add_repo tool not available; used existing clone; pages read via web-fetch agent. Nothing published: search did not return the fresh 07:00-07:45 items (V6 Hyderabad groundwater fall, V6 fake water-tax WhatsApp fraud, ETV Bharat agri expo at Invest Telangana summit, Samayam TTD homam tickets, HMTV single-digit temperatures, NewsMeter Telugu Rs 6,000 pension, 10TV AP rain alert, ETV Bharat Tirupati police conference, INS Vikrant at Visakhapatnam, Telangana Tourism referral offer) - left uncovered for the next run. Opened but old (skipped): Telangana Today groundwater (31 May 2025), ap7am/IANS agri investments (25 Nov), Gulte challan scam (20 Jan). Review (not opened, time unverified): Deccan Chronicle 'Telangana shivers as minimum dips to 9C'. Old search hits only for AP SEC candidate list (21 Oct), Khammam-Devarapalle black spot, Nizamabad science fair. Duplicates already on the app: Vertage GCC, Khammam canal breach. No district searches beyond these."
+  },
+  {
+   "window": "2026-12-04T08:05:00+05:30/2026-12-04T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 11,
+   "review": 1,
+   "gaps": "Lookback from 4 Dec 00:05. Feeds 07:47 IST (76/77 ok; 3080 events, 246 uncovered unseen since 05:30). add_repo tool not available; used existing clone; pages read via web-fetch agent. Published 2: Telangana Inter-into-schools merger plan, 430 junior colleges, no standalone Inter colleges after 2030 per govt sources (Andhra Jyothy 05:49 + Vaartha 08:28, confirmed, lbl claim as proposal); fake Water Board WhatsApp bill scam in Hyderabad (V6 07:43, single). Duplicates: TGPSC Dec 28-30 exams (covered 2 Dec). Skipped as old: Ecobox Vizag (Jul), Kakinada SEZ lands (Oct 2025), Guntur ZP chair (20 Nov), Warangal police medals (1 Dec), AP low pressure (11 Nov), PJ.2.1 COVID explainers (1 Dec / 10 Nov), V6 earlier water-bill scam (2 Dec). Not found by search: CM Revanth 3-year tweet, Modi Tirumala schedule, Chandrababu on bills, Hyderabad groundwater (V6), agri expo, TTD homam tickets, NSUI at Telangana Bhavan, AP rain alert, Rijiju-Kharge row, PIB export target. District searches only Nalgonda, Guntur, Warangal (tag pages) - fewer than 8."
   }
  ],
  "seen": [
@@ -7996,6 +7996,96 @@
   },
   {
    "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-shivers-as-minimum-temperature-dips-to-9c-2009540",
+   "d": "2026-12-04",
+   "w": "review"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/telangana-plans-major-intermediate-education-reforms-gives-private-junior-colleges-three-years-to-start-school-classes-1582303.html",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://vaartha.com/telangana/there-will-be-no-intermediate-colleges-in-telangana-after-2030/814170/",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/cyber-cheatings-by-the-name-of-water-bills-in-whatsapp-messages",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://tv9telugu.com/career-jobs/tgpsc-exam-schedule-released-check-town-planning-and-seed-certification-exam-dates-1972663.html",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.v6velugu.com/tgpsc-recruitment-exams-2026-%C2%A0town-planning-assistant-seed-certification-officer-exam-dates-announced",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.v6velugu.com/%C2%A0cyber-fraud-alert-fake-water-bill-whatsapp-messages-target-hyderabad-residents",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-plans-single-board-for-ssc-and-intermediate-examinations",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.gulte.com/political-news/420731/ecobox-picks-vizag-for-%e2%82%b91008-cr-logistics-park",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/business/ecobox-to-invest-rs1008cr-in-visakhapatnam-to-support-google-ai/tldr",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.gulte.com/political-news/376794/dcm-delivers-again-kakinada-sez-lands-set-to-return",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/kakinada-sez-farmers-demand-fulfilled",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.m9.news/politics/pawan-kalyans-good-news-to-kakinada-sez-farmers/",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/guntur/dara-aruna-to-be-elected-guntur-zp-chairperson-1143938",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/warangal-police-bag-91-medals-in-sports-and-duty-meets-1147375",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/low-pressure-area-system-may-affect-the-coastal-belt-ap-to-receive-rains-1141094",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.oneindia.com/international/new-covid-variant-pj-2-1-has-mutated-spike-protein-what-does-research-say-8275199.html",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://openthemagazine.com/lifestyle/new-covid-19-variant-pj21-spreads-across-countries-symptoms-risks-and-what-the-research-says",
+   "d": "2026-12-04",
+   "w": "skipped"
+  },
+  {
+   "url": "https://education.sakshi.com/en/tspsc/education-news/tgpsc-exam-schedule-2026-cbrt-exam-dates-announced-check-details-203389",
    "d": "2026-12-04",
    "w": "review"
   }
