@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-04T05:05:00+05:30",
+ "cutoff": "2026-12-04T05:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-01T12:05:00+05:30/2026-12-01T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 04:05 Dec 1. Feeds 12:24 IST (73/75 ok; 2985 events, 918 uncovered+unseen in lookback, 196 TG/AP). add_repo tool not available; used existing clone. Published 3: Suryapet remand prisoner sat SI prelims from jail (TV9 10:13 + DC; accused not named); Jaggampeta woman alleges Rs 35 lakh missing from bank locker (HMTV 11:29 + Eenadu; claim, complainant not named); manufacturing PMI 55.7 nine-month high (Business Standard 10:36 + FPJ). Skipped: Amaravati Sangamam approval (figures conflict Rs 626 cr / 759.79 cr / 2,800 cr, approval date unclear); AP DSC 2,721 posts (notification date not verified). Not found/opened: Kurnool gas tanker (Eenadu only), Kotia border tension, TT drought programme, Mexico quake, Sircilla hospital strike notice. District searches: Nalgonda, Kurnool, Nizamabad, Khammam, Visakhapatnam (results mostly tag pages). Builder lang pages/index not committed."
-  },
   {
    "window": "2026-12-01T12:35:00+05:30/2026-12-01T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 3 Dec 15:35. Feeds stale (last built 02:52 IST, 77/77 ok; 3155 events, 942 TG/AP uncovered) - used feed list plus extended searches. add_repo tool not available; used existing clone; pages read via web-fetch agents. Published 7: Naidu public finance summit, 7 pacts (DC 23:59 + PTI/ThePrint, confirmed); AP HC on Ramoji Rao jayanti state function, next hearing Dec 20 (DC 00:19, single; petitioners not named); women's pavilion with 85 enterprises at Invest Telangana summit (DC 00:25, single); Vertage GCC Hyderabad (DC 23:56 + Analytics India Magazine, confirmed; 1,000-headcount figure from The Hindu not opened, left out); UCCC Christmas carnival Dec 15-18 (DC 02:07, single); IRGC says tanker hit mine in Hormuz (IANS/Hans India 20:19 + CBS, claim); Russia summons UK/French envoys over alleged call transcript (Reuters via Yahoo 22:21 + IntelliNews, claim). Duplicate: 'Explorer' tiger moving towards NSTR (DC 22:34) - same event as Suryapet tiger card. Single source sensitive, not published: Wonderla 11-year-old girl death (Telangana Today only). Old: TV9 weather low pressure (3 Dec 13:42); TT NSP canal breach result was a 2022 article. Not opened: The Hindu NSLBC 21st branch canal breach at Tekulapally, TOI Vidadala Rajini HC petition, TOI Inter integration, France24/US News Russia pages (refused). Many Sakshi/Andhra Jyothy/Eenadu district items from the feed not searched this run. rotate_pics set artv e/war-aid on the Hormuz logo story and e/court-building on the Ramoji story - not hand-edited, owner may want to look. build_previews index/sitemap/lang changes reverted per task file list. First push attempt conflicted with e-paper/morning-data commits (web/ sitemaps); redone on top of origin/main."
+  },
+  {
+   "window": "2026-12-04T05:05:00+05:30/2026-12-04T05:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 3 Dec 21:05. Feeds 05:14 IST (76/77 ok; 3091 events, 987 TG/AP marked uncovered but many already published - covered flag misses them). add_repo tool not available; used existing clone; pages read via web-fetch agent. Published 3: NSP canal releases stopped, 3.57+3.59 TMC (Namasthe Telangana 02:22, single); Nellore 73 uncertified LPG cylinders (DC 21:07, single); Invitation Cup women's cricket Karnataka beat Hyderabad by 49 runs (TT 21:17, single). Duplicates: Hyderabad police 1,402 phones (same drive as 7,736 card), PM Modi Tirumala/DGP meet (covered), alcobev dues (covered). Single source sensitive: Wonderla 11-year-old girl death (only Telangana Today opened; The Hindu version not found by search). Old/outside lookback: TT hot-air balloon (Jan 2026), EU visa curbs for Russians (Reuters ~18:37 IST), Hans tribal boy/Collector (older). Not opened: APPSC exams Dec 20 (The Hindu - only aggregators found), Jupally Haimendorf memorial (The Hindu - aggregator only), TG SAFE Jeedimetla, graduate voter enrolment (DC), Eenadu items (robots). Fewer than 8 district searches this run. build_previews index/sitemap/lang changes reverted per task file list."
   }
  ],
  "seen": [
@@ -7801,6 +7801,31 @@
   },
   {
    "url": "https://telanganatoday.com/nagarjuna-sagar-project-left-canal-suffers-breach-in-khammam",
+   "d": "2026-12-04",
+   "w": "old"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/water-release-to-nagarjuna-sagar-right-and-left-canals-suspended-after-supplying-drinking-water-2575894",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/vigilance-officials-seize-73-substandard-lpg-cylinders-in-nellore-2010515",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/drithi-kesaris-five-wicket-haul-goes-in-vain-as-hyderabad-lose-to-karnataka",
+   "d": "2026-12-04",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/pm-modi-to-offer-prayers-at-andhra-pradeshs-tirumala-temple-take-part-in-dgps-conference-tomorrow-1148195",
+   "d": "2026-12-04",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.yahoo.com/news/articles/eu-ministers-agree-further-tighten-130734101.html",
    "d": "2026-12-04",
    "w": "old"
   }
