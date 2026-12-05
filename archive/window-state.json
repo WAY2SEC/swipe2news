@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-05T14:35:00+05:30",
+ "cutoff": "2026-12-05T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-02T21:05:00+05:30/2026-12-02T21:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 13:05. Feeds 21:12 IST (76/77 ok; 3206 events, 983 TG/AP uncovered). add_repo tool not available; used existing clone (reset to origin/main). Published 1: HMDA review, Rs 835 crore paid for NH-44/SH-01 elevated corridor land (V6 Velugu 20:48, single). Duplicates of earlier cards: ED Maoist-funding searches Hyderabad/Warangal (TT 21:05 + Siasat 19:56 ED release; Dec 1 card), Shamshabad GHMC bill collector ACB (AJ/NTV/NT News; 16:34 card), Tirupati DGP-IGP conference + Modi women's meeting (DC 21:10; Dec 1-2 cards), Lokesh on 658 Tirumala inscriptions (DC 20:58 + NewsMeter; Dec 1 ASI card), transport operators meet Naidu on permits (Siasat 16:51; already carded). Not opened: Disha Hyderabad black spots (site 4xx); The Hindu lorry-owners/VAHAN, Cyberabad Khelo India sanitation, AIRF railway pension (search did not surface the Hindu pages). Not attempted (single source + political/sensitive or below priority): Harish Rao KCR remarks, CPI Dec 4 delimitation protest, Jagga Reddy, BRS Nalgonda Dec 10 call, BJP complaint on Ramalayam, Illuru polling clash (DC only), Siddipet robbery arrest, Ram Charan HC (already carded). World/India: Paraguay ex-first lady arrest and QatarEnergy-Gujarat LNG are Dec 1 (before lookback). No district searches this run (fewer than 8)."
-  },
   {
    "window": "2026-12-02T21:35:00+05:30/2026-12-02T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 06:05 IST. Feeds fresh (14:18 IST, 75/75 ok; 2918 uncovered, 942 TG/AP, mostly Google News links). add_repo tool not available; used existing clone and web-fetch helper. Published 5: Anandapuram car crash 3 dead (NT News + TV9, Vaartha, BigTV; sensitive, no names; outlets differ on where the child died, left out), 140 free TGSRTC buses for Global Summit (TV9 + Vaartha; TV9 says free for men too, attributed), ECI review of AP teacher MLC rolls (South First + Andhra Jyothy), Speaker opens EV chargers at Hyderguda (Deccan Chronicle, single routine), Navy Day demo at RK Beach Dec 4 (NYOOOZ + Hello Vizag, late-found). V6 summit-bus page was the 2025 edition (not used). Not searched this run (left for next run): Siasat gang-rape accused jailed (sensitive), BJP chief on Shah remark (party politics), AP fruit output RBI report (date unclear), Amaravati ORR (only old reports found), Metro photo walk (no result)."
+  },
+  {
+   "window": "2026-12-05T14:35:00+05:30/2026-12-05T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 5,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 06:35 IST. Feeds fresh (14:42 IST, 76/77 ok; failing: France 24; 2905 uncovered, 956 TG/AP, mostly Google News links). add_repo tool not available; used existing clone and web-fetch helper. Published 5: APSRTC overcrowding in north Andhra (Deccan Chronicle 14:35, single routine, figures attributed), Basara Pushkaralu review by Nirmal Collector (HMTV 14:37), Kagaznagar 100-ft road marking (HMTV 14:31), train kills 40 sheep in Miryalaguda mandal (Deccan Chronicle 12:49 + Hans India 14:21, late-found; village name left out of Telugu, spelling not sure), Adilabad Collector Chowk illegal shops removed (HMTV 12:51, late-found). Duplicates of earlier cards: Hyderabad fog (Sakshi Post, The Hindu explainer), Kyiv strike, Tirupati DGPs meet. Skipped: Eenadu village rythu bazaars (cannot be fetched, no other same-day source found), forex reserves (published 4 Dec, before lookback), quantum teaching labs (only March 2026 pages found), entertainment/sports chatter. Not searched (left for next run): Siasat gang-rape accused jailed (sensitive, minor), BJP chief on Shah remark, BJP leader on delimitation row, Jangaon land issues (Andhraprabha), Vandalur zoo tiger (other state). Sakshi Adilabad encroachment page was a different event of 1 Dec (not used). check_news trim copied 2 already-archived stories into archive/2026-12-04.json; that change was reverted."
   }
  ],
  "seen": [
@@ -7588,6 +7588,51 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1B3ek1PbFRaMS0tT1RYVkZPLURHN3paSFZVb3R1MlEzRVlXQWg1Vlpra3hkR2g0QnJDQzg5a0ZqNkZUSzVTdUM5R2s1SkpvY0h2WDRMU1BsV0JGblAzUGcxWG4wd0ZPaS1xRUNYbHo0ZExVY3hoYVRIcWFaSG1hekJWcXpXb0wwcjY5UGcxc0Nsa2RYYUZCcWlHYk9veGlZNnRJaWR0MWg2QVh4UHR3VEQzVHJ2c0dMazdreEdB0gHDAUFVX3lxTE51TlJLZnp5RXhvNUN0eFlWWkd0RVpvVjdKRXpsdllyZUN1azVvVDdzN2Z2ak9xWUtuaVJMQzFQMnlOSnZEVTFkM0NrLUk1WTQ1M0E1b0VwbVJfczMtS0FZTFlWZVNhUkZjZ2hKakxEWEd5S2RHS1hkZU1zUXFDeXgtSHlsTFcxUHl6XzVESjVCYl95ZmtwaWNhcWFtX1B4Q3NRUDZZX0VTSlMxN3dWbVhnak5NTDIwOEt2MEkzQWlCRHJwQQ?oc=5",
    "d": "2026-12-05",
    "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/overcrowding-in-apsrtc-buses-exasperating-north-andhra-commuters-2011070",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/collector-reviews-basara-temple-and-pushkaralu-works-220964",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/manchiryal-asifabad/komaram-bheem-kagaznagar-100-feet-road-widening-marking-sub-collector-220960",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/miryalaguda-train-mows-down-40-sheep-near-gogorigudem-2011054",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/40-sheep-dies-after-train-collides-in-nalgonda-1148666",
+   "d": "2026-12-05",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/adilabad-municipal-officials-demolish-illegal-shops-at-collector-chowk-220910",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/why-did-fog-form-over-hyderabad-on-december-5-morning/article71780341.ece",
+   "d": "2026-12-05",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.sakshi.com/telugu-news/adilabad/2975607",
+   "d": "2026-12-05",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.eenadu.net/telugu-news/telangana/general/1899/126221386",
+   "d": "2026-12-05",
+   "w": "skipped"
   }
  ]
 }
