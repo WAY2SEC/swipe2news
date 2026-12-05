@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-05T10:05:00+05:30",
+ "cutoff": "2026-12-05T10:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-02T17:05:00+05:30/2026-12-02T17:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 09:05 Dec 2. Feeds 17:12 IST (76/77 ok; 2972 uncovered, 934 TG/AP). add_repo tool not available; used existing clone. WebFetch via web-fetch agents. Published 4: RGIA customs 9.04 kg ganja from KL passenger (TT 16:41, single, customs-sourced, no name); NIMS PG student Prof Shantharam gold medal (TT 16:45, single); TG/AP transport operators meet Naidu on interstate permits (Siasat 16:51, single); Jio-Accenture $480 mn AI JV (GBAF/Reuters 16:31, single). Not opened: The Hindu Saroornagar lake (site blocked), BBC + France24 Pentagon China space weapon (blocked/robots). Skipped old: Hans India ration items (Oct 20). Not attempted: Naidu sovereign AI (Eenadu best, others Google-only), TG fish curry in schools, ration extra items (10TV/Vaartha/TV9), Vizag dhole breeding centre, AI glasses for 150 visually impaired, RBI debt claim vs Revanth (TT, political), Anantapur poll tension (single, sensitive). District searches not done (fewer than 8)."
-  },
   {
    "window": "2026-12-02T17:35:00+05:30/2026-12-02T18:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 01:35 IST. Feeds fresh (09:43 IST, 77/77 ok; 811 uncovered unseen events in lookback, 207 local). add_repo/WebFetch tools not available; used existing clone and fetch helper. Published 3: Palnadu tiger - schools shut in 6 Machavaram villages, Dachepalli alert (Andhra Jyothy 07:02 + Telugu Post 08:54; new development of 4 Dec card), Hyderabad satellite firm loses Rs 2.8 cr to fake vendor emails (Siasat 09:17, Cyberabad cybercrime case), AP light rain forecast / Telangana dry (Hans 09:26, forecast). Duplicate: Annaram leopard (V6 06:58; published 4 Dec). Skipped as old: DC High Court briefs incl. OU police CCTV, advocate kidnap CCTV, BCI distance-degree enrolment (DC 4 Dec 23:18). Not surfaced by search: NIE HC CCTV items (09:04, 09:31), NIE BCI enrolment (09:32), NT Adilabad medical shop fire, V6 cattle transport 10 vehicles seized, Ponguleti Indiramma remark (5 sources), Disha Annaram (refused)."
+  },
+  {
+   "window": "2026-12-05T10:05:00+05:30/2026-12-05T10:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 02:05 IST. Feeds fresh (10:11 IST, 77/77 ok; 528 uncovered unseen events since 06:00). add_repo/WebFetch tools not available; used existing clone and web-fetch helper (direct feed URLs refused unless surfaced by WebSearch). Published 4: SIR enumeration ends today, 2.64 cr cleared (Siasat 10:10), Hyderabad/Rangareddy/Medchal groundwater down 6-7 m (Hans 06:45), Kharge-Rahul Hyderabad visit for Sharmila daughter reception (Hans 05:00 + DC), Mongolia PM calls India spiritual neighbour (IANS 08:54). Duplicates of published: Vidyarthi Mitra Rs 899 cr, Hyderabad fog, Narsingi PS, Telangana Square tourism. Skipped as old: 201 medical shop licences (TG SAFE release 3 Dec, published 3 Dec), Palnadu tiger crossing (covered 10:05). Not opened/not surfaced: Siasat engineering faculty harassment (single source, sensitive), Annavaram derailment (Sakshi, no search result), TOI life sciences zone, NIE Karimnagar gallstones, North Telangana trains general coaches, Telangana Today Hormuz sea drone (fetch refused)."
   }
  ],
  "seen": [
@@ -7158,6 +7158,36 @@
    "url": "https://tv9telugu.com/telangana/rangareddy-leopard-scare-annaram-villagers-in-fear-after-cctv-sighting-1972796.html",
    "d": "2026-12-05",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/assd-enumeration-ends-today-2-64-cr-voters-in-telangana-final-roll-so-far-3593681/",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/groundwater-levels-plunge-across-three-hyderabad-districts-1148608",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/kharge-rahul-gandhi-likely-to-attend-sharmilas-daughters-wedding-reception-1148591",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://ianslive.in/mongolia-pm-calls-india-spiritual-neighbour--20261205083902",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/mongolia-pm-calls-india-spiritual-neighbour",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-engineering-college-faculty-booked-for-harassing-student-3593699/",
+   "d": "2026-12-05",
+   "w": "single-source"
   }
  ]
 }
