@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-05.json
 
-**168 error(s), 4 warning(s)**
+**168 error(s), 5 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-05.json
 
 ## Warnings
 
+- 05.12.2026: e/imports-and-exports used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/drought-water-scarcity used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
