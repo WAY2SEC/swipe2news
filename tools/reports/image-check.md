@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-05.json
 
-**168 error(s), 25 warning(s)**
+**168 error(s), 26 warning(s)**
 
 ## Errors
 
@@ -183,6 +183,7 @@ Files: news.json, archive/2026-12-05.json
 - photo without verification status (imgver): ఆలేరు సీటు కొనసాగుతుందా?
 - photo without verification status (imgver): దేశానికి రాజైనా తల్లికి కొడుకే: పవన్
 - photo without verification status (imgver): మల్లయ్య మృతి తీరని లోటు: బీర్ల
+- 05.12.2026: e/students-abroad used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
