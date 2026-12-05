@@ -70,6 +70,8 @@ html.l-en .ar .entr,html.l-hi .ar .entr{display:none}
 .ar .alead{font-size:19px;line-height:1.85;margin:16px 0 18px}
 .ar .pts{margin:0 0 18px;padding:16px 20px 16px 40px;border-radius:16px;background:var(--soft);border:1px solid var(--line)}
 .ar .pts li{margin:6px 0;font-weight:700}
+.ar .bsub{font-size:20px;margin:22px 0 8px;color:var(--hl)}.ar .bpar{line-height:1.75;margin:0 0 12px}
+.ar .btbl{overflow-x:auto;margin:16px 0}.ar .btbl table{border-collapse:collapse;width:100%;font-size:14px}.ar .btbl th,.ar .btbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.ar .btbl th{background:var(--soft)}.ar .btbl tr.hl td{background:#FFF4C2;font-weight:700}.ar .bnote{font-size:13px;color:#8a6d00;margin:6px 0 0}
 .ar .why{margin:0 0 20px;padding:16px 20px;border-radius:16px;border-left:5px solid var(--hl);background:var(--soft);font-weight:700}
 .ar .why small{display:block;color:var(--hlink);font-size:13px;font-weight:800}
 .ar .src{margin:0 0 22px;font-size:15px;color:var(--muted);font-weight:700}.ar .src a{color:var(--brand);text-decoration:underline}
@@ -144,6 +146,9 @@ def page(sid, s, kind, img, has_card, target, desc, related):
         pts = s.get("pts") or []
         body = (f'<p class="alead">{e(s.get("p"))}</p>' +
                 ('<ul class="pts">' + "".join(f"<li>{e(x)}</li>" for x in pts) + "</ul>" if pts else "") +
+                # owner 5 Dec 2026: special stories carry a full article ("body") and an optional data table ("tbl") on the web page
+                ("".join((f'<h2 class="bsub">{e(x[3:])}</h2>' if x.startswith("## ") else f'<p class="bpar">{e(x)}</p>') for x in (s.get("body") or []))) +
+                (('<div class="btbl"><table>' + "".join("<tr>" + "".join((f"<th>{e(c)}</th>" if i == 0 else f"<td>{e(c)}</td>") for c in r) + "</tr>" for i, r in enumerate(s["tbl"]["rows"])) + "</table>" + (f'<p class="bnote">{e(s["tbl"].get("note",""))}</p>' if s["tbl"].get("note") else "") + "</div>") if isinstance(s.get("tbl"), dict) else "") +
                 (f'<p class="why"><small>ఇది ఎందుకు ముఖ్యం?</small>{e(s.get("why"))}</p>' if s.get("why") else ""))
         # owner 2 Dec 2026: the source NAME links to the original report; this page is our full story
         src = ('<p class="src">మూలం: ' + (f'<a href="{e(s.get("url"))}" target="_blank" rel="noopener nofollow">{e(s.get("src"))} ↗</a>' if s.get("url") else e(s.get("src"))) + "</p>")
