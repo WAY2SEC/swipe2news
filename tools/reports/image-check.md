@@ -177,7 +177,7 @@ Files: news.json, archive/2026-12-05.json
 
 ## Warnings
 
-- photo without verification status (imgver): ఎగ్గిడి మల్లయ్యకు విప్ బీర్ల నివాళి
+- photo without verification status (imgver): మల్లయ్య మృతి తీరని లోటు: బీర్ల
 - 05.12.2026: e/dam-nagarjuna-sagar used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)

@@ -1,10 +1,9 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 86 to fix · 8 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (1 older ones stay in archive/) so phones load it fast
-- ERROR: #1 "ఎగ్గిడి మల్లయ్యకు విప్ బీర్ల నివాళి": headline is too long for ONE line on the card (402px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #1 "ఎగ్గిడి మల్లయ్యకు విప్ బీర్ల నివాళి": en headline "Whip pays tribute to Mallaiah" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #1 "ఎగ్గిడి మల్లయ్యకు విప్ బీర్ల నివాళి": hi headline "मल्लय्या को व्हिप की श्रद्धांजलि" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
+## news.json: 60 stories · 84 to fix · 7 to look at · 0 fixed automatically
+- ERROR: #1 "మల్లయ్య మృతి తీరని లోటు: బీర్ల": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #1 "మల్లయ్య మృతి తీరని లోటు: బీర్ల": en headline "Mallaiah’s death a loss: Whip" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
+- ERROR: #1 "మల్లయ్య మృతి తీరని లోటు: బీర్ల": hi headline "मल्लय्या का जाना बड़ी क्षति: व्हिप" is too long for ONE line (374px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "తిరుపతి డీజీపీల సదస్సులో మోదీ": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #2 "తిరుపతి డీజీపీల సదస్సులో మోదీ": en headline "Modi at DGPs' meet in Tirupati" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "తిరుపతి డీజీపీల సదస్సులో మోదీ": hi headline "तिरुपति डीजीपी सम्मेलन में मोदी" is too long for ONE line (341px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -86,8 +85,6 @@
 - ERROR: #59 "గిరిజన విద్యార్థుల కోసం ఒప్పందాలు": en headline "Pacts to train tribal students" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #60 "గ్లోబల్ సమ్మిట్‌కు విద్యుత్ ఏర్పాట్లు": headline is too long for ONE line on the card (426px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #60 "గ్లోబల్ సమ్మిట్‌కు విద్యుత్ ఏర్పాట్లు": hi headline "ग्लोबल समिट के लिए बिजली इंतज़ाम" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "తెలంగాణలో 10 జిల్లాల్లో తీవ్ర చలి": headline is too long for ONE line on the card (380px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "తెలంగాణలో 10 జిల్లాల్లో తీవ్ర చలి": hi headline "तेलंगाना के 10 ज़िलों में कड़ी ठंड" is too long for ONE line (374px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - CHECK: #15 "భారత్-పాక్ ఘర్షణ ఆపానన్న ట్రంప్": picture line is long (35 letters) – keep stat + statl short so it fits one line
 - CHECK: #30 "అనంతపురంలో ఉచితంగా మొక్కలు": picture line is long (35 letters) – keep stat + statl short so it fits one line
 - CHECK: #31 "అమెరికాలో శరణార్థులకు ఊరట": picture line is long (36 letters) – keep stat + statl short so it fits one line
@@ -95,14 +92,13 @@
 - CHECK: #58 "క్యాంపస్ డ్రగ్స్‌పై కొత్త బిల్లు తయారీ": picture line is long (47 letters) – keep stat + statl short so it fits one line
 - CHECK: #59 "గిరిజన విద్యార్థుల కోసం ఒప్పందాలు": picture line is long (49 letters) – keep stat + statl short so it fits one line
 - CHECK: #60 "గ్లోబల్ సమ్మిట్‌కు విద్యుత్ ఏర్పాట్లు": picture line is long (46 letters) – keep stat + statl short so it fits one line
-- CHECK: #61 "తెలంగాణలో 10 జిల్లాల్లో తీవ్ర చలి": picture line is long (46 letters) – keep stat + statl short so it fits one line
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 4 story(ies), e.g. "గ్లోబల్ సమ్మిట్‌పై సీతక్క సమీక్ష". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
 ## archive/2026-12-05.json: 63 stories · 90 to fix · 10 to look at · 0 fixed automatically
-- ERROR: #1 "ఎగ్గిడి మల్లయ్యకు విప్ బీర్ల నివాళి": headline is too long for ONE line on the card (402px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #1 "ఎగ్గిడి మల్లయ్యకు విప్ బీర్ల నివాళి": en headline "Whip pays tribute to Mallaiah" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #1 "ఎగ్గిడి మల్లయ్యకు విప్ బీర్ల నివాళి": hi headline "मल्लय्या को व्हिप की श्रद्धांजलि" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
+- ERROR: #1 "మల్లయ్య మృతి తీరని లోటు: బీర్ల": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #1 "మల్లయ్య మృతి తీరని లోటు: బీర్ల": en headline "Mallaiah’s death a loss: Whip" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
+- ERROR: #1 "మల్లయ్య మృతి తీరని లోటు: బీర్ల": hi headline "मल्लय्या का जाना बड़ी क्षति: व्हिप" is too long for ONE line (374px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "తిరుపతి డీజీపీల సదస్సులో మోదీ": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #2 "తిరుపతి డీజీపీల సదస్సులో మోదీ": en headline "Modi at DGPs' meet in Tirupati" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "తిరుపతి డీజీపీల సదస్సులో మోదీ": hi headline "तिरुपति डीजीपी सम्मेलन में मोदी" is too long for ONE line (341px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
