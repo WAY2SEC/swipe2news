@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-05.json
 
-**168 error(s), 15 warning(s)**
+**168 error(s), 16 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-05.json
 
 ## Warnings
 
+- photo without verification status (imgver): నల్లగొండ నగారాకు ఆలేరు సన్నాహం
 - photo without verification status (imgver): సాయిగూడెంలో కుక్కల బెడద
 - photo without verification status (imgver): ఆలేరు ఐటీఐలో నషా ముక్త్ ప్రతిజ్ఞ
 - photo without verification status (imgver): ఆలేరు సీటు కొనసాగుతుందా?
