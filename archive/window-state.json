@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-05T20:05:00+05:30",
+ "cutoff": "2026-12-05T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-03T07:35:00+05:30/2026-12-03T08:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 2 Dec 23:35. Feeds 07:42 IST (77/77 ok; 3067 events, 932 TG/AP uncovered; 124 local uncovered in lookback). add_repo tool not available; used existing clone. Published 1: Tirupati district school holiday 4 Dec for PM visit, schools used as accommodation centres also shut 3 Dec, traffic curbs 4 Dec 11am-10pm, no-drone zone 3-6 Dec (10TV 07:28 + Andhra Jyothy live 06:02/06:05 + AndhraVilas, confirmed). Skipped as old: hyderabadmail Ranga Reddy seat projection (15 Apr 2026), Hans Ponguleti revenue review (20 Oct 2026), News On AIR SC/AP SEC candidate list (21 Oct 2026). Duplicates: Ram Charan HC plea on ED-attached plot (seen 2 Dec), Telangana cold weather (carded 06:35). Single source (sensitive, not published): AP re-polling in 3 gram panchayats today (Andhra Jyothy live), Langar House parking-dispute stabbing (Andhra Jyothy live), TT harassment arrests. Not opened (search surfaced no fresh page): TOI Rangareddy 14-seat delimitation gain, TOI RBI life expectancy 73.7 years, DC Epic hospital inauguration, ETV Bharat Ponguleti QR passbooks, DC APEPDCL engineer ACB trap, India Today boy's death after stunt video, Reuters Honda India EV, Namasthe police sports 17 medals, Hans Jagga Reddy gifts, V6 Krishna board staffing. Phase-III turnout figure differs between sources (The Hindu headline 86.69%, Andhra Jyothy 86.99% for Visakhapatnam) - not added. No separate district searches this run (general TG/AP/Hyderabad extended searches only). build_previews also rewrote index.html, en/hi/te index and sitemap.xml - left uncommitted per the task's file list."
-  },
   {
    "window": "2026-12-03T08:05:00+05:30/2026-12-03T08:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 11:35 IST. Feeds 19:46 IST (72/77 ok; 2831 uncovered, 978 TG/AP). add_repo tool not available; used existing clone. Web-fetch helper refused every URL taken from the feed list (11 pages: The Hindu, Telangana Today, Siasat, Guardian) and only opened URLs returned by an extended WebSearch in this run, which cost about 10 minutes. Published 4: Khelo India facilities for women athletes (Telangana Today 19:37, single routine), BRS youths Bhupalpally-Erravelli padayatra (TT 19:34 + NT News), state U-19 air rifle meet at Asif Nagar (Siasat 19:22, single routine; school name kept out of Telugu text), MI6 chief AI warning at Doha Forum (Reuters via FMT 15:25 IST + dpa, late-found). Duplicates: Kallurugudem oil palm (19:35), TG SAFE cream (18:35), SLBC 2028 (18:35), Kishan Reddy pledges (17:05), Sunnam lake/'Lake Man' (18:05). Skipped: Dhurandhar re-release (entertainment), Punjab local polls (other state), Dornala ACB trap (single source, sensitive). Not opened (The Hindu not in search results): KRMB NSP water consensus, Swati Lakra Cherlapalli prison review, Tiruchanur flower expo, Anantapur SP on criminal laws, Kurnool dental conference, Rudra Homam, MITS Pro-VC; also Prakash Raj car egg attack (Eenadu only), SIO activists HC quash, AP 88 more seats (TOI). copycheck still flags the 19:35 footpaths story (English wording, earlier run). No district searches this run."
+  },
+  {
+   "window": "2026-12-05T20:05:00+05:30/2026-12-05T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 12:05 IST. Feeds 20:17 IST (75/75 ok; 2984 uncovered, 1008 TG/AP). add_repo tool not available; used existing clone and web-fetch helper. Published 2: KCR condemns Telangana Bhavan/MP Ravichandra house attacks (Telangana Today 20:02 + TV9 Telugu 20:13 + NT News 20:10, sensitive, claim), Hyderabad women beat Karnataka by 3 wickets (TT 20:08, single routine). Duplicates: Hyderabad heroin arrests (The Hindu 20:04 = 19:05 story), summit diversions (Siasat). Skipped: Sangareddy woman constable complaint vs SI (sensitive, single source Siasat; DC not found), TDP activists block JSP MLA (Hans 05:29, before lookback), Odisha hooch suspensions (other state). Old: Hans Bhadrachalam Mukkoti arrangements (27 Nov), DC Kamareddy phones (May 2025). Not opened (not in search results): The Hindu SEC local bodies, The Hindu food safety crackdown, The Hindu Bhadrachalam 80 buses, Disha Kamareddy phones/Komuraiah, HMTV Eluru GCP, Siasat Nizam railway share. District searches: Nalgonda/Suryapet/Khammam/Warangal, Kurnool/Anantapur/Nellore/Guntur, Vizag/Vijayawada/Tirupati (few results)."
   }
  ],
  "seen": [
@@ -8236,6 +8236,46 @@
   },
   {
    "url": "https://telanganatoday.com/dhurandhar-and-its-sequel-to-re-release-together-in-theatres-in-march-2027",
+   "d": "2026-12-05",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/brs-will-not-be-cowed-down-continue-fight-for-telangana-s-interests-kcr",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/kcr-issues-strong-warning-brs-will-not-back-down-from-fighting-for-telanganas-interests-1974081.html",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/kcr-strongly-condemned-the-attack-by-congress-goons-2577359",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-chase-down-karnataka-total-in-womens-one-day-match",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/sangareddy-woman-constable-makes-sexual-harassment-charge-against-si-3593842/",
+   "d": "2026-12-05",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/tdp-activists-block-jsp-mlas-vehicle-1148521",
+   "d": "2026-12-05",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/mukkoti-ekadasi-elaborate-arrangements-planned-1146199",
+   "d": "2026-12-05",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/kamareddy-tops-in-recovery-of-stolen-mobile-phones",
    "d": "2026-12-05",
    "w": "skipped"
   }
