@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-05T13:35:00+05:30",
+ "cutoff": "2026-12-05T14:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-02T20:05:00+05:30/2026-12-02T20:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 8,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 12:05. Feeds 20:16 IST (71/75 ok; failing: UN News, Vaartha 429, The Hindu 429, district:Kamareddy:en 429; 2867 events, 836 TG/AP uncovered). add_repo tool not available; used existing clone. Published 8: TGPSC exam dates Dec 28-30 (TT 19:38); TGCHE BA in space tech (TT 19:29 + The Hindu 20:12, confirmed); HYDRAA Gandipet 3 borewells (TT 19:30, HYDRAA release); Mahabubabad buildings await inauguration (TT 20:01, claim); TG SAFE Hanumakonda raid (Siasat+South First+Hindudayashankar, confirmed, no names); AP govt PG medical 92.13% pass (DC 20:00); Budili Stone Age artefacts, Sri Sathya Sai (DC 20:00); 4 Sabarimala specials via Guntur (DC 19:46). Duplicates: Kotia AP panchayat polling (already carded), Michael Caine death (Dec 1 card). Skipped: Graduates' MLC 12 districts (DC only, party politics -> single source), TT Sabarimala page is a 2025 article (old). Not attempted (single source + sensitive/political, or below priority): Old City protests vs Owaisi, YSRCP police-bias allegation, Jagga Reddy on Aamanchi arrest, POCSO sentence, engineering student death, Kadapa poll clashes, India-US trade talks (search did not surface today's article). District searches: 7 (Karimnagar, Khammam, Nizamabad/Kamareddy, Visakhapatnam, Tirupati/Chittoor, Guntur/Vijayawada, Kurnool/Anantapur, Adilabad/Mancherial/Nirmal) mostly old or already covered; Khammam greenfield accident already in archive. 1 CHECK left: AP PG card picture line 36 letters. Generated index/lang pages left uncommitted per add list."
-  },
   {
    "window": "2026-12-02T20:35:00+05:30/2026-12-02T21:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 05:05 IST. Feeds fresh (13:17 IST, 75/75 ok; 2910 uncovered, 944 TG/AP, mostly Google News links; many 'uncovered' events already published earlier). add_repo tool not available; used existing clone and web-fetch helper. Published 3: Modi at 61st DGPs/IGPs conference in Tirupati (TV9 Telugu 09:03 + DT Next/PTI, late-found), Nimmala orders uninterrupted Sagar right canal releases (Oneindia Telugu 12:34 + AP7AM 12:33), GHMC AI signals for 429 junctions (Telangana Today 13:29). Not opened/no usable search result: The Hindu OU PS CCTV custodial-torture HC order (only aggregator copies), The Hindu HSRP portal glitches (only aggregator copy), V6 sarpanch oath Dec 7, V6 Bhadradri child marriages. Sensitive held: Jadcherla mother-daughters case update (already carded 4 Dec)."
+  },
+  {
+   "window": "2026-12-05T13:35:00+05:30/2026-12-05T14:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 05:35 IST. Feeds fresh (13:42 IST, 74/77 ok; failing: ETV Bharat, The Hans India, district:Mahabubnagar:en; 2756 uncovered, 918 TG/AP, mostly Google News links). add_repo tool not available; used existing clone and web-fetch helper (opens only URLs returned by a search; standard searches returned no same-day pages, extended ones did). Published 3: Telangana HC seeks OU police station CCTV on custody-violence allegation (Siasat 11:59 + The Hindu 12:38, late-found, sensitive: no names, lbl claim; outlets differ Noida/Delhi, said so), experts want second govt cancer hospital in Hyderabad (Telangana Today 13:17), consumer commission orders Rs 5.07 lakh refund after Spain visa refusal (Siasat 13:40 + NewsMeter 27 Nov; no names). Duplicates of earlier cards: Reko Diq hostages, China tunnel fire (BBC now says 26 dead; BBC page did not open, card not updated), TG SAFE Nereducherla raid, US F-16, vintage rally. Not opened: The Hindu HSRP portal glitches (only aggregator copies), Telangana Today IAF officers awards, BBC tunnel fire. Held: trainee IPS bail challenge (names an accused). Skipped: entertainment/sports chatter (Bachchan, Cummins, Riyadh concert video). No same-day search result: JNTU-Gachibowli bus route (V6), Yadagirigutta Sanskrit vidyapeetham Rs 10.66 cr (Disha), Adilabad encroachment removal (HMTV), AP students announcement (TV9), Vizag Navy demo (NIE), Miryalaguda sheep (DC)."
   }
  ],
  "seen": [
@@ -7408,6 +7408,61 @@
    "url": "https://telanganatoday.com/ghmc-pushes-ai-signal-overhaul",
    "d": "2026-12-05",
    "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/noida-man-alleges-custodial-torture-in-hyderabad-hc-seeks-cctv-footage-3593757/",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/examine-ou-ps-cctv-footage-to-ascertain-custodial-torture-allegations-telangana-hc-to-hyderabad-police/article71777952.ece",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/second-cancer-hub-urged-in-hyderabad",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/spain-visa-rejected-hyderabad-consultancy-to-refund-rs-5-07l-to-student-3593776/",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/consumer-panel-orders-507l-refund-after-spain-rejects-aspiring-chefs-visa-780100",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+   "d": "2026-12-05",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-safe-raids-suryapet-distributor-over-sale-of-tramadol-injections-abortion-kits/article71777903.ece",
+   "d": "2026-12-05",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/vintage-car-rally-in-hyderabad-on-december-5-ahead-of-telangana-global-summit/article71780198.ece",
+   "d": "2026-12-05",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/amitabh-bachchan-urges-shraddha-kapoor-to-explore-lakshadweep-s-underwater-beauty",
+   "d": "2026-12-05",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/pat-cummins-says-winning-border-gavaskar-trophy-in-india-is-australia-s-last-big-challenge",
+   "d": "2026-12-05",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/watch-syrian-singer-steps-off-stage-at-riyadh-concert-amid-sirens-3593772/",
+   "d": "2026-12-05",
+   "w": "skipped"
   }
  ]
 }
