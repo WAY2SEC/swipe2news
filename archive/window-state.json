@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-05T05:35:00+05:30",
+ "cutoff": "2026-12-05T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-02T12:35:00+05:30/2026-12-02T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 04:35 Dec 2. Feeds 12:44 IST (77/77 ok; 2927 events, 830 TG/AP uncovered; 210 first seen since 11:40). add_repo tool not available; used existing clone. Published 3: LB Nagar Rs3.20 cr robbery staged, 9 arrested, Rs2.83 cr recovered (DC 12:09 + HMTV 13:00, confirmed, sensitive, no names); Hyderabad CAR inspector booked by CCS over alleged forged DCP signature on Rs6.7 lakh bills (Siasat 12:36 + Indian Masterminds, confirmed, sensitive, no names); Pawan Kalyan Pollution Control Day message to industries (Telangana Today/IANS 12:36 + ap7am 12:29, confirmed). Duplicates (cards exist): Google Vizag hardware unit/logistics hub (card Dec 1; Hans 01:25, Hyderabad Mail Dec 1), AP Class 10 exams Mar 15-31 (card Nov 30). Not opened (feed links typed directly are refused; not found by search): The Hindu FMD vaccination from Dec 4, The Hindu Google Vizag, Guardian EU EVs outsell petrol, Telangana Today RBI MPC, India-US trade talks (DC/Telegraph/BusinessLine). ~6 min lost to refused direct fetches. Not attempted this run: Vinukonda road death, Krishna polling-centre death, Adilabad cattle-theft gang (HMTV single, crime), AP DSC applications, Hotel101, BPCL refinery, Kotia border security. No district searches this run."
-  },
   {
    "window": "2026-12-02T13:05:00+05:30/2026-12-02T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 4 Dec 21:05. Feeds branch fresh (05:18 IST, 75/75 feeds ok). add_repo tool not available; used existing clone. Published 2 TG: Telangana Bhavan attack case (sensitive; Namasthe Telangana opened, Siasat headline in feed list confirms; outlets differ: one case vs two), Khammam Khelo India archery Dec 17-21 (Telangana Today). WebFetch refused (provenance) all typed feed URLs: The Hindu Kishan Reddy women's quota, Hyderabad police auction 1,639 vehicles, AP NMMS Dec 13, AP DSC-2026 from Dec 26, APSRTC buses diverted, Rushikonda museum; Siasat items; Al Jazeera/BBC/France24 Bolton sentence. Several WebSearch calls rejected by proxy (HTTP 400); searches did not surface these articles. Skipped as old: Telangana Today GO 97 polytechnic protest (8 Sep), DC AP fishermen no-warning (2 Dec). Not attempted: NH-216H Rs 694 cr (HMTV/Google News only), Wonderla girl death (sensitive), Odisha hooch deaths (unverified), most Sakshi/Andhra Jyothy district items."
+  },
+  {
+   "window": "2026-12-05T05:35:00+05:30/2026-12-05T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 4 Dec 21:35. Feeds branch fresh (05:46 IST, 76/77 feeds ok; 781 uncovered events in lookback). add_repo tool not available; used existing clone. Published 2: Visakhapatnam DRM Amit Srivastava (Hans India 05:30 + UNI), Bolton 6-month sentence (world, sensitive; Yahoo News opened, sentence also in PBS/CBS/ABC search titles and Al Jazeera/BBC/France 24 feed headlines; pub time taken from URL stamp 18:29 UTC, Al Jazeera feed 00:01 IST). Duplicates: Wonderla girl death (published 4 Dec), AP Assembly from Dec 7 (published 4 Dec), Indiramma 8 lakh houses (Ponguleti, published 05:05). Skipped as old: DC Utnoor Giri Utsav (24 Nov), Telangana Today metro/PRTS (3 Dec), Telangana Today cloudy skies (3 Dec). WebFetch refused (provenance) all typed feed URLs again: The Hindu (police auction 1,639 vehicles, Konark Express ganja, Utnoor Giri Utsav, Ramagiri trek, Vemulawada review, NMMS Dec 13, Srisailam EO, APSRTC buses), Al Jazeera/BBC/Guardian (Tunisia boat 23 dead, Nvidia). Searches did not surface them at an established outlet. Most Sakshi/Andhra Jyothy district items not attempted."
   }
  ],
  "seen": [
@@ -6726,6 +6726,36 @@
   },
   {
    "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/no-weather-warning-for-andhra-coast-fishermen-till-december-6-2010203",
+   "d": "2026-12-05",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/amit-srivatsava-new-drm-of-visakhapatnam-1148522",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/railways-ap-vizag-drm/266429",
+   "d": "2026-12-05",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.yahoo.com/news/politics/article/john-bolton-trumps-former-national-security-adviser-sentenced-to-6-months-in-prison-for-mishandling-classified-material-182942016.html",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+   "d": "2026-12-05",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-05",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/two-day-giri-ustavalu-at-gond-kings-fort-in-utnoor-to-promote-tourism-2007608",
    "d": "2026-12-05",
    "w": "skipped"
   }
