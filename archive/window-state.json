@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-05T11:05:00+05:30",
+ "cutoff": "2026-12-05T11:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-02T18:05:00+05:30/2026-12-02T18:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 5,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 10:05 Dec 2. Feeds 18:20 IST (70/75 ok; failing: UN News, Hans India, NIE, NewsMeter, PIB; 2737 events, 843 TG/AP uncovered). add_repo tool not available; used existing clone. WebFetch via web-fetch agents. Published 5: Khelo India venues 75% ready, Srihari (TT 18:14, single); Nampally traffic command centre, 192 cameras (DC 17:53, single); Manjeera pipeline damaged by soil testing, Banjara Hills (TT 17:52, single); TGGDA seeks Rs 800 cr Aarogyasri dues (TT 17:45, single, claim); 7 foreign universities open house Dec 12 (TT 17:44 + UNI 17:15, confirmed). Duplicate: SSC 2027 timetable (card 01.12 17:15; The Hindu 17:10). Skipped old: Andhra beat Mumbai SMAT (match Nov 30). Not published: Mustabad sheep deaths (HMTV says 113, feed title says 50 - figures disagree, lokal app not opened). Not opened: Munsif traffic centre, ANI YSRCP debt claim (4xx). Not attempted: NHRC summons DGP on Harish Rao complaint (TT single, political), Bhadrachalam MLA threat allegation (TT single, sensitive), fake call centre Hyderabad (Google-only), 272 kidney stones (Google-only), Suryapet tiger (Google-only), LuLu 3 locations (Siasat), Hayathnagar college athletics, NI-MSME DG. build_previews index/lang pages left uncommitted per the add list. District searches not done (fewer than 8)."
-  },
   {
    "window": "2026-12-02T18:35:00+05:30/2026-12-02T19:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 02:35 IST. Feeds fresh (10:49 IST, 77/77 ok; 917 uncovered unseen local events, most without direct links). add_repo/WebFetch tools not available; used existing clone and fetch helper. Published 1: Miyapur-Gandimaisamma road widening stalled (Andhra Jyothy 10:14). Single source, not published: Boduppal food stall fire, one worker hurt (Telangana Today 11:01; Disha Daily page did not open). Duplicates of 4 Dec cards: Amit Shah drug-free 2029 at Tirupati DGP meet, Parliament winter session from Dec 21, AP deputy mayor polls Dec 9. Skipped: Punjab & Haryana HC on Maatrubhumi song (other state, entertainment; Siasat page not opened), Siasat AI bootcamp (promo). Not opened/not found by search: ETV Bharat Amaravati ORR boundary stones, ETV Bharat airport-port corridors, NIE HYDRAA disputed plot, Andhra Jyothy Pawan Kalyan soil day."
+  },
+  {
+   "window": "2026-12-05T11:05:00+05:30/2026-12-05T11:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 03:05 IST. Feeds fresh (11:15 IST, 75/75 ok; 2924 uncovered, 941 TG/AP). add_repo tool not available; used existing clone and web-fetch helper. Published 3: Tirumala 12-hour sarvadarshan wait (DC 10:55), Singareni worker's daughter IAS rank 55 (Hans 07:13), Trump repeats tariff claim on India-Pak conflict (Kashmir Reader 09:56 + DT Next/PTI, claim). Duplicate: Jangaon Collector AI order HC summons (LiveLaw 11:00; published 3 Dec from Telangana Today). Single source/sensitive, not published: Siasat case against Harish Rao over occult rituals (10:51). Skipped: TGSRTC 150 summit e-buses (DC 2 Dec, old). Not opened: The Hindu Modi at DGP conference (fetch permission not granted), Samayam 140 free buses, TOI life sciences zone, NIE Polavaram, Samayam North Telangana general coaches (Google News links only). District searches returned only tag pages."
   }
  ],
  "seen": [
@@ -7223,6 +7223,41 @@
    "url": "https://www.siasat.com/ai-skills-course-in-hyderabad-siasat-offers-free-2-day-bootcamp-3593708/",
    "d": "2026-12-05T11:05",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tirumala-55000-devotees-offer-prayers-12-hour-wait-for-sarvadarshanam-2011019",
+   "d": "2026-12-05",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/khammam/singareni-workers-daughter-set-to-become-ias-officer-1148567",
+   "d": "2026-12-05",
+   "w": "p"
+  },
+  {
+   "url": "https://kashmirreader.com/2026/12/05/trump-claims-again-that-threat-of-tariffs-stopped-india-pak-conflict/",
+   "d": "2026-12-05",
+   "w": "p"
+  },
+  {
+   "url": "https://www.dtnext.in/news/world/trump-claims-again-that-threat-of-tariffs-stopped-india-pak-conflict",
+   "d": "2026-12-05",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-summons-jangaon-district-collector-passing-quasi-judicial-orders-ai-561297",
+   "d": "2026-12-05",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/case-against-harish-rao-for-causing-drought-through-occult-rituals-3593710/",
+   "d": "2026-12-05",
+   "w": "single"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tgsrtc-to-deploy-150-electric-buses-for-telangana-global-summit-2010190",
+   "d": "2026-12-05",
+   "w": "skip"
   }
  ]
 }
