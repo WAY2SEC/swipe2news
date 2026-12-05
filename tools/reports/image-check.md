@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-05.json
 
-**168 error(s), 7 warning(s)**
+**168 error(s), 8 warning(s)**
 
 ## Errors
 
@@ -178,9 +178,10 @@ Files: news.json, archive/2026-12-05.json
 ## Warnings
 
 - photo without verification status (imgver): మల్లయ్య మృతి తీరని లోటు: బీర్ల
+- 05.12.2026: e/election-office used 3× (no similar picture left in the library – consider adding one)
+- 05.12.2026: e/rooftop-solar-installation used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/dam-nagarjuna-sagar used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/drought-water-scarcity used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
