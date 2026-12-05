@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-05T20:35:00+05:30",
+ "cutoff": "2026-12-05T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-03T08:05:00+05:30/2026-12-03T08:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 7,
-   "review": 0,
-   "gaps": "Lookback from 3 Dec 00:05. Feeds 08:12 IST (76/77 ok; 3090 events, 815 uncovered in lookback, 179 TG/AP). add_repo tool not available; used existing clone. Published 2: AP extra ₹20,000 rooftop-solar subsidy for 7.5 lakh BC families under PM Surya Ghar (Andhra Jyothy 04:46 + NewsMeter 07:25 + 10TV 08:12, confirmed); radio artiste Sarada Srinivasan dies at 92 (Namasthe Telangana 01:29 + Andhra Jyothy 06:15, confirmed, sensitive-death, public figure). Skipped as old (event first reported before lookback): Suryapet tiger (DC 2 Dec 11:29, TT 13:19; Eenadu 05:41 follow-up), Ghatkesar/Pocharam student killed by car over money dispute (NewsMeter 2 Dec 14:45, NTV 19:48; NT 07:27 follow-up adds a CM-sticker/Congress-link claim from one outlet only), CCMB TB-bacteria study (AP7AM 2 Dec 15:38), CREDAI HC challenge to ₹8/sq ft environment fee (NewsMeter 2 Dec 16:20; Hans 03:14), Canada 125,000-file breach (Al Jazeera 2 Dec), Jagadish Reddy water-rights page found was July 2025. NOT CONFIRMED: Rajya Sabha vote on delimitation/women's quota bills - The Federal live 07:27 still shows debate, no result. Not opened: 107 police suspended (Eenadu only), Rangareddy 14-seat delimitation gain (TOI), RBI life expectancy (TOI), NC Hindu temple threat arrest (likely 2 Dec). District searches: 2 (Khammam, Guntur/Vijayawada) - tag pages only. build_previews also rewrote index.html, en/hi/te index and sitemap.xml - left uncommitted per the task's file list."
-  },
   {
    "window": "2026-12-03T08:35:00+05:30/2026-12-03T09:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 12:05 IST. Feeds 20:17 IST (75/75 ok; 2984 uncovered, 1008 TG/AP). add_repo tool not available; used existing clone and web-fetch helper. Published 2: KCR condemns Telangana Bhavan/MP Ravichandra house attacks (Telangana Today 20:02 + TV9 Telugu 20:13 + NT News 20:10, sensitive, claim), Hyderabad women beat Karnataka by 3 wickets (TT 20:08, single routine). Duplicates: Hyderabad heroin arrests (The Hindu 20:04 = 19:05 story), summit diversions (Siasat). Skipped: Sangareddy woman constable complaint vs SI (sensitive, single source Siasat; DC not found), TDP activists block JSP MLA (Hans 05:29, before lookback), Odisha hooch suspensions (other state). Old: Hans Bhadrachalam Mukkoti arrangements (27 Nov), DC Kamareddy phones (May 2025). Not opened (not in search results): The Hindu SEC local bodies, The Hindu food safety crackdown, The Hindu Bhadrachalam 80 buses, Disha Kamareddy phones/Komuraiah, HMTV Eluru GCP, Siasat Nizam railway share. District searches: Nalgonda/Suryapet/Khammam/Warangal, Kurnool/Anantapur/Nellore/Guntur, Vizag/Vijayawada/Tirupati (few results)."
+  },
+  {
+   "window": "2026-12-05T20:35:00+05:30/2026-12-05T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 9,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 12:35 IST. Feeds 20:43 IST (76/77 ok, UN News feed failing; 2989 uncovered, 1031 TG/AP). add_repo tool not available; used existing clone and web-fetch helper (URLs from WebSearch only). Published 9: Prakash Raj car egg attack at Kothagudem (Andhra Jyothy 20:39 + TV9 Telugu 20:07 + NTV 20:50; sensitive, claim; outlets differ on police action and text says so), Kamareddy 1,511 phones recovered (DC 20:33), Medaram arches at Global Summit (DC 20:13), Chintalapudi lift July 2027 deadline (DC 20:19), Khelo ASR staff sports meet Paderu (DC 20:22), NTR collector QR code HIV risk (DC 20:33), Hyderabad follow on in Cooch Behar Trophy (TT 19:52; junior players not named), Bank of Baroda kisan mela Zafargarh (TT 20:28), Gagan Narang IOA address (TT 20:34, India). Old (before lookback): Siasat HC quashes Sangareddy protest case (1 Dec), Hans tribal fest at summit (2 Dec), Hans summit security (2 Dec). Duplicates: Harish Rao Singur (19:35 story), KCR on attacks (20:35 story). Not opened: Deccan Herald SC panel on four AP iron ore leases (fetch failed), The Hindu NEHS Rs 370 crore / Bhadrachalam 80 buses / Swati Lakra prison review (not in search results), Hyderabad Mail 4,175 police for summit, DC Laknavaram dry spell. Picture note: rotate_pics gave logo stories artv e/crime-scene-village (Kamareddy phones) and e/vaccination-clinic (HIV QR) - owner may want to check. copycheck still flags the 19:35 footpaths story (earlier run). No district searches this run."
   }
  ],
  "seen": [
@@ -8276,6 +8276,71 @@
   },
   {
    "url": "https://www.deccanchronicle.com/kamareddy-tops-in-recovery-of-stolen-mobile-phones",
+   "d": "2026-12-05",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/khammam/prakash-raj-kothagudem-bjp-yuva-morcha-egg-attack-incident-suri-1582756.html",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/actor-prakash-raj-faces-protest-in-bhadradri-kothagudem-bjp-activists-throw-eggs-at-his-vehicle-1974078.html",
+   "d": "2026-12-05",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/eggs-thrown-at-actor-prakash-raj-car-in-kothagudem-telangana-1042126.html",
+   "d": "2026-12-05",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/kamareddy-tops-telangana-in-mobile-phone-recovery-2011159",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/medaram-jatara-heritage-to-be-showcased-at-global-summit-2011150",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nimmala-sets-july-2027-deadline-for-chinthalapudi-2011152",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/sports/khelo-asr-2026-sports-meet-begins-in-paderu-2011154",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/qr-code-helps-people-assess-hiv-risk-collector-2011160",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-forced-to-follow-on-in-cooch-behar-trophy",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/baroda-kisan-mela-held-in-zafargarh",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/gagan-narang-urges-ioa-to-work-towards-bringing-olympic-games-to-india",
+   "d": "2026-12-05",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hc-quashes-case-against-4-over-pro-palestine-protest-in-sangareddy-3591050/",
+   "d": "2026-12-05",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/elaborate-security-arrangements-in-place-for-tg-global-summit-1147618",
    "d": "2026-12-05",
    "w": "skipped"
   }
