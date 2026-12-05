@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-05.json
 
-**168 error(s), 6 warning(s)**
+**168 error(s), 7 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-05.json
 
 ## Warnings
 
+- photo without verification status (imgver): ఎగ్గిడి మల్లయ్యకు విప్ బీర్ల నివాళి
 - 05.12.2026: e/dam-nagarjuna-sagar used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
