@@ -1,8 +1,8 @@
 # Image policy check
 
-Files: news.json, archive/2026-12-05.json
+Files: news.json, archive/2026-12-06.json
 
-**168 error(s), 26 warning(s)**
+**168 error(s), 5 warning(s)**
 
 ## Errors
 
@@ -178,29 +178,8 @@ Files: news.json, archive/2026-12-05.json
 ## Warnings
 
 - photo without verification status (imgver): నల్లగొండ నగారాకు ఆలేరు సన్నాహం
-- photo without verification status (imgver): సాయిగూడెంలో కుక్కల బెడద
-- photo without verification status (imgver): ఆలేరు ఐటీఐలో నషా ముక్త్ ప్రతిజ్ఞ
-- photo without verification status (imgver): ఆలేరు సీటు కొనసాగుతుందా?
-- photo without verification status (imgver): దేశానికి రాజైనా తల్లికి కొడుకే: పవన్
-- photo without verification status (imgver): మల్లయ్య మృతి తీరని లోటు: బీర్ల
-- 05.12.2026: e/students-abroad used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/cricket-match used 3× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/rural-sports-ground used 4× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/footpath-encroachment used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/traffic-congestion used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/community-police-meeting used 3× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/road-widening used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/election-office used 3× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/rooftop-solar-installation used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/dam-nagarjuna-sagar used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/drought-water-scarcity used 2× (no similar picture left in the library – consider adding one)
+- 05.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
