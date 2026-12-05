@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-05.json
 
-**168 error(s), 4 warning(s)**
+**168 error(s), 5 warning(s)**
 
 ## Errors
 
@@ -177,8 +177,9 @@ Files: news.json, archive/2026-12-05.json
 
 ## Warnings
 
+- 05.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
+- 05.12.2026: e/drought-water-scarcity used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - 04.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
-- 04.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
