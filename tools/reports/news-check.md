@@ -1,7 +1,6 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 91 to fix · 3 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (1 older ones stay in archive/) so phones load it fast
+## news.json: 60 stories · 89 to fix · 3 to look at · 0 fixed automatically
 - ERROR: #1 "నల్లగొండ నగారాకు ఆలేరు సన్నాహం": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #1 "నల్లగొండ నగారాకు ఆలేరు సన్నాహం": en headline "Aler BRS gears up for Nalgonda" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #1 "నల్లగొండ నగారాకు ఆలేరు సన్నాహం": hi headline "नलगोंडा नगाड़ा की आलेर में तैयारी" is too long for ONE line (363px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -91,8 +90,6 @@
 - ERROR: #60 "ప్రకృతి సాగుపై లోకేశ్ లక్ష్యం": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #60 "ప్రకృతి సాగుపై లోకేశ్ లక్ష్యం": en headline "Lokesh sets natural farm goal" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #60 "ప్రకృతి సాగుపై లోకేశ్ లక్ష్యం": hi headline "प्राकृतिक खेती पर लोकेश का लक्ष्य" is too long for ONE line (363px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "గ్లోబల్ సమ్మిట్‌పై సీతక్క సమీక్ష": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "గ్లోబల్ సమ్మిట్‌పై సీతక్క సమీక్ష": hi headline "ग्लोबल समिट पर सीतक्का की बैठक" is too long for ONE line (330px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - CHECK: #10 "ఏపీ–తెలంగాణ మధ్య ప్రత్యేక రైళ్లు": picture line is long (36 letters) – keep stat + statl short so it fits one line
 - CHECK: #31 "బొగ్గు సరఫరా పెంచాలన్న సింగరేణి": picture line is long (37 letters) – keep stat + statl short so it fits one line
 - CHECK: #48 "ఓయూ స్టేషన్ సీసీటీవీ కోరిన హైకోర్టు": picture line is long (35 letters) – keep stat + statl short so it fits one line
