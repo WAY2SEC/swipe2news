@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-06T19:35:00+05:30",
+ "cutoff": "2026-12-06T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T07:05:00+05:30/2026-12-04T07:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 3,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 3 Dec 23:05. Feeds 07:10 IST (74/77 ok; 3030 events). add_repo tool not available; used existing clone; pages read via web-fetch agent. Published 3: AP sanctions 10,709 PMAY-U 2.0 houses (Andhra Jyothy 05:07 + NewsMeter Telugu 06:58 + Eenadu, confirmed); Ponguleti warns officials on land resurvey, 9-district review (V6 06:40, single); Telangana Tourism pavilion at IITM 2026 HITEX till Dec 5 (V6 07:02, single, logo picture). Not opened: The Hindu APSRTC outsourced workers (fetch blocked). Skipped as old: V6 July resurvey story, NT IITF pavilion (22 Nov). Not found by search (Google-only links): INS Vikrant at Visakhapatnam, CEA on AI data centres, RTC buses to Tirupati, assistant professor exam schedule, Tirupati police conference, AP seven MoUs, Ratnapur cricketer. District searches (Nalgonda, Kurnool, Visakhapatnam, Karimnagar) returned only tag pages/older items; fewer than 8 district searches. build_previews index/sitemap/lang changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T07:35:00+05:30/2026-12-04T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 11:05 IST. Feeds 19:18 IST (73/75 ok; 2,838 uncovered, 847 TG/AP). add_repo tool not available; used existing clone. Most fetches refused (URLs not returned by a search in this run; thehindu.com domain searches rejected by the search proxy), so only Telangana Today pages opened. Published 3 (fact, single, routine; Telangana Today): Vande Bharat default meal charges on 39 trains (IANS 18:53), IAF helicopter emergency landing at Hayathnagar (19:25, police), Lords Institute wins OU inter-college karate title (19:11). Single source, not published (sensitive): Kohir SI suspended over woman constable's harassment complaint (Telangana Today 18:55). Not opened: HMWSSB 21-day water challenge, UoH Arab Asian Biotechnology Congress Dec 10-12, RIL coal gasification Eluru, Kishan Reddy to women entrepreneurs (The Hindu); Narsapur toddler death (Telangana Today/Eenadu/Disha, sensitive); shark attack NSW (BBC/Guardian); WHO Ebola DRC (Al Jazeera). District searches not run (feed list used)."
+  },
+  {
+   "window": "2026-12-06T19:35:00+05:30/2026-12-06T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 4,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 0,
+   "review": 1,
+   "gaps": "Lookback from 11:35 IST. Feeds 19:47 IST (76/77 ok; 2,800 uncovered, 904 TG/AP). add_repo tool not available; used existing clone. Direct fetches of feed URLs refused (12 URLs, ~10 min lost); only pages returned by exact-headline searches opened. Published 4 (all fact): female ultramarine flycatcher first sighting at Kondapur Botanical Garden (Telangana Today 19:53, single, picture logo), Rakshitta Ravi leads National Women's Chess after round 7 (Telangana Today 19:44, single), Hare Krishna Golden Temple Brahmotsavam ends (Telangana Today 19:34, single), Bachupally students' 21-day water challenge with HMWSSB (NewsMeter 15:04 + Deccan Chronicle 00:40, confirmed, late-found). Single source, not published (party politics): CM Revanth at CLP meeting - Rs 10,000 cr programme 15 Jan-June, Praja Balam meetings, delimitation and allegations against BRS (Deccan Chronicle 19:23; The Hindu not opened). Review (no publication time on page): Munsif Daily Praja Balam article. Not opened (The Hindu, search did not return the links): 949 drunk-driving cases, AP 631 AEE final list, JNTUH apprenticeship degrees, UoH Arab Asian Biotechnology Congress, Turkapally ganja arrests, garbage transfer station relocation, RIL coal gasification Eluru, Atchannaidu on agriculture, Top priority for sports: CM. District searches not run (feed list used)."
   }
  ],
  "seen": [
@@ -7893,6 +7893,36 @@
    "url": "https://telanganatoday.com/kohir-si-suspended-after-sexual-harassment-complaint",
    "d": "2026-12-06",
    "w": "single-source"
+  },
+  {
+   "url": "https://telanganatoday.com/female-ultramarine-flycatcher-sighted",
+   "d": "2026-12-06",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/four-players-share-second-place-as-rakshitta-leads-national-womens-chess",
+   "d": "2026-12-06",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/brahmotsavam-concludes-at-hare-krishna-temple",
+   "d": "2026-12-06",
+   "w": "pub"
+  },
+  {
+   "url": "https://newsmeter.in/water-matters/bachupally-school-students-to-track-household-water-use-over-21-days-make-four-visits-to-families-780733",
+   "d": "2026-12-06",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/students-take-up-21-day-water-conservation-challenge-2011251",
+   "d": "2026-12-06",
+   "w": "dup"
+  },
+  {
+   "url": "https://munsifdaily.com/revanth-reddy-to-launch-praja-balam-outreach-programme-after-sankranti/",
+   "d": "2026-12-06",
+   "w": "review"
   }
  ]
 }
