@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-06T21:35:00+05:30",
+ "cutoff": "2026-12-06T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T09:05:00+05:30/2026-12-04T09:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 2,
-   "review": 1,
-   "gaps": "Lookback from 4 Dec 01:05. Feeds 09:15 IST (73/75 ok). add_repo tool not available; used existing clone; pages via web-fetch agent (slow; Al Jazeera, Telangana Today, ANI, UPI failed). Published 2: liquor firms' Rs 4,851 cr dues letter to CM (Oneindia Telugu 09:29, single, claim); Keeravani concert to close Invest Telangana summit Dec 9 (Deccan Chronicle 00:27, late, NIE 08:27 not opened). Single source (sensitive, not published): alleged Congress/Youth Congress attack on Telangana Bhavan and BRS MP Vaddiraju residence (Asianet/ANI only opened; Disha, NT not opened). Review: Navy Day greetings (DD News, no publication time). Duplicates: Kamareddy wife killing (covered 3 Dec), Ramoji HC (05:05), Anaparthi/railway grid fault trains (3 Dec), AAP MP Kang suspension (3 Dec event). Not opened: Rajini HC plea (NIE/TOI), Nvidia Megaspeed, Gonzalez return, Kondagattu VIP darshan (NIE). No district searches. build_previews index/sitemap/lang changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T09:35:00+05:30/2026-12-04T10:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 13:05 IST. Feeds 21:18 IST (75 ok; 2,848 uncovered, 896 TG/AP). add_repo tool not available; used existing clone. Published 3 (fact): Sunnam Cheruvu draws 25,000-30,000 visitors a day after opening (Siasat 20:43 + HMTV 19:38 + V6 21:00, confirmed), Telugu Black Hawks beat Calicut Heroes 3-0 in PVL (Telangana Today 21:00, single), Singareni women's rescue team wins overall title at 55th All India Mines Rescue Competitions, Ranchi (UNI 20:52, single). Duplicate: AP commercial tax up 33% to Rs 5,492 cr in Nov (published 1 Dec). Not opened (search did not return article): 135 AEEs to APEPDCL, Tirupati silk mela, Srisailam last Karthika Monday events, HNSS works deadline (The Hindu), Bhadrachalam Vaikunta Ekadasi invitation to CM (10TV/Disha), onion prices fall (TV9/Vaartha), Ameerpet ganja (Siasat, single). Not published (party politics, not cross-checked this run): Gajwel camp office graffiti/Congress workers (Telangana Today 21:02; Samayam), Mahesh Kumar Goud remarks. Not opened: thehawk.in (client error), hindudayashankar (robots). District searches not run (feed list used)."
+  },
+  {
+   "window": "2026-12-06T21:35:00+05:30/2026-12-06T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 13:35 IST. Feeds 21:42 IST (75/77 ok; 2,764 uncovered, 919 TG/AP) - only a few of the uncovered events were worked this run. add_repo tool not available; used existing clone. Published 3 (fact, all late-found): Rs 10,000 crore programme from Jan 15 (Deccan Chronicle 19:23 + Siasat/PTI, confirmed), AP free stroke treatment at 6 more hospitals (Andhra Jyothy 19:33, single; Disha page did not open), Bhadrachalam priests invite CM for Dec 20 Vaikuntha Ekadasi (HMTV 18:58 + 10TV, confirmed). Duplicate: menstrual-health initiative (already handled). Skipped: UoH biotech congress (only aggregator copies of The Hindu found)."
   }
  ],
  "seen": [
@@ -8028,6 +8028,61 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-commercial-tax-collections-rise-33-to-rs5492-cr-in-nov-2009750",
    "d": "2026-12-06",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-govt-to-launch-special-programmes-on-jan-15-2011380",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/possibility-of-south-becoming-orphan-in-delimitation-pm-revanth-3594859/",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.socialnews.xyz/2026/12/06/despite-odds-government-successfully-completed-three-years-telangana-cm/",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-free-brain-stroke-treatment-six-hospitals-erk-1583066.html",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/free-stroke-treatment-services-in-6-more-hospitals-in-ap-606552",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/889305/free-injection-worth-rs-40000-key-announcement-by-ap-minister-satya-kumar",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/khammam/bhadrachalam-priests-invite-cm-revanth-for-vaikunta-ekadashi-221574",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/telangana/vaikuntha-dwara-darshanam-at-bhadrachalam-invitation-extended-to-cm-revanth-reddy-hn-1166837.html",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/extensive-arrangements-underway-for-vaikunta-ekadasi-in-bhadrachalam-606559",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://vaartha.com/telangana/bhadrachalam-temple-vaikunta-ekadashi-uttara-dwara-darshanam-cm-revanth-reddy-invitation/815673/",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://indiabioscience.org/events/arab-asian-biotechnology-congress-aabc-2026",
+   "d": "2026-12-06",
+   "w": "skipped"
   }
  ]
 }
