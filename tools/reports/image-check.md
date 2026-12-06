@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-06.json
 
-**168 error(s), 4 warning(s)**
+**168 error(s), 6 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,8 @@ Files: news.json, archive/2026-12-06.json
 
 ## Warnings
 
+- 06.12.2026: e/land-record-verification used 2× (no similar picture left in the library – consider adding one)
+- 06.12.2026: yadadri used 2× (no similar picture left in the library – consider adding one)
 - 06.12.2026: e/government-school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 06.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
