@@ -177,10 +177,10 @@ Files: news.json, archive/2026-12-06.json
 
 ## Warnings
 
+- 06.12.2026: e/school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 06.12.2026: e/land-record-verification used 2× (no similar picture left in the library – consider adding one)
 - 06.12.2026: yadadri used 2× (no similar picture left in the library – consider adding one)
 - 06.12.2026: e/government-school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 06.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
-- 05.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
