@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-06T10:35:00+05:30",
+ "cutoff": "2026-12-06T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-03T17:05:00+05:30/2026-12-03T17:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 5,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 3 Dec 09:05. Feeds 17:34 IST (77/77 ok; 3111 events, 947 TG/AP uncovered). add_repo tool not available; used existing clone; pages read via web-fetch agents. Published 5 (all Telangana Today, single, routine): GHMC trade licence renewal penalty-free till Dec 31 (17:28); Medak Yasangi plan to cut paddy to zero, dry tanks (17:29); 5 trackers follow tiger in Suryapet (16:47); Secunderabad Club junction widening (16:59); Anthropic applied AI lab in India by early 2027 (17:30). Skipped sensitive, not cross-checked: Yadadri mother-son betting death (Udayavani body not readable, Statesman refused). Already covered: YSRCP delimitation stand, Naidu local-poll results, delimitation bills, Nvidia/Huang, PRTS, egg-racket SC. Not reached this run: TOI 42,000 tanks plan (GN only, no search hit), Jagan foreign-trip court permission (Samayam GN only), HMTV FMD vaccination Nirmal, K2 Infragen Rs 391 cr road deal, SEC report to AP governor. No district searches this run. check_news moved 3 overflow stories into archive/2026-12-02.json automatically. build_previews also rewrote index.html, en/hi/te index and sitemap.xml - reverted, not committed per the task's file list."
-  },
   {
    "window": "2026-12-03T17:35:00+05:30/2026-12-03T18:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 02:05 IST 6 Dec. Feeds 10:12 IST (77/77 ok; 870 uncovered events in lookback). add_repo tool not available; used existing clone. Published 1: AP sarpanch oath of Dec 7 postponed (TV9 Telugu 07:47, single, Panchayat Raj dept statement) - follow-up to 5 Dec 17:05 card. Duplicates (already on Swipe2News though feed said uncovered): 3,200 kg dairy cream seized Kucharam/Toopran (5 Dec 18:35 card), summit traffic diversions Dec 7-9 (5 Dec 17:35 card). Old: 11 new investment policies at summit (DC 28 Nov / Hans 29 Nov). Not found in search (only old pages): SCR 34 special trains, Kurnool Rs 330 cr WtE plant, ORR DCM-truck crash, Hyderabad passport identity fraud, KCR condemns BRS office attack, TG HC BJP leader bail, Mahbubnagar collector succession orders, NIE textiles policy, Revanth water bodies, KTR employees, Hyderabad zoo kangaroos, President Dec 18 visit, AP CPR son, Khelo India LB stadium opening, CLAT Hyderabad. District searches (Nizamabad, Srikakulam, Khammam, Prakasam, Karimnagar) returned only tag pages."
+  },
+  {
+   "window": "2026-12-06T10:35:00+05:30/2026-12-06T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 02:35 IST 6 Dec. Feeds 10:42 IST (77/77 ok; 756 uncovered events in lookback, 200 TG/AP). add_repo tool not available; used existing clone. Published 2: APSRTC 252 apprentice seats, apply by Dec 19 (TV9 Telugu 10:17, confirmed with Adda247); CM Revanth tribute to Ambedkar (Deccan Chronicle 09:44, single, CMO X post). Duplicates: vintage rally held (Andhra Jyothy 06:28 – preview card of 5 Dec; held with 44 cars/50 bikes, not re-carded), cabinet/CLP meeting today (10TV – 5 Dec 18:35 card). Old: Hans cabinet piece (3 Dec), Telangana Today Singur flamingos (2 Mar), TNM water crisis (24 Oct). Single source, sensitive, not published: Mulugu child death (HMTV). Not opened: Disha AP gold deposits (client error; Eenadu refuses). Not found in search: ORR DCM-truck crash, Gudihathnoor NH44 lorry fire, NIE HC machete case, Hyderabad Mail Singur flamingos, V6 El Nino water warning. No district searches beyond event searches."
   }
  ],
  "seen": [
@@ -7193,6 +7193,41 @@
    "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-to-unveil-11-new-policies-at-global-summit-1146717",
    "d": "2026-12-06",
    "w": "old"
+  },
+  {
+   "url": "https://tv9telugu.com/career-jobs/apsrtc-recruitment-2026-252-apprentice-vacancies-for-iti-candidates-apply-by-december-19-1974351.html",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/dr-br-ambedkar-death-anniversary-revanth-reddy-pays-tributes-to-constitution-architect-2011286",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://www.adda247.com/engineering-jobs/apsrtc-notification/",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/hyderabad-vintage-car-rally-44-rare-cars-50-classic-bikes-telangana-global-summit-2026-1582966.html",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/tg-cabinet-meet-on-dec-6-to-discuss-delimitation-fallout-1147978",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/greater-flamingos-return-to-singur-reservoir-after-four-years-as-water-levels-recede",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/warangal/tragic-incident-in-mulugu-three-year-old-boy-dies-after-swallowing-glass-221298",
+   "d": "2026-12-06",
+   "w": "skipped"
   }
  ]
 }
