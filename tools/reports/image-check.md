@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-06.json
 
-**168 error(s), 6 warning(s)**
+**168 error(s), 7 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-06.json
 
 ## Warnings
 
+- 06.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
 - 06.12.2026: e/school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 06.12.2026: e/land-record-verification used 2× (no similar picture left in the library – consider adding one)
 - 06.12.2026: yadadri used 2× (no similar picture left in the library – consider adding one)
