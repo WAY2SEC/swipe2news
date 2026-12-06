@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-06T19:05:00+05:30",
+ "cutoff": "2026-12-06T19:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T06:35:00+05:30/2026-12-04T07:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 3 Dec 22:35. Feeds 06:49 IST (77/77 ok; 3038 events, 860 TG/AP marked uncovered, 137 unseen local in lookback). add_repo tool not available; used existing clone; pages read via web-fetch agent. Published 2: Telangana EV road-tax/registration waiver ends 31 Dec, no extension order yet (Andhra Jyothy 06:42, single; logo picture because e/electric-vehicle-charging is on the blocked list); CM Naidu to visit Anantapur on 9 Dec, passbooks at Vankarajukaluva (Andhra Jyothy 05:39, single). Not opened: TGPSC exam schedule (TV9 Telugu 06:44 not found in search; Sakshi Education page refused). Skipped as older: JSW Ramayapatnam port (cabinet nod was 28 Nov), seven automated driving test centres (search returned only 5 Nov story). Fresh 05:00-06:45 events from Eenadu/Sakshi/Andhra Jyothy/TOI (INS Vikrant at Visakhapatnam, CEA on AI data centres, RTC buses to Tirupati, Mainampadu hockey student, Union Bank drought loan letters) not yet indexed by search – left uncovered for the next run."
-  },
   {
    "window": "2026-12-04T07:05:00+05:30/2026-12-04T07:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 10:35 IST. Feeds 18:48 IST (76/77 ok; UN News feed failing; 2,898 uncovered, 892 TG/AP). add_repo tool not available; used existing clone. Run finished late: the first fetch attempt on feed URLs was refused (5 min lost), articles opened only after headline searches returned them. Published 4 (all fact, confirmed): PM Modi asks states for 10-year policing roadmap as Tirupati DGP-IGP conference ends (ap7am/IANS 17:27 + Assam Tribune/PTI 16:18), EESL to show DHARA air-to-water technology at Invest Telangana Global Summit (Hans India 18:27 + Telangana Today 15:41), Hyderabad U-19 lose to Rajasthan by 9 wickets in Cooch Behar Trophy (Telangana Today 18:29 + BCCI scorecard; venue left out because the two differ, Rajasthan total 530 vs 531 noted; under-19 players not named), Chuck Schumer will not seek re-election in 2028 (CBS News 17:12 IST; NPR listed, refused by robots so not opened). Duplicates: tanker-bus crash at Nakkapalli (card 08:05, same toll), Global Summit traffic curbs on Srisailam highway Dec 7-9 (card 5 Dec). Skipped: PIB release 2345865 on the DGP conference (4 Dec, old). Single source, not published: Makkah Masjid detentions (Siasat), WHO on Ebola response in DRC (Al Jazeera; search found only 2019 reports). Not opened: Telangana Chess Institute tournament, Kia TPL/Dhakshineswar Suresh, Vishnudev recital at Kalasagaram (Telangana Today; searches did not return the links), KRMB statement (ETV Bharat). District searches not run (feed list used)."
+  },
+  {
+   "window": "2026-12-06T19:05:00+05:30/2026-12-06T19:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 12,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 11:05 IST. Feeds 19:18 IST (73/75 ok; 2,838 uncovered, 847 TG/AP). add_repo tool not available; used existing clone. Most fetches refused (URLs not returned by a search in this run; thehindu.com domain searches rejected by the search proxy), so only Telangana Today pages opened. Published 3 (fact, single, routine; Telangana Today): Vande Bharat default meal charges on 39 trains (IANS 18:53), IAF helicopter emergency landing at Hayathnagar (19:25, police), Lords Institute wins OU inter-college karate title (19:11). Single source, not published (sensitive): Kohir SI suspended over woman constable's harassment complaint (Telangana Today 18:55). Not opened: HMWSSB 21-day water challenge, UoH Arab Asian Biotechnology Congress Dec 10-12, RIL coal gasification Eluru, Kishan Reddy to women entrepreneurs (The Hindu); Narsapur toddler death (Telangana Today/Eenadu/Disha, sensitive); shark attack NSW (BBC/Guardian); WHO Ebola DRC (Al Jazeera). District searches not run (feed list used)."
   }
  ],
  "seen": [
@@ -7873,6 +7873,26 @@
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345865",
    "d": "2026-12-06",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/railways-to-trial-default-meal-charges",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/helicopter-lands-at-hayathnagar",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/lords-institute-emerges-team-champion-in-osmania-university-karate-meet",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/kohir-si-suspended-after-sexual-harassment-complaint",
+   "d": "2026-12-06",
+   "w": "single-source"
   }
  ]
 }
