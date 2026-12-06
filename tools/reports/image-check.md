@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-06.json
 
-**168 error(s), 5 warning(s)**
+**168 error(s), 4 warning(s)**
 
 ## Errors
 
@@ -177,7 +177,6 @@ Files: news.json, archive/2026-12-06.json
 
 ## Warnings
 
-- photo without verification status (imgver): నల్లగొండ నగారాకు ఆలేరు సన్నాహం
 - 05.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/cricket-match used 3× (no similar picture left in the library – consider adding one)
 - 05.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
