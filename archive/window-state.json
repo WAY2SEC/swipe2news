@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-06T20:05:00+05:30",
+ "cutoff": "2026-12-06T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T07:35:00+05:30/2026-12-04T08:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 0,
-   "published": 0,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 1,
-   "gaps": "Lookback from 3 Dec 23:35. Feeds 07:47 IST (76/77 ok, UN News failing; 3080 events, 910 TG/AP marked uncovered, 143 unseen local in lookback). add_repo tool not available; used existing clone; pages read via web-fetch agent. Nothing published: search did not return the fresh 07:00-07:45 items (V6 Hyderabad groundwater fall, V6 fake water-tax WhatsApp fraud, ETV Bharat agri expo at Invest Telangana summit, Samayam TTD homam tickets, HMTV single-digit temperatures, NewsMeter Telugu Rs 6,000 pension, 10TV AP rain alert, ETV Bharat Tirupati police conference, INS Vikrant at Visakhapatnam, Telangana Tourism referral offer) - left uncovered for the next run. Opened but old (skipped): Telangana Today groundwater (31 May 2025), ap7am/IANS agri investments (25 Nov), Gulte challan scam (20 Jan). Review (not opened, time unverified): Deccan Chronicle 'Telangana shivers as minimum dips to 9C'. Old search hits only for AP SEC candidate list (21 Oct), Khammam-Devarapalle black spot, Nizamabad science fair. Duplicates already on the app: Vertage GCC, Khammam canal breach. No district searches beyond these."
-  },
   {
    "window": "2026-12-04T08:05:00+05:30/2026-12-04T08:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 1,
    "gaps": "Lookback from 11:35 IST. Feeds 19:47 IST (76/77 ok; 2,800 uncovered, 904 TG/AP). add_repo tool not available; used existing clone. Direct fetches of feed URLs refused (12 URLs, ~10 min lost); only pages returned by exact-headline searches opened. Published 4 (all fact): female ultramarine flycatcher first sighting at Kondapur Botanical Garden (Telangana Today 19:53, single, picture logo), Rakshitta Ravi leads National Women's Chess after round 7 (Telangana Today 19:44, single), Hare Krishna Golden Temple Brahmotsavam ends (Telangana Today 19:34, single), Bachupally students' 21-day water challenge with HMWSSB (NewsMeter 15:04 + Deccan Chronicle 00:40, confirmed, late-found). Single source, not published (party politics): CM Revanth at CLP meeting - Rs 10,000 cr programme 15 Jan-June, Praja Balam meetings, delimitation and allegations against BRS (Deccan Chronicle 19:23; The Hindu not opened). Review (no publication time on page): Munsif Daily Praja Balam article. Not opened (The Hindu, search did not return the links): 949 drunk-driving cases, AP 631 AEE final list, JNTUH apprenticeship degrees, UoH Arab Asian Biotechnology Congress, Turkapally ganja arrests, garbage transfer station relocation, RIL coal gasification Eluru, Atchannaidu on agriculture, Top priority for sports: CM. District searches not run (feed list used)."
+  },
+  {
+   "window": "2026-12-06T20:05:00+05:30/2026-12-06T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 12:05 IST. Feeds 20:18 IST (75/75 ok; 2,846 uncovered, 886 TG/AP). add_repo tool not available; used existing clone. Published 1 (fact, confirmed): Baroda beat Andhra by 7 wickets in SMAT final at Nagpur (MyKhel 20:25 + SportsTak 20:26 + Outlook). Duplicates/old: AP Assembly special session Dec 7 (card 5 Dec; Hans India 4 Dec), Kurnool Rs 330 cr waste plant (DC 2 Sep 2026, old), ASI Tirumala inscriptions (DC 2-3 Dec, old), drunk-driving searches returned only older weekly reports, Sheikh Hasina return (searches returned only older reports). Not opened (search did not return the article): Telangana menstrual hygiene at Khelo India Youth Games (Telangana Today), AP 631 AEE final list and Turkapally ganja arrests (The Hindu), AP free stroke treatment in 6 more hospitals (Disha). Not published (party politics, single source opened): delimitation remarks by CM Revanth / BRS / DCC chief. Former Rajamahendravaram MLA Akula Satyanarayana death (The Hindu 20:12) - not confirmed by a second outlet. District searches not run (feed list used)."
   }
  ],
  "seen": [
@@ -7923,6 +7923,26 @@
    "url": "https://munsifdaily.com/revanth-reddy-to-launch-praja-balam-outreach-programme-after-sankranti/",
    "d": "2026-12-06",
    "w": "review"
+  },
+  {
+   "url": "https://www.mykhel.com/cricket/baroda-beat-andhra-comprehensively-to-win-third-syed-mushtaq-ali-trophy-title-461007.html",
+   "d": "2026-12-06",
+   "w": "pub"
+  },
+  {
+   "url": "https://thesportstak.com/cricket/story/smat-2026-rcb-duo-krunal-pandya-rasikh-salam-seals-3rd-title-for-baroda-after-routing-andhra-by-7-wickets-in-final-abste-3566591-2026-12-06",
+   "d": "2026-12-06",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.outlookindia.com/sports/cricket/baroda-vs-andhra-syed-mushtaq-ali-trophy-2026-final-live-score-squad-brd-vs-ap-scorecard-nagpur-latest-updates",
+   "d": "2026-12-06",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/asi-documents-inscriptions-recording-krishnadevarayas-gold-donations-to-tirumala-2010542",
+   "d": "2026-12-06",
+   "w": "old"
   }
  ]
 }
