@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-06T18:05:00+05:30",
+ "cutoff": "2026-12-06T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T05:35:00+05:30/2026-12-04T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 3,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 6,
-   "review": 1,
-   "gaps": "Lookback from 3 Dec 21:35. Feeds 05:43 IST (77/77 ok; 3104 events, 947 TG/AP marked uncovered, 792 in lookback incl. many already published). add_repo tool not available; used existing clone; pages read via web-fetch agents. Published 3: Sagar left canal breach at Tekulapally, Khammam (Mana Telangana 00:49 + Namasthe Telangana 01:53, confirmed); HC tells ECI to decide Telangana Rythu Samithi registration in 4 weeks (NT 01:12, single); six fans' padayatra to KCR's Erravalli residence (NT 04:42, single; walkers not named, logo picture). Single source sensitive, not published: BRS 'Nalgonda Nagara' Dec 10 / allegations on Sagar water to Palnadu (NT only). Old/outside lookback: Nuzvid-Laxmipuram NH-216H Rs 694 cr (OneIndia 3 Dec 14:50, NationPress 20:18; Andhra Jyothy 04:54 version not opened), AP SEC code lifted (search found only 8 Nov articles; AJ/Prajasakti 00:26 item not opened), Laxman coach for Zimbabwe ODIs (3 Dec 11:33, media report), Hyderabad automated driving test track (Siasat 3 Dec 13:37), DC Revanth summit review (28 Oct). Review (no publication time): Munsif Daily NH-216H. Not searched this run: most Sakshi/Andhra Jyothy/Eenadu district items, national Lok Adalat Dec 12, Kodad quiz students, Nvidia hearing, JSW Ramayapatnam. Fewer than 8 district searches. rotate_pics set artv e/justice-scales on the Rythu Samithi story. build_previews index/sitemap/lang changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T06:05:00+05:30/2026-12-04T06:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 09:35 IST. Feeds 17:43 IST (75/77 ok; 2,840 uncovered, 838 TG/AP). add_repo tool not available; used existing clone. Published 4 (all fact, single, routine; Telangana Today): Telangana mini U-13 inter-district archery at Kollur (17:56; children not named; district not guessed, place TS), Gagan Narang's first day as IOA president (17:20, IANS), 50,000 devotees at Kondagattu (17:13), 794 government-school pupils at OU inter-school athletics (16:53). Duplicate: Dr Reddy's USFDA nod for two denosumab biosimilars (card 5 Dec). Skipped: Kakatiya-era temple Nalgonda (2021 article). Sensitive, not opened and no second outlet checked this run: Makkah Masjid detentions (Siasat 17:23), AP man held for cheating college (Telangana Today 17:18), 17-year-old injured in bike accident (Siasat 16:33), SI suspended (Vaartha), Prakasam minor case (INDToday). Not opened: Eisenkot government deadline (Siasat/Indian Express), KRMB statement (ETV), CAG revenue report (INDToday), private drivers' wages (Vaartha), Nagarkurnool stadium funds (HMTV). First fetch attempt of feed URLs was refused; opened after headline search. District searches not run (feed list used)."
+  },
+  {
+   "window": "2026-12-06T18:05:00+05:30/2026-12-06T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 10:05 IST. Feeds 18:17 IST (74 ok; 2,871 uncovered, 888 TG/AP). add_repo tool not available; used existing clone. Run started late (fetches delayed ~5 min by a permission error on URLs not yet returned by a search). Published 1: JNTU-Hyderabad's five new constituent colleges short of staff/facilities (Telangana Today 17:58, single, routine). Duplicate: SATG menstrual-hygiene kits/vending machines at Khelo India Youth Games (card 5 Dec 20:05 already covers it). Already covered: Nakkapalli tanker-bus crash, Prakash Raj egg attack, Rs 125 Potti Sriramulu coin, Amberpet head constable death, AP Assembly session. Old/skipped: SC order on AP civic-poll candidate list (October), Kurnool Rs 330 cr waste-to-energy plant (search found only an older DC article; not opened). Not opened: The Hindu SRBC water release, Tiruchanoor Karthika Brahmotsavalu (search found no current link). District searches not run (feed list used)."
   }
  ],
  "seen": [
@@ -7815,9 +7815,14 @@
    "w": "duplicate"
   },
   {
-   "url": "https://telanganatoday.com/kakatiya-era-temple-in-nalgonda-gets-facelift-with-locas-help",
-   "d": "2021-11-05",
-   "w": "old"
+   "url": "https://telanganatoday.com/jntu-hyd-struggles-to-run-colleges-in-five-districts-amid-resource-crunch",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/menstrual-health-initiative-for-khelo-games",
+   "d": "2026-12-06",
+   "w": "duplicate"
   }
  ]
 }
