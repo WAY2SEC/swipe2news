@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-06T22:35:00+05:30",
+ "cutoff": "2026-12-06T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T10:05:00+05:30/2026-12-04T10:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 6,
-   "skipped": 2,
-   "review": 1,
-   "gaps": "Lookback from 4 Dec 02:05. Feeds 10:32 IST (77/77 ok; 2968 events, 831 uncovered unseen since lookback start). add_repo tool not available; used existing clone; pages via web-fetch agent. Published 2: RBI repo rate +50 bps to 6% (Business Standard 10:04 + Business Today, confirmed; vote split differs between outlets so omitted); Telangana HC declares Rs 500 cr Banjara Hills plot govt property (Siasat 09:55 citing TOI, single, claimant not named). Duplicates: Seethakka 42,000 tanks (same plan as 2 Dec V6 card), TG education board/Inter merger (08:35 card), PM on women's quota bills (3 Dec card), Gadkari Rs 694 cr highway (3 Dec card), KTR on Telangana Bhavan attack (10:05 card). Skipped: Trump-Hegseth denial (opened pages dated 4 Nov 2026 - old), SC on AP civic polls list 'until Oct 26' (old). Review: Modi advice to Lokesh on weight (only a May 2026 article found). Not found by search: Suryakiran Dec 7-8 show (NewsMeter), CCMB TB protein (The Hindu), Khelo India shooting HCU, Amaravati flood reservoir (NTV), sand sales Rs 1,200 cr (HMTV), 30 AI driving test tracks (NIE). No district searches this run. build_previews index/sitemap/lang changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T10:35:00+05:30/2026-12-04T11:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 14:05 IST. Feeds 22:11 IST (77/77 ok; 2,868 uncovered, 962 TG/AP). add_repo tool not available; used existing clone. WebFetch only via helper agent; many fetches refused (PROVENANCE_REQUIRED): Telangana Today x2, The Hindu x2, Siasat; Disha client error. Published 2 (fact, confirmed): Telangana Cabinet approves 13 policies targeting 11 lakh jobs (Andhra Jyothy 21:42 + V6 + NTV), Hyderabad onion retail price down 31% (TV9 Telugu 20:18 + AP7AM). Duplicate: summit free buses incl. men (published 5 Dec; NTV confirms men free on the 140 summit buses Dec 7-13). Not opened: Narsapur toddler death (TT/Eenadu/Disha), 631 AP AEE final list, APSCHE digital platform Dec 7, Ladakh hill council result, Disha 'TGSRTC clarification' on free bus for men. Rs 5 lakh farmer aid single-source (NTV), left out. District searches not run (feed list used)."
+  },
+  {
+   "window": "2026-12-06T22:35:00+05:30/2026-12-06T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 3,
+   "late": 3,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 14:35 IST. Feeds 22:46 IST (76/77 ok; 2,850 uncovered, 920 TG/AP). add_repo tool not available; used existing clone. Published 3 (fact): Rs 5 lakh aid for families of farmers who died without Rythu Bima (Telangana Today 22:35, single), PM praises Telangana police anti-drug work at DGP meet (Telangana Today 22:12, single), Attapur Rs 80.79 lakh transfer case - 3 arrested, police (V6 21:47 + AP7AM 22:25, confirmed, no names). Duplicates of published stories: AP stroke care, SMAT final, Palasa birth, Siddhartha college skeleton, 13 cabinet policies. Not opened (fetch permission not answered in unattended run; retry next run): The Hindu - APSCHE digital platform, Polavaram tribal road, Visakhapatnam U-14 gymnastics, Peddapalli Khelo India torch rally; Telangana Today missing-woman-traced (same Attapur event); Guardian US tornado watch. Not opened: Disha TGSRTC 'free travel for men' clarification (client error). Single source, not published: Medak organ donation (Telangana Today). District searches not run (feed list used)."
   }
  ],
  "seen": [
@@ -8096,6 +8096,31 @@
   },
   {
    "url": "https://ntvtelugu.com/news/telangana-rising-global-summit-2026-free-bus-services-men-women-1042306.html",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/govt-aid-to-families-of-farmers-who-died-without-insurance",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/pm-modi-lauds-telangana-police",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/young-woman-transfers-rs-8079-lakh-from-parents-bank-account-arrested",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/889310/daughter-who-fled-after-stealing-80-lakh-from-mother-account-arrested-in-visakhapatnam",
+   "d": "2026-12-06",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/missing-woman-traced",
    "d": "2026-12-06",
    "w": "duplicate"
   }
