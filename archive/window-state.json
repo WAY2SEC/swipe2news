@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-06T05:05:00+05:30",
+ "cutoff": "2026-12-06T05:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-03T11:35:00+05:30/2026-12-03T12:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 3 Dec 03:35. Feeds 11:42 IST (76/77 ok, UN News failing; 3029 events, 1034 uncovered in lookback and not seen, 220 TG/AP). add_repo tool not available; used existing clone. Fetch helper only opens URLs returned by a search in this run (first round of 8 fetches refused, cost ~10 min). Published 3: Attapur mechanic-shed fire, 2 cars gutted (Telangana Today 11:10, single, no casualties); TG RERA 10.8% delay interest for Patancheru flat buyers (Siasat 10:49, single); Sensex up 326 in early trade (Siasat/PTI 11:04, single). Duplicate: Ameenpur realtor Rs 76.2 lakh fine (Siasat) - in the 05:05 RERA card. Single source (sensitive, not published): Langar Houz parking-dispute stabbing (Telangana Today). Old: OU PG almanac (Mar 2025), NIN scientist IUNS fellow (Dec 2022). Not opened: Hindu Visakhapatnam coal-without-burning (only an aggregator in search), Deccan Herald markets page, Hyderabad milk adulteration (not found). Not attempted: Rajya Sabha delimitation vote (no result page found), Suryapet tiger, AAP MP suspension. No district searches this run. build_previews also rewrote index.html, en/hi/te index and sitemap.xml - left uncommitted per the task's file list."
-  },
   {
    "window": "2026-12-03T12:05:00+05:30/2026-12-03T12:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Night run 23:35-05:05; lookback from 15:35 IST 5 Dec. Feeds branch last built 02:27 IST (older than 1 h) - used it for leads plus search fallback. add_repo/WebFetch tools not available; used existing clone and web-fetch helpers. Published 5: Uttam on Palnadu grid (ETV+V6+NT), land resurvey phase 2 Jan 1 (DC), Owaisi Begum Bazar road (DC+Siasat+Pioneer), AgriGold centre Karimnagar (Hans+Prabha), IIT-KGP Rs 9 cr offer (V6). Updated existing Pak mine card (_sid vibdft) to 8 hostages dead (AP via Arab News + ABC). Duplicates: Hyderabad heroin racket (DC), TTD e-dip 33 lakh. Old (before lookback): Khelo torch relay 1 Dec, India HDI (PIB 2 Dec), SC on AP civic polls (Oct), Naidu ego remark (ap7am 14:15). Single source: KTR on Rs 500 cr summit spend (DC). Not opened: Disha resurvey, Deshabhimani. Many Sakshi/Andhra Jyothy district items after 00:00 left for next runs."
+  },
+  {
+   "window": "2026-12-06T05:05:00+05:30/2026-12-06T05:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 1,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 21:05 IST 5 Dec. Feeds 05:17 IST (75/75 ok; 810 uncovered in lookback, 227 TG/AP; most top events already published under other URLs). add_repo tool not available; used existing clone. Published 1: Vijayawada laksha deepotsavam (DC 22:49). Duplicates: Gagan Narang IOA, Cabinet meeting Dec 6, Prakash Raj eggs. Old/before lookback: Chittoor station facelift (Hans 23 Oct), Manyam waterfalls (DC Feb), AP SSC mission (DC Jul), Vinod Kambli (2024 reports), Vandalur tiger, TG 3-year report. Single source sensitive: KU paper leak action vs controller (DC). Not opened: Amaravati Balotsavams (The Hindu refused), Sakshi/HMTV district items (Kamareddy excise raids, Bichkunda science fair, Ellareddypet soil day, KPHB burglary) not found in search. District searches (Nalgonda, Warangal, Visakhapatnam, Tirupati, Adilabad, Guntur/Nellore/Kurnool, Khammam, Srikakulam) returned only tag pages."
   }
  ],
  "seen": [
@@ -6703,6 +6703,61 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/ktr-questions-the-rationale-behind-spending-500-cr-on-global-summit-2011246",
    "d": "2026-12-06",
    "w": "single"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/one-lakh-lamps-light-up-karthika-deepotsavam-in-vijayawada-2011198",
+   "d": "2026-12-06",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS3BjcFNzRzdGLTRUWXNQR0pabUJRbENZMGxWYjFjOGdhZ2tWS1RaMWlkMnV5OGJmR0puWFJndDVHOE9EVy1kakd5bnJjaktlT1VKMDNzUlZDMXhMSXVzMFVyMDB6Z1FxeVFEMzh0WE9GV1l5WTEtVlI3dHJQaU1BX0FNQnBWNUtqMEhsY2x5WEUzTEV0VTVGMk9oV2NmRkh0enpsa3h0alhTb2JndmFEQ0ppVkV6blV4eXZEU2s3Wk1uUVRkbHFqb1hmcnbSAdMBQVVfeXFMTWQtN2xFU0ttX0w4a1Y1THFVVFVMNnNhQ1RZQXJVSHF1OWZQaTBrVDhveG11VUV2dFN5SHl1MmJGZjBEZnJkYjUxeURMeGdKRXVQb2drQ3F3OGlOcUNxVFdDdDh3WllfNXplWktTQU85dE54MDN6Qk9kc0FwYno3Sy1BTXpVNkRXZmtIVHpRVzRfdU96VHRWa3BWNGVIb3p5cTZidG94UXFRX3l5MC1wVDF0UVBMNWhVcTY5Y2c3S2xIbUhZSFk2V2lzdlFwRkp1X1lSaw?oc=5",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/chittoor-residents-press-for-direct-trains-to-chennai-amid-31-cr-facelift-plans/article71780622.ece",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVVFUbWRrSEdmb3VTRmE1Ty1wSm9sN3B4U3JCRXF2VXEzVmdVRVlVTjlHMEt0UDZXcUpCdDVvNlRpVlh0NXlXQTlSQnRQVGUtOFRzS1dtNWdPQVRSQ01QVXh1MUM3VzRKM2hhU2Y1MG5WQzBhZlYwYndQcDFWZ1pYcjZhVmZHZUZ4R2p4OUtQSFJIcURjLXVZalhYb0RhRUVkVnVEb3F1MGt6Qy1vUnJRUEtLMjJLZGRveWJnSU42VXdOb2F0MHg5NFZ1dXFOd9IB0wFBVV95cUxQQ3lPOU9xWnhfRjgyU1lDMF9tZWUyQ1lRcXYtMFJIazFTNUVWb1RlUUVBS3BxTUF2aEFhUng5SXhOQjhBNmxiT1k0YkhYcElEdE5BbHVmcjk2VXNldWdSSzFZVWdleFZObHFGZDlvcU9VYlI4QW1IQ0swUGpKWHRvUHhyZmR5eWhVcFhRanhiRkJRRUZKbnZGTS1OUF93eEM0ZWZ5X3huMW1xRXpyRHhnNXlwanU4TTZtVV94WFpzSkZQbHNWLVFBd0lGdm43Z19LOWlV?oc=5",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTWJJYlVzTHBoLU5SODJ3QnpONTNxNjZ5Umx4NVhfSEpHRzctYm5LRFpyR2c5LVdzRDZnYWY2Z2RoTGVmdTFlQ3BLcGdRelpOYTIwUmlFbXF3bm9xNEp3emppRVRyOFFTZVpISktVRmdoSmRLYmdJRnZVcEQ4ZTZVUGt4YjN1c00yWDZJWmJ1ZkRuNHRxQW9UU1E3SnVfN3p4Nkw3NkZsZFVxUndlQnNsQ0duZG5FbXJKSUMtZ21RNm9yaW5kcDh2TTRlMURjZDB3cVdxLV9R0gHWAUFVX3lxTFBNYkliVXNMcGgtTlI4MndCek41M3E2NnlSbHg1WF9ISkdHNy1ibktEWnJHZzktV3NENmdhZjZnZGhMZWZ1MWVDcEtwZ1F6Wk5hMjBSaUVtcXdub3E0Snd6amlFVHI4UVNlWkhKS1VGZ2hKZEtiZ0lGdlVwRDhlNlVQa3hiM3VzTTJYNklaYnVmRG40dHFBb1RTUTdKdV83eng2TDc2RmxkVXFSd2VCc2xDR25kbkVtckpJQy1nbVE2b3JpbmRwOHZNNGUxRGNkMHdxV3EtX1E?oc=5",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNUpQeTdBNnlfaXBZSEdDVHZxa2FjVENlTHdYS29XWHdLUXJUemcxOEp0R3VEZ3Z3RzA3Z3ljcEdFNkZGRXZVRUhzMTBmTlc1MV9tTjJZZkd1QzdDZm91bEU2RE1fdWw2NTViS01kYmRjLUJycmpHbFlEbmNLMy1KNkhiVXNVb3FPd0Y0Q1dvYmNEYUg2amlvNmRuMmJLWjUyaV9PTm1TWnMyRXR2R1JfejVkb253eEtOalQ1Y2lkcXQzT2JpeGF0SlRydmdZZkE4ZWNMclFtbXLSAd4BQVVfeXFMUFV0NlJOZF9keXJYNFNvLUl4VE5lWk90NTdjaExJalRickdSRXllYkVlQ3NsbWJKb2hFT2lNTEgtOXRibDFVZFZjSHZiTjZaX3Bqa0x2RGRWNmdCU2N1Q0Y4R0xZeXJkTnlFTkhPdWlFUXRfRW5KVmJpQ2RvbXcxcS15cVlpX0tWWk9sYnUwcHlwMWstTWR2d2VMRUFLc25sLXNXRHYxelpRWlZxdF9ScjI1cUVpSGxLUnVWN2tFTzBSTG5rT0kyYVJVbUtOV1FXMTEzNkNTaTdEbGh6dlJ3?oc=5",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/vinod-kamblis-health-deteriorates-admitted-to-thane-hospital-3594260/",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd3FST0s4M0V0RDZXVXNORzhSV2U0LXdKaXBnakdCdlJ1a0oxQzBOTnp6R1puRlM0ZldKRkp2T0MwOTVSS1JqX3Y2Ui1RZTlEdGdUM0NoRVhURmZqdl9sMXdGMWlqYTJUWlBWeEF0SGNVZEZucmFNV1plN0xYZzR1eFVmMTM1RUVPNnlRSy1PYXNVbjBzbDItVC1FWmRsSDFCZEHSAagBQVVfeXFMUGRqTjVLejdLMTJtMl9PTHVScFA2aUM2eDVYNlBCYjdXcWFjV3FoR2JpTmItM3ZwUDJ6ZUFtSldhcUJHSkVNbE9FeVNYY2llME9FZFVmQmtsMWk4VVl0bE52bDRRZVZYYUN5dTFZdHlNTEhKZ3pxeUItRG41MUozUk44WWpVNXBRWEtBYWYtZjB2SW1mamF2RzFUZ1NiMTVlM3EyU2RCbkFu?oc=5",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2dPNElYVVZ2VG1YRDZGaVJEdzJPaDlZYzRKZ2dNaG5mSjVTajI3X3NHdkZmYTN0aEcwYUVUSzBjTVVmVm1kSjlSSmN1N3h2bGRIQ1BkS1ppb1FqeFZ0RlRGN090aGtEV0xOakpjdVZzbUdsNmJzNHlKWFdaM2VfZ2dfa0UzdkxjRUdTYngzQ2rSAZABQVVfeXFMTUtnTzRJWFVWdlRtWEQ2RmlSRHcyT2g5WWM0SmdnTWhuZko1U2oyN19zR3ZGZmEzdGhHMGFFVEswY01VZlZtZEo5UkpjdTd4dmxkSENQZEtaaW9RanhWdEZURjdPdGhrRFdMTmpKY3VWc21HbDZiczR5SlhXWjNlX2dnX2tFM3ZMY0VHU2J4M0Nq?oc=5",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tT1BnWi1ka3p6SS11YUVZNnAxZkg0SEJHTlNVLVlmTmhSenU2RFRES0s2MWVlZnA2aXQtNkFubTEyYTBJR2Mxc2ZWdHlfTTFZdEFPV0VDMHNKdGc0ZVUzcW9qTV9hX2VkNWRLTVlpTnNNNDJIOGsyQVNn?oc=5",
+   "d": "2026-12-06",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRU9zSHFaLU9ZVXdfUTgtOWdhTVlOWXVJcjEtdWpPam5PVURDM0lJVm9FNjdkV1N2MVN1YW5keE5ZV3l0czdPTXA5aWZHN0pkOVBZY1d6VEFodEQ5cFp2RUEyTEZjODlQTkZpZWxNLVVuYjJ2cXJ0b2xUTWtiYnZfbWxxS3BieEZ3N1k1RzJKSkF3NzRIV09Za3pxX09wT0FZclB4R1JzYmUzbGl2bTlFTjlldTBMSEFuRVc4V2gwbFlZQkZFZk1tQ9IBzgFBVV95cUxNdnNXWVJpT2M0eFRlWWdkY2tWaTRubERLblVnMWs5a3phQVZMazZpQlVIemdjMmVkU1FJZkxUdXRGUWE2T0YzV1FVQ2R5ZHRaMlZXRUMxSklqbGFieGZpUFNKWmdkUGhaV2R5ZnhPN2xBOEJCTjNQLVpzQzJGVmVnd1NVWTdtSGpHcW4teDhVcURtMk5mWXhSQmFRa3RBWFhyb0JnLXNyUGpuRnRnWlR2QTYxWWZ3bUxxR0hZNXJNM0pWUHdTQVVNWldWUTdXZw?oc=5",
+   "d": "2026-12-06",
+   "w": "skipped"
   }
  ]
 }
