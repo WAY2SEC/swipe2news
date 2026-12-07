@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T20:35:00+05:30",
+ "cutoff": "2026-12-07T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T07:05:00+05:30/2026-12-05T07:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 23:05. Feeds fresh (07:20 IST; 730 uncovered events in lookback, 198 local). add_repo tool not available; used existing clone. Published 2: AP Vidyarthi Mitra kits Rs 898.83 cr (Andhra Jyothy 05:27 + NewsMeter + Eenadu), Nereducharla TG SAFE raid on medicine distributor (NewsMeter 07:06, no person named). Duplicates: Raksha Expo flight curbs (published 4 Dec), Modi women's quota/Congress remarks (Tirupati rally, published 4 Dec). Skipped as old: DC AP fishermen no-warning (2 Dec), TOI Telangana SIR 2.64 crore final rolls (figure reported in Nov; Adilabad final rolls Dec 22 already published), Owaisi delimitation abstention (4 Dec 20:37). Searches did not surface: Rushikonda museum, Polavaram CEO plan, TG EV investments, Khelo India Azharuddin, Loyola award, Saudi burial, Pilli dissent, KVB offices, AUCIIG; district searches (Nalgonda, Karimnagar, Srikakulam) returned only tag pages. Most Sakshi/Andhra Jyothy/Eenadu district items not attempted."
-  },
   {
    "window": "2026-12-05T07:35:00+05:30/2026-12-05T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 12:05 IST. Feeds 20:24 IST (71/75 ok). add_repo tool not available; used existing clone. Feed 'covered' flags stale: Macherla car crash (6 dead) and SMAT final already published earlier today/yesterday - skipped as duplicates. Published 4: Kadapa red sanders 17 arrested (DC/PTI 16:55; V6, Disha), EAGLE/TG SAFE checks 13 chemical units (TT 19:28; Siasat), Rajnath $32.35 bn defence production goal (IANS 17:03; The Hindu), US 23-hour trading (StockAnalysis 18:12). Skipped: Nalgonda private bus fire (UNI 11:43 IST before lookback, day unclear), AP Omicron cases (feed group mismatch, search only 2021 items). Single source/not opened: India rebuts Pakistan Babri remarks (only Outlook opened; communal-sensitive), TTD halts ASI inscription copying (only aggregator opened; Hindu not opened). Not attempted: district searches, Bilkis Bano SC, cold-wave alert, Vandalur tiger."
+  },
+  {
+   "window": "2026-12-07T20:35:00+05:30/2026-12-07T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 4,
+   "late": 4,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 12:35 IST. Feeds 20:46 IST (77/77 ok; 1043 uncovered TG/AP). add_repo tool not available; used existing clone. Feed URLs refused by WebFetch (permission not answered, unattended); standard WebSearch did not index today's articles, extended WebSearch did, so stories were read only from extended-search result pages. Published: KRMB Sagar 4.4 tmc each (10TV+V6), TTD firewall (Oneindia+NewsBytes), Medchal flyovers (TT), Kannepalli gambling arrests (TT). Duplicate: Nipah 350 contacts (already in Jagtial toddy card). Skipped as old: Kadapa hospital AC blast (5 Dec), SCCL felicitation of UPSC ranker (ap7am 5 Dec), Madanapalle job mela (TV9/Vaartha 6 Dec). Not opened (left for next run): Green Data Centres Policy (The Hindu; only an aggregator copy opened), Kurnool-Kitakyushu eco-town, TTD halts ASI inscription copying, Padmavathi Brahmotsavam day 2, IndiGo Riyadh/Dammam cancellations."
   }
  ],
  "seen": [
@@ -8569,6 +8569,71 @@
    "url": "https://www.uniindia.com/south-india/fire-telangana-bus/268955",
    "d": "2026-12-07",
    "w": "skip"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/telangana/nagarjuna-sagar-water-allocation-4-40-tmc-each-telangana-ap-krmb-committee-decision-sn-1167303.html",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/-krmb-reaches-key-decision-on-nagarjuna-sagar-water-sharing-telangana-and-andhra-pradesh-to-get-44-tmc-each",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/krmb-allows-andhra-pradesh-telangana-to-draw-44-tmc-ft-water-each-from-nsp-for-drinking-needs-till-february-end/article71787034.ece",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/andhra-pradesh/ttd-to-install-advanced-firewall-system-at-a-cost-of-rs-10-87-crore-here-the-details-518119.html",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.newsbytesapp.com/news/india/key-decisions-at-ttd-new-firewall-to-be-implemented-at-a-cost-of-rs-10-87-crore-to-prevent-cyberattacks/story",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ttds-sa-sanctions-1087-crore-to-bolster-its-cyber-security/article71786897.ece",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/medchal-flyovers-targeted-by-june-2027",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/eight-held-for-gambling-in-mancherial",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kadapa/ac-blast-at-sri-holistic-hospital-in-kadapa-injures-three-technicians-221232",
+   "d": "2026-12-07",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/three-injured-in-compressor-blast-at-private-hospital-in-kadapa/article71787600.ece",
+   "d": "2026-12-07",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/coal-miner-s-daughter-felicitated-for-55th-rank",
+   "d": "2026-12-07",
+   "w": "skipped"
+  },
+  {
+   "url": "https://vaartha.com/job-alerts/madanapalle-job-mela-2026-apssdc-jobs/815355/",
+   "d": "2026-12-07",
+   "w": "skipped"
   }
  ]
 }
