@@ -1,8 +1,8 @@
 # Image policy check
 
-Files: news.json, archive/2026-12-07.json
+Files: news.json, archive/2026-12-08.json
 
-**168 error(s), 12 warning(s)**
+**168 error(s), 6 warning(s)**
 
 ## Errors
 
@@ -178,15 +178,9 @@ Files: news.json, archive/2026-12-07.json
 ## Warnings
 
 - photo without verification status (imgver): తెలంగాణలో నిపా: కేంద్ర బృందం
-- photo without verification status (imgver): యాదగిరిగుట్టకు పోటెత్తిన భక్తులు
 - 07.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
-- 07.12.2026: e/rural-sports-ground used 5× (no similar picture left in the library – consider adding one)
-- 07.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
-- 07.12.2026: e/community-police-meeting used 4× (no similar picture left in the library – consider adding one)
-- 07.12.2026: e/flyover-construction used 2× (no similar picture left in the library – consider adding one)
+- 07.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
+- 07.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/software-work used 2× (no similar picture left in the library – consider adding one)
-- 07.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
-- 07.12.2026: e/municipal-council-meeting used 5× (no similar picture left in the library – consider adding one)
-- 07.12.2026: ap-visakhapatnam used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
