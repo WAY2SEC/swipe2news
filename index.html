@@ -4624,20 +4624,26 @@ function alertInvite(){
   $('alertCard').hidden = false;
 }
 setTimeout(alertInvite, 60000);
-/* owner 7 Dec 2026 (Nipah alert): ask every Telugu reader who has not turned alerts on – once, 5 s after opening, even if they said "later" before */
+/* owner 7 Dec 2026 (Nipah alert): ask every reader (Telugu, English, Hindi) who has not turned alerts on – 5 s after opening,
+   even if they said "later" before. "Later" asks once more after a day (at most 2 times per reader). */
 (function(){ try{
-  const K='alertCamp20261207';
-  if(store.get(K,0)) return;
-  setTimeout(function(){ try{
-    if(LG()!=='te') return;
+  const K='alertCamp20261207', MSG={
+    te:'నిపా వంటి ముఖ్యమైన ఆరోగ్య అలర్ట్‌లు, మీ ఊరి వార్తలు వెంటనే మీ ఫోన్‌కు రావాలంటే అలర్ట్‌లు ఆన్ చేయండి.',
+    en:'Get important health alerts like Nipah and news from your area on your phone instantly – turn on alerts.',
+    hi:'निपाह जैसे ज़रूरी स्वास्थ्य अलर्ट और आपके इलाके की ख़बरें तुरंत फ़ोन पर पाने के लिए अलर्ट चालू करें।'};
+  const st=store.get(K,{n:0,t:0}); const rec=(typeof st==='object'&&st)?st:{n:1,t:st};
+  if(rec.n>=2 || (rec.n===1 && Date.now()-rec.t<864e5)) return;
+  function show(){ try{
     const granted='Notification' in window && Notification.permission!=='default';
     if(!pushOK || granted) return;
-    if(!$('sheet').hidden || !$('installBar').hidden){ setTimeout(arguments.callee,8000); return; }
-    store.set(K,Date.now()); alertInvite.done=1; promptTexts();
-    const p=$('alertCard').querySelector('p'); if(p) p.textContent='నిపా వంటి ముఖ్యమైన ఆరోగ్య అలర్ట్‌లు, మీ ఊరి వార్తలు వెంటనే మీ ఫోన్‌కు రావాలంటే అలర్ట్‌లు ఆన్ చేయండి.';
+    if(!$('sheet').hidden || !$('installBar').hidden){ setTimeout(show,8000); return; }
+    store.set(K,{n:rec.n+1,t:Date.now()}); alertInvite.done=1; promptTexts();
+    const p=$('alertCard').querySelector('p'); if(p) p.textContent=MSG[LG()]||MSG.te;
     $('alertCard').hidden=false;
-    try{ if(window.gtag) gtag('event','alert_campaign_show',{c:K}); }catch(e){}
-  }catch(e){} }, 5000);
+    try{ if(window.gtag) gtag('event','alert_campaign_show',{c:K,lang:LG(),n:rec.n+1}); }catch(e){}
+  }catch(e){} }
+  setTimeout(show,5000);
+  try{ $('alertYes').addEventListener('click',()=>{ try{ if(window.gtag) gtag('event','alert_campaign_yes',{c:K,lang:LG()}); }catch(e){} }); }catch(e){}
 }catch(e){} })();
 </script>
 <script>try{document.querySelectorAll('img.wgreet').forEach(function(i){if(Date.now()<new Date(i.dataset.until).getTime()){i.src=i.dataset.src;i.hidden=false}})}catch(e){}</script>
