@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T08:05:00+05:30",
+ "cutoff": "2026-12-07T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T14:35:00+05:30/2026-12-04T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 1,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 06:35. Feeds 14:43 IST (77/77 ok; 2974 events, 2853 uncovered; 105 first seen since 13:50 reviewed). add_repo tool not available; used existing clone. Direct feed URLs refused (PROVENANCE_REQUIRED, 5 min lost); pages opened via web-fetch agent after extended search returned the URL. Published 4: Sarov nuclear centre accident, 5 dead (BBC text via Yahoo 14:30; NBC/Al Jazeera headlines agree, NBC robots-blocked; confirmed); Jadcherla two sisters aged 7 and 5 found dead (Telangana Today 14:21 + INDToday; no names, family details left out; confirmed); Seeleru Maramma temple gold theft (Andhra Jyothy 10:58 + Deccan Chronicle 14:17; late-found; confirmed); RYP pickleball nationals Dec 18-20 in Telangana (Tribune/ANI 14:38; single; venue not named so place TS). Duplicates: PRTS tenders (The Hindu 14:18) = 3 Dec 13:35 card; AP Assembly Dec 7 (NewsMeter) = 14:05 card; BRS police complaint/KTR/TT pieces on Telangana Bhavan = 10:05 card (development, not rewritten). Skipped old: Bhadrachalam gram sabha MLA threat (Siasat 14:28) - event 2 Dec, first reported 2 Dec 17:54. Not opened: Kharge/Rahul Hyderabad visit Dec 5 (The Hindu not returned by search; Disha client error; aggregator had headline only); Hyderabad man held for filming neighbour (Siasat, not found by search, single source crime). Not attempted (time): SIM binding explainer, Andhra players in IPL auction list, delimitation statements. rotate_pics set artv automatically. build_previews index/lang/sitemap.xml changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T15:05:00+05:30/2026-12-04T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 23:35 IST 6 Dec. Feeds 07:44 IST (77/77 ok; 2,782 uncovered, 888 TG/AP; 745 uncovered in lookback, 191 TG/AP). add_repo tool not available; used existing clone. Published 5: Srisailam last Karthika Monday rush (HMTV 06:57, single), Kadem/Udumpur forest staff attacked, seized timber tractor taken (Namasthe Telangana 02:30, claim; second outlet Disha/Sakshi matched by feed headline only, Disha page not opened), Visakhapatnam Margasira Masotsavalu from Dec 9 (Hans 07:24), South Zone inter-university women's kabaddi at Nandigama (Hans 07:31), silk robes for Padmavathi at Tiruchanur (Pioneer 01:15 + TTD News). Single source, not published: TDP membership 3.5 lakh (Hans 07:32, party figure). Duplicates: Nipah advisory/central team (Hindu/Pioneer; published 6 Dec 23:35), Rs 5 lakh for uninsured farmer families (HMTV; published 6 Dec 23:05), AP four road deaths (Vaartha/10TV = Nakkapalli crash published 6 Dec). Skipped as old: Madanapalle job mela (TV9 6 Dec 06:55; Sakshi Education page not opened), V6 Srisailam traffic (6 Dec 18:06), Andhra Prabha Udumpur office attack (Aug). Not found by search: CM Revanth 'be partners' (V6 07:40), KRMB AP stand (TOI), summit drone ban (INDToday), Global Tribal Summit (Andhra Jyothy). No district rotation searches this run. Most lookback events not worked through."
+  },
+  {
+   "window": "2026-12-07T08:05:00+05:30/2026-12-07T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 00:05 IST 7 Dec. Feeds 08:13 IST (76/77 ok; 2,827 uncovered, 920 TG/AP; 794 uncovered in lookback, 235 TG/AP). add_repo tool not available; used existing clone. Published 3: Kompally company bus overturns, 15 workers hurt (Asianet/ANI 08:30 + V6 + News Mill, confirmed; V6 says one death suspected, ANI none – noted), Telangana Olympic medal cash rewards Rs 6 cr gold (V6 07:09 + iDreamPost), Karimnagar PEX-2026 stamp exhibition Dec 11-12 (Hans 01:04, single). Single source, not published: suspected Nipah death in Gangadhara, Karimnagar (V6 06:54; PHC doctor says unconfirmed, lab report awaited). Duplicates: Prakash Raj egg attack (published 5 Dec; his reaction not added), US F-16 friendly fire (F-16 card 5 Dec; CBC/HuffPost not opened). Skipped as old: summit drone ban (ANI 6 Dec 19:04), Khammam national archery (TT 4 Dec), vintage car rally (6 Dec), Gachibowli FIH turf (older Sakshi report). Not opened: Tirumala ASI inscriptions halt (Eenadu only/robots). 15 searches incl. 8 district searches (Nizamabad, Kurnool, Khammam, Visakhapatnam, Adilabad, Nellore, Karimnagar, KRMB). Most lookback events not worked through."
   }
  ],
  "seen": [
@@ -7273,6 +7273,46 @@
    "url": "https://prabhanews.com/udumpur-forest-range-office-attack-17-persons-complaint/",
    "d": "2026-12-07T08:05",
    "w": "old"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/bus-carrying-workers-overturns-in-medchal-malkajgiri-leaves-15-hurt-articleshow-rgwg1vn",
+   "d": "2026-12-07",
+   "w": "done"
+  },
+  {
+   "url": "https://www.v6velugu.com/private-bus-carrying-34-workers-plunges-into-drainage-pit-in-kompally-several-injured",
+   "d": "2026-12-07",
+   "w": "done"
+  },
+  {
+   "url": "https://www.aninews.in/news/national/general-news/telangana-bus-overturns-near-kompally-15-workers-injured20261207080314/",
+   "d": "2026-12-07",
+   "w": "done"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-sets-sights-on-2036-olympics-with-new-sports-policy",
+   "d": "2026-12-07",
+   "w": "done"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/karimnagar/karimnagar-to-host-first-district-level-stamp-exhibition-on-december-11-1149069",
+   "d": "2026-12-07",
+   "w": "done"
+  },
+  {
+   "url": "https://www.v6velugu.com/nipah-virus-scare-in-karimnagar-village-after-mans-death",
+   "d": "2026-12-07",
+   "w": "single"
+  },
+  {
+   "url": "https://aninews.in/news/national/general-news/no-flying-zone-drone-ban-from-dec-6-13-comes-into-effect-from-today-in-view-invest-telangana-global-summit-202620261206190445/",
+   "d": "2026-12-07",
+   "w": "done"
+  },
+  {
+   "url": "https://www.siasat.com/over-50-vintage-cars-showcased-at-motor-rally-in-hyderabad-3595009/",
+   "d": "2026-12-07",
+   "w": "done"
   }
  ]
 }
