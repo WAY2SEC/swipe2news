@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T14:05:00+05:30",
+ "cutoff": "2026-12-07T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T20:05:00+05:30/2026-12-04T20:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 12:05. Feeds 20:12 IST (75/77 ok; 3006 uncovered, 1027 TG/AP; failing: district Guntur, topic Telangana govt). add_repo tool not available; used existing clone. Published 4: Madhapur Rs 52.8 lakh chilli-powder robbery (Telangana Today 20:08 + V6 Velugu; sensitive crime, no names); Habsiguda paint-laden goods vehicle blast/fire, no injuries (Telangana Today 19:53 + TV9 Telugu + NewsMeter Telugu); TG SAFE suspends 6 packaged water units (Siasat 20:35 + NewsMeter Telugu); India T20I squad for Sri Lanka, Tilak Varma vice-captain (Telangana Today/IANS 19:55 + Andhra Jyothy). Duplicates: Narsingi best PS, Raksha Expo airport timings. Single source sensitive, not published: Pet Basheerabad duo posing as cops (Telangana Today only, names accused). HMWSSB 2047 master plan: earlier coverage 1 Dec, not new. Not attempted (time): Kishan Reddy women's quota, Jagadish Reddy delimitation (HMTV), Korutla effigy, Konda Surekha Toli Mudda (DC), EAGLE drug referrals, WEF jobs report, Venezuela Gonzalez return. District searches: Khammam, Kurnool/Nandyal, Visakhapatnam, Nizamabad/Adilabad - no new in-window items. build_previews index/lang/sitemap.xml changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T20:35:00+05:30/2026-12-04T21:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 05:35 IST. Feeds 13:47 IST (858 uncovered TG/AP). add_repo tool not available; used existing clone. Published 2: Rajnath opens SRIJAN missile start-up village in Hyderabad (IANS 13:58, single routine; PIB release PRID 2346487 not opened), Telangana Thalli statue unveiled at summit venue (ThePrint/PTI 11:45 + Siasat 11:48). Duplicates of existing cards: Macherla youths crash near Sagar, Naidu 1995 women's quota remark, Pithapuram site rights, Indiramma insurance single-name cards. Old: Syed Mushtaq Ali final Baroda beat Andhra (ANI 6 Dec 20:44). Not verified: men free bus fact-check - Telugupost says false quoting an unnamed depot manager while ap7am/Vaartha/GoodReturns say special summit buses are free; no TGSRTC notice found - needs official source. Not opened: Deccan Herald (statue), Newstrack (DRDL). Not worked for time: AP Assembly live broadcast, DRI mephedrone detention, Mahindra at summit, cold wave 12 districts, district items (home guards day, Ambedkar tributes)."
+  },
+  {
+   "window": "2026-12-07T14:05:00+05:30/2026-12-07T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 06:05 IST. Feeds 14:12 IST, only 10/77 feeds ok (Eenadu, Sakshi, TV9, NTV, V6, The Hindu, DC, TT, Siasat, PIB and most district feeds failing). add_repo tool not available; used existing clone. Published 3: KTR alleges Six Guarantees file stolen (Telangana Today 13:49 + NationPress 13:38; claim), Governor launches Armed Forces Flag Day fund drive (TT 14:12, single routine), more mandals to be declared drought-hit (NewsBytes 14:06 single; The Hindu 14:04 not opened). Single source (sensitive, not published): Siddipet Bolero overturn 2 migrant workers dead (TT 13:55), Medak man's organ donation after road accident (Siasat 13:42). Old: CENTCOM F-16 incorrect targeting (Fox 6 Dec 19:34 IST, before lookback; TT 08:21 not opened). Not worked for time: SC Maatrubhumi song plea, ONGC chairman, Bihar ratifies 132nd amendment, OU Nipah expert, TPCC chief to ministers, berry-picking."
   }
  ],
  "seen": [
@@ -7964,6 +7964,51 @@
    "url": "https://www.aninews.in/news/sports/cricket/baroda-beat-andhra-by-seven-wickets-to-win-their-3rd-syed-mushtaq-ali-trophy20261206204431/",
    "d": "2026-12-07",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/ktr-seeks-fbi-help-for-guarantees-file",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nationpress.com/national/ktr-alleges-six-guarantees-file-heist",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/governor-launches-flag-day-drive",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/india/telangana-to-declare-more-mandals-drought-affected-after-deficient-kharif-rainfall/tldr",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-govt-to-identify-additional-drought-hit-mandals/article71784659.ece",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/two-die-in-siddipet-road-accident",
+   "d": "2026-12-07",
+   "w": "single-source"
+  },
+  {
+   "url": "https://www.siasat.com/brain-dead-man-gives-new-life-to-four-patients-in-hyderabad-3595201/",
+   "d": "2026-12-07",
+   "w": "single-source"
+  },
+  {
+   "url": "https://telanganatoday.com/us-f-16-pilot-ejected-after-incorrect-targeting-by-another-us-aircraft-centcom",
+   "d": "2026-12-07",
+   "w": "old"
+  },
+  {
+   "url": "https://www.siasat.com/us-aircraft-targeted-own-f-16-near-strait-of-hormuz-centcom-3595085/",
+   "d": "2026-12-07",
+   "w": "old"
   }
  ]
 }
