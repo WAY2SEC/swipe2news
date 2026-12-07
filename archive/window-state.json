@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T07:05:00+05:30",
+ "cutoff": "2026-12-07T07:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T13:35:00+05:30/2026-12-04T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 05:35. Feeds 13:41 IST (77/77 ok; 2993 events, 2881 uncovered; 61 first seen since 13:05 reviewed). add_repo tool not available; used existing clone; pages via web-fetch agent after search returned the URL (direct feed URLs refused, PROVENANCE_REQUIRED, 5 min lost). Published 2: AP Assembly session likely from Dec 7 to ratify women's quota/delimitation amendment (Deccan Chronicle 13:22 + NTV Telugu 11:39, confirmed, lbl claim; NTV states the date firmly, DC says under consideration, notifications pending - written as likely); Punjab & Haryana HC questions song in film Maatrubhumi (Siasat 13:37 citing LiveLaw, single; petitioner not named). Duplicates: Telangana Industrial Policy 2.0 Rs 6.3 lakh cr / 11 lakh jobs (The Hindu 13:21 and DC) - card published 3 Dec 22:05. Skipped as old: TGSRTC 150 summit buses (Telangana Today/DC, 2 Dec). Not published, single-source allegation against a named school principal: TSWR Bellampalli (Telangana Today). Not found by search (left unseen): land resurvey unique parcel ID (ETV Bharat), TGSRTC 140 buses (Hyderabad Mail), onion mandi prices (PIB), APSRTC 252 apprentices (only job sites), tiger at YTPS township (Namasthe Telangana), Ladakh hill council polls (other state, not fetched). No district searches this run. build_previews index/lang/sitemap.xml changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T14:05:00+05:30/2026-12-04T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 22:35 IST 6 Dec. Feeds 06:42 IST (76/77 ok, UN News failing; 2,814 uncovered, 918 TG/AP; 723 uncovered in lookback). add_repo tool not available; used existing clone. Published 5: Eisenkot says Israel emergency government agreed (Al Jazeera, claim, confirmed with Washington Post headline; WaPo page not opened), Telangana cancer portal 66% women (DC), life sciences at Global Summit (DC), Maharashtra SEC at Ramappa (DC), Sikh leaders thank CM on Attapur land assurance (DC). Duplicate: AP legislature session from today (DC; published 4 and 5 Dec). Skipped as old: ORR Muthangi truck accident (Siasat 6 Dec 10:46), junior lecturers certificate verification (Telangana Today 3 Dec), The News Minute/South First cancer atlas (May). Skipped: Gambia election result (not major for readers; France 24 refused fetch). Not found by search: Waqf Board NEET coaching (Hindu), 4,175 police for summit (Pioneer), AP-Odisha Olive Ridley meet (TOI), AP agriculture growth (TOI), JVV data centres (Hindu), Neuland subsidy, HSL shipyards (ET Infra). Most of the 723 lookback events were not worked through in this run."
+  },
+  {
+   "window": "2026-12-07T07:05:00+05:30/2026-12-07T07:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 23:05 IST 6 Dec. Feeds 07:14 IST (75/77 ok; 2,828 uncovered, 910 TG/AP; 747 uncovered in lookback). add_repo tool not available; used existing clone. Published 2: Narketpally private bus fire, 26 passengers safe (HMTV 06:30 + V6 + Andhra Prabha, confirmed), 600 Group-4 PwD backlog posts approved (V6 06:44, single). Skipped as old: Dharmavaram man beaten to death on theft suspicion (TV9 6 Dec 10:29), SRM-AP food poisoning (South First Nov 2025 page; News18 05:57 item not opened), BRS Nalgonda Nagara Dec 10 (Hans 24 Nov), Houthi Riyadh tower strike (3 Dec), Hyderabad Q3 housing sales (ANAROCK Q3 data, old). Not found/opened: Cyberabad home guards welfare, KRMB AP stand, Global Tribal Summit. 16 searches; no district rotation searches this run. Most lookback events not worked through."
   }
  ],
  "seen": [
@@ -7088,6 +7088,131 @@
    "url": "https://www.yahoo.com/news/world/articles/gambia-incumbent-barrow-elected-third-211903871.html",
    "d": "2026-12-07",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/26-passengers-escape-unhurt-as-bus-gutted-in-fire-221640",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.v6velugu.com/private-travel-bus-catches-fire-near-narketpally-26-passengers-escape-safely",
+   "d": "2026-12-07",
+   "w": "dup"
+  },
+  {
+   "url": "https://prabhanews.com/private-travel-bus-reduced-to-ashes-due-to-a-short-circuit/",
+   "d": "2026-12-07",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-approves-recruitment-for-600-backlog-posts-for-persons-with-disabilities",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/man-beaten-to-death-on-suspicion-of-theft-in-dharmavaram-sri-sathya-sai-district-1974363.html",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.v6velugu.com/hyderabad-leads-indias-top-7-cities-in-housing-sales-growth",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ea09GLWktZXd5SHktVlN4NFZTTHFVS1cyeUQ0TUI1VWdjRC1jVURmTXIxZ2xJN1NFQ2ZPR2VacFdyUkh6MXlzbDMza1NhdnVJLS1mMW1ZVXV3c1N6ZnFfS1htUVd6ZnNMX19zbGxzbGIwRjZ0dWpkMkFJRQ?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xcmZoYy0xbDNoVUxKZTZ3RWFOUFlqU0VQTERFNEI2ZnRsM3BDbEdBUndKd2EwcW10TXd4dFZsdUVPLTJ4WExwOF9ZTTBKTWhER1VLdlNKNllDRml3VDEw?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZC1OMU1hR3ljUWpjV1N3clNhQUlCNlgta1FxRU5vSk5ZZFhNekdCVzJQU3hqWkUzbk9hUkxXX0JuNWptSy03MWIxdXdGSVNuUGlZX0ktMFZPZ0t1aDRVZHpoZGJqNlhNQXA5bFdjdG1xTzRWNENza2pycDJYajBIT1d2cUUzTEpqbE1ETjRzWC1UdFkyQkQyWDc0VWwxcFc3aENqV3UyZ0NhbGNWMWZUeUYxSWc1U0hqbnZScFowaTJBX190d01uNjRB0gHPAUFVX3lxTFBCejFkQ3RUbnM2elJJeG9nQVludHp6ZGNYUnRvX0VmOU0wdVpNcUl5YTFTc3o3RDB3ZzdUaUZ5UllFQWJjWVJNQUdzMHZaLWlqUmlaOTlUaEp4X0VQSHNCeEhrSUE5d012RThYdlNZRVhBd0ZGUUxtVWdnMURyY0NmMk9SWXBZMmtSY1hNQTZGMkFZU21mN1NPazN3ajNDcHA1c1BJcDJvM3k4X1cxRGJEcGhLY3l6cURVVHQ0QkhycmpqOGRfZTdQaDRERVVGQQ?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR1BybE9HUHJnR1BvUEo2NjE0ZTQ4aWVoR21KeTh5STNSY2FwS2JKRHFuVndTQjR1RUdlLWRNVnhaazQ5cWtQMk5XTHZiLXNxMnF1YmhROW9VTVlVeDVGY0JVUUhSM1lHYko1RU1JWVQ5TU1RRzNYQ1lYTHRDbHpNc0VCX3lOUnFBTHk3YndDYUZTZWNWY1hpRnhsZDJpeHMxc0RpRHk3aGwyX0hNb3o2Z1B1c28xTVhwWkhheA?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQQWhIaEYtNVQ0UkN6UHFON0NDR0s5VjVONGI3V2Rjb2V1VG9MdkM0ZWJBNTZLdFNrT2VfbDJiYWNBVzU1U091S3VxU0Vsdmtucko5b21qV2Q2elBtSWljaGFiM3JueEItSFV3R3VhS1VQdENWblpqQ0ZRMG9kVV9uZE5iUXcxTzJEaWJ1c0pwcE0yQ0hzOTlDRUJTbFBtS1ZPN2RDeEU0VkFUTTVjeEZUWFpCLU1DbURvZXhTNzR2ZTVlYUFJbXVVQXR3Y2kxTUlmS2daNjJQSzZGOVBWN09zbzh2V1JvQWhOOG11dHRNalFma2JJRUFTWERPajRSTndyLTE5T0p2clV4aTNzX1BXUXJEdTlxMndMU2pvX0xrd0tZUHg3bVBPT3BwYUpoeHdtb3hNbk8wQTFoOEZOSXY4eGczaU0zLTRiS0JocTFCenJPY0Y4SlZ4dThVYkxoRTgyZGJjT0xleWNMbUhwaHZlQlpXYklYdWJzT1dyRFpYanFNbG1DQ3VGTzB1YTRqWFpxcFgxWTZTVTQ2dHpKbnJyMkZvUFVrb3Z6RVEwY1BRNzh5bHhpcHfSAasDQVVfeXFMTy1VYUZmMnB5dUE4YldFeERXN3VRNDVLTTFrUnJCVUtENl9raU5MM0NRT0V5ejg0b0QydGk4aWs4aWVOYnNsYndlQU1walhPNmJJa1lXc0tRLU1wdk1fYzZ5X2ZVT2tydHlTZmFyalh4N2VnOTZTcE1LR3o5QzBfMjFhcUcxVlhHT3BsY2Y1dWdXUHVNMG9kbnFDUl9ydDNQdTJxOUhaWHRKQm5UOU96RjhrVExHTWYxQkdiWFkxa1FEa21JcjZMSmpiY3ZIOUlXNE5NandNZng3OFRLMDRYU0E5NjAwN0tzSG51RDdqMTNOWkxDM1QtWUxtYXF6QUdKLWxYZGZxdHBYeVBJN0FsTlZLSV9zc0Z3NXRfVnNkbG9UZzNSRVYtYzNwVkpZYUktUVg5ZTlGQ0NoejRhdTZjS2FOdHg2WlpNMUFaYjg2R3FtelphZ010dFZsUU80Nm82ZldPNXZLMmN1QUVsZEVmQTQwS0FlT29qY2ZWRW1hWkhWVEZxYkFhc1FnaTBDcHBHSHFLdnpZeVdnWUVUNVI1R21CZ0lfVWNTQU51aw?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaGFON0N3a2c0dzhaLUNQU0lXejFEZENteUF1aEJIVzNQczZiSTdZVUJXMHNfQjhHZU1MOG1oR1ZyRW5xS2tsSUg4UnBqYkZuMWpzVk10OGQ1VDNhU1djd1hWTHdONXZlaDJSVHhVcF9sREJqMzR5VUVOdk55U3M4YWh5Z0lxWTNGanM0eXhhcHlpeVFzN1pBTDRjRkZzU3dyOU8zZ3BXMVV4NHczdUpGdGF1cjhXZ05GNGFsWG5uZ3I0eFJ2Z2xkWW5ZWXY0RmxoQWE0bTFhV2djUmJka0o3ZGgtN1VLYjBaX1JqLQ?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ181NDdKMFFyRFhHMzNXaG5zRTdTVDRkMm9HYkFYOWg0QTZ0eDFKSFQzMnB0eEZvQXRDVF9NQzBONlBxcmRRY0Rkb2FDU0l2ZVg5N3ZXeHJ0RFRsR3lXQXFIWU5XM3FCaXVTdHhxUE5TR2hQOWlVTWJlUG8wby1rd3hNak5BemNMd21La3JLTTJkTmhxRzFRYWR4TFdnZGtIZ1plUFVCbUV4OUR5QzJFek95VELSAcIBQVVfeXFMTnJDOEtFZmk3UkczMVgxWHlaYXloWUhZcmtkN2lNM0JUeHJ1dlhKbVNKVktiWFBpZHhET2NkekhOTzhJMFd0TjBYOS01bkdidk9SR0JPc1JodDJfR3FyNmttb3VZRl8welpSeGIydVFrcTZUOU13ekNMcXlkM1lISFQ2QjdEMHhqY2ZBTVNpaHI5WFVUZ3JWOTVZUEpLSVI4ME5hdl9jOFZSQTVFWFJOWjY4eEVMNkhHV1FHd1lTblpPM0E?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.siasat.com/skyscraper-in-saudi-arabia-capital-hit-by-yemens-houthi-rebels-3594941/",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamxaVm5udjlhenlQNUx5WmN4Y3VLNlZ4V2FUVHI1X3dvS1RVclJMZnFmZWkzZWV2eVYzMHdiX2s1YWs4SkdneTA1OWVSaHVkU0VVQlI3YmMtNl8xTG5uRkVGWXdHLVhLeVFOakJiMW93d21pZWJ2cTc5ZUxHUFBCZE1kY01ERFpzbUUzcE9Kclo1RElRMVg1R3B30gGfAUFVX3lxTE9wQ3hoam4za0Q0WVlfWnFTMTZpdlVGNVhLNmUyYnA2QWEwZS1CZGNPcVZEUFkzd0dQbFg4RFFLOURTUklHZEV5MmJCa1ZXNTcyRmJoRml1VC1HOFlEeFFJNldUZXNaSG1RNkhSd2taMkZ5NjF2blFmTjBQZ0laRjVkTEs2bldzREMySmdmb01CTEFVdFRQQ0EzSDV2bEM5TQ?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWTV2U09UeTgxbVZsSk5BOHJndm1YdTJYbTdvS3R0b0FiQ2NOMzFscm1XMEdla3lRM2E5N3ZZZV9CTTF2TXBlbFFyQ2tyUnJPdjI5QlVCaHNKZU5JQXR5RXdBNk9yOG1yS0U5X0VQWlpRUnZNLWkwVndlVkQ4R3NWZ1FjNDkyUVFuTWlpSHQyWlZZUzdvczI4LVZURkhyTmVaR2N0bFFlWHBNaXUzTl8wTVNtTVNBaWkzYy13NENB?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3RzYnVTeUdEakN4VEJWS3plV3dRcTl0Y3NYcVJhWkY3dXJpSG40TFVQeVZSbXY2WTdNemRudWtvRHN5dF9qWS0wdmZQeWVQU053c05aMEJHZjhLcXZWWlVlQXBxalFfZ3lnWGFVdEVxUUx5SjZYTm9UZmo5aU1UQktHdWVLNkhQRFNrMEgzdklPMzVQblltY3J1WDkzc1VQOW5kWlhoLXZzR0RzeU9odzlSa014bk1abmhZVXZvbVNDczFKUFZwbdIByAFBVV95cUxNY3RzYnVTeUdEakN4VEJWS3plV3dRcTl0Y3NYcVJhWkY3dXJpSG40TFVQeVZSbXY2WTdNemRudWtvRHN5dF9qWS0wdmZQeWVQU053c05aMEJHZjhLcXZWWlVlQXBxalFfZ3lnWGFVdEVxUUx5SjZYTm9UZmo5aU1UQktHdWVLNkhQRFNrMEgzdklPMzVQblltY3J1WDkzc1VQOW5kWlhoLXZzR0RzeU9odzlSa014bk1abmhZVXZvbVNDczFKUFZwbQ?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONXJYbWZmQ0IxN1dUeWluTmx4d2pXODlNaXNpb3VEangwZS1ZVzF5Q1ppZUdHTjJHV3c1bHhOYlYyT1laSm1OX3ctZlcxWEhZY3lSOUpNdDNQV1hkaThpUHE4U1hyN1pwTVNvaFI1RWkxOTZPR3ptUnFyQnR2aTNES1haRHBIMUdCY1dObG5wUE1sVjZtWE1UNnZmbTUzQUt0VktoSWlCdUJkNWJBaTFlbzJOUmRuTXFfTnUyMS0tV05JeFnSAcgBQVVfeXFMTWN0c2J1U3lHRGpDeFRCVkt6ZVd3UXE5dGNzWHFSYVpGN3VyaUhuNExVUHlWUm12Nlk3TXpkbnVrb0RzeXRfalktMHZmUHllUFNOd3NOWjBCR2Y4S3F2VlpVZUFwcWpRX2d5Z1hhVXRFcVFMeUo2WE5vVGZqOWlNVEJLR3VlSzZIUERTazBIM3ZJTzM1UG5ZbWNydVg5M3NVUDluZFpYaC12c0dEc3lPaHc5UmtNeG5NWm5oWVV2b21TQ3MxSlBWcG0?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQckVHYWhDa3FTU0l4YjNrSExaVkJ3Tl9iNk4wT0hiYXlfeUV1enJMS24yeDktM1Y4R21XSkk1T3lOZGRWTHMtSTk2YU5hVG1PdVNfS0g3aUtVVFMxUk9rZTR1N2Vwc0gtX1luMUdFcFJGTjJOdVFid3EtdnptQVhCV24xYmRSb1AzRjVsX2pydWdDcnlXakluUG9oLXBBajhnd29VbFBpXzhnMnU5R0E?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZ0ZUV3JKQzJaU1JrVGtXaTdkemdacWNhd0pPYVljOXUxek5VRDRYMEdQdlZoUGJ2ZEJCRlBZY2lhcnVpSVdxdzYzVVBUODRfWTZ5VDZraDY5dmVfeVNpVVhRclFuMHFQaE5LNXY0ZFJ3WjB5ckdGVlI5M1dFTjhHem00RFY1U3pPX2FibDFZX19qbXJDdTFwNWF5a1VmdHEwSFN2U0h1OGdaNTNwcEl6YXJrX3dsSHpoallnUlUzcWgteGlGNHhwSWRMaHI0bnhYOVJCVGVjUE1OYzJPS3Q1Wjl6T2NrZmE4aXBjc1RJc0RfVWg4V1Btd2E1OUNWdw?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzRmVmJsUE0tem54a3Uzejcwd0lpTDFFQ09vcDRubE0yOUZPUnE0Nm90R3MySjBOcGlTU0hGcWg1azZOdFJxV3dBNzR3RjByczFSbUJGSG9wRXFyZExmMDRlbWllWWNpaDBlNm1kdk15YmJsOEZ4bG1POVVkYWx2U2lYWFllc1VmZllXaGRSbnpDZzJ6UlZscmp2RTRCMDZaXzhaVkxiWHhFem4zbDNRVdIBtgFBVV95cUxOYkZlZExhZW53UnJhNXA3YTEyX0xOenk3SWd0ZmhUNHBKbWRnUjMycjljS3RLamxGZzBvSkVMNzMwbXBPbm1yOXhLdWZEMFo4QUMzY2pyWS0xdlUzMVJOdWtjcnFoOXJQVERwUFF5cGlKSzJOcmhZUW1VcE1FcF9jb25BX1BaaXhKa2NxTGE1Y0xURENDV0p2ekRNWkFvaEIyZkNjZjlJYmFKU0gzMDN2eGJ3OWladw?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGdoVEViZnQwV0k1WkJfYXV3MGRkYTlENG0tcllSRzJpZGhnVjNLNDNSOEVfUXgwcTUyYjNhS0prQkljQjV3NEhhLUpsOEp3Sm8tZXBWeDBKYXJlbENkU3RZc2VlWjk5eWZhR1lmNVB6SldkcWFFVmNHUldLVW1abFVuRzVxNUZVWFE?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWGY1bjNLTXNaMGFkLXlldDRBZFZERXl6MFNLRXhqRUpzN2VlSFlqUVlGQVM5Q1R0d0QyNnhrX1BJQm1CcWJKbnZZcURfWHJMVTFrSkhHRnc4cnRBRk84QTIyMXNiUXlKVHdrT01uSDhMaVFjQjFiRTJfWDYxX1llMzlxSzcxbVpzcXJNb2xSSDUtNlJwODZTMUFyYUdYTDk4WE1CMFZ5YXFxN3M?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVBsRlItenRXMVlFMllDNGU3UVB6d2VFQjNJVGR0QklNakQxaW5jM1JVci1wVDFTN1JKbml2NEw2TkVPbVQyd3QwcklvR2xwcndTc1R6a0VUR0FkSkRjX2UwT00tcXJzeEhHZDBYeEhDUEZTbXQwWVBHaFhYSjRpcUVrMXlJSFVlbFBUbA?oc=5",
+   "d": "2026-12-07",
+   "w": "skip"
   }
  ]
 }
