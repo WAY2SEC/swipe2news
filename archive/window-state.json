@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T15:05:00+05:30",
+ "cutoff": "2026-12-07T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T21:05:00+05:30/2026-12-04T21:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 13:05. Feeds 21:17 IST (75/75 ok; 2865 uncovered, 878 TG/AP). add_repo tool not available; used existing clone. Published 2: Modi prays at Tirumala with Naidu and Pawan Kalyan (IANS via Social News XYZ 21:16; single, routine); Naidu urges One Nation One Election and national water grid at Tirupati meeting (Deccan Chronicle 18:20 + Hans India + TV9 Telugu; Naidu's delimitation claims left out). Duplicate: Amit Shah opens DGsP conference (covered). Skipped: banks raise lending rates (Siasat article dated 7 Oct 2026, old). Not opened/not found by search: Vemulawada temple review (The Hindu), Indiramma Rs 40,000 crore (The Hindu), Telangana economy Rs 17.82L crore (TOI), CBI Jet Airways chargesheet (DC), Krishna board committee meeting postponed (Disha). Not attempted (time): NIMS clinical trials workshop, Anantapur green cover, CSIR-IICT, Nelakondapalli SHG petrol bunk, Harish Rao case at OU PS (single, sensitive), Adibatla woman burnt (single, sensitive). District searches (Warangal, Nellore, Karimnagar, Siddipet, Guntur, Nalgonda, Kadapa) returned only tag pages - no new in-window items. build_previews index/lang/sitemap.xml changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T21:35:00+05:30/2026-12-04T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 06:35 IST. Feeds 14:44 IST (889 uncovered TG/AP). add_repo tool not available; used existing clone. Published 4: Adani Rs 1 lakh crore data-centre plan (NationPress 14:34; ANI/The Hawk pages not opened), MEIL Rs 27,100 crore agreements (Tribune/ANI 13:43 + Business Standard/Reuters), Adilabad RDO office items attached on court order (HMTV 12:29, single routine), ONGC chairman Sunil Kumar (Business Standard/Reuters 11:07). Skipped: 51 industrial parks (6 Dec news). Not opened: TTD notice to ASI on Tirumala inscriptions (Eenadu refuses fetch; ETV Bharat/Samayam not found by search). Not attempted this run: Telangana Nipah follow-ups, company bus overturn (Statesman, sensitive), Medchal teen death (single source), most of the uncovered backlog."
+  },
+  {
+   "window": "2026-12-07T15:05:00+05:30/2026-12-07T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 4,
+   "late": 4,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST. Feeds 15:22 IST (75/75 ok; 866 uncovered TG/AP, many already published under other links). add_repo tool not available; used existing clone. Feed-list URLs were refused by the fetcher (permission not granted in unattended run); only URLs returned by WebSearch could be opened, which cost ~5 min. Published 4 (all late-found): Medipally 16-year-old student found dead (Telangana Today 10:03 + UNI; sensitive, no names), Vizag's Janardhan Reddy 3 carrom world golds (TT 14:59, single routine), Bihar/Assam/Manipur ratify 132nd Amendment (Assam Tribune 13:58 + Jagran), Vande Bharat meals in fare on 39 trains (TT/IANS 14:35 + Assam Tribune, same wire). Not opened: India rebuts Pakistan on Babri at UN (Siasat), Sridhar Babu semiconductor fair-play demand (The Hindu, single), DRI PITNDPS detention (TT/DC, sensitive). Single source not published: brain-dead donor (Siasat). Not attempted: TGSRTC free bus for men, Inter first-year marks system, Sankranti holidays, AP Guntur-Nizampatnam highway, AP DSC dates, AP births report, district searches returned only tag pages."
   }
  ],
  "seen": [
@@ -8049,6 +8049,51 @@
    "url": "https://www.socialnews.xyz/2026/12/06/telangana-to-unveil-13-new-policies-51-industrial-parks-at-global-summit",
    "d": "2026-12-07",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/crime-telangana-student/268954",
+   "d": "2026-12-07",
+   "w": "2026-12-07T15:35"
+  },
+  {
+   "url": "https://telanganatoday.com/andhras-janardhan-reddy-scripts-history-with-three-gold-medals-at-carrom-world-championship",
+   "d": "2026-12-07",
+   "w": "2026-12-07T15:35"
+  },
+  {
+   "url": "https://assamtribune.com/assam/assam-becomes-2nd-state-to-ratify-constitution-132nd-amendment-bill-1623684",
+   "d": "2026-12-07",
+   "w": "2026-12-07T15:35"
+  },
+  {
+   "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-ratified-in-state-assemblies-bihar-mp-assam-andhra-maharashtra-women-quota-act-10338948",
+   "d": "2026-12-07",
+   "w": "2026-12-07T15:35"
+  },
+  {
+   "url": "https://telanganatoday.com/meals-default-on-39-vande-bharat-services",
+   "d": "2026-12-07",
+   "w": "2026-12-07T15:35"
+  },
+  {
+   "url": "https://assamtribune.com/business/meal-service-made-compulsory-on-39-vande-bharat-trains-1623686",
+   "d": "2026-12-07",
+   "w": "2026-12-07T15:35"
+  },
+  {
+   "url": "https://www.siasat.com/bihar-assembly-ratifies-132nd-constitutional-amendment-3595251/",
+   "d": "2026-12-07",
+   "w": "2026-12-07T15:35"
+  },
+  {
+   "url": "https://www.siasat.com/assam-assembly-ratifies-132nd-constitutional-amendment-3595285/",
+   "d": "2026-12-07",
+   "w": "2026-12-07T15:35"
+  },
+  {
+   "url": "https://www.siasat.com/inter-student-found-dead-in-pool-of-blood-at-medipally-home-3595263/",
+   "d": "2026-12-07",
+   "w": "2026-12-07T15:35"
   }
  ]
 }
