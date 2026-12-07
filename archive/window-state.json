@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T05:05:00+05:30",
+ "cutoff": "2026-12-07T05:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T11:35:00+05:30/2026-12-04T12:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 03:35. Feeds 11:42 IST (76/77 ok; Mana Telangana failing; 2957 events, 901 uncovered unseen since lookback start). add_repo tool not available; used existing clone; pages via web-fetch agent (direct feed URLs refused until found by domain-restricted search). Published 4: DGP conference opened by Amit Shah in Tirupati (AP7AM 12:02, single); AP SADAREM tests/98,976 certificates, ABHA link proposal (NewsMeter Telugu 11:20, single); markets rally after RBI hike (Telangana Today/IANS 11:33, single); India-US air passengers down to 2.6 lakh, DGCA data (Siasat 10:36, single). Updated existing Palnadu tiger card (10:05) with school holiday in Piduguralla and Machavaram mandals (AP7AM 11:11) - added point + srcs, headline unchanged. Duplicates: LB Nagar Rs 3.20 cr robbery (2 Dec card), AP panchayat NDA results (3 Dec card), Naidu blended finance (05:05 card), BRS office defacing (10:05 card), PM on women's quota (3 Dec card). Skipped: Tiruchanur Brahmotsavams (only pages of 28 Oct/21 Nov found - old), RBI net capital inflows (same RBI briefing; FPI figures inconsistent in source), Mehmood Ali on reservation (party reaction, one retrievable source). Not found by search: MK Moinuddin death (INDToday), CCMB TB protein and AP neuro-monitoring study (The Hindu - fetch refused), Venezuela Gonzalez return, Mahindra price rise, Shadnagar tiger (Prabha News), Yadadri betting case (Gulte). rotate_pics gave the SADAREM card e/senior-citizen-care (near miss; artv not edited by hand). No district searches this run. build_previews index/sitemap/lang changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T12:05:00+05:30/2026-12-04T12:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 15:35 IST. Feeds branch stale (00:24 IST, 75/75 ok; 2,810 uncovered, 884 TG/AP) - used it for events up to 00:24 plus search fallback (26 searches incl. 8 district searches). add_repo tool not available; used existing clone. Published 3 (fact): Nagarjuna Sagar car crash, 5 dead (Andhra Jyothy 04:02 + TV9 Telugu 23:12 + Andhra Prabha 23:17, confirmed, no names; district differs: AJ/Prabha Palnadu, TV9 Nalgonda - said so), more buses to Srisailam for last Karthika Monday (Deccan Chronicle 23:43, single), Gandhi Hospital outsourced staff protest day 5 (Deccan Chronicle 23:24, single). Single source, not published: Plateau (Nigeria) attacks, at least 72 dead per Amnesty (AP wire via ABC/KSAT; NBC refused by robots), Karimnagar Nipah scare (NT News only). Duplicates: 2,709 junior lecturer certificate check (published 3 Dec), passport fraud arrests (6 Dec), AP Assembly Dec 7 (5 Dec), summit opening previews. Not found by search: Waqf Board NEET/JEE coaching (Hindu), Hindustan Shipyard sites (ET Infra). Not opened: JVV data-centre pause (Hindu), Wanaparthy toddy chemicals (DC), Sakshi district items. Rebase conflict in web/news-sitemap.xml resolved by taking origin and rebuilding."
+  },
+  {
+   "window": "2026-12-07T05:05:00+05:30/2026-12-07T05:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 21:05 IST. Feeds 05:13 IST (76/77 ok; 2,879 uncovered, 958 TG/AP; 768 uncovered in lookback, 235 TG/AP). add_repo tool not available; used existing clone. Published 2 (fact): President Murmu winter sojourn Dec 18-24 (Deccan Chronicle 00:46, single), Hyderabad wrong-side driving 24,901 cases (Hans India 01:19 + NewsMeter, confirmed; outlets differ on period - said so). Duplicates: Nipah central team (already in Jagtial card), stroke care, Singareni women. Skipped as old (pages dated before lookback): PIB HDI (1 Dec), AP commercial tax (1 Dec), SC AP SEC list (Oct), cancer Aarogyasri data (May), Ayyappa devotees TN crash (24 Nov). Not found by search: Vellore devotees accident (Hindu), Vizianagaram girl murder (TOI), KRMB AP stand (TOI), Polavaram tribal road, APSCHE platform, Waqf coaching, Medak organ donation, Cyberabad home guards. District searches not run (feed list used)."
   }
  ],
  "seen": [
@@ -6903,6 +6903,51 @@
    "url": "https://abcnews.com/International/wireStory/72-people-killed-gunmen-simultaneous-attacks-north-central-138700687",
    "d": "2026-12-07",
    "w": "single"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/president-murmu-to-arrive-in-hyderabad-on-december-18-for-winter-sojourn-2011477",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/hyderabad-traffic-police-book-24901-for-wrong-side-driving-1149076",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/24901-traffic-violation-cases-in-7-days-hyderabad-police-intensify-wrong-side-driving-crackdown-780688",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-on-high-alert-after-nipah-case-centre-deploys-outbreak-response-team",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://dailypioneer.com/telangana/telangana-issues-nipah-virus-advisory-for-jagtial-district-centre-sends-outbreak-team",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-commercial-tax-collections-rise-33-to-rs5492-cr-in-nov-2009750",
+   "d": "2026-12-07",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/andhra-pradeshs-tax-collections-soar-33-in-november-1147666",
+   "d": "2026-12-07",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thenewsminute.com/telangana/women-bear-disproportionate-cancer-burden-in-telangana-aarogyasri-data-shows",
+   "d": "2026-12-07",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/national/womens-empowerment-will-propel-india-to-global-leadership-naidu-1148429",
+   "d": "2026-12-07",
+   "w": "skipped"
   }
  ]
 }
