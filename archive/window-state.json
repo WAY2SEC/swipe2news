@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T13:05:00+05:30",
+ "cutoff": "2026-12-07T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T19:05:00+05:30/2026-12-04T19:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 11:05. Feeds 19:32 IST (72/77 ok; 2707 uncovered, 907 TG/AP; ~70 first seen since 19:00 reviewed). add_repo tool not available; used existing clone. Feed URLs fetched directly fail (PROVENANCE_REQUIRED) - only search-returned URLs open. Published 3: HMWSSB tanker trips Nov 1.96 lakh, +133% (Telangana Today 19:02; single); TGCHE/GECF GEMS Summit at JNTU-H (Telangana Today 19:28; single); Koti govt ENT hospital NEXA cochlear implant on 2-year-old, child not named (NewsMeter 19:23; single). Duplicate: Andhra pacer Satyanarayana Raju 23-wicket SMAT record (Telangana Today/IANS + NewsBytes) - same match as existing 'Andhra in maiden SMAT final' card; not added. Not opened (search did not return URL): The Hindu Indiramma Rs 40,000 cr, SHG petrol bunk Nelakondapalli, Anantapur green cover, Kaddam paddy, Global Tribal Summit; Hindu AP Rs 32.49 lakh cr investments. Single source sensitive, not published: Poola Ravinder quits Congress with allegations (Telangana Today only); Hyderabad elderly woman burnt (TV9 only). No district searches this run. build_previews index/lang/sitemap.xml changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T19:35:00+05:30/2026-12-04T20:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 04:35 IST 7 Dec. Feeds 13:04 IST (75/77 ok; 921 uncovered TG/AP). add_repo tool not available; used existing clone. Published 2: Hemant Soren at Invest Telangana summit (Deccan Chronicle 12:03 + ThePrint/PTI + News Mill/ANI), EFLU weighs online classes over water shortage (Siasat 12:25, single routine). Old (opened pages published before lookback): AP stroke care hub-and-spoke six more hospitals (Hans 03:30, Pioneer 00:26; NIE 09:13 not opened), Singareni women's rescue team national title (DC 00:33; V6 10:26 not opened). Not verified: Revanth unveils 13 policies/51 parks (News Mill 6 Dec preview and Awaz/ANI only future tense) - needs post-event report. Duplicate: Nipah samples sent to Hyderabad (Siasat 09:14) - no substantial new development over Jagtial card. Not opened: Statesman Nipah central teams, The Hawk. Standard searches found nothing for AP AEE results (631 selected) and Tirumala SPF constable phone return - retry next run. Not worked for time: Rajnath DRDL/Raksha Expo, DRI mephedrone detention, men free bus fact-check, AP Assembly live broadcast, home guards housing, Komuravelli prasadam, Mahindra at summit."
+  },
+  {
+   "window": "2026-12-07T13:05:00+05:30/2026-12-07T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 05:05 IST. Feeds 13:11 IST (74/77 ok; 942 uncovered TG/AP). add_repo tool not available; used existing clone. WebFetch refused feed URLs not returned by WebSearch (permission/provenance), so most feed events could not be opened; only search-found pages read. Published 2: Mailardevpally phone-snatching knife attack (Telangana Today 08:59 + DC + HMTV), India rejects Pakistan's Reko Diq mine-attack allegation (Al Jazeera 7 Dec + AP/WRTV; claim). Skipped: Bilkis Bano SC order (only PTI copies opened: Siasat, DC - not independent; victim-naming safeguard), Israel kills Hamas military chief (AP 6 Dec 18:53 IST, before lookback; TT copy not opened), Medipally teen death (sensitive, not opened). Duplicate: Reko Diq attack itself (6 Dec card). Not opened: Sridhar Babu semiconductor (The Hindu), Indiramma insurance widows (Siasat), Dalit village head (Siasat), Kheer Bhawani visit, Guntur 150 e-buses, Dharmavaram lynching arrests, Harish Rao Siddipet, Pawan Kalyan appeal to TG Assembly, AP sarpanch training, gold price, cold wave 12 districts, DRI mephedrone detention, Tirumala SPF phone return. District searches (Nalgonda, Kurnool, Warangal, Visakhapatnam, Nizamabad, Tirupati, Karimnagar, Vijayawada) returned only tag/old pages."
   }
  ],
  "seen": [
@@ -7904,6 +7904,31 @@
    "url": "https://thenewsmill.com/2026/12/revanth-reddy-unveils-13-policies-at-invest-telangana-summit/",
    "d": "2026-12-07",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/youth-s-throat-slashed-in-phone-snatching",
+   "d": "2026-12-07",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/mobile-snatching-bid-turns-violent-youth-critically-injured-in-mailardevpally-2011536",
+   "d": "2026-12-07",
+   "w": "p"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
+   "d": "2026-12-07",
+   "w": "p"
+  },
+  {
+   "url": "https://www.siasat.com/sc-allows-bilkis-bano-to-join-convicts-bail-appeals-3595163/",
+   "d": "2026-12-07",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.local10.com/news/world/2026/12/06/israeli-strike-kills-hamas-military-chief-in-gaza/",
+   "d": "2026-12-07",
+   "w": "skip"
   }
  ]
 }
