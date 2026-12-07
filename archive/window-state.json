@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T22:35:00+05:30",
+ "cutoff": "2026-12-07T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T09:05:00+05:30/2026-12-05T09:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 2,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 7,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 01:05 IST. Feeds fresh (09:13 IST, 77/77 ok; 822 uncovered events in lookback, many 'covered' flags stale). add_repo/WebFetch tools not available; used existing clone and fetch helper. Published 2: Prakasam child-marriage-free action plan (Hans 05:04), Barrick Reko Diq mine hostages in Balochistan (ThePrint/Reuters 04:00 + Al Jazeera, sensitive, attributed to CM Bugti). Duplicates of published stories: TG SAFE 6 water units, NTR Vaidya Seva Rs 335 cr, Narsingi best police station, HMDA Urban Connect, Jadcherla children deaths, Srisailam items, Sabarimala (no fresh article found). Skipped as old (published 4 Dec): Singareni 1.21 lakh tonnes target (UNI/hindudayashankar 4 Dec 19:16), MY Bharat youth parliament (Hans 4 Dec 01:12), STPI IMAGE LAB (UNI 4 Dec), TGPSC AEE civil CV (1 Dec). Not surfaced by search: NIE Srisailam one crore footfall, NIE Rabi sowing, NIE Prakasam liquor sales, NIE Polavaram, Hyderabad Mail bird walk, NewsMeter RBL Bank order. SCMP refused."
-  },
   {
    "window": "2026-12-05T09:35:00+05:30/2026-12-05T10:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 14:05 IST. Feeds 22:14 IST (1386 uncovered in lookback, many 'covered' flags stale). add_repo tool not available; used existing clone (matched origin). Pages read through a fetch agent from extended-search links. Published 4: TG SAFE AMP injections Gadwal/Nagarkurnool (TT), Cyberabad/Malkajgiri fog advisory (TT), AP birth & death registration rules (The Hindu via KhanList copy), HSL Rs 32,000 cr two AP shipyards (PSU Watch, lbl claim). Duplicate: NRSC leopard (covered 6 Dec). Single source/not opened (left unseen for retry): Kandlakoya private bus overturn 1 dead (Disha refused, The Hindu not opened). Not found: Textile Policy 2.0 article, Amberpet temple theft. Not attempted: district searches, Textile Policy 2.0, foreign universities policy, aerospace policy, WOAH West Godavari, VIT-AP Guntur kits."
+  },
+  {
+   "window": "2026-12-07T22:35:00+05:30/2026-12-07T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 5,
+   "late": 5,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 1,
+   "gaps": "Lookback from 14:35 IST. Feeds 22:45 IST (73/77 ok; 1230 uncovered in lookback, 384 TG/AP, many 'covered' flags stale). add_repo tool not available; used existing clone (matched origin). Feed URLs can't be fetched directly (all 27 refused); pages read through a fetch agent from extended-search links only. Published 5: foreign universities policy (The Hindu via KhanList copy), School Education 10 MoUs (DC), High Court inter-courts T20 title (TT), U-13 state chess (TT), Vijay Merchant Trophy Hyderabad v Haryana (TT). Duplicates: EFLU online classes (covered 13:05), Global Summit police leave-early advisory (traffic curbs covered 12:35). Single source (not published, left unseen for retry): Medak farmer asks Rs 50,000/acre to stop paddy (TT; allegations against officials/government). Review: Madanapalle APSSDC job mela Dec 8 (Matrix News shows '1 hr ago' only; Sakshi Education refused, The Hindu not opened). Skipped: Khelo India torch rally Karimnagar (only copy opened was published 12:46, before lookback), BJP Nari Shakti Vandan Warangal (party event), Hans India 3 Dec preview (old). Not opened (no search link): Kandlakoya bus overturn, Amberpet temple theft arrest, Bhatti on BRS-Rajamouli, aerospace/SpaceTech policies, Seethakka, WOAH West Godavari, SCoR signalling Srikakulam, TTD-ASI inscriptions, Mee Bhoomi Anantapur Dec 9, tiger crossing near Nalgonda, Nigeria Ebola-free, Eisenkot coalition. Not attempted: district searches, India/world events. build_previews also rewrote index.html, en/, hi/, te/, sitemap.xml – not committed (task allows only news.json, archive, s, cards, web)."
   }
  ],
  "seen": [
@@ -8749,6 +8749,61 @@
    "url": "https://telanganatoday.com/leopard-remains-on-nrsc-campus",
    "d": "2026-12-07",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/banking-on-nep-2020-telangana-government-rolls-out-policy-to-attract-foreign-universities-at-2026-summit/article71787235.ece",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-signs-10-mous-to-bring-ai-lessons-jeeneet-prep-to-govt-schools-2011743",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-high-court-emerge-inter-courts-cricket-champions",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/saathvik-akshara-kalyani-emerge-under-13-champions",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-trail-haryana-by-91-runs-in-vijay-merchant-trophy",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/eflu-weighs-online-classes-for-next-semester-over-water-shortage-concerns-2011742",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/global-summit-police-urge-early-start-after-day-1-congestion-3595763/",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/global-summit-city-police-urge-attendees-to-leave-early-plan-travel-ahead-2011703",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://web.matrixnews.in/news/ppwxzii3fy2ac/19-companies-to-offer-jobs-at-madanapalle-recruitment-fair",
+   "d": "2026-12-07",
+   "w": "review"
+  },
+  {
+   "url": "https://hindudayashankar.com/education/khelo-india-torch-rally-held-in-karimnagar-town/",
+   "d": "2026-12-07",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/women-turn-out-for-nari-shakti-vandan",
+   "d": "2026-12-07",
+   "w": "skipped"
   }
  ]
 }
