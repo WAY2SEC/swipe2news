@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T22:05:00+05:30",
+ "cutoff": "2026-12-07T22:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T08:35:00+05:30/2026-12-05T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 6,
-   "late": 6,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 00:35 IST. Feeds fresh (08:44 IST, 77/77 ok; 750 uncovered events in lookback, 182 local). add_repo and direct WebFetch tools not available; used existing clone and a fetch helper. Published 6: Telangana Square/tourism Rs 6,805 cr proposals (Hans 06:00 + DC), auto/EV makers invited to Global Summit (Hans 02:00 + DC), Nagarkurnool free deworming for sheep and goats (HMTV 07:12), Sri Sathya Sai collector teaches Class 10 under Mission March-2027 (Hans 05:54), Anantapur 50% green cover target, 17 lakh saplings (Hans 05:56), US judge strikes down refugee detention policy (Business Standard/AP 07:24 + CTV). Duplicates of published stories: Andhra maiden SMAT final (TOI), AP deputy civic chief polls deferred (NIE/DC/Hans), DGP-IGP conference Tirupati (NTV), RGIA Raksha Expo flight alert (DC 4 Dec). Skipped as old: Quad CTWG Canberra (event 2-3 Dec), CIA AI breach report (Nov), TG child marriages (DC ~30 Nov). Not surfaced by search: NIE Rabi sowing slowdown, NIE Polavaram works, NIE Amanchi habeas corpus, TOI SIR 22% voter base, 10TV low-pressure rain forecast, V6 child-marriage hotspots. Search with allowed_domains was rejected by the proxy."
-  },
   {
    "window": "2026-12-05T09:05:00+05:30/2026-12-05T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 2,
    "review": 1,
    "gaps": "Lookback from 13:35 IST. Feeds 21:44 IST (76/77 ok; 1014 uncovered TG/AP, many 'covered' flags stale). add_repo tool not available; used existing clone. No direct WebFetch; pages read through a fetch agent from extended-search links. Published 7: Khanapur ganja 3 arrests (Andhra Prabha+HMTV), 6,000 EV charging stations by 2030 (ANI via Devdiscourse), Sircilla PACS committee (HMTV), Karimnagar police auction Dec 10 (HMTV), AP wildlife plan 108 vehicles (10TV), Deccan Fencing Club 11 medals (TT), Telangana Risers lose TPL final (TT+Pratidin Time; scores differ, both given). Single source (not published, left unseen for retry): Mulugu PS-limits car crash death (HMTV opened, Disha refused; district unclear), Bhatti on BRS-Rajamouli row (Siasat opened; The Hindu not opened). Review: Triphos Rs 500 cr AP battery MoU (Autocar Pro shows date only, no time; pv-magazine and BW not opened). Not attempted: district searches, Narayanpet student death, Koilkonda constituency demand, Kurnool-Kitakyushu, India/world events."
+  },
+  {
+   "window": "2026-12-07T22:05:00+05:30/2026-12-07T22:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 4,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 14:05 IST. Feeds 22:14 IST (1386 uncovered in lookback, many 'covered' flags stale). add_repo tool not available; used existing clone (matched origin). Pages read through a fetch agent from extended-search links. Published 4: TG SAFE AMP injections Gadwal/Nagarkurnool (TT), Cyberabad/Malkajgiri fog advisory (TT), AP birth & death registration rules (The Hindu via KhanList copy), HSL Rs 32,000 cr two AP shipyards (PSU Watch, lbl claim). Duplicate: NRSC leopard (covered 6 Dec). Single source/not opened (left unseen for retry): Kandlakoya private bus overturn 1 dead (Disha refused, The Hindu not opened). Not found: Textile Policy 2.0 article, Amberpet temple theft. Not attempted: district searches, Textile Policy 2.0, foreign universities policy, aerospace policy, WOAH West Godavari, VIT-AP Guntur kits."
   }
  ],
  "seen": [
@@ -8719,6 +8719,36 @@
    "url": "https://www.pratidintime.com/sports/north-east-heroes-win-taekwondo-premier-league-season-2-12874508",
    "d": "2026-12-07",
    "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/illegal-drug-stocks-seized-in-two-districts",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/winter-fog-raises-road-safety-concerns",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/health-department-revises-birth-and-death-registration-rules-in-ap/article71787884.ece",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://khanlist.com/story/health-department-revises-birth-and-death-registration-861abdc5",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://psuwatch.com/newsupdates/hsl-eyes-rs-32000-crore-expansion-in-andhra-pradesh-talks-with-italys-fincantieri",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/leopard-remains-on-nrsc-campus",
+   "d": "2026-12-07",
+   "w": "duplicate"
   }
  ]
 }
