@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-07.json
 
-**168 error(s), 7 warning(s)**
+**168 error(s), 8 warning(s)**
 
 ## Errors
 
@@ -178,6 +178,7 @@ Files: news.json, archive/2026-12-07.json
 ## Warnings
 
 - photo without verification status (imgver): యాదగిరిగుట్టకు పోటెత్తిన భక్తులు
+- 07.12.2026: e/software-work used 2× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/municipal-council-meeting used 5× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
