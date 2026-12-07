@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T09:05:00+05:30",
+ "cutoff": "2026-12-07T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T15:35:00+05:30/2026-12-04T16:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 07:35. Feeds 15:42 IST (76/77 ok; 2866 uncovered, 870 TG/AP; 123 first seen since 14:50 reviewed). add_repo tool not available; used existing clone. Published 3: BRS student/women's wing activists detained near Gandhi Bhavan (Telangana Today 15:34 + V6; confirmed; number detained not given; pic logo); footwear thrown at Jana Sena MLA's car, Lovapalem, Anakapalli (Namasthe Telangana 15:37 + V6 + Sakshi; confirmed; outlets differ on who protested – said so); Rs 45 crore ATC foundation at Kammeta, Chevella (HMTV 15:18 + V6; confirmed). Updated existing Odisha liquor card (_sid 18k0zgt): reports say 27 dead, official count 18 (Deccan Chronicle 15:25) or 21 (OdishaTV) – both given; no corr entry (new development, not a correction). Single source, not published: six detained under PD Act in Alwal minor assault case (Telangana Today 15:30); AP HC dismisses Vidadala Rajini plea on Chilakaluripet nomination records (Deccan Chronicle 15:27). Not opened: Amarinder Singh rejoins Congress (Statesman, ANI client error); Disha Daily pages client error. Not attempted (time): California floods (Guardian), RBI plastic currency note (Andhra Jyothy), AP 200-unit power scheme deadline (10TV), delimitation statements, Jubilee Hills land HC order (Samayam). No district searches this run. check_news moved 2 trimmed stories into archive/2026-12-03.json by pub date. build_previews index/lang/sitemap.xml changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T16:05:00+05:30/2026-12-04T16:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 00:35 IST 7 Dec. Feeds 08:43 IST (77/77 ok; 2,751 uncovered, 861 TG/AP; 781 uncovered in lookback, 196 TG/AP). add_repo tool not available; used existing clone. Published 6: AP Assembly/Council sessions start (Hans 04:45 + Pioneer), Adilabad fake social-welfare officer arrested (V6 08:19, police SP; Disha matched by headline only, page not opened), Revanth on Delimitation Bill at CLP (NewsMeter 08:26 + Morning Voice, claim), AP agriculture growth 10.14% per minister (Hans 03:45, single, claim), Lambasingi 10C cold (HMTV 08:21), Bay low to become depression (HMTV 07:47, forecast). Duplicates: Nipah advisory (Oneindia; same Jagtial advisory as 6 Dec card), Revanth Ambedkar tribute (V6; published 6 Dec), Palnadu tiger (articles dated 5 Dec, old). Old: Hans weather 2 Dec, TV9 Madanapalle job mela 6 Dec 06:55, NT tennikoit 6 Dec 19:11. Not opened (fetch refused): Guardian/Telangana Today Houthi strikes on Saudi, Telangana Today Hormuz tanker, The Hindu Nipah, Sakshi Education job mela, Disha. Not found by search: TOI KRMB, Samayam Tirumala ASI notice, NIE Prakasam ZP, NIE AP energy, Pioneer summit police, hockey."
+  },
+  {
+   "window": "2026-12-07T09:05:00+05:30/2026-12-07T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 6,
+   "late": 4,
+   "sensitive": 1,
+   "corrected": 1,
+   "duplicates": 4,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 01:05 IST 7 Dec. Feeds 09:19 IST (75/75 ok; 2,716 uncovered, 806 TG/AP; ~824 uncovered in lookback). add_repo tool not available; used existing clone. Published 6: Invest Telangana summit opens today, Rajnath to inaugurate (Asianet/ANI 09:30 + News Mill), Simhachalam Rs 500 Uttaradwara tickets Dec 20 (Hans 07:26), Sathupalli Nasha Mukt walk from Dec 15 (Hans 02:25), Bhadrachalam bus stand works for Pushkaralu (Hans 02:22), IRGC claims tanker blast near Hormuz (TT/IANS 08:38 + Hans + tafs, claim), Trump demands giant Fed cut (Al Jazeera, single). Corrected 1: Nagarjuna Sagar crash toll 5 -> 6 (V6, NT, Andhra Jyothy). Single source not published: Mailardevpally phone-snatching knife attack (Telangana Today 08:59 only). Conflict for owner: TGSRTC free summit buses - AJ/GoodReturns/TV9 say free for men on 140 Future City buses Dec 7-13; Telugu Post fact-check (09:03) quotes Miyapur depot manager: not free, ~100 buses, normal fares; Disha says TGSRTC denied (not opened). 5 Dec card 'Free buses to Global Summit' not changed. Duplicates: Nipah Jagtial samples (Siasat/DC/Hans; covered by 6 Dec card), AP first to ratify twin bills (09:05 AP Assembly card), passport fraud (published 6 Dec), Neuland subsidy (seen 4 Dec). Not opened: The Hindu Sridhar Babu semiconductor (fetch refused), Siasat/NBC Trump Fed, Disha. District searches: Kurnool, Warangal, Visakhapatnam, Tirupati, Khammam/Bhadradri, Nellore/Ongole, Mahabubnagar/Nalgonda, Nizamabad (few in-window results). Most lookback events not worked through."
   }
  ],
  "seen": [
@@ -7383,6 +7383,111 @@
    "url": "https://www.ntnews.com/warangal-rural/state-level-tennikoit-championships-held-with-enthusiasm-2578100",
    "d": "2026-12-07T09:05",
    "w": "old"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/rajnath-singh-to-inaugurate-invest-telangana-global-summit-2026-today-articleshow-zdqasv5",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/rajnath-singh-to-inaugurate-invest-telangana-global-summit-2026/",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/special-rs-500-tickets-for-simhachalam-uttaradwara-darshan-1149136",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/khammam/make-sathupalli-drug-free-constituency-kishan-reddy-1149093",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/khammam/inclusive-and-aesthetic-makeover-of-bhadradri-bus-station-underway-1149092",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/irgc-says-tanker-hits-mine-near-hormuz",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/international/violating-oil-tanker-explodes-after-hitting-mines-east-of-hormuz-strait-irgc-1149156",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://tafs.uz/en/2026/12/07/iran-says-tanker-hit-a-naval-mine-east-of-the-strait-of-hormuz",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/trump-presses-fed-for-a-big-rate-cut-3595005/",
+   "d": "2026-12-07",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/youth-s-throat-slashed-in-phone-snatching",
+   "d": "2026-12-07",
+   "w": "single"
+  },
+  {
+   "url": "https://www.siasat.com/nipah-alert-in-telangana-samples-from-jagtial-sent-to-hyderabad-3595015/",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/nipah-scare-2-samples-sent-to-hyd-tgana-issues-health-advisory-2011456",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/suspected-nipah-symptoms-trigger-alert-in-jagtial-1149061",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-set-to-become-first-state-to-ratify-two-landmark-bills-1149113",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.v6velugu.com/six-young-men-died-as-innova-car-crashes-into-hill-near-nagarjuna-sagar",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/guntur/nagarjuna-sagar-road-accident-six-youths-died-innova-car-bsb-1583268.html",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://ntnews.com/andhrapradesh-news/six-macherla-youths-killed-as-car-crashes-into-hill-near-nagarjuna-sagar-2578647",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.telugupost.com/factcheck/fake-news-alert-free-bus-travel-for-men-to-future-city-from-dec-7-is-not-true-1627200",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telugu.goodreturns.in/news/from-december-7-to-13-free-bus-travel-will-be-provided-for-men-on-the-special-buses-heading-to-futu-060853.html",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/semiconductor-projects-hijacked-to-bjp-ruled-states-telangana-minister-sridhar-babu-seeks-fair-play-in-ism-20/article71785637.ece",
+   "d": "2026-12-07",
+   "w": "not-opened"
   }
  ]
 }
