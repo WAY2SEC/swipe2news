@@ -1,6 +1,6 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 96 to fix · 0 to look at · 0 fixed automatically
+## news.json: 60 stories · 95 to fix · 0 to look at · 0 fixed automatically
 - ERROR: #1 "మహిళా కోటాపై ఏపీ తీర్మానం": hi headline "आंध्र सदन में महिला कोटा प्रस्ताव" is too long for ONE line (363px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "పల్నాడు పులి అభయారణ్యంలోకి": hi headline "पलनाडु का बाघ रिज़र्व में पहुंचा" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #3 "ఫోన్ బదులు రాయి: డబ్బు వాపసు": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
@@ -37,7 +37,6 @@
 - ERROR: #23 "ఆదిలాబాద్‌లో నకిలీ అధికారి అరెస్ట్": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #23 "ఆదిలాబాద్‌లో నకిలీ అధికారి అరెస్ట్": en headline "Fake officer held in Adilabad" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #23 "ఆదిలాబాద్‌లో నకిలీ అధికారి అరెస్ట్": hi headline "आदिलाबाद में फर्जी अफसर गिरफ्तार" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #24 "మహిళా కోటాపై ఏపీ తీర్మానం": hi headline "आंध्र सदन में महिला कोटा प्रस्ताव" is too long for ONE line (363px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #25 "ఏపీ వ్యవసాయ వృద్ధి 10.14 శాతం": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #27 "అల్పపీడనం బలపడింది, వానల్లేవు": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #28 "కొంపల్లి వద్ద బోల్తా పడిన బస్సు": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
@@ -100,7 +99,7 @@
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 2 story(ies), e.g. "గ్లోబల్ సమ్మిట్‌లో ఫార్మాకు పెద్దపీట". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
-## archive/2026-12-07.json: 51 stories · 80 to fix · 0 to look at · 0 fixed automatically
+## archive/2026-12-07.json: 51 stories · 79 to fix · 0 to look at · 0 fixed automatically
 - ERROR: #1 "మహిళా కోటాపై ఏపీ తీర్మానం": hi headline "आंध्र सदन में महिला कोटा प्रस्ताव" is too long for ONE line (363px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "పల్నాడు పులి అభయారణ్యంలోకి": hi headline "पलनाडु का बाघ रिज़र्व में पहुंचा" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #3 "ఫోన్ బదులు రాయి: డబ్బు వాపసు": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
@@ -137,7 +136,6 @@
 - ERROR: #23 "ఆదిలాబాద్‌లో నకిలీ అధికారి అరెస్ట్": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #23 "ఆదిలాబాద్‌లో నకిలీ అధికారి అరెస్ట్": en headline "Fake officer held in Adilabad" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #23 "ఆదిలాబాద్‌లో నకిలీ అధికారి అరెస్ట్": hi headline "आदिलाबाद में फर्जी अफसर गिरफ्तार" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #24 "మహిళా కోటాపై ఏపీ తీర్మానం": hi headline "आंध्र सदन में महिला कोटा प्रस्ताव" is too long for ONE line (363px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #25 "ఏపీ వ్యవసాయ వృద్ధి 10.14 శాతం": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #27 "అల్పపీడనం బలపడింది, వానల్లేవు": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #28 "కొంపల్లి వద్ద బోల్తా పడిన బస్సు": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
