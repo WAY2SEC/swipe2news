@@ -178,8 +178,8 @@ Files: news.json, archive/2026-12-07.json
 ## Warnings
 
 - photo without verification status (imgver): యాదగిరిగుట్టకు పోటెత్తిన భక్తులు
+- 07.12.2026: e/municipal-council-meeting used 5× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
-- 07.12.2026: e/municipal-council-meeting used 4× (no similar picture left in the library – consider adding one)
 - 07.12.2026: ap-visakhapatnam used 2× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
