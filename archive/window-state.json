@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T05:35:00+05:30",
+ "cutoff": "2026-12-07T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T12:05:00+05:30/2026-12-04T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 04:05. Feeds 12:18 IST (75/75 ok; 2914 events, 920 uncovered unseen since lookback start). add_repo tool not available; used existing clone; pages via web-fetch agent. Published 2: PM Modi Tirupati roadshow + Nari Shakti Harathi meeting at Daminedu (Telangana Today/IANS 12:11, single); HYDRAA Sunnam Cheruvu restored, CM to open Dec 5 (Siasat 12:15, single). Updated Odisha Balasore liquor card (09:05): toll 18, 50+ treated (Siasat/PTI 12:05; _sid kept). Duplicates: Anaparthi trains halt (3 Dec 23:05 card), Buildox RERA fines (3 Dec 05:05 card), Kamareddy wife killing (3 Dec 14:35 card), Vaartha East Godavari trains. Not opened (no article URL found by search; Google News links only): AP Assembly from Dec 7 (NewsBytes/Eenadu), TG KGBV 501 posts (Education Times), Rajini HC plea (NIE/TOI), AP 490 doctors late-attendance notices (Samayam), Christmas special trains (News18 Telugu), north Telangana cold (Vaartha), Indrajaal Ranger (ETV), digital ration cards (Sakshi). No district searches this run. build_previews index/lang/sitemap.xml changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T12:35:00+05:30/2026-12-04T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 21:05 IST. Feeds 05:13 IST (76/77 ok; 2,879 uncovered, 958 TG/AP; 768 uncovered in lookback, 235 TG/AP). add_repo tool not available; used existing clone. Published 2 (fact): President Murmu winter sojourn Dec 18-24 (Deccan Chronicle 00:46, single), Hyderabad wrong-side driving 24,901 cases (Hans India 01:19 + NewsMeter, confirmed; outlets differ on period - said so). Duplicates: Nipah central team (already in Jagtial card), stroke care, Singareni women. Skipped as old (pages dated before lookback): PIB HDI (1 Dec), AP commercial tax (1 Dec), SC AP SEC list (Oct), cancer Aarogyasri data (May), Ayyappa devotees TN crash (24 Nov). Not found by search: Vellore devotees accident (Hindu), Vizianagaram girl murder (TOI), KRMB AP stand (TOI), Polavaram tribal road, APSCHE platform, Waqf coaching, Medak organ donation, Cyberabad home guards. District searches not run (feed list used)."
+  },
+  {
+   "window": "2026-12-07T05:35:00+05:30/2026-12-07T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 1,
+   "published": 1,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 7,
+   "review": 0,
+   "gaps": "Lookback from 21:35 IST. Feeds 05:44 IST (77/77 ok; 2,823 uncovered, 920 TG/AP; 717 uncovered in lookback, 187 TG/AP). add_repo tool not available; used existing clone. Published 1 (fact): single-name ration cards left out of Indiramma life insurance (Deccan Chronicle 01:17, single, no private person named). Duplicate: Global Summit opening preview (Siasat 22:16; 13 policies/51 parks already published). Skipped as old (pages dated before lookback): AP-TG Sagar water row/KRMB Dec 7 meet (DC 5 Dec), Indiramma one cover per card (DC 21 Nov), EV/battery investments (DC 5 Dec), Adilabad cold wave (DC 20 Nov), Ponguleti Davos platform (DC 30 Nov), Karimnagar dumping yard (DC 10 Nov), AP Cabinet Rs 36,000 cr (Hans 28 Nov). Not opened: DC KRMB panel meet page (fetch refused). Not found by search: Rayalaseema automotive hub (News18 Telugu), KRMB AP stand (TOI), Bhadradri DPRO surrender (Hindu), Karimnagar dumping yard blame game (DC), Adilabad cold winds (Andhra Jyothy), Home Guards day (Sakshi), Medak organ donation (Telangana Today). District searches not run (feed list used)."
   }
  ],
  "seen": [
@@ -6948,6 +6948,46 @@
    "url": "https://www.thehansindia.com/news/national/womens-empowerment-will-propel-india-to-global-leadership-naidu-1148429",
    "d": "2026-12-07",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/single-name-ration-cards-kept-out-of-indiramma-life-insurance-2011485",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/from-openai-to-nvidia-telangana-bets-big-on-global-investments-at-summit-3594940/",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-tg-sagar-water-row-only-mutual-consent-can-resolve-tangle-2011181",
+   "d": "2026-12-07",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/guidelines-stipulate-one-indiramma-insurance-cover-per-ration-card-2006713",
+   "d": "2026-12-07",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/cold-wave-grips-erstwhile-adilabad-dist-as-mercury-dips-to-10c-2006445",
+   "d": "2026-12-07",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-aims-to-create-its-own-davos-platform-ponguleti-2009445",
+   "d": "2026-12-07",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/karimnagar-dumping-yard-issue-takes-political-colour-2003312",
+   "d": "2026-12-07",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-cabinet-clears-rs-36000-crore-investments-plans-1146435",
+   "d": "2026-12-07",
+   "w": "old"
   }
  ]
 }
