@@ -4624,6 +4624,21 @@ function alertInvite(){
   $('alertCard').hidden = false;
 }
 setTimeout(alertInvite, 60000);
+/* owner 7 Dec 2026 (Nipah alert): ask every Telugu reader who has not turned alerts on – once, 5 s after opening, even if they said "later" before */
+(function(){ try{
+  const K='alertCamp20261207';
+  if(store.get(K,0)) return;
+  setTimeout(function(){ try{
+    if(LG()!=='te') return;
+    const granted='Notification' in window && Notification.permission!=='default';
+    if(!pushOK || granted) return;
+    if(!$('sheet').hidden || !$('installBar').hidden){ setTimeout(arguments.callee,8000); return; }
+    store.set(K,Date.now()); alertInvite.done=1; promptTexts();
+    const p=$('alertCard').querySelector('p'); if(p) p.textContent='నిపా వంటి ముఖ్యమైన ఆరోగ్య అలర్ట్‌లు, మీ ఊరి వార్తలు వెంటనే మీ ఫోన్‌కు రావాలంటే అలర్ట్‌లు ఆన్ చేయండి.';
+    $('alertCard').hidden=false;
+    try{ if(window.gtag) gtag('event','alert_campaign_show',{c:K}); }catch(e){}
+  }catch(e){} }, 5000);
+}catch(e){} })();
 </script>
 <script>try{document.querySelectorAll('img.wgreet').forEach(function(i){if(Date.now()<new Date(i.dataset.until).getTime()){i.src=i.dataset.src;i.hidden=false}})}catch(e){}</script>
 <script>
