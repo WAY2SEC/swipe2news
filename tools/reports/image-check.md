@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-07.json
 
-**168 error(s), 11 warning(s)**
+**168 error(s), 12 warning(s)**
 
 ## Errors
 
@@ -179,9 +179,10 @@ Files: news.json, archive/2026-12-07.json
 
 - photo without verification status (imgver): తెలంగాణలో నిపా: కేంద్ర బృందం
 - photo without verification status (imgver): యాదగిరిగుట్టకు పోటెత్తిన భక్తులు
+- 07.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
+- 07.12.2026: e/rural-sports-ground used 5× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/community-police-meeting used 4× (no similar picture left in the library – consider adding one)
-- 07.12.2026: e/rural-sports-ground used 4× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/flyover-construction used 2× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/software-work used 2× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
