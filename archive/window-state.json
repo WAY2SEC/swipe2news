@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T14:35:00+05:30",
+ "cutoff": "2026-12-07T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T20:35:00+05:30/2026-12-04T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 12:35. Feeds 20:44 IST (77/77 ok; 2875 uncovered, 925 TG/AP; 75 first seen since 20:05 reviewed). add_repo tool not available; used existing clone. Feed URLs can't be fetched directly (only search-result URLs), which cost one round. Published 2: CMC razes 66 of 77 buildings in Ayyappa Society, Madhapur (Telangana Today 20:17 + NTV Telugu 15:10); Karur Vysya Bank Rs 45 crore office in Amaravati Financial District, land registered (Deccan Chronicle 20:25; single, routine). Duplicates: tiger crosses Krishna into Palnadu (Telangana Today 20:20 / South First - same event as 10:05 card); Revanth to open Sunnam Cheruvu (The Hindu - covered 12:35). Not opened (search did not return the article, or site refused): Hyderabad police to auction 1,639 vehicles, Konark Express 10 kg ganja, Srisailam EO relieved, AP NMMS exam Dec 13 (all The Hindu); US November jobs -6,000 (BBC; NBC robots, Morningstar error). Not attempted (time): graduate MLC enrolment deadline Dec 10 (Disha), DSC-2026 schedule (Disha), Singareni worker's daughter Civils rank 55 (Mana Telangana), India HDI 0.700 (News On AIR), India rejects Bangladesh allegations (The Hindu), CBI chargesheet Jet Airways (Siasat), PJTAU VC NHRC complaint (The Hindu, sensitive), elderly woman killed near Hyderabad (V6, single, sensitive). No district searches this run. build_previews index/lang/sitemap.xml changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T21:05:00+05:30/2026-12-04T21:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 06:05 IST. Feeds 14:12 IST, only 10/77 feeds ok (Eenadu, Sakshi, TV9, NTV, V6, The Hindu, DC, TT, Siasat, PIB and most district feeds failing). add_repo tool not available; used existing clone. Published 3: KTR alleges Six Guarantees file stolen (Telangana Today 13:49 + NationPress 13:38; claim), Governor launches Armed Forces Flag Day fund drive (TT 14:12, single routine), more mandals to be declared drought-hit (NewsBytes 14:06 single; The Hindu 14:04 not opened). Single source (sensitive, not published): Siddipet Bolero overturn 2 migrant workers dead (TT 13:55), Medak man's organ donation after road accident (Siasat 13:42). Old: CENTCOM F-16 incorrect targeting (Fox 6 Dec 19:34 IST, before lookback; TT 08:21 not opened). Not worked for time: SC Maatrubhumi song plea, ONGC chairman, Bihar ratifies 132nd amendment, OU Nipah expert, TPCC chief to ministers, berry-picking."
+  },
+  {
+   "window": "2026-12-07T14:35:00+05:30/2026-12-07T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 4,
+   "late": 4,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 06:35 IST. Feeds 14:44 IST (889 uncovered TG/AP). add_repo tool not available; used existing clone. Published 4: Adani Rs 1 lakh crore data-centre plan (NationPress 14:34; ANI/The Hawk pages not opened), MEIL Rs 27,100 crore agreements (Tribune/ANI 13:43 + Business Standard/Reuters), Adilabad RDO office items attached on court order (HMTV 12:29, single routine), ONGC chairman Sunil Kumar (Business Standard/Reuters 11:07). Skipped: 51 industrial parks (6 Dec news). Not opened: TTD notice to ASI on Tirumala inscriptions (Eenadu refuses fetch; ETV Bharat/Samayam not found by search). Not attempted this run: Telangana Nipah follow-ups, company bus overturn (Statesman, sensitive), Medchal teen death (single source), most of the uncovered backlog."
   }
  ],
  "seen": [
@@ -8009,6 +8009,46 @@
    "url": "https://www.siasat.com/us-aircraft-targeted-own-f-16-near-strait-of-hormuz-centcom-3595085/",
    "d": "2026-12-07",
    "w": "old"
+  },
+  {
+   "url": "https://www.nationpress.com/all/adanis-indian-rupee1-lakh-crore-telangana-data-bet",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aninews.in/news/business/adani-group-plans-rs-1-lakh-crore-investment-in-telangana-data-centres-over-five-years-jeet-adani20261207140541/",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/clean-energy/meil-group-commits-rs-27100-crore-across-four-initiatives-at-invest-telangana-summit",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.business-standard.com/companies/news/meil-to-invest-27-100-crore-in-telangana-across-clean-energy-ev-projects-126120700533_1.html",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/court-seizes-adilabad-rdo-office-assets-and-vehicles-over-land-dues-221756",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/court-staff-seize-adilabad-rdo-office-properties-over-40-year-land-delay-221758",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.business-standard.com/companies/news/ongc-appoints-sunil-kumar-as-chairman-to-replace-arun-kumar-singh-126120700266_1.html",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.socialnews.xyz/2026/12/06/telangana-to-unveil-13-new-policies-51-industrial-parks-at-global-summit",
+   "d": "2026-12-07",
+   "w": "skipped"
   }
  ]
 }
