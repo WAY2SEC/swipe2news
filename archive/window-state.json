@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T21:05:00+05:30",
+ "cutoff": "2026-12-07T21:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T07:35:00+05:30/2026-12-05T08:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 7,
-   "late": 7,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 23:35. Feeds fresh (07:41 IST, 76/77 feeds ok, UN News failing; 726 uncovered events in lookback, 167 local). add_repo tool not available; used existing clone. Published 7: Krishna board letter on Sagar water (V6 06:25), AP first in utility-led rooftop solar (Andhra Jyothy 06:20 + AP7AM), Karimnagar resurvey by Dec 25 (HMTV 07:19 + Andhra Jyothy), HNSS canal inspection Annamayya (Hans 05:36), Global Summit pharma expo/2,100-acre life sciences zone (DC 00:25 + Hans), Eturnagaram worker rescued from pit (NewsMeter 06:52 + Eenadu, sensitive, not named), US F-16 down near Hormuz (The National + Air & Space Forces + WKRC/AP, sensitive, cause stated as unknown). Duplicate: Annaram leopard (same sighting as Shadnagar story of 4 Dec). Skipped as old: Khelo India torch relay (1-2 Dec), Krishna-river tiger (AJ 4 Dec 00:30), Palnadu school holiday (4 Dec 11:11), Oneindia general coaches (Jan 2025), UNESCO tentative list (Sept). Not opened: AP DSC exams from Dec 26 (Disha, Sakshi Education refused; The Hindu not surfaced), Eenadu 4-train general coaches (robots), Disha Annaram, Axios/The Hill. Not attempted: child-marriage hotspots (V6, search did not surface it), most Sakshi/Andhra Jyothy/Eenadu district items."
-  },
   {
    "window": "2026-12-05T08:05:00+05:30/2026-12-05T08:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 12:35 IST. Feeds 20:46 IST (77/77 ok; 1043 uncovered TG/AP). add_repo tool not available; used existing clone. Feed URLs refused by WebFetch (permission not answered, unattended); standard WebSearch did not index today's articles, extended WebSearch did, so stories were read only from extended-search result pages. Published: KRMB Sagar 4.4 tmc each (10TV+V6), TTD firewall (Oneindia+NewsBytes), Medchal flyovers (TT), Kannepalli gambling arrests (TT). Duplicate: Nipah 350 contacts (already in Jagtial toddy card). Skipped as old: Kadapa hospital AC blast (5 Dec), SCCL felicitation of UPSC ranker (ap7am 5 Dec), Madanapalle job mela (TV9/Vaartha 6 Dec). Not opened (left for next run): Green Data Centres Policy (The Hindu; only an aggregator copy opened), Kurnool-Kitakyushu eco-town, TTD halts ASI inscription copying, Padmavathi Brahmotsavam day 2, IndiGo Riyadh/Dammam cancellations."
+  },
+  {
+   "window": "2026-12-07T21:05:00+05:30/2026-12-07T21:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 6,
+   "late": 6,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 13:05 IST. Feeds 21:21 IST (68/75 ok; 949 uncovered TG/AP, many 'covered' flags stale). add_repo tool not available; used existing clone. Published 6 (all late-found): TGSRTC no free summit bus for men (fact-check, NewsMeter+TeluguPost), Green Data Centres Policy 2027-31 (The Hindu 17:09, read via KhanList copy), CRRI-GVMC/VMRDA MoUs (DC/PTI), TTD staff return Rs 11 lakh jewellery (Andhra Prabha+TTD), Sunnipenta co-op store fire (HMTV), IndiGo Riyadh/Dammam till Dec 31 (Siasat). Duplicate: Rs 10,000 cr El Nino plan (announced 28 Nov, already covered). Skipped: S&P FY28 7.2% (FPJ only updated 11:41, before lookback; ANI not opened), Naidu Anantapur Dec 9 tour (Hans 02:00, before lookback), Tadbund graveyard NH-44 (single source, religious-sensitive). Not opened: SpaceTech 1,500 MSMEs (ratednews refused), AP natural farming award (ratednews refused). Not attempted: district searches, Kurnool-Kitakyushu, School Education MoUs, Ootkur student death, Kadapa Bolero crash (single source)."
   }
  ],
  "seen": [
@@ -8632,6 +8632,41 @@
   },
   {
    "url": "https://vaartha.com/job-alerts/madanapalle-job-mela-2026-apssdc-jobs/815355/",
+   "d": "2026-12-07",
+   "w": "skipped"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/no-free-bus-services-for-men-to-telangana-summit-in-bharat-future-city-tgsrtc-clarifies-780814",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-unveils-green-data-centre-policy-with-incentives-ranging-from-050-paise-to-1-per-unit/article71786789.ece",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://prabhanews.com/tirumala-housekeeping-staff-honesty-11-lakh-jewellery-return/",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kurnool/major-fire-breaks-out-at-cooperative-store-in-sunnipenta-221966",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/indigo-extends-flight-cancellations-to-riyadh-dammam-3595708/",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.freepressjournal.in/business/sp-lifts-indias-fy28-gdp-growth-forecast-to-72-banking-sector-set-to-ride-economic-momentum",
+   "d": "2026-12-07",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/mod-seeks-tadbund-graveyard-land",
    "d": "2026-12-07",
    "w": "skipped"
   }
