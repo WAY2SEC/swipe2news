@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-07T13:35:00+05:30",
+ "cutoff": "2026-12-07T14:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-04T19:35:00+05:30/2026-12-04T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 4 Dec 11:35. Feeds 19:49 IST (76/77 ok; 2853 uncovered, 956 TG/AP; 56 first seen since 19:15 reviewed). add_repo tool not available; used existing clone. Published 4: Srihari reviews Khelo India Youth Games arrangements at Secretariat (Siasat 19:15; single; The Hindu 19:28 same event not opened); India ODI squad for Sri Lanka series (Telangana Today/IANS 19:34; single; T20I squad not written - no opened source); Parliament winter session likely Dec 21-30 (Business Upturn 19:58 + Free Press Journal + The Week; lbl claim - outlets differ on whether dates are announced, no official notice quoted; prorogation on Dec 4 announced by Rijiju); India-Angola 7 MoUs after 2nd JCM (IANS 18:53 + Hans India/IANS; single agency, from Jaishankar X post; late-found). Skipped: UNI Khelo India item (17 Nov, old); Outlook squad live blog (pre-announcement). Not found by search: NMMS exam Dec 13 hall tickets (Disha), Vemulawada temple EO takes charge (Namasthe Telangana), Kishan Reddy women's quota resolution / Youth Congress protest at Telangana Bhavan (The Hindu), OECD India growth 7.5% (Policy Edge). Not attempted (time): Hindu Indiramma Rs 40,000 cr, SHG petrol bunk Nelakondapalli, Anantapur green cover, AP Rs 32.49 lakh cr investments, Uttam Achampet visit, Harish Rao OU PS case (BigTV single, sensitive), BJP MLA anticipatory bail (Siasat, sensitive), YSRCP appointments, tanker fire off UAE. No district searches this run. build_previews index/lang/sitemap.xml changes reverted per task file list."
-  },
   {
    "window": "2026-12-04T20:05:00+05:30/2026-12-04T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 05:05 IST. Feeds 13:11 IST (74/77 ok; 942 uncovered TG/AP). add_repo tool not available; used existing clone. WebFetch refused feed URLs not returned by WebSearch (permission/provenance), so most feed events could not be opened; only search-found pages read. Published 2: Mailardevpally phone-snatching knife attack (Telangana Today 08:59 + DC + HMTV), India rejects Pakistan's Reko Diq mine-attack allegation (Al Jazeera 7 Dec + AP/WRTV; claim). Skipped: Bilkis Bano SC order (only PTI copies opened: Siasat, DC - not independent; victim-naming safeguard), Israel kills Hamas military chief (AP 6 Dec 18:53 IST, before lookback; TT copy not opened), Medipally teen death (sensitive, not opened). Duplicate: Reko Diq attack itself (6 Dec card). Not opened: Sridhar Babu semiconductor (The Hindu), Indiramma insurance widows (Siasat), Dalit village head (Siasat), Kheer Bhawani visit, Guntur 150 e-buses, Dharmavaram lynching arrests, Harish Rao Siddipet, Pawan Kalyan appeal to TG Assembly, AP sarpanch training, gold price, cold wave 12 districts, DRI mephedrone detention, Tirumala SPF phone return. District searches (Nalgonda, Kurnool, Warangal, Visakhapatnam, Nizamabad, Tirupati, Karimnagar, Vijayawada) returned only tag/old pages."
+  },
+  {
+   "window": "2026-12-07T13:35:00+05:30/2026-12-07T14:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 05:35 IST. Feeds 13:47 IST (858 uncovered TG/AP). add_repo tool not available; used existing clone. Published 2: Rajnath opens SRIJAN missile start-up village in Hyderabad (IANS 13:58, single routine; PIB release PRID 2346487 not opened), Telangana Thalli statue unveiled at summit venue (ThePrint/PTI 11:45 + Siasat 11:48). Duplicates of existing cards: Macherla youths crash near Sagar, Naidu 1995 women's quota remark, Pithapuram site rights, Indiramma insurance single-name cards. Old: Syed Mushtaq Ali final Baroda beat Andhra (ANI 6 Dec 20:44). Not verified: men free bus fact-check - Telugupost says false quoting an unnamed depot manager while ap7am/Vaartha/GoodReturns say special summit buses are free; no TGSRTC notice found - needs official source. Not opened: Deccan Herald (statue), Newstrack (DRDL). Not worked for time: AP Assembly live broadcast, DRI mephedrone detention, Mahindra at summit, cold wave 12 districts, district items (home guards day, Ambedkar tributes)."
   }
  ],
  "seen": [
@@ -7929,6 +7929,41 @@
    "url": "https://www.local10.com/news/world/2026/12/06/israeli-strike-kills-hamas-military-chief-in-gaza/",
    "d": "2026-12-07",
    "w": "skip"
+  },
+  {
+   "url": "https://ianslive.in/rajnath-singh-unveils-drdo-missile-start-up-hub-srijan--20261207135325",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://english.punjabkesari.com/india/rajnath-singh-unveils-drdo-missile-start-up-hub-srijan",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://theprint.in/india/cm-reddy-inaugurates-telangana-thalli-statue-at-invest-telangana-global-summit-venue/3119531/",
+   "d": "2026-12-07",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-investment-global-summit-2026-live-updates-3595121/",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-indiramma-insurance-scheme-widows-at-risk-of-exclusion-3595138/",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://thesouthfirst.com/andhrapradesh/andhra-assembly-takes-up-delimitation-bills-naidu-recalls-his-1995-resolution-for-womens-quota/",
+   "d": "2026-12-07",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.aninews.in/news/sports/cricket/baroda-beat-andhra-by-seven-wickets-to-win-their-3rd-syed-mushtaq-ali-trophy20261206204431/",
+   "d": "2026-12-07",
+   "w": "skipped"
   }
  ]
 }
