@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T13:05:00+05:30",
+ "cutoff": "2026-12-08T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T17:05:00+05:30/2026-12-05T17:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 6,
-   "late": 1,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 09:05 IST. Feeds fresh (17:19 IST, 74/75 ok; 2857 uncovered, 963 TG/AP). add_repo tool not available; used existing clone and web-fetch helper. Published 6: Global Summit traffic diversions Dec 7-9 (NewsMeter 16:39 + Siasat + Hyderabad Mail), Khairatabad bypoll HC order reserved (V6 09:21 + Mana Telangana, late-found), RJD to expel 3 MPs incl. Misa Bharti (Business Standard/PTI 16:38 + Siasat + NationPress, lbl claim), Hyderabad Book Fair Dec 18-28 (DC 16:51, single routine; stall count conflicts in article so left out), AP-TG special trains (Oneindia Telugu 17:00, single routine; headline says 15 trains, only 4 listed, so no count), Sircilla 63 child labourers freed (HMTV 17:09, single routine). Single source (sensitive, held): Kadapa Vallur mandal family of three suicide (BigTV 17:33; Eenadu refuses fetch, no 2nd outlet opened); BRS statewide protests day 2 / Aroori Ramesh detained (Telangana Today only). Duplicates: Kishan Reddy (The Hindu), SMAT final Andhra (published 4 Dec). Skipped: Srikakulam student death (Vaartha only, sensitive, not searched further). Not searched: Uttam water-share remarks, Mohan Babu-Modi meeting, Kodad stabbing, APTRANSCO BESS tender, BITS startup app (not found), MI6 AI warning, sailors stranded in Egypt."
-  },
   {
    "window": "2026-12-05T17:35:00+05:30/2026-12-05T18:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 04:35 IST 8 Dec. Feeds 12:46 IST (76/77 ok; 1123 uncovered in lookback). add_repo tool not available; used existing clone. Published 1: Pochampally Ikat-Eri silk MoU (NationPress 10:46 + The Hindu 12:08 via KhanList relay). Skipped: APPSC DIET 160 posts (HT 09:05 not opened; only Oct pages found), Mike Waltz press secretary (named 5 Dec, stale), Telangana summit Rs 5.75 lakh cr (MillenniumPost page is Dec 2025, stale). Not opened: The Hindu Eri silk & grassroots innovation, Siasat Union Bank (PROVENANCE_REQUIRED on feed URLs not returned by search); Vizag MV Maa museum, Khammam seed fairs, Nizamabad panchayat buildings (Google News links only, not found by search). Town/district searches returned only tag pages."
+  },
+  {
+   "window": "2026-12-08T13:05:00+05:30/2026-12-08T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 5,
+   "late": 4,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 05:05 IST 8 Dec. Feeds 13:15 IST (69/75 ok; 784 uncovered TG/AP in 36h). add_repo tool not available; used existing clone. Published 5: Utkoor student chokes on chapati (V6 07:53 + HMTV + TV9; no name), Mahabubabad Gangaram son accused of killing father/burying in NREGA pit (NewsMeter 09:43 + HMTV; claim; outlets differ on where he died), 31 Kakinada fishermen held in Gahirmatha (DC 10:55 + OMMCOM + Pragativadi; boats 4 vs 3 noted), Sankranti school holidays AP Jan 11-17 / TG Jan 13-17 (DC 13:21 + CareerIndia), DoT SIM-binding for WhatsApp/Telegram from Jan 1 (TT/IANS 12:27 + National Herald; single). Skipped single source: Raikal nala HC PIL naming firm (Siasat 13:08 only), Nestle ransomware claim (Siasat/IANS only, Le Temps not opened), Sridhar Babu Rs 2.56 lakh cr (DC page not found by search). Not opened: Le Temps, Sakshi Education, Disha Daily (fetch errors)."
   }
  ],
  "seen": [
@@ -7309,6 +7309,91 @@
    "url": "https://www.siasat.com/union-bank-loses-mans-property-papers-told-to-pay-rs-2-15l-3596011/",
    "d": "2026-12-08",
    "w": "notopened"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-intermediate-student-dies-after-chapati-gets-stuck-in-throat-in-narayanpet-",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/mahaboobnagar/telangana-tragedy-intermediate-student-dies-after-chapati-gets-stuck-in-throat-222076",
+   "d": "2026-12-08",
+   "w": "dup"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/narayanpet-inter-student-dies-after-chapati-gets-stuck-in-throat-during-lunch-in-utkoor-1975574.html",
+   "d": "2026-12-08",
+   "w": "dup"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/crime/son-kills-father-in-mahabubabad-forest-buries-body-in-pit-780840",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/warangal/mahabubabad-son-kills-father-over-alcohol-buries-in-pit-222053",
+   "d": "2026-12-08",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.dishadaily.com/crime/tragedy-born-of-family-strife-son-kills-father-and-buries-the-body-in-the-forest-606905",
+   "d": "2026-12-08",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/31-kakinada-fishermen-detained-for-entering-gahirmatha-marine-sanctuary-2011886",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://ommcomnews.com/odisha-news/31-fishermen-held-for-illegal-fishing-in-gahirmatha-marine-sanctuary/",
+   "d": "2026-12-08",
+   "w": "dup"
+  },
+  {
+   "url": "https://pragativadi.com/forest-officials-nab-31-fishermen-in-gahirmatha-protected-waters-for-illegal-fishing/",
+   "d": "2026-12-08",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-vs-telangana-sankranti-school-holiday-dates-for-2027-2011928",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.careerindia.com/news/sankranti-holidays-2027-ap-and-telangana-school-vacation-dates-069815.html",
+   "d": "2026-12-08",
+   "w": "dup"
+  },
+  {
+   "url": "https://education.sakshi.com/en/schools/education-news/january-11th-2027-sankranti-school-holidays-announced-starts-ap-and-telangana-states-203530",
+   "d": "2026-12-08",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://telanganatoday.com/whatsapp-telegram-users-may-need-active-sims-linked-to-accounts-from-jan-2027",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nationalheraldindia.com/science-tech/whatsapp-telegram-users-may-face-mandatory-sim-binding-from-january-2027",
+   "d": "2026-12-08",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-hc-seeks-irrigation-depts-reply-on-nala-blockage-at-raikal-3596026/",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://siasat.com/nestle-probes-alleged-data-breach-after-usd-80-million-ransom-demand-3596103",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.letemps.ch/en/cyber/cybersecurity/nestle-investigates-possible-cyberattack-as-hackers-demand-80-million-ransom",
+   "d": "2026-12-08",
+   "w": "not-opened"
   }
  ]
 }
