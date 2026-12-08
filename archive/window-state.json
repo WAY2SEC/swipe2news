@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T05:05:00+05:30",
+ "cutoff": "2026-12-08T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T10:05:00+05:30/2026-12-05T10:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 02:05 IST. Feeds fresh (10:11 IST, 77/77 ok; 528 uncovered unseen events since 06:00). add_repo/WebFetch tools not available; used existing clone and web-fetch helper (direct feed URLs refused unless surfaced by WebSearch). Published 4: SIR enumeration ends today, 2.64 cr cleared (Siasat 10:10), Hyderabad/Rangareddy/Medchal groundwater down 6-7 m (Hans 06:45), Kharge-Rahul Hyderabad visit for Sharmila daughter reception (Hans 05:00 + DC), Mongolia PM calls India spiritual neighbour (IANS 08:54). Duplicates of published: Vidyarthi Mitra Rs 899 cr, Hyderabad fog, Narsingi PS, Telangana Square tourism. Skipped as old: 201 medical shop licences (TG SAFE release 3 Dec, published 3 Dec), Palnadu tiger crossing (covered 10:05). Not opened/not surfaced: Siasat engineering faculty harassment (single source, sensitive), Annavaram derailment (Sakshi, no search result), TOI life sciences zone, NIE Karimnagar gallstones, North Telangana trains general coaches, Telangana Today Hormuz sea drone (fetch refused)."
-  },
   {
    "window": "2026-12-05T10:35:00+05:30/2026-12-05T11:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Overnight window; lookback from 15:05 IST 7 Dec. Feeds branch last rebuilt 23:21 IST (older than 1 h) - used as leads plus search fallback. add_repo tool not available; used existing clone. Pages read through a fetch agent from extended-search links. Published 9: Nipah positives Jagtial (PTI via OrissaPOST + Siasat, DC, Business Today; death confirmation differs, stated), SRM-AP convocation, UWA explores AP, VIT-AP aid Phirangipuram schools, VMC garbage inspection, Devanakonda water dharna (claim), Tirupati Red Cross expansion, Kitakyushu team in Kurnool, Karthika rush Srikalahasti (all Hans India). Duplicates: Adilabad court seizure (covered 15:05), DRI mephedrone detention (covered 17:05). Skipped: Amaravathi Balotsav (event ended 6 Dec, low news value), Nalgonda old municipality fire (pub 7 Dec 10:05, before lookback), Suryapet priests (6 Dec), Kamareddy phone recovery (5 Dec). Not opened: indiaobservers cyclone page, getlokal Kamareddy (JS only). Only 6 district searches; no world/India stories found in window."
+  },
+  {
+   "window": "2026-12-08T05:05:00+05:30/2026-12-08T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 7,
+   "late": 7,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 1,
+   "gaps": "Lookback from 21:05 IST 7 Dec. Feeds 05:13 IST (77/77 ok; 826 uncovered in lookback, many 'covered' flags stale). add_repo tool not available; used existing clone. Pages read through a fetch agent from extended-search links. Published 7: Nipah six committees (TT+ETV+Siasat), El Nino Rs 10,000 cr plan (TT+DC+Hans), Duttalur ammunition plant (DC+Hans), Kazipet MEMU (DC), Kokapet crushers HC (TT), TSCAB warrants HC (TT), Gaza storms tents (Siasat+MEE, claim). Skipped: Konatham Dileep arrest (single source, no police statement), Pathipati Pullarao FIR (policy: accused not named; held for review). Review: Logistics Policy 2026-31 (NewsBytes time without zone; The Hindu not opened). Not opened: Garapadu post-poll tension (only aggregator copy). No district searches; many TG/AP feed events not attempted (Kodad chess, Bhatti-Rajamouli, APSRTC apprentices, 108 MoUs, Medak pumpset, Meteorite group)."
   }
  ],
  "seen": [
@@ -6769,6 +6769,86 @@
    "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/suryapet-two-temple-priests-suspended-over-negligence-221614",
    "d": "2026-12-08",
    "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-forms-six-nipah-response-panels",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.etvbharat.com/en/bharat/nipah-virus-in-telangana-govt-forms-6-committees-to-strengthen-preparedness-enn26120708350",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-readies-rs-10-000-crore-el-nino-plan-uttam",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-seeks-green-investments-unveils-rs-10000-cr-el-nino-mitigation-plan-2011727",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-to-implement-rs-10000-crore-plan-to-tackle-el-nino-1149318",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/275-cr-defence-ammunition-plant-to-come-up-in-duttalur-groundbreaking-on-december-9-2011752",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/nellore/rs-275-cr-integrated-defence-ammunition-plant-to-come-up-in-nellore-1149344",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/kazipet-coach-factory-gears-up-for-launch-awaits-pms-nod-2011729",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/kazipet-coach-factory-targets-memu-train-production-from-jan-1-3595829/",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-high-court-seeks-details-of-stone-crushing-units-operating-in-kokapet",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-high-court-issues-bailable-warrants-against-tscab-officials",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/winter-storms-batter-gaza-camps-damaging-over-103000-tents-3595756/",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.middleeasteye.net/news/more-100000-tents-damaged-storms-gaza",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/konatham-dileep-arrested-in-late-night-police-operation",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-police-book-ap-mla-for-bank-loan-fraud-2011850",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/business/telangana-unveils-logistics-policy-2026-31-at-invest-telangana-global-summit/tldr",
+   "d": "2026-12-08",
+   "w": "review"
   }
  ]
 }
