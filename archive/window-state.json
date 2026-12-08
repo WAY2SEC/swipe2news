@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T10:05:00+05:30",
+ "cutoff": "2026-12-08T10:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T14:05:00+05:30/2026-12-05T14:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 5,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 06:05 IST. Feeds fresh (14:18 IST, 75/75 ok; 2918 uncovered, 942 TG/AP, mostly Google News links). add_repo tool not available; used existing clone and web-fetch helper. Published 5: Anandapuram car crash 3 dead (NT News + TV9, Vaartha, BigTV; sensitive, no names; outlets differ on where the child died, left out), 140 free TGSRTC buses for Global Summit (TV9 + Vaartha; TV9 says free for men too, attributed), ECI review of AP teacher MLC rolls (South First + Andhra Jyothy), Speaker opens EV chargers at Hyderguda (Deccan Chronicle, single routine), Navy Day demo at RK Beach Dec 4 (NYOOOZ + Hello Vizag, late-found). V6 summit-bus page was the 2025 edition (not used). Not searched this run (left for next run): Siasat gang-rape accused jailed (sensitive), BJP chief on Shah remark (party politics), AP fruit output RBI report (date unclear), Amaravati ORR (only old reports found), Metro photo walk (no result)."
-  },
   {
    "window": "2026-12-05T14:35:00+05:30/2026-12-05T15:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 01:35 IST 8 Dec. Feeds 09:43 IST (75/77 ok; 953 uncovered TG/AP in 36h, most stale - crash near Sagar, tiger, birth/death rules, data centre policy, school AI pacts, LB Nagar car fire already published). add_repo tool not available; used existing clone (reset to origin/main). Published 4: Nizam Club first woman president (Siasat 09:29 + DC), Houthi missile intercepted over Riyadh (Siasat/AFP 09:35 + Malay Mail; coalition statement; sensitive, cross-checked), India joins UN freedom-of-navigation group (IANS 06:27 + Tribune/ANI), UK under-16 social media ban from 26 May 2027 (Al Jazeera 08:56 + RTE). Skipped: Konatham Dileep arrest (The Hindu 09:26 repeats TT 23:16 7 Dec report, before lookback; sensitive), RBI Rs 1 lakh cr VRR auction (first IANS/Hans 7 Dec 21:50, before lookback). Not opened/not attempted this run: 108 ambulance delivery (HMTV, no direct link found), Dwaraka Tirumala dress code (Samayam not found), Bhatti vs BRS on lakes (V6, single-source party claim). Direct feed URLs refused by fetcher unless returned by search. Note: scenes.js gulf-city-alert regex matches 'Oman' inside 'woman' (en headline reworded to avoid)."
+  },
+  {
+   "window": "2026-12-08T10:05:00+05:30/2026-12-08T10:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 02:05 IST 8 Dec. Feeds 10:19 IST (75/75 ok; 834 uncovered TG/AP in 36h, most stale). add_repo tool not available; used existing clone (reset to origin/main). Published 2: humanoid robots football at Global Summit (Siasat 09:56), Moraine Bakery consumer commission order (NewsMeter 09:57). Skipped: Bangladesh ISPR 9 suspected Indian UAVs/high alert (first reported bdnews24 7 Dec 22:06 BDT = 21:36 IST, before lookback; sensitive), AP SSC fee deadline extension (only CollegeDekho article found, dated 8 Dec 2025 - stale). Old: TG Logistics Policy 2026-31 (The Hindu 7 Dec 22:59, before lookback; V6 10:16 follow-up not opened). Not opened/not found by search: Mahabubabad son kills father (NewsMeter Telugu/Disha), AP Sadaram appeal 17 hospitals (Samayam), Hyderabad-outskirts leopard (Andhrajyothy), lawyer Rs13.9 lakh trading-app fraud (V6), Miryalaguda property-tax arrears (HMTV), festive trains (News18), Revanth summit day-2 meetings (ANI). Date-based searches returned only stale/reference pages."
   }
  ],
  "seen": [
@@ -7082,6 +7082,31 @@
   },
   {
    "url": "https://www.thehansindia.com/mumbai/rbi-going-for-rs-1-lakh-crore-injection-in-banking-system-via-vrr-auction-tomorrow-1149316",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/humanoid-robots-play-football-at-global-summit-in-hyderabad-3595953/",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/dead-fly-in-chicken-hot-dog-hyderabads-moraine-bakery-ordered-to-pay-15k-780842",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://bdnews24.com/bangladesh/59dctnyfvf",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news24online.com/world/india-bangladesh-tensions-escalate-dhaka-claims-indian-drones-breached-airspace-puts-forces-on-high-alert/960948",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.collegedekho.com/news/ap-ssc-class-10-fee-payment-2026-last-date-extended-check-revised-schedule-here-75149",
    "d": "2026-12-08",
    "w": "skipped"
   }
