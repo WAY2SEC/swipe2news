@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T09:05:00+05:30",
+ "cutoff": "2026-12-08T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T13:05:00+05:30/2026-12-05T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST. Feeds fresh (13:17 IST, 75/75 ok; 2910 uncovered, 944 TG/AP, mostly Google News links; many 'uncovered' events already published earlier). add_repo tool not available; used existing clone and web-fetch helper. Published 3: Modi at 61st DGPs/IGPs conference in Tirupati (TV9 Telugu 09:03 + DT Next/PTI, late-found), Nimmala orders uninterrupted Sagar right canal releases (Oneindia Telugu 12:34 + AP7AM 12:33), GHMC AI signals for 429 junctions (Telangana Today 13:29). Not opened/no usable search result: The Hindu OU PS CCTV custodial-torture HC order (only aggregator copies), The Hindu HSRP portal glitches (only aggregator copy), V6 sarpanch oath Dec 7, V6 Bhadradri child marriages. Sensitive held: Jadcherla mother-daughters case update (already carded 4 Dec)."
-  },
   {
    "window": "2026-12-05T13:35:00+05:30/2026-12-05T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 00:35 IST 8 Dec. Feeds 08:43 IST (73/77 ok; 958 uncovered TG/AP in 36h, many stale). add_repo tool not available; used existing clone (matched origin). Published 3: TG/AP chill & fog forecast (Asianet 09:02), IAF air show at Invest Telangana summit (TT/IANS 08:44), UN HRC resolution on Myanmar/Rohingya (The Nation 02:21 IST + TBS). Duplicates: Gandhi Hospital Nipah lab (already in 06:05/05:05 Nipah cards), TBS (grouped). Skipped: Gukesh game 11 win (results published 7 Dec evening, before lookback; not covered earlier). Not found by search: TOI aerospace/SpaceTech policy, TOI ICT policy, NIE AP maternal mortality, NIE Godavari-Uttarandhra, TOI Kisan helpline, Disha divyang decision, V6 Rs10,000cr/90k jobs, Jadcherla theft, Hans police mega sporting event, Alipiri wildlife network, Palnadu Balotsavam. OHCHR, AP(wjtv), chess.com, daily-sun refused fetch. District searches (Nalgonda, Srikakulam, Khammam) returned only tag pages."
+  },
+  {
+   "window": "2026-12-08T09:05:00+05:30/2026-12-08T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 1,
+   "gaps": "Lookback from 01:05 IST 8 Dec. Feeds 09:13 IST (75/77 ok; 1006 uncovered TG/AP in 36h, many stale). add_repo tool not available; used existing clone (matched origin). Published 1: Nagole/Bandlaguda opium, 2 held (HMTV 07:33, police-reported, single, no names). Duplicates: Narketpally bus fire 26 safe (Andhrajyothy 01:56; covered 7 Dec 07:35), Hyderabad CP Khelo India security (Hans 05:35; covered 7 Dec 19:05), TG SAFE/EAGLE chemical-unit drive (Hans 05:37; covered 7 Dec 20:35). Skipped: Konatham Dileep arrest (first reported TT 23:16 7 Dec, before lookback; only family/BRS claims, no police statement, sensitive), India-EU FTA Dec 16 signing (BS/FPJ 7 Dec 19:58-20:48, before lookback). Review: Sadhguru soil talk (Matrix News no publication time; The Hindu not opened). Not opened/not found: AP Nipah alert (ETV Bharat/Eenadu; Eenadu refuses, ETV page not found), BRTS JNTU-Raidurg (Eenadu/NewsBytes; only 4-5 Dec reports found), Christmas/Sankranti specials via Vijayawada (10TV not found; Zee undated), IT region towers (Samayam not found). District searches (Karimnagar, Prakasam, Nizamabad, Vijayawada/Guntur) returned only tag pages."
   }
  ],
  "seen": [
@@ -6994,6 +6994,41 @@
    "url": "https://www.espn.com.au/chess/story/_/id/50713229/gukesh-sindarov-live-fide-world-chess-championship-2026-game-11-latest-updates",
    "d": "2026-12-08",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/rajasthan-duo-held-for-selling-opium-in-lb-nagar-222087",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/nalgonda/narketpally-bus-fire-driver-saves-26-passengers-telangana-1583442.html",
+   "d": "2026-12-08",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/hyderabad-police-gear-up-for-mega-sporting-event-1149400",
+   "d": "2026-12-08",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/tg-launches-statewide-crackdown-on-drug-manufacturing-units-1149401",
+   "d": "2026-12-08",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.business-standard.com/amp/economy/news/india-eu-trade-deal-to-be-signed-on-dec-16-during-pm-modi-s-brussels-visit-126120701332_1.html",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.freepressjournal.in/india/pm-modi-to-begin-four-nation-tour-on-december-10-india-eu-mega-trade-deal-expected-to-be-signed-on-december-16",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://web.matrixnews.in/news/biwwoirdwjppg/sadhguru-says-better-soil-fertility-could-raise-farmers-incomes-by-300-percent",
+   "d": "2026-12-08",
+   "w": "review"
   }
  ]
 }
