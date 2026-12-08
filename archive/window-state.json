@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T17:05:00+05:30",
+ "cutoff": "2026-12-08T17:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T21:05:00+05:30/2026-12-05T21:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 13:05 IST. Feeds 21:15 IST (75 read, 73 ok; 2982 uncovered, 1008 TG/AP). add_repo tool not available; used existing clone. WebFetch refused feed URLs not returned by WebSearch (8 The Hindu/France24/Al Jazeera pages not opened); allowed_domains searches rejected by proxy. Published 2: Andhra vs Baroda SMAT final + ACA prize money (Tribune/ANI 21:18, Asianet), Potti Sriramulu Rs125 coin gazette (Vaartha 20:56). Duplicates: HC foreman sickle (= 19:35 LiveLaw Genco story), UK spy chief AI (= 20:05 MI6 story). Old: DC Uttam Krishna water (Feb 2026). Not opened: The Hindu Uttam Krishna water use, NTA zonal cadre, Amaravati Balotsavams, Y.Ramavaram-Pothavaram road, Kavitha delimitation; Mana Telangana Tirumala 33 lakh registrations; NTV Eagle force drugs (single source); France24 Russian visas; Al Jazeera Araghchi. No district searches this run."
-  },
   {
    "window": "2026-12-05T21:35:00+05:30/2026-12-05T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 08:35 IST 8 Dec. Feeds 16:41 IST (75/77 ok; 914 uncovered TG/AP in 36h). add_repo tool not available; used existing clone. Published 4: Uttam ₹1 lakh cr defence exports goal (DC 16:22 + Hans India 14:46), Medak paddy motor power disconnections (Namasthe Telangana 16:28 + V6; claim), Vittyal leopard sighting Rangareddy (Telangana Today 16:32, single; claim), Huzurabad ASHA strike notice Dec 15 (HMTV 16:27, single). Duplicates: TG foreign universities offshore policy (Siasat 16:29; already in 15:35 card pts), rare-earth magnet facility Dec 14 (carried 15:05). Skipped: Saxony-Anhalt AfD premier vote (only first-round result found; second round outcome unknown), Intl Stone Fest Vizag (only 2 Dec articles found; DC 16:31 piece not opened), TD MLA Pulla Rao forgery case (sensitive, single source), Hyderabad night temps/haze (Siasat 16:33, weather already carried 09:05). Not opened: Imagicaaworld Hello Park (TT 16:27), BikeWo fundraise (TT 16:38), NewsMeter defence hub explainer (16:38). rotate_pics set artv for Medak story (automatic)."
+  },
+  {
+   "window": "2026-12-08T17:05:00+05:30/2026-12-08T17:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 09:05 IST 8 Dec. Feeds 17:13 IST (76/77 ok; 1077 uncovered TG/AP in 36h). add_repo tool not available; used existing clone. Direct feed URLs refused by WebFetch (provenance) and thehindu.com searches rejected by the search proxy, so only search-surfaced pages could be read. Published 2: Madhapur/Kakatiya Hills ₹52.8 lakh robbery – 4 arrested, ₹29.70 lakh recovered (Telangana Today 16:50, single, police-attributed, no names), AfD's Siegmund elected Saxony-Anhalt premier (RTÉ/AFP 16:12 + Israel Hayom + Yahoo/AFP; confirmed). Duplicates: Jagtial Nipah deaths (carried 14:05), AP Nipah alert (15:05), Sankranti holidays (13:35). Skipped: Chinese mule-account cyber fraud (TT 16:44, search did not surface today's page), Woolworths/Australia Post cyber attacks (minor for India readers). Not opened: The Hindu Gandipochamma temple/Polavaram (17:04), The Hindu APPSC DIET/SCERT lecturer posts (17:11), The Hindu Kanaka Mahalakshmi FSSAI certification (17:09), Hyderabad Mail Nipah survivor follow-up guidelines (16:43), DC Bhatti power for investors (16:50). build_previews also touched index.html/en/hi/te/sitemap.xml – reverted, not committed."
   }
  ],
  "seen": [
@@ -7734,6 +7734,31 @@
    "url": "https://www.v6velugu.com/brs-stages-protest-at-medak-collectorate-over-power-disconnection-to-farmers-borewells-",
    "d": "2026-12-08",
    "w": "2026-12-08T17:05"
+  },
+  {
+   "url": "https://telanganatoday.com/madhapur-robbery-case-solved-four-held",
+   "d": "2026-12-08",
+   "w": "2026-12-08T17:35"
+  },
+  {
+   "url": "https://www.rte.ie/news/world/2026/1208/1602118-germany-politics/",
+   "d": "2026-12-08",
+   "w": "2026-12-08T17:35"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-08",
+   "w": "2026-12-08T17:35"
+  },
+  {
+   "url": "https://telanganatoday.com/chinese-gangs-exploit-mule-accounts-officials",
+   "d": "2026-12-08",
+   "w": "2026-12-08T17:35"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-08",
+   "w": "2026-12-08T17:35"
   }
  ]
 }
