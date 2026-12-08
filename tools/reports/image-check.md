@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-08.json
 
-**168 error(s), 14 warning(s)**
+**168 error(s), 15 warning(s)**
 
 ## Errors
 
@@ -178,6 +178,8 @@ Files: news.json, archive/2026-12-08.json
 ## Warnings
 
 - photo without verification status (imgver): వెయిటింగ్ లిస్ట్ తగ్గేలా 1,000 రైళ్లు
+- 08.12.2026: e/vaccination-clinic used 2× (no similar picture left in the library – consider adding one)
+- 08.12.2026: e/imports-and-exports used 5× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/protest-dharna-chowk used 3× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/dam-nagarjuna-sagar used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/drought-water-scarcity used 2× (no similar picture left in the library – consider adding one)
@@ -185,7 +187,6 @@ Files: news.json, archive/2026-12-08.json
 - 08.12.2026: e/primary-health-centre used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/hospital-outpatient-queue used 2× (no similar picture left in the library – consider adding one)
-- 08.12.2026: e/imports-and-exports used 4× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/gulf-city-alert used 4× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/hyderabad-landmarks used 2× (no similar picture left in the library – consider adding one)
