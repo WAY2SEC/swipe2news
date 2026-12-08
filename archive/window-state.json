@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T08:05:00+05:30",
+ "cutoff": "2026-12-08T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T11:35:00+05:30/2026-12-05T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 03:35 IST. Feeds fresh (11:47 IST, 77/77 ok; 2957 uncovered, 1008 TG/AP, mostly Google News links). add_repo tool not available; used existing clone and web-fetch helper. Published 3: Lokesh natural farming 60 lakh families target (DC 11:03 + Oneindia Telugu), Nizamabad Seethakka Global Summit prep meeting (Hans 05:30, late-found), Russian missile strike kills 2 in Kyiv (Al Jazeera/Reuters + Ukrinform; sensitive, cross-checked, death toll differs in h.ua). Duplicates: Sunnam Cheruvu (4 Dec), Hyderabad airport 3-4 pm curbs (4 Dec), Kyiv Dec 3 mall attack (different event, earlier). Skipped as old: Gagan Narang IOA president (3 Dec), AP per-capita income Rs 2.94 lakh (DC 1 Dec). Single source/sensitive, not published: BJP Sathupalli NashaMukt walk + defection (party politics), Siasat Sarfaraz Ahmed contempt summons, The Hindu BLO Form 6 survey. Not opened/no search result: Telangana Today repo-rate forecast, Siasat Big Brinjal Roll, Siasat Riyadh drone, Andhra SMAT final (TOI). District searches returned only tag pages."
-  },
   {
    "window": "2026-12-05T12:35:00+05:30/2026-12-05T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 23:05 IST 7 Dec. Feeds 07:12 IST (76/77 ok; 1060 uncovered TG/AP in 36h, many 'covered' flags stale). add_repo tool not available; used existing clone (matched origin). Published 3: No.1 signal at 8 AP ports (10TV, IMD-attributed), Amaravati separate power network protest (DC, claim), Invest Telangana summit day 2 programme (Capital Information). Duplicate: Nipah two deaths/350 contacts (DC 00:44, India Today via TheReader 05:55; already covered by 05:05 and 06:05 Nipah cards; sources still differ on lab confirmation). Skipped: SC notice on journalist verification PIL (PTI 15:45 7 Dec, before lookback). Old/covered: Palnadu crash, Raksha Expo, data centre policy, AP ratification bills, AP HIV meetings (3 Dec), Reko Diq (5 Dec). Not opened: IMD press release PDF, indiaobservers; TOI bird-flu ICAR study and TOI Kisan helpline not found by search. Few district searches returned dated items; Sakshi/Eenadu district feed items not attempted."
+  },
+  {
+   "window": "2026-12-08T08:05:00+05:30/2026-12-08T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 1,
+   "gaps": "Lookback from 00:05 IST 8 Dec. Feeds 08:13 IST (77/77 ok; 1035 uncovered TG/AP in 36h, many 'covered' flags stale - women's quota, summit Rs 1.35 lakh cr, Pawan remarks already published 7 Dec). add_repo tool not available; used existing clone (matched origin). Published 3: Hyderabad Task Force night patrols (Siasat 07:57), AP NAFIS 2.0 fingerprint software (DC 00:27), minister seeks CSR for child nutrition (DC 00:36). Skipped: Kishan Reddy at summit (DC/TNM/NationPress 7 Dec 17:02-22:50, before lookback); Nalgonda Nagara BRS meeting Dec 10 (Hans, party politics single source). Review: Comic Con at Bharat Future City (Matrix News has no publication time; The Hindu not opened). Not found by search: ICAR bird-flu study (TOI), Kodad chess girls (Sakshi), Sadhguru soil (NIE), Alipiri wildlife network (Hans). District searches returned few dated items."
   }
  ],
  "seen": [
@@ -6929,6 +6929,41 @@
    "url": "https://theprint.in/india/sc-notice-to-centre-on-pil-for-uniform-framework-to-verify-credentials-of-journalists/3119773/",
    "d": "2026-12-08",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-task-force-steps-up-night-patrols-after-stabbing-incidents-3595897/",
+   "d": "2026-12-08",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-police-stations-to-get-upgraded-fingerprint-software-2011817",
+   "d": "2026-12-08",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/minister-seeks-corporate-csr-push-to-tackle-child-malnutrition-in-telangana-2011826",
+   "d": "2026-12-08",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/invest-telangana-global-summit/kishan-reddy-highlights-hyderabads-rise-as-ai-semiconductor-aerospace-hub-2011668",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/hyderabad-emerging-as-hub-for-ai-and-aerospace-kishan-reddy-says/",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/nalgonda-suryapet/nalgonda-nagara-on-december-10-1149392",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://web.matrixnews.in/news/64ios32raf422/comic-con-india-and-indiajoy-open-at-bharat-future-city",
+   "d": "2026-12-08",
+   "w": "review"
   }
  ]
 }
