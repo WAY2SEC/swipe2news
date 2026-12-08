@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T21:05:00+05:30",
+ "cutoff": "2026-12-08T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T06:05:00+05:30/2026-12-06T06:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 6,
-   "late": 6,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 8,
-   "review": 0,
-   "gaps": "Lookback from 22:05 IST 5 Dec. Feeds 06:13 IST (77/77 ok; 786 uncovered in lookback, 223 TG/AP; many top events already published under other URLs: summit traffic, SHE teams, dairy cream, tanker, F-16, Dachepalli tiger). add_repo not available; used existing clone. Published 6: Global Summit police deployment (DC), Vizianagaram KGBV AI course (DC), DRM Simhachalam (Hans), Vijayawada West/Tarapet terminals lighting complaint (Hans, claim), Gadwal Jalasiri works (Hans), Indrakeeladri Bhavani Deeksha plans (Hans). Old (before lookback): Ram Charan HC plea (TT 3 Dec), summit goods-vehicle curbs (TT 5 Dec 17:36), CM venue visit (DC 3 Dec), DGP review (DC/Hans 2 Dec), Nellore Lok Adalat (DC 30 Nov), tech giants at summit (Hans 3 Dec). Not opened: EAGLE 15 kg ganja, Yadadri narcotics disposal (The Hindu – search refused), Kovur outboard motors, fake passport case, AP DSC Dec 26 (TOI – search refused/not found), Obulapuram mining (Eenadu only), Sakshi/Andhra Jyothy district items. No district searches beyond site searches this run."
-  },
   {
    "window": "2026-12-06T06:35:00+05:30/2026-12-06T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 12:35 IST 8 Dec. Feeds 20:49 IST (77/77 ok; 1,019 uncovered TG/AP). add_repo tool not available; used existing clone. Published 4: PT Usha praises TG sports plans (Tribune/ANI 20:17, single), Bihar Son river boat capsize 9 dead (Oneindia 19:36 + Morung/IANS + NationPress; sensitive, confirmed, victims unnamed), Vizag International Stone Fest Dec 10-13 (ThePrint/PTI 15:48 + Hans + DC; late-found), Gandipochamma temple protection review (Telugu360 12:42 + TeluguOne; late-found). Duplicate: Mahabubabad man accused of killing father (09:43 card). Skipped: Karimnagar one-week toddy ban (TT 20:48 only – sensitive single source; other outlets give conflicting scope), Gandhi Sarovar foundation (event 7 Dec, old), OroStar Labs ₹2,000 cr (only aggregator copy found), NIMS-Stanford MoU / Krishnapatnam LNG vessel / Kurnool mining (no search hit). No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-08T21:05:00+05:30/2026-12-08T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 11,
+   "published": 4,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 13:05 IST 8 Dec. 21:35 run left no state, so window covered 21:05-22:05. Feeds 21:13 IST (76/77 ok). add_repo tool not available; used existing clone. Direct feed URLs refused (provenance) – only search-surfaced pages opened. Published 4: Bhatti – 20,000 MW more power needed (TT 20:59 + DC + UNI), Godrej Properties ₹10,000 cr MoU (Equitybulls 18:10 + Upstox; late-found), Hyderabad Press Club condemns midnight raid/arrest of TV journalist over 'circus' post (Siasat 20:58 + TNM; sensitive, journalist unnamed), AOC announces 2028 Senate bid (Al Jazeera 19:11 + CBS; late-found). Duplicates: SpiceJet cell/Mamnoor airport (18:35 card), Scotch consignments release (11:05 card). Skipped: Harish Rao 72.24 TMC Krishna claim (TT only – sensitive single source), Mars pet food Siddipet (no current-day article surfaced), Polavaram 25 TMC to Vizag / Krishnapatnam LNG vessel / NIMS-Stanford MoU / Prakasam animal hostels (The Hindu pages not surfaced by search). No district searches (time)."
   }
  ],
  "seen": [
@@ -8224,6 +8224,51 @@
    "url": "https://telanganatoday.com/telangana-week-long-toddy-ban-in-karimnagar",
    "d": "2026-12-08",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-needs-20-000-mw-additional-power-for-new-industries-bhatti",
+   "d": "2026-12-08",
+   "w": "p"
+  },
+  {
+   "url": "https://www.equitybulls.com/news/380333/godrej-properties-plans-inr-10-000-crore-investment",
+   "d": "2026-12-08",
+   "w": "p"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-press-club-condemns-midnight-raid-on-journalists-residence-3596586/",
+   "d": "2026-12-08",
+   "w": "p"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news",
+   "d": "2026-12-08",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/harish-rao-flags-krishna-water-discrepancy",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/polavaram-left-main-canal-to-supply-25-tmc-of-water-to-visakhapatnam/article71792371.ece",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/krishnapatnam-port-handles-lng-powered-capesize-vessel-for-first-time/article71791859.ece",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/nims-stanford-university-sign-mou-to-explore-collaboration-in-genetics-research/article71791286.ece",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/prakasam-collector-orders-construction-of-animal-hostels-invites-proposals/article71792237.ece",
+   "d": "2026-12-08",
+   "w": "skip"
   }
  ]
 }
