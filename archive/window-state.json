@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T09:35:00+05:30",
+ "cutoff": "2026-12-08T10:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T13:35:00+05:30/2026-12-05T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 3,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 05:35 IST. Feeds fresh (13:42 IST, 74/77 ok; failing: ETV Bharat, The Hans India, district:Mahabubnagar:en; 2756 uncovered, 918 TG/AP, mostly Google News links). add_repo tool not available; used existing clone and web-fetch helper (opens only URLs returned by a search; standard searches returned no same-day pages, extended ones did). Published 3: Telangana HC seeks OU police station CCTV on custody-violence allegation (Siasat 11:59 + The Hindu 12:38, late-found, sensitive: no names, lbl claim; outlets differ Noida/Delhi, said so), experts want second govt cancer hospital in Hyderabad (Telangana Today 13:17), consumer commission orders Rs 5.07 lakh refund after Spain visa refusal (Siasat 13:40 + NewsMeter 27 Nov; no names). Duplicates of earlier cards: Reko Diq hostages, China tunnel fire (BBC now says 26 dead; BBC page did not open, card not updated), TG SAFE Nereducherla raid, US F-16, vintage rally. Not opened: The Hindu HSRP portal glitches (only aggregator copies), Telangana Today IAF officers awards, BBC tunnel fire. Held: trainee IPS bail challenge (names an accused). Skipped: entertainment/sports chatter (Bachchan, Cummins, Riyadh concert video). No same-day search result: JNTU-Gachibowli bus route (V6), Yadagirigutta Sanskrit vidyapeetham Rs 10.66 cr (Disha), Adilabad encroachment removal (HMTV), AP students announcement (TV9), Vizag Navy demo (NIE), Miryalaguda sheep (DC)."
-  },
   {
    "window": "2026-12-05T14:05:00+05:30/2026-12-05T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 2,
    "review": 1,
    "gaps": "Lookback from 01:05 IST 8 Dec. Feeds 09:13 IST (75/77 ok; 1006 uncovered TG/AP in 36h, many stale). add_repo tool not available; used existing clone (matched origin). Published 1: Nagole/Bandlaguda opium, 2 held (HMTV 07:33, police-reported, single, no names). Duplicates: Narketpally bus fire 26 safe (Andhrajyothy 01:56; covered 7 Dec 07:35), Hyderabad CP Khelo India security (Hans 05:35; covered 7 Dec 19:05), TG SAFE/EAGLE chemical-unit drive (Hans 05:37; covered 7 Dec 20:35). Skipped: Konatham Dileep arrest (first reported TT 23:16 7 Dec, before lookback; only family/BRS claims, no police statement, sensitive), India-EU FTA Dec 16 signing (BS/FPJ 7 Dec 19:58-20:48, before lookback). Review: Sadhguru soil talk (Matrix News no publication time; The Hindu not opened). Not opened/not found: AP Nipah alert (ETV Bharat/Eenadu; Eenadu refuses, ETV page not found), BRTS JNTU-Raidurg (Eenadu/NewsBytes; only 4-5 Dec reports found), Christmas/Sankranti specials via Vijayawada (10TV not found; Zee undated), IT region towers (Samayam not found). District searches (Karimnagar, Prakasam, Nizamabad, Vijayawada/Guntur) returned only tag pages."
+  },
+  {
+   "window": "2026-12-08T09:35:00+05:30/2026-12-08T10:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 01:35 IST 8 Dec. Feeds 09:43 IST (75/77 ok; 953 uncovered TG/AP in 36h, most stale - crash near Sagar, tiger, birth/death rules, data centre policy, school AI pacts, LB Nagar car fire already published). add_repo tool not available; used existing clone (reset to origin/main). Published 4: Nizam Club first woman president (Siasat 09:29 + DC), Houthi missile intercepted over Riyadh (Siasat/AFP 09:35 + Malay Mail; coalition statement; sensitive, cross-checked), India joins UN freedom-of-navigation group (IANS 06:27 + Tribune/ANI), UK under-16 social media ban from 26 May 2027 (Al Jazeera 08:56 + RTE). Skipped: Konatham Dileep arrest (The Hindu 09:26 repeats TT 23:16 7 Dec report, before lookback; sensitive), RBI Rs 1 lakh cr VRR auction (first IANS/Hans 7 Dec 21:50, before lookback). Not opened/not attempted this run: 108 ambulance delivery (HMTV, no direct link found), Dwaraka Tirumala dress code (Samayam not found), Bhatti vs BRS on lakes (V6, single-source party claim). Direct feed URLs refused by fetcher unless returned by search. Note: scenes.js gulf-city-alert regex matches 'Oman' inside 'woman' (en headline reworded to avoid)."
   }
  ],
  "seen": [
@@ -7029,6 +7029,61 @@
    "url": "https://web.matrixnews.in/news/biwwoirdwjppg/sadhguru-says-better-soil-fertility-could-raise-farmers-incomes-by-300-percent",
    "d": "2026-12-08",
    "w": "review"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-nizam-club-elects-first-woman-president-in-142-years-3595921/",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/karuna-dundoo-elected-first-woman-president-of-nizam-club-2011745",
+   "d": "2026-12-08",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/windows-shake-as-powerful-explosion-rocks-riyadh-3595922/",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.malaymail.com/news/world/2026/12/08/saudi-strikes-kill-nine-in-yemen-after-riyadh-skyscraper-hit-houthis-say/246415",
+   "d": "2026-12-08",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://ianslive.in/india-joins-un-group-on-navigation-freedoms-as-core-member--20261208053004",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/freedom-of-navigation/india-joins-un-group-on-navigation-freedoms-as-core-member",
+   "d": "2026-12-08",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.rte.ie/news/uk/2026/1207/1602074-uk-social-media-ban/",
+   "d": "2026-12-08",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/former-telangana-digital-media-director-and-brs-leader-konatham-dileep-arrested/article71789944.ece",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/rbi-announces-rs-1-lakh-crore-vrr-auction-to-boost-banking-liquidity",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/mumbai/rbi-going-for-rs-1-lakh-crore-injection-in-banking-system-via-vrr-auction-tomorrow-1149316",
+   "d": "2026-12-08",
+   "w": "skipped"
   }
  ]
 }
