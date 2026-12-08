@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T18:05:00+05:30",
+ "cutoff": "2026-12-08T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T22:05:00+05:30/2026-12-05T22:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 14:05 IST. Feeds 22:18 IST. add_repo tool not available; used existing clone. Feed links not returned by WebSearch refused by fetcher (Siasat Dr Reddy's/Vantara, TT BRS white paper, Guardian Hormuz). Published 3: Youth Parliament Hyderabad (TT 22:07), Dr Reddy's denosumab USFDA nod (Medical Dialogues 21:05 + Business Wire), Guterres Hormuz proposal at Doha Forum (Madhyamam 21:16 + Guardian). Old (skipped): DC KU BCom paper leak (2 Dec), DC Ponguleti land resurvey 18 months (27 Nov), ThePrint Jagan police (May 2026). Duplicate: ACA e-cars (= 21:35 Andhra final story). Not opened/not indexed: TG land resurvey 2nd phase (ETV/HT), Jagan 'police TDP offices' (NTV/DH/Samayam), AP SSC 100-day mission (TOI), Rajamahendravaram 72 wards, Vizianagaram AI girls, KU controller action, Christmas Rs33 cr, BRS white paper, Vantara SC, H-1B audit, Puri LPG. District searches: Suryapet, Srikakulam only (no new items)."
-  },
   {
    "window": "2026-12-05T22:35:00+05:30/2026-12-05T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 09:35 IST 8 Dec. Feeds 17:49 IST (77/77 ok; 1005 uncovered TG/AP). add_repo tool not available; used existing clone. Published 3: Zen VYOMRAK drone interceptor at Raksha Expo (Telangana Today 17:46 + Tripura Star; confirmed), Telangana 20 UDAs not notified (Telangana Today 17:41, single; claim), Pentagon draft to halt Ukraine aid/pull Europe troops if US shutdown (The Star/BBC 11:25 IST + CBS + Kyiv Post; late). Duplicates: AP birth/death certificate rules (carried 7 Dec 22:35), Jagtial Nipah deaths (14:05), Sankranti school holidays (13:35). Skipped: Gandhi Sarovar foundation (published 7 Dec 16:49, before lookback), Aloor Dargah land BRS (search surfaced only 30 Nov article), Khammam PD Act case (sensitive, single source). Not opened: Kanaka Mahalakshmi FSSAI (The Hindu), Navy DSC A21 (PIB), Malkajgiri RUB/ROBs (The Hindu). rotate_pics set artv e/humanitarian-aid on the Pentagon card (logo chosen) – may need owner review. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-08T18:05:00+05:30/2026-12-08T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 10:05 IST 8 Dec. Feeds 18:11 IST (74/77 ok). add_repo tool not available; used existing clone. Published 3: Warangal/Adilabad airports – Ram Mohan Naidu at summit (The News Mill/ANI 17:52, single), Telangana tourism ₹11,536 cr / 34 projects (UNI 15:19 + The Hindu 17:29; confirmed; late-found), Amaravati Quantum Valley launch 3 Feb 2027 (Deccan Chronicle 17:49 + ThePrint, PTI; confirmed). Skipped: Mike Waltz press secretary (5 Dec, old), JNTU–Raidurgam contra-flow BRTS (only older 27 Nov–5 Dec articles surfaced), Pakistan strikes on Afghanistan (search surfaced no today's page), TDP MLA Prathipati Pulla Rao case (sensitive; no second outlet opened). Not opened: ANI airports page (fetch error). Fewer than 8 district searches this run (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7829,6 +7829,121 @@
    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
    "d": "2026-12-08",
    "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/telangana-to-get-two-new-airports-at-warangal-and-adilabad/",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/tourism-telangana-invest/270254",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-to-launch-amaravati-quantum-valley-with-120-qubit-ibm-computer-on-feb-3-2011986",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/india/andhra-to-launch-amaravati-quantum-valley-with-120-qubit-ibm-computer-on-feb-3/3120917/",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbm1faE1hS0lOQUxWVFZPSlY2d3JOeTBrZktKNXVqSjhucmJTdU5SSzI2dThjZWFMU3JQeEdnRjBzeTM0T3BwUVFEb2NnMXZSOEdWUlRjS3ZNWVBHejIzdndGSkZaX2ZoeXBzSXY2RWl4NlpjLUs3MXJxb2RSM3ZEdnVLazBIRUVp0gGIAUFVX3lxTE9ubV9oTWFLSU5BTFZUVk9KVjZ3ck55MGtmS0o1dWpKOG5yYlN1TlJLMjZ1OGNlYUxTclB4R2dGMHN5MzRPcHBRUURvY2cxdlI4R1ZSVGNLdk1ZUEd6MjN2d0ZKRlpfZmh5cHNJdjZFaXg2WmMtSzcxcnFvZFIzdkR2dUtrMEhFRWk?oc=5",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU19uQ1lQMFlqdGhsd1JoMGJwZklBdm9iVkwxcEtQU3RmUG9sNkZUNGJiakNFLXBiWXVRdTZZbGZuUDZhNW1VNm1oV3YwZ2tiNlEyQm1XNk8xQzVVRk9CM2JzWktZVVBpd3FBQktWRy0yU1FMQmlJem12UHkwWWozTFRQRQ?oc=5",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSy1xM0M2eHhZc2JyQTZfR1BNM2lWdk9Sc2NSS1NRM0l0cjdwLWsyMmFic3k4ckN4YlJhdk1zUjVMczB4MmdOaDhOcTNFRTFhenIyMlFqNG5MT0ZQSG9FTkN4QXVIZU05aWh3ckppTkJiaDFrRzBTR3BiRm9hQ2wzYmxlVWVETjFCdkhvelhJSFByVVpvckRSNWxwWW9yYXRZVVJVOVcxbE9WUzhhdjQtTmJpVUtQdlpQZkt2Skk0ZFRpU3c1X1l6a2VROGJjdzNEd3NueUhsWGdYVTlqYm1XTGFnMFQyUnpB0gHoAUFVX3lxTE5LLXEzQzZ4eFlzYnJBNl9HUE0zaVZ2T1JzY1JLU1EzSXRyN3AtazIyYWJzeThyQ3hiUmF2TXNSNUxzMHgyZ05oOE5xM0VFMWF6cjIyUWo0bkxPRlBIb0VOQ3hBdUhlTTlpaHdySmlOQmJoMWtHMFNHcGJGb2FDbDNibGVVZUROMUJ2SG96WElIUHJVWm9yRFI1bHBZb3JhdFlVUlU5VzFsT1ZTOGF2NC1OYmlVS1B2WlBmS3ZKSTRkVGlTdzVfWXprZVE4YmN3M0R3c255SGxYZ1hVOWpibVdMYWcwVDJSekE?oc=5",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ2VkR040WHI2QjhubzViVWpvWFFDRkxYWGxQUG5YYTZuZ0RIcm9JWmdneF9YVktNOEsxWnVoX3NiUEgwRWU2SjV6dm9BUGdMU1JnblNiVzV4YUpuMjZBUTJSMmNyX2QtMmQ1Z2RVN0NPbWJNNzAxUlNaQzg4Y2JEMlpEWHk2X2ptRi1mS19qWmU5R2NrVmRyQjdhRnVMWEtQbWxIUjUwNGtqcElnV0tHLWJBdkpwUndSRzlOYXl1QTdQcnd1eWFrY0l6bTE4SDY5b00xM01hOUxGZXpTa05ONUU0RdIB6AFBVV95cUxOSy1xM0M2eHhZc2JyQTZfR1BNM2lWdk9Sc2NSS1NRM0l0cjdwLWsyMmFic3k4ckN4YlJhdk1zUjVMczB4MmdOaDhOcTNFRTFhenIyMlFqNG5MT0ZQSG9FTkN4QXVIZU05aWh3ckppTkJiaDFrRzBTR3BiRm9hQ2wzYmxlVWVETjFCdkhvelhJSFByVVpvckRSNWxwWW9yYXRZVVJVOVcxbE9WUzhhdjQtTmJpVUtQdlpQZkt2Skk0ZFRpU3c1X1l6a2VROGJjdzNEd3NueUhsWGdYVTlqYm1XTGFnMFQyUnpB?oc=5",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/modis-great-friend-mike-waltz-named-trumps-new-spokesman",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdll2ZFhWbV9OZzYtbms4LTk5ejNSaFVfdzFnRGJmYUw5bldiSEZCOGt2QWNhbW1hTkVrc00zanc2NjlrQWdYTHpEUnl3MEhDWjNaaXJkUk1RQXhxRFNKalh1NVZjcjZYTmZqZUtSTXQxZl9Vb21nNFhWV1ctMWIyeWhaLThZNU9ubUNJ?oc=5",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/pm-modis-great-friend-mike-waltz-to-be-trumps-spokesman-3596045/",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOVhEaDVneXY4T0N1cXdpTkVEcTcxWlRzWVpjV19jLWV3aFRrVlhDTDNEVWM0ZkN4dUpMN1FTdU9qM0xyUHNjRW95eTk0MDhTMDJMVXBIZGxLNVI2dG9FR1ZGTDNjdTFqR09sTHNMTUVMaS1kYUpUazhzRlVBbnBTMWNJRG80dkdPNE5mVkc3YzXSAZYBQVVfeXFMTmhEWVpLR1BhRmtkUTJoTDRwWUlTSEswSGdWZnRlME9IeS1NX3EyM3FyWmRmcXlpQVlzSkp5cFhRNXRWLTRrUlFjWHo4VGNHZEkyOHBxb2hqUTZMeDVzYTZ5b0I5cUJXTm1WRkh1VTB2TjRsaDVfVzdHUFJrYkRsYy1SSGtCTERMQ0pnWEhpNTlqdkNWUTB3?oc=5",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRlpIcVlsTC1JeG1oOEtQdldETGZJR1BRMmN4dkpOWVMzNFVIaXRQT3F0Ti1jOXhZYnJQb014OERUT1Uzc0M1bUtmUl90WTYxcWRfV1FpMXk1ZDlNbEhfVDBlME9hcjFERGk3d0xvNmNBZVZMOFZuSTBMRzJ2VktLd3dKOFNiSGVWTWM3aFZ2dGpVUnFENkp6X0V1alAzX3AtLXV5NmVxU01MQURrT2UtWTczNDFzeEEzVnNtLWhxWjVlbExPWDBYTUduTlk5Q3hGSmtjcWE3d0vSAd8BQVVfeXFMTTJOblhaZlRPYmxLYmlTVTZUbkZ1aTU3NkdoZk5PRmkzV2RhYld0N2Uzb3l4S25tanA1T3pPck5FUUE1QUtGUVMxYXVHNWVjdUhOZmJWV2VHdTAzcGstMlFSWUlCQ0d5enYtc2h2QTZ3YzFhcHBrY3JMRV9qS0pKRzA3X0piSF9VRl9kYndJRWQ2aXNCSVk2N1JSekdld3UzVjBGMHdZd2tJYTJyTWd1WXU5UjFnajZUal9nVmZIOFExMkNSOFNNN3lYZGRLQXRnSVBHcHRZUzh3aWJxbTJlNA?oc=5",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-tourism-sector-attracts-investment-proposals-worth-11536-crore/article71791101.ece",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenpDT3FUaHdXcGhoLW92T05qLUpCd2YzQUlsT3ZMU2hGNmNsWnpJVEhwakFvWXd3UE1QcW1aSmh0U29PWnNweC13RTdaa1ZwLU94Zjd4Q0tNdjNwWFFXQ2U3Q1RYTS1zb084WThFUVVPU3ZUWVI4anc3VUsweGtQaG9jZjdjQWc2aG9PVDN1NEtNR00?oc=5",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2twb3VGWU1meHdqR25ucVJBajU2Z1NIendnR0RkeXVXNEF4cWl5OXN5V3NodXcyWFNaYlNSdzVrOHNqN3VicThEVVVnV2NRRm1TUEtIU0pIa1NYV3VnYXR4VjZEdXF4czQ1ZUZ1QkdxTGl2SkhJVml3MmRrYW5fd21kekgzN3NHYi14S2RoUXBOTjcwTFdZTGlvS0xrbnpIdmdZcldlOGZoa1ZsOTNoQlVBVdIBswFBVV95cUxPZ2twb3VGWU1meHdqR25ucVJBajU2Z1NIendnR0RkeXVXNEF4cWl5OXN5V3NodXcyWFNaYlNSdzVrOHNqN3VicThEVVVnV2NRRm1TUEtIU0pIa1NYV3VnYXR4VjZEdXF4czQ1ZUZ1QkdxTGl2SkhJVml3MmRrYW5fd21kekgzN3NHYi14S2RoUXBOTjcwTFdZTGlvS0xrbnpIdmdZcldlOGZoa1ZsOTNoQlVBVQ?oc=5",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeUc1dkRwZ3phV3NNcmN4SlJrLXFDS2RUbFBkY211eUh3S2hLSThEVnpyWmVmV3JueExWamIzaEZ3aTExNThkei1vZVJrOW4zejJ2eUNqZ04xS3YwYnhRWloyZGgxVG9CN3lNbkdVYnhVdUNkOEt0emdERnZZTzlPNDV1aTlNU1VyZ1ZWTGUtOV9Eby05a3R0Q3hPVDl6Q2ZpYnQwRUx3TW5PYVFlOXM2UVNoMkpab3pjUHRHRlZiY0p6RWlFSGZhU0NUU2lBbkRwc1JWN0gtWmU5dw?oc=5",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzJDWjVpemo2TTFnblVJbjBhWXJUb21ZVExnU0VLZDFYMkpDVzRnX1VPekxYVGUzSGllcVJPc1VCRUhPTDI0dE5BV1Q3alVta0NELW9aaGtqZzNzbS00MEttZi1Td3oybF9FNXpGRmxuUUFYNkRva2xzMEhHLU00dk5UUmc0VXM0NXdDZWppcHlTR0g4WUw4alNHN18zYlk?oc=5",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQzZJT1pDcEtjc1A2UkJoTTBoSEFTTHlUc1VyTnRZb0xLZUdTNnQtWGFFQjRfSWh4bDdEMzBjWko4VWota2h1MnNRUXpiYTY1TXJOUDBncDdNcXJKSWJsdm5MeE9UY1c2X1hvMkVRUndOZ2xaNnpYZzFTcVFXcDd0bDlFQTdrMXhNbFdmdTBSUUNpWnlRa0xVNmZLUzRJN2JuWFFWV0NyNWRaUWx4aTlZbUYtZW13Zm9nRjlKN1RXczhoUi03bkxEWjhTVV81M0NYZ25LMW44WFc?oc=5",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaHVTbHNfN0ItMkpKYk5JUjE5akx2U1B3ZkVENVRidWRLZzZMQ3pNOEZ4TXNPb3FFSUhoV2MyZVFqek0tajZoM20zQ2FHb3ZDWXVuRklpZUpWQlFjbDk0NTRBdklXaFJDdjkwSmdVQTl5bmJxbW1CaFVwZTBTZ1F4RmVRLVFJdGZRLVNUaWJybTBMd2hxT3plWms5czNnLUUtMGxQSEROVzRMQ0JkbnNKWVZoYzhoZ3QzWnZvYW1wMDkyLTMxbFJlelllSlg0dWlBUThMUW9fTkVTNElrNjlEdWNYRWTSAeoBQVVfeXFMTjJuVmNtRzVlQnItZGZscFpqYWJfQllqb0tYS2JhamFUVWhXTm9Idkptak5PUElFa0hYcFBYMzROZEdDVzlHYUZ3SXY3bjJuWUdPNUpmcUJBdGM1QjE2ZG5SVjhybEdvOGZueWo3eFpxMW53Y2dCQ1BRZ21ERDlacHZtZ1BGU3pXMVprRFU0ckVOcFdIN09OZWg4R3REWWRCSlFTVGpsVGVvSjJTc1pLbkF4a3ltZ1hocXowTUNtNkI4TWZIUnlFcFc4aV9iN25vVW9BN1NSSF9ncU9obUxCaHpyWnhtaTV2OHdR?oc=5",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM2wwMHQ5T1RQQ2ZiQ0hER0ZBMFRPZVdjUldmNVl0amxublJqYmJhanR5VnVqcnpJTDhyZ1RudHFJT3RrSzZDWDR0ZElTNkdvRFVLM3hUZFhLZEFmaVQtTGE3TzRPUG85eXRLTllRTC1zNnR1SmNpa1JSSzdjZWRnU2tqM1NsTXN6TF9Vb28xb2hIeW9FQlU4WTMwa3E1RFpjb3piNXEyOGdjenFzTU9fdGJyZ9IBuAFBVV95cUxOenJIYTdwMWhNWDJjbDZldzFFbkdESmR4QXBjWFpQZVVid2EyelNlOHRmWHpGeUIydWRDMUpfSDNFb3NjRHprY0Z4NTBsblo5dXBTN0xJVUNrMVR1U0VyU1V5N0hmaFpscV81czB6Qm4wX1l0QjhVTG16dWxYcEMwTG95YkE5TGRRbFQ5U2FHOTU0ZXBGeXZVWTNjRXViWUVPS0JJMlRNdVBVeGgzYy1xaUxsZlRuUjhm?oc=5",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWHpyN3pFNU5ZYWVTWTAwam5XSUhucWhFRUowVW5lRGZkN2tqd0xvWUtfWUotQ3kzS1J0M2xZejFIZy1HRlhwcHcySWh3d3NtQkZ0N19keFRiSlV0M1RhSWRMT0tZN1lrRjd6RnQtWXd4WWJKQkZrUi1MV2NsSGtEdlFzcG90SHhkMHdXRU9NaFQ1S3VBcGNTTWlIWVZTdHZnaERrZWtyX2dIbVI2YjFVVVlQQ2ZZSmZndXlFNURFMUhUU1NkYVBwaVBNRnhGX3ZmY09DWW9mQmE2Z2MtaXhNVXJB?oc=5",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHp1NU0xaTRoTDlUdzNGM3hPQVZjak1MTEZZTkc2emFtVnFWRWVTajAzSklDLXVHdVVGNU9HU3Y4LTN2eUxWNm01MDhoVWU5RFlmRFp5WFVTRE80YndKczlENDF5RzdxT1BYamUyVUFXMzhQUWpGc290cUdQWnN2VjRIU1RTeXFSdTZrQkZFOU50cFRZQWc?oc=5",
+   "d": "2026-12-08",
+   "w": "published"
   }
  ]
 }
