@@ -177,7 +177,7 @@ Files: news.json, archive/2026-12-08.json
 
 ## Warnings
 
-- 08.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
+- photo without verification status (imgver): వెయిటింగ్ లిస్ట్ తగ్గేలా 1,000 రైళ్లు
 - 08.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
 - 07.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)

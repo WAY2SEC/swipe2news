@@ -1,7 +1,6 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 95 to fix · 0 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (1 older ones stay in archive/) so phones load it fast
+## news.json: 60 stories · 92 to fix · 0 to look at · 0 fixed automatically
 - ERROR: #1 "వెయిటింగ్ లిస్ట్ తగ్గేలా 1,000 రైళ్లు": headline is too long for ONE line on the card (426px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #1 "వెయిటింగ్ లిస్ట్ తగ్గేలా 1,000 రైళ్లు": hi headline "वेटिंग लिस्ट घटाने को 1,000 ट्रेनें" is too long for ONE line (385px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "బాసర నుంచి అయ్యప్ప పాదయాత్ర": hi headline "बासर से अय्यप्पा भक्तों की पदयात्रा" is too long for ONE line (385px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -94,9 +93,6 @@
 - ERROR: #58 "పురుషులకు ఫ్రీ బస్సు వార్త తప్పు": hi headline "समिट बसों में पुरुषों को छूट नहीं" is too long for ONE line (363px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #59 "డేటా సెంటర్లకు కొత్త విధానం": en headline "Telangana's data centre policy" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #60 "విశాఖ రోడ్లకు సీఆర్‌ఆర్‌ఐ సాయం": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "నగలు తిరిగిచ్చిన టీటీడీ సిబ్బంది": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "నగలు తిరిగిచ్చిన టీటీడీ సిబ్బంది": en headline "Tirumala staff return jewellery" is too long for ONE line (347px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "నగలు తిరిగిచ్చిన టీటీడీ సిబ్బంది": hi headline "तिरुमला में कर्मचारियों ने गहने लौटाए" is too long for ONE line (407px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 3 story(ies), e.g. "సగం ఒప్పందాలు అమల్లోకి: మంత్రి". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
