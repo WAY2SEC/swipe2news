@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-08.json
 
-**168 error(s), 9 warning(s)**
+**168 error(s), 12 warning(s)**
 
 ## Errors
 
@@ -179,6 +179,9 @@ Files: news.json, archive/2026-12-08.json
 
 - photo without verification status (imgver): వెయిటింగ్ లిస్ట్ తగ్గేలా 1,000 రైళ్లు
 - 08.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
+- 08.12.2026: e/primary-health-centre used 2× (no similar picture left in the library – consider adding one)
+- 08.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
+- 08.12.2026: e/hospital-outpatient-queue used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/imports-and-exports used 4× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/gulf-city-alert used 4× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
