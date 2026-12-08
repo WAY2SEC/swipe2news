@@ -1,0 +1,20 @@
+name: Promo voice-over
+# Owner 9 Dec 2026: Telugu voice-over for promo videos, same Google voice as the app. Run by hand only.
+on:
+  workflow_dispatch:
+    inputs:
+      name: {description: 'script name (promo/voice/<name>-script.json)', default: 'journey'}
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {GOOGLE_TTS_KEY: '${{ secrets.GOOGLE_TTS_KEY }}'}
+        run: python3 tools/promo_voice.py "${{ github.event.inputs.name }}"
+      - run: |
+          git config user.name "Swipe2News Bot"; git config user.email news-bot@swipe2news.invalid
+          git add -A promo/voice; git diff --cached --quiet && exit 0
+          git commit -m "Promo voice-over ${{ github.event.inputs.name }}"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 6; done
