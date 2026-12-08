@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-08.json
 
-**168 error(s), 8 warning(s)**
+**168 error(s), 9 warning(s)**
 
 ## Errors
 
@@ -178,11 +178,12 @@ Files: news.json, archive/2026-12-08.json
 ## Warnings
 
 - photo without verification status (imgver): వెయిటింగ్ లిస్ట్ తగ్గేలా 1,000 రైళ్లు
+- 08.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
+- 08.12.2026: e/imports-and-exports used 4× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/gulf-city-alert used 4× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/hyderabad-landmarks used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/protest-dharna-chowk used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
-- 08.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
