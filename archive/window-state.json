@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T14:05:00+05:30",
+ "cutoff": "2026-12-08T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T18:05:00+05:30/2026-12-05T18:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 6,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 10:05 IST. Feeds fresh (18:18 IST, 75/75 ok; 2960 uncovered, 987 TG/AP). add_repo tool not available; used existing clone and web-fetch helper. Published 6 (all single routine): SLBC June 2028 target (Telangana Today 18:05; V6/HMTV/Mana Telangana not opened), Hyderabad 54,000 wrong-side cases (Siasat 18:11, Joint CP press note), Masab Tank job mela Dec 8 (TT 17:53), TG Cabinet Sunday agenda (TT 17:20, late-found; agenda hedged as likely), TG SAFE 3,200 kg dairy cream Medak (TT 17:48), Kagaznagar rescue team 49 animals (TT 18:13). Duplicates: TGSRTC 140 free summit buses incl. men (published 14:35), Indian sailors tanker attack (published 16:05). Skipped: Kadapa family deaths event (feed group mixes a car crash and a suicide; sensitive, no outlet opened). Not searched/opened: Chittoor elephant conflict (The Hindu search refused), TG tourism investments (The Hindu), Hyderabad heroin gang (single, sensitive), Unemployed JAC arrests (Hyderabad Mail only), Boduppal food stall fire, Kurnool SKOCH award, V6 richest states list. District searches (Warangal, Kurnool, Siddipet, Nellore, Kakinada, Peddapalli, Medak, Chittoor) returned only tag pages; old BRS padayatra and UoH articles found were 2025."
-  },
   {
    "window": "2026-12-05T18:35:00+05:30/2026-12-05T19:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 05:35 IST 8 Dec. Feeds 13:44 IST (74/77 ok; 903 uncovered TG/AP in 36h). add_repo tool not available; used existing clone. Published 3: Jagtial Nipah bulletin 2 of 4 deaths confirmed, 428 contacts (DC 11:55 + HMTV + Hans), Sridhar Babu Rs 2.56 lakh cr / 96k jobs (DC 13:00 + Siasat + Disha), Vizag 236 acres IT/data centre GOs (South First 13:30, single). Duplicate: Revanth offshore-campus policy/schools speech (already carried 7 Dec). Skipped stale: AP PMAY-U 10,709 houses (DC 4 Dec), JNTU-Raidurg BRTS (DC/TT 4-5 Dec), Palnadu tiger (Hans 5 Dec), HSL Rs 32,000 cr (PSU Watch 7 Dec 15:42). Not opened: ANI/Deccan Herald Nipah pages (fetch errors). Leopard Adilabad, Khelo torch Warangal, tractor-bike Adilabad, YSRCP leader accident, Sankranti 4 trains: no in-window article found by search."
+  },
+  {
+   "window": "2026-12-08T14:05:00+05:30/2026-12-08T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 06:05 IST 8 Dec. Feeds 14:13 IST (76/77 ok; 1060 uncovered TG/AP in 36h). add_repo tool not available; used existing clone. Published 2: ITGS Rs 2.87 lakh cr proposals from 53 companies (UNI 14:03, single), Basara tractor-bike crash 2 dead (HMTV 12:12 + Mana Telangana 13:02). Duplicate: Jagtial toddy ban (carried 7 Dec; now 7-day per HMTV). Skipped stale: Gandhi Sarovar foundation/Raksha Expo and Uttam Rs 1 lakh cr defence exports (7 Dec). Not opened: The Hindu toddy/ITGS pages, ratednews (fetch error), HMTV 222208 (permission). Sharmila-Jagan CBI claim: single in-window outlet found, not published."
   }
  ],
  "seen": [
@@ -7439,6 +7439,36 @@
    "url": "https://indianmasterminds.com/news/hsl-rs-32000-crore-investment-two-new-shipbuilding-facilities-andhra-pradesh-256416/",
    "d": "2026-12-08",
    "w": "2026-12-08T14:05:00+05:30"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/itgs-telangana-investment-proposals/270137",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/tragic-road-accident-in-basara-claims-two-lives-222164",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.manatelangana.news/telangana-breaking-news/a-tractor-collided-with-a-bike-in-nirmal-1658835",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/karimnagar/strict-ban-on-toddy-tapping-and-sale-for-7-days-222210",
+   "d": "2026-12-08",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://english.dainikjagranmpcg.com/national/rajnath-singh-revanth-reddy-lay-foundation-stone-for-gandhi-sarovar/article-49613",
+   "d": "2026-12-08",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-eyes-rs-1-lakh-crore-in-defence-aerospace-exports-in-two-years-uttam-2011715",
+   "d": "2026-12-08",
+   "w": "skipped"
   }
  ]
 }
