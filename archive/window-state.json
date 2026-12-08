@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T13:35:00+05:30",
+ "cutoff": "2026-12-08T14:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T17:35:00+05:30/2026-12-05T18:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 4,
-   "late": 3,
-   "sensitive": 3,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 09:35 IST. Feeds fresh (17:44 IST, 75/77 ok; 2827 uncovered, 979 TG/AP). add_repo tool not available; used existing clone and web-fetch helper. Published 3 new: CM opens restored Sunnam Cheruvu (NTV Telugu 17:52 + Telugu360), Mulapeta port two workers dead (HMTV 16:16; Disha/Eenadu headlines seen in search, pages not opened), four Indians killed in Saudi crash after Umrah (Siasat 16:13 + Khaleej Times + Gulf News, all citing Malayalam media, no official statement). Updated 1 existing card (_sid vibdft): Reko Diq mine attack now 5 dead, 950 rescued, about 24 still hostage (ThePrint/PTI 14:22 + The Week + Outlook). Not opened (fetch refused for URLs taken straight from the feed list): Telangana Today cabinet meeting Sunday, Telangana Today BITS startup encryption app, The Hindu Ponguleti land security. Duplicates: Jangaon Collector HC summons (published 3 Dec), Deccan Chronicle Sunnam preview. Skipped old: Palnadu Water Grid (Deccan Herald / Hans India 19 Nov; NewsBytes digest only), DC RBI AP per-capita income (1 Dec). Not searched: Kavitha on delimitation, TGSRTC 140 summit buses, Kadapa family deaths (Prajasakti found as possible 2nd source), Owaisi Dec 6 remarks, sailors stranded in Egypt."
-  },
   {
    "window": "2026-12-05T18:05:00+05:30/2026-12-05T18:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 05:05 IST 8 Dec. Feeds 13:15 IST (69/75 ok; 784 uncovered TG/AP in 36h). add_repo tool not available; used existing clone. Published 5: Utkoor student chokes on chapati (V6 07:53 + HMTV + TV9; no name), Mahabubabad Gangaram son accused of killing father/burying in NREGA pit (NewsMeter 09:43 + HMTV; claim; outlets differ on where he died), 31 Kakinada fishermen held in Gahirmatha (DC 10:55 + OMMCOM + Pragativadi; boats 4 vs 3 noted), Sankranti school holidays AP Jan 11-17 / TG Jan 13-17 (DC 13:21 + CareerIndia), DoT SIM-binding for WhatsApp/Telegram from Jan 1 (TT/IANS 12:27 + National Herald; single). Skipped single source: Raikal nala HC PIL naming firm (Siasat 13:08 only), Nestle ransomware claim (Siasat/IANS only, Le Temps not opened), Sridhar Babu Rs 2.56 lakh cr (DC page not found by search). Not opened: Le Temps, Sakshi Education, Disha Daily (fetch errors)."
+  },
+  {
+   "window": "2026-12-08T13:35:00+05:30/2026-12-08T14:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 3,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 05:35 IST 8 Dec. Feeds 13:44 IST (74/77 ok; 903 uncovered TG/AP in 36h). add_repo tool not available; used existing clone. Published 3: Jagtial Nipah bulletin 2 of 4 deaths confirmed, 428 contacts (DC 11:55 + HMTV + Hans), Sridhar Babu Rs 2.56 lakh cr / 96k jobs (DC 13:00 + Siasat + Disha), Vizag 236 acres IT/data centre GOs (South First 13:30, single). Duplicate: Revanth offshore-campus policy/schools speech (already carried 7 Dec). Skipped stale: AP PMAY-U 10,709 houses (DC 4 Dec), JNTU-Raidurg BRTS (DC/TT 4-5 Dec), Palnadu tiger (Hans 5 Dec), HSL Rs 32,000 cr (PSU Watch 7 Dec 15:42). Not opened: ANI/Deccan Herald Nipah pages (fetch errors). Leopard Adilabad, Khelo torch Warangal, tractor-bike Adilabad, YSRCP leader accident, Sankranti 4 trains: no in-window article found by search."
   }
  ],
  "seen": [
@@ -7394,6 +7394,51 @@
    "url": "https://www.letemps.ch/en/cyber/cybersecurity/nestle-investigates-possible-cyberattack-as-hackers-demand-80-million-ransom",
    "d": "2026-12-08",
    "w": "not-opened"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/latest-report-nipah-alert-in-jagtial-two-confirmed-cases-427-suspected-2011902",
+   "d": "2026-12-08",
+   "w": "2026-12-08T14:05:00+05:30"
+  },
+  {
+   "url": "https://hmtvlive.com/telugu-news/telangana/2-nipah-virus-positive-cases-confirmed-in-jagtial-4-deaths-reported-health-bulletin-released-222157",
+   "d": "2026-12-08",
+   "w": "2026-12-08T14:05:00+05:30"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/nipah-scare-in-jagtial-four-deaths-reported-two-confirmed-positive-1149518",
+   "d": "2026-12-08",
+   "w": "2026-12-08T14:05:00+05:30"
+  },
+  {
+   "url": "https://english.metrovaartha.com/news/states/two-nipah-deaths-as-many-suspected-fatalities-reported-in-tganas-jagital-district",
+   "d": "2026-12-08",
+   "w": "2026-12-08T14:05:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/invest-telangana-global-summit/telangana-draws-rs256-lakh-cr-investments-sridhar-babu-2011919",
+   "d": "2026-12-08",
+   "w": "2026-12-08T14:05:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-bags-rs-2-56-lakh-crore-investment-pledges-in-3-years-3596221/",
+   "d": "2026-12-08",
+   "w": "2026-12-08T14:05:00+05:30"
+  },
+  {
+   "url": "https://thesouthfirst.com/andhrapradesh/massive-investment-boost-for-visakhapatnam-it-sector-236-acres-allotted-%E2%82%B949000-crore-investments/",
+   "d": "2026-12-08",
+   "w": "2026-12-08T14:05:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/invest-telangana-global-summit/next-google-microsoft-ceos-must-emerge-from-telangana-govt-schools-revanth-reddy-2011915",
+   "d": "2026-12-08",
+   "w": "2026-12-08T14:05:00+05:30"
+  },
+  {
+   "url": "https://indianmasterminds.com/news/hsl-rs-32000-crore-investment-two-new-shipbuilding-facilities-andhra-pradesh-256416/",
+   "d": "2026-12-08",
+   "w": "2026-12-08T14:05:00+05:30"
   }
  ]
 }
