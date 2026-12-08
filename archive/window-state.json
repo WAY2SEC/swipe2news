@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T07:05:00+05:30",
+ "cutoff": "2026-12-08T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T11:05:00+05:30/2026-12-05T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 03:05 IST. Feeds fresh (11:15 IST, 75/75 ok; 2924 uncovered, 941 TG/AP). add_repo tool not available; used existing clone and web-fetch helper. Published 3: Tirumala 12-hour sarvadarshan wait (DC 10:55), Singareni worker's daughter IAS rank 55 (Hans 07:13), Trump repeats tariff claim on India-Pak conflict (Kashmir Reader 09:56 + DT Next/PTI, claim). Duplicate: Jangaon Collector AI order HC summons (LiveLaw 11:00; published 3 Dec from Telangana Today). Single source/sensitive, not published: Siasat case against Harish Rao over occult rituals (10:51). Skipped: TGSRTC 150 summit e-buses (DC 2 Dec, old). Not opened: The Hindu Modi at DGP conference (fetch permission not granted), Samayam 140 free buses, TOI life sciences zone, NIE Polavaram, Samayam North Telangana general coaches (Google News links only). District searches returned only tag pages."
-  },
   {
    "window": "2026-12-05T11:35:00+05:30/2026-12-05T12:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 22:05 IST 7 Dec. Feeds 06:14 IST (76/77 ok; 764 uncovered in lookback, many 'covered' flags stale). add_repo tool not available; used existing clone (matched origin). Pages read through a fetch agent from search links. Published 5: 108 MoUs half implemented (TT+DC), Medak Ambajipet pumpset seized (TT), Nallacheruvu bus station to Uppal Dec 9 (DC), wife's HC petition on husband missing in Saudi (Siasat, names withheld), NASA Roman telescope first images (Al Jazeera). Duplicates: Kandlakoya/Kompally bus overturn (covered 7 Dec 08:35; Siasat 10:33 before lookback, Matrix News no time). Skipped: Bhatti on BRS-Rajamouli (Siasat 20:01 before lookback, political, only one outlet opened), MEA rejects Pakistan Babri remarks (Scroll 20:53/Siasat 15:06 before lookback), SC on AP civic poll list (Oct, old), Kia TPL (preview, old). Not opened: Garapadu 40 villagers leave (only aggregator copies; sensitive), Warangal fake-note abhishekam, journalist accreditation policy, defence hub. 8 district/regional searches returned no fresh dated items. build_previews also rewrote index.html, en/, hi/, te/, sitemap.xml - not committed."
+  },
+  {
+   "window": "2026-12-08T07:05:00+05:30/2026-12-08T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 23:05 IST 7 Dec. Feeds 07:12 IST (76/77 ok; 1060 uncovered TG/AP in 36h, many 'covered' flags stale). add_repo tool not available; used existing clone (matched origin). Published 3: No.1 signal at 8 AP ports (10TV, IMD-attributed), Amaravati separate power network protest (DC, claim), Invest Telangana summit day 2 programme (Capital Information). Duplicate: Nipah two deaths/350 contacts (DC 00:44, India Today via TheReader 05:55; already covered by 05:05 and 06:05 Nipah cards; sources still differ on lab confirmation). Skipped: SC notice on journalist verification PIL (PTI 15:45 7 Dec, before lookback). Old/covered: Palnadu crash, Raksha Expo, data centre policy, AP ratification bills, AP HIV meetings (3 Dec), Reko Diq (5 Dec). Not opened: IMD press release PDF, indiaobservers; TOI bird-flu ICAR study and TOI Kisan helpline not found by search. Few district searches returned dated items; Sakshi/Eenadu district feed items not attempted."
   }
  ],
  "seen": [
@@ -6899,6 +6899,36 @@
    "url": "https://www.siasat.com/india-hits-back-after-pakistan-raises-babri-demolition-at-un-level-3595391/",
    "d": "2026-12-08",
    "w": "skip"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/southwest-bay-of-bengal-depression-cyclone-alert-december-9-ap-ports-warning-imd-sn-1167333.html",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/power-employees-oppose-separate-distribution-network-for-amaravati-2011832",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://capitalinformation.net/invest-telangana-summit-day-2-59-sessions-across-12-halls-at-bharat-future-city/",
+   "d": "2026-12-08",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-on-high-alert-after-two-nipah-deaths-8-more-symptomatic-2011829",
+   "d": "2026-12-08",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://thereader.ai/news/politics/two-dead-amid-suspected-nipah-outbreak-in-telangana-50-contacts-traced-6b174f97ad6317fd0e602413",
+   "d": "2026-12-08",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://theprint.in/india/sc-notice-to-centre-on-pil-for-uniform-framework-to-verify-credentials-of-journalists/3119773/",
+   "d": "2026-12-08",
+   "w": "skipped"
   }
  ]
 }
