@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T10:35:00+05:30",
+ "cutoff": "2026-12-08T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T14:35:00+05:30/2026-12-05T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 5,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 06:35 IST. Feeds fresh (14:42 IST, 76/77 ok; failing: France 24; 2905 uncovered, 956 TG/AP, mostly Google News links). add_repo tool not available; used existing clone and web-fetch helper. Published 5: APSRTC overcrowding in north Andhra (Deccan Chronicle 14:35, single routine, figures attributed), Basara Pushkaralu review by Nirmal Collector (HMTV 14:37), Kagaznagar 100-ft road marking (HMTV 14:31), train kills 40 sheep in Miryalaguda mandal (Deccan Chronicle 12:49 + Hans India 14:21, late-found; village name left out of Telugu, spelling not sure), Adilabad Collector Chowk illegal shops removed (HMTV 12:51, late-found). Duplicates of earlier cards: Hyderabad fog (Sakshi Post, The Hindu explainer), Kyiv strike, Tirupati DGPs meet. Skipped: Eenadu village rythu bazaars (cannot be fetched, no other same-day source found), forex reserves (published 4 Dec, before lookback), quantum teaching labs (only March 2026 pages found), entertainment/sports chatter. Not searched (left for next run): Siasat gang-rape accused jailed (sensitive, minor), BJP chief on Shah remark, BJP leader on delimitation row, Jangaon land issues (Andhraprabha), Vandalur zoo tiger (other state). Sakshi Adilabad encroachment page was a different event of 1 Dec (not used). check_news trim copied 2 already-archived stories into archive/2026-12-04.json; that change was reverted."
-  },
   {
    "window": "2026-12-05T15:05:00+05:30/2026-12-05T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 02:05 IST 8 Dec. Feeds 10:19 IST (75/75 ok; 834 uncovered TG/AP in 36h, most stale). add_repo tool not available; used existing clone (reset to origin/main). Published 2: humanoid robots football at Global Summit (Siasat 09:56), Moraine Bakery consumer commission order (NewsMeter 09:57). Skipped: Bangladesh ISPR 9 suspected Indian UAVs/high alert (first reported bdnews24 7 Dec 22:06 BDT = 21:36 IST, before lookback; sensitive), AP SSC fee deadline extension (only CollegeDekho article found, dated 8 Dec 2025 - stale). Old: TG Logistics Policy 2026-31 (The Hindu 7 Dec 22:59, before lookback; V6 10:16 follow-up not opened). Not opened/not found by search: Mahabubabad son kills father (NewsMeter Telugu/Disha), AP Sadaram appeal 17 hospitals (Samayam), Hyderabad-outskirts leopard (Andhrajyothy), lawyer Rs13.9 lakh trading-app fraud (V6), Miryalaguda property-tax arrears (HMTV), festive trains (News18), Revanth summit day-2 meetings (ANI). Date-based searches returned only stale/reference pages."
+  },
+  {
+   "window": "2026-12-08T10:35:00+05:30/2026-12-08T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 02:35 IST 8 Dec. Feeds 10:42 IST. add_repo tool not available; used existing clone (pulled origin/main). Published 3: Basara-Navipet Ayyappa padayatra (HMTV 10:36), India to return bulk Scotch guarantees (Devdiscourse/Reuters 10:07), China record $1.16T trade surplus (KELO/Reuters ~08:14). Skipped: Bhongir bus-stand lorry crash 1 dead (DC 10:23 only - sensitive single source), BRS complaint to DGP over Konatham Dileep detention (TT 10:35 only - sensitive single source), Sankranti 2027 holidays (only 'likely' dates, no official order; Asianet 3 Dec), Karimnagar Nipah fever survey from Dec 10 (Hans 7 Dec 20:32, before lookback; 'no mask no entry' TT link is a 2021 Covid story), KRMB 4.4 TMC and Rajnath summit (already published 7 Dec), Modi Tirupati visit (4 Dec, stale). Not opened: Sakshi Education Sankranti pages (fetch refused), Investing.com (rate limit), Palnadu tiger ETV (Google News link only; tiger story already covered 7 Dec). Date-based district searches mostly returned stale pages."
   }
  ],
  "seen": [
@@ -7109,6 +7109,51 @@
    "url": "https://www.collegedekho.com/news/ap-ssc-class-10-fee-payment-2026-last-date-extended-check-revised-schedule-here-75149",
    "d": "2026-12-08",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/ayyappa-devotees-take-out-padayatra-from-basara-temple-222122",
+   "d": "2026-12-08",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.devdiscourse.com/article/international/4018018-india-will-return-financial-guarantees-taken-on-bulk-scotch-shipments-government-says",
+   "d": "2026-12-08",
+   "w": "pub"
+  },
+  {
+   "url": "https://kelo.com/2026/12/07/chinas-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion/",
+   "d": "2026-12-08",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/bhongir-road-accident-lorry-rams-into-people-at-bus-stand-one-killed-2011880",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/brs-complains-to-dgp-over-alleged-detentions",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/gallery/india/sankranti-holidays-2027-how-many-days-will-schools-remain-closed-in-ap-and-telangana-rl0zx9t",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/karimnagar/district-administration-on-alert-over-nipah-virus-spread-1149307",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/no-mask-no-entry-in-karimnagar-bus-stand",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.telugupost.com/andhra-pradesh/-narendra-modi-wil-l-visit-tirupati-today-1627014",
+   "d": "2026-12-08",
+   "w": "skip"
   }
  ]
 }
