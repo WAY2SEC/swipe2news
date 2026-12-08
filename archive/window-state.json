@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T22:05:00+05:30",
+ "cutoff": "2026-12-08T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T06:35:00+05:30/2026-12-06T07:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 4,
-   "late": 4,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 22:35 IST 5 Dec. Feeds 06:46 IST (77/77 ok; 693 uncovered in lookback, 168 TG/AP). add_repo tool not available; used existing clone. Published 4 (all The Hans India, late-found): Tummala Khammam meeting on Khelo India/summit, Visakhapatnam police property-crime figures (commissioner briefing, no names), Tirupati SP review of DGP conference security, Vizag NMC school STEP-UP visit. Duplicates: Revanth CLP/Cabinet today (DC; published 5 Dec 18:35), Ongole food units shut (published 5 Dec 22:05), Kallurugudem palm oil factory (published 5 Dec 19:35). Old: Ponguleti re-survey deadline (Hans 3 Dec), AP statewide food safety drive (Hans 5 Dec 04:48). Not opened: The Hindu items (Yadadri narcotics disposal, AP price rise, VIT-AP blood camp – fetch refused), Pioneer land survey 2nd phase, Hans biotechnology seminar and Khammam water conservation (not in search), TOI weather/AP DSC items, Eenadu/Sakshi/Andhra Jyothy district items. No district searches this run."
-  },
   {
    "window": "2026-12-06T07:05:00+05:30/2026-12-06T07:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 13:05 IST 8 Dec. 21:35 run left no state, so window covered 21:05-22:05. Feeds 21:13 IST (76/77 ok). add_repo tool not available; used existing clone. Direct feed URLs refused (provenance) – only search-surfaced pages opened. Published 4: Bhatti – 20,000 MW more power needed (TT 20:59 + DC + UNI), Godrej Properties ₹10,000 cr MoU (Equitybulls 18:10 + Upstox; late-found), Hyderabad Press Club condemns midnight raid/arrest of TV journalist over 'circus' post (Siasat 20:58 + TNM; sensitive, journalist unnamed), AOC announces 2028 Senate bid (Al Jazeera 19:11 + CBS; late-found). Duplicates: SpiceJet cell/Mamnoor airport (18:35 card), Scotch consignments release (11:05 card). Skipped: Harish Rao 72.24 TMC Krishna claim (TT only – sensitive single source), Mars pet food Siddipet (no current-day article surfaced), Polavaram 25 TMC to Vizag / Krishnapatnam LNG vessel / NIMS-Stanford MoU / Prakasam animal hostels (The Hindu pages not surfaced by search). No district searches (time)."
+  },
+  {
+   "window": "2026-12-08T22:05:00+05:30/2026-12-08T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 4,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 14:05 IST 8 Dec. 22:35 run left no state, so window covered 22:05-23:05. Feeds 22:21 IST (72/75 ok). add_repo tool not available; used existing clone. Published 4: Nipah 24-hour control room + helpline 7330733166 (DC 22:25 + South First + The Hindu; sensitive, official memo), TG SpaceTech policy ₹25,000 cr (NewsBytes 18:54 + KNN; late-found), armed-struggle veteran Ramisetti Rosaiah dies at 101 (10TV 21:31 + Eenadu), India lets state refiners use China-linked ships 6 months (Business Upturn/Reuters 18:39 + Bloomberg; late-found). Skipped: STPP Jaipur worker death (TT only – sensitive single source), Harish Rao 72.24 TMC Krishna claim (TT only; The Hindu page not surfaced), Macron nuclear expansion (no current article surfaced), Deccan Herald Nipah page refused. No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -8269,6 +8269,36 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/prakasam-collector-orders-construction-of-animal-hostels-invites-proposals/article71792237.ece",
    "d": "2026-12-08",
    "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-sets-up-24-hour-control-room-for-nipah-response-2012090",
+   "d": "2026-12-08",
+   "w": "2026-12-08T23:05"
+  },
+  {
+   "url": "https://thesouthfirst.com/telangana/telangana-confirms-six-nipah-cases-four-dead-two-undergoing-treatment-in-jagtial/",
+   "d": "2026-12-08",
+   "w": "2026-12-08T23:05"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/telangana/telangana-freedom-fighter-ramisetti-rosaiah-passes-away-at-101-sh-1167753.html",
+   "d": "2026-12-08",
+   "w": "2026-12-08T23:05"
+  },
+  {
+   "url": "https://businessupturn.com/nation/india-allows-state-refiners-to-use-chinese-hong-kong-linked-vessels-for-six-months/",
+   "d": "2026-12-08",
+   "w": "2026-12-08T23:05"
+  },
+  {
+   "url": "https://telanganatoday.com/stpp-mancherial-worker-killed-after-fatal-fall-in-mancherial",
+   "d": "2026-12-08",
+   "w": "2026-12-08T23:05"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/andhra-pradesh/four-die-with-nipah-virus-in-telangana-andhra-sets-up-247-control-room-4247008",
+   "d": "2026-12-08",
+   "w": "2026-12-08T23:05"
   }
  ]
 }
