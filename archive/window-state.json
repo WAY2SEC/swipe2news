@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T17:35:00+05:30",
+ "cutoff": "2026-12-08T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T21:35:00+05:30/2026-12-05T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 5,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 13:35 IST. Feeds 21:46 IST (76/77 ok, UN News failing; 2992 uncovered, 1034 TG/AP). add_repo tool not available; used existing clone and web-fetch helper (only URLs from search results open). Published 5: Srisailam temple new EO (Andhra Prabha 17:19, late-found), KCR Cup karate Karimnagar (TT 21:41), NSTR tiger cub death (DC 21:32), Nellore dry fruit samples (DC 21:33), Ongole kitchens closed (DC 21:40; shop names left out). Duplicates: KCR on Bhavan vandalism (Siasat), Khairatabad HC order (NewsMeter), Andhra SMAT final (Hindu/NIE). Skipped: inspector arrest (Siasat – Karnataka, other state), Invest Telangana minister (MENAFN/IANS copy dated 24 Nov, old). Not opened (The Hindu not in search results, feed links refused): EAGLE drug network six held, Invest Telangana IT Minister, Uttam on Krishna water, INSA convocation, Chittoor direct trains, Amaravati Balotsavam, NTA zonal cadre; Guardian London AI march; Disha Srisailam EO."
-  },
   {
    "window": "2026-12-05T22:05:00+05:30/2026-12-05T22:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 09:05 IST 8 Dec. Feeds 17:13 IST (76/77 ok; 1077 uncovered TG/AP in 36h). add_repo tool not available; used existing clone. Direct feed URLs refused by WebFetch (provenance) and thehindu.com searches rejected by the search proxy, so only search-surfaced pages could be read. Published 2: Madhapur/Kakatiya Hills ₹52.8 lakh robbery – 4 arrested, ₹29.70 lakh recovered (Telangana Today 16:50, single, police-attributed, no names), AfD's Siegmund elected Saxony-Anhalt premier (RTÉ/AFP 16:12 + Israel Hayom + Yahoo/AFP; confirmed). Duplicates: Jagtial Nipah deaths (carried 14:05), AP Nipah alert (15:05), Sankranti holidays (13:35). Skipped: Chinese mule-account cyber fraud (TT 16:44, search did not surface today's page), Woolworths/Australia Post cyber attacks (minor for India readers). Not opened: The Hindu Gandipochamma temple/Polavaram (17:04), The Hindu APPSC DIET/SCERT lecturer posts (17:11), The Hindu Kanaka Mahalakshmi FSSAI certification (17:09), Hyderabad Mail Nipah survivor follow-up guidelines (16:43), DC Bhatti power for investors (16:50). build_previews also touched index.html/en/hi/te/sitemap.xml – reverted, not committed."
+  },
+  {
+   "window": "2026-12-08T17:35:00+05:30/2026-12-08T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 09:35 IST 8 Dec. Feeds 17:49 IST (77/77 ok; 1005 uncovered TG/AP). add_repo tool not available; used existing clone. Published 3: Zen VYOMRAK drone interceptor at Raksha Expo (Telangana Today 17:46 + Tripura Star; confirmed), Telangana 20 UDAs not notified (Telangana Today 17:41, single; claim), Pentagon draft to halt Ukraine aid/pull Europe troops if US shutdown (The Star/BBC 11:25 IST + CBS + Kyiv Post; late). Duplicates: AP birth/death certificate rules (carried 7 Dec 22:35), Jagtial Nipah deaths (14:05), Sankranti school holidays (13:35). Skipped: Gandhi Sarovar foundation (published 7 Dec 16:49, before lookback), Aloor Dargah land BRS (search surfaced only 30 Nov article), Khammam PD Act case (sensitive, single source). Not opened: Kanaka Mahalakshmi FSSAI (The Hindu), Navy DSC A21 (PIB), Malkajgiri RUB/ROBs (The Hindu). rotate_pics set artv e/humanitarian-aid on the Pentagon card (logo chosen) – may need owner review. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7759,6 +7759,76 @@
    "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
    "d": "2026-12-08",
    "w": "2026-12-08T17:35"
+  },
+  {
+   "url": "https://telanganatoday.com/zen-unveils-autonomous-drone-interceptor",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://telanganatoday.com/20-udas-remain-on-paper-after-two-years",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://www.the-star.co.ke/news/world/2026-12-08-pentagon-prepares-to-pull-troops-and-halt-ukraine-aid",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://www.kyivpost.com/post/92340",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://www.tripurastarnews.com/zen-technologies-unveils-vyomrak-indias-first-fully-autonomous-drone-interceptor-at-raksha-expo-2026/",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://telanganatoday.com/two-die-of-nipah-virus-in-jagtial",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc19YQzR1ODMyYi1ZMzE2TzlVRmVDaF9hRUxNVWR5S1FVMEFwVjZFYkZ2cHRHNGdHdXZteFU3a2J3VEJ2Z0ZmTEM5UFZONDBlazRORTJFb2gteC1YcDIyQzlNbjdXalZwaERzZzA5MklKUFIzaTNzWnpFcUtnMlBVZUdLa0xIMzZVZnZlelpyMlpUZl9md0ZQbnVQTmVtWnVuY3BDYndEQUxlZnRZRFRVakdrd2RpanJCQ3V2T01fWGxkZW5IWHVpNmxVU0pHcF9LV2x0YklCcDBfQ203YldwM9IB5gFBVV95cUxNMEtWREdJakx3aXNKWUI5NUV3MEprbTF6OWIyODlLUnlKbTkyTVY4cEUycE1vNkZjYUNaNDNQeEZZZ1FOOTUtVGhsbkFWR09TczBFQXdHLWdjbl9vR0dHQ3JhMjJHZDZIS3RCczVsUlVfUW5HVC1sRUh3a3ZXci00dWNBSndYekpRMVg3NkI3dkxaWkJqamxFT3hRSVNUN01PTkJ5YWJzUFhtOEUtNzhkY0J0WHI1SDV6b0NRS3FkUV93b0ljS2FkV0J3bUVyUXNjOFFndjA2XzBQNVc3VTlGUVFNbnZrQQ?oc=5",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWdWal95MVJjU01pM2d2dW1zNXRiV0pDT1lSTXlCc1YyYXdaOEsxNG1LVnhQRHhRdW5wWEd4OWJnM2U2aTFtS29vSTJybm9QX1JDQVViQzhOT3RHc0pGeEVjcWx1OEQ3dWxBaU9yQ0czbTZsZ1RoY2hnNHZjdzNqOTZOdGxCWVRVUzZNLWhhRE1DcEFSNWowNFQtajlPcDVUc0V1dUNTM3Y0RldmYk9HcVNJQmxFRDlkdlRFbzRtVk9zdWZHUHFZcG1vZjTSAdIBQVVfeXFMTzgwdVk4N1kyR3o4Nzh2V1BmMDJUMXJ2SnYxMDBGS3J5XzVHcGwwZ0NmSzdnWHlrLWt1djFCUnpUX3BBZTRrUnZ5UEJlQTBaeWxnZjlqQ2tHb01uSlFHWTVPQWJWMDlGUWFBaE96RkxnaFBlc0RIY1o3U1I5SE9mRXFGMklsclgtaEhhakFHZTdTT0dCOFN0YTNwOHhmdl9POE5UZkpuaVV5RGFqcFBQSkpqVzZJd05XU3VBUG5RUnRqVzBHZjVjUlNQUXd1Sms4ZElR?oc=5",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://telanganatoday.com/aloor-waqf-land",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://telanganatoday.com/20-udas-remain-on-paper-after-two-years",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://telanganatoday.com/zen-unveils-autonomous-drone-interceptor",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://telanganatoday.com/pd-act-invoked-against-woman-running-prostitution-racket-in-khammam",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-08",
+   "w": "2026-12-08T18:05"
   }
  ]
 }
