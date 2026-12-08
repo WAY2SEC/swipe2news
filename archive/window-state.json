@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T20:05:00+05:30",
+ "cutoff": "2026-12-08T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T05:05:00+05:30/2026-12-06T05:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 21:05 IST 5 Dec. Feeds 05:17 IST (75/75 ok; 810 uncovered in lookback, 227 TG/AP; most top events already published under other URLs). add_repo tool not available; used existing clone. Published 1: Vijayawada laksha deepotsavam (DC 22:49). Duplicates: Gagan Narang IOA, Cabinet meeting Dec 6, Prakash Raj eggs. Old/before lookback: Chittoor station facelift (Hans 23 Oct), Manyam waterfalls (DC Feb), AP SSC mission (DC Jul), Vinod Kambli (2024 reports), Vandalur tiger, TG 3-year report. Single source sensitive: KU paper leak action vs controller (DC). Not opened: Amaravati Balotsavams (The Hindu refused), Sakshi/HMTV district items (Kamareddy excise raids, Bichkunda science fair, Ellareddypet soil day, KPHB burglary) not found in search. District searches (Nalgonda, Warangal, Visakhapatnam, Tirupati, Adilabad, Guntur/Nellore/Kurnool, Khammam, Srikakulam) returned only tag pages."
-  },
   {
    "window": "2026-12-06T05:35:00+05:30/2026-12-06T06:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 11:35 IST 8 Dec. Feeds 19:44 IST (74/77 ok; 982 uncovered TG/AP). add_repo tool not available; used existing clone. Published 6: Karimnagar staff nurse dies with Nipah symptoms (NTV 13:45 + Vaartha + AP7AM; sensitive, not lab-confirmed, unnamed, lbl claim; late-found), Naidu passbook distribution in Anantapur 9 Dec (Hans 18:43, single), Cyberabad NYE event permits by 21 Dec (Siasat 19:37, single), AP birth/death registration rules ₹250 fine (Telugu360 14:38 + Munsif; late), MEA: Bangladesh 'drones' were migratory birds (Siasat/PTI 19:46 + WION; sensitive, confirmed), Malkajgiri demolition Moula Ali per court order (TT 18:52, single). Duplicates: Jagtial Nipah 4 deaths/428 contacts (14:05 card), Anadrone ₹275 cr Nellore (06:05 card). Skipped: Sri Lanka 15 fishermen (published 10:45, before lookback), Vanjangi reopening and Jubilee Hills tree felling (The Hindu pages not surfaced by search), Kurnool girls school (only aggregator copy). Fewer than 8 district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-08T20:05:00+05:30/2026-12-08T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 12,
+   "published": 4,
+   "late": 1,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 7,
+   "review": 0,
+   "gaps": "Lookback from 12:05 IST 8 Dec. Feeds 20:15 IST. add_repo tool not available; used existing clone. Fetching feed URLs directly was refused (provenance) – only search-surfaced pages opened, costing ~10 min. Published 4: Mahalakshmi scheme 3 years, ₹13,458 cr saved (NTV 20:27 + TV9; confirmed), Basar tractor-bike crash, 2 farmers dead (TT 19:17 + HMTV; sensitive, late-found, victims unnamed), Macharam Rayi Cheruvu dry – farmers protest (TT 20:06, single, claim), Houthis: Saudi strikes on Sanaa 1 dead 10 hurt (Siasat/IANS 20:12 + Xinhua; sensitive, claim). Duplicate: Warangal airport Aug 2028 (18:35 card). Not opened (no search hit / time): NIMS–Stanford MoU, Delimitation Parvatipuram/Palasa (The Hindu), Cohance Suryapet restart (CNBC/Sahi via Google News only), Gandhi Sarovar foundation (AIR via Google News), Kakinada Gateway Port ₹3,166 cr (ET Infra), Bihar boat capsize 9 dead (V6/Disha only – single Telugu aggregators, needs national source), G+10 Indiramma towers (BigTV). Fewer than 8 district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -8139,6 +8139,51 @@
    "url": "https://www.etvbharat.com/en/international/15-indian-fishermen-arrested-for-illegal-fishing-in-sri-lankan-waters-enn26120801665",
    "d": "2026-12-08",
    "w": "20:05"
+  },
+  {
+   "url": "https://ntvtelugu.com/telangana-news/telangana-mahalakshmi-free-bus-scheme-completes-three-years-1042993.html",
+   "d": "2026-12-08",
+   "w": "20:35"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/telangana-mahalakshmi-scheme-completes-3-years-women-save-rs-13458-crore-on-free-rtc-bus-travel-1976189.html",
+   "d": "2026-12-08",
+   "w": "20:35"
+  },
+  {
+   "url": "https://telanganatoday.com/tractor-hits-bike-two-farmers-killed",
+   "d": "2026-12-08",
+   "w": "20:35"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/two-bike-riders-killed-in-tractor-collision-in-basar-nirmal-222208",
+   "d": "2026-12-08",
+   "w": "20:35"
+  },
+  {
+   "url": "https://telanganatoday.com/tank-dries-up-in-macharam-farmers-protest",
+   "d": "2026-12-08",
+   "w": "20:35"
+  },
+  {
+   "url": "https://www.siasat.com/houthis-report-one-killed-10-wounded-as-saudi-airstrikes-intensify-3596566/",
+   "d": "2026-12-08",
+   "w": "20:35"
+  },
+  {
+   "url": "https://english.news.cn/20261208/fad312713e234295a6f4d9d387149633/c.html",
+   "d": "2026-12-08",
+   "w": "20:35"
+  },
+  {
+   "url": "https://telanganatoday.com/warangal-airport-operational-by-aug-2028-union-minister",
+   "d": "2026-12-08",
+   "w": "20:35"
+  },
+  {
+   "url": "https://www.siasat.com/warangal-airport-set-to-be-completed-by-aug-2028-minister-3596561/",
+   "d": "2026-12-08",
+   "w": "20:35"
   }
  ]
 }
