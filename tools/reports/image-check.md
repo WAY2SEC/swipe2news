@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-08.json
 
-**168 error(s), 7 warning(s)**
+**168 error(s), 8 warning(s)**
 
 ## Errors
 
@@ -178,6 +178,7 @@ Files: news.json, archive/2026-12-08.json
 ## Warnings
 
 - photo without verification status (imgver): వెయిటింగ్ లిస్ట్ తగ్గేలా 1,000 రైళ్లు
+- 08.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/hyderabad-landmarks used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/protest-dharna-chowk used 2× (no similar picture left in the library – consider adding one)
 - 08.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
