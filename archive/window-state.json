@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-08T11:05:00+05:30",
+ "cutoff": "2026-12-08T11:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-05T15:05:00+05:30/2026-12-05T15:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 7,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 07:05 IST. Feeds fresh (15:12 IST, 77/77 ok; 1086 uncovered in lookback, mostly Google News links). add_repo tool not available; used existing clone and web-fetch helper. Published 7: Adilabad Old Bus Stand medical shop fire (Telangana Today 14:50 + Deccan Chronicle 10:45, no casualties), Singareni CMD coal-supply targets (DC 15:05), HC seeks clarity on alleged 1,200-acre Wakf land transfer (NewsMeter 14:52, lbl claim, petitioner not named), Hyderabad Metro photo walk Dec 13 (Vaartha 14:40), Cyberabad reversible bus lane trial JNTU–IT corridor (Vaartha 14:14), Modi welcomes women's reservation law (Awaz/ANI 12:36, late-found), CM to open revived Sunnam Cheruvu (Hans India 11:20 + DC 4 Dec, late-found; storage figures differ, said so). Single source (sensitive, held): Sangareddy Kohir SI harassment complaint (NT News 14:12; Disha failed, Eenadu robots). Not opened: Munsif Warangal waste audit, Munsif Sunnam, ANI direct page, Telugu Now. Skipped: RBI 50-bps hike (published 4 Dec, before lookback), Hyderabad book fair (old event), Jangaon Collector AI order summons (older coverage), NewsMeter/TT bus-lane pages (Sept/Oct). Not searched (left for next run): KTR employee dues, Kapil-Gambhir, Medchal factory worker death, Nandyal bus-lorry crash, Bhu Bharati passbooks, Saudi missing man."
-  },
   {
    "window": "2026-12-05T15:35:00+05:30/2026-12-05T16:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 02:35 IST 8 Dec. Feeds 10:42 IST. add_repo tool not available; used existing clone (pulled origin/main). Published 3: Basara-Navipet Ayyappa padayatra (HMTV 10:36), India to return bulk Scotch guarantees (Devdiscourse/Reuters 10:07), China record $1.16T trade surplus (KELO/Reuters ~08:14). Skipped: Bhongir bus-stand lorry crash 1 dead (DC 10:23 only - sensitive single source), BRS complaint to DGP over Konatham Dileep detention (TT 10:35 only - sensitive single source), Sankranti 2027 holidays (only 'likely' dates, no official order; Asianet 3 Dec), Karimnagar Nipah fever survey from Dec 10 (Hans 7 Dec 20:32, before lookback; 'no mask no entry' TT link is a 2021 Covid story), KRMB 4.4 TMC and Rajnath summit (already published 7 Dec), Modi Tirupati visit (4 Dec, stale). Not opened: Sakshi Education Sankranti pages (fetch refused), Investing.com (rate limit), Palnadu tiger ETV (Google News link only; tiger story already covered 7 Dec). Date-based district searches mostly returned stale pages."
+  },
+  {
+   "window": "2026-12-08T11:05:00+05:30/2026-12-08T11:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 3,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 03:05 IST 8 Dec. Feeds 11:30 IST (74/77 ok; 948 uncovered TG/AP in 36h). add_repo tool not available; used existing clone (reset to origin/main). Published 3: Bhongir lorry crash (HMTV 10:46 + Hans 11:18 + TV9 11:34; sensitive, police: 1 dead, TV9 says 2 - noted), TG HC: inability to conceive not divorce ground (Siasat 11:23 + LiveLaw 7 Dec 21:01), Cheriyal artist national handicrafts award (NT News 10:48 + Andhra Jyothy 03:01). Skipped: Nipah 55 quarantined/3 suspected deaths (figure only in NewsBytes citing Indian Express; Nipah already covered 5x), SCR Sankranti specials (Hans article from 25 Nov, stale), birth/death rules AP (already published), YSRCP leader road death (single source, victim named). Not opened: The Hindu Nipah advisory, TT Nizamabad Nipah, Siasat direct feed URLs (fetcher PROVENANCE_REQUIRED unless returned by search); textile policy & aerospace subsidy (BusinessLine Google News link only, not found by search); Khelo India Warangal torch rally (V6 Google link only)."
   }
  ],
  "seen": [
@@ -7152,6 +7152,51 @@
   },
   {
    "url": "https://www.telugupost.com/andhra-pradesh/-narendra-modi-wil-l-visit-tirupati-today-1627014",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/telangana/tragic-road-accident-in-bhongir-speeding-lorry-rams-into-bus-stand-waiting-area-one-dead-and-several-injured-222128",
+   "d": "2026-12-08",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/one-killed-several-injured-in-lorry-crash-at-bhongir-bus-stand-1149463",
+   "d": "2026-12-08",
+   "w": "d"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/bhuvanagiri-road-accident-lorry-hits-auto-and-runs-over-pedestrians-two-dead-1975733.html",
+   "d": "2026-12-08",
+   "w": "d"
+  },
+  {
+   "url": "https://www.siasat.com/inability-to-conceive-not-ground-for-divorce-rules-telangana-hc-3596049/",
+   "d": "2026-12-08",
+   "w": "p"
+  },
+  {
+   "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-taking-up-higher-studies-husband-permission-divorce-ground-561558",
+   "d": "2026-12-08",
+   "w": "d"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/cheriyal-painting-gets-national-recognition-as-telangana-artist-sai-kiran-wins-prestigious-award-2579511",
+   "d": "2026-12-08",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/cheriyal-art-wins-national-recognition-as-telangana-entrepreneur-sai-kiran-dhanalakota-receives-award-1583455.html",
+   "d": "2026-12-08",
+   "w": "d"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/india/nipah-virus-concerns-in-telangana/story",
+   "d": "2026-12-08",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/scr-announces-special-trains-from-hyderabad-for-sankranti-1145720",
    "d": "2026-12-08",
    "w": "skip"
   }
