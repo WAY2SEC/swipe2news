@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T09:35:00+05:30",
+ "cutoff": "2026-12-09T10:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T10:35:00+05:30/2026-12-06T11:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 02:35 IST 6 Dec. Feeds 10:42 IST (77/77 ok; 756 uncovered events in lookback, 200 TG/AP). add_repo tool not available; used existing clone. Published 2: APSRTC 252 apprentice seats, apply by Dec 19 (TV9 Telugu 10:17, confirmed with Adda247); CM Revanth tribute to Ambedkar (Deccan Chronicle 09:44, single, CMO X post). Duplicates: vintage rally held (Andhra Jyothy 06:28 – preview card of 5 Dec; held with 44 cars/50 bikes, not re-carded), cabinet/CLP meeting today (10TV – 5 Dec 18:35 card). Old: Hans cabinet piece (3 Dec), Telangana Today Singur flamingos (2 Mar), TNM water crisis (24 Oct). Single source, sensitive, not published: Mulugu child death (HMTV). Not opened: Disha AP gold deposits (client error; Eenadu refuses). Not found in search: ORR DCM-truck crash, Gudihathnoor NH44 lorry fire, NIE HC machete case, Hyderabad Mail Singur flamingos, V6 El Nino water warning. No district searches beyond event searches."
-  },
   {
    "window": "2026-12-06T11:05:00+05:30/2026-12-06T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 6,
    "review": 1,
    "gaps": "Lookback from 01:05 IST 9 Dec. Feeds 09:13 IST (76/77 ok). add_repo tool not available; used existing clone. Published 3: Kothwalguda ₹530 cr leisure hub (Andhra Jyothy 06:39 + DC), Nipah-linked deaths six (DC 01:19 + IANS; sensitive, sources differ on confirmed count; late-found), Houthi strike on Riyadh Kingdom Tower (The National 09:28 + CBS/AFP + Al Jazeera; sensitive). Skipped as old news (republished in feeds): Anakapalli 720 MW data centre (SIPB 24-25 Nov), CCLA/land re-survey (DC 11 Nov), Akhilesh convoy Ayodhya (8 Dec 15:20-18:04, before lookback), SC on AP ULB candidate list (Oct 2026), Dugarajapatnam shipyard (Sept 2026 MoU, no new article found). Duplicate: Bihar Son boat capsize (published 8 Dec). Review: TG animal husbandry ₹3,940 cr (TOI original not opened, aggregator has no time). 8 district searches (Nizamabad, Khammam, Kurnool, Tirupati, Siddipet/Medak/Sangareddy, Vijayawada/Guntur, Warangal, Srikakulam/Vizianagaram) returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T09:35:00+05:30/2026-12-09T10:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 6,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 01:35 IST 9 Dec. Feeds 09:43 IST (75/77 ok). add_repo tool not available; used existing clone. Published 3: GVMC Operation Lungs 303 encroachments (Hans 01:45 + DC + Vizag Forever; late-found), US H-4 work permit bill (Telangana Today/IANS 09:20), US Senate keeps Saudi nuclear deal 50-49 (PBS/AP 05:59 IST + Reuters via Al-Monitor; late-found). Duplicates: Revanth defence land (Army chiefs meet, 8 Dec), Naidu projects/passbooks (8 Dec), El Nino Rs 10,000 cr plan, 588 mandals/drought, Hyderabad airport expansion (7 Dec), Nipah control room (8 Dec). Skipped: TGSRTC 1,500 conductor posts (repeat of 1 Sep 2026 announcement). Not opened/no search match: Excise rules out toddy ban (NIE), DRDO 1,400 acres for BDL Donakonda (BW robots), Vizag Rs 2,200 cr IT park cancelled (NIE), Sanjeevani trial run (Eenadu only fetchable match), TG tax revenue (Hyderabad Mail). allowed_domains WebSearch filter rejected by proxy. 3 district-style searches (Vizag, Adilabad/Sirpur, Hyderabad). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -6684,6 +6684,156 @@
    "url": "https://globeverge.com/world/telangana-secures-investments-worth-3-940-crore-in-animal-husbandry-at-mworav",
    "d": "2026-12-09",
    "w": "review"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/gvmc-focuses-on-making-city-encroachment-free-through-op-lungs-1149658",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/vizag-removes-303-encroachments-under-operation-lungs-2012088",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/us-lawmaker-proposes-ending-h-4-work-permits-tightening-h-1b-job-switching-rules",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nationpress.com/international/us-bill-targets-h-4-work-permits-h-1b-job-switch",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.al-monitor.com/originals/2026/12/us-senate-narrowly-rejects-bid-stop-trumps-saudi-nuclear-deal",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUc2aW9GNGczZm91Ry1EVE1LVkdyZVhUOVZVWWxGTTV3UzFUODMwa19Rdlcya3N0N2RrXzVUZ0puVlBrMmc5SG9PcUdNMDdUQ1ZWZEt4Q2JyOERGU3hHTzFxTGpXTDZHNjBGb3RKRjlFUXQwNFpWSzVwNzBMNE5qRVQ5SjFaMVk2RkNUZU5WQWlQMkJtVko0ZGpTb1RBdEFmTGo4bU5TVWFLOTTSAbABQVVfeXFMUFhiLVE0QXE1WVQzUzZ0VnhDdWVGT3o3VkJRSi1BYURzQmcycGlRcVpPb2FhV0FCaEFqdG9GcXBoQXhCYllUODU3cjUxbTh1SmdCdVU5SkxCZVpyYWUxd0ROT0E2TFRkWERFMmdickFxODZ1RTdwdGM2eF94YlFlYUZQbTJ5ZHlaaGFBOHhGUkdtb0NBN2VrMVdwOFdGUlpwSHlFYVNac1hNUjItbjREUDI?oc=5",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/us-lawmaker-proposes-ending-h-4-work-permits-tightening-h-1b-job-switching-rules",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRFl2TDdrUThIdmlSV2NPU1BUV0g0SEtfR1E4STZTUGpPQmF1d0w5OEJWT0lrUXVZczc5cGhKRmtzV3U3SzNjYzBSQVhXTDBFWUhWY2haM0s2WjRBOGZvTU5Lc3NaSXZEMXZNaHRraEpfc3pVMFduUnVtUWRObzdkaXZSSm9fN2ItUGNhQ0FJQjhKZjM2bmI3eDBUclpSVzlQb2dvRDFDSExnNEk?oc=5",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/senate-rejects-effort-to-block-trumps-nuclear-deal-with-saudi-3596688/",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVhXMVhBTzUybWozRy10bEYyUXhFUG5PLW9ndGFBaE5GaEdyeWhFeFVfUGlobnJkNnJ0LXNENlpTcHVTYkNTaTVLSlR5ejlxTmVJcUxJdUsyLUxHb2R4NDl0MFliTjhGcWoxSG52cF9qdS1Hb1dkYTdxcEc1Zkw0dG8tWFpXdGdGcnNEYTJEeG43MF96NG9uQdIBngFBVV95cUxNZFRWTFJZSHkxOS1nSkVXYzdQbHJ0MDBMSVlCSldyWXM2R2FKLUoydkY4bjFGdkNFX0dvOER4LWpfd2lRaWF4bVoxbC14TWwxQWhCNWw5Wk1EQnNfb2JOT20ySXdTNmtnMTVsdWoyZUNUaEdmWmRpU3BsSmlLU1hwY3FFQi1iYnk0WW5VSGxqQzRORXNPNkc1aS10SWVJdw?oc=5",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUzdqYzZaYk1SZk84dVZzOWloMmVlWWcxT2lVQ1hUUG1RX0twcGJiTGpwOTJhLWVKakN6TG53azJoc0hyRXd1TFQxX2xhN21FRnFzRENCVUJoc0xhdDRkRS1sZDhUZjF5LUg1eFloZ1pUNU0wVU0yZXItOFZSNi1DOXN1YUVnOFd5TGdhT09Id0xNZE9EY0IxRS11SjExaVljbzN4Q0hkMGVoZi1i?oc=5",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdTNzdGdpX1hHN1VNV2hUdWhUVGg1cThHLXE3OHdtRjI2cXgyQ2p1UU1RaWQ3Qkl4RmZwOTdwWC1VRUJFYUdxdVRSWUtjT2ZZaHRXU0JSY05MTVhKTDlmR05VMXM5ZXhLR05KamJhNWNiV1o2Tmptc0RxNE1CbUZQdkxPZXlCU3lJOGFFaTFGQl9HeHhhY2NISXVYTXo2bGp1SVJxU1VxREtINW5ubGZrNk1VMTFXSnJGVmFjN0IyeWl2THdmb2FWdEZtZmdBZ05Fb3Nhc9IB2gFBVV95cUxNNEhiR3FqWmVTSW9MY0dUWU9MdUlaZ09Mb21yU1ZqWlRhUjRIT3kzYnYtazRDX0ZPUWlnOHpnUTk0dDkwdUJLVlY3Y3VHempmMWVSS1JMNkZTSXd1aXpVWjdBLUEtTjRYNzl1MjVhZHhfZnRyUEpXU2REVTh0bFc4QXE4M194SE4tNjNMSDR2VWNoa3VEaW1VZ3EyejYyOEpmWGcxenBCMHJiSVZVdDhOc3o0OWlEdjNzNHNjWkhaSkpOUGhmODNVV2cycXU0U2RrczVBYTZwTUVPZw?oc=5",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm1XMHUwSHd3X214VjBVOUcxanhGODhVSWZLNU9Gak44cXlrczNEZTJ1UmxnS0dXVW9UWHhZTV9CajM4MXo4X0Z5ZTYxX0xoa1NVUUxCVmt5TkJMc3dVYTg2YzFKWGZrQTVNMlc3QTQzSFo2THd6SXdsMVRYbUw1bGxpSTNQT3pGd2taUkRtZTB0X0J3VWhLTEl3Tkpmb0tNRExKd1hRWjJfUS1NTlZFRdIBvgFBVV95cUxOUWdOVjBzU19oejNNTXVUT0dSVm9DTUc4Y1c2RmlWTFFKZXZLM0toQTRUN3lCY2dhZjZfNzdUSXpBSDV6UUU4TWwxVW9vU2sxUUpqSjUtb1dSTWF6MlZZLUs5eURxclVZOXZZUEx0NE5CcHYyRjZ5UEttRkk4MW4zM1A1REloNGZ5SjBPdWE1MzhZamRWU3BQNHAtamoyQ2NqWmtUWTFUZnpIc0szLUVTX0RvdU1uNkd5U0hQWXNR?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS05kSnlIMlBhR0NIMGIyTU1TT1ZpZ083Y3VaejJnVkR4Z0M3M2Zsam95c2tvSFJta2g3VVdic0FMYzBaT3E2aE5BNjM2UkJ5RHViN3lKVVBnRnQ1d2tVeVpiRDJzSEN2aUtnRk5Pa18wcmFGMWd5MDJhbDhpZDA2UG15cVFkYk5HWjU3ZUFXcmI0ZU1rUWJicXNOVnRFanN1dFI1WUljcGFwWnR4bWtnYmhKNVpMS3F1S0FBc0FCZ3N0R0VteUVnVE40Z041RjNyMDE5ZdIB2gFBVV95cUxQR2FEYTdac1ZKRDlHSk0xaV9sOVBoS0VpcVJDa3d5UWdXYVcxRlJOY0ZPRV9tUy10STgwTzUxTlBmMXZOcC0xcjg0RDhMV3pXVnZwbkF2TnBZNDhGbVZCN05PWUF2R282VVp0dDBuWnZpVXJzRmVYQUROdE5WR0hPV3Y3T3pLTjVHalJKcGMzUkU5dmI0VHF2SWF0OVR2UlQ4NUJXRWZpVktvYWc3eU5iRUlPNEFSSHY3WEZSbXpJSTE3M1c1YUNCNkIxX0FWYWFvc0RaWnFZX1NqUQ?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR2FEYTdac1ZKRDlHSk0xaV9sOVBoS0VpcVJDa3d5UWdXYVcxRlJOY0ZPRV9tUy10STgwTzUxTlBmMXZOcC0xcjg0RDhMV3pXVnZwbkF2TnBZNDhGbVZCN05PWUF2R282VVp0dDBuWnZpVXJzRmVYQUROdE5WR0hPV3Y3T3pLTjVHalJKcGMzUkU5dmI0VHF2SWF0OVR2UlQ4NUJXRWZpVktvYWc3eU5iRUlPNEFSSHY3WEZSbXpJSTE3M1c1YUNCNkIxX0FWYWFvc0RaWnFZX1NqUdIB2gFBVV95cUxQR2FEYTdac1ZKRDlHSk0xaV9sOVBoS0VpcVJDa3d5UWdXYVcxRlJOY0ZPRV9tUy10STgwTzUxTlBmMXZOcC0xcjg0RDhMV3pXVnZwbkF2TnBZNDhGbVZCN05PWUF2R282VVp0dDBuWnZpVXJzRmVYQUROdE5WR0hPV3Y3T3pLTjVHalJKcGMzUkU5dmI0VHF2SWF0OVR2UlQ4NUJXRWZpVktvYWc3eU5iRUlPNEFSSHY3WEZSbXpJSTE3M1c1YUNCNkIxX0FWYWFvc0RaWnFZX1NqUQ?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56dk80VDNDT0FTZ1RWZWM3YUFwZ3k3TmlGanQ4R0hRbGRpU0Q4dkMzbTBDblFCWlZvdk5TbHJVdlRUOFc4SENsOFJmbzNhYXRzWFF1elFSeWNlT3YtckJzTms4TVdCb0xIcGduakktZ2NhZVFKZWU0RXh3?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGMzcWQ4OUIxMTMtaFlreHR5Rl83WDI0TEJ2THVIbndMQVJVWGozMEx3NFBDNVprM0FpZTVHLUZyUWRUNno2SWhVdTZFWTVLakhqTUhLWjNRZHdDdGM4dGNoMGxZZmhTSGhWUG5FWEtMTHBnMlRqb0NqbG1manVPdjBiNjBhWGRHN1M1a2Z4dzBjTGtwbUdzYUR3OWZTUG1SUG14WkhRTdIBtAFBVV95cUxNZXZ3RGQ3Q1Y1NXBYRElZcThYVTV5QlVwSzNfQ21FMXBvUlVONm8zaUxKSkw2WlRyTWROOEZGMW5QYkY3bUtoSmJidGUwam02UEZpTkZCRU43ZjVEdmo5UnUtMHB1d3RMczRCd2lweWdsVkotNURUOE5lRGJjMGRUVVBzZlVPMm92V3JaQzJ6T2dTSGozenhwTFNkbURFajlnejk0bUJ4N1hHczZSSzUzU1BwbDk?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkhxZVg0azIxcFJWWFlfSXVBeUtKTGt4SmtsTFpLRER3dUdlR3Y0RzJwN1FacGdQaTVSOU1BTk1fVFV1M1NPb3gxVnlmU09HeXFVQmVIYklHamhOU1Y4eFdJTFNUU1lCVDZjRk1HaUVoZVRQOXJ4MGRxVVI2cnJRNkkwMXQzdHpGWWV0NDJTRExzcWVueTVpVTNuX0tpSjliQURSUkVZaWhOYWQ1N0pKVmF5ZDZxbEhYWld4alFwN1hucDBQVGEtWGZOZ3l5cVhRVjlCN1J3eUVnX1lvRUh6b0VnWHItM2pwa3l0eWViNnnSAfYBQVVfeXFMT01oVlRDa2FsUEtBdlUtaGxtOE9HdTVEcU1Vd3czNW5EbHdjQndMb0o4cWdhSG1qWG82eU11MnU4SVViZGpxRmNjUWJKalNxdnU2X1FPeXh3aVkwQmZSUXBpRTlVOFQ1VEZJci0yMHVjaV82QzNxZ1AxSTZndGdrdFFpVnBBdkszVkh0cXNGX3ZyWDhoNkhSTllOT0E4cUJnTzUwa19uNlVRUHdBUnhrTFNtWC0wWmU4YUtHajVTU1JJME5wczEyRmVPdUZlZEtQbDlqVFpxY0NFMFBXU0dfX2hjTmxPVEQ1eFFpQTZIcUEtMXFJWWVB?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPQW44d3dfWlg2djNZWXR5TlA2anVUNGt4MkV2dWtqODAwYkpNRGkyS3R5S2VrYncyUWt3Yzk2YzhMNWZNWlZkZ2czN2V2bzBEUGVSaHFqM1lRUE9Jb3o4cmRPVC1HZUpFU3NrQUhNVlM4WWJmMUo3bzJMUTh2bWRfSnlVNFVJVk1Cd0puWEQ1QUZKTUdRdXNRX3YxTVUzNjZIaHJmVzJZVnZfOHpPR3p1UmdLOG5YUTEzZ0N5Q3JXQkx5OHlHR3NZU1JhY1paMXpncFc4VEZZb0VnV2wxMEtLdHBWY1JLQzVlUDJybUppZ1oyZUE3VFFZMDhhbkJSZE9NMUUxRTZSR2Z5ZFo2NjJPVkZrYzdZUjc0QzRSRnV2SnFUaHJr0gHaAUFVX3lxTE41WnJPMWUxNlVnZFJsdExoN0EtSTlRMjRTRlVMQ3dBRUhueGhOUjUtUGlHSF9qenJFbWluWl9jNzBGWEZOa3dfZjIzR2IxRFJqYzlnTVJSWm90ZkpEWU5WWnRCMkY1a18xMVBhdS1BX0VMMGRGMGp3OXBfWk5uS0FSMU5IdmZ5Ni1tWm9ORWdVT2cxczBjOGtUdzgyTnRmV2cxVVpONS1WRnlFMGhxUlJFZTZQb1lxbk9Ka2hvY2dyMzlvNW5ua1pyYTVoVHZVSU1XUVppazNwTGZ3?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSE45SmVQdUJOa2JTYTdOd0FYQ1FrcmxSVTQ0LXlhOFlCZUxqRV9ycFYwNVhWa1llTWVibVFNR1I3S0lCT2ttUVFhVEZKTXdUWmpDbV9nNzdzQWVGQkI2b3B6MlpobnlrLTByd2QxM2tWWFlmckQxZ2c3akl1aWEtZmNPSG1WMWJZc0dHQ3pSZm9vSUgwWVN0Sk9yMXQ4VnJyOU5EM3ZLOU10eTVwVEprag?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU1VyN3pFVXZqUjV0ZHp4YnRhU2tkWGJ5SF9PSlBBaGJlcnl0SlM0OWNaR1BRbVBvbGVEQnJObDZoVzlId3VIQ3JObllHMFFYWUF4YXcwS1VYTXhMRGk0d2ljN0RMTjZBRHFZcHVWSHAxbzdvbWliWmlRbWVmQnhoeHlsUmlWN1dDQVFaN08xMjFxOThncmVScnkyeVBUVkJLLVdFZy1WUlhQZTluZksydThXdTdFMmNRcDBMX2s0OExkUQ?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/round-the-clock-nipah-control-room-in-hyderabad",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxZmludDBlakxrRTA1bzJWZmFMUGNNRWNDVkVRWnBESWxJWm5uVUZPUHZtUjBKaVR6NmNRTGM5S0VDQXdpTElpQ2VadzVXdU5tazR3QXNKU2dnQkxNdXpwb1BTNFFXWG01SExIYkNZU1hZVXMyTkwwZEsyQTA0WTA?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbU9JSllUdVpXNGxEcUlRcEVlRjFnaU9CRXhEXzdaQm9wNjJDN0lPYm1jXzdtNFN0TDJIVGw3a0sxeTRvbVNUemtuWW13TlFzV18yWTZTcW11S0lCRFJjb2dOdEpiQ1hFSUVjdUhxR2dGbmJGNlFWUUNwWF9IR3JXRnlwQk04azRiWGpoYlpkell0LV9ERWdHRjVodGJmbnpaNVhJS3JnYVd4MTdyT1FsajRHemVkVjBHNmFKeHkwY2xkV09TdGfSAcYBQVVfeXFMTW1PSUpZVHVaVzRsRHFJUXBFZUYxZ2lPQkV4RF83WkJvcDYyQzdJT2JtY183bTRTdEwySFRsN2tLMXk0b21TVHprblltd05Rc1dfMlk2U3FtdUtJQkRSY29nTnRKYkNYRUlFY3VIcUdnRm5iRjZRVlFDcFhfSEdyV0Z5cEJNOGs0YlhqaGJaZHpZdC1fREVnR0Y1aHRiZm56WjVYSUtyZ2FXeDE3ck9RbGo0R3plZFYwRzZhSnh5MGNsZFdPU3Rn?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV2RJeWJRRTc5UHZDczJWNngxLVpJZ1lZaVpmZkpxTWpVTDRFb19yRlBfc1RnYkZsYmJ2U0xhWkhtcjZ4N3l5dmxDdWppOVhhOHFiRm5Db2t3dDY2WXNBSlduTEJSTmo1cGNidVUwLTVCSnB0T2JaSkV6UWF3MUNRMV9IT0RkcWR1cFhNY1ZwLXlLdEI1aVNZNllFVlVEZndiOVVF0gGjAUFVX3lxTE5XZEl5YlFFNzlQdkNzMlY2eDEtWklnWVlpWmZmSnFNalVMNEVvX3JGUF9zVGdiRmxiYnZTTGFaSG1yNng3eXl2bEN1amk5WGE4cWJGbkNva3d0NjZZc0FKV25MQlJOajVwY2J1VTAtNUJKcHRPYlpKRXpRYXcxQ1ExX0hPRGRxZHVwWE1jVnAteUt0QjVpU1k2WUVWVURmd2I5VUU?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/nipah-virus-in-telangana-govt-activates-24x7-control-room-3596601/",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGNxLU0ydXFuRGU4RnR6MDZhQWVYWllDS3hMb29oMHE5VkNfZkJ2XzllOExtZ3lYd1JFdXZLNzRmcWUxc1IxTEhNM0VmcWo2ekpGanI4c1ZPd3lBWlgwNGZCOEE1U3VmdVFxX3Y5al96T3NZTUk1bEgtTGRKYnZ3M243TElKYUVQOFRua3FieVFiU0nSAZgBQVVfeXFMT1RqWDlmQi1HNWotaEVIVlNYY0lYWkVoVE12dHRXWDBEZERxMUJWdXlTNVpfckl3MFN1YzJqR21WZC1uUkF4bjRMSjdma3VfN2k4Z284eGRsaklFMlNzVW1LS05KZ1kteWw4bkpTNzRnaFVFdm5TcTlreXVxbTIwMFBzX0JyaGZZbGZpbVZvWjdXMzlHWEdBbW0?oc=5",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU3BaTWp2NDJpUFo2WlA2UmdaMjhoSkZuVHZjQzIwV2hlVG42eXM3aVZ5ZHk1Z0tyVHJyckpLT1prTnc0NE1oazExRGxMS1N1eTkyU2U0bjZiNEZoLUV5THREcDBkQ0s2eUg4OEhmbXR0UVk2U1ZHOHlMc29MVGJxRmVZUGNSeGFLcVlSMktCd1RJUUtXd0xjNjNRbjNSMzlVa20wenZ4aUh1VTNCWXVqZ1Jua2pudnhKQnJ1QXcwaTJrTlRyQWtlUDB6Q1MyTjEycUlNdmVLUjBRNjVnTllSWE0yUmtWMUZ1SHh1MXRZOU5ndjDSAfMBQVVfeXFMTVNwWk1qdjQyaVBaNlpQNlJnWjI4aEpGblR2Y0MyMFdoZVRuNnlzN2lWeWR5NWdLclRycnJKS09aa053NDRNaGsxMURsTEtTdXk5MlNlNG42YjRGaC1FeUx0RHAwZENLNnlIODhIZm10dFFZNlNWRzh5THNvTFRicUZlWVBjUnhhS3FZUjJLQndUSVFLV3dMYzYzUW4zUjM5VWttMHp2eGlIdVUzQll1amdSbmtqbnZ4SkJydUF3MGkya05UckFrZVAwekNTMk4xMnFJTXZlS1IwUTY1Z05ZUlhNMlJrVjFGdUh4dTF0WTlOZ3Yw?oc=5",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/889560/tgsrtc-job-recruitment-1500-conductor-posts-notification-soon-says-minister-ponnam",
+   "d": "2026-12-09",
+   "w": "skipped"
   }
  ]
 }
