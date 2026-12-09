@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T15:05:00+05:30",
+ "cutoff": "2026-12-09T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T16:05:00+05:30/2026-12-06T16:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 08:05 IST. Feeds 16:16 IST (73/75 ok; Siasat and district:Suryapet failing; 2,859 uncovered, 886 TG/AP). add_repo tool not available; used existing clone. Published 2: Invest Telangana summit - 13 policies, 51 industrial parks on Dec 7 (Asianet Newsable/ANI 16:30, single); TG 2027-28 budget preparations from third week of December (Telangana Today 16:03, single). Duplicates: AP Assembly special session Dec 7 (card 5 Dec 08:35), Odisha hooch deaths (card 4 Dec). Skipped: CLP meeting (South First page gave no body, no outcome reported), DC stone fest (published 2 Dec, old), Taj Falaknuma solar (3 Dec, old), Ladakh council polls (other state, not TG/AP-relevant). Not opened: ANI original (client error; Asianet syndication used), The Hindu SRBC water release, The Hindu AABC UoH, Siasat UAE death, Hindustan Shipyard (ET Infra). District searches returned tag/old pages only."
-  },
   {
    "window": "2026-12-06T16:35:00+05:30/2026-12-06T17:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 06:35 IST 9 Dec. Feeds 14:48 IST (75/77 ok, 914 uncovered TG/AP). add_repo tool not available; used existing clone. Published 4: Telangana HC seeks Nipah deaths report (NT News 13:17 + Vaartha 14:12, sensitive, confirmed), Hyundai R&D centre Zaheerabad ₹6,400 cr (Siasat 14:28 + DC/PTI 13:39), Naidu passbooks Anantapur + 89 women MLAs remark (HMTV 14:33, single, routine), Dundigal toddy death – family alleges adulteration (NT News 11:11 + Vaartha 11:51, sensitive, claim, late-found). Skipped: Jagtial/Karimnagar week-long toddy ban (first reported 8 Dec 14:30, before lookback), Nipah toll updates (counts differ across outlets 4/5/6/7 – not changed). Duplicates: Apple store, Patancheru eateries, Eagle Force Goa DJ arrest (8 Dec). Not opened: Hindu GVMC 24 TMC Polavaram, Hindu Seethakka (searches did not surface publisher URL), Disha Hyundai (client error). District searches: Kurnool, Siddipet/Medak, Guntur/Vijayawada, Tirupati/Nellore (no new dated items). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T15:05:00+05:30/2026-12-09T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 8,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST 9 Dec. Feeds 15:15 IST (75/75 ok, 863 uncovered TG/AP). add_repo tool not available; used existing clone. Published 2: TGSRTC 1,500 conductor posts (TV9 11:42 + Oneindia 11:34, confirmed, late-found), JSW Infrastructure wins Ramayapatnam port (Business Standard 13:18, single, routine). Skipped single source (sensitive): DC AP week-long toddy shop closure over Nipah (Disha copy not reachable). Skipped old: Hans Kakinada mayor (5 Dec), Hans AP SEC polls 54 days (7 Dec), Informist BDL 1,400 acres (Oct 2025), Steel Exchange plant (06:26, before lookback), BBC Microsoft AI warning (8 Dec 23:17), ADB FY27 forecast (Sep), North Korea missiles result (2024). Not opened: Sakshi/Disha Malkajgiri Rs 800 cr railway works, Business Line AKSI Aerospace MoU, BBC Iran flu shutdown (searches did not surface publisher URL). District searches: Nalgonda, Adilabad/Nirmal, Nellore/Prakasam, Visakhapatnam, Warangal/Hanumakonda, Nizamabad/Kamareddy, Kadapa/Chittoor (no new dated items). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7279,6 +7279,51 @@
    "url": "https://dishadaily.com/telangana/cm-revanth-reddy-lays-the-foundation-stone-to-hyundai-rd-center-607189",
    "d": "2026-12-09",
    "w": "not-opened"
+  },
+  {
+   "url": "https://tv9telugu.com/career-jobs/tgsrtc-to-recruit-1500-conductors-minister-ponnam-prabhakar-makes-key-announcement-1976554.html",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/tgsrtc-to-recruit-1-500-conductors-announces-minister-ponnam-prabhakar-details-here-518401.html",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.business-standard.com/companies/news/jsw-infrastructure-wins-ramayapatnam-port-project-1500-crore-premium-126120900457_1.html",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.telugu360.com/ap-govt-clears-jsw-infrastructures-bid-to-operate-ramayapatnam-port-for-30-years/",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-orders-week-long-closure-of-toddy-shops-2012246",
+   "d": "2026-12-09",
+   "w": "single"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/ap-completes-local-body-elections-in-record-54-days-1149111",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://informistmedia.com/EquityWire/36877/Bharat-Dynamics-seeks-1-400-acres-from-Andhra-govt-for-missile-unit-source",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://dailypioneer.com/business/adb-raises-india-growth-forecast-7-percent",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://www.brecorder.com/news/40306036/north-korea-fires-multiple-short-range-ballistic-missiles",
+   "d": "2026-12-09",
+   "w": "old"
   }
  ]
 }
