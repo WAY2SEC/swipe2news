@@ -1,0 +1,43 @@
+name: Deploy website
+# Owner 9 Dec 2026 ("link previews always late"): our own website deploy, replacing GitHub's automatic one.
+# - A running deploy is never cancelled (cancel-in-progress: false), so a new story goes live in one run
+#   instead of being restarted by every robot commit that follows it.
+# - Robot jobs that change site content trigger a deploy when they finish (workflow_run).
+# Needs: Settings -> Pages -> Build and deployment -> Source = "GitHub Actions".
+# To undo: set Source back to "Deploy from a branch" (main, / root) and delete this file.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['push/**', 'tools/reports/**', '.github/workflows/**', 'android/**']
+  workflow_run:
+    workflows: ['Check news before readers see it', 'Daily Morning Briefing card', 'Nigeria football', 'Nigeria jobs',
+                'Newsreader voice', 'Nigeria link previews', 'Correct or withdraw a story']
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dep.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 1}
+      - name: Build site folder
+        run: |
+          mkdir -p ../_site
+          rsync -a --exclude .git --exclude .github --exclude android --exclude promo/voice ./ ../_site/
+          test -f ../_site/.well-known/assetlinks.json && test -f ../_site/CNAME && test -f ../_site/index.html
+          du -sh ../_site
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: ../_site}
+      - id: dep
+        uses: actions/deploy-pages@v4

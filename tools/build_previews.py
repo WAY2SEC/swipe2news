@@ -102,6 +102,21 @@ def iso_time(s):
     return f"{d.isoformat()}T{t}:00+05:30"
 
 SHELL = {}
+# owner 9 Dec 2026 ("link previews always late"): the article style used to be copied into every one of ~5,700
+# story pages (36 KB each, ~200 MB). It now lives once in /s/a.css, which keeps the site small so it deploys fast.
+_ART_CSS_VER = None
+def art_css_ver():
+    global _ART_CSS_VER
+    if _ART_CSS_VER is None:
+        import hashlib
+        css = shell()["css"] + ARTICLE_CSS
+        _ART_CSS_VER = hashlib.md5(css.encode("utf-8")).hexdigest()[:8]
+        fp = os.path.join(ROOT, "s", "a.css")
+        os.makedirs(os.path.dirname(fp), exist_ok=True)
+        if not os.path.exists(fp) or open(fp, encoding="utf-8").read() != css:
+            with open(fp, "w", encoding="utf-8") as f: f.write(css)
+    return _ART_CSS_VER
+
 def shell():
     """Reuse the website's look (styles, top bar, ticker, side rails, footer) from tools/web_template.html."""
     if SHELL: return SHELL
@@ -204,7 +219,7 @@ def page(sid, s, kind, img, has_card, target, desc, related):
 <meta name="google-adsense-account" content="ca-pub-5189488674224327"><script async src="https://www.googletagmanager.com/gtag/js?id=G-2179H3TXWP"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-2179H3TXWP');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5189488674224327" crossorigin="anonymous"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>{tr_json}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Noto+Sans+Telugu:wght@400;600;700;800&display=swap">
-<style>{sh["css"]}{ARTICLE_CSS}</style>
+<link rel="stylesheet" href="/s/a.css?v={art_css_ver()}">
 </head><body>
 {sh["header"]}
 <main class="wrap">
@@ -512,6 +527,7 @@ def main():
             tgt = by_title.get(html.unescape(m.group(1)) if m else None) or oid
             link = f'<link rel="canonical" href="{SITE}/s/{tgt}">'
             h1 = re.sub(r'<link rel="canonical"[^>]*>\n?', "", h0).replace('<meta property="og:url"', link + "\n" + '<meta property="og:url"', 1)
+            h1 = re.sub(r"<style>.*?</style>\n</head>", lambda _m: f'<link rel="stylesheet" href="/s/a.css?v={art_css_ver()}">\n</head>', h1, count=1, flags=re.S)
             if h1 != h0:
                 with open(fp, "w", encoding="utf-8") as f: f.write(h1)
         # shared script for article pages (ticker, latest, jobs, more news, theme, listen)
