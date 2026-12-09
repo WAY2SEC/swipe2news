@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T07:05:00+05:30",
+ "cutoff": "2026-12-09T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T08:35:00+05:30/2026-12-06T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 5,
-   "review": 1,
-   "gaps": "Lookback from 00:35 IST 6 Dec. Feeds 08:48 IST (76/77 ok, UN News failing; 809 uncovered in lookback, 193 local). add_repo tool not available; used existing clone. Published 1: PM Modi tribute to Ambedkar on 70th death anniversary (Siasat/PTI + Telangana Today/IANS, fact, confirmed). Duplicates: Anakapalli tanker-bus accident, Gannavaram 3.6 tremor (5 Dec), Palnadu tiger school holiday (5 Dec), Mancherial college research centre (5 Dec), summit security. Old: Hans India NTR TB central team (Jul 2025), LiveLaw AP HC 5-year absence ruling (1 Dec), TT Madanapalle cyber fraud (2022), Hormuz tanker reports at Shafaq/IBTimes (1-2 Dec), FPJ Ambedkar (2025). Review (no date on page): SCMP five tankers Hormuz. Not opened/not found in search: NIE items (HC absence, NTR TB, Tirupati woodcraft, Vizag port coal dust, Srikakulam IPL, AP RBI ranks), V6 Ponguleti Dharani, V6 Harish Singur remark, V6 Kodandaram Krishna waters, Disha Vijayawada skeleton (single, sensitive), Siasat Pak mine attack (fetch refused). 8 district searches (Nalgonda, Kurnool, Warangal, Adilabad, Kadapa, Anantapur, Mahabubnagar/Nizamabad, Guntur/Nellore) returned only tag pages."
-  },
   {
    "window": "2026-12-06T09:05:00+05:30/2026-12-06T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 22:05 IST 8 Dec. Window START 06:05 (06:35 run left no state). Feeds 06:15 IST (74/75 ok). add_repo tool not available; used existing clone. Published 5: Nipah-toddy pushback by Goud groups/tappers (DC 22:27 + Hans + TT; sensitive, claim), Singur dead storage (DC 22:55), Telangana-IIFA partnership (DC 22:38), 165+ butterfly species ZSI (DC 22:42), TGSAFE ulcer syrup seizure (TT 23:17). Skipped: Hemant Soren/Bhatti stopped at summit (TT only – sensitive single source), SCR festival specials (ETV 6 Dec, old). Most other feed events already covered. No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T07:05:00+05:30/2026-12-09T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 0,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 23:05 IST 8 Dec. Feeds 07:12 IST but only 11/77 feeds ok (Google News outlet feeds incl. Eenadu/Sakshi/Andhra Jyothy returned 503), so no India-national events in the list. WebFetch refused every feed URL not surfaced by a search in this run (PROVENANCE_REQUIRED): Hindu CURE 6.5 lakh houses (23:08), Siasat Jubilee Hills ganja arrest (23:24), TT Hyderabad Vijay Hazare squad (00:37), TT Telugu Black Hawks volleyball (00:59), Hindu AP PwD (00:01), Hindu four Nipah deaths (02:57) – left uncovered for the next run. Skipped: Afghanistan retaliatory strikes on Pakistan (Arab News/Reuters 02:45 only; France24 robots, Albawaba refused; sensitive single source, event first reported 19:08 IST 8 Dec), US Senate fails to block Saudi nuclear deal (Responsible Statecraft 05:35 only; The Hill refused – single source), Nipah six-cases/four-deaths (South First 20:52 + Newsmeter 17:00, before lookback; figures conflict 6 vs 2 confirmed; Nipah already on 4 cards). General/district searches returned only tag/old pages. add_repo tool not available; used existing clone. Published 0."
   }
  ],
  "seen": [
@@ -6549,6 +6549,31 @@
    "url": "https://www.etvbharat.com/te/offbeat/south-central-railway-announces-special-trains-for-the-christmas-and-sankranti-festival-rush-tgn26120603414",
    "d": "2026-12-09",
    "w": "skip"
+  },
+  {
+   "url": "https://www.arabnews.com/world/afghanistan-says-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-3015724",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://responsiblestatecraft.org/saudi-arabia-nuclear-deal-senate/",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+   "d": "2026-12-09",
+   "w": "skipped"
   }
  ]
 }
