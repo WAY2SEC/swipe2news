@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T11:05:00+05:30",
+ "cutoff": "2026-12-09T11:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T12:05:00+05:30/2026-12-06T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 04:05 IST 6 Dec. Feeds 12:18 IST (75/75 ok; 2,935 uncovered events, 943 TG/AP - mostly old/aggregated). add_repo tool not available; used existing clone. Published 2: Gannavaram/Krishna-NTR 3.6 quake on 5 Dec afternoon (late-found; NIE 08:32 in lookback, card from Hans India 01:52, confirmed, NCS figures, no damage); KCR and Harish Rao Ambedkar tributes (Telangana Today 11:41, single). Single source, sensitive, not published: Telangana Today Jangaon attempt-to-murder case against Hanamkonda CI on court orders. Duplicate: Sagar water release (5 Dec card). Not opened/original not found: The Hindu Kurnool water cut Dec 9 (only scraper copies), Siasat US jobs, Disha/Vaartha Vijayawada skeleton, Siasat Kambli, ORR DCM crash. Old results discarded: DC AP prices (1 Sep), TNM El Nino (24 Oct), Siasat El Nino (28 Nov), ANI KCR office attack (Apr). No extra district searches."
-  },
   {
    "window": "2026-12-06T12:35:00+05:30/2026-12-06T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 02:35 IST 9 Dec. Feeds 10:54 IST (76/77 ok, 903 uncovered events in lookback). add_repo tool not available; used existing clone. Published 4: Nipah no new cases/30 negative (Devdiscourse+News Mill, both ANI copy of Health Minister statement; vs official), KTR/Harish Vijay Diwas (Telangana Today 10:40), Apple services outage (TT/IANS 10:15), US sanctions Iran oil network (TT/IANS 08:22; late-found). Duplicates: Bihar wedding boat capsize (8 Dec), Duttalur ammunition plant, Steel Exchange Vizianagaram, Mahalakshmi occupancy, Sankranti holidays, Vizag Stone Fest, Hyderabad startups/summit. Not opened: Google-News-only links (Dugarajapatnam shipbuilding, Polavaram by Apr 2027, T-Fiber Rs300, Lokesh-Kamath, Kharge delimitation, Seethakka); feed URLs not from WebSearch refused by fetch; Statesman/Storyboard18 4xx. Search engine returned few same-day results; only 1 district search (Nalgonda). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T11:05:00+05:30/2026-12-09T11:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 03:05 IST 9 Dec. Feeds 11:18 IST (74/75 ok, 880 uncovered events in lookback). add_repo tool not available; used existing clone. Published 3: Air India first A350-1000 (Telangana Today/IANS 11:16), Kurnool bus hits Konda Reddy Buruju (AP7AM 08:44 + Andhra Prabha; late-found; sensitive, injuries, sources differ on bus operator), AP varsities in South Zone women's kabaddi R4 (Hans 05:06; late-found). Single source (not published): Sircilla three youths arrested for assaulting police (HMTV read; Disha 4xx). Skipped as old: SCR Christmas/Sankranti special trains (6 Dec), Sanjeevani trial (DC 25 Sep; Samayam not opened), Karimnagar stamp exhibition (7 Dec), Anantapur CM tour prep (7 Dec). Not opened: Malkajgiri Rs 800 cr railway (Disha 4xx), ANI A350 (4xx), Seethakka women entrepreneurs (The Hindu not in search). District searches: Kurnool, Sircilla, Khammam, Guntur/Vijayawada, Nizamabad/Adilabad, Tirupati/Nellore, Warangal/Karimnagar, Hyderabad. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -6929,6 +6929,51 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3JMc182VDlmV29jbVdMWUhaRW5MNVdUQU5SVzE0YnVSTENMalB5a0FwOTVUVTNnVmo2dkFMdEtQR0hwQm9WWVc1eEo4OHRVMFdhV2NGOUFhRXNsV1FOTEM5MVN2UE5YUFVmNXhFRzM3Yzg1OWlYYy1ydU95WjRTSlJTMmxjRzBCckN0ejdUQXR4LTdaME1HQW9iQWFVN0U2dlBNRTFfb0RxV01xd2Fmaks4QmhvUWNZOXRtQXV3cURpN2h20gHSAUFVX3lxTE1TdjBwSDIyaUc4bXhRcUJybko0WVYtRklxT21pb2dkNE9UR1FnREE0c1RyMlowdGpFRTFPS1FzZUtzd1VJU1EyeVlneUVVZ2t0T3BzcGxQR0thUWJHZmN1dVdSZm0yVTQ0R1hUeUJFMUFxUE81NVc4b0Q3d0xDV1ZhaGNaT0hPWm1OMEQ3N2hFMWwzNWFqdmtvbG0xWHk5Q3h0bHRJUU5pVTZDRUpaTkxKR2huRTZjNndfRHZDMWo1dnFIdDRMRTFsQUhqa1BiU2g1dw?oc=5",
    "d": "2026-12-09",
    "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/air-india-receives-airbus-a350-1000-becomes-first-indian-carrier-to-induct-aircraft",
+   "d": "2026-12-09",
+   "w": "ok"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/889563/kurnool-konda-reddy-buruju-hit-by-bus-major-accident-averted",
+   "d": "2026-12-09",
+   "w": "ok"
+  },
+  {
+   "url": "https://prabhanews.com/kurnool-kondareddy-buruzu-bus-accident/",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/andhra-varsities-storm-into-fourth-round-1149782",
+   "d": "2026-12-09",
+   "w": "ok"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/karimnagar/youths-create-nuisance-assault-cops-remanded-222497",
+   "d": "2026-12-09",
+   "w": "single"
+  },
+  {
+   "url": "https://www.etvbharat.com/te/offbeat/south-central-railway-announces-special-trains-for-the-christmas-and-sankranti-festival-rush-tgn26120603414",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/health-minister-announces-state-wide-sanjeevani-trial-run-from-dec-10-1990564",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/karimnagar/karimnagar-to-host-first-district-level-stamp-exhibition-on-december-11-1149069",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/anantapur/anantapur-gears-up-for-cm-naidus-december-9-tour-1149168",
+   "d": "2026-12-09",
+   "w": "old"
   }
  ]
 }
