@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-09.json
 
-**168 error(s), 7 warning(s)**
+**168 error(s), 8 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-09.json
 
 ## Warnings
 
+- photo without verification status (imgver): 2028 నాటికి వరంగల్ ఎయిర్‌పోర్ట్
 - photo without verification status (imgver): ఎకరాకు ₹400 కోరిన సర్వేయర్లు
 - 09.12.2026: e/hospital-ward used 2× (no similar picture left in the library – consider adding one)
 - 09.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
