@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T08:35:00+05:30",
+ "cutoff": "2026-12-09T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T09:35:00+05:30/2026-12-06T10:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 01:35 IST 6 Dec. Feeds 09:17 IST (74/75 ok, UN News failing; 731 new uncovered events in lookback). add_repo tool not available; used existing clone. Published 2: Telangana tourism target raised to Rs 50,000 cr (TV9 Telugu 09:06, single, minister's statement); Indiramma towers applications closed, 2,600 forms (V6 09:09, single, unnamed official). Duplicates: Palnadu tiger Dachepalli (TV9 08:32 / Hans 01:47 / V6 5 Dec – same event as 5 Dec 10:05 card, holiday was 5 Dec, no substantial new development), Uttam Krishna water use (Hans/Pioneer – 05:05 card). Old: AP HC 5-year absence = deemed resignation (LiveLaw 1 Dec), Harish 'drought created' (DC 29 Nov), TG HC revenue SOP (NewsMeter 8 Jul), ap7am tiger (4 Dec). Not found in search: NIE Palnadu tiger/NTR TB/KRMB consensus/Srikakulam IPL, TOI AP RBI statistics, TOI TG HC revenue timelines (only an undated aggregator), AJ Tummala oil palm, Vaartha Vijayawada airport. Tourism card: app picker shows a factory scene for investment news although pic is 'logo'. No district searches beyond event searches."
-  },
   {
    "window": "2026-12-06T10:05:00+05:30/2026-12-06T10:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 00:05 IST 9 Dec. Feeds 07:12 IST (only 11/77 feeds ok, older than 1 h) – used with search. add_repo tool not available; used existing clone. Published 4: Vizag new speed limits (Hans 01:44), Hyderabad Vijay Hazare squad / Tilak captain (TT 00:37), Goa Guardians beat Telugu Black Hawks PVL (TT 00:59), Frank Miller death (Al Jazeera 06:24 + ABC Australia; sensitive, confirmed). Skipped: Four Nipah deaths (Hindu 02:57 – single source and Nipah already on several cards), PT Usha/Jwala YIPESU stall (minor, Usha summit card exists), AOC Senate run (already published). Not opened: Variety (client error), ThePrint (Cloudflare). District searches (Warangal, Vizag, Khammam/Nalgonda/Karimnagar, Tirupati/Nellore/Kurnool) mostly returned tag/old pages. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T08:35:00+05:30/2026-12-09T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 00:35 IST 9 Dec. Feeds 08:42 IST (75/77 ok). add_repo tool not available; used existing clone. Published 3: Cyclone Kaani formed, no threat to AP/TG (10TV 07:21 + Webdunia), HC questions State on Osmania hospital gaps (Hans 03:25), SC to hear CEC/EC law on Jan 19 (Siasat/PTI 08:29 + DC + BS; late-found, event 8 Dec). Skipped as before lookback: Polavaram April 2027 deadline (DC 23:59 / IANS 23:06 8 Dec), Rangareddy Neolithic axe (DC 22:54 8 Dec), Gandhi Sarovar foundation (AIR 7 Dec), SCR festival specials (6 Dec). Duplicates: Naidu on 18 fishers in Odisha (Kakinada fishers card), Sankranti holidays. Feed 'Cyclone Murasu' DD News items are November republishes. Not opened/no search match: TG HC Nipah preparedness (NIE), Vizag IT park cancelled (NIE), APGENCO Upper Sileru (TOI), US Iran sanctions, Zelenskyy. No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -6614,6 +6614,41 @@
    "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
    "d": "2026-12-09",
    "w": "2026-12-09T08:35"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/meteorological-department-key-information-on-andhra-pradesh-and-telangana-rains-hn-1167769.html",
+   "d": "2026-12-09",
+   "w": "2026-12-09T09:05"
+  },
+  {
+   "url": "https://telugu.webdunia.com/article/andhra-pradesh-news/cyclone-kaani-formed-over-indian-ocean-to-turn-severe-later-today-126120900001_1.html",
+   "d": "2026-12-09",
+   "w": "2026-12-09T09:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/hc-questions-state-over-missing-life-saving-infrastructure-at-ogh-1149715",
+   "d": "2026-12-09",
+   "w": "2026-12-09T09:05"
+  },
+  {
+   "url": "https://www.siasat.com/sc-to-hear-pleas-against-2023-cec-ec-appointment-law-on-jan-19-3596698/",
+   "d": "2026-12-09",
+   "w": "2026-12-09T09:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/nation/sc-to-hear-pleas-against-ec-appointment-law-on-jan-19-2012055",
+   "d": "2026-12-09",
+   "w": "2026-12-09T09:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-wants-polavaram-spillway-to-reflect-grandeur-of-indian-architecture-2012146",
+   "d": "2026-12-09",
+   "w": "2026-12-09T09:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/class-6-student-unearths-6000-year-old-neolithic-stone-axe-in-rangareddy-2012108",
+   "d": "2026-12-09",
+   "w": "2026-12-09T09:05"
   }
  ]
 }
