@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T19:05:00+05:30",
+ "cutoff": "2026-12-09T19:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T20:05:00+05:30/2026-12-06T20:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 12:05 IST. Feeds 20:18 IST (75/75 ok; 2,846 uncovered, 886 TG/AP). add_repo tool not available; used existing clone. Published 1 (fact, confirmed): Baroda beat Andhra by 7 wickets in SMAT final at Nagpur (MyKhel 20:25 + SportsTak 20:26 + Outlook). Duplicates/old: AP Assembly special session Dec 7 (card 5 Dec; Hans India 4 Dec), Kurnool Rs 330 cr waste plant (DC 2 Sep 2026, old), ASI Tirumala inscriptions (DC 2-3 Dec, old), drunk-driving searches returned only older weekly reports, Sheikh Hasina return (searches returned only older reports). Not opened (search did not return the article): Telangana menstrual hygiene at Khelo India Youth Games (Telangana Today), AP 631 AEE final list and Turkapally ganja arrests (The Hindu), AP free stroke treatment in 6 more hospitals (Disha). Not published (party politics, single source opened): delimitation remarks by CM Revanth / BRS / DCC chief. Former Rajamahendravaram MLA Akula Satyanarayana death (The Hindu 20:12) - not confirmed by a second outlet. District searches not run (feed list used)."
-  },
   {
    "window": "2026-12-06T20:35:00+05:30/2026-12-06T21:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 7,
    "review": 0,
    "gaps": "Lookback from 10:35 IST. Feeds 18:45 IST (70/77 ok). add_repo tool not available; used existing clone. Published 4 new: Mahalakshmi 3 years (DC+Siasat+Hans, confirmed), KTR Nipah criticism (TT+NationPress, claim), IITH start-up Twasta ramjet (TT), TG activists ID website (TT). Updated existing Nipah toll card (six→seven, _sid kept; Federal+Hans+Siasat, lbl claim, bulletin 5 vs media 7 noted). Skipped: Triphos AP MoU (12 Nov/1 Dec), UK under-16 ban (7 Dec), Apple Hyderabad store (announced 26 Nov; today's previews not new), Sonia birthday wishes (04:05, before lookback), SJ Suryah car accident (Chennai, other state), Patancheru–Zaheerabad TG SAFE raids and Singur dead storage (today's articles not surfaced by search), Munneru wall (TT 11:30, not opened – time short). No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T19:05:00+05:30/2026-12-09T19:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 11:05 IST. Feeds 19:13 IST (76/77 ok). add_repo tool not available; used existing clone. Published 3: Invest Telangana summit closing total Rs 9.70 lakh cr / 3 lakh jobs (Siasat 19:02 + DC 19:15 + UNI, confirmed), Waikato University LoI for Hyderabad campus (India Education Diary 18:58, single), APSRTC fake medical certificate warning (Andhra Jyothy 14:47, single). Skipped: AP Nipah 56 isolation beds / no case (DC, AirNews, Hans 8 Dec–9 Dec 05:16, before lookback; Hindu 19:02 '18 GGHs' not surfaced by search), Duttalur Anadrone defence plant (only 8 Dec preview opened), Rajnath/Naidu defence projects (May 2026). Not opened (search did not surface): The Hindu AP six tigers, APPSC departmental tests Dec 14, KTR Musi/water criticism; MEIL/Olectra groundbreaking folded into summit card. 8 district searches (Nalgonda, Kurnool, Khammam/Bhadradri, Srikakulam/Vizianagaram, Karimnagar/Nizamabad, Tirupati/Chittoor, Mahabubnagar/Nagarkurnool, Guntur/Prakasam) returned only tag/old pages. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7647,6 +7647,46 @@
   },
   {
    "url": "https://telanganatoday.com/two-years-on-construction-of-retaining-walls-along-river-munneru-yet-to-be-completed",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-summit-gets-rs-9-70-lakh-cr-investments-3-lakh-jobs-3597176/",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/invest-telangana-global-summit/telangana-global-summit-draws-97-lakh-cr-investments-3-lakh-jobs-cm-2012312",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/business-economy/itgs-telangana-investments/271737",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://indiaeducationdiary.in/government-of-telangana-and-university-of-waikato-explore-international-campus-partnership-in-hyderabad/",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/guntur/apsrtc-fake-medical-certificates-vvnp-1583963.html",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-steps-up-nipah-preparedness-sets-up-56-isolation-beds-2012131",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.airnews.in/articles/478c7f6d57-andhra-pradesh-sets-up-56-isolation-beds-after-telangana-nipah-deaths",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/hospitals-told-to-be-ready-to-deal-with-any-situation-1149795",
    "d": "2026-12-09",
    "w": "skipped"
   }
