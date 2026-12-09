@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T18:35:00+05:30",
+ "cutoff": "2026-12-09T19:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T19:35:00+05:30/2026-12-06T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 4,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 0,
-   "review": 1,
-   "gaps": "Lookback from 11:35 IST. Feeds 19:47 IST (76/77 ok; 2,800 uncovered, 904 TG/AP). add_repo tool not available; used existing clone. Direct fetches of feed URLs refused (12 URLs, ~10 min lost); only pages returned by exact-headline searches opened. Published 4 (all fact): female ultramarine flycatcher first sighting at Kondapur Botanical Garden (Telangana Today 19:53, single, picture logo), Rakshitta Ravi leads National Women's Chess after round 7 (Telangana Today 19:44, single), Hare Krishna Golden Temple Brahmotsavam ends (Telangana Today 19:34, single), Bachupally students' 21-day water challenge with HMWSSB (NewsMeter 15:04 + Deccan Chronicle 00:40, confirmed, late-found). Single source, not published (party politics): CM Revanth at CLP meeting - Rs 10,000 cr programme 15 Jan-June, Praja Balam meetings, delimitation and allegations against BRS (Deccan Chronicle 19:23; The Hindu not opened). Review (no publication time on page): Munsif Daily Praja Balam article. Not opened (The Hindu, search did not return the links): 949 drunk-driving cases, AP 631 AEE final list, JNTUH apprenticeship degrees, UoH Arab Asian Biotechnology Congress, Turkapally ganja arrests, garbage transfer station relocation, RIL coal gasification Eluru, Atchannaidu on agriculture, Top priority for sports: CM. District searches not run (feed list used)."
-  },
   {
    "window": "2026-12-06T20:05:00+05:30/2026-12-06T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 10:05 IST. Feeds 18:15 IST (72/75 ok). add_repo tool not available; used existing clone. Published 1: Gloplax GCC MoU (Telangana Today 17:58). Skipped: AP Nipah preparedness 180 beds (DC 17:41, single source on a health-scare topic), Eagle Force Goa DJ arrest (Andhra Jyothy 06:53 / NewsMeter 8 Dec, before lookback), Godrej Properties Rs 10,000 cr MoU (8 Dec, before lookback). Not new: Murmu Dec 18 visit (DC 7 Dec), Jagtial toddy ban (DC 8 Dec), Cyberabad New Year permits (Dec 2025 pages only), TG SAFE (Hans 19 Nov). Not opened: The Hindu (TG SAFE highway eateries, toddy tappers relief, AP six tigers), Al Jazeera (Knesset judicial reforms, Putin Zaporizhzhia), BSE filing. No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T18:35:00+05:30/2026-12-09T19:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 12,
+   "published": 4,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 7,
+   "review": 0,
+   "gaps": "Lookback from 10:35 IST. Feeds 18:45 IST (70/77 ok). add_repo tool not available; used existing clone. Published 4 new: Mahalakshmi 3 years (DC+Siasat+Hans, confirmed), KTR Nipah criticism (TT+NationPress, claim), IITH start-up Twasta ramjet (TT), TG activists ID website (TT). Updated existing Nipah toll card (six→seven, _sid kept; Federal+Hans+Siasat, lbl claim, bulletin 5 vs media 7 noted). Skipped: Triphos AP MoU (12 Nov/1 Dec), UK under-16 ban (7 Dec), Apple Hyderabad store (announced 26 Nov; today's previews not new), Sonia birthday wishes (04:05, before lookback), SJ Suryah car accident (Chennai, other state), Patancheru–Zaheerabad TG SAFE raids and Singur dead storage (today's articles not surfaced by search), Munneru wall (TT 11:30, not opened – time short). No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7564,6 +7564,91 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/toddy-tappers-unhappy-over-ban-on-toddy-in-jagtial-2011798",
    "d": "2026-12-09",
    "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/women-save-rs13480-cr-with-382-crore-free-bus-trips-under-mahalaxmi-scheme-ponnam-2012211",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/mahalakshmi-scheme-saved-women-rs-13-48cr-in-three-years-ponnam-3596932/",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/with-free-travel-in-rtc-buses-telangana-women-saved-rs-13458-cr-in-three-years-1149862",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/tgsrtcs-mahalakshmi-scheme-completes-three-years/article71792044.ece",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/ktr-flays-congress-govt-s-complacency-over-nipah-threat",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nationpress.com/all/ktr-slams-telangana-govt-over-nipah-response",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/iit-hyderabad-start-up-twasta-develops-defence-propulsion-system",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-movement-activists-identification-website-to-go-live-in-a-week",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://thefederal.com/category/states/south/telangana/telangana-nipah-outbreak-death-toll-rises-to-7-500-quarantined-panic-in-jagtial-district-265595",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/another-suspected-nipah-death-in-jagtial-toll-rises-to-seven-1149819",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/telanganas-karimnagar-sees-2-nipah-virus-deaths-toll-rises-to-7-3596706/",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/another-suspected-nipah-related-death-reported-in-telanganas-jagtial-district-test-results-awaited/article71794560.ece",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/uk-to-ban-social-media-for-under-16s-from-may",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/apple-previews-its-first-hyderabad-retail-store-launch-on-dec-10-3596842/",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/pm-modi-wishes-sonia-gandhi-on-her-80th-birthday-prays-for-her-long-life-and-good-health",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-safe-flags-hygiene-violations-at-four-eateries-along-patancheru-zaheerabad-highway-suspends-two-licences/article71792706.ece",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/two-years-on-construction-of-retaining-walls-along-river-munneru-yet-to-be-completed",
+   "d": "2026-12-09",
+   "w": "skipped"
   }
  ]
 }
