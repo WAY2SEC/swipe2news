@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-09.json
 
-**168 error(s), 14 warning(s)**
+**168 error(s), 15 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-09.json
 
 ## Warnings
 
+- photo without verification status (imgver): బీఆర్ఎస్‌దే భారీ గెలుపు: కేసీఆర్
 - photo without verification status (imgver): నిపాతో ఐదుగురు మృతి
 - photo without verification status (imgver): నిపా కట్టడికి సీఎం కఠిన ఆదేశాలు
 - photo without verification status (imgver): 2028 నాటికి వరంగల్ ఎయిర్‌పోర్ట్
