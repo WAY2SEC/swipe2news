@@ -1,9 +1,8 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 92 to fix · 0 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (1 older ones stay in archive/) so phones load it fast
-- ERROR: #1 "ఆత్మ డైరెక్టర్ మహేష్‌కు సన్మానం": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #1 "ఆత్మ డైరెక్టర్ మహేష్‌కు సన్మానం": hi headline "आत्मा डायरेक्टर महेश का सम्मान" is too long for ONE line (330px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
+## news.json: 60 stories · 91 to fix · 0 to look at · 0 fixed automatically
+- ERROR: #1 "ఎకరాకు ₹400 కోరిన సర్వేయర్లు": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #1 "ఎకరాకు ₹400 కోరిన సర్వేయర్లు": hi headline "सर्वेयरों ने मांगे ₹400 प्रति एकड़" is too long for ONE line (374px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "ఎయిర్ ఇండియాకు ఏ350-1000": en headline "Air India gets first A350-1000" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #3 "కర్నూలు బురుజును ఢీకొన్న బస్సు": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #4 "కబడ్డీలో ఏపీ వర్సిటీల జోరు": en headline "AP varsities enter kabaddi R4" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -93,13 +92,12 @@
 - ERROR: #60 "జనన, మరణ నమోదుకు కొత్త రూల్స్": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #60 "జనన, మరణ నమోదుకు కొత్త రూల్స్": en headline "AP sets new birth, death rules" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #60 "జనన, మరణ నమోదుకు కొత్త రూల్స్": hi headline "जन्म-मृत्यु पंजीकरण के नए नियम" is too long for ONE line (330px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "అవి డ్రోన్లు కావు, పక్షులు: భారత్": headline is too long for ONE line on the card (380px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 5 story(ies), e.g. "గ్లోబల్ సమ్మిట్‌కు ₹5.75 లక్షల కోట్లు". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
 ## archive/2026-12-09.json: 40 stories · 60 to fix · 0 to look at · 0 fixed automatically
-- ERROR: #1 "ఆత్మ డైరెక్టర్ మహేష్‌కు సన్మానం": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #1 "ఆత్మ డైరెక్టర్ మహేష్‌కు సన్మానం": hi headline "आत्मा डायरेक्टर महेश का सम्मान" is too long for ONE line (330px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
+- ERROR: #1 "ఎకరాకు ₹400 కోరిన సర్వేయర్లు": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #1 "ఎకరాకు ₹400 కోరిన సర్వేయర్లు": hi headline "सर्वेयरों ने मांगे ₹400 प्रति एकड़" is too long for ONE line (374px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "ఎయిర్ ఇండియాకు ఏ350-1000": en headline "Air India gets first A350-1000" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #3 "కర్నూలు బురుజును ఢీకొన్న బస్సు": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #4 "కబడ్డీలో ఏపీ వర్సిటీల జోరు": en headline "AP varsities enter kabaddi R4" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
