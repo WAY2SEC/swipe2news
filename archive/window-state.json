@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T12:35:00+05:30",
+ "cutoff": "2026-12-09T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T13:35:00+05:30/2026-12-06T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 05:35 IST 6 Dec. Feeds 13:43 IST (77/77 ok; 2,914 uncovered events, 936 TG/AP - mostly old/aggregated). add_repo tool not available; used existing clone. Feed-only URLs refused by WebFetch until found by WebSearch. Published 4: Israel says Hamas armed-wing chief killed (Euronews 13:09 + Malay Mail/AFP, sensitive, claim, confirmed); NHM multi-role directive worries TG staff (Telangana Today 13:33, single, claim); T-Fiber 10 Gbps at Global Summit (Vaartha 13:15, single); Naidu teleconference on Nari Shakti-Harathi (AP7AM 12:39, single). Single source (not published): DC 13:33 child-trafficking network follow-up (new details only from unnamed police sources). Duplicate/update: Siasat 13:08 Khairatabad - same hearing as 5 Dec card; ECI no-bypoll submission only via Siasat citing NewsMeter. Old (before lookback): India rejects Pakistan claim on Reko Diq attack (DC 5 Dec 22:15, ETV Bharat 5 Dec 19:21). Not sensitive-cleared/skipped: Asifabad sub-jail superintendent case (TT only, names accused). Not opened: BBC Hamas page, CLP meeting (Eenadu only), Nellore murder (Oneindia only), TV9 monkey item. District searches not run this half-hour (feed-led)."
-  },
   {
    "window": "2026-12-06T14:05:00+05:30/2026-12-06T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 04:05 IST 9 Dec. Feeds 12:16 IST (74/75 ok, 839 uncovered TG/AP events). add_repo tool not available; used existing clone. Published 4: ISB Telangana Climate Atlas (Telangana Today 11:30 + PSU Connect + GKToday), IMD El Nino warning (Siasat/TOI 11:13, forecast, single), HC on GO 111 (V6 10:23 + NT News; late-found), Kukatpally Rs30.80L cash in auto (NewsMeter 12:02 + HMTV 8 Dec; sensitive crime, no names, sources differ on trigger). Skipped old: Sanjeevani rollout (TT 26 Aug), Fort Hood (search returned old Hasan stories), Palnadu tiger (covered earlier). Duplicates: Neolithic axe (seen 09:05), New Year deadline (8 Dec). Not opened: Google-News-only links (AVGC policy, ADB 7.1%, Seethakka, HC regularisation, Godrej, Resolven); WebSearch rejected several allowed_domains queries (HTTP 400). Single source not used: Bandlaguda murder (Siasat). District searches: Nalgonda, Srikakulam, Palnadu, Kukatpally/Medchal, Rangareddy. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T12:35:00+05:30/2026-12-09T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 4,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 04:35 IST 9 Dec. Feeds 12:46 IST (75/77 ok, 863 uncovered TG/AP events). add_repo tool not available; used existing clone. Published 4: Sanjeevani trial run Dec 10 (Vaartha 12:28 + NewsBytes), TTD Annaprasadam ₹2 cr Gimpex donation (Vaartha 11:44 + NT News), Sri Lanka team in Vizag/first ODI Dec 13 (10TV 11:08 + TV9; late-found), fog alert 7 TG districts (Vaartha 10:42, forecast, single; late-found). Duplicates: Sankranti holidays, Vizag Stone Fest (8 Dec). Skipped old: Nizamabad Nipah team (TT 8 Dec 17:35), dry spell (TT Sep). Not used: Hans summit-closing schedule (outcome due later), NT News summit water-cost critique (single source, political), HMTV Nagarkurnool conductor/Chenchu woman (single source). Not opened: Disha Daily (client error). District searches: Warangal/Hanumakonda, Kakinada/Rajahmundry, Nizamabad/Adilabad/Karimnagar, Guntur/Vijayawada/Nellore, Siddipet/Medak/Sangareddy, Tirupati, Visakhapatnam. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7047,6 +7047,76 @@
   },
   {
    "url": "https://www.siasat.com/35-year-old-man-murdered-in-hyderabads-bandlaguda-3596811/",
+   "d": "2026-12-09",
+   "w": "single"
+  },
+  {
+   "url": "https://vaartha.com/andhra-pradesh/trial-run-for-sanjeevani-to-begin-tomorrow/816909/",
+   "d": "2026-12-09",
+   "w": "2026-12-09T13:05"
+  },
+  {
+   "url": "https://telugu.newsbytesapp.com/news/india/1-sanjeevani-trial-run-begins-in-ap-on-december-10/story",
+   "d": "2026-12-09",
+   "w": "2026-12-09T13:05"
+  },
+  {
+   "url": "https://vaartha.com/andhra-pradesh/sanjeevani-project-andhra-pradesh-digital-health/816839/",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://vaartha.com/andhra-pradesh/thirupathi/gimpex-private-limited-donates-2-crore-to-ttd-sv-annaprasadam-trust/816841/",
+   "d": "2026-12-09",
+   "w": "2026-12-09T13:05"
+  },
+  {
+   "url": "https://www.ntnews.com/news/gimpex-private-limited-donates-rs-2-crore-to-ttd-2580340",
+   "d": "2026-12-09",
+   "w": "2026-12-09T13:05"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/overwhelming-response-to-ttds-annaprasadam-trust-gimpex-company-donates-rs-2-crore-607143",
+   "d": "2026-12-09",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/sports/sri-lanka-team-arrives-vizag-for-one-day-match-against-india-vm-1167828.html",
+   "d": "2026-12-09",
+   "w": "2026-12-09T13:05"
+  },
+  {
+   "url": "https://tv9telugu.com/sports/cricket-news/vizag-gears-up-for-india-sri-lanka-odi-team-india-to-arrive-soon-1976491.html",
+   "d": "2026-12-09",
+   "w": "2026-12-09T13:05"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/889545/sri-lanka-team-reaches-visakhapatnam-team-india-to-arrive-tomorrow",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://vaartha.com/weather/telugu-states-weather-update-december-9-2026/816724/",
+   "d": "2026-12-09",
+   "w": "2026-12-09T13:05"
+  },
+  {
+   "url": "https://telanganatoday.com/nipah-scare-reaches-nizamabad-team-formed",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://telanganatoday.com/prolonged-dry-spell-triggers-anxiety-among-farmers-in-adilabad-karimnagar-nizamabad",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/invest-telangana-global-summit-to-conclude-today-1149802",
+   "d": "2026-12-09",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/exorbitant-drinking-water-costs-at-telangana-global-summit-draw-scrutiny-over-public-spending-2580024",
    "d": "2026-12-09",
    "w": "single"
   }
