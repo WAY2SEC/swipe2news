@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T17:35:00+05:30",
+ "cutoff": "2026-12-09T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T18:35:00+05:30/2026-12-06T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST. Feeds 18:48 IST (76/77 ok; UN News feed failing; 2,898 uncovered, 892 TG/AP). add_repo tool not available; used existing clone. Run finished late: the first fetch attempt on feed URLs was refused (5 min lost), articles opened only after headline searches returned them. Published 4 (all fact, confirmed): PM Modi asks states for 10-year policing roadmap as Tirupati DGP-IGP conference ends (ap7am/IANS 17:27 + Assam Tribune/PTI 16:18), EESL to show DHARA air-to-water technology at Invest Telangana Global Summit (Hans India 18:27 + Telangana Today 15:41), Hyderabad U-19 lose to Rajasthan by 9 wickets in Cooch Behar Trophy (Telangana Today 18:29 + BCCI scorecard; venue left out because the two differ, Rajasthan total 530 vs 531 noted; under-19 players not named), Chuck Schumer will not seek re-election in 2028 (CBS News 17:12 IST; NPR listed, refused by robots so not opened). Duplicates: tanker-bus crash at Nakkapalli (card 08:05, same toll), Global Summit traffic curbs on Srisailam highway Dec 7-9 (card 5 Dec). Skipped: PIB release 2345865 on the DGP conference (4 Dec, old). Single source, not published: Makkah Masjid detentions (Siasat), WHO on Ebola response in DRC (Al Jazeera; search found only 2019 reports). Not opened: Telangana Chess Institute tournament, Kia TPL/Dhakshineswar Suresh, Vishnudev recital at Kalasagaram (Telangana Today; searches did not return the links), KRMB statement (ETV Bharat). District searches not run (feed list used)."
-  },
   {
    "window": "2026-12-06T19:05:00+05:30/2026-12-06T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 6,
    "review": 1,
    "gaps": "Lookback from 09:05 IST. Feeds 17:14 IST (77/77 ok). add_repo tool not available; used existing clone. Published 5: TG renewable MoUs ₹1.58L cr (DC 16:55), AP health MMATRIX portal (NewsMeter 16:55), copra MSP 2027 (Andhra Jyothy 16:52 + NTV, confirmed), Sagarmala 2.0 (NTV 16:59 + AJ, confirmed), Lakshya beats world No.1 / Sindhu loses (IANS 16:25 + RevSportz, late-found). Review: SC child-born-of-rape compensation (DT Next/PTI shows only 'updated' 11:01; NIE article not found). Skipped: Saudi accident burial (Kerala family, no TG/AP link, single outlet), Hanamkonda CI case (single outlet, crime), Mantralayam VRO bribe (single source), Medak home guard death (single), Apple Hyderabad store opens Dec 10 (no today article opened; announced 26 Nov), AP six tigers (The Hindu not reached). build_previews touched index.html/en/hi/te/sitemap.xml and archive/2026-12-08.json – reverted."
+  },
+  {
+   "window": "2026-12-09T17:35:00+05:30/2026-12-09T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 09:35 IST. Feeds 17:44 IST (77/77 ok). add_repo tool not available; used existing clone. Published 1: Invest Telangana summit closing groundbreakings – CS Sanjay Jaju (The News Mill/ANI 17:18 + DC 18:06, confirmed). Skipped/old: TG 6,000 EV charging stations (KNN rewrite of PTI 7 Dec story, before lookback), Duttalur Anadrone ₹275 cr defence plant (only 7–8 Dec previews opened; today's groundbreaking report not found), CBFC new offices / Ayushman 50 cr cards (no today article opened; Ayushman milestone 6 Dec), Knesset judicial reform repeal (Al Jazeera not opened; other pages were older votes). Not opened: ANI (client error), Al Jazeera, V6 Nandi awards, News18 AP HIV, DC AP Nipah preparedness (search did not surface). No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7507,6 +7507,31 @@
   },
   {
    "url": "https://www.siasat.com/ravana-pamphlets-target-hanamkonda-ci-booked-for-attempt-to-murder-3596914/",
+   "d": "2026-12-09",
+   "w": "skip"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/telangana-advances-projects-with-groundbreakings-at-invest-summit/",
+   "d": "2026-12-09",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/invest-telangana-global-summit/groundbreaking-for-multiple-projects-at-closing-ceremony-sanjay-jaju-2012302",
+   "d": "2026-12-09",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-plans-6000-ev-charging-stations-by-2030-ponnam-3595795/",
+   "d": "2026-12-09",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nellore/major-step-in-nellore-industrial-growth-rs-275-cr-defence-plant-soon-222002",
+   "d": "2026-12-09",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.khaleejtimes.com/mena/israel-step-overturn-netanyahu-judicial-reform",
    "d": "2026-12-09",
    "w": "skip"
   }
