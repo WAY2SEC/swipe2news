@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T05:05:00+05:30",
+ "cutoff": "2026-12-09T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T07:35:00+05:30/2026-12-06T08:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 23:35 IST 5 Dec. Feeds 07:45 IST (75/77 ok; UN News and district:Wanaparthy:en failing; 744 uncovered in lookback, 175 TG/AP). add_repo tool not available; used existing clone. Published 3: Anakapalli Nakkapalli tanker–bus crash, 3 dead (DC + TV9 + HMTV, confirmed; destination differs between outlets, said so); HAL Rs 10.66 cr for Yadagirigutta Sanskrit Vidyapeetham building (Andhra Jyothy, single); Global Summit transport dept EV session 7 Dec (Andhra Jyothy, single). Duplicates: Tummala oil palm (Kallurugudem visit published 5 Dec 19:35), Prakash Raj car eggs (5 Dec 21:05), Sarang air show (4 Dec), Uttam Krishna waters (6 Dec 05:05), contra-flow bus lane (5 Dec 23:05), NSU professor fellow (06:05). Old (before lookback): RBI handbook AP rankings (DC 5 Dec 17:39), Tiruchanur Ankurarpanam (HMTV 5 Dec 21:23; today's Dhwajarohanam report not yet found - next run). Not found in search: Hans Tirupati children's science festival, Ramagundam sanitation machinery, KCR delimitation (V6/Samayam), Prakasam VRO ACB trap (Eenadu only opened in search), Maredumilli festival (no dated news). Disha Yadagirigutta page did not open. No India/world items this run; district searches not done beyond event searches."
-  },
   {
    "window": "2026-12-06T08:05:00+05:30/2026-12-06T08:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 15:05 IST 8 Dec (window 23:05–05:05 overnight). Feeds 02:25 IST (75/75 ok; older than 1 h, used with search). add_repo tool not available; used existing clone. Published 6: Summit ₹5.75 lakh cr in 2 days (TT 22:30 + DC), arrest over 'circus' posts on armed forces (TT 21:25 + South First + Hyderabad Mail; sensitive, police-attributed, names withheld), 26/11 NIA court proclaims 7 offenders (NewsMill/ANI 21:17 + AIR; sensitive), Kakinada fishermen held in Odisha – minister letter (Andhra Jyothy 03:25 + OrissaPOST), SC hearing on Amarinder Medak land ceiling case (DC 23:22), Huckabee on settler violence (Arab News/AP 17:18). Skipped: KRMB Krishna water (Hans 05:53 Dec 8, before lookback), Hyderabad cold snap (Hans 09:12 Dec 8, before lookback), Naidu Anantapur tour (duplicate of passbooks card). Not opened: ANI summit/26-11 pages, Washington Times, Statesman (4xx). No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted; rebase conflict on web/news-sitemap.xml resolved by taking origin/main and rebuilding."
+  },
+  {
+   "window": "2026-12-09T05:05:00+05:30/2026-12-09T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 21:05 IST 8 Dec. Feeds 05:16 IST (73/75 ok). add_repo tool not available; used existing clone. Most feed events already covered by earlier runs (ACB Bhagiratha AE, Nipah, Kakinada fishers, quantum, Mahalakshmi, passbooks). Published 4: contract faculty of 12 TG varsities petition VCs (DC 01:41), Sri Sathya Sai sand task force (Hans 01:59), Kurnool seed certification allegations (Hans 01:56, claim), US indictment over Nvidia chips to China (Al Jazeera 23:50 + ABC + Forbes; sensitive, accused unnamed; late-found). Skipped: Gandhi Sarovar foundation (Dec 7), Anakapalli 720 MW data centre (Nov 25), central kitchens (Oct 2 article), Zelenskyy troops (Reuters 20:56 Dec 8, before lookback), Frank Miller death (NBC/Deadline refused). 8 district searches returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -6459,6 +6459,51 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-chandrababu-naidu-anantapur-trip-itinerary-on-december-9-2011974",
    "d": "2026-12-09",
    "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/contract-faculty-in-12-telangana-varsities-to-submit-memos-to-vcs-today-seeking-regularisation-2012175",
+   "d": "2026-12-09",
+   "w": "2026-12-09T06:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/task-force-to-meet-every-15-days-to-curb-sand-extraction-1149670",
+   "d": "2026-12-09",
+   "w": "2026-12-09T06:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/self-certification-practices-raise-regulatory-concerns-in-seed-hub-1149667",
+   "d": "2026-12-09",
+   "w": "2026-12-09T06:05"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
+   "d": "2026-12-09",
+   "w": "2026-12-09T06:05"
+  },
+  {
+   "url": "https://english.dainikjagranmpcg.com/national/rajnath-singh-revanth-reddy-lay-foundation-stone-for-gandhi-sarovar/article-49613",
+   "d": "2026-12-09",
+   "w": "2026-12-09T06:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/ap-gives-green-signal-to-720-mw-date-centre-in-anakapalli-1145651",
+   "d": "2026-12-09",
+   "w": "2026-12-09T06:05"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-to-launch-all-central-kitchens-across-state-on-december-9-cm-revanth",
+   "d": "2026-12-09",
+   "w": "2026-12-09T06:05"
+  },
+  {
+   "url": "https://ca.news.yahoo.com/zelenskiy-visit-finland-summit-ukraines-041134838.html",
+   "d": "2026-12-09",
+   "w": "2026-12-09T06:05"
+  },
+  {
+   "url": "https://deadline.com/2026/12/frank-miller-dead-1237244206/",
+   "d": "2026-12-09",
+   "w": "2026-12-09T06:05"
   }
  ]
 }
