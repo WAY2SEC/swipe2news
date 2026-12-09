@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T19:35:00+05:30",
+ "cutoff": "2026-12-09T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T20:35:00+05:30/2026-12-06T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 2,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 0,
-   "review": 1,
-   "gaps": "Lookback from 12:35 IST. Feeds 20:40 IST (75/77 ok; 2,833 uncovered, 895 TG/AP). add_repo tool not available; used existing clone. Direct fetches of feed URLs refused (The Hindu x7, Siasat x1); only search-returned pages opened. Published 2 (fact): former Rajamahendravaram MLA Akula Satyanarayana dies at 62 (BIG TV 16:31 + NewsBytes Telugu, confirmed, late-found), Hyderabad traffic police book 361 for drunk driving on Dec 4-5 (Siasat 19:14, single, late-found). Updated existing SRM University card with new development: Collector says about 202 students ill, Pawan Kalyan review, 15 days to fix (Deccan Chronicle 20:34 + Andhra Jyothy 18:29); label claim -> fact. Old articles returned by search, not used: South First SRM (Nov 2025), Telangana Today and IND Today home guards (Dec 2025), Seemakiranam Kurnool water (Aug 2026), Newsnedu (Mar 2026). Review (no publication time): Matrix News 949 drunk-driving total. Not opened (The Hindu): Kurnool water cut Dec 9, APSRTC hybrid e-bus model, Tummala seed bowl, Home Guards Rs 26.7 lakh, 949 drunk-driving total; Disha Tummala agriculture; UNI SRM. District searches not run (feed list used)."
-  },
   {
    "window": "2026-12-06T21:05:00+05:30/2026-12-06T21:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 11:05 IST. Feeds 19:13 IST (76/77 ok). add_repo tool not available; used existing clone. Published 3: Invest Telangana summit closing total Rs 9.70 lakh cr / 3 lakh jobs (Siasat 19:02 + DC 19:15 + UNI, confirmed), Waikato University LoI for Hyderabad campus (India Education Diary 18:58, single), APSRTC fake medical certificate warning (Andhra Jyothy 14:47, single). Skipped: AP Nipah 56 isolation beds / no case (DC, AirNews, Hans 8 Dec–9 Dec 05:16, before lookback; Hindu 19:02 '18 GGHs' not surfaced by search), Duttalur Anadrone defence plant (only 8 Dec preview opened), Rajnath/Naidu defence projects (May 2026). Not opened (search did not surface): The Hindu AP six tigers, APPSC departmental tests Dec 14, KTR Musi/water criticism; MEIL/Olectra groundbreaking folded into summit card. 8 district searches (Nalgonda, Kurnool, Khammam/Bhadradri, Srikakulam/Vizianagaram, Karimnagar/Nizamabad, Tirupati/Chittoor, Mahabubnagar/Nagarkurnool, Guntur/Prakasam) returned only tag/old pages. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T19:35:00+05:30/2026-12-09T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 11:35 IST. Feeds 19:41 IST (75/77 ok). add_repo tool not available; used existing clone. Published 2: TG 5-day Sankranti school/inter holidays Jan 13-17 (Telangana Today 19:36, single), EAGLE Force arrests alleged Bangkok OG-weed network head (Siasat 17:59 + TT + NewsMeter, confirmed, no names). Duplicate: ACB Mission Bhagiratha officer (published 8 Dec). Skipped: Patancheru-Zaheerabad TG SAFE raids (DC 8 Dec 23:33 / Hans 04:46, before lookback). Not opened (direct feed URLs refused without search provenance; search did not surface): AP six tigers, APPSC tests Dec 14, AP FICCI award, AP Nipah beds in 18 GGHs (Hindu), Siddipet Aakasam extortion case, Hanamkonda leaflets, Revanth bullet trains/airports, Taganrog strike, ADB 7.1%. No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7689,6 +7689,46 @@
    "url": "https://www.thehansindia.com/news/cities/amaravati/hospitals-told-to-be-ready-to-deal-with-any-situation-1149795",
    "d": "2026-12-09",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/five-day-sankranti-break-for-schools-colleges",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/bangkok-based-trafficker-got-4-women-to-smuggle-og-weed-into-india-3597103/",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/drug-trafficker-arrested",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/who-is-alex-how-bangkok-based-kingpin-allegedly-used-women-to-smuggle-og-weed-into-telangana-780958",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/acb-nabs-mission-bhagiratha-officer/article71792639.ece",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/food-safety-raids-along-patancheruzaheerabad-highway-licence-suspension-recommended-for-2-eateries-2012132",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/flies-rat-droppings-found-in-kitchens-at-highway-eateries-1149764",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-safe-flags-hygiene-violations-at-four-eateries-along-patancheru-zaheerabad-highway-suspends",
+   "d": "2026-12-09",
+   "w": "old"
   }
  ]
 }
