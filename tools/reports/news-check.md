@@ -1,7 +1,6 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 89 to fix · 0 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (1 older ones stay in archive/) so phones load it fast
+## news.json: 60 stories · 87 to fix · 0 to look at · 0 fixed automatically
 - ERROR: #1 "2028 నాటికి వరంగల్ ఎయిర్‌పోర్ట్": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #3 "టీటీడీ అన్నప్రసాదానికి ₹2 కోట్లు": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #4 "విశాఖ చేరిన శ్రీలంక జట్టు": en headline "Sri Lanka team lands in Vizag" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -89,8 +88,6 @@
 - ERROR: #59 "సెనేట్ బరిలో ఒకాసియో-కోర్టెజ్": hi headline "सीनेट चुनाव लड़ेंगी ओकासियो-कोर्टेज़" is too long for ONE line (396px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #60 "తెలంగాణ క్రీడలకు పీటీ ఉష ప్రశంస": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #60 "తెలంగాణ క్రీడలకు పీటీ ఉష ప్రశంస": en headline "PT Usha lauds Telangana sport" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "బిహార్ సోన్ నదిలో పడవ బోల్తా": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "బిహార్ సోన్ నదిలో పడవ బోల్తా": hi headline "बिहार में सोन नदी में नाव पलटी" is too long for ONE line (330px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 3 story(ies), e.g. "గ్లోబల్ సమ్మిట్‌కు ₹5.75 లక్షల కోట్లు". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
