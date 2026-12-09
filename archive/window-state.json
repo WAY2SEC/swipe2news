@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T15:35:00+05:30",
+ "cutoff": "2026-12-09T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T16:35:00+05:30/2026-12-06T17:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 08:35 IST. Feeds 16:43 IST (77/77 ok; 2,894 uncovered, 910 TG/AP). add_repo tool not available; used existing clone. Published 4 (all fact, single, routine): HMWSSB replaces Banjara Hills Manjeera pipeline (Telangana Today 16:31), BHEL 33 doctor posts incl. 5 in Hyderabad (Telangana Today 16:28), baby born on Palasa station platform (TV9 Telugu 16:29), cages for leopard on NRSC campus at Annaram (AP7AM 16:16; new development of 4 Dec card). Single source, not published: Adilabad scholarship-fraud arrest (HMTV 14:50; Suryaa/ABP Desam pages not found by search), death of former Rajahmundry MLA Akula Satyanarayana (BIG TV 16:31; no second outlet found). Skipped: CCMB TB protein finding (first reported 4 Dec, old). Not opened: EESL DHARA at summit (Telangana Today), Hans India CLP meeting, The Hindu SRBC water release. District searches not run this time (feed list used)."
-  },
   {
    "window": "2026-12-06T17:05:00+05:30/2026-12-06T17:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 8,
    "review": 0,
    "gaps": "Lookback from 07:05 IST 9 Dec. Feeds 15:15 IST (75/75 ok, 863 uncovered TG/AP). add_repo tool not available; used existing clone. Published 2: TGSRTC 1,500 conductor posts (TV9 11:42 + Oneindia 11:34, confirmed, late-found), JSW Infrastructure wins Ramayapatnam port (Business Standard 13:18, single, routine). Skipped single source (sensitive): DC AP week-long toddy shop closure over Nipah (Disha copy not reachable). Skipped old: Hans Kakinada mayor (5 Dec), Hans AP SEC polls 54 days (7 Dec), Informist BDL 1,400 acres (Oct 2025), Steel Exchange plant (06:26, before lookback), BBC Microsoft AI warning (8 Dec 23:17), ADB FY27 forecast (Sep), North Korea missiles result (2024). Not opened: Sakshi/Disha Malkajgiri Rs 800 cr railway works, Business Line AKSI Aerospace MoU, BBC Iran flu shutdown (searches did not surface publisher URL). District searches: Nalgonda, Adilabad/Nirmal, Nellore/Prakasam, Visakhapatnam, Warangal/Hanumakonda, Nizamabad/Kamareddy, Kadapa/Chittoor (no new dated items). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T15:35:00+05:30/2026-12-09T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 4,
+   "late": 1,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 7,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 07:35 IST 9 Dec. Feeds 15:43 IST (77/77 ok, 898 uncovered TG/AP – most already published under other links). add_repo tool not available; used existing clone. Published 4: AP week-long toddy shop closure over Nipah (DC 14:11 + NTV + NewsMeter Telugu, confirmed, sensitive-health), Khelo India Youth Games open Dec 11 (Tribune/ANI 15:02, single), Naidu orders reservoir study for 24 TMC Polavaram water for Vizag (Yo! Vizag 12:19, single; The Hindu copy not opened), Israel Knesset confidence vote on Eisenkot govt (Al Jazeera/Reuters 15:21 + Media Line + Geo, confirmed). Skipped old: GMR 75 mn airport plan (7 Dec), women's quota ratification (7 Dec), Class 6 student stone axe Eliminedu (8 Dec), Apple Kukatpally store (announced 26 Nov). Duplicates of published cards: Nipah helpline/control room, Cyberabad New Year permits, Eagle Force Goa DJ, Godrej, Bhagiratha ACB, Vittyal leopard, Palnadu tiger. Not opened: ANI Khelo (used Tribune copy), The Hindu Jagtial suspected Nipah death (toll figures differ across outlets – not published), NIE defence land/stone tool. No district searches this run (feeds-driven). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7324,6 +7324,56 @@
    "url": "https://www.brecorder.com/news/40306036/north-korea-fires-multiple-short-range-ballistic-missiles",
    "d": "2026-12-09",
    "w": "old"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/nipah-virus-alert-andhra-pradesh-govt-orders-toddy-shop-closures-1043213.html",
+   "d": "2026-12-09",
+   "w": "16:05"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/andhra-pradesh/andhra-pradesh-orders-week-long-closure-of-toddy-shops-nipah-virus-alert-780942",
+   "d": "2026-12-09",
+   "w": "16:05"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/sports/khelo-india-youth-games-2026-to-kick-off-in-hyderabad-on-december-11-5914-athletes-expected-to-participate/",
+   "d": "2026-12-09",
+   "w": "16:05"
+  },
+  {
+   "url": "https://www.aninews.in/news/sports/others/khelo-india-youth-games-2026-to-kick-off-in-hyderabad-on-december-11-5914-athletes-expected-to-participate20261209145800/",
+   "d": "2026-12-09",
+   "w": "16:05"
+  },
+  {
+   "url": "https://www.yovizag.com/cm-orders-reservoir-study-to-store-polavaram-water-for-vizag/",
+   "d": "2026-12-09",
+   "w": "16:05"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+   "d": "2026-12-09",
+   "w": "16:05"
+  },
+  {
+   "url": "https://themedialine.org/news/knesset-sets-thursday-confidence-vote-and-swearing-in-ceremony-for-eisenkot-government/",
+   "d": "2026-12-09",
+   "w": "16:05"
+  },
+  {
+   "url": "https://www.geo.tv/latest/694399-israels-knesset-set-to-hold-confidence-vote-on-new-eisenkot-govt-on-thursday",
+   "d": "2026-12-09",
+   "w": "16:05"
+  },
+  {
+   "url": "https://theprint.in/india/five-states-ratify-delimitation-linked-womens-quota-amendment-more-in-line/3120158/",
+   "d": "2026-12-09",
+   "w": "16:05"
+  },
+  {
+   "url": "https://hyderabadmail.com/class-6-student-identifies-neolithic-stone-axe-eliminedu-rangareddy/",
+   "d": "2026-12-09",
+   "w": "16:05"
   }
  ]
 }
