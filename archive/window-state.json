@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T10:05:00+05:30",
+ "cutoff": "2026-12-09T10:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T11:05:00+05:30/2026-12-06T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 03:05 IST 6 Dec. Feeds 11:11 IST (77/77 ok; 3,008 uncovered events, 997 TG/AP – mostly old/aggregated). add_repo tool not available; used existing clone. Published 2: Amberpet head constable dies during police running test (Deccan Chronicle 11:32, confirmed with Telangana Today + V6; sensitive – death, no name); few farmers opt for crop-loan deferment, 36,000 of 7.5 lakh (Telangana Today 11:02, confirmed with DC 2 Dec). Old (before lookback): DC NRSC leopard (4 Dec 22:42), DC crop-loan moratorium (2 Dec), DC BRTS pilot (4 Dec). Duplicate: Nellore/Atmakur machete attack (already carded). Not found in search: ETV AP mineral reserves Rs 2.42 lakh cr, Hans dry-weather alert, NIE contra-flow bus trial, ANI Raksha Expo CS, TV9 Sri Sathya Sai mob killing (single, sensitive). District searches limited to event searches."
-  },
   {
    "window": "2026-12-06T11:35:00+05:30/2026-12-06T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 01:35 IST 9 Dec. Feeds 09:43 IST (75/77 ok). add_repo tool not available; used existing clone. Published 3: GVMC Operation Lungs 303 encroachments (Hans 01:45 + DC + Vizag Forever; late-found), US H-4 work permit bill (Telangana Today/IANS 09:20), US Senate keeps Saudi nuclear deal 50-49 (PBS/AP 05:59 IST + Reuters via Al-Monitor; late-found). Duplicates: Revanth defence land (Army chiefs meet, 8 Dec), Naidu projects/passbooks (8 Dec), El Nino Rs 10,000 cr plan, 588 mandals/drought, Hyderabad airport expansion (7 Dec), Nipah control room (8 Dec). Skipped: TGSRTC 1,500 conductor posts (repeat of 1 Sep 2026 announcement). Not opened/no search match: Excise rules out toddy ban (NIE), DRDO 1,400 acres for BDL Donakonda (BW robots), Vizag Rs 2,200 cr IT park cancelled (NIE), Sanjeevani trial run (Eenadu only fetchable match), TG tax revenue (Hyderabad Mail). allowed_domains WebSearch filter rejected by proxy. 3 district-style searches (Vizag, Adilabad/Sirpur, Hyderabad). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T10:05:00+05:30/2026-12-09T10:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 3,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 1,
+   "gaps": "Lookback from 02:05 IST 9 Dec. Feeds 10:14 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: Nipah private hospitals on alert in Hyderabad (NewsMeter 09:10 + TMV; sensitive), Naidu puts AP on Nipah alert (Hans 02:27 + NewsMeter; late-found, review was 8 Dec), Warangal Mamnoor airport by Aug 2028 (Hans 02:26 + DC; late-found), Afghanistan retaliatory strikes on Balochistan (The Week 08:20 + Tribune/ANI; sensitive, casualty figure is Afghan ministry claim, lbl claim). Single source (not published): Konatham Dileep 66-F cyber terrorism charge dropped (TNM only; DC lists 66-F). Review: TMV time not shown (used only as cross-check). Not found by search: Telangana bird flu 2040 study (Siasat), HYDRAA Manikonda Maisamma kunta (V6), Khammam fog (ABP), AVGC policy (BusinessLine), GHMC regularisation (NIE). No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -6834,6 +6834,36 @@
    "url": "https://www.ap7am.com/tn/889560/tgsrtc-job-recruitment-1500-conductor-posts-notification-soon-says-minister-ponnam",
    "d": "2026-12-09",
    "w": "skipped"
+  },
+  {
+   "url": "https://newsmeter.in/science-health/nipah-outbreak-telangana-puts-hyderabad-private-hospitals-on-alert-428-contacts-traced-780911",
+   "d": "2026-12-09",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cm-chandrababu-naidu-puts-ap-on-high-alert-over-nipah-virus-1149691",
+   "d": "2026-12-09",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/warangal-airport-to-be-ready-by-aug-2028-ram-mohan-naidu-1149690",
+   "d": "2026-12-09",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.theweek.in/news/world/2026/12/09/afghanistan-launches-retaliatory-airstrikes-on-isi-facility-in-balochistan-claims-24-killed-video.html",
+   "d": "2026-12-09",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thenewsminute.com/telangana/telangana-cyber-terrorism-charges-against-kontham-dileep-others-dropped-in-circus-comment",
+   "d": "2026-12-09",
+   "w": "single"
+  },
+  {
+   "url": "https://tmv.in/article/nipah-virus-alert-in-telangana-428-contacts-traced-as-jagtial-cases-trigger-health-emergency-response",
+   "d": "2026-12-09",
+   "w": "review"
   }
  ]
 }
