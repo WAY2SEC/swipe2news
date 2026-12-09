@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T13:35:00+05:30",
+ "cutoff": "2026-12-09T14:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T14:35:00+05:30/2026-12-06T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 4,
-   "late": 4,
-   "sensitive": 3,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 4,
-   "review": 2,
-   "gaps": "Lookback from 06:35 IST. Feeds 14:18 IST (75/75 ok; 2,931 uncovered, 936 TG/AP). add_repo tool not available; used existing clone. Published 4: EAGLE Force drug network, 6 held (NewsMeter 14:06 + The Hindu, sensitive, fact/police, confirmed); Hyderabad CCS passport fraud case (NewsMeter 13:49 + Siasat 09:26, sensitive, outlets differ on arrests - said so); AIG Hospitals diabetes device (NewsMeter 13:59, single, claim); Saudi-led coalition says Houthi drones downed near Riyadh (Siasat 12:46 + Anadolu, sensitive, claim). Updated existing Nakkapalli accident card with CM's highway-safety orders (DC 14:34). Duplicates: Naidu welcomes Potti Sriramulu coin (ThePrint/PTI 12:47; coin card 5 Dec), AP Assembly one-day sitting (Telugu360 13:11, Andhrajyothy 01:01; card 5 Dec), summit free buses (IND Today; card 5 Dec), HC coconut-knife ruling (LiveLaw 5 Dec 18:38, old/seen). Review: Hormuz five tankers (Indian Express original time not verifiable; Iranian claim, earlier runs skipped), Sankranti special trains (GoodReturns 08:59, single, internally inconsistent counts). Old: 10TV/V6 Sankranti trains (25/29 Nov), DD India Biennale (4 Dec). Not opened: The Hawk (coin, Biennale), Disha (Assembly), SooLeader/AP (Hormuz). District searches not run (feed-led)."
-  },
   {
    "window": "2026-12-06T15:05:00+05:30/2026-12-06T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 05:05 IST 9 Dec. Feeds 13:34 IST (75/77 ok, 847 uncovered TG/AP). add_repo tool not available; used existing clone. Nothing new published. Duplicates: Apple Kukatpally store (covered 26 Nov), Osmania HC and IIFA (already in 9 Dec archive), Telangana bird flu study (8 Dec). Skipped old: Kakinada mayor (Hans 5 Dec), JSW Ramayapatnam port (1 Dec), Sankranti special trains (Hans 25 Nov), Steel Exchange Vizianagaram (7 Dec), Amaravati ORR (older), Khelo India Dec 11 (announced earlier). Not opened (WebFetch permission timeout): Telangana Today Apple preview/Hyderabad Toofans/CTI gold auctions, Al Jazeera North Korea missile, BBC Iran shutdown. Not used: Nipah Jagtial 5th death (Public TV, conflicts with published six-death count), AP toddy ban (Telugu Post, single, unverified). District searches: Warangal, Nellore (no new dated items)."
+  },
+  {
+   "window": "2026-12-09T13:35:00+05:30/2026-12-09T14:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 05:35 IST 9 Dec. Feeds 13:34 IST (75/77 ok, 847 uncovered TG/AP). add_repo tool not available; used existing clone. Published 2: MIDHANI 17 backlog posts (V6 13:24 + FreeJobAlert 11:45), Meta digital training for 1 lakh women (V6 07:12, single, routine; late-found). Duplicates: Hyderabad airport 75M capacity (covered 7 Dec), defence land/Adilabad airport (8 Dec), Kakinada fishers/passbooks/ACB Bhagiratha/leopard (8 Dec). Skipped: TGSRTC 1,500 conductor posts (only Sept 2026 articles opened – old announcement re-reported, not verified as new), Patancheru–Zaheerabad food raids (Hindu page not opened; DC original 8 Dec 23:33 before lookback). Not opened: Sakshi Education (client error), The Hindu (permission timeout). District searches: Nalgonda (no dated items). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7154,6 +7154,36 @@
    "url": "https://www.siasat.com/telangana-faces-higher-bird-flu-risk-by-2040-study-warns-3596716/",
    "d": "2026-12-09",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.v6velugu.com/midhani-recruitment-2027-notification-out-apply-offline-for-17-junior-operative-trainee-manager-and-more-posts",
+   "d": "2026-12-09",
+   "w": "p"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-government-partners-with-meta-to-train-1-lakh-small-business-owners",
+   "d": "2026-12-09",
+   "w": "p"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/75-million-passengers-a-year-hyderabad-airport-prepares-for-a-major-capacity-expansion-780910",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://hyderabadmail.com/gm-rao-hyderabad-airport-expansion-invest-telangana-summit-2026/",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/878600/tgsrtc-to-recruit-1500-conductors-says-minister-ponnam-prabhakar",
+   "d": "2026-12-09",
+   "w": "skip"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/tgsrtc-minister-ponnam-prabhakar-announced-that-1-500-conductor-posts-in-the-rtc-would-be-filled-504377.html",
+   "d": "2026-12-09",
+   "w": "skip"
   }
  ]
 }
