@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T10:35:00+05:30",
+ "cutoff": "2026-12-09T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T11:35:00+05:30/2026-12-06T12:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 4,
-   "review": 1,
-   "gaps": "Lookback from 03:35 IST 6 Dec. Feeds 11:42 IST (75/77 ok; News18 Telugu and New Indian Express feeds failing; 2,805 uncovered events, 946 TG/AP - mostly old/aggregated). add_repo tool not available; used existing clone. Fetching works only for URLs returned by a search in this run. Published 4: Palnadu tiger - two temples shut (HMTV 09:40, confirmed with Telugu Post + Hans); Indiramma towers tenders for 1,440 flats in 3 cities (Vaartha 10:56, single); Bhu Bharati farmer login via Aadhaar (Vaartha 11:18, single); Yadagirigutta rush, 3-hour darshan (V6 11:06, single). Duplicates: 140 free summit buses (Vaartha - 5 Dec card), AP Assembly from Dec 7 (Pioneer - 4/5 Dec cards). Old: PTI 115 summit sessions (3 Dec), Reuters Hormuz tankers (12 Nov), PIB PM-JAY (28 Jul). Review (no publication time): SCMP five tankers. Not opened (fetch refused): Telangana Today NRSC leopard, Siasat SpiceJet loss and ORR truck accident, Guardian Meta under-16 accounts. Not found in search: PIB 50 crore Ayushman cards, Pioneer AP fruit/fish/egg output. No extra district searches."
-  },
   {
    "window": "2026-12-06T12:05:00+05:30/2026-12-06T12:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 4,
    "review": 1,
    "gaps": "Lookback from 02:05 IST 9 Dec. Feeds 10:14 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: Nipah private hospitals on alert in Hyderabad (NewsMeter 09:10 + TMV; sensitive), Naidu puts AP on Nipah alert (Hans 02:27 + NewsMeter; late-found, review was 8 Dec), Warangal Mamnoor airport by Aug 2028 (Hans 02:26 + DC; late-found), Afghanistan retaliatory strikes on Balochistan (The Week 08:20 + Tribune/ANI; sensitive, casualty figure is Afghan ministry claim, lbl claim). Single source (not published): Konatham Dileep 66-F cyber terrorism charge dropped (TNM only; DC lists 66-F). Review: TMV time not shown (used only as cross-check). Not found by search: Telangana bird flu 2040 study (Siasat), HYDRAA Manikonda Maisamma kunta (V6), Khammam fog (ABP), AVGC policy (BusinessLine), GHMC regularisation (NIE). No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T10:35:00+05:30/2026-12-09T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 13,
+   "published": 4,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 7,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 02:35 IST 9 Dec. Feeds 10:54 IST (76/77 ok, 903 uncovered events in lookback). add_repo tool not available; used existing clone. Published 4: Nipah no new cases/30 negative (Devdiscourse+News Mill, both ANI copy of Health Minister statement; vs official), KTR/Harish Vijay Diwas (Telangana Today 10:40), Apple services outage (TT/IANS 10:15), US sanctions Iran oil network (TT/IANS 08:22; late-found). Duplicates: Bihar wedding boat capsize (8 Dec), Duttalur ammunition plant, Steel Exchange Vizianagaram, Mahalakshmi occupancy, Sankranti holidays, Vizag Stone Fest, Hyderabad startups/summit. Not opened: Google-News-only links (Dugarajapatnam shipbuilding, Polavaram by Apr 2027, T-Fiber Rs300, Lokesh-Kamath, Kharge delimitation, Seethakka); feed URLs not from WebSearch refused by fetch; Statesman/Storyboard18 4xx. Search engine returned few same-day results; only 1 district search (Nalgonda). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -6864,6 +6864,71 @@
    "url": "https://tmv.in/article/nipah-virus-alert-in-telangana-428-contacts-traced-as-jagtial-cases-trigger-health-emergency-response",
    "d": "2026-12-09",
    "w": "review"
+  },
+  {
+   "url": "https://www.devdiscourse.com/article/headlines/4018677-all-30-under-quarantine-test-negative-for-nipah-no-new-cases-reported-telangana-health-minister",
+   "d": "2026-12-09",
+   "w": "p"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/health-minister-confirms-no-fresh-nipah-cases-in-telangana/",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/ktr-harish-recall-december-9-milestone",
+   "d": "2026-12-09",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/apple-outage-affects-app-store-apple-music-and-apple-tv-cloudflare-reports-disruption",
+   "d": "2026-12-09",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/us-sanctions-11-individuals-21-companies-over-alleged-iranian-oil-shipping-network",
+   "d": "2026-12-09",
+   "w": "p"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzVVFIYnllcWg5UGJZU1pwZ3MxR2dSY29jMEpHLTluekpqaHl6My1tMWVMTEp6X3RXMTlKdXVBMjdKN290dGgwdVlEdXVFSjhtUkxZZzF4Mlcxc1VjTjRLQllZMA?oc=5",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdU5nc0p6dDE1Q1h5X2tvMTZQbnhVOXE1YmFWbDlKZEluMklaLW9SclVjVEFMaFRuWmpicDZNSHEwdWlHbERFb3FfRW85dFNFVENXeDlVaE1fOHIzSm16N2dEZ1BrM1hUV183YmVrNm1nRWFfakpCUnJub1k2V013SHFhbFRudHNBT2JPaWhzX29kZnJJdEJyMHRBWkktRGRLOTVrMDJBUdIBtAFBVV95cUxPbEJfZmI0Ylo4RXJ6WUlLdEp2QVp2NVJ5bW8wWWdUQ0tOREJHTFNnY0traVlKYkV0WjBsSkNlOTdHM0ktdE1tU2w5WWU1WlFDYzRhNTI2WnZDVmFFZGUwOTZpSGFQeHZUZjhLNkZFT1RhWmlIeHgtdHlDdENtdjBXeS1wN25WWUh2bXR4Q25IYy1CTjJwek5SbWJGVGZHQUxpUTRKcEQteTVUSzVvckRYN2Nqb1Y?oc=5",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQkVQS1I4RWROYlJQRFhCZFI2cWN1QS1kT3ZZX1hxeEpXNnZxbjhnNXdNSHdBY2gyS3IxMjVHSktLenExM3JzM2gxeU9DaWVsZ2hjOW5uMzRxV0tsYzdhQVBzemhwdV8yVlNfUVlrcXHSAXBBVV95cUxObUJFUEtSOEVkTmJSUERYQmRSNnFjdUEtZE92WV9YcXhKVzZ2cW44ZzV3TUh3QWNoMktyMTI1R0pLS3pxMTNyczNoMXlPQ2llbGdoYzlubjM0cVdLbGM3YUFQc3pocHVfMlZTX1FZa3Fx?oc=5",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TbmFjUWo1Z3lTYUdXYkl4akNPWkN0UWNWMDB6NzBYNmduVVZNM1NoSWFFQzdxTjVERzFTbUZzWWl6WWZkbUtCQnJvZkJJMGExTTZtTjR1dmNoMXNFQWR5bHAtTEs1WnhBRlEtWQ?oc=5",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOazZyWTdsU05rdWY2N2FJLVp0MnZtX2pBekREc21yQkZOS2UtN3VPTXkwWW5NSVRZM2dTejNoeElXdHJEN3k3engxV3BkR3N6WHFsLTd4dUJZWGQ3ZWY3WUlQV1dqUnYxOU1OTWo5dDFqZ00zMUJRMHd6MWZPRUdOTHpuTjMwSTJKa25qOEdHenlkWmdRTV9iNGpMZnB2NHVScXh0VHV4T0NVWTFQOTdCR3F5Njc2Z9IBtgFBVV95cUxOazZyWTdsU05rdWY2N2FJLVp0MnZtX2pBekREc21yQkZOS2UtN3VPTXkwWW5NSVRZM2dTejNoeElXdHJEN3k3engxV3BkR3N6WHFsLTd4dUJZWGQ3ZWY3WUlQV1dqUnYxOU1OTWo5dDFqZ00zMUJRMHd6MWZPRUdOTHpuTjMwSTJKa25qOEdHenlkWmdRTV9iNGpMZnB2NHVScXh0VHV4T0NVWTFQOTdCR3F5Njc2Zw?oc=5",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ05rLU9HejE3RFByV05YYlU1bS1BbURBNVBqMG1VWlhSWEl2NV9TTUFweF9ZTVZTQUU2VV9ia1ZVYWdjdFhGeExWN0otR0hHYVg2MDFVcGF3Y05ISkZPTnlQaEdONGJILWpCSTJjZ0wxSklZLTJQS3EwU3RNeEtZV2E4aGk4Y3M2OVh3UjVZR3hnOW5UbnNjVGNiRndBYVFFZVJEOEJuY0tfYWdUeUhpajVIMVJ2TDRT?oc=5",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbEpSUDRSQ2RDWjUybmFlRERNZHNQOEpfeVpKNFRNM3NOVTUteUpxeXZZQ2prd2VIdjhCbUo4aW9QZkxmNmh4aW9zUUJsNExGN3YxbXN6N2pOckl5Ymd0SU85d2NwOFRRWG5mMGJ1MXBfc3E4eV9qOWpJaDV5SW5IUi12ejdSU1k2TC1Oa3FOcXdEQURpdHNvTGlEc0psYi1PSHFRQmROMzdpZkJZSkt5LURn?oc=5",
+   "d": "2026-12-09",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3JMc182VDlmV29jbVdMWUhaRW5MNVdUQU5SVzE0YnVSTENMalB5a0FwOTVUVTNnVmo2dkFMdEtQR0hwQm9WWVc1eEo4OHRVMFdhV2NGOUFhRXNsV1FOTEM5MVN2UE5YUFVmNXhFRzM3Yzg1OWlYYy1ydU95WjRTSlJTMmxjRzBCckN0ejdUQXR4LTdaME1HQW9iQWFVN0U2dlBNRTFfb0RxV01xd2Fmaks4QmhvUWNZOXRtQXV3cURpN2h20gHSAUFVX3lxTE1TdjBwSDIyaUc4bXhRcUJybko0WVYtRklxT21pb2dkNE9UR1FnREE0c1RyMlowdGpFRTFPS1FzZUtzd1VJU1EyeVlneUVVZ2t0T3BzcGxQR0thUWJHZmN1dVdSZm0yVTQ0R1hUeUJFMUFxUE81NVc4b0Q3d0xDV1ZhaGNaT0hPWm1OMEQ3N2hFMWwzNWFqdmtvbG0xWHk5Q3h0bHRJUU5pVTZDRUpaTkxKR2huRTZjNndfRHZDMWo1dnFIdDRMRTFsQUhqa1BiU2g1dw?oc=5",
+   "d": "2026-12-09",
+   "w": "dup"
   }
  ]
 }
