@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T08:05:00+05:30",
+ "cutoff": "2026-12-09T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T09:05:00+05:30/2026-12-06T09:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 0,
-   "published": 0,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 7,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 01:05 IST 6 Dec. Feeds 09:16 IST (74/75 ok; 2938 uncovered in window, 950 TG/AP; 815 uncovered events in lookback). add_repo tool not available; used existing clone. Nothing published: search did not surface today's pages for the uncovered events. Old (before lookback): Hormuz five tankers ablaze (The Vibes 6 Nov; SCMP undated), Hyderabad dry-spell forecast (DC 3 Dec), CM Revanth water crisis to July 2027 (TNM 24 Oct), Harish 'Congress not El Nino' (Siasat 21 Jul), Modi Thirupparankundram visit (DC 4 Dec, other state), Amit Shah NCORD (PIB 26 Jun). Duplicates: Potti Sriramulu coin (5 Dec 21:35), TG cabinet today (5 Dec 18:35), KCR delimitation (5 Dec 20:35), Indian tanker attack (5 Dec 16:05), Kadapa family deaths (5 Dec 23:35), Jagtial Ebola (07:35), Pak mine attack (05:05). Not found in search: Revanth El Nino water till June (V6), Munugode Rs 31 cr (10TV), TG HC revenue-case timelines (TOI), Telangana man body from UAE (TOI), AP two exams same day (Prime9), Indiramma towers deadline (V6), Genco knife HC case (NewsMeter), The Hindu AP price rise, NIE Chauhan bail, Nidal Hasan execution report, Iran talks (TT), Vinod Kambli hospital (AJ), CIA chief Ukraine. Saudi Gazette Hormuz page refused. No district searches beyond event searches."
-  },
   {
    "window": "2026-12-06T09:35:00+05:30/2026-12-06T10:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 23:05 IST 8 Dec. Feeds 07:12 IST but only 11/77 feeds ok (Google News outlet feeds incl. Eenadu/Sakshi/Andhra Jyothy returned 503), so no India-national events in the list. WebFetch refused every feed URL not surfaced by a search in this run (PROVENANCE_REQUIRED): Hindu CURE 6.5 lakh houses (23:08), Siasat Jubilee Hills ganja arrest (23:24), TT Hyderabad Vijay Hazare squad (00:37), TT Telugu Black Hawks volleyball (00:59), Hindu AP PwD (00:01), Hindu four Nipah deaths (02:57) – left uncovered for the next run. Skipped: Afghanistan retaliatory strikes on Pakistan (Arab News/Reuters 02:45 only; France24 robots, Albawaba refused; sensitive single source, event first reported 19:08 IST 8 Dec), US Senate fails to block Saudi nuclear deal (Responsible Statecraft 05:35 only; The Hill refused – single source), Nipah six-cases/four-deaths (South First 20:52 + Newsmeter 17:00, before lookback; figures conflict 6 vs 2 confirmed; Nipah already on 4 cards). General/district searches returned only tag/old pages. add_repo tool not available; used existing clone. Published 0."
+  },
+  {
+   "window": "2026-12-09T08:05:00+05:30/2026-12-09T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 4,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 00:05 IST 9 Dec. Feeds 07:12 IST (only 11/77 feeds ok, older than 1 h) – used with search. add_repo tool not available; used existing clone. Published 4: Vizag new speed limits (Hans 01:44), Hyderabad Vijay Hazare squad / Tilak captain (TT 00:37), Goa Guardians beat Telugu Black Hawks PVL (TT 00:59), Frank Miller death (Al Jazeera 06:24 + ABC Australia; sensitive, confirmed). Skipped: Four Nipah deaths (Hindu 02:57 – single source and Nipah already on several cards), PT Usha/Jwala YIPESU stall (minor, Usha summit card exists), AOC Senate run (already published). Not opened: Variety (client error), ThePrint (Cloudflare). District searches (Warangal, Vizag, Khammam/Nalgonda/Karimnagar, Tirupati/Nellore/Kurnool) mostly returned tag/old pages. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -6574,6 +6574,46 @@
    "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
    "d": "2026-12-09",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/city-police-fix-new-speed-limits-on-major-roads-to-prevent-accidents-1149657",
+   "d": "2026-12-09",
+   "w": "2026-12-09T08:35"
+  },
+  {
+   "url": "https://telanganatoday.com/tanay-thyagarajan-aman-rao-miss-hyderabads-vijay-hazare-trophy-squad",
+   "d": "2026-12-09",
+   "w": "2026-12-09T08:35"
+  },
+  {
+   "url": "https://telanganatoday.com/goa-guardians-beat-telugu-black-hawks-in-five-set-prime-volleyball-league-thriller",
+   "d": "2026-12-09",
+   "w": "2026-12-09T08:35"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69",
+   "d": "2026-12-09",
+   "w": "2026-12-09T08:35"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-09/comic-book-icon-frank-miller-dies/107477778",
+   "d": "2026-12-09",
+   "w": "2026-12-09T08:35"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
+   "d": "2026-12-09",
+   "w": "2026-12-09T08:35"
+  },
+  {
+   "url": "https://telanganatoday.com/pt-usha-jwala-gutta-visit-yipesu-stall-at-telangana-global-summit",
+   "d": "2026-12-09",
+   "w": "2026-12-09T08:35"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-09",
+   "w": "2026-12-09T08:35"
   }
  ]
 }
