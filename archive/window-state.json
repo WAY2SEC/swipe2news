@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T18:05:00+05:30",
+ "cutoff": "2026-12-09T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T19:05:00+05:30/2026-12-06T19:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 12,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 11:05 IST. Feeds 19:18 IST (73/75 ok; 2,838 uncovered, 847 TG/AP). add_repo tool not available; used existing clone. Most fetches refused (URLs not returned by a search in this run; thehindu.com domain searches rejected by the search proxy), so only Telangana Today pages opened. Published 3 (fact, single, routine; Telangana Today): Vande Bharat default meal charges on 39 trains (IANS 18:53), IAF helicopter emergency landing at Hayathnagar (19:25, police), Lords Institute wins OU inter-college karate title (19:11). Single source, not published (sensitive): Kohir SI suspended over woman constable's harassment complaint (Telangana Today 18:55). Not opened: HMWSSB 21-day water challenge, UoH Arab Asian Biotechnology Congress Dec 10-12, RIL coal gasification Eluru, Kishan Reddy to women entrepreneurs (The Hindu); Narsapur toddler death (Telangana Today/Eenadu/Disha, sensitive); shark attack NSW (BBC/Guardian); WHO Ebola DRC (Al Jazeera). District searches not run (feed list used)."
-  },
   {
    "window": "2026-12-06T19:35:00+05:30/2026-12-06T20:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 09:35 IST. Feeds 17:44 IST (77/77 ok). add_repo tool not available; used existing clone. Published 1: Invest Telangana summit closing groundbreakings – CS Sanjay Jaju (The News Mill/ANI 17:18 + DC 18:06, confirmed). Skipped/old: TG 6,000 EV charging stations (KNN rewrite of PTI 7 Dec story, before lookback), Duttalur Anadrone ₹275 cr defence plant (only 7–8 Dec previews opened; today's groundbreaking report not found), CBFC new offices / Ayushman 50 cr cards (no today article opened; Ayushman milestone 6 Dec), Knesset judicial reform repeal (Al Jazeera not opened; other pages were older votes). Not opened: ANI (client error), Al Jazeera, V6 Nandi awards, News18 AP HIV, DC AP Nipah preparedness (search did not surface). No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T18:05:00+05:30/2026-12-09T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 10:05 IST. Feeds 18:15 IST (72/75 ok). add_repo tool not available; used existing clone. Published 1: Gloplax GCC MoU (Telangana Today 17:58). Skipped: AP Nipah preparedness 180 beds (DC 17:41, single source on a health-scare topic), Eagle Force Goa DJ arrest (Andhra Jyothy 06:53 / NewsMeter 8 Dec, before lookback), Godrej Properties Rs 10,000 cr MoU (8 Dec, before lookback). Not new: Murmu Dec 18 visit (DC 7 Dec), Jagtial toddy ban (DC 8 Dec), Cyberabad New Year permits (Dec 2025 pages only), TG SAFE (Hans 19 Nov). Not opened: The Hindu (TG SAFE highway eateries, toddy tappers relief, AP six tigers), Al Jazeera (Knesset judicial reforms, Putin Zaporizhzhia), BSE filing. No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -7532,6 +7532,36 @@
   },
   {
    "url": "https://www.khaleejtimes.com/mena/israel-step-overturn-netanyahu-judicial-reform",
+   "d": "2026-12-09",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/gloplax-signs-mou-with-telangana",
+   "d": "2026-12-09",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-fully-prepared-to-tackle-any-eventuality-says-health-minister-satyakumar-yadav-on-nipah-virus-2012296",
+   "d": "2026-12-09",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/drug-kingpin-vamsh-shankar-thakkar-arrested-goa-hyderabad-eagle-force-1583884.html",
+   "d": "2026-12-09",
+   "w": "skip"
+  },
+  {
+   "url": "https://taxguru.in/finance/business/godrej-properties-announces-inr-10000-crore-investment-in-telangana.html",
+   "d": "2026-12-09",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/president-murmu-to-arrive-in-hyderabad-on-december-18-for-winter-sojourn-2011477",
+   "d": "2026-12-09",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/toddy-tappers-unhappy-over-ban-on-toddy-in-jagtial-2011798",
    "d": "2026-12-09",
    "w": "skip"
   }
