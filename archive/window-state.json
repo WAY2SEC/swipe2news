@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T23:05:00+05:30",
+ "cutoff": "2026-12-10T05:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T23:05:00+05:30/2026-12-06T23:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 1,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 15:05 IST. Feeds 23:16 IST (74/75 ok; 2,825 uncovered, 878 TG/AP). add_repo tool not available; used existing clone. Published 1 (fact, confirmed, sensitive health): Jagtial Nipah precaution advisory by Director of Public Health (South First 23:06 + Telangana Today 23:16 + News Mill/ANI 23:07); written as advisory, no lab-confirmed case per advisory. ANI page client error. Searches did not surface today's articles for: Kurnool Rs 3,050 cr crop loss (DC), APSRTC hybrid e-bus model (Hindu), JNTUH apprenticeship degrees (Hindu), TG land survey 18 months (AIR), airfares (Hindu), AP Assembly Dec 7 bills; left uncovered for next run. Single source not published: Andhra Kabaddi Association secretary arrest (TOI). District searches not run (feed list used)."
-  },
   {
    "window": "2026-12-06T23:35:00+05:30/2026-12-07T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 14:05 IST. Window 22:05-23:05 (22:35 run did not save state). Feeds 22:40 IST. add_repo tool not available; used existing clone. Published 2: Khelo India judo moved Karimnagar->Hyderabad over Nipah (Siasat/PTI 22:41, single); Pavan Kapoor next Foreign Secretary (Business Today 21:36 + The Week 21:39, confirmed). Duplicates: Hindu restaurant licences (=Sangareddy dhabas card), Hindu IIFA (=07:05 card). Not opened (feed links refused by WebFetch, search did not surface): Hindu MEIL Rs 10,000 cr EV hub, Hindu T-Hub/Jhpiego, Hindu Avakai-Amaravati Dec 17, Hindu new mayors Rajamahendravaram/Kakinada, Hindu Stone Fest, TT Rangareddy leopard. Not searched (time): UK university licence/Indian students, SC rape-born child compensation, AP FICCI award, Bandi Sanjay Nipah. No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-09T23:05:00+05:30/2026-12-10T05:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 13,
+   "published": 6,
+   "late": 5,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 15:05 IST 9 Dec. Window 23:05-05:05 (overnight). Feeds 00:48 IST (76/77 ok) - older than 1 h, so searched as well. add_repo tool not available; used existing clone. Published 6: TPCC 10-acre land PIL numbered by HC (NT News 01:19, single); APPCB Godavari tests a month before Pushkarams (DC 23:09); CMR deadline to Mar 31 2027 (DC 23:03, Nizamabad); Explorer tiger in NSTR buffer at Vijayapuri South (DC 23:45); Shamshabad biker falls into open drain (Asianet 20:24 + Aaj Tak 22:56, confirmed); Airbus fire-switch flaw in 13,000+ jets (CP24/AP 21:21). Duplicates: Israel Knesset vote (=15:21 card), Siasat/DC Nipah 5 deaths & teams (=22:13 state bulletin card). Skipped: Mancherial suspected Nipah death (sources conflict - TT says tested negative), Stone Fest & MEIL Rs 10,000 cr (articles 7-8 Dec, before lookback), Balka Suman BRS claims (single source political). Not opened/searched (time): MEIL Hindu, Vaayum Batteries, Avakai-Amaravati, Lokesh P4 civil services coaching, Cyclone Kaani Sri Lanka, EU-India FTA Council nod, Revanth to Delhi CWC. District searches: Adilabad, Warangal/Hanamkonda, Kurnool/Nandyal, Guntur/Prakasam/Nellore, Mahabubnagar/Nagarkurnool/Wanaparthy, Nizamabad (few results). build_previews touched index.html/en/hi/te/sitemap.xml - reverted. check_news trim moved 1 older story into archive/2026-12-08.json."
   }
  ],
  "seen": [
@@ -7864,6 +7864,86 @@
    "url": "https://www.thehindu.com/news/cities/Hyderabad/t-hub-johns-hopkins-university-affiliate-jhpiego-to-collaborate-for-public-health/article71796414.ece",
    "d": "2026-12-09",
    "w": "notopened"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/pil-against-nominal-rate-land-allotment-to-congress-telangana-hc-clears-legal-hurdle-2580787",
+   "d": "10.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/godavari-water-tests-to-begin-a-month-before-pushkarams-2012412",
+   "d": "10.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-government-streamlines-supply-of-custom-milling-rice-2012405",
+   "d": "10.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/explorer-enters-buffer-zone-in-nstr-2012439",
+   "d": "10.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/telangana-shamshabad-viral-video-biker-falls-into-open-drain-cctv-video-raises-road-safety-concerns-articleshow-qbso77u",
+   "d": "10.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aajtak.in/india/telangana/story/telangana-rangareddy-district-biker-falls-open-drain-cctv-footage-lcln-strc-2718438-2026-12-09",
+   "d": "10.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.cp24.com/news/world/2026/12/09/more-than-13000-airbus-jets-have-design-flaw-that-could-shut-engine-down-without-warning/",
+   "d": "10.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/nipah-virus-scare-reaches-mancherial",
+   "d": "10.12.2026",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/889633/nipah-virus-scare-mancherial-district-man-dies",
+   "d": "10.12.2026",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/5-nipah-deaths-confirmed-special-teams-sent-to-karimnagar-jagtial-3597353/",
+   "d": "10.12.2026",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-deploys-special-medical-teams-to-jagtial-karimnagar-amid-nipah-concerns-2012380",
+   "d": "10.12.2026",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-stone-festival-in-vizag-from-dec-10-to-13-2012083",
+   "d": "10.12.2026",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-signs-investment-mous-with-megha-engineering-and-olectra-greentech-1149222",
+   "d": "10.12.2026",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/nalgonda-suryapet/kcrs-hunger-strike-fast-tracked-tg-formation-says-balka-suman-1149946",
+   "d": "10.12.2026",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/amp/",
+   "d": "10.12.2026",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/forest-officials-track-tiger-at-chintalathanda-airport-urging-locals-to-stay-alert-2012207",
+   "d": "10.12.2026",
+   "w": "skipped"
   }
  ]
 }
