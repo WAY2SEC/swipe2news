@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-09T12:05:00+05:30",
+ "cutoff": "2026-12-09T12:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-06T13:05:00+05:30/2026-12-06T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST 6 Dec. Feeds 13:14 IST (77/77 ok; 2,989 uncovered events, 1,003 TG/AP - mostly old/aggregated). add_repo tool not available; used existing clone. Published 4: Siddhartha Medical College skeleton, Vijayawada (TV9 08:28 + Vaartha + NewsMeter Telugu, sensitive, confirmed; reports differ 45 days vs 2+ months); Gannavaram new terminal ~90% done, opening planned Dec 15-31 (Vaartha 09:00, single); HYDRAA Krishna Kanth Park 12-acre lake works (Telangana Today 13:05, single); Medak Alladurg borewell seizure warning over Yasangi paddy (Telangana Today 13:25, single; article's own past-area figures conflict, not used). Duplicates: NT News Ayyappa Society demolitions/IT corridor bus lane (5 Dec cards), Saroornagar stadium Khelo India (4 Dec card). Older/already covered: Khairatabad bypoll ECI stance (Oct; HC 5 Dec card), Vizag stone fest (3 Dec card), Anakapalli tanker-bus crash (8:05 card). Not opened/not found: Prajasakti leopard child death (single source found), Asifabad sub-jail superintendent case, Suryapet teacher inquiry, Samayam airport (Vaartha used). No extra district searches."
-  },
   {
    "window": "2026-12-06T13:35:00+05:30/2026-12-06T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 03:35 IST 9 Dec. Feeds 12:00 IST (67/77 ok, 829 uncovered TG/AP events). add_repo tool not available; used existing clone. Published 1: Tummala ₹20,000 cr crop loan waiver claim at summit (Andhra Jyothy 11:14). Duplicates: TGSRTC 1,500 conductors (already in Mahalakshmi 3-yr story pts; ap7am/Vaartha), Naidu six projects Anantapur (Hans 11:44; covered by 8 Dec passbook preview incl. ₹3,233 cr), Farooqnagar/Vittyal leopard (DC 8 Dec, covered), GMR airport 75M (seen). Skipped old: Pennar delta irrigation (DC 7 Dec), Kallurugudem palm oil (Hans 6 Dec). Not opened: Siasat El Nino IMD (fetch permission timeout), BW DRDO 1,400 acres BDL (robots), Google-News-only links (Revanth defence land, Hussain Sagar rescue). District searches: Karimnagar, Khammam, Nellore, Guntur/Vijayawada, Nizamabad/Adilabad, Tirupati, Mahabubnagar/Nalgonda, Srikakulam/Vizianagaram. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
+  },
+  {
+   "window": "2026-12-09T12:05:00+05:30/2026-12-09T12:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 04:05 IST 9 Dec. Feeds 12:16 IST (74/75 ok, 839 uncovered TG/AP events). add_repo tool not available; used existing clone. Published 4: ISB Telangana Climate Atlas (Telangana Today 11:30 + PSU Connect + GKToday), IMD El Nino warning (Siasat/TOI 11:13, forecast, single), HC on GO 111 (V6 10:23 + NT News; late-found), Kukatpally Rs30.80L cash in auto (NewsMeter 12:02 + HMTV 8 Dec; sensitive crime, no names, sources differ on trigger). Skipped old: Sanjeevani rollout (TT 26 Aug), Fort Hood (search returned old Hasan stories), Palnadu tiger (covered earlier). Duplicates: Neolithic axe (seen 09:05), New Year deadline (8 Dec). Not opened: Google-News-only links (AVGC policy, ADB 7.1%, Seethakka, HC regularisation, Godrej, Resolven); WebSearch rejected several allowed_domains queries (HTTP 400). Single source not used: Bandlaguda murder (Siasat). District searches: Nalgonda, Srikakulam, Palnadu, Kukatpally/Medchal, Rangareddy. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
   }
  ],
  "seen": [
@@ -6999,6 +6999,56 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/pennar-delta-farmers-seek-irrigation-for-175-lakh-acres-2011781",
    "d": "2026-12-09",
    "w": "2026-12-09T12:05"
+  },
+  {
+   "url": "https://telanganatoday.com/warming-may-cost-telangana-rs-22-400-crore",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.psuconnect.in/education-news/telangana-climate-atlas-by-isb-identifies-51-highly-vulnerable-mandals-facing-compounded-heat-and-economic-risks-by-2047/69094",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.gktoday.in/telangana-climate-atlas-flags-51-heat-vulnerable-mandals/",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/seven-tough-months-ahead-for-telangana-as-el-nino-looms-warns-imd-3596774/",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-high-court-seeks-governments-stand-on-go-111-protecting-himayat-sagar-and-osman-sagar",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/telangana-high-court-hears-pils-on-go-111-violations-petitioner-flags-encroachments-and-unchecked-constructions-in-reservoir-catchment-areas-2580222",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newsmeter.in/crime/hyderabad-auto-drivers-suspicion-leads-to-seizure-of-3080l-cash-kukatpally-police-launch-probe-780923",
+   "d": "2026-12-09",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/kukatpally-police-seize-rs-3080-lakh-cash-from-auto-222370",
+   "d": "2026-12-09",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/andhra-pradesh-to-roll-out-sanjeevani-healthcare-project-statewide-from-january-1",
+   "d": "2026-12-09",
+   "w": "old"
+  },
+  {
+   "url": "https://www.siasat.com/35-year-old-man-murdered-in-hyderabads-bandlaguda-3596811/",
+   "d": "2026-12-09",
+   "w": "single"
   }
  ]
 }
