@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T15:05:00+05:30",
+ "cutoff": "2026-12-10T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T13:35:00+05:30/2026-12-07T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 05:35 IST. Feeds 13:47 IST (858 uncovered TG/AP). add_repo tool not available; used existing clone. Published 2: Rajnath opens SRIJAN missile start-up village in Hyderabad (IANS 13:58, single routine; PIB release PRID 2346487 not opened), Telangana Thalli statue unveiled at summit venue (ThePrint/PTI 11:45 + Siasat 11:48). Duplicates of existing cards: Macherla youths crash near Sagar, Naidu 1995 women's quota remark, Pithapuram site rights, Indiramma insurance single-name cards. Old: Syed Mushtaq Ali final Baroda beat Andhra (ANI 6 Dec 20:44). Not verified: men free bus fact-check - Telugupost says false quoting an unnamed depot manager while ap7am/Vaartha/GoodReturns say special summit buses are free; no TGSRTC notice found - needs official source. Not opened: Deccan Herald (statue), Newstrack (DRDL). Not worked for time: AP Assembly live broadcast, DRI mephedrone detention, Mahindra at summit, cold wave 12 districts, district items (home guards day, Ambedkar tributes)."
-  },
   {
    "window": "2026-12-07T14:05:00+05:30/2026-12-07T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 06:35 IST 10 Dec. Feeds 14:41 IST (74/77 ok). add_repo tool not available; used existing clone. Published 3: Siddipet Kukunoorpally SUV crash 2 dead (DC 09:28 + Siasat 13:30, confirmed, sensitive, no names, late-found); GHMC Falaknuma Circle-22 ACB Rs 35,000 bribe, section officer absconded (Telangana Today 14:33 + The Hindu 14:07 headline, sensitive, no names); HCITI JVR Park flyover soil tests done (Telangana Today 14:17, single, routine). Not opened (typed feed URLs refused; search found only aggregator): The Hindu TG revenue receipts till October. Not eligible: special trains via Vijayawada (10TV/Vaartha 8 Dec). Skipped: YSRCP alleges officials helped NDA in unanimous local polls (The Hindu only; Asianet item is from 6 Nov) - single source; Naidu lunch with farmer family (same Anantapur visit as 11:35 card). Duplicate: USDA Taste of America (seen). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T15:05:00+05:30/2026-12-10T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST 10 Dec. Feeds 15:16 IST (71/75 ok). add_repo tool not available; used existing clone. Published 2: AP cabinet releases Rs 1,036 cr to panchayats + Rs 560 cr to municipalities (Andhra Jyothy 15:04 + Telugu Post 14:43 'about Rs 1,600 cr', confirmed); SC reserves verdict on CM Revanth Reddy's plea in 2015 cash-for-vote case (LiveLaw 14:13 + Verdictum 14:00 + Siasat 15:30, confirmed, sensitive, accused-not-convicted wording). Not eligible (published before lookback, search found only older pages): President Murmu Hyd Dec 18 (DC 7 Dec), Amrapali Kata tourism secretary (ap7am 12 Oct), TG GCC policy (Siasat 17 Sep), AP cabinet 27 Nov items (South First/Hans). Not found by search: TG revenue receipts (The Hindu 14:25), NTPC Green 9 GW MoU, Climate Atlas 51 mandals, student US certificates HC (IE 14:23), Naidu 350 airports (DC 14:38) - search returned only older items. Skipped: TG HC Abu Dhabi divorce ruling (private matrimonial case). District searches Khammam, Nellore, Adilabad/Nirmal, Srikakulam/Vizianagaram, Mahabubnagar/Nagarkurnool, Guntur/Prakasam, Nizamabad/Kamareddy returned only tag/older pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -6973,6 +6973,41 @@
    "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ananthapuram/chandrababu-naidu-visit-farmer-field-in-anantapur-1584001.html",
    "d": "2026-12-10",
    "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/ap-panchayat-municipal-funds-release-suchi-1584288.html",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.telugupost.com/andhra-pradesh/andhra-pradesh-government-good-news-for-panchayats-1627449",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.livelaw.in/top-stories/supreme-court-telangana-chief-minister-a-revanth-reddy-plea-for-quashing-2015-cash-for-votes-scam-case-bribe-corruption-legislative-council-elections-561963",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.verdictum.in/supreme-court/reserves-verdict-telangana-cm-revanth-reddy-discharge-2015-cash-vote-case-1627445",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/supreme-court-reserves-order-in-revanths-2015-cash-for-vote-case-3597673/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ap7am.com/en/137600/ap-ias-postings-amrapali-kata-appointed-tourism-and-culture-secretary",
+   "d": "2026-12-10",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/new-telangana-gcc-policy-to-focus-on-ai-space-semiconductors-3543873/",
+   "d": "2026-12-10",
+   "w": "skipped"
   }
  ]
 }
