@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T09:05:00+05:30",
+ "cutoff": "2026-12-10T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T07:05:00+05:30/2026-12-07T07:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 23:05 IST 6 Dec. Feeds 07:14 IST (75/77 ok; 2,828 uncovered, 910 TG/AP; 747 uncovered in lookback). add_repo tool not available; used existing clone. Published 2: Narketpally private bus fire, 26 passengers safe (HMTV 06:30 + V6 + Andhra Prabha, confirmed), 600 Group-4 PwD backlog posts approved (V6 06:44, single). Skipped as old: Dharmavaram man beaten to death on theft suspicion (TV9 6 Dec 10:29), SRM-AP food poisoning (South First Nov 2025 page; News18 05:57 item not opened), BRS Nalgonda Nagara Dec 10 (Hans 24 Nov), Houthi Riyadh tower strike (3 Dec), Hyderabad Q3 housing sales (ANAROCK Q3 data, old). Not found/opened: Cyberabad home guards welfare, KRMB AP stand, Global Tribal Summit. 16 searches; no district rotation searches this run. Most lookback events not worked through."
-  },
   {
    "window": "2026-12-07T07:35:00+05:30/2026-12-07T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 1,
    "review": 1,
    "gaps": "Lookback from 00:35 IST 10 Dec. Feeds 08:40 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: BRS Nalgonda Nagara meet today (NT 08:13 + HMTV 6 Dec + Hans 24 Nov, confirmed, sensitive-politics, lbl claim); Karimnagar 8 cases end in convictions (Hans 03:53, single, no names of accused); TGHRC 18,811 cases disposed (Hans 02:15, single); Maryland Lt Gov Aruna Miller trade mission Dec 13-18 incl Hyderabad (Siasat/IANS 08:24, single). Review (no publication time): INN Jagtial/Karimnagar Nipah restrictions (also largely covered by earlier Nipah cards). Duplicates: Karimnagar two Nipah deaths (Hans/ANI = state bulletin card), Palnadu tiger (= Explorer tiger card), Khelo India Dec 11 (covered). Old on fetch: Telangana Today cloudy skies (3 Dec). Not found by search: APMDC Odisha coal block, APSRTC Sabarimala (Hans), Naidu Kuppam Dec 11 (Hans), Tirupati/Trichy airports privatisation (AJ), China executes official (only July 2026 sentence results), GHMC Sanghiguda box drain. americanbazaaronline refused fetch. District searches: Nalgonda, Karimnagar, Palnadu, Hyderabad (few fresh results). Scenes.js gave Maryland card food-manufacturing via 'investment' category; changed cat to trade -> hyderabad-landmarks. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T09:05:00+05:30/2026-12-10T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 01:05 IST 10 Dec. Feeds 09:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: TG SI prelims key out, objections to Dec 12 (V6 09:01 + NT 00:51, confirmed); Monin Rs 400 cr plant Sangareddy (V6 07:27 + NT 02:02, confirmed). Duplicate: Murmu Hyderabad Dec 18 (already published 7 Dec). Old on fetch: Climate Atlas 51 mandals (DC 9 Dec 23:47, TT 9 Dec 11:30), rare earth magnet plant Dec 14 (8-9 Dec), MEIL Rs 27,100 cr (7 Dec), Fed hike (komonews = Sept 2026). Not found by search: TNIE Puttur-Attipattu survey, NITI Aayog AP food security, AP AIDS-free 2030, HC Ammuguda PIL, Chintapalli fire, BS Saroja death, TSCAB warrants, Hans dry-weather (09:00). District searches: Khammam, Srikakulam/Vizianagaram, Adilabad, Anantapur/Kadapa, Mahabubnagar, Kakinada, Siddipet/Medak, Nellore (only tag pages). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -6544,6 +6544,46 @@
    "url": "https://telanganatoday.com/cloudy-skies-persist-dry-spell-ahead",
    "d": "2026-12-10",
    "w": "old"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-si-preliminary-exam-key-released-objections-can-be-submitted-till-december-12",
+   "d": "2026-12-10",
+   "w": "2026-12-10T09:35"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/telangana-si-preliminary-exam-answer-key-released-2580664",
+   "d": "2026-12-10",
+   "w": "2026-12-10T09:35"
+  },
+  {
+   "url": "https://www.v6velugu.com/sangareddy-rs-400-crores-monin-company-start-in-india-first-company",
+   "d": "2026-12-10",
+   "w": "2026-12-10T09:35"
+  },
+  {
+   "url": "https://www.ntnews.com/business/monins-largest-global-manufacturing-facility-inaugurated-in-telangana-to-create-150-jobs-2580856",
+   "d": "2026-12-10",
+   "w": "2026-12-10T09:35"
+  },
+  {
+   "url": "https://www.v6velugu.com/president-droupadi-murmu-to-visit-hyderabad-on-december-18-for-winter-stay",
+   "d": "2026-12-10",
+   "w": "2026-12-10T09:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/extreme-heat-puts-154-lakh-people-at-risk-in-telangana-2012443",
+   "d": "2026-12-10",
+   "w": "2026-12-10T09:35"
+  },
+  {
+   "url": "https://www.businesstoday.in/latest/economy/story/looking-beyond-china-indias-first-rare-earth-magnet-plant-to-open-on-december-14-572136-2026-12-09",
+   "d": "2026-12-10",
+   "w": "2026-12-10T09:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/27100-crore-investment-mous-signed-with-meil-2011785",
+   "d": "2026-12-10",
+   "w": "2026-12-10T09:35"
   }
  ]
 }
