@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T16:05:00+05:30",
+ "cutoff": "2026-12-10T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T14:35:00+05:30/2026-12-07T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 4,
-   "late": 4,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 06:35 IST. Feeds 14:44 IST (889 uncovered TG/AP). add_repo tool not available; used existing clone. Published 4: Adani Rs 1 lakh crore data-centre plan (NationPress 14:34; ANI/The Hawk pages not opened), MEIL Rs 27,100 crore agreements (Tribune/ANI 13:43 + Business Standard/Reuters), Adilabad RDO office items attached on court order (HMTV 12:29, single routine), ONGC chairman Sunil Kumar (Business Standard/Reuters 11:07). Skipped: 51 industrial parks (6 Dec news). Not opened: TTD notice to ASI on Tirumala inscriptions (Eenadu refuses fetch; ETV Bharat/Samayam not found by search). Not attempted this run: Telangana Nipah follow-ups, company bus overturn (Statesman, sensitive), Medchal teen death (single source), most of the uncovered backlog."
-  },
   {
    "window": "2026-12-07T15:05:00+05:30/2026-12-07T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 7,
    "review": 0,
    "gaps": "Lookback from 07:35 IST 10 Dec. Feeds 15:42 IST (76 ok). add_repo tool not available; used existing clone. Published 0. Not eligible (published before lookback): Hans India AP cabinet preview 12:16 (agenda only, no confirmed decisions; Bay Tech City etc.), DC Bay-Tech City (19 Nov), Hans women's quota 7 states (7 Dec), TheNewsMill Nipah six committees (7 Dec), DC Jagtial toddy tappers (8 Dec), AP stroke hub-and-spoke (6 Dec), Hyundai Zaheerabad R&D (older approval). Not found by search (only older/tag pages returned): Disha Vizag Bay Tech City cabinet nod 15:34, Prabha Palnadu no-helmet-no-fuel from Jan 2 (15:36), Siasat ChatGPT outage 15:21, 10TV AP eco-tourism 5 sites, Andhra Jyothy teacher fake certificates arrest, ANI ABVP conference Dec 24, Smriti Irani Mahabubnagar chargesheet, Resolven data centre, HMTV AP collectors conference Dec 15-16. Video-only page with no text: Telugu360 AP cabinet 22 proposals. District searches Karimnagar, Nalgonda/Suryapet, Kurnool/Nandyal, Tirupati/Chittoor, Warangal/Hanamkonda, Visakhapatnam/Kakinada, Siddipet/Medak/Sangareddy, Vijayawada/Guntur returned only tag/older pages."
+  },
+  {
+   "window": "2026-12-10T16:05:00+05:30/2026-12-10T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 08:05 IST 10 Dec. Feeds 15:42 IST (76/77 ok, not refreshed since). add_repo tool not available; used existing clone. Published 1: AP cabinet approves Bay Tech City, Visakhapatnam (Telugu360 16:30 + NTV 15:40 + Namasthe Telangana 15:42, confirmed). Duplicate (same cabinet meeting/link, one event = one card): AP water projects Rs 1,648 cr. Skipped: Hyderabad couple killed in Kasaragod car-truck crash (Telangana Today 15:19 only) - single source, sensitive; Khammam collector school visit (DC 00:25) and re-survey (Hans 06:00) - before lookback. Searches for Telangana toddy restrictions, Palnadu no-helmet-no-fuel, North Korea missiles, EU-India deal signature returned only older pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -7021,6 +7021,36 @@
   },
   {
    "url": "https://www.telugu360.com/video-ap-cabinet-key-decisions-today-cm-chandrababu-naidu-approves-22-major-proposals/",
+   "d": "2026-12-10",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.telugu360.com/ap-cabinet-clears-bay-tech-city-in-visakhapatnam-%E2%82%B91648-crore-water-projects-and-msme-reforms/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/amaravathi/ap-cabinet-decisions-bay-tech-city-funds-for-panchayats-and-polavaram-deadline-1043632.html",
+   "d": "2026-12-10",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.ntnews.com/andhrapradesh-news/ap-cabinet-bay-tech-city-in-visakhapatnam-ap-cabinet-approves-20-key-proposals-2581132",
+   "d": "2026-12-10",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/couple-from-hyderabad-killed-in-kerala",
+   "d": "2026-12-10",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/collector-advises-teachers-to-adopt-students-weak-in-studies-2012465",
+   "d": "2026-12-10",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/re-survey-to-provide-permanent-solution-to-land-disputes-collector-1150053",
    "d": "2026-12-10",
    "w": "skipped"
   }
