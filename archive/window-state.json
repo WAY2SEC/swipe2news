@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T13:35:00+05:30",
+ "cutoff": "2026-12-10T14:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T12:05:00+05:30/2026-12-07T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 04:05 IST 7 Dec. Feeds 12:15 IST (72/75 ok; 785 uncovered TG/AP). add_repo tool not available; used existing clone. Published 4: Keshavagiri RTC bus death (NTV+HMTV+Siasat, victim not named), Global Summit traffic curbs Dec 7-9 (TV9+NewsMeter), AP Ulsan-style auto hub (NewsBytes, single routine), Pithapuram 83 women house-site rights (10TV+Vaartha). Duplicates: Vijayawada-Hyderabad bus fire (likely Narketpally 07:35 card), Pawan Kalyan appeal to TG Assembly (part of AP Assembly women's quota card). Single source sensitive not published: Siasat 'opposed daughter's marriage' killing. Not opened: Dishadaily Pawan page, Eenadu auto hub (robots). Not worked for time: Rajnath DRDL facilities, Soren at summit, DRI mephedrone detention, men free bus fact-check, AP highway alignment, special trains."
-  },
   {
    "window": "2026-12-07T12:35:00+05:30/2026-12-07T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 05:05 IST 10 Dec. Feeds 13:25 IST (72/75 ok). add_repo tool not available; used existing clone. Published 2: TG-EESL Rs 350 cr solar+BESS MoU (Telangana Today 13:03, single, routine); Kallur (Kurnool) Lokayukta asks Collector to examine cancelling illegal sale deeds (Hans 05:24 + DC, confirmed). Single source not published: Srikakulam Nipah control room / Vizianagaram isolation centres (The Hindu 13:14 only, health scare). Not eligible (published before lookback): President Murmu Hyderabad Dec 18 (DC 7 Dec), Japan-Kurnool eco-town (8 Dec), Anadrone Nellore plant (DC 9 Dec, Hans 04:29), DRDO-BDL Donakonda 1,400 acres (9 Dec; BW not openable), Fed rate hike (US release ~00:30 IST; Siasat 11:01 market piece not openable). Not opened (fetch permission/robots): Siasat Fed piece, BusinessWorld DRDO, V6/Vaartha Google links (special trains, Murmu), DC Wardhannapet Ayyappa accident (search found only 2 Dec item). Skipped: Netanyahu told to vacate office (development of 9 Dec Eisenkot vote card; wait for vote result). District searches: Nalgonda, Nellore returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T13:35:00+05:30/2026-12-10T14:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 05:35 IST 10 Dec. Feeds 14:01 IST (69/77 ok). add_repo tool not available; used existing clone. Published 2: SpiceJet flight suspension extended to Dec 17 (Business Today 13:08 + NewsBytes, confirmed); UK-India deals at 14th EFD, Reuters GBM 12:08 (£550m/2,600 jobs) + Tribune/ANI 12:47 (>£500m/2,500 jobs) - figures differ, both stated; late-found. Not eligible (published before lookback): Tirumala Alipiri wildlife monitoring Rs 16.4 cr (Hans 8 Dec, DC 7 Dec), Triphos Rs 500 cr AP BESS MoU (signed 12 Nov; Autocar 7 Dec). Not taken: Narsingi hookah cafe (Andhra Jyothy only, search found no 2nd source), Toshiba TTDI Rs 737 cr and Resolven 1.05 GW DC (search found only older items), GO 111 Jan 6 hearing (Hyderabad Mail; development of 9 Dec card), SC Thirupparankundram flag (other state, religious). District searches Khammam, Guntur returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -6868,6 +6868,26 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/japan-to-help-develop-kurnool-as-an-eco-town-2012103",
    "d": "2026-12-10",
    "w": "2026-12-10T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-extends-flight-suspension-till-dec-17-as-cash-crunch-dgca-probe-threaten-revival-plans-572329-2026-12-10",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.globalbankingandfinance.com/uk-secures-550-million-indian-investment/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/wildlife-monitoring-network-planned-along-alipiri-tirumala-footpath-1149364",
+   "d": "2026-12-10",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.autocarpro.in/news/triphos-power-plans-rs-500-crore-battery-storage-push-in-andhra-pradesh-136421",
+   "d": "2026-12-10",
+   "w": "skipped"
   }
  ]
 }
