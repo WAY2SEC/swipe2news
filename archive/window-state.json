@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T14:35:00+05:30",
+ "cutoff": "2026-12-10T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T13:05:00+05:30/2026-12-07T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST. Feeds 13:11 IST (74/77 ok; 942 uncovered TG/AP). add_repo tool not available; used existing clone. WebFetch refused feed URLs not returned by WebSearch (permission/provenance), so most feed events could not be opened; only search-found pages read. Published 2: Mailardevpally phone-snatching knife attack (Telangana Today 08:59 + DC + HMTV), India rejects Pakistan's Reko Diq mine-attack allegation (Al Jazeera 7 Dec + AP/WRTV; claim). Skipped: Bilkis Bano SC order (only PTI copies opened: Siasat, DC - not independent; victim-naming safeguard), Israel kills Hamas military chief (AP 6 Dec 18:53 IST, before lookback; TT copy not opened), Medipally teen death (sensitive, not opened). Duplicate: Reko Diq attack itself (6 Dec card). Not opened: Sridhar Babu semiconductor (The Hindu), Indiramma insurance widows (Siasat), Dalit village head (Siasat), Kheer Bhawani visit, Guntur 150 e-buses, Dharmavaram lynching arrests, Harish Rao Siddipet, Pawan Kalyan appeal to TG Assembly, AP sarpanch training, gold price, cold wave 12 districts, DRI mephedrone detention, Tirumala SPF phone return. District searches (Nalgonda, Kurnool, Warangal, Visakhapatnam, Nizamabad, Tirupati, Karimnagar, Vijayawada) returned only tag/old pages."
-  },
   {
    "window": "2026-12-07T13:35:00+05:30/2026-12-07T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 06:05 IST 10 Dec. Feeds 14:10 IST (74/77 ok). add_repo tool not available; used existing clone. Published 1: Wardhannapet (Warangal) lorry-car crash, 2 Ayyappa devotees dead, 2 critical (DC 11:36 + NewsMeter Telugu 12:16 + Siasat 13:28, confirmed, sensitive, no names). Skipped: AP cabinet 10 Dec (Hans 12:16/OneIndia 09:21 only agenda, Telugu360 '22 approvals' video with no list - wait for official briefing); TG SAFE 10 eateries licences suspended (DC 9 Dec 23:58, before lookback; development of 9 Dec Sangareddy dhabas card). Duplicate: rare-earth magnet plant Hyderabad Dec 14 (Hans 13:07 rehash of ANI 8 Dec). Not found by search: Siddipet SUV crash (DC 09:28), Nereducherla bike crash (V6 09:37), Kothwalguda outlet mall (TV9 14:02), TG HC foreign divorce ruling (V6 12:57) - search returned only older items. Shamshabad airport 442 wildlife strikes = older Siasat item. District searches Nalgonda, Kurnool returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T14:35:00+05:30/2026-12-10T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 1,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 06:35 IST 10 Dec. Feeds 14:41 IST (74/77 ok). add_repo tool not available; used existing clone. Published 3: Siddipet Kukunoorpally SUV crash 2 dead (DC 09:28 + Siasat 13:30, confirmed, sensitive, no names, late-found); GHMC Falaknuma Circle-22 ACB Rs 35,000 bribe, section officer absconded (Telangana Today 14:33 + The Hindu 14:07 headline, sensitive, no names); HCITI JVR Park flyover soil tests done (Telangana Today 14:17, single, routine). Not opened (typed feed URLs refused; search found only aggregator): The Hindu TG revenue receipts till October. Not eligible: special trains via Vijayawada (10TV/Vaartha 8 Dec). Skipped: YSRCP alleges officials helped NDA in unanimous local polls (The Hindu only; Asianet item is from 6 Nov) - single source; Naidu lunch with farmer family (same Anantapur visit as 11:35 card). Duplicate: USDA Taste of America (seen). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -6928,6 +6928,51 @@
    "url": "https://www.thehansindia.com/tech/aatmanirbhar-bharat-hyderabad-to-get-indias-first-rare-earth-magnet-manufacturing-plant-1150113",
    "d": "2026-12-10",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/2-killed-as-suv-overturns-and-crashes-into-median-in-siddipet-2012509",
+   "d": "2026-12-10",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/speeding-suv-overturns-after-hitting-median-two-killed-in-siddipet-3597583/",
+   "d": "2026-12-10",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/acb-catches-private-assistant-over-bribe-for-building-commencement-orders",
+   "d": "2026-12-10",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/ghmc-town-planning-officer-absconds-after-telangana-acb-apprehends-pa-with-35000-bribe/article71798975.ece",
+   "d": "2026-12-10",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/hciti-steel-flyover-extension-towards-jvr-park-moves-to-next-stage",
+   "d": "2026-12-10",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/railway-department-anounce-special-trains-for-christmas-sankranti-via-vijayawada-cherlapalli-sn-1167342.html",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://vaartha.com/telangana/special-trains-for-festival-rush-south-central-railway/816328/",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-records-moderate-growth-in-revenue-receipts-till-october-end-borrowings-constitute-a-major-chunk/article71798988.ece",
+   "d": "2026-12-10",
+   "w": "notopened"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ananthapuram/chandrababu-naidu-visit-farmer-field-in-anantapur-1584001.html",
+   "d": "2026-12-10",
+   "w": "dup"
   }
  ]
 }
