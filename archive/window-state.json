@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T23:05:00+05:30",
+ "cutoff": "2026-12-11T05:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T21:05:00+05:30/2026-12-07T21:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 6,
-   "late": 6,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 13:05 IST. Feeds 21:21 IST (68/75 ok; 949 uncovered TG/AP, many 'covered' flags stale). add_repo tool not available; used existing clone. Published 6 (all late-found): TGSRTC no free summit bus for men (fact-check, NewsMeter+TeluguPost), Green Data Centres Policy 2027-31 (The Hindu 17:09, read via KhanList copy), CRRI-GVMC/VMRDA MoUs (DC/PTI), TTD staff return Rs 11 lakh jewellery (Andhra Prabha+TTD), Sunnipenta co-op store fire (HMTV), IndiGo Riyadh/Dammam till Dec 31 (Siasat). Duplicate: Rs 10,000 cr El Nino plan (announced 28 Nov, already covered). Skipped: S&P FY28 7.2% (FPJ only updated 11:41, before lookback; ANI not opened), Naidu Anantapur Dec 9 tour (Hans 02:00, before lookback), Tadbund graveyard NH-44 (single source, religious-sensitive). Not opened: SpaceTech 1,500 MSMEs (ratednews refused), AP natural farming award (ratednews refused). Not attempted: district searches, Kurnool-Kitakyushu, School Education MoUs, Ootkur student death, Kadapa Bolero crash (single source)."
-  },
   {
    "window": "2026-12-07T21:35:00+05:30/2026-12-07T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 14:05 IST 10 Dec. Window 22:05-23:05 (no 22:35 state saved). Feeds 22:12 IST (75/77 ok). add_repo tool not available; used existing clone. Published 6: Special TET results Friday (Telangana Today 21:00, single), HC on one-side road widening Garidepally (Deccan Chronicle 21:46, single), Lokesh Rs 33.51 lakh cr investment proposals (Deccan Chronicle 21:35, single, claim), AP Sanjeevani trial at 1,800 centres (IANS 22:21 + The Hindu, confirmed), TTD Vaikunta Dwara arrangements 33 lakh registrations (The Hindu 19:26, single, late), Singareni 22.51 mt Dec-Mar coal plan (The Hindu 21:28 + UNI, confirmed). Skipped: Karnataka Nipah travel advisory for TG areas (only IANS opened with time; Matrix had no time - single source, sensitive health), MONIN Sangareddy plant (inaugurated 9 Dec, pages before lookback), AKSI Aerospace Peddapalli 100 acres (9 Dec - old). Not opened/found fresh: Steel Exchange Vizianagaram (only 7 Dec pages), APPSC hall tickets, Khammam/Bhadradri ganja incineration, Legal Metrology ACB Hanumakonda (only old pages). District searches: Karimnagar/Jagtial, Kurnool/Anantapur/Kadapa, Adilabad/Nizamabad/Nirmal, Khammam/Mahabubnagar/Siddipet (nothing new in window). build_previews index.html/en/hi/te/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-10T23:05:00+05:30/2026-12-11T05:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 2,
+   "sensitive": 3,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Night run; lookback from 15:05 IST 10 Dec. Feeds branch stale (23:15 IST, ~6 h old) – fell back to search; search index returned few fresh TG/AP pages. add_repo tool not available; used existing clone. Published 4: Eisenkot Israel PM (Times of Israel 01:47 + ABC + SBS, confirmed), Sharmila allegation on Jagan/YSR CBI cases (Hans India 02:30 + Telugu360, claim), KTR Nalgonda water-rights charge (Telangana Today 21:34 + Siasat/IANS, claim, late), Apple Kukatpally store (Siasat/Reuters 21:19 + ETV Bharat, late). Skipped: Vizag Stone Fest (only pre-event pages 2 & 8 Dec), Wall Street fall (only 2025 pages found). Not opened/found: Khelo India opening, groundwater levels, Malkajgiri DHEERA, AI leopard images, Khammam 36 kg ganja, Amaravati TDR bonds, Kurnool Nipah. build_previews index/lang/sitemap reverted."
   }
  ],
  "seen": [
@@ -5608,6 +5608,36 @@
    "url": "https://raksha-anirveda.com/telangana-to-allot-100-acres-to-aksi-aerospace-group-for-aerospace-and-defence-manufacturing-factory-in-peddapalli/",
    "d": "2026-12-10",
    "w": "skip"
+  },
+  {
+   "url": "https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu/",
+   "d": "2026-12-11",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/ongole/jagan-dragged-ysrs-name-into-cbi-cases-to-save-himself-alleges-sharmila-1150295",
+   "d": "2026-12-11",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/congress-in-deep-slumber-as-ap-moves-to-divert-telangana-s-water-ktr",
+   "d": "2026-12-11",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/cheering-staff-and-long-waits-as-apple-opens-first-hyderabad-store-3598011/",
+   "d": "2026-12-11",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/international-stone-fest-2026-to-showcase-andhra-pradeshs-mineral-wealth-from-dec-10-13-in-vizag-2011966",
+   "d": "2026-12-11",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/international-stone-fest-to-bring-mining-value-chain-under-one-roof-1147672",
+   "d": "2026-12-11",
+   "w": "skipped"
   }
  ]
 }
