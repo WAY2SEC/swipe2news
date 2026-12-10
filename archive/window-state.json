@@ -1,21 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T12:35:00+05:30",
+ "cutoff": "2026-12-10T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T10:35:00+05:30/2026-12-07T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 0,
-   "updated": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 02:35 IST 7 Dec. Feeds 10:40 IST: only 11/77 feeds ok (all Telugu outlets, Hans, DC, TOI, NIE, PIB and district Google News down) – 323 events, 280 uncovered, 195 TG/AP; 53 uncovered in lookback after seen-filter. add_repo tool not available; used existing clone. Updated 1 (policy §4, _sid kept, moved to top): Invest Telangana summit card -> summit opened, Rs 7 lakh cr investment / 1 lakh jobs target (Asianet/ANI 11:00; ANI 10:37 not opened). Duplicates: Kompally bus overturn (08:30 card), Palnadu six youth car crash (Nagarjuna Sagar 04:02 card), five states ratify women reservation bill (AP Assembly card), Nipah advisory. Old: MH370 search resumes (AP/CP24 6 Dec 20:22 IST). Single source sensitive, not published: Medipally teenager found dead (TT). Not opened: Siasat Amazon stone-instead-of-phone refund (search could not find it), Telangana Today Razorpay (search found only 4 Dec Rs 76.9 cr pages), ANI summit page, Saudi Gazette MH370. District searches (Adilabad/Nirmal/Mancherial, Guntur/Vijayawada, Siddipet/Medak/Sangareddy, Kakinada/Rajahmundry/Eluru, Karimnagar/Warangal/Khammam, Tirupati, Visakhapatnam/Srikakulam, Nalgonda/Suryapet, Kurnool/Anantapur/Kadapa) returned only tag/old pages. World items in list mostly minor/old; not worked."
-  },
   {
    "window": "2026-12-07T11:35:00+05:30/2026-12-07T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 04:05 IST 10 Dec. Feeds 12:23 IST (74/75 ok). add_repo tool not available; used existing clone. Published 2: Vizag Rs 2,200 cr Visakha Realty IT park approval cancelled (NewsMeter 11:08 + Hello Vizag, confirmed); AP AMRIT pharmacies in 18 teaching hospitals via HLL (Andhra Jyothy 11:15, single, routine). Already covered (duplicates): Hyundai R&D (9 Dec), NTPC Green 9 GW MoU (9 Dec clean power story), Khelo India Dec 11 opening (9 Dec), Taste of America/USDA (event 9 Dec), Afghanistan-Pakistan strikes (TT 9 Dec, before lookback). Not opened: Suryapet municipal workers protest (TT) and Osman Sagar GO 111 HC report (Siasat) - fetch permission timeout; APMDC Odisha coal block (TOI via Google News only, bigmint robots). Skipped: Nereducherla bike crash 2 dead (Disha 9 Dec before lookback; V6 Google link not openable). Jagtial last-rites family dispute (The Hindu single, death-related) not published. District searches (Khammam, Nellore, Adilabad/Nirmal, Srikakulam/Vizianagaram, Warangal/Hanumakonda, Kurnool/Nandyal, Mahabubnagar/Nagarkurnool) returned only tag/old pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T12:35:00+05:30/2026-12-10T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 5,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 04:35 IST 10 Dec. Feeds 12:50 IST (74/77 ok). add_repo tool not available; used existing clone. Published 5: TG no fresh Nipah cases, 125 tested (South First 12:44 + TNM, confirmed, sensitive health); Kakinada 18 fishermen held by Odisha, Pawan orders release (Telangana Today 12:49 + Andhra Jyothy + NationPress); Tirupati woman loses Rs 3.06 cr investment fraud (Disha 11:07 + Andhra Jyothy + IndToday; late-found); Banjara Hills flat resold, 9 booked by Punjagutta police (Siasat 09:33 + NewsMeter + DC; late-found, sensitive, no names); Cyclone Kaani Sri Lanka 2,400+ evacuated (AsiaOne/Reuters 08:42 + UkrMedia; world). Duplicates: TG HC Rs 1 lakh costs PIL (= Ammuguda rocks PIL story 10:35), Rajinikanth, Khelo India judo shift. Single source not published: East Godavari lineman electrocuted (Prajasakti only), Mancherial knife attack (HMTV), Mulugu DCC president case (Disha). Not taken this run: India-US trade record (TOI via Google News, search found nothing), AP cabinet outcome pending, Tirupati airport privatisation (search found only Oct items). No district searches this run (feed-driven). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -6764,6 +6763,71 @@
    "url": "https://www.siasat.com/osman-sagar-himayat-sagar-fate-in-balance-as-hc-seeks-go-111-report-3597412/",
    "d": "2026-12-10",
    "w": "not-opened"
+  },
+  {
+   "url": "https://thesouthfirst.com/telangana/no-fresh-nipah-cases-in-telangana-as-testing-tally-rises-to-125-contaminated-toddy-suspected-as-source/",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://www.thenewsminute.com/telangana/telangana-nipah-outbreak-claims-five-lives-nearly-700-under-surveillance",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://telanganatoday.com/pawan-kalyan-orders-measures-to-secure-release-of-18-fishermen-in-odisha-s-custody",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/andhra-fishermen-detained-odisha-pawan-kalyan-suchi-1584260.html",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://www.nationpress.com/national/naidu-orders-18-ap-fishermen-freed-odisha",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/massive-cyber-crime-in-tirupati-607431",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/chittoor/tirupati-online-investment-scam-suchi-1583977.html",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://indtoday.com/tirupati-woman-loses-rs-3-06-crore-in-online-investment-fraud/",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-woman-loses-rs-1-08-cr-as-builder-resells-banjara-hills-flat-3597419/",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/hyderabad-builder-legend-estates-accused-of-re-selling-flat-after-collecting-rs-108-crore-from-buyer-780949",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/buyer-pays-1-cr-flat-sold-to-another-firm-2012485",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://www.asiaone.com/asia/cyclone-kaani-affects-23000-sri-lankans-over-2400-evacuated",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://ukrmedia.news/en/world/cyclone-kaani-sri-lanka-evacuations-floods/",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:05"
   }
  ]
 }
