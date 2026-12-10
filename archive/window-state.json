@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T19:35:00+05:30",
+ "cutoff": "2026-12-10T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T18:35:00+05:30/2026-12-07T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 7,
-   "late": 6,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST. Feeds 18:48 IST (77/77 ok; 999 uncovered TG/AP). add_repo tool not available; used existing clone. Only WebSearch-returned URLs opened. Published 7: Singareni wins Shravanapalli coal block (HMTV 17:52 + Andhra Prabha), Amaravati Sangamam Rs 597.74 cr LOA to KPC Projects (Andhra Jyothy 17:40 + NTV + 10TV), Hyderabad CP reviews Khelo India Youth Games security (HMTV 18:07 + Andhra Jyothy), Nadda reviews Nipah situation (The News Mill/ANI 18:53 + Navbharat Live 19:01; sensitive, no case figures given), drone flown during Global Summit air show (HMTV 16:27 + Mana Telangana 16:38; sensitive, outlets differ on disrupted vs halted - both stated), Kothagudem youth's AI paper for Sydney conference (HMTV 17:04 + Namasthe Telangana 18:35; surname differs between outlets so only given name used), Tesla-SpaceX merger talks called off (CBS 17:56 IST + Reuters via Korea Times). Duplicates: Narketpally bus fire (published 07:35), AP ratification of women's quota/delimitation bills, radio-collared tiger into AP. Skipped as older than lookback: Vizag night food court (first Andhra Jyothy 00:48), cold wave Gundala 12.1 C (Sunday readings, Andhra Jyothy 05:17), CM Anantapur tour 9 Dec (Hans India 02:00). Not opened: Disha Daily drone page (client error); Textile Policy 2.0, Green Data Centres Policy, $1 trillion target still without an openable article. Not attempted: rest of backlog, district searches, other India news."
-  },
   {
    "window": "2026-12-07T19:05:00+05:30/2026-12-07T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 11:05 IST 10 Dec. Feeds 19:16 IST (65/75 ok). add_repo tool not available; used existing clone. Typed feed URLs refused (PROVENANCE_REQUIRED); only search-result URLs opened. Published 3: Anakapalli rare earth processing park / Rs 1 lakh cr policy at Vizag Stone Fest (Deccan Chronicle 19:30, single), AP Cabinet mining valuation 3%->8% on 436 areas, Rs 6,000 cr extra (Andhra Jyothy 16:14, single, late-found), Christmas/Sankranti specials Charlapalli-Kakinada Dec 23 and Vikarabad-Vijayawada Jan 12-19 (Deccan Chronicle 13:00, single, late-found). Skipped: Dhoolpet ganja 3 arrested (Siasat only - single source, sensitive crime), TIME Person of Year Amodei (only feed Google links; search gave 2025 pages). Not found by search: Cherlapalli terminal road BJP protest (The Hindu), AP college fee proposals 2026-29 (The Hindu), Hanamkonda collectorate ACB trap (V6), EAGLE Rs 15 cr OG Kush forfeiture (Hyderabad Mail), Karnataka Nipah screening of TG passengers (DC), SCR Velankanni specials (Hyderabad Mail). No district searches this run (time). check_news trimmed news.json to 60; build_previews index.html/en/hi/te/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-10T19:35:00+05:30/2026-12-10T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 7,
+   "late": 5,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 11:35 IST 10 Dec. Feeds 19:50 IST (74/77 ok). add_repo not called; used existing clone. Published 7: Kondagattu Rs 200 cr four-lane road (Siasat 19:39 + NewsMeter 19:52, confirmed), Metalkraft Rs 400 cr MoU (UNI 17:42, single, late), Lakshmi Kasula Haram procession to Tiruchanoor (UNI 18:34, single, late), Raidurg-JNTU BRTS trial (Telangana Today 18:21 + UNI, confirmed, late), WFI 6-month suspension of Vinesh Phogat (Tribune/PTI 19:51 + Logical Indian + Tribune/ANI, confirmed), Met Office 2027 hottest-year forecast (Guardian via Irish Examiner 17:25 + Yahoo, forecast, late), Canada North Star policy calls India trusted partner (Deccan Herald/PTI 15:59, single, late). Skipped: Nipah Srikakulam/Vizianagaram control room (The Hindu only - single source, sensitive health), TG revenue receipts till Oct (The Hindu not in search results), TG HC Rs 1 lakh PIL costs (The Hindu not in search results; older pages only). Steel Exchange Rs 5,194 cr Vizianagaram plant: search gave only 7 Dec pages - likely already old, not published. Not attempted (time): Nandi Awards Vijayawada Dec 14-15 (search gave old pages), AFA air show, Khanija AI avatar, Resolven data centre (search gave other pages), Khan Sir accident, ChatGPT outage. No district searches this run. check_news trimmed news.json to 60; build_previews index.html/en/hi/te/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -5351,6 +5351,76 @@
   },
   {
    "url": "https://www.siasat.com/three-arrested-for-selling-ganja-in-dhoolpet-1-17-kg-seized-3597920/",
+   "d": "2026-12-10",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/govt-approves-rs-200-cr-four-lane-road-to-kondagattu-temple-3597960/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/top-stories/kondagattu-temples-accident-prone-ghat-road-gets-a-rs-200-crore-safety-upgrade-781027",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/business-economy/business-telangana-metalkraft/272819",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/religion-ap-tiruchanoor-temple-procession/272945",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/brts-evening-trial-run-between-raidurg-and-jntu",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/transport-telangana-brts/272987",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/sports/wrestling-federation-of-india-suspends-vinesh-phogat-for-6-months-comeback-plans-hit-fresh-roadblock/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://thelogicalindian.com/wfi-vinesh-phogat-136833/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.irishexaminer.com/world/arid-41948782.html",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/ahead-of-modis-visit-canada-calls-india-trusted-partner-in-first-foreign-policy-framework-in-over-20-years-4249120",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/canada-calls-india-trusted-partner-in-20-year-policy-framework-3597801/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/nipah-alert-srikakulam-opens-control-room-vizianagaram-readies-isolation-centres/article71798170",
+   "d": "2026-12-10",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-records-moderate-growth-in-revenue-receipts-till-october-end-borrowings-constitute-a-major-",
+   "d": "2026-12-10",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-high-court-imposes-1-lakh-costs-on-pil-petitioner/article71796483.ece",
    "d": "2026-12-10",
    "w": "skipped"
   }
