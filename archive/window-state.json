@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T13:05:00+05:30",
+ "cutoff": "2026-12-10T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T11:35:00+05:30/2026-12-07T12:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 6,
-   "late": 4,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 03:35 IST 7 Dec. Feeds 11:41 IST (75/77 ok; failing: district Adilabad en, Alluri Sitharama Raju en; 2,726 uncovered, 836 TG/AP). add_repo tool not available; used existing clone. Published 6: AP Assembly women's quota resolution (NewsMeter 11:42 + Asianet/ANI), Palnadu tiger enters NSTR (Andhra Prabha 11:35 + AndhraNews9), Rangareddy consumer commission Amazon stone-for-phone refund (Siasat 10:39), NSE new derivatives timings (Telangana Today/IANS 11:17 + FPJ), Razorpay Rs 58 cr breach losses (Telangana Today/IANS 10:20), Pak-US talks Dec 10 (Dawn 05:51 IST + Siasat/PTI). Not opened: Rajnath Singh DRDL facilities (ANI, Newstrack refused) - retry next run. Duplicate: News Minute Revanth six-month infrastructure drive (covered 6 Dec). Many TG/AP events from 09:30-11:41 remain uncovered for next runs (AP automotive hub, AP AEE results, Tirumala constable, AP highway alignment, Vidyavahini portal, Pithapuram land)."
-  },
   {
    "window": "2026-12-07T12:05:00+05:30/2026-12-07T12:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 04:35 IST 10 Dec. Feeds 12:50 IST (74/77 ok). add_repo tool not available; used existing clone. Published 5: TG no fresh Nipah cases, 125 tested (South First 12:44 + TNM, confirmed, sensitive health); Kakinada 18 fishermen held by Odisha, Pawan orders release (Telangana Today 12:49 + Andhra Jyothy + NationPress); Tirupati woman loses Rs 3.06 cr investment fraud (Disha 11:07 + Andhra Jyothy + IndToday; late-found); Banjara Hills flat resold, 9 booked by Punjagutta police (Siasat 09:33 + NewsMeter + DC; late-found, sensitive, no names); Cyclone Kaani Sri Lanka 2,400+ evacuated (AsiaOne/Reuters 08:42 + UkrMedia; world). Duplicates: TG HC Rs 1 lakh costs PIL (= Ammuguda rocks PIL story 10:35), Rajinikanth, Khelo India judo shift. Single source not published: East Godavari lineman electrocuted (Prajasakti only), Mancherial knife attack (HMTV), Mulugu DCC president case (Disha). Not taken this run: India-US trade record (TOI via Google News, search found nothing), AP cabinet outcome pending, Tirupati airport privatisation (search found only Oct items). No district searches this run (feed-driven). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T13:05:00+05:30/2026-12-10T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 05:05 IST 10 Dec. Feeds 13:25 IST (72/75 ok). add_repo tool not available; used existing clone. Published 2: TG-EESL Rs 350 cr solar+BESS MoU (Telangana Today 13:03, single, routine); Kallur (Kurnool) Lokayukta asks Collector to examine cancelling illegal sale deeds (Hans 05:24 + DC, confirmed). Single source not published: Srikakulam Nipah control room / Vizianagaram isolation centres (The Hindu 13:14 only, health scare). Not eligible (published before lookback): President Murmu Hyderabad Dec 18 (DC 7 Dec), Japan-Kurnool eco-town (8 Dec), Anadrone Nellore plant (DC 9 Dec, Hans 04:29), DRDO-BDL Donakonda 1,400 acres (9 Dec; BW not openable), Fed rate hike (US release ~00:30 IST; Siasat 11:01 market piece not openable). Not opened (fetch permission/robots): Siasat Fed piece, BusinessWorld DRDO, V6/Vaartha Google links (special trains, Murmu), DC Wardhannapet Ayyappa accident (search found only 2 Dec item). Skipped: Netanyahu told to vacate office (development of 9 Dec Eisenkot vote card; wait for vote result). District searches: Nalgonda, Nellore returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -6828,6 +6828,46 @@
    "url": "https://ukrmedia.news/en/world/cyclone-kaani-sri-lanka-evacuations-floods/",
    "d": "2026-12-10",
    "w": "2026-12-10T13:05"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-eesl-sign-mou-for-rs-350-crore-solar-and-battery-storage-projects",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/lokayukta-seeks-cancellation-of-illegal-land-registrations-in-kurnool-1149996",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/lokayukta-asks-collector-to-examine-illegal-land-deeds-2012387",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/nipah-alert-srikakulam-opens-control-room-vizianagaram-readies-isolation-centres/article71798170.ece",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/netanyahu-told-to-vacate-pms-office-ahead-of-key-knesset-vote-3597506/",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/narayana-lays-stone-for-anadrone-defence-unit-near-duttalur-in-nellore-district-2012365",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/nellore/nellore-to-be-developed-as-industrial-hub-narayana-1149964",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/japan-to-help-develop-kurnool-as-an-eco-town-2012103",
+   "d": "2026-12-10",
+   "w": "2026-12-10T13:35:00+05:30"
   }
  ]
 }
