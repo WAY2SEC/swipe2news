@@ -182,7 +182,7 @@ Files: news.json, archive/2026-12-10.json
 - photo without verification status (imgver): రాష్ట్రపతి రేసులో లేను: రజినీకాంత్
 - photo without verification status (imgver): ఫరూఖ్‌నగర్ గ్రామాల్లో చిరుత
 - photo without verification status (imgver): బీఆర్ఎస్‌దే భారీ గెలుపు: కేసీఆర్
-- photo without verification status (imgver): నిపాతో ఐదుగురు మృతి
+- 10.12.2026: e/justice-scales used 2× (no similar picture left in the library – consider adding one)
 - 10.12.2026: e/municipal-council-meeting used 3× (no similar picture left in the library – consider adding one)
 - 10.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 10.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
