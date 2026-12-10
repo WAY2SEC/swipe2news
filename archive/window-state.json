@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T21:05:00+05:30",
+ "cutoff": "2026-12-10T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T20:05:00+05:30/2026-12-07T20:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 4,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 12:05 IST. Feeds 20:24 IST (71/75 ok). add_repo tool not available; used existing clone. Feed 'covered' flags stale: Macherla car crash (6 dead) and SMAT final already published earlier today/yesterday - skipped as duplicates. Published 4: Kadapa red sanders 17 arrested (DC/PTI 16:55; V6, Disha), EAGLE/TG SAFE checks 13 chemical units (TT 19:28; Siasat), Rajnath $32.35 bn defence production goal (IANS 17:03; The Hindu), US 23-hour trading (StockAnalysis 18:12). Skipped: Nalgonda private bus fire (UNI 11:43 IST before lookback, day unclear), AP Omicron cases (feed group mismatch, search only 2021 items). Single source/not opened: India rebuts Pakistan Babri remarks (only Outlook opened; communal-sensitive), TTD halts ASI inscription copying (only aggregator opened; Hindu not opened). Not attempted: district searches, Bilkis Bano SC, cold-wave alert, Vandalur tiger."
-  },
   {
    "window": "2026-12-07T20:35:00+05:30/2026-12-07T21:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 12:35 IST 10 Dec. Feeds 20:40 IST (74/77 ok). add_repo tool not available; used existing clone. Typed feed URLs refused (PROVENANCE_REQUIRED); standard search returned old pages, extended search found fresh ones. Published 3: EAGLE Force Rs 15 cr OG Kush asset forfeiture (Siasat 20:39 + NewsMeter + NTV Telugu, confirmed, sensitive), AP rooftop solar proposal for 3.5 lakh BC families (Deccan Chronicle 20:36, single), Centre drops SIM-binding app shutdown plan (Reuters via KELO 20:12 + Business Upturn, single/claim). Skipped: CVR college food poisoning 80 students (Disha only - single source, sensitive health), Vijayawada foreign liquor seizure (Disha 9 Dec 18:11 - before lookback; Prajasakti robots), Ben-Gvir exit/Israel govt vote (Siasat only opened, NPR robots - single source, sensitive politics), HYDRAA deer/TTD Vaikunta/paddy pages found were old (2025, 18 Nov, 6 Dec, 16 Nov). Not found/opened: Shikara Jyothi Srisailam, T-Hub-Kheyti, Margasira utsavalu (The Hindu - only via feed, refused), SETL GScale MoU, Trump-China truce (only 2025 pages), Ganga treaty, Tata Sons RBI. No district searches this run (time). build_previews index.html/en/hi/te/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-10T21:05:00+05:30/2026-12-10T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 6,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 13:05 IST 10 Dec. Window 21:05-22:05 (no 21:35 state saved, so START = last cutoff 21:05). Feeds 21:17 IST (74/75 ok). add_repo tool not available; used existing clone. Published 6: Hyderabad private tanker registration (Telangana Today 19:20 + Siasat + HMTV, confirmed, late), DRF rescues fawn at Nallagandla Lake (Telangana Today 15:56, single, late), MTAR Rs 1,000 cr Telangana MoU (Business Upturn 21:15 + Sahi, confirmed), Amaravati national archery meet Dec 25-Jan 4 (Deccan Chronicle 21:08 + UNI, confirmed), TIME Person of the Year Dario Amodei (ABC News 21:09, single), Trump to extend China trade truce (AP via TT News 20:28 + AFP via Business Recorder, confirmed). Skipped: Legal Metrology inspector ACB trap Hanumakonda (Deccan Chronicle only opened - single source, sensitive crime), Apple Kukatpally store opening (articles 9 Dec / 10 Dec 11:23 - before lookback), Sagarmala 2.0 (cabinet 9 Dec - old), DHEERA self-defence (pages from Sept/Nov - old). Not found by search: TG groundwater Nov (The Hindu), Khammam/Bhadradri ganja incineration (The Hindu), APPSC hall tickets (The Hindu). District searches: Nalgonda, Guntur/Vijayawada (nothing new). build_previews index.html/en/hi/te/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -5488,6 +5488,81 @@
    "url": "https://www.siasat.com/israels-ben-gvir-leaves-office-yair-golan-set-to-take-over-3597972/",
    "d": "2026-12-10",
    "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/private-tanker-registration-mandatory",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-makes-registration-mandatory-for-private-water-tankers-3598052/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/hyderabad-private-water-tanker-registration-mandatory-223446",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/drf-rescues-fawn-from-lake-mud",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://businessupturn.com/business/mtar-technologies-to-invest-rs-1-000-crore-in-telangana-create-5-000-jobs/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.sahi.com/news/mtar-technologies-signs-agreement-with-telangana-government-for-land-allocation",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/amaravati-to-host-national-archery-championship-from-dec-25-2012683",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/sports/sports-ap-archery/272727",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ttnews.com/articles/trump-china-extend-truce",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.brecorder.com/news/40453013/trump-says-expects-to-extend-china-trade-truce",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/inspector-caught-taking-rs-50000-bribe-2012662",
+   "d": "2026-12-10",
+   "w": "single-source"
+  },
+  {
+   "url": "https://dailypioneer.com/india/apple-hyderabad-store-opening-today-heres-what-customers-can-expect",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://t2online.in/tech/tech-news/apple-store-hyderabad--kukatpally-outlet-opens-december-10/2009732",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/700-girl-students-display-self-defence-skills-2001838",
+   "d": "2026-12-10",
+   "w": "old"
   }
  ]
 }
