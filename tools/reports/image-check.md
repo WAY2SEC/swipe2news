@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-10.json
 
-**168 error(s), 9 warning(s)**
+**168 error(s), 10 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-10.json
 
 ## Warnings
 
+- photo without verification status (imgver): యాదగిరిగుట్ట రన్‌కు నమోదు షురూ
 - photo without verification status (imgver): ఆత్మ ఛైర్మన్ శ్రీనివాస్‌కు సన్మానం
 - photo without verification status (imgver): రాష్ట్రపతి రేసులో లేను: రజినీకాంత్
 - photo without verification status (imgver): ఫరూఖ్‌నగర్ గ్రామాల్లో చిరుత
