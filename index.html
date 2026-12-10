@@ -3064,10 +3064,11 @@ async function newsCard(s,mode){
   ctx.fillStyle=AP; ctx.fillRect(0,PIC,W,ins?4:5);
   // 2) brand line – owner 3 Dec 2026 (his IMG_8215 reference): "swipe2news." on the left, "Know More. Scroll Less." on the right,
   //    both centred in the cream band under the orange line (textBaseline 'middle', so nothing ever sits on the photo)
-  { ctx.save(); const top=PIC+(ins?4:5); ctx.fillStyle=CR; ctx.fillRect(0,top,W,BRH-(ins?4:5)); const cy=top+(BRH-(ins?4:5))/2+2; ctx.textBaseline='middle';
-    ctx.font=`800 ${ins?44:52}px ${OU}`; ctx.fillStyle=PLUM; ctx.fillText('swipe2news',BX,cy); const ww=ctx.measureText('swipe2news').width; ctx.fillStyle=AP; ctx.fillText('.',BX+ww,cy);
-    { const pw_=ctx.measureText('.').width; ctx.font=`700 ${ins?16:18}px ${OU}`; ctx.fillStyle=PLUM; ctx.fillText('™',BX+ww+pw_-2,cy-(ins?16:19)); }
-    ctx.font=`700 ${ins?26:30}px ${OU}`; const tg='Know More. Scroll Less.', tw=ctx.measureText(tg).width; ctx.fillStyle=PLUM; ctx.fillText(tg,W-BX-tw,cy);
+  // owner 10 Dec 2026: brand line on the footer's plum colour – white wordmark + ™, gold tagline, same left/right alignment
+  { ctx.save(); const top=PIC+(ins?4:5); ctx.fillStyle='#2A0A24'; ctx.fillRect(0,top,W,BRH-(ins?4:5)); const cy=top+(BRH-(ins?4:5))/2+2; ctx.textBaseline='middle';
+    ctx.font=`800 ${ins?44:52}px ${OU}`; ctx.fillStyle=CR; ctx.fillText('swipe2news',BX,cy); const ww=ctx.measureText('swipe2news').width; ctx.fillStyle=AP; ctx.fillText('.',BX+ww,cy);
+    { const pw_=ctx.measureText('.').width; ctx.font=`700 ${ins?16:18}px ${OU}`; ctx.fillStyle=CR; ctx.fillText('™',BX+ww+pw_-2,cy-(ins?16:19)); }
+    ctx.font=`700 ${ins?26:30}px ${OU}`; const tg='Know More. Scroll Less.', tw=ctx.measureText(tg).width; ctx.fillStyle=AP; ctx.fillText(tg,W-BX-tw,cy);
     ctx.restore(); }
   y=PIC+BRH+16;
   // 3) headline (one line)
