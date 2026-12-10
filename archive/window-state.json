@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T17:35:00+05:30",
+ "cutoff": "2026-12-10T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T16:05:00+05:30/2026-12-07T17:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 12,
-   "published": 6,
-   "late": 4,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 08:05 IST. Feeds 16:13 IST (only 11/77 feeds ok in status.json; 119 uncovered events in lookback, mostly non-local wire items tagged local). add_repo tool not available; used existing clone. The 16:35 run had not saved state, so this window is 16:05-17:05. Published 6: Global Economic Forum in Hyderabad 7-9 June 2027 (TV9 Telugu 16:26 + UNI), Blue Sea Hotel licences suspended by TG SAFE (Siasat 16:12, single - official regulatory action), trauma care at Ramayampet/Toopran CHCs (Telangana Today 16:43, single routine), DRI second preventive detention (Deccan Chronicle 11:45 + Telangana Today + UNI; sensitive, no name), MH370 search resumes (Al Jazeera, page time 03:15 taken as UTC = 08:45 IST; France 24 in srcs), and the 09:05 Bay-of-Bengal weather card UPDATED in place from IMD National Bulletin No. 2 (depression formed, cyclone likely around 9 Dec, no heavy rain warning for India; _sid mzt3xr kept; bulletin header says issued 14:00 IST but body/filename say 08:30 IST - pub set to 14:00). Not opened (fetcher refused feed-list URLs: permission not granted in unattended run): The Hindu x3 (18 startups, June 2027 summit, DRI), Telangana Today fencing medals / berry picking / SpiceJet, France 24 MH370 + UN appeal (robots), BBC SpiceJet, ANI 51 industrial parks, UN News/OCHA $37bn appeal, Munsif Blue Sea. Skipped: BRS leaders vs Rajamouli 'Lake Man' remark and BRS leader on poll promises (political claims, single source). Duplicates: Six killed near Nagarjuna Sagar (published 05:05), AP Assembly ratification/Naidu 1995 recall (published 12:05). Not attempted: most of the backlog, district searches."
-  },
   {
    "window": "2026-12-07T17:05:00+05:30/2026-12-07T17:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 09:05 IST 10 Dec. Feeds 17:12 IST (77/77 ok). add_repo tool not available; used existing clone. Published 4: Toshiba TTDI Rs 737 cr Telangana (Siasat/PTI 15:46 + T&D India + Electrical Mirror, confirmed, late-found), NTPC Green 9 GW MoU with TGREDCO (Angel One 10:42 + SAHI + Business News Today, confirmed, late-found), APTDC 100 eco cottages in tribal areas (10TV 14:15 + DC + Andhra Prabha, confirmed), West Bengal Assembly resolution to rename state Paschimbanga (Oneindia 17:00 + FPJ, confirmed; other-state slot). Duplicate: HLL/AMRIT pharmacies MoU (ETV) already published. Skipped: Sensex fall – no today article found by search. Not attempted (single source or minor): Medak El Nino dry-crop advice (HMTV, searches returned older pages), TG TET last date, SBI RuPay debit charges (search returned only older pages), Hyderabad teacher suicide (V6 only – sensitive single source), Nellore RTC bus (Eenadu only), Vijayawada liquor seizure (Prajasakti only), Jangaon social boycott (HMTV only, sensitive). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T17:35:00+05:30/2026-12-10T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 09:35 IST 10 Dec. Feeds 17:43 IST (75/77 ok). add_repo tool not available; used existing clone. Published 2: Moinabad school bus fire, 40 students safe (Telangana Today 17:59, single, no casualties), Bhu Bharati re-survey boycott threat by licensed surveyors (Telangana Today 16:44, single, claim, late-found; party-link allegation left out). Skipped: Durgam Cheruvu-JNTU bus lane (Hans 7 Dec) and Tiruchanoor Chinna Sesha vahanam (Hans 7 Dec) - before lookback; Steel Exchange Vizianagaram plant - announced 7 Dec. Not found by search: Chandrababu farmer lunch under tree (ETV), Streenidhi AP Rs 12,000 cr target (Eenadu), Tiruchanoor Lakshmi Kasula haram (ETV), Telangana GCC policy (BusinessLine). District searches Nalgonda, Warangal/Hanumakonda, Guntur/Vijayawada, Tirupati, Karimnagar/Peddapalli, Kakinada/Rajahmundry (Telugu), Sangareddy/Medak/Siddipet, Kadapa/Kurnool/Nandyal returned only tag/older pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5188,6 +5188,26 @@
    "url": "https://www.freepressjournal.in/india/west-bengal-assembly-unanimously-passes-resolution-to-rename-state-as-paschimbanga",
    "d": "2026-12-10T17:35:00+05:30",
    "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/school-bus-catches-fire-40-students-safe",
+   "d": "2026-12-10",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/surveyors-boycott-threat-compounds-re-survey-crisis",
+   "d": "2026-12-10",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/durgam-cheruvu-jntu-route-soon-to-get-dedicated-bus-lane-1149075",
+   "d": "2026-12-10",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/goddess-padmavathi-blesses-devotees-on-chinna-sesha-vahanam-as-gopalakrishna-1149153",
+   "d": "2026-12-10",
+   "w": "skip"
   }
  ]
 }
