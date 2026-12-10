@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T12:05:00+05:30",
+ "cutoff": "2026-12-10T12:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T10:05:00+05:30/2026-12-07T10:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 3,
-   "late": 3,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 02:05 IST 7 Dec. Feeds 10:14 IST (77/77 ok; 2,763 uncovered, 869 TG/AP; 910 uncovered in lookback, 253 TG/AP). add_repo tool not available; used existing clone. Published 3: Kohir SI suspended over woman constable's harassment complaint (NT 02:16 + Andhra Jyothy 05:42; sensitive, SI not named, claim; outlets differ on case registration), Amaravati Rs 683 cr six-lane elevated corridor to NH-16 (Oneindia 10:04 + NewsBytes 10:10), Houthi drone hits Riyadh Al Faisaliah Tower (Malay Mail 07:24 IST + Reuters/Media Selangor; sensitive). Old: 10TV SCR 34 Sankranti special trains (6 Dec 19:42). Duplicates: Revanth Rs 10,000 cr works (6 Dec), Gajwel KCR office graffiti (06:35 card), Nipah advisory, Kompally bus. Not found by search: Nalgonda old municipal building fire (HMTV), Guntur 150 e-buses, Sankranti holiday list, Commonwealth wrestling 30 golds, India HDI (PIB). District searches (Karimnagar/Peddapalli, Anantapur/Kadapa, Srikakulam/Vizianagaram, Nizamabad/Kamareddy, Kakinada/Eluru, Mahabubnagar/Wanaparthy, Nalgonda, Sangareddy) returned only tag/old pages. Most lookback events not worked through."
-  },
   {
    "window": "2026-12-07T10:35:00+05:30/2026-12-07T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 03:35 IST 10 Dec. Feeds 11:42 IST (72/77 ok). add_repo tool not available; used existing clone. Published 4: MEIL Rs 10,000 cr EV hub foundation at Sitharampur (Hans 07:00 + Siasat 11:40 + NationPress/CMO, confirmed); Bapatla Operation Trishul 35% drop in crimes against women (The Hindu 11:18 + Hans 05:57, confirmed); Vizag mayor Mukka Sravani oath Dec 16 (TNM 06:05 + NYOOOZ 07:48, confirmed); Colombia president drone attack, 1 killed (Euronews 09:38 IST + Bloomberg/WaPo search results, confirmed; sensitive, world slot, pic logo). Single source: YSRCP collusion allegation in AP unanimous local polls (The Hindu 11:32 only, political allegation). Not opened/not searched this run: Karimnagar 5 private hospitals shut over Nipah (Hans 11:35, not found by search), Telangana cancels medical staff leave (Medical Dialogues), Jagtial 41 Nipah teams (Disha), Seethakka aide land case (Namasthe, single, political crime), Hyderabad scientist Rs 15 cr fraud allegation (Siasat single), JSWIL Ramayapatnam LoA (search found only older Swarajya/IndiaShipping items). No district searches this run (feed-only run). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T12:05:00+05:30/2026-12-10T12:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 04:05 IST 10 Dec. Feeds 12:23 IST (74/75 ok). add_repo tool not available; used existing clone. Published 2: Vizag Rs 2,200 cr Visakha Realty IT park approval cancelled (NewsMeter 11:08 + Hello Vizag, confirmed); AP AMRIT pharmacies in 18 teaching hospitals via HLL (Andhra Jyothy 11:15, single, routine). Already covered (duplicates): Hyundai R&D (9 Dec), NTPC Green 9 GW MoU (9 Dec clean power story), Khelo India Dec 11 opening (9 Dec), Taste of America/USDA (event 9 Dec), Afghanistan-Pakistan strikes (TT 9 Dec, before lookback). Not opened: Suryapet municipal workers protest (TT) and Osman Sagar GO 111 HC report (Siasat) - fetch permission timeout; APMDC Odisha coal block (TOI via Google News only, bigmint robots). Skipped: Nereducherla bike crash 2 dead (Disha 9 Dec before lookback; V6 Google link not openable). Jagtial last-rites family dispute (The Hindu single, death-related) not published. District searches (Khammam, Nellore, Adilabad/Nirmal, Srikakulam/Vizianagaram, Warangal/Hanumakonda, Kurnool/Nandyal, Mahabubnagar/Nagarkurnool) returned only tag/old pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -6729,6 +6729,41 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-accuses-officials-of-colluding-with-nda-to-enforce-unanimous-local-body-elections/article71796257.ece",
    "d": "2026-12-10",
    "w": "single"
+  },
+  {
+   "url": "https://newsmeter.in/tech-startups/2200-cr-vizag-it-park-andhra-revokes-visakha-realtys-project-approval-780990",
+   "d": "2026-12-10",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/ap-amrit-pharmacy-government-hospitals-satyakumar-yadav-suchi-1584253.html",
+   "d": "2026-12-10",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.hellovizag.in/visakhapatnams-rs2200-crore-it-park-project-cancelled-over-execution-delays",
+   "d": "2026-12-10",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/usda-pitch-for-american-ingredients/article71796127.ece",
+   "d": "2026-12-10",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/family-opposes-wife-performing-mans-last-rites-triggers-mild-commotion-in-telanganas-jagtial/article71796978.ece",
+   "d": "2026-12-10",
+   "w": "single"
+  },
+  {
+   "url": "https://telanganatoday.com/suryapet-municipal-workers-protest-at-chairpersons-residence-over-safety-kits",
+   "d": "2026-12-10",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://www.siasat.com/osman-sagar-himayat-sagar-fate-in-balance-as-hc-seeks-go-111-report-3597412/",
+   "d": "2026-12-10",
+   "w": "not-opened"
   }
  ]
 }
