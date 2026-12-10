@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T20:05:00+05:30",
+ "cutoff": "2026-12-10T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T19:05:00+05:30/2026-12-07T19:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 2,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 8,
-   "review": 0,
-   "gaps": "Lookback from 11:05 IST. Feeds 19:15 IST (74/75 ok; 938 uncovered TG/AP). add_repo tool not available; used existing clone. Feed/typed URLs refused by WebFetch (The Hindu, Telangana Today, Siasat, BBC, France 24, UN News); only WebSearch-returned URLs opened, and most newest articles were not yet indexed. Published 2: robot dog worth Rs 20 lakh donated to TTD (TTD official release, date only; time from The Hindu RSS 18:39), Jagan leaves on 12-day London family visit (Visalaandhra 15:56 IST, single routine; The Hindu carries same; CBI-court permission detail left out as not cross-checked). Not opened: Kurnool-Kitakyushu eco-town (Hindu), TTD halts ASI inscription copying (Hindu), Adilabad court attaches offices over land compensation (TT), TG SAFE/EAGLE inspect 13 chemical units (Siasat), TGSRTC no free summit buses for men (NewsMeter), 13 industrial policies/51 parks (NewsMeter/Moneycontrol), Wall Street 23-hour trading, UN $37 bn appeal. Old: $1 trillion by 2034 result found was Dec 2025 (Republic/ANI). Not attempted: district searches."
-  },
   {
    "window": "2026-12-07T19:35:00+05:30/2026-12-07T20:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 11:35 IST 10 Dec. Feeds 19:50 IST (74/77 ok). add_repo not called; used existing clone. Published 7: Kondagattu Rs 200 cr four-lane road (Siasat 19:39 + NewsMeter 19:52, confirmed), Metalkraft Rs 400 cr MoU (UNI 17:42, single, late), Lakshmi Kasula Haram procession to Tiruchanoor (UNI 18:34, single, late), Raidurg-JNTU BRTS trial (Telangana Today 18:21 + UNI, confirmed, late), WFI 6-month suspension of Vinesh Phogat (Tribune/PTI 19:51 + Logical Indian + Tribune/ANI, confirmed), Met Office 2027 hottest-year forecast (Guardian via Irish Examiner 17:25 + Yahoo, forecast, late), Canada North Star policy calls India trusted partner (Deccan Herald/PTI 15:59, single, late). Skipped: Nipah Srikakulam/Vizianagaram control room (The Hindu only - single source, sensitive health), TG revenue receipts till Oct (The Hindu not in search results), TG HC Rs 1 lakh PIL costs (The Hindu not in search results; older pages only). Steel Exchange Rs 5,194 cr Vizianagaram plant: search gave only 7 Dec pages - likely already old, not published. Not attempted (time): Nandi Awards Vijayawada Dec 14-15 (search gave old pages), AFA air show, Khanija AI avatar, Resolven data centre (search gave other pages), Khan Sir accident, ChatGPT outage. No district searches this run. check_news trimmed news.json to 60; build_previews index.html/en/hi/te/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-10T20:05:00+05:30/2026-12-10T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 1,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 12:05 IST 10 Dec. Feeds 20:12 IST (74/77 ok). add_repo tool not available; used existing clone. Published 1: Telangana data centre policy power terms - 10-year tariff rebate Re1/50p per unit, 51% RTC renewable (The Hindu 19:17 via KhanList/Matrix copies, single, late). Skipped as old (published before lookback): AKSI 100 acres Peddapalli MoU (Raksha Anirveda 9 Dec 13:48 IST), Karimnagar 8 convictions (Hans 03:53), Kurnool Lokayukta Kallur deeds (Hans 05:24), Nellore/Prakasam panchayat polls (DC 2 Dec). Not published: Nestle cyberattack (pages from 7-8 Dec), TIME Person of Year (only 2025 pages), ECI Manipur review (other state). Not found by search: BC hostels rooftop solar Sri Sathya Sai (The Hindu), Nizamabad Khelo India TT Dec 13-17 (DC). Already covered: Monin, AMRIT pharmacies, Godavari water tests, Wardhannapet lorry crash. District searches: Khammam, Kurnool, Karimnagar, Nellore/Prakasam, Adilabad/Nirmal/Mancherial, Srikakulam/Vizianagaram. check_news trimmed news.json to 60; build_previews index.html/en/hi/te/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -5423,6 +5423,26 @@
    "url": "https://www.thehindu.com/news/national/telangana/telangana-high-court-imposes-1-lakh-costs-on-pil-petitioner/article71796483.ece",
    "d": "2026-12-10",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-adopts-open-ended-policy-for-power-supply-to-data-centres/article71799392.ece",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://raksha-anirveda.com/telangana-to-allot-100-acres-to-aksi-aerospace-group-for-aerospace-and-defence-manufacturing-factory-in-peddapalli/",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://tmv.in/article/telangana-allots-100-acres-to-aksi-aerospace-for-defence-manufacturing-facility",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/final-phase-of-panchayat-polls-in-nellore-prakasam-today-2009891",
+   "d": "2026-12-10",
+   "w": "old"
   }
  ]
 }
