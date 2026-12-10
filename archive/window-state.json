@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T18:35:00+05:30",
+ "cutoff": "2026-12-10T19:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T17:35:00+05:30/2026-12-07T18:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 4,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 1,
-   "gaps": "Lookback from 09:35 IST. Feeds 17:49 IST (77/77 ok; 962 uncovered TG/AP). add_repo tool not available; used existing clone. Only WebSearch-returned URLs opened. Published 4: GMR to expand Hyderabad airport to 75 million passengers by 2030-32 (Deccan Chronicle/PTI 17:24, single routine; ThePrint Hindi/Bhasha agrees), 18 startups chosen in Telangana Innovation Startup Challenge (NewsMeter 17:13 + ANI via Devdiscourse + UNI), Guntur-Nizampatnam harbour highway 47.7 km alignment approved (Vaartha 12:36 + ap7am + Andhra Pravasi), Wanaparthy Road LC 90A closed 9-12 Dec (HMTV 16:09, single routine). Duplicate: Rajnath defence exports/production figures at summit (already in 14:05 SRIJAN card and 11:35 summit card; outlets differ: Rs 38,424 cr vs about Rs 40,000 cr). Skipped/single source: Nadda Nipah review - PIB release PRID 2346644 not opened, Zee Business and The Statesman pages failed, only an automated summary blog read (sensitive, not published). Review: TTD Koil Alwar Tirumanjanam on 15 Dec (news.tirumala.org, dateline 7 Dec, no time of day on page). Not opened / not found by search: Textile Policy 2.0, Green Data Centres Policy (The Hindu), El Nino Rs 10,000 cr plan (The Hindu), $1 trillion target (DC), AP peak power demand (KNN). Not attempted: rest of backlog, district searches, India/world."
-  },
   {
    "window": "2026-12-07T18:05:00+05:30/2026-12-07T18:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 10:05 IST 10 Dec. Feeds 18:11 IST (74/77 ok). add_repo tool not available; used existing clone. Published 4: Nipah toddy halt in affected districts (Telangana Today 16:13 + Siasat + NewsMeter, confirmed, sensitive-health, late-found), Smriti Irani BJP charge sheet in Mahabubnagar (The Hawk/IANS 18:09 + UNI 17:25, confirmed, claim, sensitive-politics; no govt response reported), AP GSDP 9.8% growth 2025-26 (Telugu360 17:17 + South First, confirmed, late-found), Changi Airport data breach 1.7m passengers (AsiaOne 15:46 IST + Malay Mail + Mothership, confirmed, late-found). Skipped: Kondagattu Rs 200 cr four-lane road (The Hindu original not found; only aggregator copies), AP GSDP FPJ result was Dec 2025 (old). Not found by search: TG Sankranti holidays from Jan 13 (only older-year pages), AP MSME 3-day licences (only older pages). Not attempted: Women trafficking racket Hyderabad (ETV/Vaartha, sensitive), Sensex fall, Kharge 2029 go-alone (single), Gujarat ATS module. check_news archived trimmed stories into archive/2026-12-09.json (already in 12-10) - reverted; build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T18:35:00+05:30/2026-12-10T19:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 10:35 IST 10 Dec. Feeds 18:46 IST (73/77 ok). add_repo tool not available; used existing clone. Typed feed URLs refused by fetch (PROVENANCE_REQUIRED) - only search-result URLs opened. Published 3: Khelo India opening-day traffic curbs at LB Stadium (Siasat 18:38 + NewsMeter 18:21, confirmed), ISB Telangana Climate Atlas - Hyderabad 40C days to nearly double by 2047 (Siasat 17:14, single, forecast, late-found), Heritage Foods Rs 75 cr paneer unit near Tirupati (Business Upturn 17:40, single, late-found). Skipped: Naidu Kuppam tour Dec 11-14 (The Hindu 18:27 not opened; Hans 05:14 and NewsMeter Telugu 08:20 before lookback), GScale Rs 1,000 cr Telangana datacentre MoU (all opened pages from 9 Dec - old, summit pledges already covered), BSNL Lok Adalat Dec 12 (The Hindu not opened; only aggregator copy). Not found by search: Telangana HC certificates-over-dues ruling (Law Trend; search gave only older rulings), consumer court AI roti maker (Livemint; only 6 Dec pages), Hyderabad CP FIT COP 2.0 (DC). Not attempted: Nipah toll five (already reflected), Upasana Pamba Apollo centre (Kerala), KCR remarks/KTR Nalgonda speech (single-source politics), Israel Eisenkot govt (Al Jazeera not opened). No district searches this run (time). check_news trim of archive/2026-12-09.json and build_previews index.html/en/hi/te/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -5278,6 +5278,56 @@
    "url": "https://www.freepressjournal.in/business/andhra-pradesh-exhibiting-a-strong-upward-trend-in-overall-economic-growth-outperforming-the-national-average-cm-naidu",
    "d": "2026-12-10",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/traffic-curbs-at-lb-stadium-for-khelo-india-youth-games-inauguration-3597900/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/khelo-india-games-opening-ceremony-to-affect-traffic-around-lb-stadium-plan-before-you-travel-781024",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-to-see-twice-as-many-days-above-40-degrees-in-two-decades-3597829/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://businessupturn.com/business/heritage-foods-inaugurates-new-paneer-production-facility-with-rs-75-crore-investment/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/officials-gear-up-for-naidus-four-day-kuppam-tour-from-december-11/article71799604.ece",
+   "d": "2026-12-10",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/cm-naidu-to-visit-kuppam-from-december-11-1149990",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/andhra-pradesh/ap-cm-chandrababu-naidu-to-visit-kuppam-for-4-days-from-tomorrow-780978",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://www.equitybulls.com/news/380414/setl-s-subsidiary-gscale-energy-signs-mou-government",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://www.sahi.com/news/standard-engineering-s-gscale-signs-1-000-crore-telangana-mou-for-ai-datacenter-manufacturing",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/bsnl-subscribers-can-settle-dues-at-national-lok-adalat-on-december-12/article71799596.ece",
+   "d": "2026-12-10",
+   "w": "not-opened"
   }
  ]
 }
