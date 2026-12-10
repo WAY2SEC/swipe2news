@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T19:05:00+05:30",
+ "cutoff": "2026-12-10T19:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T18:05:00+05:30/2026-12-07T18:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 3,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 10:05 IST. Feeds 18:15 IST (71/75 ok; 874 uncovered TG/AP, many already covered under other wording). add_repo tool not available; used existing clone. Only WebSearch-returned URLs opened. Published 3: TTD Koil Alwar Tirumanjanam 15 Dec / VIP break darshans cancelled (10TV 16:17 + TTD official + NT News + Vaartha; Ashtadala seva date differs between outlets, so no date given), Steel Exchange India Rs 5,194 cr green steel plant at Sreerampuram, Vizianagaram (Business Standard 15:59, single routine), fact check: no 80% challan discount at 12 Dec Lok Adalat (NewsMeter 17:58, quotes Joint CP Traffic + TSLSA; lbl misleading). Duplicate: Rs 10,000 cr El Nino plan (NewsMeter 18:04 restates plan already published 24 Nov). Skipped: Nadda Nipah review (PIB PRID 2346644 still not opened; only automated blog + IANS pre-review copy - sensitive), CRRI-GVMC/VMRDA MoUs (DC/PTI 18:03 says MoUs entered but also that formal signing is due within the week - unclear), Kadapa red sanders 17 arrested (DC only, sensitive), Triphos Rs 500 cr BESS MoU (signing date unclear), Textile Policy 2.0 / Green Data Centres Policy (no openable article found). Not attempted: district searches, India/world."
-  },
   {
    "window": "2026-12-07T18:35:00+05:30/2026-12-07T19:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 10:35 IST 10 Dec. Feeds 18:46 IST (73/77 ok). add_repo tool not available; used existing clone. Typed feed URLs refused by fetch (PROVENANCE_REQUIRED) - only search-result URLs opened. Published 3: Khelo India opening-day traffic curbs at LB Stadium (Siasat 18:38 + NewsMeter 18:21, confirmed), ISB Telangana Climate Atlas - Hyderabad 40C days to nearly double by 2047 (Siasat 17:14, single, forecast, late-found), Heritage Foods Rs 75 cr paneer unit near Tirupati (Business Upturn 17:40, single, late-found). Skipped: Naidu Kuppam tour Dec 11-14 (The Hindu 18:27 not opened; Hans 05:14 and NewsMeter Telugu 08:20 before lookback), GScale Rs 1,000 cr Telangana datacentre MoU (all opened pages from 9 Dec - old, summit pledges already covered), BSNL Lok Adalat Dec 12 (The Hindu not opened; only aggregator copy). Not found by search: Telangana HC certificates-over-dues ruling (Law Trend; search gave only older rulings), consumer court AI roti maker (Livemint; only 6 Dec pages), Hyderabad CP FIT COP 2.0 (DC). Not attempted: Nipah toll five (already reflected), Upasana Pamba Apollo centre (Kerala), KCR remarks/KTR Nalgonda speech (single-source politics), Israel Eisenkot govt (Al Jazeera not opened). No district searches this run (time). check_news trim of archive/2026-12-09.json and build_previews index.html/en/hi/te/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-10T19:05:00+05:30/2026-12-10T19:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 11:05 IST 10 Dec. Feeds 19:16 IST (65/75 ok). add_repo tool not available; used existing clone. Typed feed URLs refused (PROVENANCE_REQUIRED); only search-result URLs opened. Published 3: Anakapalli rare earth processing park / Rs 1 lakh cr policy at Vizag Stone Fest (Deccan Chronicle 19:30, single), AP Cabinet mining valuation 3%->8% on 436 areas, Rs 6,000 cr extra (Andhra Jyothy 16:14, single, late-found), Christmas/Sankranti specials Charlapalli-Kakinada Dec 23 and Vikarabad-Vijayawada Jan 12-19 (Deccan Chronicle 13:00, single, late-found). Skipped: Dhoolpet ganja 3 arrested (Siasat only - single source, sensitive crime), TIME Person of Year Amodei (only feed Google links; search gave 2025 pages). Not found by search: Cherlapalli terminal road BJP protest (The Hindu), AP college fee proposals 2026-29 (The Hindu), Hanamkonda collectorate ACB trap (V6), EAGLE Rs 15 cr OG Kush forfeiture (Hyderabad Mail), Karnataka Nipah screening of TG passengers (DC), SCR Velankanni specials (Hyderabad Mail). No district searches this run (time). check_news trimmed news.json to 60; build_previews index.html/en/hi/te/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -5328,6 +5328,31 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/bsnl-subscribers-can-settle-dues-at-national-lok-adalat-on-december-12/article71799596.ece",
    "d": "2026-12-10",
    "w": "not-opened"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-eyes-rs-6000-crore-from-mining-by-202829-2012647",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/ap-cabinet-mining-reforms-bay-tech-city-sanjeevani-suchi-1584299.html",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/indian-railways-to-run-34-special-trains-for-christmas-new-year-and-sankranti-2012548",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-cabinet-clears-special-valuation-mechanism-eyes-additional-6000-crore-mining-revenue/article71799486.ece",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/three-arrested-for-selling-ganja-in-dhoolpet-1-17-kg-seized-3597920/",
+   "d": "2026-12-10",
+   "w": "skipped"
   }
  ]
 }
