@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T07:05:00+05:30",
+ "cutoff": "2026-12-10T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T05:35:00+05:30/2026-12-07T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 7,
-   "review": 0,
-   "gaps": "Lookback from 21:35 IST. Feeds 05:44 IST (77/77 ok; 2,823 uncovered, 920 TG/AP; 717 uncovered in lookback, 187 TG/AP). add_repo tool not available; used existing clone. Published 1 (fact): single-name ration cards left out of Indiramma life insurance (Deccan Chronicle 01:17, single, no private person named). Duplicate: Global Summit opening preview (Siasat 22:16; 13 policies/51 parks already published). Skipped as old (pages dated before lookback): AP-TG Sagar water row/KRMB Dec 7 meet (DC 5 Dec), Indiramma one cover per card (DC 21 Nov), EV/battery investments (DC 5 Dec), Adilabad cold wave (DC 20 Nov), Ponguleti Davos platform (DC 30 Nov), Karimnagar dumping yard (DC 10 Nov), AP Cabinet Rs 36,000 cr (Hans 28 Nov). Not opened: DC KRMB panel meet page (fetch refused). Not found by search: Rayalaseema automotive hub (News18 Telugu), KRMB AP stand (TOI), Bhadradri DPRO surrender (Hindu), Karimnagar dumping yard blame game (DC), Adilabad cold winds (Andhra Jyothy), Home Guards day (Sakshi), Medak organ donation (Telangana Today). District searches not run (feed list used)."
-  },
   {
    "window": "2026-12-07T06:05:00+05:30/2026-12-07T06:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 22:05 IST 9 Dec. Window 06:05-07:05 (06:35 run did not save state). Feeds 06:17 IST (74/75 ok). add_repo tool not available; used existing clone. Feed Google-News links not openable and search surfaced few in-window pages. Published 1: NJORT says Nipah under control after review with Health Minister (TT 23:35 + South First 23:14 + NewsMill/ANI 05:02, confirmed, sensitive-health). Duplicates: BRS Vijay Diwas (=KCR/KTR Dec 9 cards), Hans CM follows NJORT advice (=CM Nipah cards), TT Nipah toll five (=state bulletin card). Skipped: Konatham Dileep remand/IFF (published 9 Dec before window, arrest card exists), ANI Nipah (fetch refused). Old on search (before lookback): Steel Exchange Rs 5,194 cr (7 Dec), NH-216H Rs 694 cr (3 Dec), SMAT final (6 Dec), Srikakulam mayor, Hans Jagtial/Karimnagar Nipah (7 Dec), Azharuddin invest (6 Dec). Not found by search: TOI Jagtial/Karimnagar restrictions, APMDC Odisha coal block, Tieramet Rs 428 cr, PTDC cottages, Sadasivanagar lorry crash, Eluru crop compensation, Adani DC fire Shadnagar, TGTET edit window, TD deputy mayor posts, Hyderabad patent fraud. District searches: Nalgonda/Khammam/Warangal, Visakhapatnam/Tirupati/Nellore (few results). build_previews touched index.html/en/hi/te/sitemap.xml - reverted. EN headline shortened to fit one line."
+  },
+  {
+   "window": "2026-12-10T07:05:00+05:30/2026-12-10T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 23:05 IST 9 Dec. Window 07:05-08:05 (07:35 run did not save state). Feeds 07:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: Revanth leaves for CWC meet (DC 00:36 + Hans 02:18, confirmed); Karnataka Nipah advisory, border districts (Oneindia 00:01 + DC 20:28, confirmed, sensitive-health; minister name omitted - Oneindia names UT Khader, unverified). Old on fetch (before lookback): Davos-style forum June 2027 (7-8 Dec), Indiramma insurance Dec 18 (21/27 Nov), Stone Fest Vizag Dec 10-13 (DC 22:47 9 Dec, 18 min before lookback; TMV 9 Dec), Apple Kukatpally store (9 Dec midday). Not found by search: AP 10-member Nipah panel (TOI), Etikoppaka award (Hans/TOI), Cyberabad Dec 31 permission, Guntur Rs 405 cr flood plan, DRDO BDL 1,400 acres, Naidu Anantapur Rs 3,233 cr, Jindal WtE Guntur, NABARD REZ, Samata Express engine, SI prelim key, yellowfin toadfish, Rubio G20 trade, Fed hike (only Sept/aggregator results). District searches: Nalgonda, Kurnool (no fresh results). build_previews touched index.html/en/hi/te/sitemap.xml - reverted. rotate_pics first gave Karnataka card armed-forces picture (word 'border'); reworded, now primary-health-centre."
   }
  ],
  "seen": [
@@ -6424,6 +6424,46 @@
    "url": "https://www.aninews.in/news/national/general-news/telangana-reports-five-deaths-amid-nipah-virus-surveillance-two-suspected-deaths-in-jagtial-yet-to-be-confirmed20261210045927/",
    "d": "2026-12-10",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/revanth-reddy-leaves-for-delhi-to-attend-cwc-meeting-2012467",
+   "d": "2026-12-10",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/revanth-reddy-leaves-for-delhi-cwc-meet-1149899",
+   "d": "2026-12-10",
+   "w": "p"
+  },
+  {
+   "url": "https://www.oneindia.com/bengaluru/karnataka-issues-public-health-advisory-on-nipah-urges-people-not-to-panic-8284607.html",
+   "d": "2026-12-10",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-health-dept-issues-nipah-advisory-asks-public-to-avoid-bat-bitten-fruits-toddy-2012346",
+   "d": "2026-12-10",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-to-host-davos-style-global-economic-forum-in-june-2027-cm-2011801",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/eligible-families-urged-to-enrol-for-indiramma-family-insurance-by-december-18-1146300",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/international-stone-fest-in-vizag-from-today-2012397",
+   "d": "2026-12-10",
+   "w": "old"
+  },
+  {
+   "url": "https://www.apple.com/in/newsroom/2026/12/apple-kukatpally-opens-in-hyderabad-this-thursday-december-10/",
+   "d": "2026-12-10",
+   "w": "old"
   }
  ]
 }
