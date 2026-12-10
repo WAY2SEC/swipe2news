@@ -181,10 +181,10 @@ Files: news.json, archive/2026-12-10.json
 - photo without verification status (imgver): ఆత్మ ఛైర్మన్ శ్రీనివాస్‌కు సన్మానం
 - photo without verification status (imgver): రాష్ట్రపతి రేసులో లేను: రజినీకాంత్
 - photo without verification status (imgver): ఫరూఖ్‌నగర్ గ్రామాల్లో చిరుత
+- 10.12.2026: e/municipal-council-meeting used 4× (no similar picture left in the library – consider adding one)
 - 10.12.2026: e/food-manufacturing used 5× (no similar picture left in the library – consider adding one)
 - 10.12.2026: e/scientific-research used 3× (no similar picture left in the library – consider adding one)
 - 10.12.2026: e/justice-scales used 2× (no similar picture left in the library – consider adding one)
-- 10.12.2026: e/municipal-council-meeting used 3× (no similar picture left in the library – consider adding one)
 - 10.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
