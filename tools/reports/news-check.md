@@ -1,9 +1,8 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 85 to fix · 0 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (1 older ones stay in archive/) so phones load it fast
+## news.json: 60 stories · 84 to fix · 0 to look at · 0 fixed automatically
 - ERROR: #1 "రాష్ట్రపతి రేసులో లేను: రజినీకాంత్": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #1 "రాష్ట్రపతి రేసులో లేను: రజినీకాంత్": en headline "Rajinikanth denies President talk" is too long for ONE line (370px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
+- ERROR: #1 "రాష్ట్రపతి రేసులో లేను: రజినీకాంత్": en headline "Rajinikanth: No President bid" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #1 "రాష్ట్రపతి రేసులో లేను: రజినీకాంత్": hi headline "राष्ट्रपति दौड़ में नहीं: रजनीकांत" is too long for ONE line (374px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "సీతారాంపూర్‌లో మేఘా ఈవీ హబ్": en headline "MEIL starts ₹10,000 cr EV hub" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #3 "బాపట్లలో తగ్గిన మహిళలపై నేరాలు": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
@@ -86,13 +85,12 @@
 - ERROR: #60 "ఆరోగ్య శాఖ అర్జీలకు ఏఐ పోర్టల్": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #60 "ఆరోగ్య శాఖ అర్జీలకు ఏఐ పోర్టల్": en headline "AP health dept gets AI portal" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #60 "ఆరోగ్య శాఖ అర్జీలకు ఏఐ పోర్టల్": hi headline "आंध्र स्वास्थ्य विभाग का एआई पोर्टल" is too long for ONE line (385px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "కొప్రా మద్దతు ధర పెంచిన కేంద్రం": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 6 story(ies), e.g. "అనంతపురంలో కొత్త పరిశ్రమలు". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
 ## archive/2026-12-10.json: 34 stories · 51 to fix · 0 to look at · 0 fixed automatically
 - ERROR: #1 "రాష్ట్రపతి రేసులో లేను: రజినీకాంత్": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #1 "రాష్ట్రపతి రేసులో లేను: రజినీకాంత్": en headline "Rajinikanth denies President talk" is too long for ONE line (370px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
+- ERROR: #1 "రాష్ట్రపతి రేసులో లేను: రజినీకాంత్": en headline "Rajinikanth: No President bid" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #1 "రాష్ట్రపతి రేసులో లేను: రజినీకాంత్": hi headline "राष्ट्रपति दौड़ में नहीं: रजनीकांत" is too long for ONE line (374px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #2 "సీతారాంపూర్‌లో మేఘా ఈవీ హబ్": en headline "MEIL starts ₹10,000 cr EV hub" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #3 "బాపట్లలో తగ్గిన మహిళలపై నేరాలు": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
