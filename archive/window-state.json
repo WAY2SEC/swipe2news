@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T11:05:00+05:30",
+ "cutoff": "2026-12-10T11:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T09:05:00+05:30/2026-12-07T09:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 6,
-   "late": 4,
-   "sensitive": 1,
-   "corrected": 1,
-   "duplicates": 4,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 01:05 IST 7 Dec. Feeds 09:19 IST (75/75 ok; 2,716 uncovered, 806 TG/AP; ~824 uncovered in lookback). add_repo tool not available; used existing clone. Published 6: Invest Telangana summit opens today, Rajnath to inaugurate (Asianet/ANI 09:30 + News Mill), Simhachalam Rs 500 Uttaradwara tickets Dec 20 (Hans 07:26), Sathupalli Nasha Mukt walk from Dec 15 (Hans 02:25), Bhadrachalam bus stand works for Pushkaralu (Hans 02:22), IRGC claims tanker blast near Hormuz (TT/IANS 08:38 + Hans + tafs, claim), Trump demands giant Fed cut (Al Jazeera, single). Corrected 1: Nagarjuna Sagar crash toll 5 -> 6 (V6, NT, Andhra Jyothy). Single source not published: Mailardevpally phone-snatching knife attack (Telangana Today 08:59 only). Conflict for owner: TGSRTC free summit buses - AJ/GoodReturns/TV9 say free for men on 140 Future City buses Dec 7-13; Telugu Post fact-check (09:03) quotes Miyapur depot manager: not free, ~100 buses, normal fares; Disha says TGSRTC denied (not opened). 5 Dec card 'Free buses to Global Summit' not changed. Duplicates: Nipah Jagtial samples (Siasat/DC/Hans; covered by 6 Dec card), AP first to ratify twin bills (09:05 AP Assembly card), passport fraud (published 6 Dec), Neuland subsidy (seen 4 Dec). Not opened: The Hindu Sridhar Babu semiconductor (fetch refused), Siasat/NBC Trump Fed, Disha. District searches: Kurnool, Warangal, Visakhapatnam, Tirupati, Khammam/Bhadradri, Nellore/Ongole, Mahabubnagar/Nalgonda, Nizamabad (few in-window results). Most lookback events not worked through."
-  },
   {
    "window": "2026-12-07T09:35:00+05:30/2026-12-07T10:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1302,6 +1289,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 02:35 IST 10 Dec. Feeds 10:42 IST (76/77 ok). add_repo tool not available; used existing clone. Published 3: SpiceJet BSE trading halt (Business Standard 10:03 + Business Today + Reuters, confirmed); Farooqnagar leopard leaves NRSC campus (Telangana Today 10:07, single, routine); Kohli lands in Vizag, 1st ODI Dec 13 (CricTracker 10:55, single). Duplicates: Nallamala tiger (published 05:05), Khelo India Youth Games (9 Dec), Hyundai R&D (9 Dec), Avakaya festival (06:05), Nipah updates (many). Old on fetch: Bharat Dynamics 1,400 acres (Informist Oct 2025), DRDO Puttaparthi (Gulte May 2026). Not opened: AP judicial preview act repeal (ap7am 4xx; ETV/Andhrajyothy Google links), AP Group-2 deadline (TV9 not found), Harvard campus/NTPC Green MoU (not searched again). Skipped: Fed hike (published ~00:30 IST, before lookback), Israel Knesset vote (result pending; 9 Dec card exists), Punjab MLA jail suicide (other state, sensitive, single opened none). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T11:05:00+05:30/2026-12-10T11:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 03:05 IST 10 Dec. Feeds 11:10 IST (75/77 ok). add_repo tool not available; used existing clone. Published 2: Naidu launches Rs 3,233 cr industrial projects in Anantapur/Sri Sathya Sai (The Hindu 10:57 + UNI, confirmed; follow-up to 8 Dec preview card); Punjab AAP MLA dies in Amritsar jail (The Week 11:06 + Daily Excelsior + NewsDrum, confirmed; sensitive, name and method omitted per suicide rule; other-state slot). Old on fetch: Telangana Climate Atlas 51 mandals (DC/TT/PSU 9 Dec; published 9 Dec 12:35), Murmu Hyderabad Dec 18 (DC 7 Dec), Anadrone Rs 275 cr Nellore plant (DC 7 Dec, published 8 Dec), Tirupati airport PPP (Oneindia 10:44 rehash of Sept/Oct PPPAC news; bid status unclear - skipped). Not found by search: Kohir 11.6C (Andhrajyothy), Suryapet municipal workers protest (HMTV), Aurobindo FDA unit (Business Upturn), Laxmi Prasad SpiceJet bid, Puri-Tirupati Vande Bharat sleeper, CRDA 17,000 women training (ETV), Srikalahasti jatara (ETV). ThePrint refused (JS check). Skipped: Rajinikanth President-post reaction (celebrity), Fed hike (before lookback). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -6679,6 +6679,21 @@
    "url": "https://www.ap7am.com/en/91187/ap-government-repeals-judicial-preview-act",
    "d": "2026-12-10",
    "w": "2026-12-10T11:05"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-launches-3233-crore-industrial-projects-in-anantapur-sri-sathya-sai-districts/article71795831.ece",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.theweek.in/news/india/2026/12/10/aap-mla-punjab-minister-laljit-singh-bhullar-dies-by-suicide.html",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/andhra-pradesh/centre-plans-to-invite-bids-for-tirupati-and-trichy-airport-privatisation-invites-bids-details-he-518553.html",
+   "d": "2026-12-10",
+   "w": "skipped"
   }
  ]
 }
