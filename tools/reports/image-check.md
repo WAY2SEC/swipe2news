@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-10.json
 
-**168 error(s), 10 warning(s)**
+**168 error(s), 9 warning(s)**
 
 ## Errors
 
@@ -183,7 +183,6 @@ Files: news.json, archive/2026-12-10.json
 - photo without verification status (imgver): ఫరూఖ్‌నగర్ గ్రామాల్లో చిరుత
 - photo without verification status (imgver): బీఆర్ఎస్‌దే భారీ గెలుపు: కేసీఆర్
 - photo without verification status (imgver): నిపాతో ఐదుగురు మృతి
-- photo without verification status (imgver): నిపా కట్టడికి సీఎం కఠిన ఆదేశాలు
 - 10.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 10.12.2026: e/food-manufacturing used 3× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
