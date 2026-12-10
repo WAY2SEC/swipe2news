@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-10T18:05:00+05:30",
+ "cutoff": "2026-12-10T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-07T17:05:00+05:30/2026-12-07T17:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 3,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 09:05 IST. Feeds 17:19 IST (74/75 ok; 895 uncovered TG/AP). add_repo tool not available; used existing clone. Feed-list URLs refused by the fetcher (permission not granted in unattended run); only WebSearch-returned URLs opened. Published 3: Invest Telangana summit day 1 Rs 1.35 lakh crore proposals (NTV Telugu 16:50 + Telugu Post), LB Nagar car fire near Kamineni Hospital, no injuries (Telangana Today 16:31 + Siasat + NT News), AP Council unanimously passes women's reservation amendment bill (NT News 15:56 + 10TV). Duplicates: Narketpally bus fire (07:35), Nagarjuna Sagar ghat crash (05:05), KCR Gajwel office graffiti (06:35), Adilabad court attachment (15:05). Skipped: Nadda Nipah review (only News Mill + a blog summary of the PIB release read; PIB itself not opened - sensitive, left for next run), BRS vs Rajamouli remark (political, single). Not opened: The Hindu green data centre policy, UN $37bn appeal, BBC Zelensky / 23-hour Wall Street trading. Not attempted: textile/footwear/AVGC policy details, Cyberabad encroachments (6 Dec), district searches."
-  },
   {
    "window": "2026-12-07T17:35:00+05:30/2026-12-07T18:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 09:35 IST 10 Dec. Feeds 17:43 IST (75/77 ok). add_repo tool not available; used existing clone. Published 2: Moinabad school bus fire, 40 students safe (Telangana Today 17:59, single, no casualties), Bhu Bharati re-survey boycott threat by licensed surveyors (Telangana Today 16:44, single, claim, late-found; party-link allegation left out). Skipped: Durgam Cheruvu-JNTU bus lane (Hans 7 Dec) and Tiruchanoor Chinna Sesha vahanam (Hans 7 Dec) - before lookback; Steel Exchange Vizianagaram plant - announced 7 Dec. Not found by search: Chandrababu farmer lunch under tree (ETV), Streenidhi AP Rs 12,000 cr target (Eenadu), Tiruchanoor Lakshmi Kasula haram (ETV), Telangana GCC policy (BusinessLine). District searches Nalgonda, Warangal/Hanumakonda, Guntur/Vijayawada, Tirupati, Karimnagar/Peddapalli, Kakinada/Rajahmundry (Telugu), Sangareddy/Medak/Siddipet, Kadapa/Kurnool/Nandyal returned only tag/older pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-10T18:05:00+05:30/2026-12-10T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 3,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 10:05 IST 10 Dec. Feeds 18:11 IST (74/77 ok). add_repo tool not available; used existing clone. Published 4: Nipah toddy halt in affected districts (Telangana Today 16:13 + Siasat + NewsMeter, confirmed, sensitive-health, late-found), Smriti Irani BJP charge sheet in Mahabubnagar (The Hawk/IANS 18:09 + UNI 17:25, confirmed, claim, sensitive-politics; no govt response reported), AP GSDP 9.8% growth 2025-26 (Telugu360 17:17 + South First, confirmed, late-found), Changi Airport data breach 1.7m passengers (AsiaOne 15:46 IST + Malay Mail + Mothership, confirmed, late-found). Skipped: Kondagattu Rs 200 cr four-lane road (The Hindu original not found; only aggregator copies), AP GSDP FPJ result was Dec 2025 (old). Not found by search: TG Sankranti holidays from Jan 13 (only older-year pages), AP MSME 3-day licences (only older pages). Not attempted: Women trafficking racket Hyderabad (ETV/Vaartha, sensitive), Sensex fall, Kharge 2029 go-alone (single), Gujarat ATS module. check_news archived trimmed stories into archive/2026-12-09.json (already in 12-10) - reverted; build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5208,6 +5208,76 @@
    "url": "https://www.thehansindia.com/news/cities/tirupathi/goddess-padmavathi-blesses-devotees-on-chinna-sesha-vahanam-as-gopalakrishna-1149153",
    "d": "2026-12-10",
    "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/toddy-sale-suspended-in-nipah-districts",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/nipah-virus-in-telangana-govt-imposes-temporary-ban-on-toddy-sale-3597803/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/top-stories/5-nipah-deaths-in-telangana-govt-temporarily-suspends-palm-toddy-collection-and-sale-781009",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://hyderabadmail.com/telangana-nipah-outbreak-five-deaths-toddy-ban-jagtial-karimnagar/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehawk.in/news/states-and-uts/telangana/congress-govt-in-telangana-disregarded-all-promises-smriti-irani",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/politics-telangana-smriti-irani/272780",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://english.punjabkesari.com/india/congress-government-in-telangana-disregarded-all-promises-smriti-irani",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.telugu360.com/te/cm-chandrababu-naidu-announced-aps-2025-26-gsdp/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://thesouthfirst.com/telugu/news-updates/ap-gsdp-growth-exceeds-national-average-chandrababu-naidu-swarna-andhra-2047-target/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.asiaone.com/singapore/changi-airport-cybersecurity-incident-passenger-data",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://www.malaymail.com/news/singapore/2026/12/10/singapore-changi-airport-data-breach-exposes-passport-details-of-17-million-passengers/246737",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://mothership.sg/2026/12/changi-airport-group-cybersecurity/",
+   "d": "2026-12-10",
+   "w": "published"
+  },
+  {
+   "url": "https://web.matrixnews.in/news/kfq7ycr235m3y/telangana-plans-200-crore-four-lane-road-to-kondagattu-temple",
+   "d": "2026-12-10",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.freepressjournal.in/business/andhra-pradesh-exhibiting-a-strong-upward-trend-in-overall-economic-growth-outperforming-the-national-average-cm-naidu",
+   "d": "2026-12-10",
+   "w": "skipped"
   }
  ]
 }
