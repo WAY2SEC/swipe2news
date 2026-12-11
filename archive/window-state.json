@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-11T14:35:00+05:30",
+ "cutoff": "2026-12-11T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-08T12:35:00+05:30/2026-12-08T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 04:35 IST 8 Dec. Feeds 12:46 IST (76/77 ok; 1123 uncovered in lookback). add_repo tool not available; used existing clone. Published 1: Pochampally Ikat-Eri silk MoU (NationPress 10:46 + The Hindu 12:08 via KhanList relay). Skipped: APPSC DIET 160 posts (HT 09:05 not opened; only Oct pages found), Mike Waltz press secretary (named 5 Dec, stale), Telangana summit Rs 5.75 lakh cr (MillenniumPost page is Dec 2025, stale). Not opened: The Hindu Eri silk & grassroots innovation, Siasat Union Bank (PROVENANCE_REQUIRED on feed URLs not returned by search); Vizag MV Maa museum, Khammam seed fairs, Nizamabad panchayat buildings (Google News links only, not found by search). Town/district searches returned only tag pages."
-  },
   {
    "window": "2026-12-08T13:05:00+05:30/2026-12-08T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 06:05 IST 11 Dec. Feeds 14:14 IST (74 ok). add_repo tool not available; used existing clone. Published 4: Chaitanyapuri Class X student death after alleged sit-up punishment (Telangana Today 14:04 + NTV Telugu 14:10, sensitive, school/student not named, lbl claim), Dubai-Hyderabad fares up 3-4x (Siasat 14:05, single routine), Cyberabad police arrest showroom robbery accused at MP wedding procession (Siasat/TOI 12:12, accused not named), Thai PM survives no-confidence vote (Al Jazeera 08:55 + Arab News/AFP). Duplicates: water tanker registration, SIM-binding change, cash-for-vote verdict reserved (all published 10 Dec). Not opened: The Hindu CPI(M) price-rise protests (only aggregator copies in search), Nagole missing boys HC SIT order (Andhra Jyothy/Mana Telangana, Google News links only), AP crop support prices (Oneindia/Samayam, Google News only), SECI-Telangana MoU. District searches (Nizamabad, Kurnool, Srikakulam, Khammam, Adilabad, Anantapur) gave only tag/old pages. build_previews index/lang/sitemap reverted; imagecheck errors are pre-existing credits.json items."
+  },
+  {
+   "window": "2026-12-11T14:35:00+05:30/2026-12-11T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 5,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 06:35 IST 11 Dec. Feeds 14:48 IST (71/77 ok). add_repo tool not available; used existing clone. Published 5: AP kharif MSPs by Atchannaidu (10TV 14:24 + Disha + NewsBytes), NRSC leopard roaming reports false / AI-image cases (Siasat 14:19, single routine), Komatireddy 0.305 TMC Sagar water to Brahmanavellemla for Nalgonda (Deccan Chronicle 14:22, single routine), hate speech bill select committee meeting (DC/ANI 15:00 + News Mill 14:28), UK probe into passport data leak incl. Modi claim (Independent/Yahoo 13:26 + Guardian, sensitive, lbl claim). Duplicates: Vizag Class 9 student auto crash (published 11:05), Telangana Nipah bat samples (published 12:58). Not found in search: AP rice millers Rs 79 cap (BusinessLine), Vizianagaram cooperative polls (The Hindu), Mancherial FitCop (Sakshi/V6). District searches (Warangal, Kakinada, Guntur, Nellore, Kadapa, Karimnagar, Nizamabad, Medak, Siddipet, Mahabubnagar, Suryapet, Bhadradri) gave only tag/old pages. build_previews index/lang/sitemap reverted; imagecheck errors are pre-existing credits.json items."
   }
  ],
  "seen": [
@@ -6713,6 +6713,46 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-protests-against-price-rise-across-andhra-pradesh-seeks-14-items-in-ration-shops/",
    "d": "2026-12-11",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/ap-minister-atchannaidu-announces-2026-27-kharif-crops-msp-list-sn-1168720.html",
+   "d": "2026-12-11",
+   "w": "p"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/minister-atchannaidu-announced-the-minimum-support-prices-for-kharif-crops-607709",
+   "d": "2026-12-11",
+   "w": "p"
+  },
+  {
+   "url": "https://www.siasat.com/forest-dept-dismisses-leopard-sighting-reports-outside-nrsc-3598365/",
+   "d": "2026-12-11",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/govt-ensures-uninterrupted-water-supply-to-nalgonda-amid-el-nio-komatireddy-2012897",
+   "d": "2026-12-11",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-panel-discusses-hate-speech-and-crimes-bill-2026-2012910",
+   "d": "2026-12-11",
+   "w": "p"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/telangana-select-committee-holds-detailed-talks-on-hate-crimes-bill/",
+   "d": "2026-12-11",
+   "w": "p"
+  },
+  {
+   "url": "https://uk.news.yahoo.com/urgent-probe-claims-prince-harry-075638495.html",
+   "d": "2026-12-11",
+   "w": "p"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+   "d": "2026-12-11",
+   "w": "p"
   }
  ]
 }
