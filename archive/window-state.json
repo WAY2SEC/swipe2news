@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-11T13:05:00+05:30",
+ "cutoff": "2026-12-11T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-08T11:05:00+05:30/2026-12-08T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 3,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 03:05 IST 8 Dec. Feeds 11:30 IST (74/77 ok; 948 uncovered TG/AP in 36h). add_repo tool not available; used existing clone (reset to origin/main). Published 3: Bhongir lorry crash (HMTV 10:46 + Hans 11:18 + TV9 11:34; sensitive, police: 1 dead, TV9 says 2 - noted), TG HC: inability to conceive not divorce ground (Siasat 11:23 + LiveLaw 7 Dec 21:01), Cheriyal artist national handicrafts award (NT News 10:48 + Andhra Jyothy 03:01). Skipped: Nipah 55 quarantined/3 suspected deaths (figure only in NewsBytes citing Indian Express; Nipah already covered 5x), SCR Sankranti specials (Hans article from 25 Nov, stale), birth/death rules AP (already published), YSRCP leader road death (single source, victim named). Not opened: The Hindu Nipah advisory, TT Nizamabad Nipah, Siasat direct feed URLs (fetcher PROVENANCE_REQUIRED unless returned by search); textile policy & aerospace subsidy (BusinessLine Google News link only, not found by search); Khelo India Warangal torch rally (V6 Google link only)."
-  },
   {
    "window": "2026-12-08T11:35:00+05:30/2026-12-08T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 04:35 IST 11 Dec. Feeds 12:58 IST (76/77 ok). add_repo tool not available; used existing clone. Published 5: KRMB letter on projects without allocations (Andhra Jyothy 05:44 + Telugu Times), Hukumpeta car crash student killed (Deccan Chronicle 12:01 + IANS, sensitive-accident, no names), TG HC one-week El Nino drought counter deadline (Andhra Jyothy 12:08, single routine court), Tirumala Suprabhatam replaced by Tiruppavai from Dec 17 (V6 11:27), Saudi crown prince skips G20 (AP via WPBF 05:53 IST). Before lookback: EHS newborn treatment on mother's card (Andhra Jyothy 02:22), Armoor woman murder arrests (HMTV 10 Dec 16:34), FitCop 2.0 Ramagundam (10 Dec 14:42). Old: AP mayor/chairperson reservations (Oct 2026), V6 Telangana letter to KRMB (Feb 2026). Not opened: TOI mining revenue evasion Rs 1,049 cr (only aggregator copy found), WaPo/Bloomberg (refused). Skipped: celebrity wedding/gossip, gold rate, other-state items. build_previews index/lang/sitemap reverted; imagecheck errors are pre-existing credits.json items."
+  },
+  {
+   "window": "2026-12-11T13:05:00+05:30/2026-12-11T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 05:05 IST 11 Dec. Feeds 13:14 IST (72/77 ok). add_repo tool not available; used existing clone. Published 2: Reliance-Centre KG basin gas settlement Rs 16,371 cr (Business Standard 11:14 + LiveLaw + Devdiscourse/ANI; LiveLaw says amount not read out in SC, amount attributed to RIL), Ponguleti land resurvey review with collectors (Disha 12:31, single routine). Single source (politics): Harish Rao calls Davos-to-summit investments bogus (Telugu Post 11:45; Disha copy not opened). Before lookback: ICRISAT food-system goals (press release 10 Dec 16:09 IST). Duplicates: Hyderabad Book Fair Dec 18 (published 5 Dec), Soren at summit (7 Dec), Nipah alerts, KRMB letters, Bhatti 69%. Not confirmed: Modi Canada visit (Local10 refused; Tribune page was June 2025). Single source deaths skipped: Peddapalli electrocution (HMTV), Siddipet Nipah suspects (AJ). Skipped: gossip, gold rates, astrology, other-state items. build_previews index/lang/sitemap reverted; imagecheck errors are pre-existing credits.json items."
   }
  ],
  "seen": [
@@ -6548,6 +6548,106 @@
    "url": "https://www.v6velugu.com/telangana-writes-to-krishna-board-on-illegal-projects-undertaken-by-ap",
    "d": "2026-12-11",
    "w": "2026-12-11T13:05:00+05:30"
+  },
+  {
+   "url": "https://www.business-standard.com/companies/news/reliance-industries-centre-settlement-krishna-godavari-basin-gas-dispute-126121100312_1.html",
+   "d": "2026-12-11",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.livelaw.in/top-stories/reliance-agrees-to-pay-centre-in-settlement-of-kg-basin-claims-supreme-court-lauds-mediation-562090",
+   "d": "2026-12-11",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.devdiscourse.com/article/business/4019919-ril-to-pay-govt-rs-16371-crore-177-bn-to-settle-decade-old-kg-d6-gas-migration-dispute",
+   "d": "2026-12-11",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/government-focuses-on-comprehensive-land-re-survey-in-telangana-607710",
+   "d": "2026-12-11",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.telugupost.com/hyderabad/harish-rao-stated-from-davos-to-global-summit-is-bogus-1627509",
+   "d": "2026-12-11",
+   "w": "single"
+  },
+  {
+   "url": "https://pressroom.icrisat.org/global-food-system-goals-slipping-out-of-reach-icrisat-calls-for-closer-integrated-policy-action",
+   "d": "2026-12-11",
+   "w": "old"
+  },
+  {
+   "url": "https://www.siasat.com/39th-hyderabad-book-fair-set-for-dec-18-28-venues-named-3568263/",
+   "d": "2026-12-11",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLXlGMlhIblJueGU1dFAzOS1XcHRYcVdsRkFVYVZxVk92QU5kUjdHT3RDbFZDRXdlYlVpSDBuTEJBZXIzb3pmN1ppV01LOElzMWJFdEJKamNveHM4eXJJM0RCMkNrSnpKODdVZlA1RWljTTYyYkRoVDdvenZsWGhvZWVwT1lEekRwbHVBRThVUE1UVjNlUFBCMUZFUUlzMU9SelFvdUdvUDlWU01NanfSAbQBQVVfeXFMT082eWxyTTlnV3dfUGtCeTVRZXpWWGlEQlg2VHRtOEMxd1FJSWhvRzZyeWRDLTlFdUw2SzUtVXJXbHo2NTZYQUxHRUpNa1BNWUI4bndGX19yZTdHZ1NfN2t1aGVSTUxRU2lkaTVmSHJKeUJhMFB6NG12cjZhNnFCR3NZUUVWbFV3TExiaDNDejdnekhjWHl5dnFNemxweVp2ejYzc3BuS2dnSGcwQV9wNjlYbWZs?oc=5",
+   "d": "2026-12-11",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTR4WkhhcW5RVkJpbzJwNnhic0dnb3dZTmlzX0RaTGZSRHhXOXlCSW90dE1pVndwRGVvVF9tT2F4UlR2Qm41ajVaWlBQT2JoRDFmdUFmMDY4VTJ0cVVfT0dvZVRKV2RTM0RRSk5tel9Wb2VqVG90THRVNlRkMjNBVXctT0RGTmtoZ1dhMWhkXzVjeENpWHIxc3B2aGZEUTVRclN0Z193ZFJYTXJCdUtfU3JwaDBtaF82WDNJNmtHUGRCSC14NzRDOFhPQdIB2AFBVV95cUxNMm1QelBacDJ5SmpNWGRVYWRHTmtjNXVMOURFM1pTSTR0YlVaR0d3TWxLOVgxTlNUSUdIS0xqclNsWTNPYnZxVk1XcTVOWDllYnBuRHZRWFV3aXo1ZU9IVVNMeUdRZ0JIcTlpZHVyYzdBd1Zxdkprd3F0ZndjSU5oWnNDcks4czNUQ053TWRBVG1BZThEdFNhS2NXc0k1NzRLOFVCRmpxV3F5XzktVkpMcEs3V29uX1g2RzJFRXR6Q1h1aUhzZ3dNODJaMXlwZTlVR0JTYTBpcTU?oc=5",
+   "d": "2026-12-11",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFNoeEduOExHWWhaT0JZUVFNenpKVnVRQnRkckRFM3dXRDhyRjFBOUlaSkg5Y1ZFZk1XTUFsVThHXzg1Y0FLWF9ndHpDbVEwU1FKOW42bjBvRTkxOTY2aThtMDkxbm5TMzExcXZ4S2ZUalE0RlBnZWF6UFVUU2xIaG5BSkY1bnhLbTlNT1JiM3djUERCalpYdTFyYW9NLW9FSElPNm1EV3k?oc=5",
+   "d": "2026-12-11",
+   "w": "single"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVpIby1rclZqeEZiTXVHelhfQ2k4MldVN0VSS1hLUTNaWkQzZ2hUTllscjg3UUhUQi1adWw1STlSSGRXWlFDNF9JUGRHcm1WUl9sOG9GZHg2V2toT3ZBY0ptdFZ0Sy1MV1d5T0hfXzRiSHNXQkRyVlFMZjNWMHhRc3pURjg3d3pEcVYteG1oWE9iNFQ1U0gyNQ?oc=5",
+   "d": "2026-12-11",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUWluTGxqTTQ4d1h5M1M1RDNpRkprcFBlWmttOWFRbUoxMGJRS2RLUnlwQks5aTY0VjlXWTgtN0hrUE85UFVYeDJ3Q3V4aE82dHpMck5MVEJyN2FlaVBCUnI5amxwZlZKR181a2xHdEw0N0pRcC0tRHdqcGxTbEwtT3g2N2thdlpwdWFuXzlwc3lObl8wWHgyZFlkak5CZXNSWXh1Rk5hWFRTRFFRRjNFb3FRUHh3bEN0bGl0NnJ2WUpSbDVOdllhQ0FZMWUtSS0zQ2Jtalc2d0VzWmk3ZlJrMjZacG5JX2hEeDZxcUgwZ0xyeGpvbF9iYVBqNNIBgAJBVV95cUxONE12WnBaRE9FYXVjUmZGeld4WUtOdzFMQlI5WXZLaGtaN0RXRE1EMVprTnVQQkZHMEZYSXBhcHZFbElhTXVnT1pBaWYtYU5McnNBaTNCZUlkQ3o5YjgzT2NEQi1hNXFucnhZaVdPVHZ6SmNLaURUVlhra05ySko0X3pQcE1ZMTRfbktyR3B6TnQwQUNKcGUwUklrUEozbUZNX0t1VF9ocFRvRlhueEZ4cVJZaGctWHRFRlEwUExLTnFMb2NJX2liQVd2dldmcXc0R1BsNGVZc2VYd2RTQnp3U1o5ek11aktfLWJEOGJYa2dNWTlxc3hLMFIyR1kzaXJX?oc=5",
+   "d": "2026-12-11",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEpmaXN4UXBtaXZheXVHUTg2NnRQSEtzVUxsN1ppV2tsOVlyd1Z0Q3cydEJMdURkNXN0blZVTmp6a1Y4Uzk5NXFYcllDV3ZSZWY2TDZ2ZEJ1YXlZQmhnNUxiOTN1eFp6UFg4MXdsMTBvenNQMVE4OUo1V3A4NUpFQUpYYkhNWkhWTEwwNGJRNmNyZmFINlA5cmNKR0Z0dEFa0gGmAUFVX3lxTE40dEs4dVJmSW5VaWNuMHhrMFpfYUJTb0tic3o0T3JsWjZUN3ZrVlZDemlmR2hLaDBMbzRMTFFkT1pGQnhOSVZ5NjY4aVBwSmp0OW9TdU5lOThOMVo2U0hRZFVkQ1phaEY2NTdFVm42QmpHOFFrYXhYMkJHTmpWNl9Ceks2YnZQd0x0VlBxZkVnLW5ObnU1cDRKakdjZnduZVIyczRrbXc?oc=5",
+   "d": "2026-12-11",
+   "w": "single"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT2NHV0tQZmhHanluX2FFZWgzQm9WMlN2Mk9fbWVGY3RsR3l1Q0txLU81bjZOU3h1MXR2UlNaWE0zVEoybXBxR1VkdEpBbWNLcFF3Q1FzTi1FTlNpTUV6bDV0S2RuQnVWemFDZjB3d3JCU1NXTXdtSHVpcTJBZW5IeUYzTmx3SUNXdXBCc256SFRTUnozNnBGRXVUSGE2TllpdjhONWViaDd0T3NXUEJ2X0hVTVJIbVNJem13SWZNVTRmdDhhRnlQUnRlWm5waFBINXRNY0RkN3lEOFk3N3gyZy0yeVAxT2s?oc=5",
+   "d": "2026-12-11",
+   "w": "single"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByRG9SQXJkWFVTcUZURzlIYm9SbXZLNVBUb2VFXzFlNkNMT0VTWk5haTlJMi1LQUh6UzhLMWh0SDVUU0ZDQW9yeDZoOTZkcWMwR1Fhb24tMXFmM3k2SE9nMjViSWd3MVBjbnQtSjhhQkhFUTJxZTdYR1ZiNA?oc=5",
+   "d": "2026-12-11",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjltMHVqTnAtcnhUeTZ0RUlVNmVoY05XRGg2R1NfTXNTZU5LYk9JNlVncFRtb2plLXpDVjR6MGxqZE1xM2trUDFJWWhXZnVUYnRXanJSWDVVWC00dTlvS3ZIb3hCWTY1WVh3TV9kM2s2RnU3NGZRUUMxNU5Nam05bEMzdmZWbTJMTDJOaUwyR1N4Szhvb0RxdF8tLW1fSjNUNGxlRFpzRkhNNTg?oc=5",
+   "d": "2026-12-11",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSlA5N0plX21sMU85TWM3a0pDQl9oVG9scmxfUVVWMkNBM2d1TjdMTUlSMGxnSThqRklIdzhHWFA5aU5tMExKSmNGZFRwR290ZVp0V2d5MUY3eVRsaHBZcjVHNEJPX2NxN0hPZkhoZE9Ocmw0c1RLcXJtU1ZyQWxEbFFuSUFSNjQ4VnJXWFNNbTNxRnRkZThNWmVBQWI2Zng2YnAzLWlrYWE0VUVrMHE3Umx0cGNodkZPMEHSAb8BQVVfeXFMTjRubGY2c21XNlFhSm42LUJiODRBNE5sYjF2ZUJXaF8xNFdzSWhmVFpiR2NoOUpYVFNaMDJOdXhkM1o3UDMwd1FMOEdVWUFuZEFMMEdzc09GaFNhaU5Ob1JEWDJjU1RDSHJtZ21xeDJORWg3TF9JRkR4UDVRTXlqZmt2REVNVnQxNWhDVHFqT1ljTDVhbUR6OElScWhOUGdaUWZjUHdWTGgxOVhINTcxN1F4OWRIcGRCNnNrWENMcjA?oc=5",
+   "d": "2026-12-11",
+   "w": "single"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/global-food-system-goals-for-2030-off-track-icrisat-calls-for-integration-of-policies/article71802954.ece",
+   "d": "2026-12-11",
+   "w": "old"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekN5MmlTbi16aDVSYkxscEFTeDdpTzZsRzhPSnJnbjk3RG9aSU5XdDNTM2F0ekNlYVlmX0dwOVM2MWFuQTJjRzV5dU8wUnBIa0o3ZU96Zy1aY1ZaMjJNUVRpRFpwQS1ZY3B1WDB4ZExHeEtaa2lVdWlSam9Rb2RubkNWSnZmX3dHaXpQaWE1cjBRcnYzQm5IWlV2MFJNMXpyN0lmV1E5ZGxqbDBsZlFfeXd3VTU?oc=5",
+   "d": "2026-12-11",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM005X0xwa1RKVl9ldWx2NFAyVU1MWWt3ZlQta01KN3hrNGNGN1ViY19ZMnMxR1B6TFdiUXVmRDVsUTIxcmwzbTRqc2VmY3hCMTlreDI3UlM3ckljV3RyLWh2Vll2NVZaUmR4UW0xVEFHNUVPSnBkMEczSDdFdDNXQmMwdzRnMG9BdjRKNUFXTlg0ZGFZX3dKMHRLd0prS3BveDJRM0t0UzRZbmc?oc=5",
+   "d": "2026-12-11",
+   "w": "pub"
   }
  ]
 }
