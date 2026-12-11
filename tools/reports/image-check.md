@@ -177,10 +177,10 @@ Files: news.json, archive/2026-12-11.json
 
 ## Warnings
 
+- 11.12.2026: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/dam-nagarjuna-sagar used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/justice-scales used 2× (no similar picture left in the library – consider adding one)
-- 11.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
