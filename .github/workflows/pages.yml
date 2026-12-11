@@ -41,3 +41,5 @@ jobs:
         with: {path: ../_site}
       - id: dep
         uses: actions/deploy-pages@v4
+        with:
+          timeout: 1500000   # 25 min: GitHub's file sync sometimes takes >10 min (11 Dec 2026 timeout)
