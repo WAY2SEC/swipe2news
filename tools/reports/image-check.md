@@ -177,8 +177,8 @@ Files: news.json, archive/2026-12-11.json
 
 ## Warnings
 
+- 11.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
-- 11.12.2026: e/imports-and-exports used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/road-widening used 3× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
