@@ -178,7 +178,7 @@ Files: news.json, archive/2026-12-11.json
 ## Warnings
 
 - photo without verification status (imgver): ఆలేరులో వీధికుక్కల బెడద
-- 11.12.2026: e/scientific-research used 3× (no similar picture left in the library – consider adding one)
+- 11.12.2026: e/scientific-research used 4× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/food-manufacturing used 3× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/imports-and-exports used 5× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/municipal-council-meeting used 3× (no similar picture left in the library – consider adding one)
