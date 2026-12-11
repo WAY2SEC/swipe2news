@@ -177,8 +177,8 @@ Files: news.json, archive/2026-12-11.json
 
 ## Warnings
 
+- 11.12.2026: e/imports-and-exports used 5× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/municipal-council-meeting used 3× (no similar picture left in the library – consider adding one)
-- 11.12.2026: e/imports-and-exports used 4× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/dam-nagarjuna-sagar used 2× (no similar picture left in the library – consider adding one)
