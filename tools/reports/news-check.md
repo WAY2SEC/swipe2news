@@ -1,7 +1,6 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 95 to fix · 0 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (1 older ones stay in archive/) so phones load it fast
+## news.json: 60 stories · 93 to fix · 0 to look at · 0 fixed automatically
 - ERROR: #3 "ఖేలో ఇండియాలో రాజస్థాన్‌కు పసిడి": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #3 "ఖేలో ఇండియాలో రాజస్థాన్‌కు పసిడి": en headline "Rajasthan wins first KIYG gold" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #3 "ఖేలో ఇండియాలో రాజస్థాన్‌కు పసిడి": hi headline "खेलो इंडिया: पहला सोना राजस्थान को" is too long for ONE line (374px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -95,8 +94,6 @@
 - ERROR: #59 "విశాఖలో స్కూల్ ఆటోకు ప్రమాదం": en headline "Car hits school auto in Vizag" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #59 "విశాఖలో స్కూల్ ఆటోకు ప్రమాదం": hi headline "विशाखापत्तनम में स्कूल ऑटो से टक्कर" is too long for ONE line (385px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #60 "తెలంగాణలో మళ్లీ ఓటర్ల నమోదు": en headline "TG voter enrolment in January" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "పోలీసు భర్తీ లెక్క అడిగిన హైకోర్టు": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "పోలీసు భర్తీ లెక్క అడిగిన హైకోర్టు": hi headline "हाईकोर्ट ने मांगा पुलिस भर्ती ब्योरा" is too long for ONE line (396px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 2 story(ies), e.g. "₹16 వేల కోట్ల ప్రాజెక్టులకు అనుమతి". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
