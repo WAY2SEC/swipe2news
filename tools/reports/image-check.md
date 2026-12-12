@@ -178,8 +178,8 @@ Files: news.json, archive/2026-12-12.json
 ## Warnings
 
 - photo without verification status (imgver): ఆలేరులో వీధికుక్కల బెడద
+- 12.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
 - 12.12.2026: e/municipal-council-meeting used 3× (no similar picture left in the library – consider adding one)
-- 11.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
