@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-12.json
 
-**168 error(s), 6 warning(s)**
+**168 error(s), 7 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-12.json
 
 ## Warnings
 
+- 12.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - 12.12.2026: e/road-widening used 2× (no similar picture left in the library – consider adding one)
 - 12.12.2026: e/entrance-exam-preparation used 2× (no similar picture left in the library – consider adding one)
 - 12.12.2026: e/village-gram-sabha used 2× (no similar picture left in the library – consider adding one)
