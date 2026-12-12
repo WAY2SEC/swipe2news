@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-12T22:05:00+05:30",
+ "cutoff": "2026-12-12T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-09T19:35:00+05:30/2026-12-09T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 11:35 IST. Feeds 19:41 IST (75/77 ok). add_repo tool not available; used existing clone. Published 2: TG 5-day Sankranti school/inter holidays Jan 13-17 (Telangana Today 19:36, single), EAGLE Force arrests alleged Bangkok OG-weed network head (Siasat 17:59 + TT + NewsMeter, confirmed, no names). Duplicate: ACB Mission Bhagiratha officer (published 8 Dec). Skipped: Patancheru-Zaheerabad TG SAFE raids (DC 8 Dec 23:33 / Hans 04:46, before lookback). Not opened (direct feed URLs refused without search provenance; search did not surface): AP six tigers, APPSC tests Dec 14, AP FICCI award, AP Nipah beds in 18 GGHs (Hindu), Siddipet Aakasam extortion case, Hanamkonda leaflets, Revanth bullet trains/airports, Taganrog strike, ADB 7.1%. No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
-  },
   {
    "window": "2026-12-09T20:05:00+05:30/2026-12-09T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 1,
    "gaps": "Lookback from 13:05 IST. Feeds 21:11 IST (only 11/77 feeds OK in status.json); 111 uncovered events since 13:05 after URL de-dup. add_repo tool not available; used existing clone. Published 4: Nipah 7th case Karimnagar (Telangana Today 21:04 + Siasat 21:18; sensitive, confirmed), KIYG first TG gold swimmer Baggu Goutham (Telangana Today 19:45 + IANS 19:26; late), Vijayawada 37th book festival Jan 1-11 (The Hindu 20:10 via KhanList; single; venue omitted - Hindu and Hans India differ), IRCTC Bharat Gaurav pilgrim trains stop at Warangal/Kazipet (Siasat 14:01; late; single). Skipped (old, first published before lookback): Enugu Ravinder Reddy rejoining BRS Dec 16 (DC 11 Dec 21:29), TG HC failed-business directors ruling (LiveLaw 11 Dec 19:25). Single source/wire only: Houthi Saada prison strike 55 dead (AFP copies only). Review (no verifiable time): Degree/PG fee reimbursement dues + Dec 14 bandh (Matrix News, no time; The Hindu not opened). Not opened: typed feed URLs refused (PROVENANCE_REQUIRED); ANI Nipah, RatedNews; Over-speeding 88% road deaths (The Hindu 20:11) not found by search. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-12T22:05:00+05:30/2026-12-12T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 4,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 14:05 IST. 22:35 run left no commit, so window is 22:05-23:05. Feeds 22:19 IST (75/75 ok); 1086 uncovered events since 14:05 after URL de-dup. add_repo tool not available; used existing clone. Published 4: Madhapur pubs licence checks before New Year (Siasat 22:11; single), HYDRAA fences 1-acre Khajaguda park (Siasat 21:48; single; late), Ahobilam picked for UN Tourism Best Tourism Villages Upgrade Programme (Deccan Chronicle 19:14 + Business Today, Travel World; confirmed; late), Governor Shiv Pratap Shukla calls for people's movement for drug-free Telangana (IND Today 20:07; single; late; The Hindu not opened). Skipped (first reported before lookback/old): Dr Reddy's Srikakulam fire (10 Dec), Ethel Caterham death (GWR 11 Dec), SIM binding from Jan 1 (DoT deadline reported Oct/Dec 4), HNG Naidupeta glass plant (resumed Aug; Lokesh post only). Unverified: TG 27,236 road accidents 2025 rank 7th (TOI not opened; same totals published Oct). Not opened: TOI Lok Adalat 4.5L cases/Rs 607 cr, The Hindu Uppal flyover/Revanth review, Kuppam elephant death (search gave only 2025 story). Duplicate: Nipah 299 home quarantine (in 22:05 story). No district searches this run. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -8343,6 +8343,96 @@
    "url": "https://www.thehindu.com/news/national/telangana/degree-pg-colleges-managements-demand-release-of-five-year-fee-reimbursement-dues/article71807943.ece",
    "d": "2026-12-12",
    "w": "review"
+  },
+  {
+   "url": "https://www.siasat.com/police-to-inspect-madhapur-pubs-ahead-of-new-year-celebrations-3599341/",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/rangareddy-hydraa-stops-encroachment-puts-fence-around-park-3599353/",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/un-tourism-upgrade-project-chooses-ahobilam-for-its-spiritual-historical-heritage-2013262",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://indtoday.com/nasha-mukt-telangana-governor-meets-assembly-floor-leaders/",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://medicaldialogues.in/news/industry/pharma/fire-breaks-out-at-dr-reddys-cto-6-facility-in-andhra-pradesh-185238",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890036/nara-lokesh-says-reopening-closed-industry-gave-immense-satisfaction",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/technology/sim-binding-from-january-1-what-will-change-for-whatsapp-telegram-users-2010718",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://abcnews.com/International/wireStory/ethel-caterham-worlds-oldest-person-dies-117-title-138868417",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGktaGxIcHlNQkR5U2VrcHl0bEIzTVhIV1NpZmdOQTUySFlzUGVrNEt6bUhmVjJmQzA5aGdOUHJQemFiV2psVHdCNHZLY196eVFrcngtTWp1YUk4b2xFMTUxa0FkNkNLQldYODZ3R29NeGsxX2xQTTJ6UVRReFpVZ09xNkM4dTNqcld4Nm9GZDljcHBvRXBwbHR4d0VYMlJCLWIzXzB3R0p2SVVmVllubkJWWmRCczA20gG-AUFVX3lxTFA1bEQ1d0VIOFVaQUVLazFwdVNQVHBCb2s0aEZIQ1hqaWtxeWZvU080bUFpRnZnSHpielJyMlBfWUN6R2VHUmxMTTVEYlN3SzAtTWZ1bnB2dnFQb2xrcUtGeWtUOXVNNzQtMXliUnhzX19DRjlKblZJZkNVVl9LdldLRENkNE1ld1NDeVdEVl9VMjJkNjh6LXVnU1d2Q3ctVUpxcy1ETGUzSFlBUC05Q19Hb2xkbTIyZlhtWjRyb2c?oc=5",
+   "d": "2026-12-12",
+   "w": "seen"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV1BCYTZLdzAtcnVBQXFxdzk3eXNWQ0xhQjRGdDF4R0N4X1RLTjJfS1hGRlQ0bDc5TkVhQlBYMEFLN3lGQzVCUEJRWUh0YXZlSGdPR01KWk9TY3JKNnZwWVV0QUw2SVlNWXZiZ05ic3loVGZDSkRYSW5XMFVaS0d6VndMQk40Mk55TGF2TWoxX3RRUklZZnlHYTR3UEhyV25rV0FtMXJuQndMeDdUMEhYR3E2SEVhYnpfUnJtNHJkQXFXRzZMQzVMaU4ySGdlaW1PRGxFVk5ZV0x2SnFzcTI1RnlCdUhOMVl30gHuAUFVX3lxTFBueHNfcHNiVW9IeGVTYXY3OEZGT0VWa0J2dzh1cXp2ajNxQ3hJWjJRV2tjNk5ob0NXTjZkYi11c2xpRzROSlJfU0NOWlZTNVh6M1NwR1BPUk9DbWs2OXZDeWgxa0RvRGNIcGRSY1NlWHpuazRORTU0RGxIa0RLZ0pyb1lIQTdxQjg1c0luNFFRS0Q0OW00Q1RwUmtCV21CT1laX2Q3TTdxNk9KOFdZX1EzamdqUlhCamFfbXJnNl9YUEJZRXh0NV9rUWExQTdyS0lMQVk2YXpRMVg0M1FheWlFVG5Fc1JQb0ZXaldNQ2c?oc=5",
+   "d": "2026-12-12",
+   "w": "seen"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbmlNN295N1VhbXdXakxnNkRDYUdBNFBjY1FqLWdoSFhlckd5RVNwTHdaVnBTNFMzYVpWcFNjZGlHckxTQXdnZkFrQkhpc2NRYzdVSVdkT1ZYeFFHblVabHAxeEJSWjhTZkc5YW16MlRtcnMxMWhaS2VJS1JHZ3hyY2JTS1NNV2xjZUtYOGVZVHVtOHhhd3BFZktPS3k3Qk1SWk1hTTFSeGJsX3VqRnUxeTlWbmNoaFhBbFItVXB3VFg2cHFTS2x6V3dNQzhOQXdUMTRrQg?oc=5",
+   "d": "2026-12-12",
+   "w": "seen"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemVfMkNYOGVETXJJWnE5U1Iwc2RwZ1d1bEJDVXVQX2E0cFlQTE9LZDVQMFdRemdsTHRkQy0zOVR2ZVUxb1pYMlRwQ0gwLWRneEM1NS14R3MzUE9tSUg1Zy1HTXdMYkFOcGFydWhYanFYa3VjUVd5aUhsMGh3bTZjcEJZQVVZcXZQNEU5VXVjMkJTNWhnZHNjZjl3Q0t2bGtRS0YwNGxn0gGsAUFVX3lxTE91RGYxVnVxaWpMRFNmSGhSNUM1cU9MOG5MZU5qZ2VmRWdpZHVmMkctVERoc2pJV01GbUtGTk5QNTZ5RUdXMV9Fa0lIZGxObk1nTmlFQ0VDMWZBQzU2ejlJcl9Md01iTnJFMmdGdFhtSkpEa0pTWGs3aktiWHZHN3VOcHhZVW5IM0Z6REZzb2s2M1BFTUpNakZCLUtiWXEtczRycnh2YjM4WUhiUlo?oc=5",
+   "d": "2026-12-12",
+   "w": "seen"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMnVpY2lDV09pU3JUdHRiQ2V1TEZ2cURTYU1sME85Q3djS2hzc3IydnViS3dWYXJaT09RUnAyTkVCWWVKb2NUN2hYekxyYnB2ek5GZXhQYnN6Y1ZaVUhCZXpRYVBVZnJNNXlVUmdibVJya1p1ZmVZRmtmU21DOGczZVRkNUJBUUtneHBHeFhSTTFNM3ZfLWRiTFV5Sk5WTXF1UmYwUVFVSXBDMTk3djU2dFpHSFpsaUlwd2pPaEcwWDVWeDUxcnJRVkFSeTJ5cFk5aVViWFJQbW1tVGVPVE1uQXlsQXB4UGJpaDFwRdIB7AFBVV95cUxQMnVpY2lDV09pU3JUdHRiQ2V1TEZ2cURTYU1sME85Q3djS2hzc3IydnViS3dWYXJaT09RUnAyTkVCWWVKb2NUN2hYekxyYnB2ek5GZXhQYnN6Y1ZaVUhCZXpRYVBVZnJNNXlVUmdibVJya1p1ZmVZRmtmU21DOGczZVRkNUJBUUtneHBHeFhSTTFNM3ZfLWRiTFV5Sk5WTXF1UmYwUVFVSXBDMTk3djU2dFpHSFpsaUlwd2pPaEcwWDVWeDUxcnJRVkFSeTJ5cFk5aVViWFJQbW1tVGVPVE1uQXlsQXB4UGJpaDFwRQ?oc=5",
+   "d": "2026-12-12",
+   "w": "seen"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HWGplY0ZlVmJ0SVE1TmFKZW5BYWhIUVBiTTEtVTZtc2lhcjVndEUybWhoTmJJTk96YkJTYzliM28yWHNxbzZCTkRNT241clVVNzV4SG16ZGxDTEpfWUxrMkZ6SjY5d1FEMUV2WERMX2pGS3NLODZCLXVaUEwxMU0?oc=5",
+   "d": "2026-12-12",
+   "w": "seen"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUdVVENZS3RqSzc0eXRqVHdXTHoySXZpYlh1UGJqYm5VZksxQmxKMGZTTEk3MjhlVlZrREdrMU9oX1lweWNtdXQ5dlQyZEVseFdmci1WakNBY2V3UjRmd24wY2lNcUhFdExmNU9OMWxJT09IM0tiVmRVTUlaOXhPdVc0dS1abmE0WDJBZEYzcWVqODJSazRic1ZhYlJGZ1kzVDFQYVd5OUk3MGfSAbIBQVVfeXFMTzNjdlpERmFFTG9zeWZBc3RIdjZvU3ZkVElYN080YlBTb3FlZkphczNWMVFaRHNYdEJJeTZHd1UzRkI3WVhQUC0zZzFfZU5LVlBaUTBtLWR2d1BnVVFlU1BTNlBSa0w5SWF6YkdfY3hpenBpNTUtUzdlOTY0UjJrTmx3YWh6UlgzNnZybUJSb1J3SHJNQ0Q2RDhJeW5BZ2tjX3BxaXo1RkpKNzdudk5GeW5qZw?oc=5",
+   "d": "2026-12-12",
+   "w": "seen"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1lnaWg5TjF2MVFhVkstSHRDUGpvYlFySG5JWmNsMEkzUHBZcXJZMzlJVEVPOGZNWXlCWGxqN1cyOTZYeWpiTnpVU3M2Zy1MVlY3WlRaY2ZWTHY1eUpHVGNPMGxsb0hySVNsb2YxTDVIMlNfejNIQVZRazJMTnotU2pWSjNBQUU?oc=5",
+   "d": "2026-12-12",
+   "w": "seen"
+  },
+  {
+   "url": "https://www.siasat.com/police-to-inspect-madhapur-pubs-ahead-of-new-year-celebrations-3599341/",
+   "d": "2026-12-12",
+   "w": "seen"
+  },
+  {
+   "url": "https://www.siasat.com/rangareddy-hydraa-stops-encroachment-puts-fence-around-park-3599353/",
+   "d": "2026-12-12",
+   "w": "seen"
   }
  ]
 }
