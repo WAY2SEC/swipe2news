@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-12T20:05:00+05:30",
+ "cutoff": "2026-12-12T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-09T18:05:00+05:30/2026-12-09T18:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 10:05 IST. Feeds 18:15 IST (72/75 ok). add_repo tool not available; used existing clone. Published 1: Gloplax GCC MoU (Telangana Today 17:58). Skipped: AP Nipah preparedness 180 beds (DC 17:41, single source on a health-scare topic), Eagle Force Goa DJ arrest (Andhra Jyothy 06:53 / NewsMeter 8 Dec, before lookback), Godrej Properties Rs 10,000 cr MoU (8 Dec, before lookback). Not new: Murmu Dec 18 visit (DC 7 Dec), Jagtial toddy ban (DC 8 Dec), Cyberabad New Year permits (Dec 2025 pages only), TG SAFE (Hans 19 Nov). Not opened: The Hindu (TG SAFE highway eateries, toddy tappers relief, AP six tigers), Al Jazeera (Knesset judicial reforms, Putin Zaporizhzhia), BSE filing. No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
-  },
   {
    "window": "2026-12-09T18:35:00+05:30/2026-12-09T19:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 11:35 IST. Feeds 19:47 IST (77/77 ok); 370 uncovered TG/AP events 11:35-20:05. add_repo tool not available; used existing clone. Search index weak for same-day items. Published 2: Kuppam 3 industrial projects Rs 2,314.5 cr / 3,550 jobs + Rs 550 cr solar plant (The Hindu 19:29/19:55 via KhanList/1News; single), Khelo India TG women beat Kerala 73-47 in basketball (UNI 19:24; single). Not found by search: HYDRAA Khajaguda Rs250 cr park land, Ahobilam Rs25 cr hub, Guntur Lok Adalat 5-decade case, APNGOs OPS demand, degree/PG fee reimbursement dues, TG farmer 50 borewells, NIT Warangal conclave (RatedNews). check_news trim moved Dec-12 stories into archive/2026-12-11.json - reverted; build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-12T20:05:00+05:30/2026-12-12T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 3,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 12:05 IST. Feeds 20:10 IST (71/77 ok); 1121 uncovered TG/AP events. add_repo tool not available; used existing clone. Published 3 (all late-found): Warangal Rayaparthy farmer strikes borewell water (Siasat 13:36 + TV9, DC; outlets differ 20 vs ~50 failed bores - said so), Nallagandla retired teacher Rs 80.20 lakh fake-arrest cyber fraud (Telangana Today 18:27; single), Nellore NAC Rs 4.20 cr construction training centre + 20 lakh jobs goal (The Hindu 20:00 via KhanList; single). Not updated: Serbia blast toll (11 dead/1,600 injured in feed titles, but fetched pages were stale stored copies; CBC failed). Single source/skipped: Srinivas Goud Almatti agitation (party claim, one outlet opened). Not opened/not found: TTD March 2027 quota (ap7am error), Baggu Goutham KIYG gold, Bangladeshi women trafficking bust (may overlap 18:35 couple story). check_news trim moved Hyundai NIMZ into archive/2026-12-11.json - reverted; build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -8218,6 +8218,41 @@
    "url": "https://www.uniindia.com/sports/sports-khelo-india-basketball/275244",
    "d": "2026-12-12",
    "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/video-warangal-farmer-dances-as-borewell-strikes-water-after-15-yrs-3598967/",
+   "d": "2026-12-12",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/after-50-dry-borewells-farmer-finally-strikes-water-2013266",
+   "d": "2026-12-12",
+   "w": "dup"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/warangal-farmer-gets-borewell-water-after-20-failed-attempts-in-15-years-watch-dance-viral-video-1978442.html",
+   "d": "2026-12-12",
+   "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/retired-teacher-loses-rs-80-20-lakh-in-fake-money-laundering-arrest-scam-in-hyderabad",
+   "d": "2026-12-12",
+   "w": "pub"
+  },
+  {
+   "url": "https://khanlist.com/story/govt-aiming-to-generate-20-lakh-job-opportunities-across-ap-9814abcd",
+   "d": "2026-12-12",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aiming-to-generate-20-lakh-job-opportunities-across-ap-says-minister/article71807687.ece",
+   "d": "2026-12-12",
+   "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/alamatti-height-increase-will-spell-doom-for-palamuru-srinivas-goud",
+   "d": "2026-12-12",
+   "w": "skip"
   }
  ]
 }
