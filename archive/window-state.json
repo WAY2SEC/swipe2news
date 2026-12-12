@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-12T08:05:00+05:30",
+ "cutoff": "2026-12-12T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-08T23:05:00+05:30/2026-12-09T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 6,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 15:05 IST 8 Dec (window 23:05–05:05 overnight). Feeds 02:25 IST (75/75 ok; older than 1 h, used with search). add_repo tool not available; used existing clone. Published 6: Summit ₹5.75 lakh cr in 2 days (TT 22:30 + DC), arrest over 'circus' posts on armed forces (TT 21:25 + South First + Hyderabad Mail; sensitive, police-attributed, names withheld), 26/11 NIA court proclaims 7 offenders (NewsMill/ANI 21:17 + AIR; sensitive), Kakinada fishermen held in Odisha – minister letter (Andhra Jyothy 03:25 + OrissaPOST), SC hearing on Amarinder Medak land ceiling case (DC 23:22), Huckabee on settler violence (Arab News/AP 17:18). Skipped: KRMB Krishna water (Hans 05:53 Dec 8, before lookback), Hyderabad cold snap (Hans 09:12 Dec 8, before lookback), Naidu Anantapur tour (duplicate of passbooks card). Not opened: ANI summit/26-11 pages, Washington Times, Statesman (4xx). No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted; rebase conflict on web/news-sitemap.xml resolved by taking origin/main and rebuilding."
-  },
   {
    "window": "2026-12-09T05:05:00+05:30/2026-12-09T06:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 23:05 IST 11 Dec. 07:35 run left no state, so window 07:05-08:05. Feeds 07:13 IST (76/77 ok); 722 uncovered events since 23:05 not in seen (222 TG/AP). add_repo tool not available; used existing clone. Published 6: Hyundai 678 acres at NIMZ (DC 23:13), PCA booklet/Acting CJ (DC 23:41), Mulapeta port deferred to May 2027 (DC 23:39), AP pension central share to bank from Jan 2027 (DC 00:44), Vijayawada Sarvottam Station Shield (DC 00:20 + PTI/ThePrint, confirmed), APPCB Vizag industries review (DC 00:57). Skipped: Karimnagar convictions (Hans 10 Dec, old), DC Sept NSAP pension article (old). Nipah TG update (Samayam 06:52) not verified - no 2nd outlet found. Eenadu-only items not opened. No India/world stories this run. build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
+  },
+  {
+   "window": "2026-12-12T08:05:00+05:30/2026-12-12T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 1,
+   "gaps": "Lookback from 00:05 IST. Feeds 08:13 IST (76/77 ok); 789 uncovered events since 00:05 not in seen. add_repo tool not available; used existing clone. Published 2: Nagole car crash 2 women dead, minor allegedly driving (Telangana Today 08:18 + TV9/Eenadu via search; confirmed, no names), Modi Toronto speech C$70 bn trade target (Statesman 08:12, single). Single source (sensitive, not published): Adilabad Rs 2.20 cr land-grab attempt 3 arrested (V6 07:52). Duplicate: Vizag Bay Tech City (card 10 Dec). Review: Matsya-6000 503 m trial (India TV, publication time not verifiable). Not opened: TV9 Nagole, ANI Canada (fetch errors). build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
   }
  ],
  "seen": [
@@ -6188,6 +6188,106 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/934-lakh-pensioners-under-nsap-in-ap-1989720",
    "d": "2026-12-12",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/two-women-killed-in-nagole-accident",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/hyderabad-nagole-road-accident-car-driven-by-minor-rams-into-pedestrians-two-killed-and-three-injured-1978429.html",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.eenadu.net/telugu-news/districts/hyderabad-road-accident-in-nagole-two-dead/529/126226349",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzVTakpiWmZ4Qm1yTUZzUFE0UDN5VXViNzhHSEVWRXZsbm1Fal9IbTFiRDdWQ19NbmdLVnVQaWc1MDROdHYyRWc3RkozTXR3THRldW1wM1FkLUdrRGM1ajVfa01XeG5ramRodE1ySHVuOWlRbEp2bi1sQWFpTmdIRU5nQTZVX0thWU5sbzhidW5GeE96VWhWN3hsMA?oc=5",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSi1qU01JNzR6cWJ4cWpqS2pHMm4tSlF4Q05ONk5ZVGh1d1lqZnl4cTdUUFQ1SWVXaUVlMmt4TnpFaHVKZWR6X3kzSjV3UnIyeUZubVZNbkJMVEJpN2JhVERKQnJZTW5XRGZPZHZjRlFDanRMU2J4VnBpUHptM1RTYm1Yc1E2dE5fQ0dUWUJFM3RlSktJN0h3UXJnYVBMTl9jekR4cGY1alBYV3U0STdRZ3pqblZSdmRuS0lYcHBsMWRqOFYwS2VlMmNSaHlUUlZJRmY1ZGpoQTFJeVljOGU00gHkAUFVX3lxTE1xOVM1Zkt5bUg0Tk1tZGszcURfT3BQbHBBLWFmRkhGcGgzaEhEa0ZvZTM4MmVnZjJ4ajlCaGFOdW5IbU9Nb1dSeExoblN0Y0tYdk1ON0I2S2dtV0dmT2NDU1dhb25zUlV2UWJfNlNNWGdnSkJGMXVBc1ZMaUtickdINVMtdW1rdjRVUXlCTXVxNG1XWFpUYncwQW84TDZNeURSNkp6WjNPSUg2UHlwdnhMZ2lGMS1vYTdMbE9qd0Z1Znh3ZTBmc011VXZqOFR5SERzVFBZZTVmQVg4WE1tZ0tHeUZkbQ?oc=5",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thestatesman.com/india/pm-modi-in-canada-10-key-takeaways-from-toronto-diaspora-speech-1503673630.html",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aninews.in/news/world/us/india-canada-target-70-billion-trade-by-2030-says-pm-modi20261212074912/",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZTZvWEZfNkkyNko3WGxQLXdXdU9PYm1HRWdLTERhU09rMVhnelpXX3QzWTlOLThHWGlYZFNpNi1UaldOZV8tWWRWc2NaVHcxRkptdEo2eW9laC1yNGF5dFFSbDBJalg4Wi1mLXNHWndfZnJ2WnJYRm56bS15M1FxQW1LbXJyRWY1SkhjTGRCV2RMOGFEdEtRQ29aSGRnS1pyWFlycnFTZC15dkZDTnc?oc=5",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOczEwa2l4R0thZ3hZRXdmREpIM3I1ZGFJRVZQRWxvdi1uRzA5anhvOEFnSHRzZjQzWTNTeHdIM1hjWGdBUXhiTlZpLTg0V3RpRHJmMWNmQnZCb25hT1RoOThjVm96RXV6TjJ1UkluRWN5b2d3ZzZoVFRDR3JvY2RseF9Xbi1xUk1HaUpBY1UyN28yU19RZFg5aDl6SmxxTks4ckF3U3ZqZlhQQVhFRkFtR1ZhYldlSGM2ZURBdUJ5bkxPZWJ6Vy1v?oc=5",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/modi-says-india-canada-ties-get-new-energy-under-carneys-vision-3598851/",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSzJFU1RaWDBrVlY3N0pxM1BDelNMRVNpX1dlNTNnN0hqWDBwcVN2eWZEci1JREZ3Tmk4UnhlX1JLTWxiMThmYjZqbHhMZzZRcFY3alpwVC1KYU45MGxNcV9QR05ZeXF2ZGpEaVBDM3lnUWdJSy1OcFhYazU0X01qeFhiNE1ja1VxNFdMZzFMY0VldmpvQ1ljd1VoSdIBoAFBVV95cUxPOXVvUlRqZEowLTlZZGI5ZXIweWZmWTB2NkRPWXJZb242OHRCRU94R3FzV3l6YkFLZWgxN0N0TS10cGx5SlF0dFR1LS13ejV0aDZFRWR4OXdGanJwb2g4UDI4bkJldUZXWkh3NzdaaFIxUFV3RGxrbE0wZDZHTXJFcEVubGZBSjd3NXFTUDFtRmliOUdGN3c4bFFKTHQ4bnVr?oc=5",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOOFR4bXoydmdrXzNpLVdKR0hxaUl5MHVEVXRhQ3M3bWxjLWx0enA4RVFoNjJZMWlmYVNTbW54aWZhdmtmMi1pSk5HNTVsTXZKb0VWVndwNUpMWEYtV1dRLVlSRl9iNmlOazVLbC1neGMzS3Q5MTBsRkdpX1RfOEJpeFhyNGRxUndyYXpBWGxwVlhlOWdDSmxkNUk5MVIwbnlsckRLeWdFYzBIODJtZkZfX3J2U2lENzZpMmFuWnpEYTlRdUprNmtwSlF1UE40Nkl2cUstU285dWxiNHFmeHJwUloxZUhZZlY4MTBVaGQ0UFdLUXVjLVRULVg1UmxOQ3lBVjZkLXFFSdIBjAJBVV95cUxQSVotY29oMGFCR3F0X2pma29vRDV6OGR5Q1llV3NsaDRveDJHVlpDMFFLRW1MbXY5bHF6STFGTlgwQ2JDeC1vMkhxX3M4STloejdJOTNNczNXZlI5NGJneVd0TndFeGhkU1F6OXBpbmlKQlFVdmJSZWtLMDNEdTRYVjJDd1FHV0RmYWN0XzRPRGtWUVJOU3RoYVpGYWFRQmxtNDh1WU5LQnBNaDF5SWNBV1dVM1FGQlQyV3FJSGRkamdYbDA5TlJicTk3UHFrdlpVMzB0NVdSbUJjZDFzcnFMaEotU1JRNG5ZRjdleVVrdlV3R2M5anhtYVlXdjVfQUFHZzFSdUtNSm9CTWlS?oc=5",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVBUQmpIV3BWWVozUmVYQnhJdHVvblA1N1pGVXRwVHg2T1VyZTh6ZmZiOU1iRGFtWXFwM3ZuS0tvanR6WDAwVHVyVmM1QUJ2ZjFuOEFsU05rLXUySkhteVRGcEpiWXRxaUJ1U29vOE8zdEVpR2trLWl2aUxKdEtQUGF3RXpZSzdwbzlFbmFOYjNkN3FTTW1hTmkza1pCZGVNWUg3Ri1GRHNwaU5mSWNQSHFZMXExR3NEMWQ5N2UyLXAwRFRQbDFIa3VNVdIB0wFBVV95cUxPcjJmSG9EbVlWQi1aRjZVZE5ZY2ozX1ZnbGRNMzU2ekVxRmZEdFhPMUxDS2o5NUNWbDROY1QyTGVteHc3SEFpclMyb2FFZ1E5dWJXMUU0ak4wMGt2dmJuQWJXRUR1N2Z1OXpfT2JDLUN1bnpJTlV6SDlhcERjM0pwdHRVQlN0b2NLV2RTVVhMb2RSYV9ZQ2p2NnlubDZVTFVXMEdMSnYxalFnbWpTdjZWRTd3ckhuTm5nWHE5TzI0aThDV0NiVU90WUpyUFdJeFpHM1lZ?oc=5",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/land-occupation-of-rs-220crores-land-with-rs-50-thousdand-trying-three-members-arrest-by-adilabad-police",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRjNrczF1MGdOZXh4ckVLcU1LM2hSaFBLWnRPc1FMRmNsLVZPUDhPaTk5cndtNjVFcDVUZTBnR0xSYjd3Z1hPdEtZQUxmX3hnMXVBMUNZWURobDRrSWdNd1JJekY2Q29veTJrVVA2a0pmTHFxcTZwc3BnOUFGbktOcUZLWlpuUTN2U1V6VnBONkZDaUoxZUtHdzh3eHVIVmxhV2lYSnJjdEprRG9ITDJsc3ZkeG55bzVwMGJPLXduZmRKX1JRc3ZtVg?oc=5",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0NqUUJlb0xfSDF2dmtSWFhfTzdfZG00UzJWUDNVa3YtZ21COGZWejJMWVI3Um03a1IwRkJ6bktXWHpjWjhCRGdkUGRQYmk2T05KUFJ3NUptVnpJZTUxMEZqOTlCN2xtcWZubWxfckppbHF0Z3BoTWlndjdJcVE0dVAzaFk3MWFwdVhCOWsyTzQyalk4aWJpaXVSSF9kVzNXVXgxaXhHdElSZw?oc=5",
+   "d": "2026-12-12",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOajZVa1NiN1pLcUNtem1EVHl4b2xhV3FuTVJQMkk1alQ0c29zYnMyNk5YODVfYldLNl90OVRRTzUwTDkzV3VMYUJOQVNpbEhSa0oxeEdDVk9xdTdmSFh4VUNGM3Qxa1Bna0tyVVE2d2plZnZJT21NdTVrRmxfS19ZUE94bzBHbG9zRDdjX1UwTEVsSW1xT2ZEb05ValJjMFVwN1djQThKWi02WlNOMHhmZDE1SkxJNmNRUl9TX3FVcnR1RVcxUkhfZXhaRHZJRTZyZ3FZV1dySGNzSVJuTnpBQXJmU3kzZ9IB7AFBVV95cUxNc1hULTNBUTVUV0pYZGpSQ1RKdndpT3BWWWJkVS1SQzdUNHoycUNIZGFRWDB3aGRqWFk2a3JLaUlmSDU0dWFpaWJjRmFIa0lCbmtod2RWUFN5MlhhTnRyRmtUdmZzWmtnMkJ5LVN4bzA1TGZjeC1MZV94ajdZdm5LSmNVajRMWnZhQjR5N3kzYjF0MDh3bU9Ua3A5dzFQa3hfSE5rdkR2OTFPYmFQbkhoLTdkNjhxTzFNMDlGRjFEeHJUR3B3Q1dCRVhUNjZyNFBGZ1dlYlRTT29wSjhac0c3aGxQYmd6VHpwNmFVOQ?oc=5",
+   "d": "2026-12-12",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaGhQbThrMVNjY00yMG1aZE1vZV83NGE3MFNBQTNxV0J4eklsZVhwNV80MWliSDU4VElEbUpyU01kUEdxekdBM1R3UFk1XzlpaGJsTG80M21MS3dsM1ktRjd6NVRZTEN0Ykx1bEFCR3RLMGtKNUpCYUh3T2tJb3FKWDlSdkpvaG1LZC15aWRoM1ltb2Fvb1k1YnlzX21YNFpaUkVsOEhQcUVfUm91WGoxVVlUYTU?oc=5",
+   "d": "2026-12-12",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.indiatvnews.com/news/india/matsya-6000-achieves-milestone-in-deep-sea-exploration-successfully-completes-503-metre-trial-2026-12-11-1061595",
+   "d": "2026-12-12",
+   "w": "review"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYzU5TE9YSnl4RnZ4WTU3YW9CalBrRDVhdHhXa2FReTd6SmdpZnRzQjNIamZXSXlqcnpLeFJIbGhzaW43V3dsenFBNW11SU1LTE1ZWnlkMnR4V18tZ0I4Rkd5ZFZOekE1akZSZUdRZFp5cEVscjFUYkRKc1VrSjVxN3NWaXZnZlMzaHFuME50NkQxUENLUHBRVjd4UnB3eWx4Z0tka3A5OHUtSGt3OGdEVVRUTHpQWngyYW9CSTY0WjlqMnNIcHNiWl94cEVTenB2bVYyRGoxYVhsbWc1Z1B3QW5RYmZaQQ?oc=5",
+   "d": "2026-12-12",
+   "w": "review"
   }
  ]
 }
