@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-12T12:35:00+05:30",
+ "cutoff": "2026-12-12T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-09T10:35:00+05:30/2026-12-09T11:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 13,
-   "published": 4,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 7,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 02:35 IST 9 Dec. Feeds 10:54 IST (76/77 ok, 903 uncovered events in lookback). add_repo tool not available; used existing clone. Published 4: Nipah no new cases/30 negative (Devdiscourse+News Mill, both ANI copy of Health Minister statement; vs official), KTR/Harish Vijay Diwas (Telangana Today 10:40), Apple services outage (TT/IANS 10:15), US sanctions Iran oil network (TT/IANS 08:22; late-found). Duplicates: Bihar wedding boat capsize (8 Dec), Duttalur ammunition plant, Steel Exchange Vizianagaram, Mahalakshmi occupancy, Sankranti holidays, Vizag Stone Fest, Hyderabad startups/summit. Not opened: Google-News-only links (Dugarajapatnam shipbuilding, Polavaram by Apr 2027, T-Fiber Rs300, Lokesh-Kamath, Kharge delimitation, Seethakka); feed URLs not from WebSearch refused by fetch; Statesman/Storyboard18 4xx. Search engine returned few same-day results; only 1 district search (Nalgonda). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
-  },
   {
    "window": "2026-12-09T11:05:00+05:30/2026-12-09T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 04:05 IST. Feeds 12:10 IST (75/77 ok); 921 uncovered events since 04:05 not in seen (249 TG/AP). add_repo tool not available; used existing clone (reset to origin/main). Web search again indexes few of today's articles. Published 3: TG HC lifts stay on POWERGRID Bidar-Kurnool line in Sangareddy (LiveLaw 11:00, single, routine court), consumer commission orders Rainbow Hospital to pay Rs 9.42 lakh (NewsMeter 11:39, single), Chhatrapati Sambhajinagar pharma gas leak kills 5 (NTV 11:27 + V6 12:05, confirmed, sensitive, other state). Duplicates: Nandi awards Dec 14-15 (card 9 Dec). Skipped: Vijayawada book festival (Hans 9 Dec, before lookback). Not found by search: NHAI Narasaraopet-Guntur tenders (GK Today), AP collectors' conference Dec 15-16 (HMTV), New Century Cement AP plant (BigMint), Nellore panchaloha idol six held (DC; sensitive single source anyway). Nipah Haryana/Asifabad items already covered 11 Dec. build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
+  },
+  {
+   "window": "2026-12-12T12:35:00+05:30/2026-12-12T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 7,
+   "review": 0,
+   "gaps": "Lookback from 04:35 IST. Feeds 12:42 IST (76/77 ok); ~1000 uncovered events since 04:35 not in seen. add_repo tool not available; used existing clone (reset to origin/main). Published 3: TG SAFE raid on unlicensed Hafeezpet pharmacy (Telangana Today 12:46 + Siasat 12:10, confirmed), GHMC 295 Indiramma insurance enrolment centres, deadline Dec 18 (Oneindia Telugu 12:29 + BigTV 09:54, confirmed), AFA Dundigal 218th course graduation parade (The Hindu via KhanList 12:22, single, PIB curtain raiser). Skipped (before lookback): Telangana Nipah bulletin 78 negative/699 quarantine (ANI first 02:41 IST), Kurnool Indo-Sri Lanka cycle rally (Hans 01:52), Nagarkurnool SP crime review (Hans 00:33), Hyderabad Bangladeshi trafficking racket (4 Dec), TG SAFE Hanumakonda/Boduppal (2-3 Dec), AP HIV meetings (3 Dec), Suryapet workers protest (10 Dec). Not found/unverified: army helicopter crash 13 dead (Disha; search returned only 2021 items), Serbia explosives factory blasts (Al Jazeera; only old items), Chennur motor-wire theft (HMTV), AP collectors conference (HMTV). build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7333,6 +7333,81 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOGJTSG8yQnVSbEppWU4xT1g0bzVjRkctdThBZEhiZHd4alUwZTZVd1FuV29TZjlYbzFKNWxxVGtjRXA5MjlBREVURjFQRE50aEV5WHZzTy12cDZIYmRSSElzWEl1ZFh3aTNHRmk4WEExaGt1TmxKVlpQN1ZCWV84VFhpQzNyMVVRVkZRRXc0Tm9GenFWWGRWQlpKOXRoMG01YkctZldmRHhXSndha0Zz?oc=5",
    "d": "2026-12-12",
    "w": "12:35"
+  },
+  {
+   "url": "https://telanganatoday.com/unlicensed-pharmacy-raided-in-hafeezpet",
+   "d": "2026-12-12",
+   "w": "p"
+  },
+  {
+   "url": "https://www.siasat.com/tg-safe-seizes-meds-worth-rs-10k-from-unlicensed-hafeezpet-shol-3598922/",
+   "d": "2026-12-12",
+   "w": "dup"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/indiramma-family-insurance-deadline-approaching-indiramma-family-insurance-for-registration-ghmc-s-518881.html",
+   "d": "2026-12-12",
+   "w": "p"
+  },
+  {
+   "url": "https://www.bigtvlive.com/telangana/indiramma-family-insurance-ghmc-sets-up-295-registration-centres-in-hyderabad.html",
+   "d": "2026-12-12",
+   "w": "dup"
+  },
+  {
+   "url": "https://khanlist.com/story/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-2cc242fb",
+   "d": "2026-12-12",
+   "w": "p"
+  },
+  {
+   "url": "https://english.publictv.in/zero-new-cases-all-78-daily-tests-negative-telangana-tightens-nipah-containment-as-699-remain-under-quarantine/",
+   "d": "2026-12-12",
+   "w": "skip"
+  },
+  {
+   "url": "https://thehansindia.com/news/cities/kurnool/indo-sri-lanka-maitri-setu-cycle-rally-reaches-kurnool-1150639",
+   "d": "2026-12-12",
+   "w": "skip"
+  },
+  {
+   "url": "https://thehansindia.com/news/cities/khammam/focus-on-preventing-road-accidents-sp-1150596",
+   "d": "2026-12-12",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-police-bust-trafficking-racket-rescue-6-bangladeshi-women-3593314/",
+   "d": "2026-12-12",
+   "w": "skip"
+  },
+  {
+   "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-to-involve-district-health-officials-in-hiv-control-focus-on-95-95-99-targets/",
+   "d": "2026-12-12",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.siasat.com/tg-safe-seizes-meds-worth-rs-10k-from-unlicensed-hafeezpet-shol-3598922/",
+   "d": "2026-12-12",
+   "w": "p"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdWhlNHVpbEU4eERGcDc3R1IxdTV0d2h2VEF0dVpEUkVvOTAwRFB3Yk1sbGpZUTVQTl9TMHJyVHJydnR5dENldHo3RVZTaUVaajlISDFNQW9wNlJiSks5YmRnaEQ5ZHo4dVJXaGhCN2liblhPT1BoZWw0MnNtQ1pYcUZfVmZsWTluV2dLRlpGZzFpNzJHRno4QUVJNNIBoAFBVV95cUxPbmJ1RXdTMkZWWlg2QXV2Q0Q1aVNpcXhUQS10eld5VkFtWEFxUzFLQTV4OUV0RGJGYmFRb0lXS3FaYVZzNnB3ei16STZxUS1uaXc1VDU5a3hxREY5NU10MGF2YkZERjM2OC1manNfaXBuRlFfekJKUWF2ZHVEeTNfaTE5WUlZZWdRMG9zb2RGaWJ6U3RIajdfOUNjck1ZSEE4?oc=5",
+   "d": "2026-12-12",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/unlicensed-pharmacy-raided-in-hafeezpet-medicines-worth-10000-seized/article71807065.ece",
+   "d": "2026-12-12",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece",
+   "d": "2026-12-12",
+   "w": "p"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTmgzRWRpZ0Y4MFZzNkl5b3EwTGtnbXRLenJZLWNpTHR5aWdCRTF0NFRWQVgxUktxV0ZZUy1HQkVHY09YRVJUYkUtZFJHeTNNZEpWWG54ZXlzWHpPbXhwRjhuQXRKY091c3RFTGpyUVQxbVBVWk1PRVZHQzFEQTJfdXdXMVJLLVFSbHZHV0piS3FPTXJuYUdpdVdvdGdMYW1TT0s0U2c1dHJkUVFHNk41Q2J1c1p3UnFCeXJzcUZXWTM0YTJ6MU4tbGVhcWxpY3RQeERtUm1QdmVULVFJWmpjVXMyaE5WeFBU?oc=5",
+   "d": "2026-12-12",
+   "w": "p"
   }
  ]
 }
