@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-12T14:05:00+05:30",
+ "cutoff": "2026-12-12T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-09T12:05:00+05:30/2026-12-09T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 04:05 IST 9 Dec. Feeds 12:16 IST (74/75 ok, 839 uncovered TG/AP events). add_repo tool not available; used existing clone. Published 4: ISB Telangana Climate Atlas (Telangana Today 11:30 + PSU Connect + GKToday), IMD El Nino warning (Siasat/TOI 11:13, forecast, single), HC on GO 111 (V6 10:23 + NT News; late-found), Kukatpally Rs30.80L cash in auto (NewsMeter 12:02 + HMTV 8 Dec; sensitive crime, no names, sources differ on trigger). Skipped old: Sanjeevani rollout (TT 26 Aug), Fort Hood (search returned old Hasan stories), Palnadu tiger (covered earlier). Duplicates: Neolithic axe (seen 09:05), New Year deadline (8 Dec). Not opened: Google-News-only links (AVGC policy, ADB 7.1%, Seethakka, HC regularisation, Godrej, Resolven); WebSearch rejected several allowed_domains queries (HTTP 400). Single source not used: Bandlaguda murder (Siasat). District searches: Nalgonda, Srikakulam, Palnadu, Kukatpally/Medchal, Rangareddy. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
-  },
   {
    "window": "2026-12-09T12:35:00+05:30/2026-12-09T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 05:35 IST. Feeds 13:47 IST (76/77 ok); 994 uncovered events since 05:35 not in seen. add_repo tool not available; used existing clone (reset to origin/main). Web search again indexed almost none of today's TG/AP articles; feed URLs not from search refused by fetcher (Siasat vet university 117 posts, Siasat Siddipet Nipah, Guardian). Published 1: Serbia Baric explosives factory blast (AP via Boston Globe 12:35 IST + Al Jazeera AFP/Reuters, confirmed, sensitive, world). Skipped (before lookback): Hans Jagtial MLA Nipah (10 Dec), DC minister Nipah review (8 Dec), DC doctors on Nipah (7 Dec), South First AP Nipah watch (8 Dec). Not found by search: TG kharif Rs 1,008 cr payment (Andhrajyothy), Kuppam Ambedkar statue (ThePrint/ET Gov), Asifabad collector Nipah rumour denial (HMTV), Vijayawada cyber PS honour (ETV Bharat), Markapuram leopard (Eenadu/Prajasakti), Tirupati Nipah alert (V6), Srikakulam plastic-free (HMTV), Khammam Khelo India (HMTV), Vizag Operation Lungs (Yo Vizag). build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-12T14:05:00+05:30/2026-12-12T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 06:05 IST. Feeds 14:17 IST (75/75 ok); ~1009 uncovered events since 06:05 not in seen (235 TG/AP). add_repo tool not available; used existing clone (reset to origin/main). Search again indexed few of today's TG/AP articles. Published 2: Shilparamam/Madhapur 30+ GHMC vendor stalls fire (Hans India 12:29, single, no casualties reported), PVNR vet university 117 faculty posts (Siasat 13:36, single, routine). Skipped: Owaisi morphed-images case (Siasat 10:16 only verifiable source; Etemaad page empty, Telangana Today item is Dec 2025) – single source, sensitive; Gaza strikes on Eisenkot's first day (Arab News/ODT/Aaj 11 Dec, before lookback; figures differ 4 vs 10). Not found by search: Amaravati-Hyderabad 40 km shorter route (ETV Bharat), Sircilla weaver recorded dead (HMTV), IRCTC Warangal tours (Siasat), Kuppam Ambedkar statue (ThePrint), constable prelims hall tickets (Sakshi Education). build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7478,6 +7478,36 @@
    "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-ramps-up-nipah-watch-readies-hospitals-and-advises-caution/",
    "d": "2026-12-12",
    "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/major-fire-guts-over-30-stalls-opposite-shilparamam-in-hyderabad-1150789",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/117-faculty-posts-open-at-telangana-veterinary-university-3598963/",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-case-booked-over-morphed-images-targeting-owaisi-3598868/",
+   "d": "2026-12-12",
+   "w": "single"
+  },
+  {
+   "url": "https://www.arabnews.com/middle-east/israeli-strikes-kill-10-in-gaza-hours-after-new-government-takes-office-3016123",
+   "d": "2026-12-12",
+   "w": "old"
+  },
+  {
+   "url": "https://www.odt.co.nz/news/world/israeli-strikes-kill-ten-in-gaza-on-eisenkots-first-day-as-new-prime-minister-w2djz6iz",
+   "d": "2026-12-12",
+   "w": "old"
+  },
+  {
+   "url": "https://english.aaj.tv/news/330484469/four-killed-in-israeli-strikes-on-gaza-after-eisenkot-becomes-prime-minister",
+   "d": "2026-12-12",
+   "w": "old"
   }
  ]
 }
