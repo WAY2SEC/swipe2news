@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-12.json
 
-**168 error(s), 3 warning(s)**
+**168 error(s), 4 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-12.json
 
 ## Warnings
 
+- 12.12.2026: e/village-gram-sabha used 2× (no similar picture left in the library – consider adding one)
 - 12.12.2026: e/municipal-council-meeting used 4× (no similar picture left in the library – consider adding one)
 - 12.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
