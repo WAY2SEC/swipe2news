@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-12T13:05:00+05:30",
+ "cutoff": "2026-12-12T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-09T11:05:00+05:30/2026-12-09T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 3,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 03:05 IST 9 Dec. Feeds 11:18 IST (74/75 ok, 880 uncovered events in lookback). add_repo tool not available; used existing clone. Published 3: Air India first A350-1000 (Telangana Today/IANS 11:16), Kurnool bus hits Konda Reddy Buruju (AP7AM 08:44 + Andhra Prabha; late-found; sensitive, injuries, sources differ on bus operator), AP varsities in South Zone women's kabaddi R4 (Hans 05:06; late-found). Single source (not published): Sircilla three youths arrested for assaulting police (HMTV read; Disha 4xx). Skipped as old: SCR Christmas/Sankranti special trains (6 Dec), Sanjeevani trial (DC 25 Sep; Samayam not opened), Karimnagar stamp exhibition (7 Dec), Anantapur CM tour prep (7 Dec). Not opened: Malkajgiri Rs 800 cr railway (Disha 4xx), ANI A350 (4xx), Seethakka women entrepreneurs (The Hindu not in search). District searches: Kurnool, Sircilla, Khammam, Guntur/Vijayawada, Nizamabad/Adilabad, Tirupati/Nellore, Warangal/Karimnagar, Hyderabad. build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
-  },
   {
    "window": "2026-12-09T11:35:00+05:30/2026-12-09T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 7,
    "review": 0,
    "gaps": "Lookback from 04:35 IST. Feeds 12:42 IST (76/77 ok); ~1000 uncovered events since 04:35 not in seen. add_repo tool not available; used existing clone (reset to origin/main). Published 3: TG SAFE raid on unlicensed Hafeezpet pharmacy (Telangana Today 12:46 + Siasat 12:10, confirmed), GHMC 295 Indiramma insurance enrolment centres, deadline Dec 18 (Oneindia Telugu 12:29 + BigTV 09:54, confirmed), AFA Dundigal 218th course graduation parade (The Hindu via KhanList 12:22, single, PIB curtain raiser). Skipped (before lookback): Telangana Nipah bulletin 78 negative/699 quarantine (ANI first 02:41 IST), Kurnool Indo-Sri Lanka cycle rally (Hans 01:52), Nagarkurnool SP crime review (Hans 00:33), Hyderabad Bangladeshi trafficking racket (4 Dec), TG SAFE Hanumakonda/Boduppal (2-3 Dec), AP HIV meetings (3 Dec), Suryapet workers protest (10 Dec). Not found/unverified: army helicopter crash 13 dead (Disha; search returned only 2021 items), Serbia explosives factory blasts (Al Jazeera; only old items), Chennur motor-wire theft (HMTV), AP collectors conference (HMTV). build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-12T13:05:00+05:30/2026-12-12T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 05:05 IST. Feeds 13:14 IST (77/77 ok); ~1019 uncovered events since 05:05 not in seen (274 TG/AP). add_repo tool not available; used existing clone (up to date with origin/main). Web search again indexed few of today's articles. Published 2: Hayathnagar Netaji Nagar sinkhole on HMWSSB trunk sewer (Telangana Today 13:35, single, routine civic), AP credits Rs 1,111 cr kharif paddy dues (Andhra Pravasi 07:59, single, routine). Skipped (before lookback): Siasat 5 Nipah deaths (9 Dec, already covered), DC/Hans Nipah minister/MLA (8-10 Dec), Siasat Tadbund/Bowenpally graveyards (8 Dec), Hans Saikiran/Etikoppaka handicrafts awards (9-10 Dec), PIB handicrafts awards conferred (11 Dec 17:40). Already covered: Naidu proxy rule, Bay Tech City, Reliance KG, Puri-Tirupati sleeper, NTPC Green 9 GW. Not found by search: Cheriyal nakashi recognition (HMTV/Andhrajyothy today), Owaisi morphed images case (Siasat), 4 drug special courts (Andhrajyothy), Cyberabad 6,263 marital disputes (Hyderabad Mail), Odisha bonded labourers (NIE), Perecherla-Kondamodu road (ETV Bharat), electric sleeper bus (Oneindia), Adilabad library (HMTV). build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
   }
  ],
  "seen": [
@@ -7408,6 +7408,41 @@
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTmgzRWRpZ0Y4MFZzNkl5b3EwTGtnbXRLenJZLWNpTHR5aWdCRTF0NFRWQVgxUktxV0ZZUy1HQkVHY09YRVJUYkUtZFJHeTNNZEpWWG54ZXlzWHpPbXhwRjhuQXRKY091c3RFTGpyUVQxbVBVWk1PRVZHQzFEQTJfdXdXMVJLLVFSbHZHV0piS3FPTXJuYUdpdVdvdGdMYW1TT0s0U2c1dHJkUVFHNk41Q2J1c1p3UnFCeXJzcUZXWTM0YTJ6MU4tbGVhcWxpY3RQeERtUm1QdmVULVFJWmpjVXMyaE5WeFBU?oc=5",
    "d": "2026-12-12",
    "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/sinkhole-disrupts-netaji-nagar-traffic",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrapravasi.com/andhra-pradesh/andhra-pradesh-news-kharif-paddy-procurement-dues-cleared-for-grain-purchased-till-december-11-10167",
+   "d": "2026-12-12",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/5-nipah-deaths-confirmed-special-teams-sent-to-karimnagar-jagtial-3597353/",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://deccanchronicle.com/southern-states/telangana/people-need-not-worry-about-nipah-virus-minister-2012142",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/people-should-remain-alert-against-nipah-virus-but-not-panic-mla-dr-sanjay-kumar-1150098",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/spare-tadbun-bowenpally-graveyards-from-nh-44-corridor-locals-to-cm-3596442/",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348461&reg=48&lang=2",
+   "d": "2026-12-12",
+   "w": "skipped"
   }
  ]
 }
