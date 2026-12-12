@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-12T16:05:00+05:30",
+ "cutoff": "2026-12-12T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-09T14:05:00+05:30/2026-12-09T14:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 06:05 IST 9 Dec. Feeds 14:15 IST (75/75 ok, 838 uncovered TG/AP). add_repo tool not available; used existing clone. Published 1: SC on EWS quota from 50% general category (LiveLaw 10:12 + Siasat 13:45; late-found). Skipped single source (sensitive): Siasat shepherd shot by peacock poachers, Siasat 4 Hyderabad Umrah pilgrims detained in Saudi. Skipped old: Hans Kishan Reddy WE ITTC (7 Dec), Hans Dachepalli tiger alert (6 Dec, Palnadu tiger covered 6–7 Dec), AIR Naidu passbooks (July). Already covered: Nipah updates, New Year permits, Kakinada fishers, Apple store, Patancheru eateries, Godrej pact. Not opened (WebFetch provenance block on feed URLs; searches did not surface them): Hindu Naidu/GVMC 24 TMC Polavaram for Vizag, Hindu Seethakka women entrepreneurs, TT Hyderabad supplements survey, Sakshi Malkajgiri ₹800 cr railway works, Hans CCLA re-survey, NIE Lokesh–Kamath startup city, NIE toddy ban ruled out; Deccan Herald EWS (client error). District searches: Khammam/Bhadradri, Srikakulam/Vizianagaram, Mahabubnagar/Wanaparthy/Nagarkurnool, Anantapur, Palnadu (no new dated items). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
-  },
   {
    "window": "2026-12-09T14:35:00+05:30/2026-12-09T15:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 07:35 IST. Feeds 15:41 IST (77/77 ok); 319 uncovered events 13:00-16:05 not in seen. add_repo tool not available; used existing clone. Published 1: Telangana HC quashes Arms Act case over single cartridge at RGIA (Siasat 14:31 + LiveLaw 11 Dec; confirmed; accused not named). Skipped as old: TTD VIP break cancellations (DC 7 Dec), KGBV 501 posts (DC 2 Dec). Not found by search: AP cabinet Dec 24 (HMTV), college bandh (BigTv), Congress social media 17 seats (Siasat), TG Rs 1,008 cr paddy payment (INDToday/Andhrajyothy), Vijayawada Karakatta demolitions (Disha), Nellore sarpanch death (DC), Karimnagar fake Nipah video (Hyderabad Mail), Bhainsa street lights (HMTV), CP at Khelo India (Siasat). Telangana Today news-sitemap fetch was a stale 05:07 copy. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-12T16:05:00+05:30/2026-12-12T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 0,
+   "published": 0,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 8,
+   "review": 0,
+   "gaps": "Lookback from 08:05 IST. Feeds 16:11 IST (75/77 ok); 345 uncovered events 13:30-16:35 not in seen. add_repo tool not available; used existing clone. Nothing published: feed article URLs (Siasat Bangladeshi trafficking 4 rescued, Siasat TG HC failed-business ruling, Siasat Gaza strikes) refused by WebFetch (not from a search result) and not found by search; Eenadu/TV9 daughter-killed-mother and Hans Gannavaram lorry-auto crash not found by search. Skipped as old (published 9-11 Dec or 2025): Godrej Rs 10,000 cr TG MoU, Anadrone Rs 275 cr Nellore plant (YourStory, DC, Hans x2), AP cabinet Rs 6,000 cr mining plan (Hans 11 Dec), Khelo India Warangal athletics (DC 10 Dec), TT 2025 Bangladeshi rescue."
   }
  ],
  "seen": [
@@ -7601,6 +7601,31 @@
   },
   {
    "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/telangana-to-fill-501-contractual-teaching-posts-in-kgbvs-and-urban-residential-schools-applications-open-december-10-2010233",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://yourstory.com/2026/12/anadrones-rs-275-cr-nellore-project-adds-to-indias-ammunition-manufacturing-push",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/nellore/foundation-laid-for-duttalur-defence-drone-facility-with-7500-cr-investment-1149883",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/four-bangladeshi-women-rescued-from-prostitution-racket-in-hyderabad-three-held",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-clears-rs-6k-cr-mining-revenue-plan-1150262",
+   "d": "2026-12-12",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/khelo-india-puts-warangal-on-national-sports-map-2012680",
    "d": "2026-12-12",
    "w": "skipped"
   }
