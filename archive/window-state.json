@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-12T06:05:00+05:30",
+ "cutoff": "2026-12-12T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-08T21:05:00+05:30/2026-12-08T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 4,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 13:05 IST 8 Dec. 21:35 run left no state, so window covered 21:05-22:05. Feeds 21:13 IST (76/77 ok). add_repo tool not available; used existing clone. Direct feed URLs refused (provenance) – only search-surfaced pages opened. Published 4: Bhatti – 20,000 MW more power needed (TT 20:59 + DC + UNI), Godrej Properties ₹10,000 cr MoU (Equitybulls 18:10 + Upstox; late-found), Hyderabad Press Club condemns midnight raid/arrest of TV journalist over 'circus' post (Siasat 20:58 + TNM; sensitive, journalist unnamed), AOC announces 2028 Senate bid (Al Jazeera 19:11 + CBS; late-found). Duplicates: SpiceJet cell/Mamnoor airport (18:35 card), Scotch consignments release (11:05 card). Skipped: Harish Rao 72.24 TMC Krishna claim (TT only – sensitive single source), Mars pet food Siddipet (no current-day article surfaced), Polavaram 25 TMC to Vizag / Krishnapatnam LNG vessel / NIMS-Stanford MoU / Prakasam animal hostels (The Hindu pages not surfaced by search). No district searches (time)."
-  },
   {
    "window": "2026-12-08T22:05:00+05:30/2026-12-08T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 21:05 IST 11 Dec. Feeds 05:19 IST (74 ok); 780 uncovered events in lookback not in seen (210 TG/AP), most already reviewed by earlier runs. add_repo tool not available; used existing clone. Published 3: Nandyal insurance murder 4 arrested (Hans India 03:27 + Andhra Jyothy 03:57; police, confirmed, no names), HCL Rs 5 cr to TTD BIRRD trust (10TV 21:18 + TTD release + Vaartha; official), Houthi evacuation warning Jeddah port/Riyadh KAFD (Tribune/Anadolu 21:38 + Reuters via Al-Monitor + Xinhua; confirmed). Old/not eligible: National Lok Adalat today (Sakshi/DC articles 3-4 Dec and 30 Nov), Chaitanyapuri sit-ups student death (already card 11 Dec), green hydrogen/Kuppam (duplicate of 20:35 card), SC/ST separate commissions (cabinet decision earlier; NT article not found). Single source (sensitive, not published): Medak farmer suicide (TT 22:02), Balapur 2 kg ganja arrest (TT 22:11). District searches (Khammam, Guntur, Karimnagar, Visakhapatnam, Warangal, Kurnool, Nizamabad, Nellore) gave no dated new articles. build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
+  },
+  {
+   "window": "2026-12-12T06:05:00+05:30/2026-12-12T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 5,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 22:05 IST 11 Dec. Feeds 06:13 IST (77 ok); 115 uncovered events since 04:30 not in seen. add_repo tool not available; used existing clone. Published 5: Paritala Sriram takes charge as Sri Sathya Sai ZP chairman (Hans 01:48, single), AP Rs 2,052 cr paid to paddy farmers (Andhra Jyothy 05:37, single), Banaganapalle assigned-land farmers protest (Hans 01:50, claim), Trump says Putin agreed holiday truce (CBS 23:45 + ABC/AP, claim, confirmed), Milwaukee Islamic centre shooting (WPR/AP 01:54 + WISN + NBC Chicago, confirmed, sensitive). Duplicates: Ravinder Reddy rejoining BRS Dec 16 (card 11 Dec 18:05), hate speech bill select committee (card 11 Dec 15:05), Nipah Haryana alert (card 11 Dec 16:35). Old: CEA 7.5-8% growth (Pioneer, Jan 2026). Not found in search: 8,000 surplus teachers (NT), KRMB chief NSP visit, Ponguleti surveyors, AP panchayat Rs 992 cr, 4 special drug courts. Eenadu-only items not opened. Not opened: ANI hate speech (fetch error). build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
   }
  ],
  "seen": [
@@ -5918,6 +5918,231 @@
    "url": "https://telanganatoday.com/houthis-warn-of-attacks-on-jeddah-port-riyadh-financial-district",
    "d": "2026-12-12",
    "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/anantapur/paritala-sriram-assumes-charge-as-first-zp-chairman-1150637",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/andhra-pradesh-deposits-rupees-2052-crore-into-bank-accounts-of-149024-farmers-says-minister-nadendla-manohar-1584831.html",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/farmers-protest-land-inclusion-in-prohibited-list-1150638",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.wpr.org/news/police-respond-milwaukee-islamic-center-shooting-multiple-victims",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/former-mla-enugu-ravinder-reddy-set-to-rejoin-brs-party-on-december-16-1584849.html",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/former-yellareddy-mla-to-rejoin-brs-on-dec-16-2013016",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/govt-plans-legislation-to-curb-hate-speech-ponnam-1150707",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://dailypioneer.com/news/india-likely-to-grow-at-7-5-8-cea",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUQVdya0stOXNpMDA3RG1LbDVpLUk3OHF1ZW4wczdCRlY5Tm42bXAxLXIyOGpMX1pKMVdJWkpKa1ZjSk9mOEkyLUE1ZkUyQlBDa2tqai1wWkFDeEpPakZTc3gwMDU1dHdRd1JXTVdqUmRUdWkyaVl0RGlQdw?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tOTZvZG5DcFNHaTVvUXNZU3pIVUh4RnpnR0RKaFBkVTFiaEFvT1hrdHppbGVkenF0SHJ2d28yTkN0bFJVMHhRMktSb2pBUjA1dGhQZmxWTUhZZkdneUNvelNOOV8tUQ?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUktWk1wQkstbFhaeEhYdkNjTmNQcHY4MlMtODgzMGdWdWlrT1JQeVFsZk1qZUlxYk1XdU01S015ckpSbWt4czJsN21MMkNUUEEyZEZiN3JMR1Fhd21MNkZGY1dVRW9vVkUxbVVaV1Z1MnVpTUpUc19HRzhha25rdlloZjdmQ1I4LXF5bXk4Q3haeUNIVk9oNVZuSlJNVjljNFo0a1Z5NS1mN213bm94VXMyYkhUS0lNWHfSAb8BQVVfeXFMUGN4SkhXNXVncEh2aXRBUk96amZwY1FMR1ZHb1JkY2VGVW13OEZaeTVXX0tLeG9URWxvSkJia1BERHZrRHlPbGFvUklFd0p3QWNUTjdERlV3SUxPWkZjNEJ5bUtiY3R1WVpaWG1RYVREMlMwVEZUNmRXZUdKTy10a1B5WWU4NWNab0tvdVpYS1QyUHdpOEhuZm54cGtzWlp3QmtmT3dmZHNrX0NlMlhLTmhxYUVPU2Y0UFJIRU9sQUU?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnZiNEN6NkdIUHpDYnRrNDl1OWp0eTFyWUFha082M1o0bmVYanBtUWtQODZsdm5zanpZOEh3OE9JWnhPemJKUW9Hckw5TjFVLU5BN1RmTDZvZ2dVQjJBaHF1ZzBlZDF6Vl9oUU9wX2NvOHJ5cHRnandEa1hjTVhURktmN3Z2QzFOMU1veGVoNVJqUGhTU2VQeDJWRExTRGhrcTN3UG9GaWdsODFKeHkwQnp4WGtWTUxNbVHSAb8BQVVfeXFMT0JyT01xNXotYXRRcUxUWUt5RVhjdHowY2ZwQzRkQ0NOZ0NCYThqYWVNSVVlSnVRMWMxTFFkYjQxekR2U3doYjVzaWNkVlplZDNnbFBDdllUcF9wbWpLcDI0Ylo5aEhFS0V6ejJwdExQd3IySjk2ZVpFdDQ2M19MRjFaUDNMTTVQZkt0Znk4UnZSTVh4YUJGclRBOElEWmdtN0tLNHFoWThKcUJkNnpPRGlwa0IzNEFHV3FNeUEzamc?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbm5XZEl4SXk3UlhGQU9WaE81bjBoZnkyU2dTN05SRDFuaG1HS1M1NXEyN2NXWGlsUzBlaXdoYTdKenE3NVQ0bjhCeHR0VWNUUmJhVUQzZzhRSDI2ZFVtT29zUVktcTVEODlBSF8tZEo5Y3pLNmp3TEdHMlBDSmJvOWhuWkxHM25idWhfMFppV21DeVg3a21uSw?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdlBsZVg5T3pKdFNLMllZY1dfU21SOUg0c2pjMmZjb1lPeElqT0hud09sSlk4SXFuNlE0MFBnNFU1RmIyRTBmbkR1bjJ1cEFNTWo0MmRoR2xSeTFiVVZESHJjcGYzYm9pUTVqdnRDY0dpUTVCZWx2QlkwRlNKYzRfMVZHbDNHT1JzRXhyRzloRkNFQ2loUUgxY1c5OUZKVjUzZzlYNkFZSjdIdmk2YlB4b2N6V3A5VUowYjVLRWxUVVc?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMzhvZWVZLVduTTRsR2VNaDJ0UkcwMXlVXzVGQ3NLSFdyQ2FrWENpNjVsNFAyNnFrUDV6MGFVNnUxY3o2eGZnNGRkYk0wdHpLenRCY1BFVEFFM2RJeDIyakdDNmZZM3RHNTJsLTR1UmhydU9tbTFzbHNyYmZvcWN5R05NM1MxWXVoWHBFcGpid1dYTGp2TDREVzNPTmg4eUd0YkQ5aDlZTFhVZlNxWHJKRHA4VHlObUJ3VE9xVNIBvAFBVV95cUxQMzhvZWVZLVduTTRsR2VNaDJ0UkcwMXlVXzVGQ3NLSFdyQ2FrWENpNjVsNFAyNnFrUDV6MGFVNnUxY3o2eGZnNGRkYk0wdHpLenRCY1BFVEFFM2RJeDIyakdDNmZZM3RHNTJsLTR1UmhydU9tbTFzbHNyYmZvcWN5R05NM1MxWXVoWHBFcGpid1dYTGp2TDREVzNPTmg4eUd0YkQ5aDlZTFhVZlNxWHJKRHA4VHlObUJ3VE9xVA?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUk1Pak8yMjhYZGFJMHM1Q2hHV1hnOF9hanZ4UVVMeGFNWWh0TnRyQ2dPWnN3RzN5SFlOSlVHSUp4OHRnZURuTUx1SnBjSWJ6TjFCX0pHanVVSDV1QVZobzFpcVVweTlxdGppR0c4azk0Rlp4Nllld2JUaWx1dzBkbGtRcVlfSG1rQVFLTGI1YTVpOUJESnpZUG9xenZ2TDZ5OTVJOFNQNmV0SFpHY1hmV2tSMFZlNjNWYXc2Q3lGMnZ4bDdEM0hFOS1WQzFDcElnUjhQSzJKREZlY03SAeABQVVfeXFMUDJZdGNXZnI2UGxsRUxHMTJ2ZmdpWEZuN0Jwb2w5bUs2Y2dMaXZoakhqYnRTLTFpLVYtQWNOcHhSSEN4TV9Ha0ZFMFYtVDdxTFhIVE1KWThJWDh4bjBsNF9GaWlTY3dBUTJpZmppd0JheHJUYy1lTl82RGt4RHQ1RXd1bUJIeGgxN3F6VTRkZjdZWkhGbzZ6MDJHUVpHeXJYSlB3VHZGRWRlbkVVcVVCMFAzbVIwZWYtX0FuaGY3c0VRRlJHT3lfOVMxb1lTTFF2d3l1MkhuU3VqOHlMeV8wUzA?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNEVhc182MEhsVDZnZ1g2MDZlRGF3c0loUmNDTjc3bmtWbE9jMmtFX25JTW9iNDFjZlFWQmQ2RHd0dWFSWU1vSVM3LTZOZnpTMVAzVjdjNGtwZmQtdUhxeE1nUUpSZTRObGhDQ0FwUkRwSUJEbjlaNFBpR3RVd1dCOGJVOTVoR3QyT1BER3c1UHhWSXVXZ1AwT0taVmYyUHlUUkhDVjNvT1luRWkydEJYdnBTS0NCNDIzTFFhY3RvRDlVS0R0TzJaem9BZzhjVElrZ2RUQXMyeU5RZw?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWVl0MXAwMjExTlFJVHFqZC1UNmdRLXl3bUxvOU9Vb2Ixb2cwOTF5eHNhTjVNVE9EWEp1ZEk2dGFka21zNjZRWkVXLVNyZDhZN1JFSHVxSnoyVVozNlZWaHgtSC1NSHY4a0wwUkM4bGIzUVR1aUJHenV0c2ItZDFpU1JvWkRfZHZHcHlicVZHVHdPWEJ5NFBXYzRhbXItbEJ2YkZqbVg4U1p5d2RfRW8wck1yVU5iOUVJbDNBcEQ5OTNFWGZGYWVGUlROTjg5S0VER3hyQkk0WFlnMTNFSkhRZVNvVXZUbEU3R1FKMnQxems2ZjQ2MlFDZ3paWlA2Ulp5UkHSAYcCQVVfeXFMUGdEWDQ3RHBkZDhQZmgybF9Vd2ozRDBJeUNMSFZzR2RQbzhBOVB2NnRzRzFDalRqeExWbnk3R0NOdlZicXpQVS10NndneW1JVkVxdHBZR3hPRzRhbG10ekVBSnR5NDhXVXZya1FQY09XYXpGVm9XTmdOZXNRV05BUExLcjI4enFtV3JwVWUtcXcxdXA1NXc1TjA3VFFUSnkxWUt0VGctb1FFMEVzSlZWdDJfRVVWZjk2ckRGQjJrRE9ndm9raktUSnA1cmx3UnJCX1lvZWxCeTZlOWxNUlJkbzNEaWh2QlZWdXA5YmNmWFZzZTJiblBsOGhjWEs3dXUzUjN6dGV4MHM?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPci1PWVF6S3JLOXYwcHEtUF94ODNCWlQzVWNId1RTVHc4UmVkTXpQckwxRlNFSi1wQ0xQaFJqelhwX1otbkdYV1RHTnZQM1h0bUxWZF83M2lRNFozM1hSYTVBcG8xdElINWprc3l2ZHJzS1BDdl9xUnlZNkVqZ01PbXN5UUlpanRySmFrY2FSbTU4NlB5UlNJbzVUQ2dWcno2czZ5aWFucXYyMzY3bVlRcE9ydkFNamtPdWZCVjVFZ1RLcTRUSjFibVU4al85NWJnZndN0gHYAUFVX3lxTFBibXotOVEtdUNtOHdBLVNEUUtxS3lxeEdrbGVHT1lIbVpZU1RJQ3BrdENLNTBMVS0wTE5DWWdCeEhKNUxPS05zLUxaellaXzFFcEdXZXFMUnFlX1dod2lBeTdlYWdUNE0wUTlnMVVsMWVuaXFDRlVZejljSDc4UE9oLWZvdXNHenBobDlNZVpfT0g1VmthWFpJU1JfU1JMcGZkR25FMEVrMHdOTlgyTFIyWDJOSGNaSHd5M3d1MGhSQ2VkRy1mallocS1OcEZDVk1RLXdSZW11eQ?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOV9oUTJIRDdLcENNdmp5VWtEN2d4VW1ZU2llMXdINTY5UTRkdG14Zy1XYUVsVjI2UDIzWXlqTWRGbUtIbmRsTVB5UVVtN0dYUmg5WmFfenFsUmFDVzVqTWR2NnF0ZWdKZmJwVW5sR3A3OUNwcHVSUW5ycEx4TnFwQkh5YjhsSVAxTjZsbWxzMFlzVmpRc3BnaG15aGstMGw1a1pDTGJqSjQyZUtNWkpXaE1fbHhnai1rYzI40gHAAUFVX3lxTE03SVRRQ2N6QzFjYmxEa3dHVzNPazhmemZNRHNYSmlibVB1U0dBLWNkWlVjNXhDRHNvLUhnSlV3UmhfTXRHeHBkOTFJTnQ1d2FkX0xYeUFZYmFrM1ZkbHNRTlRoQVdGbGdXaVJZWVhvTnBlT3pQUTZkLUtOOExMcDl2M0RCYTZHZWVfeGowT1FEWFBxdzg0THFJSGVwMXI3eGt3UnBmbjVCNHBGNlZhR1NoSEhmcE5vaFJMZDRGTWJfRQ?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLXRxTWJ6VXNYUmREbi0xbmYySlBzRzV0dS1YNk12anJLUTRzUUxsbnQwc3JTUVhKaXNnQTFCa05jWjZCbzNvbGRicmJnQUE1SVhHemFiNmtmeDU5QWNtalkxMVBqMTk5ZDZQbTVtTzhNWWEyZjdmam5LMU1KRV9OcFZOQnZXSVU4Q1cyRDRHTmpsV0hSX2pDc01pQXZWUFhKQTZFSVp2em04cFpfRjFv0gG3AUFVX3lxTE93dThyNHY1eXA2bTZ4LU11YmRmbll2NFJadEdHcFY5b3FYajAxaU5HZmczYkNpSi1SU0lzQkRMRVZwMUFDMmdlNVVtTHk0SjdHTzJWaVhrRnEzUjhLX1JnQnZ5c0d4bXpUZjM1RFNNQ1pDejNfNEI0Z1c0N3Q1aXV2TlA2cGtuVTVGQWgwU01EeUJ1MkgzTTU1OFMyMnpLa2hiandSQnJhT2Qyb1BMTmxDVVdhUG9LSQ?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZlN2MVBxZU9nRVB5bVN0dWNoZ0lWNHJ5ekZOZ0Y2YVhTVzZLMVdVSjhqeVBqYUM4VlBWeDVVaXZ1WlQ1cV9HYldhQzNEVWVuRkgxUmZheEc3N0VyQTdxVkhlZl9sY2RsRjdKRHVVVkJ4RlhDY2ItSGFqOHU3WS16QlBVWGpFM05DQWdpX1ZselRaa0p2djhyZXFPeS1Tci1FYTZVRzZuRkZ1MnVXdjhoS21lQ3FhUFl0ajZ1WUdwc3dtS0p1OEZId3k0MV9SX1lkMFFhcXhB0gHcAUFVX3lxTFBuejJmMHo5NmRzSHVEdlRjN3RNTHV1TFpWTDFNTzREcEsxakhmalJ6eUs1ckcyUV9OcmJYeEsyWHFGVmJyTFYxVGJlZnlwZm1QY3JIc0NzVVlFN0d5MksxWjVoZVhUQ0FJTmxuWEcwcVA3MWg5TFczMGhRMlA0d0FQUVk4UFg0Rl9rV2syTDdRenRGTnRtZWRZZGZOc0xxZl9GVTJ4c2VKNkFDbW9WOFZRdUQ4QWtLSVlyVnYyTXVqd1kyLWhkNzhLWjZLSjdabnAxNmd1OGV1Q0dST2M?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkxtc1dESmZWQkp1TkZKcy1pcWEwck9INWpRN2tZN25DNVpIU25WWVhUaE1CM2pvUFFjZS1NUVRmUEx2V1RXbVoxNGMtajFOWGZCZ2ZLZ3pVYXhBMU8xMmRkb2play1rbUlNMHRNYllyZkFFbWFvTTBXaFItQXhDODBmeTJYbnlYZDNOODliZjB4Rl96NHlBVWVsQnQ1aEx2V2ppU3dyNnFhUdIBsgFBVV95cUxOQ3ZBdlJGb3F3OFhqRVhYWVRRVGlZV1F1cWxBYmlFTlRSRjVENTZ3NDBXd1pqcGtCeUF5VWxTaUN3ejlUc05FcmR5b2xMa2VGbWJaSEpuQzdqMEVjcEMyeV9ZeERNRnk4YzhGVDdwdzFmcXRmNEw2WlhGdldkOHprOVpMNi11NGxPb3czMHcxcGZIY1pZVWlYSjBkXzc5SmhaN2JFVUlyYnM2dUZ5Wl9rM2Rn?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU1M2bkVJWk9nZklvYUdpNFZuWnQxV2lIOENxT1JlbUx6dmpiYXVNMjlpeXBzZmRjX29DRnNWMVFOODI0T2RXaFppUU1heGVEQmF4NHBxeGdjdFNPTERaMnUyaDZvdXp2Z0ZYb1RVMTF1OGJfS25nOU1wSGZGbXpjNmh0dUdMZzh0VFdyUGNncDRzN3Z0Qi1oU244cjZEX2VqVVFyZzJhcnNJMU9wMllES0VOTklsWHptZk9oVzZaRUIzNUJHTEHSAcsBQVVfeXFMTWJPMjBFQTNodUhMTHMtWmluQktUQXRCVnBxeS04RWlRVVBlTGVLbG1KQlFaVlM3VlRfWGwwTk5YM3Ixb2pMQjFwbmFud2JpRHVhTlgwMm1mbUtoU3cwVXNlLWpBRkE1QUFUeGFZQTdiY1JXdXQ0czdvalNtOTE5WEhLQmY4cVhoQ2NlcnhpdV8tdktBMnJ2N0hHSjU0aGxORHpsQl95aDB3a2xqMHRyeGdweE9qNnhGU3JBT3daT0I5eDJEamR0eDAzblk?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTFEyTnFvSVBPZU5PVkxhWG05RGlOaWdhZjJqOTQ4TEdlZHpualZRaGt0a29WMjRycG9UWHdBQmZnUDdDZWxWMjh3QzJablBMa1JzSThTWFMzWlhNeWQ5aXZKNFBIZFBFaFBzR1loZHNoTTFwV3Q1ek82dUxtQzNVaGZVa1RZUVNmRF84XzdEX2std20wT1RrRUgtbU5FQzhEd2tBYkNheDFmZ2ZDZWhoYzB0UTg0TjQ4QzJ2LTl4VXhGVTUzZUNsQ3AxYXrSAdQBQVVfeXFMT3Y2R3FoQk9oZGVONk4zNVNMV1V5cXZTelJtdHloZHpDRFpvSG9zVjhwNjVBdUt4bkphRjBrR09JX1pYZWtTMVpZTDl6Uml6bkF3cldDUUR5M2NPWkpxLWtIamFQb3hWX2tzWHRrSk9YWjlUeHozQ1ZSXzcyTVBpTW1lUDVjZGJ5el82VVZqd2pCVTNlQkQweVgtc05iZUJ5dVY0dWR5dGhvVkR5azVRdldTZ3Z4eFVaa2dlNUFIWXR1MGw0Qm9oRVlJcXNQVU5JeDR1XzE?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUlLWDdOejUzNG5ZVHRGMGR5dXk1TURrNkhNMVNxYjVnS19vSXJFWnB5VjM1dmpJUjNzYmVoOVpxVEhSYzJOWXI5UWlNNXJBWVhuaFRkUzBkLV8zTnFESTNxZHBmMWstUmd6VWUxNWtucDFVaGNQUmYzbEVqSFprRGl1d2ktQk1vdVh4VDFLZ0lQYkdZN0RMUXpwRjQwRkU3Rzg4UHZDVlFLM3BTLVZMVHYtOC1RV0FFUVNNbEFR?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNWhhbkhXZGR3WGZZdEJDSTBlancyY0c5YlEwYWR3Zlp6QmhJZ0tRb0hYVkpXUWxMX1Rsb1ZTbjdDQ1VXRW5WT1JTR21fMUNRYzdiM2hFbWx5TzlNNUxRSDM5di1kSmRUMi1kXzBpTzJqdFhCSTlRR2hOTXFsWVh2SnFscnFmWHhNTGg3Y3pTazRrOG5yb2ZLa1JwQUhWTGlsRFJlUjJwaU1wUGRLUFZMStIBtgFBVV95cUxOeVlPbTFGOVEyV2xieTFuNEJSVVZCR0hNc05jS05OU3FiSWh3eXVCZTdLVVc5cHNEbDFkS3lRNno1a3d1allsMUNwYVhockN5WGJtNTRLY3o1cUk5aWhlNWVhOEtrZlFkeV9Oak9sWnZTcUU1TnBQVXlyT3phU1ZFdHMydFZIQXJodDRieFZJQUJUai03bGZSR21neko2TzExTzI2T1VobVRfV0kzNGNXbXU3dVJ5Zw?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOVloWlY0YW92a202Y1NMYWtvdjRlbTNJdTEtbFJHVW1MSTRzYzktOFR2cDlzSEN6YkwxemNyR2h2c25KR0xnSTgxX0I4UlMtc1NnVE9HbU9VTWppWGZnS2h3ajl4QUQ0SnVJU0N1UkV6Vk1ZVGxtUFlYZ3FYWTN6YVNEYVdmanRJVl8yTC0zaW5ubWh3Ull1VTJZVlpCbEhGeUVQX294Uno5SXlpWXpZYnZfZ3ZsUVQwb3RYZUQtbVkxb3pvSTFsTQ?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHZ1US1mbVFtdFFHVjhrQnRhTDFWTXRMc3FCZGZrUXl4LWloampVSDEtMGNPM0xWUTV1X2I5ckpNb2VWdlcySVZTdldza1FoS2lnR3VqR2tQRU9UQXJQcFlpUHF5RVR3eWVnbVF4ZzEtZnVDNWd4VTRjNklxSng5Z3hFdC1EX2N4M2d5cnNKakQyV0lraVNTUk9wQnlZSmVrQ0RQSlJKenVXOTBSV1pqTl95d9IBugFBVV95cUxPRDN0d1dSVVVuWnpacC1yMmhvTHJBNkhpbjM4TERZMlhBTVRaa28wVWZEZ2xCa1BRc2VGZ016aUJGaERHX2xHVUR1UHluN1dVRUdPbGJDenNHQ2V1dHg2c1FYdmREY1FpcWJoeG94c0V4a1UyeUdZTU9DQ2ZBbVE1MG4yMmV3UWM0clR6NjlVSGlwcFZUaW4tUUQwRExwcVNXRDFJX3dNWEVmTWFGYlplX0ZxdEZVSWtKTGc?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWTNwRWpTNWJXaG1uN3lzM0VKQ3ZmLURsMlBaaDVmd1lnMzVDbUhONl96dkxYbS1nTjU4Nk1VYzZaclI1Nl9vT0VnOVc5bjBUdml6cWZia1ZRQ0tLNF9EaUMwdmp5aE9lajE3N0xvRF81VGZDOW9wQkc2eFBkX1llSm51Tmt0QjVmLURGNnNMQUZOeWN5eWFKVEhFVFVNWE85WmR4emdOb0lBMkVwT2s2cGRn?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261211-the-growing-might-of-the-radical-right-putin-s-blinkers-the-eisenkot-era",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQnk5OEFSQmFMa1RXZUxPNkNEVTVTcFJaMW12RXJyRWVyZnhSRlFaa3J6ck83OHFIODB5VEdCeTNjcEc4X0pOU01lcDBiWFl5VWVHekZ1dkI0VnpHeW90ZHpjRFFGTWdVelZtNnZVTU12VGF0RktCQ0ItdzdvaTdKc0lLb2VqVllrd0dnWG1waWg3SWhLNEdscVRaT1dPa1g4b1A5eEtnU0RrWnEyc0Q2YzY1R3RRcGppS01nd1pvMkVtczdocTdybUJkdWkwRHIzQ0FReFBlN0JBR1dDR2pLbmVOS0RiMm1xSG45WVFEQUUxdUstTEYxWWkxS1JvdU9ncy0yQUpRN2JLelFRWTFlTGRlam5BRGtFNzZ1Yjc0RWh4UWPSAagCQVVfeXFMTkFXLUZrSGR2XzJ0YkViSWtqNzNlLS1EN2NtSHJIbkY4Zkp6YndIa0xwWmZBUTI1QjFRM084aDlzbGFEczhsTmtieTZjUTJRdmlsaTBLd1dtR3p3cWlBSGpvaGwwNm9pU0dhNTNtNWt4NXVhUHhLWWpCclJROUtsMXdzYnRvSktudm4xajFnVE5kUHRfNjZ4QnFqRHhDYnRUUkdzZ2VWbnU1YU9qQ1pqUzJsaFlJdktUdE9POEpGTExLdW5QYWxPRUk5dnRZM3FmSFBIdWl1ZGsyb0s5MGdwV29CR3hmeFpsSWhLMXJCaEpWU1hFREx1QkxYVXdocGdoX0twNllMYmU0VXJHWnUxVEJkN25obUc0ckpJbF9yRk4yLUZFM3ZMS2U?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNN3JFb2NaaHViaDJiNkFDQXNGOTFTUUY3bVZLZ29RaTRtTnBLcndORHlSd0RzbmF5QUVOOGZWS3B6QXJpaXlfSFlqYTBQY3N6dEVpcUlMb3VLbG03eW81LW1CZjVYRmdBR0ZtczJpYW8wcFdJa1dFdWh0NlZrQXQtdlZad1ZjNDBybHJHV1lVTm15M2RFZzBKWGVnMDRPR1NmTDFQZ29DbjNhMzdJQTZWVndWbjU1SDlMUl9odFA0VjhwTlZKWUQyc0owUW5Qc1ZOVmxYckR5Y1lJNWhHaEhMMFhGVF96aExKOWhxUURsNjlkdzVoeWNjUjBMUnR3QmJaT09FMXBmaFdhd9IBjwJBVV95cUxQUmJfenJMUFVMQm1rb3RfckRRMWxWcFZ6ZDJNSTQwbmR0ajhlMVIxSC1NLVd1TUc5eGJkRVMtbnJBS080NUc3NEpzMVNxX1l6ck5ybFJrQnNtaXNYanVpeHR2cW5iNnZBTWdtWkZXZk00Q1Z1VXVwWW9LNmU1WTdMU05HUTRkd0pQYXBSTHN0ZnFnR3BKejlXVERQNDRoYTJDdVlLVlp1aVEzNHhaM3hmQTVEVFJmOHJ5X3ZHQnVsRmV5TFo1U3R3NGtNNGV3OVZzV285T3QwLXNmdjZlLWI2VXZiM285SzFISzVjdnBRSkNPMWpiUlAwNTluOF9LQ2dDNG82eDZUdDBFVE44NkZV?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CbUZ1NlU5MnQwZVU2UExXa20xSjM0R1kzWGRDYkRCNTVGdk5JZjZuYXI0TVJKMGtpcXZmNkR1RXVtVnRvZzYtdkFocVBsUnBranFJVHZOVU5sbHBzZmQ4V2pNSkg0WnB4VmFrc2xkM0lBTWZQSHfSAXZBVV95cUxOQm1GdTZVOTJ0MGVVNlBMV2ttMUozNEdZM1hkQ2JEQjU1RnZOSWY2bmFyNE1SSjBraXF2ZjZEdUV1bVZ0b2c2LXZBaHFQbFJwa2pxSVR2TlVObGxwc2ZkOFdqTUpINFpweFZha3NsZDNJQU1mUEh3?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPS0VXQWRMdmdaS0ZzX2lvYUQwUkdmS201NnpUWG9MRkxscTVfcjZSWGVKOThPVmdhM2R0UVJpVzFwUVl1S3k5ek1HNFcyYUN5Ri1VNjhxeE1uUmxkdEFKaTdRTXB3a003UlVTSXRIMWo2SWQzUDM0TzZ6REExNE9oU2lNTGpaRTdFamhPbmNEYS1yM3VXcjVhcTRPbDI5VUc3TEpjY3VNTmZsaGRDVlFTV2hHY213UDdYbGI3X3psQ2ZwZGNTOHZlMllrdmlqLU5MeHBBT0k0RGhySkdIUDBSVU1JR0x5SUpVczVNUlRCNzRNNnNMMGstZE9mZlFpemxj?oc=5",
+   "d": "2026-12-12",
+   "w": "2026-12-12T07:05"
   }
  ]
 }
