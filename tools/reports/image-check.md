@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-12.json
 
-**168 error(s), 6 warning(s)**
+**168 error(s), 7 warning(s)**
 
 ## Errors
 
@@ -178,6 +178,7 @@ Files: news.json, archive/2026-12-12.json
 ## Warnings
 
 - photo without verification status (imgver): ఆలేరులో వీధికుక్కల బెడద
+- 12.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 11.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
