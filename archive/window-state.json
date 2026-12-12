@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-12T12:05:00+05:30",
+ "cutoff": "2026-12-12T12:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-09T10:05:00+05:30/2026-12-09T10:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 3,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 1,
-   "gaps": "Lookback from 02:05 IST 9 Dec. Feeds 10:14 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: Nipah private hospitals on alert in Hyderabad (NewsMeter 09:10 + TMV; sensitive), Naidu puts AP on Nipah alert (Hans 02:27 + NewsMeter; late-found, review was 8 Dec), Warangal Mamnoor airport by Aug 2028 (Hans 02:26 + DC; late-found), Afghanistan retaliatory strikes on Balochistan (The Week 08:20 + Tribune/ANI; sensitive, casualty figure is Afghan ministry claim, lbl claim). Single source (not published): Konatham Dileep 66-F cyber terrorism charge dropped (TNM only; DC lists 66-F). Review: TMV time not shown (used only as cross-check). Not found by search: Telangana bird flu 2040 study (Siasat), HYDRAA Manikonda Maisamma kunta (V6), Khammam fog (ABP), AVGC policy (BusinessLine), GHMC regularisation (NIE). No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml – reverted."
-  },
   {
    "window": "2026-12-09T10:35:00+05:30/2026-12-09T11:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 03:35 IST. Feeds 11:44 IST (75/77 ok); 858 uncovered events since 03:35 not in seen (197 TG/AP). add_repo tool not available; used existing clone (fetched origin/main). Web search again indexes few of today's articles. Published 1: TG SAFE suspends licences of 6 spice/ginger-garlic paste units in Hyderabad CURE region (Telangana Today 11:15 + NewsMeter 12:02, confirmed). Duplicates: Alluri/Hukumpeta car crash (card 11 Dec), KIYG opening (cards 11 Dec), RTC driver heart attack (card 11 Dec), Vizag Bay Tech City (cabinet card 10 Dec). Skipped: Reliance $1.77bn KG-D6 settlement (first reported 11 Dec, before lookback). Not found by search: Palnadu tiger kills cow (TOI), Hyderabad ganja peddler cook (Sakshi), Rainbow Hospital fine (NewsMeter), Maharashtra gas leak (Andhra Jyothy), Adilabad RIMS threat call (HMTV), Amaravati-Hyderabad 40 km shorter (ETV/ABP), Jaishankar AI hackathon (TT). No India/world stories this run. build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
+  },
+  {
+   "window": "2026-12-12T12:05:00+05:30/2026-12-12T12:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 04:05 IST. Feeds 12:10 IST (75/77 ok); 921 uncovered events since 04:05 not in seen (249 TG/AP). add_repo tool not available; used existing clone (reset to origin/main). Web search again indexes few of today's articles. Published 3: TG HC lifts stay on POWERGRID Bidar-Kurnool line in Sangareddy (LiveLaw 11:00, single, routine court), consumer commission orders Rainbow Hospital to pay Rs 9.42 lakh (NewsMeter 11:39, single), Chhatrapati Sambhajinagar pharma gas leak kills 5 (NTV 11:27 + V6 12:05, confirmed, sensitive, other state). Duplicates: Nandi awards Dec 14-15 (card 9 Dec). Skipped: Vijayawada book festival (Hans 9 Dec, before lookback). Not found by search: NHAI Narasaraopet-Guntur tenders (GK Today), AP collectors' conference Dec 15-16 (HMTV), New Century Cement AP plant (BigMint), Nellore panchaloha idol six held (DC; sensitive single source anyway). Nipah Haryana/Asifabad items already covered 11 Dec. build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
   }
  ],
  "seen": [
@@ -7273,6 +7273,66 @@
    "url": "https://newsmeter.in/hyderabad/hyderabad-tgsafe-unearths-fungus-infected-ginger-garlic-paste-suspends-licences-of-6-units-781148",
    "d": "2026-12-12",
    "w": "e"
+  },
+  {
+   "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-interim-stay-stalling-entire-power-transmission-project-uncalled-562245",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/hyderabad-rainbow-hospital-fined-942l-for-newborns-thigh-fracture-9-years-ago-781142",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/maharashtra-chhatrapati-sambhajinagar-harman-finochem-gas-leak-five-dead-1044221.html",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://www.v6velugu.com/five-workers-died-in-nitric-acid-gas-leak-at-chemical-factory",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ap-nandi-awards-for-2012-2016-to-be-presented-in-vijayawada-on-dec-14-15-2012542",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/37th-vijayawada-book-festival-from-jan-1-1149693",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMW9rWlZ5UWtKT3BmQkFjeWhiLVNZcGlRRWNhTlhBdjFJbm5DZ2FWZm1rNU9kUnM1QWNzQklGWkNfd1pXNmlYMEN6dmFqMEdORzFDQlN4LTZocWJXYlZCTUhzdHdkSjZSTTJuRV9FWWY2ZWJ5bm9sVklTa3ZRY1hRSHVYd2pyMEtuUEVXMnlJaw?oc=5",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPay03RHlUTEJCT25GTXZzX0pzZFdOMGhwRWhlVGkyTUFQVVhneXpGUjhLZHNZQXpHc3dvVjI1NVhib25EVi1sZXpueUg1QW5qX3NXUzkzLVVmM3pGdC1QNzh6TjdjTVI1MTliQzRrc1pUcXowNnlkYXhEcHYtak9uaW4zWHN5b2VVdFR3OXlxSmRGMlRlSllDZWdvaVlnR3hCdXpfZkxEUTVGVTUzQTVmMng0TGkwM2xvdFl4OTFOX1YzekUyLUZDajJWdDlNRnV6Q2RaVXpoOU4zdw?oc=5",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSmVMUDFjVkx0TWZqZXEyb2R4cElQeGJNOHNpRkhSSEFIRlZvZHFrai1jUHpUVjJYaUpmZ3hJY0I1Slp6T1J5RU9mSW9pcVBxX3p0b3dzbVl6b1A3WTdRdS1mVGpTel9wNElOSU9qNllDNUZDb1g2QVNVWXpoUHItNDdWZlJwczU2YTd5NUJyaGx5eW11SndqSkhrNnFjUGJlcTBhRG1qS0dpZFdXWGdsc3Y5dnoyeEZUaXFhNHNOaWNzUVI3YV96eHB6VTNNN2taaURwY3BlQi1pN3hFY25yb0lCOUpvZ9IB5gFBVV95cUxOSmVMUDFjVkx0TWZqZXEyb2R4cElQeGJNOHNpRkhSSEFIRlZvZHFrai1jUHpUVjJYaUpmZ3hJY0I1Slp6T1J5RU9mSW9pcVBxX3p0b3dzbVl6b1A3WTdRdS1mVGpTel9wNElOSU9qNllDNUZDb1g2QVNVWXpoUHItNDdWZlJwczU2YTd5NUJyaGx5eW11SndqSkhrNnFjUGJlcTBhRG1qS0dpZFdXWGdsc3Y5dnoyeEZUaXFhNHNOaWNzUVI3YV96eHB6VTNNN2taaURwY3BlQi1pN3hFY25yb0lCOUpvZw?oc=5",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzB0clZXdDJ0WDk3YVJfM0lHMFc1UzZkYVJtZmpNUXBvSmZYNGdHUnQ1T3Z3bjNNSmFVYVo2Uy0zaTBSMGJ5TTYxd1FSTEJIdC1MaERoTTJfNmhQWTZaVmQwVHM4cGQtSEN3ZTY1anZ3MFZ5enJfczdGZzNyV01YTDRrZXNCMHB2aXFRV2hhNkJCd1hvY0otSUNxeFpXS19HdnFaMEhRM3NEV2h0cjJMLUlZNmRyZw?oc=5",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTmZtOUdPTk44QmtMN3pHNDh1R3h0QmYwVkNIcWM4bTdIWkhnUzNVaGlUOURDUVEwOFVOMmxRMHVMOTM5MVJQQTA4ZWxSVW1tQUV4MGFYREd4YmNBNnRiYUNyc3pkS1FnSEtHV2J5T1RfTVBLZ0NiU2JWU1FieTBpMVhJVjR0U2t3QVN6UllPSnhKd1RpdWx0Z2RuYzYwYkJ4cGZGczQ0YWF4NGxnZ2JWT2tFSHg1OTQ?oc=5",
+   "d": "2026-12-12",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOGJTSG8yQnVSbEppWU4xT1g0bzVjRkctdThBZEhiZHd4alUwZTZVd1FuV29TZjlYbzFKNWxxVGtjRXA5MjlBREVURjFQRE50aEV5WHZzTy12cDZIYmRSSElzWEl1ZFh3aTNHRmk4WEExaGt1TmxKVlpQN1ZCWV84VFhpQzNyMVVRVkZRRXc0Tm9GenFWWGRWQlpKOXRoMG01YkctZldmRHhXSndha0Zz?oc=5",
+   "d": "2026-12-12",
+   "w": "12:35"
   }
  ]
 }
