@@ -1,8 +1,8 @@
 # Image policy check
 
-Files: news.json, archive/2026-12-12.json
+Files: news.json, archive/2026-12-13.json
 
-**168 error(s), 9 warning(s)**
+**168 error(s), 5 warning(s)**
 
 ## Errors
 
@@ -178,12 +178,8 @@ Files: news.json, archive/2026-12-12.json
 ## Warnings
 
 - 12.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
-- 12.12.2026: e/railway-station-departures used 3× (no similar picture left in the library – consider adding one)
-- 12.12.2026: e/food-manufacturing used 3× (no similar picture left in the library – consider adding one)
+- 12.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - 12.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
-- 12.12.2026: e/road-widening used 2× (no similar picture left in the library – consider adding one)
-- 12.12.2026: e/entrance-exam-preparation used 2× (no similar picture left in the library – consider adding one)
 - 12.12.2026: e/village-gram-sabha used 2× (no similar picture left in the library – consider adding one)
-- 12.12.2026: e/municipal-council-meeting used 4× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
