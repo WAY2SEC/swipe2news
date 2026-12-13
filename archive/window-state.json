@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T18:05:00+05:30",
+ "cutoff": "2026-12-13T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T16:05:00+05:30/2026-12-10T16:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 08:05 IST 10 Dec. Feeds 15:42 IST (76/77 ok, not refreshed since). add_repo tool not available; used existing clone. Published 1: AP cabinet approves Bay Tech City, Visakhapatnam (Telugu360 16:30 + NTV 15:40 + Namasthe Telangana 15:42, confirmed). Duplicate (same cabinet meeting/link, one event = one card): AP water projects Rs 1,648 cr. Skipped: Hyderabad couple killed in Kasaragod car-truck crash (Telangana Today 15:19 only) - single source, sensitive; Khammam collector school visit (DC 00:25) and re-survey (Hans 06:00) - before lookback. Searches for Telangana toddy restrictions, Palnadu no-helmet-no-fuel, North Korea missiles, EU-India deal signature returned only older pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T16:35:00+05:30/2026-12-10T17:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 09:35 IST 13 Dec. Feeds 17:42 IST (76/77 ok). add_repo tool not available; used existing clone. Published 3: CM orders on Indiramma family insurance, 18 lakh families yet to register, deadline Dec 18 (Disha 12:07; single), Godavari Pushkaralu on Kumbh scale, Rs 226 cr works at Dharmapuri (Hans India 11:11 + IND Today; confirmed), megalithic cairn burial found in Devaruppula, Jangaon (HMTV 17:02; single). Duplicates: Prakash Raj case (10:05), Mallepally lift (10:05), RK Beach lifeguard (13:05), India-Canada deal (06:05), Naidu women reps' relatives (12 Dec), AP Kumbh-scale Pushkaralu (11 Dec). Single source not published: Tandur task force gambling raid naming councillors (V6 17:19; sensitive), JD(U) Sanjay Jha national president (UNI 12:06; ANI page failed). District searches returned only tag pages. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T18:05:00+05:30/2026-12-13T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 10:05 IST 13 Dec. Feeds 18:11 IST (75/77 ok). add_repo tool not available; used existing clone. Feed URLs not found by search are refused by fetch (provenance), so only search-found pages opened. Published 2: TGCSB Rs 195.56 cr cyber-fraud refunds in 2026 (Telangana Today 17:01 + Deccan Chronicle 15:42; confirmed), AP manufacturing largest industrial subsector 12.44% (The Hindu 17:56 via KhanList; single). Single source not published: Kuppam elephant attack kills 75-yr-old farmer, Pawan orders aid (The Hindu 18:07; sensitive-death), Asifnagar Chinese manja 5 held incl. 2 minors (Siasat 18:00; Andhrajyothy only as Google link). Duplicates: Prakash Raj FIR (10:05), Amaravati local reps meet (17:35), Indiramma insurance (18:05). Skipped: Revanth 2036 Olympics dream (search found only July 2026 pages). Not opened: Jay Shah at Tirumala, Harsha Bhogle-Lokesh Vizag airport, Lokesh help for orphaned Guntur girls. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -8218,6 +8218,31 @@
    "url": "https://newsmeter.in/hyderabad/mallepally-lift-accident-6-hurt-at-apartment-building-that-is-barely-11-months-old-781212",
    "d": "2026-12-13",
    "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/cybercrime-refunds-at-lok-adalat",
+   "d": "2026-12-13",
+   "w": "2026-12-13T18:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tgcsb-facilitates-rs3463-cr-refund-to-4234-victims-through-lok-adalat-2013486",
+   "d": "2026-12-13",
+   "w": "2026-12-13T18:35"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/manufacturing-emerges-as-largest-industrial-subsector-in-andhra-pradesh/article71810633.ece",
+   "d": "2026-12-13",
+   "w": "2026-12-13T18:35"
+  },
+  {
+   "url": "https://www.siasat.com/5-held-for-selling-chinese-manja-worth-rs-2-75-lakh-in-hyderabad-3600045/",
+   "d": "2026-12-13",
+   "w": "2026-12-13T18:35"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/pawan-kalyan-calls-for-intensified-vigil-after-75-year-old-farmer-killed-in-elephant-attack-in-kuppam/article71810456.ece",
+   "d": "2026-12-13",
+   "w": "2026-12-13T18:35"
   }
  ]
 }
