@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T06:05:00+05:30",
+ "cutoff": "2026-12-13T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-09T21:05:00+05:30/2026-12-09T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 5,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 13:05 IST. Window 21:05-22:05 (21:35 run did not save state). Feeds 21:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 5: TG SAFE Sangareddy/Hyderabad raids, 214 kg discarded (NewsMeter 20:47 + Siasat 20:10, confirmed; licence count differs 10 vs 8, both stated); Nandi awards Dec 14-15 Vijayawada (NewsMeter Telugu 20:50 + V6 17:30, confirmed); Polavaram Project Authority HQ at Dowleswaram (DC 21:38, single); Revanth: Skills University film courses (NTV 18:10 + Oneindia 20:51, confirmed); Kavitha TRS shadow cabinet Dec 16 (Siasat 20:21 + party site, lbl claim, pic logo). Skipped: Apple Kukatpally store (announced 26 Nov, as earlier runs); AP Nipah 56 beds (already in seen/covered); ACB Mission Bhagiratha (published 8 Dec). Not searched/opened (time): AP six tigers, KTR Musi, Climate Conclave drought-proof TG, Guntur mirchi Rs 28,000, IFF 'circus' FIR, SEC deputy mayors, APPSC tests, Hanamkonda leaflets, Kaikaluru murder (crime, needs cross-check). No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-09T22:05:00+05:30/2026-12-09T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 21:05 IST 12 Dec. Feeds 05:12 IST (77/77 ok); 745 uncovered events since 21:05 after URL de-dup. add_repo tool not available; used existing clone. Published 5: TG paddy Rs 1,008 cr paid (Deccan Chronicle 23:32 + IND Today; confirmed; late), Kanaka Durga no protocol darshan during Bhavani Deeksha (The Hindu 23:34 via KhanList; single; late), AP National Lok Adalat 2,53,933 cases (The Hindu 23:12 per its feed, read via Matrix News; single; late), India-Canada CEPA concluded (AP/CBS 04:23 + IANS 05:07; confirmed), US stopgap funding signed (Al Jazeera 00:51; single). Duplicates: Nipah 7th case (already published 22:05), Indiramma insurance explainer (TV9; scheme covered 7 and 12 Dec), Nandyal car crash, Kuppam land records/HPV/police tech. Not opened / not found by search: Kuppam elephant kills herder (DC/Andhra Jyothy; search gave older Kuppam incidents), Anakapalli wrong-route crash 5 dead (Eenadu only; sensitive, single), 27,000 acres 51 industrial parks (TOI), Khelo India 2.83 lakh students (DC), Vizag T20 traffic curbs (DC), 17 t PDS rice Anakapalli (The Hindu), Uppal flyover review (The Hindu), Delimitation Act notified (Hans India). No district searches this run. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T06:05:00+05:30/2026-12-13T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 22:05 IST 12 Dec. Feeds 06:14 IST (76/77 ok); 695 uncovered events since 22:05 after URL de-dup. add_repo tool not available; used existing clone. Published 3: Revanth orders Uppal-Narapally flyover sped up + LRS extension study (DC 00:28 + Telangana Tribune + PTI/ThePrint; confirmed; late), HC tells state to decide in 4 weeks on raising advocates' medical cover to Rs 5 lakh (DC 23:28 + Namasthe Telangana; confirmed; late), ~100 Godavari ghats proposed to be named after deities/sages for Pushkaralu 2027 (Hans India 05:15; single). Skipped (published before lookback): Nagarjuna Sagar right canal release (11 Dec), MEIL Rs 27,100 cr MoUs (7 Dec), 51 industrial parks (6 Dec). Not found by search: Khelo India 2.83 lakh students (DC), Dravidian University excavation probe (TOI), AP 54-day local polls (TOI; Hans story older), Alluri Rs 115 cr tourism (TOI), Sitaphalmandi school demolition (DC), CBI Rs 26 cr fintech cyberattack (DC), AP schools entrepreneurs (Hans), Guntur PET-CT (Hans), Nadda AIIMS visit (Andhra Jyothy). 8 district searches (Visakhapatnam, Warangal, Tirupati, Karimnagar/Khammam, Nellore/Guntur, Nalgonda/Nizamabad/Adilabad, Kurnool/Anantapur/Kadapa, Hyderabad) returned only tag/index pages. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7118,6 +7118,91 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUl4TTh6ZHBsNUZ3VzV6aG8xa1lZdWRWcDhXRzZpMGd4RE9PZW94czVuQUZjSmtTaFNCWUR6ME1IV1l4a0pIVExaRFNjVUJqaUJva0RGeVBOY1NKMDIwcHZEbkREajJIa0o2OXBWX2pyZTZwSTllRmEzLVY2eDZGajQ5bldlYTlVc2FncV9kTnpucFRiZFZUVWQtay01Qmxpb2lJVnFqT2pyX2R4bnoxeUFkOG9mT0xHUjNOMmRMRUhVX1czTGg4RlFR?oc=5",
    "d": "2026-12-13",
    "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/cm-revanth-pushes-uppal-flyover-lake-restoration-2013397",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.telanganatribune.com/cm-revanth-reddy-orders-fast-track-of-uppal-narapally-flyover-works-says-no-more-delays/",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/india/expedite-gandhi-sarovar-project-lakes-revival-tgana-cm-tells-officials/3125049/",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/lrs-deadline-likely-to-be-extended-1151004",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hc-directs-government-to-consider-advocates-representation-on-increasing-medical-cover-2013364",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/telangana-high-court-seeks-decision-on-increasing-lawyers-health-insurance-to-%E2%82%B95-lakh-2583114",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/rajahmundry/rajamahendravaram-bathing-ghats-to-be-named-after-deities-sages-1151099",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://indtoday.com/nagarjuna-sagar-right-canal-releases-water-for-palnadu/",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nagarjunasagar-water-released-for-drinking-needs-of-four-ap-districts-2013052",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0xjS1Q2cXNDUDZ6cEV0amdYUjhQUldfd1RwR096Q1d4aEdOOG1VMUVDOE1vaWFvRFJOZE1VWnc4Wl9YY3FOVmZvUG9nU0k2bGg0WVVNWkpOOU5BU24wS05vTWhZeGNQT2pPRGlZNWFOMFpwb2lPRS02Rm1TSVRFTlhDVGloZXJjNmhReHhyak42bGR4dFF6dlBST0RCRFMzSWNCSUgtNzNIY3U0ZWs1Y21jMjVnSjZpV08tcE5R?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkdPRXBnYjRxMnJwbG9jeGZnNjd0LUt0ckpaWTljcTdIY0hsQW5fbEZ4QmNQN29FbGFBd0cyVjk1N3BBRGpnaHVFNm5iMS1iMWtOSmFVQkJsOUl4cEZPUG5qcTRLNXBvQnR0el9aWWVSZ1dSTkMwLU5fNkYzaGZCRUhDOFViNmFDZkhsQkIxY3loeWFDNldMamducFZTLWE3V2FrWWRUNzJYU2puM3c2RVFGd0prMlZMRHhSTjRUN2NRdV8yWEktZHBBekZJbVNo0gHQAUFVX3lxTE5KR09FcGdiNHEycnBsb2N4Zmc2N3QtS3RySlpZOWNxN0hjSGxBbl9sRnhCY1A3b0VsYUF3RzJWOTU3cEFEamdodUU2bmIxLWIxa05KYVVCQmw5SXhwRk9QbmpxNEs1cG9CdHR6X1pZZVJnV1JOQzAtTl82RjNoZkJFSEM4VWI2YUNmSGxCQjFjeWh5YUM2V0xqZ25wVlMtYTdXYWtZZFQ3MlhTam4zdzZFUUZ3SmsyVkxEeFJONFQ3Y1F1XzJYSS1kcEF6RkltU2g?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQ1daLVgwbFVFQ0FhNzlfQk4zYVVXbURTRnVIeTFhSWlBMGdocHRQTlM4aERaeXlPNVlkRmhKMFh5R3M4bTlGSUlDaTRqdGhCcVhMdVRPbmt4eVBtczFrWUxNWFhRTnhFOHkxeXFkdjZxQXkwOUJmYnZNNHhlOHdlYzB3MWhBUVYzTkVrdWozYVFxaUlxX2JVMjZSSDZOb2lKczRXTUxVOG9BM01FeExYQ1NFRG5KR0RieGNNYjBrYmdmbVk0cGVWYTZNNHhQcDRTOXNESlgwa1BRSEdqZHVOYWdWLXbSAeoBQVVfeXFMTjlORVJMbVlxY3BnNklwUzBmdkFfeGR5OGJPUjlBWk5laE9KYW1EdFJDSDVjN25wOGpNOU5XV0xJQUh1YXNsc0huN1JKcUYwaUIzVkpHeS1nMUhiQUU5cDBEcjR6bklSRVR6ekFFMzdpSjJGYTVXMVlGcXdGbklkc1VKd2VrV3JEZVFybG10NXpKZUx1WDNSZjFUbmxNMUpsbUc1R3NNS2VZU1g1dS1OeHo0N3FSWWtYTFllcTRqOTVPS1p0aFZpd1hKZEpqaE9ncVpTWmtGMTdiN2M3REdzWVlEVUd1dVNOUlJ3?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTWxuMXlzTXJSbFJRanpTOWUyblJlangxTDFTRXBEQ2tiaExCOGtHcGZ2QlJuVjUzbTkzX20xSmVUMEE5TDVSNG10ak5Xb1ZFOVRXTnBiTXZEcFRZZHVnRFdYN0M0NklwYU5wbHFkekgzX0NkUE90TlEwQnFuR2NJTEFR?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaDFNZjE2bEFwMElVLTlhWmJ5R3QwaEZxV3VaaksyM3M3NFhKRWNDaGRRbjgwZ1RIeVhVZ25INkRwUjBjdURDUy1sdU4yX1RoNmtqYVppeHZJSTVJSWNwaDZRT1oyLWVDRzdUREo5UWlvaVhrWWZFcTVOUHZvSG9BeGp2Z0hxOHZNQlhNbGNtMmpLdXd5ZWwxQ2haVTZGS1hqVlhRTTBiWGdob0FPdXQ2d2luLXVxNlZ0cGxiUm0xQkFDZ9IBxwFBVV95cUxQNWk5UDc5THRuZ2hPVFR5MDFJNmR4YzNlSFVxejBBSlRWZl9GSFk4NGRqNWNycnpldXIxUjVnck1kQmZxcW41dVc3VWl1ajd2dHhVOGZtQWZhUGlSVkx0WlAxTzRtMjhkX0lveHBKSUw3SFZEMFVyQWg5MDFtbVpoMTk0RkJ2RzlkYVgzUGtyb1c0ck9ra1pFYm5iWE1VQmMxcERMMzdLM21sZG5RMjVrMHVMXzJFVFYyRFJUa0M3S2xCZDR3dHRv?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONUNrTUZ0S1RENE9fVzJaTzNabGtOLWxLYnRPdlhOdU5ua3BXM3dFazdKWnR1ZVhXWFBPYWY5OEpvN3JYLVo2cU5BZjJQcjgtNkJvSFpvdThHY1dTbTlLdzRaamd0bndUTUYzOFhmMjlncy1MWUNxb2UxZjlkejE3MmRacjlKV2xZS19NRHBBdEJqd2p1WXFkRldMeUVueUpab0RJZXU4bkh3eDR3czBLcnFWdGl3cm9wRl8xUTR4aVZsUWhuM0NV?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQV0hHN3B2X19YV2JRNzduTm1GaDU5MG9LMV8tS3dWczVPb0NkdmhlamxxMFpBSW5MOVFySFNnbjlQelExajM0OVNYOHh2SkZmUkVEbzVfQjBBTEZtaHBheEtyOTVDYVRqeTJkRThORi1fdC1sQU45VVJRRUVPaThGVFVjUU1JdG9XNkZKbkdNVXh3RF9DSjlvRzgzdXN6RExvdmctT0t5djhlQTN0Ym1VZ3BuQnlqUEh0VXVuOU5EVFpadWFkbFBGUzlSdkhJdmRINlY2MU9VZkZPMXdJX0oxOS1sYTlvcFXSAewBQVVfeXFMT0RIc251VWJBRDJsc19CdXJ0Qm9VeHc3bGduMEZ3ZFA5YTI3aUQwU1pTVmh5eTRCajNmYWdqOWhPR0M3c0lnLW13ajJNS1pZY3Vrc184Nk9iMDZmREJNWnlKLVotLXNUMmZlUlF0TXZUWHE2bHdSX0JzakhyaVBkYml1SVFzOTRfQnVPYkVBckpUMmZDZWlVeER5TlpOR1JzZ0FaMUNVWDhOZERJekhjTEJiaVFxcTdXSHI2UXNjblpBZkRXb3U1Rk5PVV9kZDFiUmp4RDJLQU1jcjB4bXBmT2x2M2xLbnhNRHc2cTU?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzJjS25WZjZWdEQ0bXRMUjFGNEZhUm4wRnNrMllmTDN2QVVQYkRTeGJMZE5ERTFCMnU4VGVYdjR4R0tNYU1xMS1PY3ZyN21QNm4zU2x5bFRXNWcxRXNJN2IxLXA3RXFxZDRwNzdYTVlJb24zZlQ4X0d6NUFMWENheFozN3AtQXN4QkNjaUE5RGxuQmJoczJocNIBngFBVV95cUxOdV95VDFxZDBZZ1ktajJRTExOeS1ubzBKeWwtUVd1TWtTTmdmdTBaaHZGa252Y0xXTWw1Nm5ZN2drY3Q4QzdrUFlzMHg0cVhqb2J5WlB6c1JOLTRTT0ZSbkpUZXFnZ29mRHBma01WMVRITGdPLVZfcjRJRUtSN3VlOElRazVxWWZ1R2dzendTMTJYNDB6RlNZSUVhV3NaZw?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
   }
  ]
 }
