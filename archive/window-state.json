@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T14:35:00+05:30",
+ "cutoff": "2026-12-13T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T12:35:00+05:30/2026-12-10T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 5,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 04:35 IST 10 Dec. Feeds 12:50 IST (74/77 ok). add_repo tool not available; used existing clone. Published 5: TG no fresh Nipah cases, 125 tested (South First 12:44 + TNM, confirmed, sensitive health); Kakinada 18 fishermen held by Odisha, Pawan orders release (Telangana Today 12:49 + Andhra Jyothy + NationPress); Tirupati woman loses Rs 3.06 cr investment fraud (Disha 11:07 + Andhra Jyothy + IndToday; late-found); Banjara Hills flat resold, 9 booked by Punjagutta police (Siasat 09:33 + NewsMeter + DC; late-found, sensitive, no names); Cyclone Kaani Sri Lanka 2,400+ evacuated (AsiaOne/Reuters 08:42 + UkrMedia; world). Duplicates: TG HC Rs 1 lakh costs PIL (= Ammuguda rocks PIL story 10:35), Rajinikanth, Khelo India judo shift. Single source not published: East Godavari lineman electrocuted (Prajasakti only), Mancherial knife attack (HMTV), Mulugu DCC president case (Disha). Not taken this run: India-US trade record (TOI via Google News, search found nothing), AP cabinet outcome pending, Tirupati airport privatisation (search found only Oct items). No district searches this run (feed-driven). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T13:05:00+05:30/2026-12-10T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 06:05 IST 13 Dec. Feeds 14:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: ICMR/NIOH teams test bats and toddy in Jagtial for Nipah (Siasat 13:59 + Hans India; confirmed, sensitive health), Sri Lanka bowl first in Vizag ODI (Telangana Today/IANS 14:18; single). Single source sensitive: NIA to take over 3 Hyderabad trafficking cases (Telangana Today 14:25). Skipped (old): Chelgal toddy tappers IMFL pledge (DC 00:18, before lookback), Revanth 2036 Olympics pages found were July 2026. Not opened: ANI Telangana CM congratulates Sudarsan Pattnaik (fetch error). District searches (Adilabad/Nirmal, Mahabubnagar/Wanaparthy, Kadapa/Anantapur, Rajahmundry/Kakinada/Eluru, Sangareddy/Medak/Kamareddy, Ongole/Nellore, Suryapet/Bhongir/Jangaon) returned tag pages only. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T14:35:00+05:30/2026-12-13T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 06:35 IST 13 Dec. Feeds 14:40 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: Kavitha seeks Rs 15,000/month for toddy tappers + Singareni 21-day agitation from Dec 28, with Ponnam reply (Hans India 14:49 + Vaartha, ANI/Asianet, UNI; confirmed, claim), Cyberabad CP rides with 600 at Nallagandla cyclothon (Deccan Chronicle 14:24; single). Duplicate: CM congratulates Khelo India medalists (medals covered 12 Dec). Skipped (first published before lookback): Nandyal Rs 6.9 cr insurance murder (Hans India 12 Dec 03:27), Telangana SIR 4 lakh Form 7 deletions (DC 00:16), Dundigal 252 cadets incl 53 women (12 Dec), Suryapet buffalo DNA test (TV9 12 Dec), Palnadu tiger (11 Dec), Japan princess law (12 Dec), Ahobilam UN tourism (12 Dec). Single source sensitive: Damodar Rajanarasimha Nipah instructions, 99% of 273 negative (NTV 14:33). Not opened: Siasat/The Hindu/NPR feed URLs refused (not from search), ANI and India TV BJP national executive (client error)."
   }
  ],
  "seen": [
@@ -7883,6 +7883,81 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/toddy-tappers-pledge-to-keep-imfl-out-of-functions-2013395",
    "d": "2026-12-13",
    "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/kalvakuntla-kavitha-calls-for-aid-for-toddy-tappers-1151159",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://vaartha.com/telangana/geetha-karmikulaku-15000-compensation-kavitha-demand/819035/",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/kavitha-slams-telangana-govt-over-nipah-response-and-toddy-restrictions-articleshow-6pi2l4b",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/politics-telangana-singareni-kavitha/275600",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/cyberabad-police-chief-joins-600-cyclists-for-fitness-and-sustainability-2013469",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://dishadaily.com/telangana/khelo-india-praise-for-swimming-and-fencing-medalists-cm-revanth-tweets-that-they-are-a-source-of-pride-for-the-state-608218",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/sports/telangana-shines-at-khelo-india-youth-games-2026-revanth-reddy-dreams-of-hyderabad-olympics-2036-1151154",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://www.siasat.com/andhra-mother-friend-kill-man-for-rs-6-9-crore-insurance-money-3599837/",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/nearly-4-lakh-voter-entries-deleted-during-sir-2013394",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://english.varthabharati.in/india/nearly-4-lakh-voter-entries-deleted-through-form-7-during-telangana-sir-2298160",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/suryapet-police-turn-to-dna-tests-to-identify-real-owners-of-missing-buffaloes-over-ownership-dispute-1978467.html",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://www.dishadaily.com/trendingviralnews/a-bizarre-dispute-that-leaves-people-scratching-their-heads-dna-tests-used-to-settle-a-conflict-over-buffaloes-608210",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/telangana-nipah-virus-alert-health-ministers-precautionary-measures-1044623.html",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://www.siasat.com/skys-no-limit-record-53-women-join-iaf-from-dundigal-academy-3599647/",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+   "d": "2026-12-13",
+   "w": "2026-12-13T15:05"
   }
  ]
 }
