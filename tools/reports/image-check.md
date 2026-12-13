@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-13.json
 
-**168 error(s), 14 warning(s)**
+**168 error(s), 15 warning(s)**
 
 ## Errors
 
@@ -179,13 +179,14 @@ Files: news.json, archive/2026-12-13.json
 
 - photo without verification status (imgver): ఏపీలో వ్యాపారానికి ప్రభుత్వ సాయం
 - photo without verification status (imgver): కుక్కల బెడదపై మున్సిపాలిటీ చర్య
+- 13.12.2026: e/traffic-congestion used 2× (no similar picture left in the library – consider adding one)
+- 13.12.2026: e/protest-dharna-chowk used 3× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/food-manufacturing used 4× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/pushkaralu-ghat used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/consumer-complaint used 2× (no similar picture left in the library – consider adding one)
-- 13.12.2026: e/protest-dharna-chowk used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/cycling-group used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/wildlife-rescue used 2× (no similar picture left in the library – consider adding one)
