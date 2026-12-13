@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T22:05:00+05:30",
+ "cutoff": "2026-12-13T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T19:35:00+05:30/2026-12-10T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 7,
-   "late": 5,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 11:35 IST 10 Dec. Feeds 19:50 IST (74/77 ok). add_repo not called; used existing clone. Published 7: Kondagattu Rs 200 cr four-lane road (Siasat 19:39 + NewsMeter 19:52, confirmed), Metalkraft Rs 400 cr MoU (UNI 17:42, single, late), Lakshmi Kasula Haram procession to Tiruchanoor (UNI 18:34, single, late), Raidurg-JNTU BRTS trial (Telangana Today 18:21 + UNI, confirmed, late), WFI 6-month suspension of Vinesh Phogat (Tribune/PTI 19:51 + Logical Indian + Tribune/ANI, confirmed), Met Office 2027 hottest-year forecast (Guardian via Irish Examiner 17:25 + Yahoo, forecast, late), Canada North Star policy calls India trusted partner (Deccan Herald/PTI 15:59, single, late). Skipped: Nipah Srikakulam/Vizianagaram control room (The Hindu only - single source, sensitive health), TG revenue receipts till Oct (The Hindu not in search results), TG HC Rs 1 lakh PIL costs (The Hindu not in search results; older pages only). Steel Exchange Rs 5,194 cr Vizianagaram plant: search gave only 7 Dec pages - likely already old, not published. Not attempted (time): Nandi Awards Vijayawada Dec 14-15 (search gave old pages), AFA air show, Khanija AI avatar, Resolven data centre (search gave other pages), Khan Sir accident, ChatGPT outage. No district searches this run. check_news trimmed news.json to 60; build_previews index.html/en/hi/te/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-10T20:05:00+05:30/2026-12-10T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "21:35 run left no state, so window started at 21:05 cutoff. Lookback from 13:05 IST 13 Dec. Feeds 21:17 IST (74/75 ok). add_repo tool not available; used existing clone. Published 4: No new Nipah cases, 75 samples negative (Telangana Today 21:25 + IND Today; confirmed), Skyroot one-launch-a-week target (TT/IANS 19:52; single), JNTU-Raidurgam BRTS Rs 3.5 cr safety works (TT 18:31; single, claim), Hyderabad Runners 1,794 shoes for govt schools (TT 19:35; single). Single source sensitive not published: Mangalhat steroid/mephentermine sale arrests (TT read; Siasat not opened), Nellore Jonnavada tractor-scooter crash 3 dead (10TV read; The Hindu not opened, Eenadu robots), Mancherial courier-franchise fraud arrest (TT only), Jadcherla MLA vs R&B minister (TT only, party politics). Not opened (WebFetch permission not granted): The Hindu Nellore crash, Nipah 99% negative, Nizamabad sports land, Stone Fest granite; Siasat mephentermine; TT World Cup tickets. Old: Nagole minor car crash (TT 12 Dec 08:18). build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T22:05:00+05:30/2026-12-13T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 13,
+   "published": 6,
+   "late": 0,
+   "sensitive": 3,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "22:35 run left no state; window from 22:05 cutoff. Lookback from 14:05 IST 13 Dec. Feeds 22:18 IST (75/75 ok). add_repo tool not available; used existing clone. Published 6: TGPSC Deputy DEO shortlist (Siasat 21:45; single), AP man dies at Russian camp in Belarus (Andhra Jyothy+NT News+Disha; confirmed, claim), Cyberabad ORR auto-challan cameras (DC 20:38; single), Nellore Jonnavada tractor-scooter crash 3 dead (10TV+NT News; confirmed), Suryapet buffalo DNA test (Vaartha+Disha+TV9; confirmed), Medchal Rajabollaram bus kills pregnant woman (NTV+HMTV; confirmed). Duplicates: Prakash Raj Kothagudem FIR (published 10:05), Harish Rao KRMB (19:05), Nipah reviews, BJP national executive, Amaravati local reps meet. Not published: Lok Adalat 1.95 lakh cases (search found only 2025 pages), India vs SL 1st ODI result (no result page; Kohli ton already published), Serbia blast toll 13 (AP copies only, usnews robots), Heritage paneer plant (event 10-12 Dec, old). Capacity: many single-source TG/AP items left uncovered for next runs. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -8433,6 +8433,76 @@
    "url": "https://telanganatoday.com/jadcherla-mla-won-t-speak-to-r-b-minister",
    "d": "2026-12-13",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/tgpsc-releases-list-of-shortlisted-candidates-for-deo-post-3600355/",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/telugu-youth-brahmaji-rao-passed-away-russia-erk-1585267.html",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://www.ntnews.com/andhrapradesh-news/man-from-andhra-pradesh-dies-at-a-russian-military-camp-deep-tragedy-for-his-family-2583452",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/andhra-soldier-on-patrol-despite-suffering-from-fever-608297",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/cyberabad-traffic-police-operationalise-automated-violation-detection-cameras-on-orr-2013548",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://10tv.in/telugu-news/crime/ap-road-accident-tractor-hits-scooter-in-nellore-district-three-people-killed-hn-1169493.html",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://www.ntnews.com/andhrapradesh-news/road-accident-tractor-hits-a-scooter-three-people-killed-2583489",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://vaartha.com/telangana/do-you-know-why-dna-tests-are-conducted-on-buffaloes/819142/",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://ntvtelugu.com/telangana-news/medchal-rajabollaram-bus-accident-pregnant-woman-dies-1044670.html",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/pregnant-woman-killed-in-bus-accident-at-rajabollaram-medchal-224667",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://telanganatoday.com/kothagudem-police-register-fir-against-prakash-raj",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://dailypioneer.com/india/prakash-raj-case-registered-kothagudem-alleged-remarks",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/world/20261213/serbian-rescuers-find-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
+  },
+  {
+   "url": "https://www.ap7am.com/en/141331/1st-odi-kohli-rohit-tons-power-india-to-340-before-sri-lanka-fight-back",
+   "d": "2026-12-13",
+   "w": "2026-12-13T23:05"
   }
  ]
 }
