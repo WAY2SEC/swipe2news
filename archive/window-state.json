@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T10:35:00+05:30",
+ "cutoff": "2026-12-13T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T08:35:00+05:30/2026-12-10T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 4,
-   "late": 4,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 1,
-   "review": 1,
-   "gaps": "Lookback from 00:35 IST 10 Dec. Feeds 08:40 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: BRS Nalgonda Nagara meet today (NT 08:13 + HMTV 6 Dec + Hans 24 Nov, confirmed, sensitive-politics, lbl claim); Karimnagar 8 cases end in convictions (Hans 03:53, single, no names of accused); TGHRC 18,811 cases disposed (Hans 02:15, single); Maryland Lt Gov Aruna Miller trade mission Dec 13-18 incl Hyderabad (Siasat/IANS 08:24, single). Review (no publication time): INN Jagtial/Karimnagar Nipah restrictions (also largely covered by earlier Nipah cards). Duplicates: Karimnagar two Nipah deaths (Hans/ANI = state bulletin card), Palnadu tiger (= Explorer tiger card), Khelo India Dec 11 (covered). Old on fetch: Telangana Today cloudy skies (3 Dec). Not found by search: APMDC Odisha coal block, APSRTC Sabarimala (Hans), Naidu Kuppam Dec 11 (Hans), Tirupati/Trichy airports privatisation (AJ), China executes official (only July 2026 sentence results), GHMC Sanghiguda box drain. americanbazaaronline refused fetch. District searches: Nalgonda, Karimnagar, Palnadu, Hyderabad (few fresh results). Scenes.js gave Maryland card food-manufacturing via 'investment' category; changed cat to trade -> hyderabad-landmarks. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T09:05:00+05:30/2026-12-10T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 02:05 IST 13 Dec. Feeds 10:16 IST (75/75 ok); 91 uncovered events first seen after 09:15. add_repo tool not available; used existing clone. Published 4 (all V6 Velugu, single, routine): Godavari-Cauvery link NWDA AGM Dec 16 (09:50), Medchal Lok Adalat praised by Acting CJ (09:51), Bhatti meets journalists' union/PCI (09:37), Layosha two sub-junior national badminton titles (09:36). Single source sensitive: Haiti Carrefour evacuation (Al Jazeera AP/Reuters only). Skipped (before lookback/old): road deaths 1.85 lakh 2025 MoRTH (12 Dec), SIM-binding rule (Oct news), Gandhi Sarovar foundation (7 Dec), Mancherial/GVMC Lok Adalat (12 Dec 23:53 / 13 Dec 01:21 – GVMC borderline, not used). Duplicate: Kamareddy railway employee award (SCR awards covered 12 Dec). Not opened: NIE Lok Adalat 4.57 lakh TG, NIE Nipah migrant deaths, Siasat Russian crude. District searches thin (Nizamabad, Nellore returned tag pages). build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T10:35:00+05:30/2026-12-13T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 02:35 IST 13 Dec. Feeds 10:43 IST (77/77 ok); 83 uncovered events first seen after 09:45. add_repo tool not available; used existing clone. Published 1: Amit Shah/Gadkari/Yogi tributes on 25th anniversary of 2001 Parliament attack (Telangana Today IANS 10:27; single, routine). Duplicates: Anakapalli car-RTC bus crash 5 dead (The Hindu/NDTV; published 08:35), Ahobilam UN Tourism upgrade (published 12 Dec), CM review Uppal flyover/Musi Sarovar (Asianet ANI 07:30; published), Gandhi Sarovar speed-up (published), Komaram Bheem Nipah rumours (11-12 Dec, covered). Skipped (old event): TPDMA degree/PG colleges hunger strike + shutdown warning from Monday (TNM 05:03, event first reported 12 Dec 15:21), PepsiCo Rs 5,700 cr by 2030 (May 2026 news). Single source sensitive: Siddipet Kondapaka fog bus crash 1 dead (Vaartha earlier + Andhra Jyothy live blog 08:36 one line; no full article opened this run). Not found by search: Telangana 117 IVF centres notices (AJ live blog), NIE no Nipah link to migrant deaths, Siasat Form 7 4 lakh deletions. District searches Warangal, Vijayawada, Visakhapatnam returned tag pages. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7643,6 +7643,46 @@
    "url": "https://www.v6velugu.com/service-award-for-employee-who-averted-a-train-accident-railway-employee-ramesh-",
    "d": "2026-12-13",
    "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/hm-shah-pays-tribute-to-parliament-attack-martyrs",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/five-killed-as-car-on-wrong-side-of-highway-collides-with-rtc-bus-near-anakapalli-in-ap/article71809954.ece",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thenewsminute.com/andhra-pradesh/ahobilam-in-andhra-selected-for-uns-best-tourism-villages-upgrade-programme",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/telangana-cm-reviews-progress-of-municipal-and-urban-development-work-articleshow-fg5vmhk",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/telangana-refutes-social-media-nipah-death-rumours-in-komaram-bheem/",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thenewsminute.com/telangana/telangana-college-association-warns-of-shutdown-over-unpaid-fee-dues",
+   "d": "2026-12-13",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.siasat.com/pepsico-to-invest-rs-5700-crore-by-2030-strengthen-supply-chain-3599572/",
+   "d": "2026-12-13",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/mukhyaamshalu/abn-andhrajyothy-today-breaking-news-live-updates-in-telugu-news-13th-december-2026-kjr-3742.html",
+   "d": "2026-12-13",
+   "w": "single"
   }
  ]
 }
