@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T11:35:00+05:30",
+ "cutoff": "2026-12-13T12:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T09:35:00+05:30/2026-12-10T10:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 01:35 IST 10 Dec. Feeds 09:43 IST (76/77 ok). add_repo tool not available; used existing clone. Published 1: PM Modi leaves on four-nation tour (Siasat/IANS 08:04 + ETV Bharat 07:12, confirmed). Duplicates: Osman/Himayat Sagar GO 111 HC (published 9 Dec), Vizag International Stone Fest (published 8 Dec). Old on fetch: AP mining Rs 40,000 cr (DC 3 Dec), Cyberabad BRTS pilot (DC 4 Dec), seven NDA states women's quota (Hans 7 Dec), AP cabinet preview (NTV 9 Dec 17:32, before lookback; thesouthindiatimes = April 2026). Not found by search: Siasat Banjara Hills flat resale Rs 1.08 cr / V6 Legend Estates case (crime, would need 2 sources), AP cabinet today NTV 07:46, Harvard campus (Moneycontrol), NTPC Green 9 GW MoU, Husnabad sports Rs 2.02 cr. ANI and ddindia refused fetch. District searches: Warangal/Hanumakonda, Nellore/Prakasam, Mancherial/Peddapalli, Vijayawada/Guntur (only tag pages). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T10:05:00+05:30/2026-12-10T10:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 03:05 IST 13 Dec. Feeds 11:10 IST (76/77 ok); 84 uncovered events first seen after 10:15. add_repo tool not available; used existing clone. Published 3: Siddipet Kondapaka fog bus hits pedestrian, 1 dead (Hans India 10:51 + Andhra Jyothy 09:33 + Vaartha 09:17; confirmed; sensitive; no names), 4,000 more pre-primary schools 2027-28 proposal (Vaartha 10:44 + HMTV 07:50; confirmed), TG National Lok Adalat 1,95,544 cases settled (Deccan Chronicle 10:42; single, routine). Skipped: Gurukul class 5-9 notification (HMTV original not found; Sakshi Education page refused), Charlagudem reservoir (HMTV not found). Duplicate: India-Canada CEPA (covered 06:05). Not opened: V6 silk-shed subsidies, V6 agri college holidays for President visit. No district sweep this run. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T11:35:00+05:30/2026-12-13T12:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 03:35 IST 13 Dec. Feeds 11:41 IST (75/77 ok). add_repo tool not available; used existing clone. Published 1: Sirsa 19 samples Nipah-negative after deaths of 3 Kagaznagar-returned cotton pickers (Statesman 08:51 + PTI/ThePrint; confirmed; sensitive; no names; new development of 11 Dec alert card). Skipped (old event): ISRO START 2027 (announced 11 Dec), Rayalaseema Rs 1 lakh cr horticulture hub (Sep/Oct news, ET feature). Not opened/found: Hyderabad Mail TG second in e-waste recycling, HMTV Nirmal Kadem road crocodile, Andhraprabha Nandyal Atmakur fire 2 houses, HMTV Jangaon tribal leaders house arrest (single source political), ABP ministers to Jagtial. District searches Nalgonda, Kurnool returned tag pages."
   }
  ],
  "seen": [
@@ -7708,6 +7708,26 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/195-lakh-cases-settled-in-telangana-during-national-lok-adalat-2013435",
    "d": "2026-12-13",
    "w": "published"
+  },
+  {
+   "url": "https://www.thestatesman.com/india/nipah-tests-negative-but-cause-of-three-haryana-workers-deaths-remains-unclear-1503673902.html",
+   "d": "2026-12-13",
+   "w": "2026-12-13T12:05"
+  },
+  {
+   "url": "https://theprint.in/india/all-19-samples-from-haryanas-sirsa-test-negative-for-nipah-virus/3124609/",
+   "d": "2026-12-13",
+   "w": "2026-12-13T12:05"
+  },
+  {
+   "url": "https://www.dailyexcelsior.com/all-19-samples-from-sirsa-test-negative-for-nipah-virus/",
+   "d": "2026-12-13",
+   "w": "2026-12-13T12:05"
+  },
+  {
+   "url": "https://www.isro.gov.in/Callfor_Registration_ISRO_START_2027.html",
+   "d": "2026-12-13",
+   "w": "skip"
   }
  ]
 }
