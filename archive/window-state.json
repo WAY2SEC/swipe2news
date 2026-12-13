@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T17:35:00+05:30",
+ "cutoff": "2026-12-13T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T15:35:00+05:30/2026-12-10T16:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 0,
-   "published": 0,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 7,
-   "review": 0,
-   "gaps": "Lookback from 07:35 IST 10 Dec. Feeds 15:42 IST (76 ok). add_repo tool not available; used existing clone. Published 0. Not eligible (published before lookback): Hans India AP cabinet preview 12:16 (agenda only, no confirmed decisions; Bay Tech City etc.), DC Bay-Tech City (19 Nov), Hans women's quota 7 states (7 Dec), TheNewsMill Nipah six committees (7 Dec), DC Jagtial toddy tappers (8 Dec), AP stroke hub-and-spoke (6 Dec), Hyundai Zaheerabad R&D (older approval). Not found by search (only older/tag pages returned): Disha Vizag Bay Tech City cabinet nod 15:34, Prabha Palnadu no-helmet-no-fuel from Jan 2 (15:36), Siasat ChatGPT outage 15:21, 10TV AP eco-tourism 5 sites, Andhra Jyothy teacher fake certificates arrest, ANI ABVP conference Dec 24, Smriti Irani Mahabubnagar chargesheet, Resolven data centre, HMTV AP collectors conference Dec 15-16. Video-only page with no text: Telugu360 AP cabinet 22 proposals. District searches Karimnagar, Nalgonda/Suryapet, Kurnool/Nandyal, Tirupati/Chittoor, Warangal/Hanamkonda, Visakhapatnam/Kakinada, Siddipet/Medak/Sangareddy, Vijayawada/Guntur returned only tag/older pages."
-  },
   {
    "window": "2026-12-10T16:05:00+05:30/2026-12-10T16:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 09:05 IST 13 Dec. Feeds 17:19 IST (74/75 ok). add_repo tool not available; used existing clone. Published 3: Rajanarasimha Nipah review in Jagtial (Deccan Chronicle 15:06 + NewsMeter + UNI; confirmed, sensitive-health), Amaravati 'Local Leadership - Swarnandhra 2047' conference Monday (Hans India/IANS 16:23 + Nation Press; confirmed), fire in phone-deposit room at Arasavalli temple, no injuries (Hans India 15:29 + Eenadu; confirmed). Duplicates: Nandyal car crash 4 women (covered 12 Dec 18:05), Serbia blast toll 13 (covered 12 Dec 14:05), KIYG opening (began 11 Dec). Skipped (old): Suryapet buffalo DNA test (TV9 12 Dec 09:54), Nandi awards Dec 14-15 Vijayawada (Hans 12 Dec), Khammam sugarcane (00:25), Nizamabad KIYG table tennis (10 Dec). Single source: Adilabad illegal blasting arrests (V6 09:32), BRS rebuts Bandi Sanjay (Siasat 17:06). Not opened / no hit: Harsha Bhogle-Lokesh Vizag airport, Medchal bus-pregnant woman death, Indiramma insurance new orders (only old pages). build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T17:35:00+05:30/2026-12-13T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 6,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 09:35 IST 13 Dec. Feeds 17:42 IST (76/77 ok). add_repo tool not available; used existing clone. Published 3: CM orders on Indiramma family insurance, 18 lakh families yet to register, deadline Dec 18 (Disha 12:07; single), Godavari Pushkaralu on Kumbh scale, Rs 226 cr works at Dharmapuri (Hans India 11:11 + IND Today; confirmed), megalithic cairn burial found in Devaruppula, Jangaon (HMTV 17:02; single). Duplicates: Prakash Raj case (10:05), Mallepally lift (10:05), RK Beach lifeguard (13:05), India-Canada deal (06:05), Naidu women reps' relatives (12 Dec), AP Kumbh-scale Pushkaralu (11 Dec). Single source not published: Tandur task force gambling raid naming councillors (V6 17:19; sensitive), JD(U) Sanjay Jha national president (UNI 12:06; ANI page failed). District searches returned only tag pages. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -8178,6 +8178,46 @@
    "url": "https://www.siasat.com/brs-debunks-bandi-sanjays-claim-of-mlas-contacting-bjp-3600007/",
    "d": "2026-12-13",
    "w": "2026-12-13T17:35"
+  },
+  {
+   "url": "https://dishadaily.com/telangana/cm-revanth-reddys-key-instructions-on-indiramma-family-life-insurance-scheme-608263",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/karimnagar/godavari-pushkarams-to-be-celebrated-on-a-grand-scale-like-kumbh-mela-minister-adluri-1151133",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://indtoday.com/telangana-plans-grand-godavari-pushkarams-on-kumbh-mela-scale/",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/warangal/rare-megalithic-cairn-burial-discovered-in-devaruppula-jangaon-224729",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/task-force-team-raids-at-thandur-councellors-and-business-people-arrested-over-gambling",
+   "d": "2026-12-13",
+   "w": "single"
+  },
+  {
+   "url": "https://www.uniindia.com/east-india/politics-bihar-jdu-sanjay-jha-national-president/275998",
+   "d": "2026-12-13",
+   "w": "single"
+  },
+  {
+   "url": "https://www.siasat.com/fir-against-actor-prakash-raj-for-assaulting-bjp-worker-3599673/",
+   "d": "2026-12-13",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/mallepally-lift-accident-6-hurt-at-apartment-building-that-is-barely-11-months-old-781212",
+   "d": "2026-12-13",
+   "w": "duplicate"
   }
  ]
 }
