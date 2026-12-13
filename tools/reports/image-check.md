@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-13.json
 
-**168 error(s), 5 warning(s)**
+**168 error(s), 6 warning(s)**
 
 ## Errors
 
@@ -179,6 +179,7 @@ Files: news.json, archive/2026-12-13.json
 
 - photo without verification status (imgver): ఏపీలో వ్యాపారానికి ప్రభుత్వ సాయం
 - photo without verification status (imgver): కుక్కల బెడదపై మున్సిపాలిటీ చర్య
+- 13.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/wildlife-rescue used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/imports-and-exports used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
