@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T09:05:00+05:30",
+ "cutoff": "2026-12-13T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T06:05:00+05:30/2026-12-10T07:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 1,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 22:05 IST 9 Dec. Window 06:05-07:05 (06:35 run did not save state). Feeds 06:17 IST (74/75 ok). add_repo tool not available; used existing clone. Feed Google-News links not openable and search surfaced few in-window pages. Published 1: NJORT says Nipah under control after review with Health Minister (TT 23:35 + South First 23:14 + NewsMill/ANI 05:02, confirmed, sensitive-health). Duplicates: BRS Vijay Diwas (=KCR/KTR Dec 9 cards), Hans CM follows NJORT advice (=CM Nipah cards), TT Nipah toll five (=state bulletin card). Skipped: Konatham Dileep remand/IFF (published 9 Dec before window, arrest card exists), ANI Nipah (fetch refused). Old on search (before lookback): Steel Exchange Rs 5,194 cr (7 Dec), NH-216H Rs 694 cr (3 Dec), SMAT final (6 Dec), Srikakulam mayor, Hans Jagtial/Karimnagar Nipah (7 Dec), Azharuddin invest (6 Dec). Not found by search: TOI Jagtial/Karimnagar restrictions, APMDC Odisha coal block, Tieramet Rs 428 cr, PTDC cottages, Sadasivanagar lorry crash, Eluru crop compensation, Adani DC fire Shadnagar, TGTET edit window, TD deputy mayor posts, Hyderabad patent fraud. District searches: Nalgonda/Khammam/Warangal, Visakhapatnam/Tirupati/Nellore (few results). build_previews touched index.html/en/hi/te/sitemap.xml - reverted. EN headline shortened to fit one line."
-  },
   {
    "window": "2026-12-10T07:05:00+05:30/2026-12-10T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 00:35 IST 13 Dec. Feeds 08:43 IST (77/77 ok); 694 uncovered events since 00:35 after URL de-dup. add_repo tool not available; used existing clone. Published 2: AP NH-44 barrier-free tolling at Amakathadu/Kasepalli/Marur from Feb (AP7AM 08:33; single), US envoy Gor says India-US trade deal close, Modi at Miami G20 Dec 14-15 (Telangana Today/IANS 08:27 + 08:38; single). Duplicates: India-Canada nuclear group/21 outcomes (Canada deal published 04:23), Nipah new Karimnagar case (published). Skipped: Nellore sarpanch heart-attack death (DC/ap7am/NT 12 Dec 14:50-18:11, before lookback); Geminid meteor shower Hyderabad (Telangana Today 10 Dec). Not found/opened: AP police station modernisation (Vaartha), Prakash Raj case (Prajasakti), drug-free Telangana Eagle award (Sakshi), Panjagutta woman constable death (sensitive; not confirmed by 2 outlets), Srisailam Shiva Deeksha, CJI on AI (Hans). Only 2 regional searches (AP, Telangana) this run; results were wiki/epaper pages. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T09:05:00+05:30/2026-12-13T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 7,
+   "review": 1,
+   "gaps": "Lookback from 01:05 IST 13 Dec. Feeds 09:11 IST (77/77 ok); 766 uncovered events since 01:05 after URL de-dup. add_repo tool not available; used existing clone. Published 4: Begumpet woman AR constable death (NTV 08:43 + HMTV + Vaartha + AP7AM; confirmed; sensitive; no name/method, Tele-MANAS line), Hyderabad tanker bookings 2.36 lakh in Nov (V6 08:31; single), dense fog Khammam/Thumkunta (NT 08:03 + Vaartha 09:17; confirmed), Lokesh: 38 industries for Naidupeta (NewsBytes 08:51; single). Duplicates: Nagole minor-driving crash (published 12 Dec 08:35; new reports say father arrested, Andhra Jyothy says third woman died – others say 2), Nandyal/Anakapalli crashes. Skipped (before lookback): Hyderabad Rs 1.13 cr cocaine bust (12 Dec 14:55-18:04), Vizag APPCB fines (12 Dec), Markapuram leopard death on track/Pawan probe (DC 12 Dec 22:46; TMV no time), Eagle Force award (first 12 Dec 20:27), GUF Rs 2,700 cr (11 Dec), Nipah Nizamabad (8 Dec). Single source sensitive: Siddipet Kondapaka fog bus crash 1 dead (Vaartha only). Not opened: Trump Ukraine visit (Siasat permission timeout), NIE items (ISA farmer degrees, Governor session, commercial taxes, AP HC back wages). District searches: Nalgonda, Kurnool, Karimnagar/Nizamabad, Srikakulam/Guntur, Khammam, Tirupati – mostly epaper/tag pages. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7448,6 +7448,96 @@
    "url": "https://telanganatoday.com/hyderabad-gears-up-for-geminid-meteor-shower-on-december-13-and-14",
    "d": "2026-12-13",
    "w": "skipped"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/hyderabad-woman-ar-constable-priyanka-dies-by-suicide-begumpet-1044528.html",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/shock-in-hyderabad-police-circles-as-29-year-old-woman-constable-dies-in-begumpet-224493",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://vaartha.com/telangana/hyderabad/hyderabad-begumpet-ar-woman-constable-priyanka-suicide-case/818840/",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890047/female-ar-constable-commits-suicide-in-hyderabad",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.v6velugu.com/hyderabad-faces-water-crisis-water-tanker-bookings-surge-nearly-threefold-to-236-lakh-in-november",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/dense-fog-covers-khammam-district-and-hyderabad-outskirts-2583234",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://vaartha.com/telangana/siddipet/telangana-dense-fog-cold-wave-siddipet-bus-accident-one-dead/818907",
+   "d": "2026-12-13",
+   "w": "single"
+  },
+  {
+   "url": "https://telugu.newsbytesapp.com/news/india/a-golden-era-for-naidupeta-38-industries-coming-soon-thousands-of-jobs/story",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/15-year-old-boys-rash-driving-ends-with-two-women-death-in-hyderabad-gated-community",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/hyderabad-nagole-minor-car-accident-three-women-killed-15-year-old-1585097.html",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/cocaine-seizure-new-year-drug-supply-suchi-1584927.html",
+   "d": "2026-12-13",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/drug-racket-targeting-new-year-parties-busted-in-hyderabad-3-held-2013244",
+   "d": "2026-12-13",
+   "w": "old"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-police-seize-225-grams-of-cocaine-worth-rs-1-13-crore",
+   "d": "2026-12-13",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/leopard-found-dead-on-railway-track-in-markapuram-district-2013346",
+   "d": "2026-12-13",
+   "w": "old"
+  },
+  {
+   "url": "https://tmv.in/article/deputy-cm-pawan-kalyan-orders-probe-into-leopards-death-on-railway-track",
+   "d": "2026-12-13",
+   "w": "review"
+  },
+  {
+   "url": "https://www.yovizag.com/vizag-industries-fined-for-pollution-officials-demand-action/",
+   "d": "2026-12-13",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/appcb-wants-vizag-industries-to-step-up-pollution-control-measures-2013106",
+   "d": "2026-12-13",
+   "w": "old"
+  },
+  {
+   "url": "https://www.siasat.com/trump-says-he-will-visit-ukraine-after-peace-3599505/",
+   "d": "2026-12-13",
+   "w": "notopened"
   }
  ]
 }
