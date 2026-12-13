@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T12:35:00+05:30",
+ "cutoff": "2026-12-13T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T10:35:00+05:30/2026-12-10T11:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 02:35 IST 10 Dec. Feeds 10:42 IST (76/77 ok). add_repo tool not available; used existing clone. Published 3: SpiceJet BSE trading halt (Business Standard 10:03 + Business Today + Reuters, confirmed); Farooqnagar leopard leaves NRSC campus (Telangana Today 10:07, single, routine); Kohli lands in Vizag, 1st ODI Dec 13 (CricTracker 10:55, single). Duplicates: Nallamala tiger (published 05:05), Khelo India Youth Games (9 Dec), Hyundai R&D (9 Dec), Avakaya festival (06:05), Nipah updates (many). Old on fetch: Bharat Dynamics 1,400 acres (Informist Oct 2025), DRDO Puttaparthi (Gulte May 2026). Not opened: AP judicial preview act repeal (ap7am 4xx; ETV/Andhrajyothy Google links), AP Group-2 deadline (TV9 not found), Harvard campus/NTPC Green MoU (not searched again). Skipped: Fed hike (published ~00:30 IST, before lookback), Israel Knesset vote (result pending; 9 Dec card exists), Punjab MLA jail suicide (other state, sensitive, single opened none). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T11:05:00+05:30/2026-12-10T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 04:05 IST 13 Dec. Feeds 12:09 IST (76/77 ok). add_repo tool not available; used existing clone. Feed URLs typed into fetch refused (provenance); only search-result URLs opened. Published 2: TG private degree/PG colleges bandh Dec 14, AISF backs it (Andhra Jyothy 06:12; single, routine), Putin to join Miami G20 by video per Trump (Hans India/IANS 10:16; single, routine world). Duplicate: Siasat Gandhi Sarovar/lakes = CM urban review already covered 07:05. Skipped: Siasat TG winter session agenda (speculative 'likely', repeats 8 Dec report), Nellore sarpanch death (first reported 12 Dec 14:50, before lookback), CJI youth advice/Paramasamudram hockey turf/Umar Khalid hearing (12 Dec, old). Not opened: Narayana 2,304 bicycles (HMTV), Jagtial toddy Nipah rumours (HMTV), Narasapuram lorry fire (News18). No district sweep this run. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T12:35:00+05:30/2026-12-13T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 4,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 04:35 IST 13 Dec. Feeds 13:02 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: BSF finds 150 m tunnel in Samba (NTV 12:40 + Oneindia 11:47; confirmed; sensitive security), Siddipet–Sircilla rail trial run targeted late January (Vaartha 12:25; single), GVMC lifeguard saves 7 at RK Beach (Deccan Chronicle 12:08; single, no casualties), Indo-Sri Lanka Maitri Setu cycle rally leaves Kurnool (HMTV 10:08; single, late-found via district sweep). Skipped (old): Telangana Patrika railway trial-run page (Sep 2025), Naidu elephant-attack aid (3 Dec), Hans India Aavakai Amaravati and NTR voter-enrolment (11 Dec), Kurnool Lokayukta (10 Dec), TOI gynaecologist Google-review order (reported 11 Dec). Not opened: NewsMeter SBI tipper claim, HMTV Guntur crop-insurance deadline, HMTV creators conclave, Kisna marathon, Vinesh Phogat HC hearing (searches returned older pages). District searches: Nalgonda, Kurnool, Nizamabad/Adilabad, Guntur/Vijayawada, Khammam/Warangal, Tirupati/Nellore, Karimnagar/Mahabubnagar, Srikakulam/Kakinada. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7758,6 +7758,41 @@
    "url": "https://www.ap7am.com/tn/879243/telangana-degree-and-pg-colleges-bandh-tomorrow",
    "d": "2026-12-13",
    "w": "2026-12-13T12:35"
+  },
+  {
+   "url": "https://ntvtelugu.com/national-news/jk-samba-150-metre-cross-border-tunnel-bsf-infiltration-1044616.html",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/india/j-k-bsf-discovers-150-metre-tunnel-along-pakistan-border-after-foiling-infiltration-attempt-519011.html",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://vaartha.com/national/manoharabad-kothapalli-railway-line-sircilla-trial-run/819041/",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/lifeguard-rescues-7-people-swept-into-vizags-rk-beach-2013451",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kurnool/grand-send-off-to-indo-sri-lanka-maitri-setu-cycle-rally-in-kurnool-224522",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.telanganapatrika.in/manoharabad-kothapalli-railway-line-trail/",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/naidu-announces-rs-10-lakh-elephant-attack-aid",
+   "d": "2026-12-13",
+   "w": "skipped"
   }
  ]
 }
