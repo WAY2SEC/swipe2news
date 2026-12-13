@@ -179,7 +179,7 @@ Files: news.json, archive/2026-12-13.json
 
 - photo without verification status (imgver): ఏపీలో వ్యాపారానికి ప్రభుత్వ సాయం
 - photo without verification status (imgver): కుక్కల బెడదపై మున్సిపాలిటీ చర్య
-- 13.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
+- 13.12.2026: e/food-manufacturing used 4× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/pushkaralu-ghat used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 13.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
