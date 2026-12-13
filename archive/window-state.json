@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T15:35:00+05:30",
+ "cutoff": "2026-12-13T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T13:35:00+05:30/2026-12-10T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 05:35 IST 10 Dec. Feeds 14:01 IST (69/77 ok). add_repo tool not available; used existing clone. Published 2: SpiceJet flight suspension extended to Dec 17 (Business Today 13:08 + NewsBytes, confirmed); UK-India deals at 14th EFD, Reuters GBM 12:08 (£550m/2,600 jobs) + Tribune/ANI 12:47 (>£500m/2,500 jobs) - figures differ, both stated; late-found. Not eligible (published before lookback): Tirumala Alipiri wildlife monitoring Rs 16.4 cr (Hans 8 Dec, DC 7 Dec), Triphos Rs 500 cr AP BESS MoU (signed 12 Nov; Autocar 7 Dec). Not taken: Narsingi hookah cafe (Andhra Jyothy only, search found no 2nd source), Toshiba TTDI Rs 737 cr and Resolven 1.05 GW DC (search found only older items), GO 111 Jan 6 hearing (Hyderabad Mail; development of 9 Dec card), SC Thirupparankundram flag (other state, religious). District searches Khammam, Guntur returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T14:05:00+05:30/2026-12-10T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 07:05 IST 13 Dec. Feeds 15:17 IST (75/75 ok). add_repo tool not available; used existing clone. Published 2: Tadbund rally to protect Tadbund/New Bowenpally Waqf graveyards from NH-44 corridor (Telangana Today 15:24 + Siasat 15:31; confirmed, sensitive religious site), Army board at Golconda Patancheru Darwaza disputed by ASI (Siasat 15:06; single, claim). Duplicates: KCR 'support BRS for Telangana' (The Hindu 14:53, covered 11 Dec), Gandhi Sarovar/lakes review (covered in Uppal flyover story). Skipped (old): Revanth 2036 Olympics host pages were PTI 9 Jul 2026. District searches (Warangal, Khammam, Nizamabad, Guntur, Srikakulam/Vizianagaram, Mancherial/Peddapalli, Tirupati/Chittoor, Vijayawada) returned tag pages only. Not opened (no search hit): DGCA IT-outage advisory, Winter session agenda (Siasat 11:42), Kadapa Bhairavakona school bus (only Dailyhunt/social). build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T15:35:00+05:30/2026-12-13T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 07:35 IST 13 Dec. Feeds 15:43 IST (77/77 ok). add_repo tool not available; used existing clone. Published 4: Sangareddy consumer commission fines gynaecologist/hospital for revealing patient details in Google review reply (Siasat 15:38; single), Shadnagar Farooqnagar plastic godown fire, no casualties reported (V6 15:37; single), BJP 95-member national executive with Saina Nehwal and Konda Vishweshwar Reddy as special invitees (The News Mill/ANI 14:27 + FPJ; confirmed), Putin says Sarmat ICBM in service (Cyprus Mail/Reuters 13:53 + Modern Diplomacy; confirmed). Not opened: ANI Gadkari/Jay Shah Tirumala (client error). No search hit: AP witchcraft couple murder (TOI), The Hindu Telangana finances/Rythu Bharosa, Chilakaluripet Rs 2,125 cr, Lokesh Guntur orphaned girls, ORR speed cameras. Broad TG/AP searches returned only wiki/tag pages. build_previews index/lang/sitemap.xml reverted. Copycheck OK; check_news moved 2 trimmed stories into archive 2026-12-12."
   }
  ],
  "seen": [
@@ -7988,6 +7988,41 @@
    "url": "https://theprint.in/india/my-vision-is-to-see-hyderabad-hosting-olympics-in-2036-tgana-cm/2982374/",
    "d": "2026-12-13",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/hospital-fined-for-revealing-patients-details-in-google-review-reply-3599904/",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.v6velugu.com/massive-fire-accident-in-plastic-godown-at-shadnagar-",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/bjp-chief-nitin-nabin-forms-95-member-national-executive-committee/",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.freepressjournal.in/india/bjp-announces-95-national-executive-members-appoints-35-special-invitees",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://cyprus-mail.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://moderndiplomacy.eu/2026/12/13/putin-says-russias-sarmat-nuclear-missile-is-now-operational/",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.aninews.in/news/sports/others/nitin-gadkari-icc-chairman-jay-shah-offer-prayers-at-tirumala-temple20261213092958/",
+   "d": "2026-12-13",
+   "w": "skip"
   }
  ]
 }
