@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T07:05:00+05:30",
+ "cutoff": "2026-12-13T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-09T22:05:00+05:30/2026-12-09T23:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 14:05 IST. Window 22:05-23:05 (22:35 run did not save state). Feeds 22:40 IST. add_repo tool not available; used existing clone. Published 2: Khelo India judo moved Karimnagar->Hyderabad over Nipah (Siasat/PTI 22:41, single); Pavan Kapoor next Foreign Secretary (Business Today 21:36 + The Week 21:39, confirmed). Duplicates: Hindu restaurant licences (=Sangareddy dhabas card), Hindu IIFA (=07:05 card). Not opened (feed links refused by WebFetch, search did not surface): Hindu MEIL Rs 10,000 cr EV hub, Hindu T-Hub/Jhpiego, Hindu Avakai-Amaravati Dec 17, Hindu new mayors Rajamahendravaram/Kakinada, Hindu Stone Fest, TT Rangareddy leopard. Not searched (time): UK university licence/Indian students, SC rape-born child compensation, AP FICCI award, Bandi Sanjay Nipah. No district searches (time). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-09T23:05:00+05:30/2026-12-10T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 22:05 IST 12 Dec. Feeds 06:14 IST (76/77 ok); 695 uncovered events since 22:05 after URL de-dup. add_repo tool not available; used existing clone. Published 3: Revanth orders Uppal-Narapally flyover sped up + LRS extension study (DC 00:28 + Telangana Tribune + PTI/ThePrint; confirmed; late), HC tells state to decide in 4 weeks on raising advocates' medical cover to Rs 5 lakh (DC 23:28 + Namasthe Telangana; confirmed; late), ~100 Godavari ghats proposed to be named after deities/sages for Pushkaralu 2027 (Hans India 05:15; single). Skipped (published before lookback): Nagarjuna Sagar right canal release (11 Dec), MEIL Rs 27,100 cr MoUs (7 Dec), 51 industrial parks (6 Dec). Not found by search: Khelo India 2.83 lakh students (DC), Dravidian University excavation probe (TOI), AP 54-day local polls (TOI; Hans story older), Alluri Rs 115 cr tourism (TOI), Sitaphalmandi school demolition (DC), CBI Rs 26 cr fintech cyberattack (DC), AP schools entrepreneurs (Hans), Guntur PET-CT (Hans), Nadda AIIMS visit (Andhra Jyothy). 8 district searches (Visakhapatnam, Warangal, Tirupati, Karimnagar/Khammam, Nellore/Guntur, Nalgonda/Nizamabad/Adilabad, Kurnool/Anantapur/Kadapa, Hyderabad) returned only tag/index pages. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T07:05:00+05:30/2026-12-13T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 3,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 23:05 IST 12 Dec. Feeds 07:11 IST (76/77 ok); 682 uncovered events since 23:05 after URL de-dup. add_repo tool not available; used existing clone. Published 3: Telangana Rs 1,500 cr RBI borrowing on Dec 15 (Namasthe Telangana 07:41; single), Sharmila alleges Jagan blocking her Yelahanka house (Hans India 04:43 + Great Andhra + M9; confirmed; claim; sensitive; late), Vandalur zoo tiger recaptured alive (The Federal 06:56 + DT Next; confirmed; other state). Skipped: pre-primary in 4,131 schools (Mana Telangana 11 Dec – before lookback), TGSRTC retirees dues (Telangana Today found item is Sept), OpenAI–Revanth meeting (published 12 Dec 15:35), Rayalaseema Rs 1 lakh cr fruit hub (old), Saudi nuclear deal (search gave July items). Not opened / not found: Konda Surekha AICC meeting (DC), Ramanapet SI suspended (Hans), Narayanpet teacher attack (Siasat; sensitive, single), Attapur youth attack (Siasat), Komatireddy Someswara UNESCO (Hans), Rahul Bojja BC welfare (NT), Khamenei marja (Siasat). District searches: Khammam, Srikakulam/Vizianagaram, Hyderabad, AP general – tag/index pages only. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7203,6 +7203,171 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzJjS25WZjZWdEQ0bXRMUjFGNEZhUm4wRnNrMllmTDN2QVVQYkRTeGJMZE5ERTFCMnU4VGVYdjR4R0tNYU1xMS1PY3ZyN21QNm4zU2x5bFRXNWcxRXNJN2IxLXA3RXFxZDRwNzdYTVlJb24zZlQ4X0d6NUFMWENheFozN3AtQXN4QkNjaUE5RGxuQmJoczJocNIBngFBVV95cUxOdV95VDFxZDBZZ1ktajJRTExOeS1ubzBKeWwtUVd1TWtTTmdmdTBaaHZGa252Y0xXTWw1Nm5ZN2drY3Q4QzdrUFlzMHg0cVhqb2J5WlB6c1JOLTRTT0ZSbkpUZXFnZ29mRHBma01WMVRITGdPLVZfcjRJRUtSN3VlOElRazVxWWZ1R2dzendTMTJYNDB6RlNZSUVhV3NaZw?oc=5",
    "d": "2026-12-13",
    "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbG1wSGJZZTBRX01ZOWQtYktGaFdDcUxyZ0dLVVh5dzJXc1pNOXZjbkJKRGtoMmVqNWhFMGRTbFM5NU9vYXAzblB0dV9NM2tBbVdRdE9pUDN3WjBkUmVUczN2TjZnTWtlcm9Kdms4d2VGMm5oTEE5MWxDRlMtOHYyTHdPVmI0ckEtdnZ3QQ?oc=5",
+   "d": "2026-12-13",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcGh2cEJsRVUycmc2TVdpZ0FHeW1kY2RxaHRvdHJPZEJwRExkMXNLRjN5Nzd6djBEX29ENEtiS1FSQ2VTTGgtdFRJckItODZ0YWdoMVotY3d3cW9URi04UzY3Q2w0NUJmZHNlY0VSSEhfVGVXSGZZVXQzNkJCaGVJT0JlNVVFZ1VzckozQTZmSnh6aWY3aXlsLUF5OVRUSTZpNE15R21maXpJaE1iNEppaDlfM21SNmFvX3dXellWTVRHd9IBxwFBVV95cUxPVTluUVptUjFSVXkxdy1SQVliVTB0LWUzWmtaMmxuanJ3dVVBU3FCT1ZiYUlneXFKTE1vdW5UWFhmNDNLc0FNRWY5UG10alhyZWpTN3FlVTFLYmtzQ3luVW1zeGp0eTQ3VFZCZk1xTGpEVUtEVG9UczM4S0lXOENVZmtnNERBRUljQmZqOWNxUWgwRWxFZjd0el92OFg2MXg4ZzkzdWhKZXpqRk90cDEtbUlReUlyYXdPS1ZWSHBRQWVDOFJCYkRn?oc=5",
+   "d": "2026-12-13",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjBiTVVIXzY4OFotMVZqZHRtWkJXV3lkSnpNNE5mTExlb2xYcnZYUG50eWNRMnMyLWh3Wk5SVk03cEZva3pScWpVbG9aLW9Lc2d2VzNSZkFZaWpJLUNrbXhlckxndUI4Z3A0NU1aM2tEakdkTk14YXc0dy0tOEVBVTRULWFoN3UzZTl6ZzhkNEhUc3JmeUlTbHhsTEl0LXpNTnZRUldn0gGrAUFVX3lxTE1sYnI2Q2YwNmpTSG5aZmVuWWVxLTJDbFd5OHZpNzUwSlFmc1cxY3FpXzdfalJZemdvUUZUemNjS05jclREeFRlTm04Y0JaMFlZdF9DQjJGMWFqa3d2cHJ6Tko4VnlzTGR3N0EzbEN4QngyMEVGVGN3Ymloa0FVRk5EV3NHLWNsaDZ0aHdCbTJkUmlDWTVoMm54WVZEcjVhRzM5cVNIR01aYTl5SQ?oc=5",
+   "d": "2026-12-13",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbGJyNkNmMDZqU0huWmZlblllcS0yQ2xXeTh2aTc1MEpRZnNXMWNxaV83X2pSWXpnb1FGVHpjY0tOY3JURHhUZU5tOGNCWjBZWXRfQ0IyRjFhamt3dnByek5KOFZ5c0xkdzdBM2xDeEJ4MjBFRlRjd2JpaGtBVUZORFdzRy1jbGg2dGh3Qm0yZFJpQ1k1aDJueFlWRHI1YUczOXFTSEdNWmE5eUnSAasBQVVfeXFMTWxicjZDZjA2alNIblpmZW5ZZXEtMkNsV3k4dmk3NTBKUWZzVzFjcWlfN19qUll6Z29RRlR6Y2NLTmNyVER4VGVObThjQlowWVl0X0NCMkYxYWprd3ZwcnpOSjhWeXNMZHc3QTNsQ3hCeDIwRUZUY3diaWhrQVVGTkRXc0ctY2xoNnRod0JtMmRSaUNZNWgybnhZVkRyNWFHMzlxU0hHTVphOXlJ?oc=5",
+   "d": "2026-12-13",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLU9hTWpOZkk3b2tQR1RSeVBCQi1ESU9YdDdUTTMycG43RUkzZ3hiOFJIbVAxdXNYU1FTVVRZT29iV3JWeXlrenRBQUFQTDRXX09fdWE0ZThXbEVNa2Vkdm9zMS1OWXBObUhRcTFYMVNha3pVQVM2VkxnNGpJcmdoNmttQ2xnU1dkYkpsakdLcWVycEY5VE5YNFpUV0JrbHdtd3VvWGVOa29kcjFtNlFYdDFkZTV0bUk?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWXVNTmd4M21YSmxpQ0xHZjMwQzFaMFVXVUVHdE1fYkJ5amFDUlpIYWhyT3otVmJHdjlJR0lhWDVoQlhOYWtyOFhnMzJjQzJrcXk5VjNKOWc1NFNYVWZ3ekNvS0NOYk9QZUgxMTNzdE9seThGR3FvV1Z4RkJkRlRxMkxKSTY3QzhBV0hKSXF3bUh0Vkx4M0F1MmdFem5mVHRPTFE2cXlpVktfZUNnekVrTGlGRnB1U2t4dVNlNUxDeUU5SGhWNWxTRy1LTkxlYXFsaHM2aC1lM2xGalE?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUkdUdVlILXlPSjVWQzkxcjVreXNEejQxVjBYSmJ5VW9mWUVZWnM0bjVZMTZfNkFDLTh2WGU4TE54R29leElJQkZmb2VWSkl0XzlFY1kzdzNNZ0hRNUlLV2xTZFJvNTFCd3BYcUdiR0JFTkJtckhqM09fVW1Hekx5SGsxY1F4dVFoTG1CY2VacEw1aGZlR1BXa0ZWVFJNbVpqSVpZMUo3UjlZR1pSU1FBUUFVSjA5TldXYUJLSFo2VHpmcEd6eE93TG1JaEhDbFlnWmNTeHM1WHU2dU1jWjkxWm81bjNfVXFPSnpJ?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/irans-mojtaba-khamenei-refuses-to-become-a-marja-3599412/",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSUtkV25OSkZ6NzFGSnpFd1RmbGx3NTdGclluMEJhVWRiekhhcnBwdVZaRlJFNXAxb09mVU5FWHh1R3dsc1NuZ19XOHZta0hQUXhCOGhsajhPVnAxeHI2RjUxWFdQM1Jmb1ZlQzlLZzVkb3hGMTN4bXMtbk5feTNpcmFKSFNZdTjSAYwBQVVfeXFMT2pMQ0VwZkZLYlBIbmNINmdYaFBtR0dMZE8tWUV0cVpoQTloNmI2RkR3VWZST2xoR1ZqN2x4ajBSMWtBemdRVFVqOUtkcHdhT1EtUlI1am9kSUt3RUQ3NW9reHQtbTZlMUJ6T2Vsb1F0cThySXZRNHdsTURaT0tseFRnczAzVzJhYmk2bXA?oc=5",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa0NfNkZRenBvVzh3bENfd0VBZi1RTFN2aU81bkxFazlFX0RmS3QzN2RMR0lGcGVuTklPZmhCUHU5MVF6UUxNall1dGZVVXlzbnZTaktVSkhFZkk4N2ZTMG5ZR1loYVJFUV9Uck9rdldtWFEyaFdSWEdQRHRXODFDOU9HcFpGZks4TDNFQUJZVVlLZmhFZ2RNN185RjE5Z3dGUlRMWHRtTUTSAbABQVVfeXFMT1YxeTBRel95cGs3STdoVFF0YTR4RXp6SGY0Q0I4Tk82cVFGdFVrelBNc1d0elJXaElyZEZPeGdGWU9UY1hNeEtBVjhFbmVEVHQ0MFVLa215SVpZZkpmdzRzNDVhSVphYWZDTjAwdV9ITWIyUWYyTC1tNFhHRDRJbzQ3VGdlSWlQcUJadTVXTGkzcmE0VHRhcG43V2JxRVJvOEV0dE1MS2ViRFUtNHRad2I?oc=5",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3hpNGt3SGVENlI2eFAwaGlBNWowR21WY0ZxLUxDV3JaN3NaUjZQSWFBNXk0d0NvZ1pDcjVTajNuQ2NSVnEzdkZsZmZVSWtpR21uNEdMSi1qLWNoWFFOd2tkZUluZFRsOEZnQzhGVUVhbXlKSU1UR1I1MHBHNm4zNkF0WnFlYUZCOUlkcWFGWVo?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZwSkdzUzY3ckZRVkNKdnUzeS02RnRMQkpNeGJod0NDS3ZnUnRlV1lYU1Bjd3liRHBLcTk2ZWE3RVZrMnVKN3plcGRuQW9GYkhRSEVxUi1JSUE2RDhJeTUtZm5JN1NFRHZMMEZRSEJmd3VOM0NOeFYtcXVYdi0yWWxTUVVaVnpHd3pyMWJJZkR6dVlxSGRZWFBZYTZRc2ZmQjNPWXdmbHNqdw?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOUhtbVh3X0Nacm81Y0Y1QVZWYXhaN1Zic2Q5eGhBLXVmWHF5RllmWW9xX0ZlNDM5WmI2cGdQOHd3czYtWXBhZzM4ZUo5MldwZlVCUXYxQzNULUJvUHk1eUMzVFoyTWFyU3d4aTB4bjZ3Sm5BNW5iZ1lDd2x1VEROTEsyUTVJZ3dmYmNTdE1nakdISWZyWlFFb2VHTmV4X2p0YURTZEgyQkVzb3V1UTVZOGt6V0lDMWVhU2dvTw?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYklLTndCNldKV1ZoQ0FzaGRFM0NrYjN5ajBJZFZ5ZGVDWTNILXBxSThXdmhOUXotYW50R044Tk9Jd2xLWWtLUmE0c3Nza29VM1EtUWk3RjlNRms3MC1qdENyX3lFRlVsa0ozdEhQc2U1MmxKeDJuZzQ2WnFVTlcxcHhrSzlmZTNlckQ3c2FnOXdYV3FycEFvRFpoYmstbG5ZaGfSAacBQVVfeXFMTzdhRkk0U1NQc2pqeE5iaHdscDRGN0hla1hQMDd5UExLLWh4ZEY2amVhM3owc0FNa2ltOTUxVkFCclJXWnRBZnlJZVRzQmV4Y1Zocy02RVUySjQzNGQ2cFp2MU05SlVvWXFaYkdsYXFxS19HbE5WQXAtLW9jWnBteEpiZzc1UFRweDFncldBUnRZTXg2V2piSDFjYkdnNGV1d2xsMnh5aFE?oc=5",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMmFnY2dXSHhtb1VPZWpXcW9aMUJJa2ZiY3pZclg2YWY1QjIxZGg5bklHQ1JvMExieThMdEJ0c0tLMlFsa25ObUlycE1oTmdDdHhKeWZaZmxFcUwzNlAwUF9mM3RvclpjUFRuUnlWRnFHbmZVVzMyclcxZHhXSk1QZFIxNW16Zk82dlFaZDZUWmJ4YTgwYXJiMURnblRtLWE4MDFaNFotVlFfRWpJQ3BWdDdRbER0Mk5LTjVSTXptSUhfVkJkSnNSNmhhSDFBX25z0gHQAUFVX3lxTE4yYWdjZ1dIeG1vVU9laldxb1oxQklrZmJjellyWDZhZjVCMjFkaDluSUdDUm8wTGJ5OEx0QnRzS0syUWxrbk5tSXJwTWhOZ0N0eEp5ZlpmbEVxTDM2UDBQX2YzdG9yWmNQVG5SeVZGcUduZlVXMzJyVzFkeFdKTVBkUjE1bXpmTzZ2UVpkNlRaYnhhODBhcmIxRGduVG0tYTgwMVo0Wi1WUV9FaklDcFZ0N1FsRHQyTktONVJNem1JSF9WQmRKc1I2aGFIMUFfbnM?oc=5",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://www.siasat.com/trump-puts-saudi-nuclear-deal-on-hold-over-israel-ties-report-3599394/",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0VleWc3dTdrX2FCOXFzRVlVNFd1V0tUc1kwZ2djMGhldXFUSEVqd1h1cElHYlZvQl90bGNFUHRpRHgycTNTQ3RQay02cHlSRW9oM1huUFJoMGlWQ1lNcVJCMGtHTXktWVJDbDNuWGppRmZ5YlJPbWFaTFJwVlg3U3lPemtzdHFRM1IyWmRSWUU0aEN2UUF3QdIBngFBVV95cUxNUWR4Y0J3cUJKT3JNMXV3UGRiVUVtWUx2bGFveHItSGw5QnJtNjJPUS1wN1lsSXBkdDM1TndyV2ttUGUwU0hHeHVCOU9ranNzTDBxcmI5WmZGS3BIYWNXNk9pb012SWpPRHZNNEtNYjNWaElzX3ZRVmNkSWxGcUFsUDlNazlucHVEMFBMcHQ3NzFuMmZqQm42N09YN1pqUQ?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/attacked-by-3-in-attapur-youth-critical-at-osmania-hospital-3599399/",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjF5T2Y0dW5EdkxpaXpMQjA4RVlSRlZFQUdrdklLZjZDLTRzdHJxcFhmTVFtamFuWlppWjUzdzd5N1ZBdWtOVFlsVWhSc3pndXJLM3J3elRXRnFVS2xrdHVaUHFnWUdtSkE5MW1fdFVVYzZYckR6NTQxYUp6Q0VjczAxbEw0TExjd0xMcGthWUJteEtwc1HSAZsBQVVfeXFMUF9JS1BIaW5wX1phWm1DSUZxd0RpQXFuWnYwNlBXa2ZPSmx2MmtGcktkamgyRGw2WkZXNWQ4RV95TE0tTVRwbFgtdTVZYW8yeUFnWGhPVWZMVDNfUTFiS191MW5PREIwZ2JwbHIzTS1rMldleDZGVnBheV9BRVZCckFVQnVJLTZuclR3aU95QW1tNHF4dEtLU2FLNG8?oc=5",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX25uZ0ktbEtIRTc5SGhsWDdIdTJKc3F5b0VFeVQ5RDdOLUtZVzZvWUhHMXpUdS1mUy1zVGxRazNTcHVhTkNycTBPQzk4U1ZWOTMzSF8xZGVXNnY4T2VDSWFUS0pHWjFRaGJaaG5JQkxuOGRZalg4UUxrUlZZWmxyUVcwVkFGUXhxXzRFUWhVd01NMlRzS3EyY2ppY2lDWS1VLXd6VDVtZXdoNkVrUzBiVC1STk1lbDJkeUREZGJnVllMeDFnd05BSNIBzgFBVV95cUxPV1ZXVGxtTlhBcTNhMmU0X015WU9raXExemN0N0tqbEVKX3B4WUhEUF9paHFYRHZLWFNWaHZqNUxnZ0dYd3FySUwtN3BHYVZEM1d2bmpsZVNSclZXTFZJWnktdXhEcWdNYUNLNEFabC1FYTFvcmZMbWhYcm1TdVdsbFl2TmlTUlRXX2NUVlhXWFBTVmJlaGdfZjBiNlZGQXgyRkJPSVU1OTg5aTI4NDZLSFJMRFFSYU1EY0pENkV2MU8tMHIyTGpfYU9XRFZxQQ?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb3Q1VzAybnBZT3VFa3BMSzZfRkUxeVMxTWFReTU5MGZGM0lKMm56RlM5VW40aE9fdGlncDlBQ0lteVAyWUxsLWE0RjJOXzZSbk5WTjRBQzFYaW9CcGRDdmJZRlY0RVl4eE10ZVpPT1FLa0s0RE5GYkZHS3RNMXo2cjktVnZlVGpYWGNtWlVJVQ?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcnFuWGdNbG5uM001ckFsb1FUYlgwaUJPTFVIRFpMdHdVTlY2QnZDTnF0Q2RBV3VLdl9tY1VsZmZLQ0tfYzlieW9ZcmFnR3pja0ZzLVJ4VzZEQW5ZbW40YUctYS1WYXFreGFRZU5UbGpHeFhUbWVUNTJKcjl2VzNBWV9CbThKVU9JZ245QkU3VVJQNmN3YjEw?oc=5",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRElXZkwzaUx5d0t0LWFmNFlhczFERjNJM184UUNrRHhiT0tqUmdqRzV3YUtud2VHX29RS1pIclcwV0dWUWlseXh6cV9rWXd1aXFJb3EyblJWMWNLSWZSUWxYUGMxY0tmcmNMaTB1aFZvNkplSzJCbWtvdlZHM1dFVEt0OU4weHRWSHNIS0diNTF1T2VVRXlIcXdILVdpOVIxTDkwd3phN0NuTlRsM3Vua18tTFNEaDA0cDZQSm45S0k3MG1JcDdMRGJ4LVk?oc=5",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://www.siasat.com/religious-studies-teacher-thrashed-by-abvp-bajrang-dal-in-narayanpet-3598971/",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0MzUUk4LUZjUWdVWUVYQmdYYm9mZnRRVjlwcW5ZLUNVajhPdGk0MnBHY1EwcndlSmFJbV9sd2RDNE9EU25PM19pdk1tLUFzbzc5aFZ4WGlBOFRNVmlhLXIxWm5zMjNkMlQyMkxnZTJWLUx5UVJCek50UmNIaHBWR2pWTXBoMFhXeVZLUHdNcUUwa1NtS1A5c0JIanRldXltbUHSAacBQVVfeXFMUE1Ecm9BRkRqSTNYelFYVThVZGdIbjBPTHkzUTJ5VDBST1pJWWlXWmlnTDRPNnhNNXdzSmF1V0lpd1VCaGl5LVQyR0luVjZJOW9QSWJZMmV5aldQa2JQcFl3Mkt3OE9OZG9aY1BkSXJoYTFuazNqQmExTmlQeHRQWVpZc2UtZWpnWXFnSDlmbWJELUhxeGx4SWtGajUzQjhJcENlNl9FbmM?oc=5",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNVl1R0Y1T0xyOWZKNVo4bEtVWUZWZ0dFeDRsaWxjeV9CX1RSUjh3clp4VVVod29DbUxrT1AtaTBMbmUxTXN2SkxxcGlMVS1nMjJDS3ZoNVU0a3lHT29xM2V4Q3lpWlVlNGk5VU92QTNRdzVyS21KRnFpTGdXUEVUOWl0V3ZFRWF5cHZ6TXZ4ZFpGcFhzRkRmNmR6c3M2TGFNbF9mdWpHX00xZ25fWFg4Ukp1R21MT2VXWkx5czF4cTJzUHd1ak5QMC1UWlcxVC1CY0VVSDl2eThOZFpCQnNocmYzQ1fSAeoBQVVfeXFMUGFqQlRvb0p0S0xvb3MwdXplYy1CeGJ0VkFUcDl6eWxEYVNDaTRLX2Z3eGo1Rms3dXpNYUpHOGpzSTJFODl3YjJvdXA3cnNQSi1jY3NBZFVwbjlrVVlFSnY3aVRMV1B1REMzVzNublpiLWcyTUhFZ0JqSnotSm5wVUJxbkZCZDQ2R2pPa0k0THFLMGFUckR5RXBlZTh0R1RnUWJNZmFZT01kY1ppUnVkdXlteHMxS3pXamRqN3FaN2tKY3IteFRlb1JzTGJfUGZWdk9aQXUxNU1LX0RPZWJRXzlFOHliOXprQ3Bn?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTUNRb3gtV19OcGFJTXZaYkFjWmVBZS1lTkxUTkhuX1A5M1d1VE5hbHRmRWlYbGNJMXZtYWRMamxFNkstR2ZLb2xYYjdBRjF3eGhXZnhab3lkWTZrekt0dUJnVzFlV3lVQzd0M055bC1UVDd4TF9ra25mQlJFdUpzQm10blhXQXlOdXc?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWlYdl80eXhUb1I2VlFjWUFDMncwYk80aHRkcWMySHdfRUpjSVNTUHIwSlotSnFsRjV2RnFHV3RxSm5HbEpGWHdnOW5HeE9NbTZXd3lGZFFEazI4X3B6WEMyTlhIU2tRRXp4NVlSOWwwY0RfZ0FLWUtGZWxGaVFHWVBGalJQSmIxV0xVMTlQZGxHN0U1S0dIVjV4THlmUWoyUnRlVGEyVS1TT1XSAbABQVVfeXFMTkxPbmR5ZHhUWEY4QWRXN2ZlUjNBVHVXR19HNnR5NldOM0lsQndaUzN4RVlfcG5PQ1A5SE9ldG1zQWh6d2RyUlYzcVdmVC1GN0tna09VWEFSdHZ4WHBzcWs5aXRfaS0xZjU2NjNaLWVaQUM2VFQ5cy1EejYxYWR6aVExU0RLOVl3ZkVfbTRXOGtsME5ReGJKZWg0aHV2S1lYVG94UnQ4N0VfdWxoaGpPR0s?oc=5",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ0dpeldQNG53cHVrQ0EwOXd0N3VoenFtSFJmQ3pGZWo5aEc3a1pBM2RMQ19BSFFfWGJMUzItYlBpWV94N3VyN0h6alNVX0hNME1lLXNZcTVMU2tPOVItc01WY2x2Ylk2X0FTeGFzaTJ2cHRraVZtTjBCUmJDR1VkTHdzYVdabGFFblFNc21DdDRzOTVsUmJfd1pzM1NZNjBOOEFyM2tRTGF2d0dUUFI5RUJELUFjVHFXOVF2UkFNUzAxNjJHRGJwaDNyU0hld9IBzgFBVV95cUxNZ0dpeldQNG53cHVrQ0EwOXd0N3VoenFtSFJmQ3pGZWo5aEc3a1pBM2RMQ19BSFFfWGJMUzItYlBpWV94N3VyN0h6alNVX0hNME1lLXNZcTVMU2tPOVItc01WY2x2Ylk2X0FTeGFzaTJ2cHRraVZtTjBCUmJDR1VkTHdzYVdabGFFblFNc21DdDRzOTVsUmJfd1pzM1NZNjBOOEFyM2tRTGF2d0dUUFI5RUJELUFjVHFXOVF2UkFNUzAxNjJHRGJwaDNyU0hldw?oc=5",
+   "d": "2026-12-13",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMUE3YklscE1RR3RDOTdhVXZjY1J2THpJRWYxSkJTVGZVYzZkeGFJdlBHWlN6d1liNkJxTlUwaTAwemJSbGtIeUFMMmttMkJJWDJuS25NLW9YeHFaUXhHRm1zOW9ZZDNvWExSQzdtTEZRMmxwZE53SW01R1ZySXJoLUkzbk4wN2E3R3FNdmg3RDZSLTFxcFBWQi1sR2VFZ1dwbFJpb2dlTGpxOUlQMjVpbzBUY25ab1JOblp5bUhQNmZhd3RnMmVDSV9fY0NtRjhXaWRWR0JJQ0VndFl0bVZUSg?oc=5",
+   "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://ntnews.com/telangana/elangana-government-to-borrow-another-1500-crore-via-rbi-bond-auction-on-december-15-2583094",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://thefederal.com/category/states/south/tamil-nadu/vandalurs-runaway-tiger-recaptured-after-8-days-of-search-266007",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/sharmila-accuses-jagan-of-targeting-her-family-over-yelahanka-property-1151085",
+   "d": "2026-12-13",
+   "w": "published"
   }
  ]
 }
