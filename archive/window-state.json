@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T18:35:00+05:30",
+ "cutoff": "2026-12-13T19:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T16:35:00+05:30/2026-12-10T17:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 08:35 IST 10 Dec. Feeds 16:42 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: Telangana HC refuses to quash FIR against Meem TV journalists (LiveLaw 11:00 + Siasat 16:36, confirmed, sensitive – no names), Putin year-end press conference (Moscow Times 13:33 IST, single, claim). Duplicate: AP-HLL Amrit pharmacies pact (Oneindia 14:12/HT) already published 12:35. Skipped: Met Office 2027 hottest-year forecast – published 05:35 IST, before lookback. Not found by search (only older/tag pages): Metalkraft Rs 400 cr Telangana, Vangalapudi Anitha cent-land re-registration fee waiver, Gandhi Hospital Nipah desk, TG panchayat expense accounts 45 days, Sensex fall, West Bengal rename resolution, farmer chimpanzee costume (Siasat), Rayachoti red sanders. District searches Nalgonda, Khammam, Nizamabad, Nellore, Anantapur/Kurnool, Adilabad/Mancherial, Srikakulam/Vizianagaram, Mahabubnagar/Wanaparthy returned only tag/older pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T17:05:00+05:30/2026-12-10T17:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 10:05 IST 13 Dec. Feeds 18:11 IST (75/77 ok). add_repo tool not available; used existing clone. Feed URLs not found by search are refused by fetch (provenance), so only search-found pages opened. Published 2: TGCSB Rs 195.56 cr cyber-fraud refunds in 2026 (Telangana Today 17:01 + Deccan Chronicle 15:42; confirmed), AP manufacturing largest industrial subsector 12.44% (The Hindu 17:56 via KhanList; single). Single source not published: Kuppam elephant attack kills 75-yr-old farmer, Pawan orders aid (The Hindu 18:07; sensitive-death), Asifnagar Chinese manja 5 held incl. 2 minors (Siasat 18:00; Andhrajyothy only as Google link). Duplicates: Prakash Raj FIR (10:05), Amaravati local reps meet (17:35), Indiramma insurance (18:05). Skipped: Revanth 2036 Olympics dream (search found only July 2026 pages). Not opened: Jay Shah at Tirumala, Harsha Bhogle-Lokesh Vizag airport, Lokesh help for orphaned Guntur girls. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T18:35:00+05:30/2026-12-13T19:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 10:35 IST 13 Dec. Feeds 18:47 IST (75/77 ok). add_repo tool not available; used existing clone. Published 4: Harish Rao letter to KRMB on AP Palnadu grid/Varikapudisela works (Namasthe Telangana 17:55 + Disha; confirmed, claim, political), Charlapalli-Bengaluru Christmas special trains Dec 24/25 (Disha 18:28; single), Mini Medaram jatara amenities lacking (Deccan Chronicle 18:38; single, claim), Pope Leo XIV names 7 cardinals (AP via CP24 18:06; single; France24 refused). Skipped (old): Nadda to meet 400 BJP reps in Vijayawada Dec 14 (DC 12 Dec 20:50). Not opened: Gadkari Rs 600 cr Tirupati roads (only 2023 pages found), AP Rs 90 cr Arasavalli/Vedagiri temples (Eenadu only), Telangana 7,687 road deaths 2025 (no hit). Single source sensitive not published: AP man dies in Russian army camp (Namasthe 18:41). build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -8243,6 +8243,36 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/pawan-kalyan-calls-for-intensified-vigil-after-75-year-old-farmer-killed-in-elephant-attack-in-kuppam/article71810456.ece",
    "d": "2026-12-13",
    "w": "2026-12-13T18:35"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/inspect-the-illegal-projects-being-undertaken-by-andhra-pradesh-on-site-harish-raos-letter-to-krmb-2583433",
+   "d": "2026-12-13",
+   "w": "p"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/harish-raos-letter-to-the-krmb-chairman-608286",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/hyderabad/special-trains-between-cherlapally-and-bengaluru-for-the-christmas-rush-608281",
+   "d": "2026-12-13",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/mini-medaram-jatara-nears-basic-facilities-remain-missing-2013522",
+   "d": "2026-12-13",
+   "w": "p"
+  },
+  {
+   "url": "https://www.cp24.com/news/world/2026/12/13/pope-leo-xiv-announces-first-new-cardinals-adding-7-new-princes-of-the-church/",
+   "d": "2026-12-13",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nadda-to-meet-400-newly-elected-bjp-representatives-on-december-14-2013298",
+   "d": "2026-12-13",
+   "w": "skip"
   }
  ]
 }
