@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T19:35:00+05:30",
+ "cutoff": "2026-12-13T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T17:35:00+05:30/2026-12-10T18:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 09:35 IST 10 Dec. Feeds 17:43 IST (75/77 ok). add_repo tool not available; used existing clone. Published 2: Moinabad school bus fire, 40 students safe (Telangana Today 17:59, single, no casualties), Bhu Bharati re-survey boycott threat by licensed surveyors (Telangana Today 16:44, single, claim, late-found; party-link allegation left out). Skipped: Durgam Cheruvu-JNTU bus lane (Hans 7 Dec) and Tiruchanoor Chinna Sesha vahanam (Hans 7 Dec) - before lookback; Steel Exchange Vizianagaram plant - announced 7 Dec. Not found by search: Chandrababu farmer lunch under tree (ETV), Streenidhi AP Rs 12,000 cr target (Eenadu), Tiruchanoor Lakshmi Kasula haram (ETV), Telangana GCC policy (BusinessLine). District searches Nalgonda, Warangal/Hanumakonda, Guntur/Vijayawada, Tirupati, Karimnagar/Peddapalli, Kakinada/Rajahmundry (Telugu), Sangareddy/Medak/Siddipet, Kadapa/Kurnool/Nandyal returned only tag/older pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T18:05:00+05:30/2026-12-10T18:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 12,
    "review": 0,
    "gaps": "Lookback from 11:05 IST 13 Dec. Feeds 19:13 IST (76/77 ok). add_repo tool not available; used existing clone. Published 1: Nandi Awards 2012-16 in Vijayawada Dec 14-15, 725 awards (HMTV 17:00 + NewsMeter; confirmed). Single source sensitive not published: Hyderabad steroid sale arrests (Telangana Today 13:05; Sakshi page not found). Skipped (search found only older pages): Revanth 2036 Olympics (11 Dec), BRTS bus lane Rs 3.5 cr (7 Dec), ISB internships (26 Nov), oldest person Naomi Whitehead (11 Dec), draft Child Bill (9 Dec), ISRO START-2027 (11 Dec), Rayalaseema fruit hub, ABVP meet (10 Dec), Geminids (10 Dec). Not opened: The Hindu Nandi arrangements 19:10, NPR oldest person, NIE JJ Act, Peddapalli hamali wages, ration dealer notification, Uttam yasangi appeal, CMC C&D unit, SR University LoI, Suryapet buffalo DNA row. District searches returned only tag pages. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T19:35:00+05:30/2026-12-13T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 4,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 11:35 IST 13 Dec. Feeds 19:41 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: Jagtial Israel-jobs fraud arrest Rs 1.07 cr (Hans India 18:14 + HMTV; confirmed, police), Borabanda man held for 14 fake Instagram profiles (Telangana Today 18:29 + Siasat + Hyderabad Mail; confirmed), Nehru Zoo elephant Asha adopted (Telangana Today 18:32; single), UAE Jan 1 2027 holiday (Siasat 18:21 + Gulf News + Khaleej Times; confirmed). Single source sensitive not published: Kuppam elephant kills 75-yr-old farmer, Pawan orders aid (The Hindu 18:07 via KhanList; DC not opened), Nellore Buchireddypalem tractor-scooter crash 3 dead (10TV 19:38; Eenadu not fetchable). Skipped old: ABVP Shravan Raj gen secy (TT 12 Dec 19:54), CWC Kakinada SEZ hub (UNI 11 Dec), Nipah 7th case (already covered 12 Dec). Not opened: SCR Efficiency Awards 2nd (The Hindu 19:27), TJUDA NEET PG GO 148, Telangana ration dealer notification, Nipah health bulletin 13 Dec. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -8298,6 +8298,61 @@
    "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
    "d": "2026-12-13",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/karimnagar/jagtial-rs-107-crore-cheated-in-the-name-of-overseas-jobs-14-victims-1151200",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/karimnagar/fraudster-held-in-jagtial-for-rs-107-cr-israel-job-scam-224789",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/man-held",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/man-cheated-friend-created-fake-insta-profiles-to-defame-her-3600175/",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://hyderabadmail.com/hyderabad-man-arrested-14-fake-instagram-profiles-woman-harassment/",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-zoo-s-asha-gets-a-year-long-adoption",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-firm-adopts-asian-elephant-at-zoo-for-a-year-3600204/",
+   "d": "2026-12-13",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/uae-announces-2027-new-year-holiday-3-day-break-for-residents-3600128/",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.uniindia.com/business-economy/business-ap-warehousing/274178",
+   "d": "2026-12-13",
+   "w": "skip"
+  },
+  {
+   "url": "https://khanlist.com/story/pawan-kalyan-calls-for-intensified-vigil-after-75-year-old-cad67d07",
+   "d": "2026-12-13",
+   "w": "single"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/crime/ap-road-accident-tractor-hits-scooter-in-nellore-district-three-people-killed-hn-1169493.html",
+   "d": "2026-12-13",
+   "w": "single"
   }
  ]
 }
