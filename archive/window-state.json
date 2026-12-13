@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T13:05:00+05:30",
+ "cutoff": "2026-12-13T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T11:05:00+05:30/2026-12-10T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 03:05 IST 10 Dec. Feeds 11:10 IST (75/77 ok). add_repo tool not available; used existing clone. Published 2: Naidu launches Rs 3,233 cr industrial projects in Anantapur/Sri Sathya Sai (The Hindu 10:57 + UNI, confirmed; follow-up to 8 Dec preview card); Punjab AAP MLA dies in Amritsar jail (The Week 11:06 + Daily Excelsior + NewsDrum, confirmed; sensitive, name and method omitted per suicide rule; other-state slot). Old on fetch: Telangana Climate Atlas 51 mandals (DC/TT/PSU 9 Dec; published 9 Dec 12:35), Murmu Hyderabad Dec 18 (DC 7 Dec), Anadrone Rs 275 cr Nellore plant (DC 7 Dec, published 8 Dec), Tirupati airport PPP (Oneindia 10:44 rehash of Sept/Oct PPPAC news; bid status unclear - skipped). Not found by search: Kohir 11.6C (Andhrajyothy), Suryapet municipal workers protest (HMTV), Aurobindo FDA unit (Business Upturn), Laxmi Prasad SpiceJet bid, Puri-Tirupati Vande Bharat sleeper, CRDA 17,000 women training (ETV), Srikalahasti jatara (ETV). ThePrint refused (JS check). Skipped: Rajinikanth President-post reaction (celebrity), Fed hike (before lookback). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T11:35:00+05:30/2026-12-10T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 04:35 IST 13 Dec. Feeds 13:02 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: BSF finds 150 m tunnel in Samba (NTV 12:40 + Oneindia 11:47; confirmed; sensitive security), Siddipet–Sircilla rail trial run targeted late January (Vaartha 12:25; single), GVMC lifeguard saves 7 at RK Beach (Deccan Chronicle 12:08; single, no casualties), Indo-Sri Lanka Maitri Setu cycle rally leaves Kurnool (HMTV 10:08; single, late-found via district sweep). Skipped (old): Telangana Patrika railway trial-run page (Sep 2025), Naidu elephant-attack aid (3 Dec), Hans India Aavakai Amaravati and NTR voter-enrolment (11 Dec), Kurnool Lokayukta (10 Dec), TOI gynaecologist Google-review order (reported 11 Dec). Not opened: NewsMeter SBI tipper claim, HMTV Guntur crop-insurance deadline, HMTV creators conclave, Kisna marathon, Vinesh Phogat HC hearing (searches returned older pages). District searches: Nalgonda, Kurnool, Nizamabad/Adilabad, Guntur/Vijayawada, Khammam/Warangal, Tirupati/Nellore, Karimnagar/Mahabubnagar, Srikakulam/Kakinada. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T13:05:00+05:30/2026-12-13T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 05:05 IST 13 Dec. Feeds 13:13 IST. add_repo tool not available; used existing clone. Published 4: Cyberabad CP orders Madhapur pub/hotel licence checks (NewsMeter 12:32 + Siasat; confirmed), consumer commission orders SBI General to pay Rs 38.10 lakh for burnt tipper (NewsMeter 12:57; single), crocodile caught on Kadem project road, Nirmal (HMTV 11:04; single, late-found), over 1,000 rescued at Zoji La (Tribune/PTI 10:09 + DH + Jagran; confirmed, late-found; other-state slot). Duplicate: IE India-Canada deal dairy exclusions (deal covered 06:05). Skipped: Vizianagaram explosives factory blasts (first report 03:04, before lookback), OpenAI-CM meeting (first reported 12 Dec). Not opened: UNI ORR AI cameras (fetch error), India TV Zoji La. Pakistan convoy attack: no current source found. Generic TG/AP and district searches (Mahabubnagar, Prakasam, Eluru) returned tag pages only. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7792,6 +7792,46 @@
   {
    "url": "https://telanganatoday.com/naidu-announces-rs-10-lakh-elephant-attack-aid",
    "d": "2026-12-13",
+   "w": "skipped"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/running-a-pub-or-hotel-in-madhapur-cyberabad-cp-orders-inspections-to-check-licences-781194",
+   "d": "13.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/police-to-inspect-madhapur-pubs-ahead-of-new-year-celebrations-3599341/",
+   "d": "13.12.2026",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/tipper-gutted-in-fire-sbi-rejects-claim-over-arson-suspicion-hyderabad-court-orders-rs-38-lakh-payout-781196",
+   "d": "13.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/local-youth-catch-crocodile-on-kadem-project-road-224554",
+   "d": "13.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/j-k/j-k-over-1000-stranded-at-zoji-la-on-srinagar-leh-highway-amid-heavy-snowfall-rescued/",
+   "d": "13.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/jammu-and-kashmir/jammu-kashmir-over-1000-stranded-at-zoji-la-due-to-heavy-snowfall-rescued-4252415",
+   "d": "13.12.2026",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thedailyjagran.com/india/news/zoji-la-snowfall-traps-hundreds-of-vehicles-in-jk-over-1000-passengers-rescued-4-cops-caught-in-avalanche-10339700",
+   "d": "13.12.2026",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.uniindia.com/news/south/telangana-ai-cameras/3694557.html",
+   "d": "13.12.2026",
    "w": "skipped"
   }
  ]
