@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T20:05:00+05:30",
+ "cutoff": "2026-12-13T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T18:05:00+05:30/2026-12-10T18:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 3,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 10:05 IST 10 Dec. Feeds 18:11 IST (74/77 ok). add_repo tool not available; used existing clone. Published 4: Nipah toddy halt in affected districts (Telangana Today 16:13 + Siasat + NewsMeter, confirmed, sensitive-health, late-found), Smriti Irani BJP charge sheet in Mahabubnagar (The Hawk/IANS 18:09 + UNI 17:25, confirmed, claim, sensitive-politics; no govt response reported), AP GSDP 9.8% growth 2025-26 (Telugu360 17:17 + South First, confirmed, late-found), Changi Airport data breach 1.7m passengers (AsiaOne 15:46 IST + Malay Mail + Mothership, confirmed, late-found). Skipped: Kondagattu Rs 200 cr four-lane road (The Hindu original not found; only aggregator copies), AP GSDP FPJ result was Dec 2025 (old). Not found by search: TG Sankranti holidays from Jan 13 (only older-year pages), AP MSME 3-day licences (only older pages). Not attempted: Women trafficking racket Hyderabad (ETV/Vaartha, sensitive), Sensex fall, Kharge 2029 go-alone (single), Gujarat ATS module. check_news archived trimmed stories into archive/2026-12-09.json (already in 12-10) - reverted; build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T18:35:00+05:30/2026-12-10T19:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 11:35 IST 13 Dec. Feeds 19:41 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: Jagtial Israel-jobs fraud arrest Rs 1.07 cr (Hans India 18:14 + HMTV; confirmed, police), Borabanda man held for 14 fake Instagram profiles (Telangana Today 18:29 + Siasat + Hyderabad Mail; confirmed), Nehru Zoo elephant Asha adopted (Telangana Today 18:32; single), UAE Jan 1 2027 holiday (Siasat 18:21 + Gulf News + Khaleej Times; confirmed). Single source sensitive not published: Kuppam elephant kills 75-yr-old farmer, Pawan orders aid (The Hindu 18:07 via KhanList; DC not opened), Nellore Buchireddypalem tractor-scooter crash 3 dead (10TV 19:38; Eenadu not fetchable). Skipped old: ABVP Shravan Raj gen secy (TT 12 Dec 19:54), CWC Kakinada SEZ hub (UNI 11 Dec), Nipah 7th case (already covered 12 Dec). Not opened: SCR Efficiency Awards 2nd (The Hindu 19:27), TJUDA NEET PG GO 148, Telangana ration dealer notification, Nipah health bulletin 13 Dec. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T20:05:00+05:30/2026-12-13T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 12:05 IST 13 Dec. Feeds 20:34 IST (77/77 ok). add_repo tool not available; used existing clone. Published 4: Uttam urges no Yasangi paddy, Garidepally Suryapet (HMTV 18:46 + V6; confirmed), LRS 25% rebate likely extended to Mar 2027 (Deccan Chronicle 20:11; single, claim), Seethakka: ignore Nipah rumours, Mulugu toddy workers (HMTV 18:57 + Disha; confirmed), Indonesia army helicopter crash 6 dead (Antara 18:33 IST + Xinhua + FMT/AFP; confirmed). Not opened (search found no fresh page): Damodar toddy suspension/central team (The Hindu 20:15), Telangana Nipah surveillance (BusinessLine), ICI Konaseema cuisine (The Hindu), Hyderabad flood-forecast startup (The Hindu), AP ASHA uniforms (The Hindu), KIYG Telangana rowers (Hyderabad Mail). Single source sensitive not published: MEA on 4 Hyderabadis held in Saudi (Siasat only), mephentermine sale arrests (Siasat only). build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -8353,6 +8353,36 @@
    "url": "https://www.10tv.in/telugu-news/crime/ap-road-accident-tractor-hits-scooter-in-nellore-district-three-people-killed-hn-1169493.html",
    "d": "2026-12-13",
    "w": "single"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/skip-paddy-cultivation-this-yasangi-minister-uttam-urges-224782",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/farmers-advised-against-risky-paddy-cultivation-in-yasangi-minister-uttam-kumar-reddy",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-likely-to-extend-25-lrs-fee-rebate-till-march-2027-for-2020-applicants-2013541",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/warangal/no-need-to-panic-over-nipah-virus-minister-seethakka-224785",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/it-is-sad-that-the-livelihood-of-geeta-workers-is-being-affected-due-to-the-fear-of-nipah-virus-minister-seethakka-608300",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://en.antaranews.com/news/449783/six-indonesian-soldiers-killed-in-army-helicopter-crash-in-west-java",
+   "d": "2026-12-13",
+   "w": "published"
   }
  ]
 }
