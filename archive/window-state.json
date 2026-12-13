@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T05:05:00+05:30",
+ "cutoff": "2026-12-13T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-09T20:35:00+05:30/2026-12-09T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 1,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 12:35 IST. Feeds 21:01 IST (72/77 ok). add_repo tool not available; used existing clone. Published 1: Hyderabad family (couple + 2 sons) detained in Saudi over parcel, per relatives' letter to EAM (Siasat 13:55 + Awaz + INDToday/Maxim, confirmed, lbl claim, no names, pic logo). Skipped as old (before lookback): Apple Kukatpally store opening Dec 10 (announced 26 Nov), Indiramma insurance deadline Dec 18 (21/27 Nov), Anadrone Rs 275 cr Duttalur plant (7-8 Dec), Karimnagar GGH Nipah prep (7 Dec), YourStory 13 policies (7 Dec). Not opened (search did not surface): Nandi awards Dec 14-15 (10TV/NewsMeter Telugu), Hindu Karimnagar nurse Nipah death, AP Nipah beds 18 GGHs, DRDO/BDL 1,400 acres (BW), MONIN Rs 400 cr plant (BusinessLine), Revanth two new airports, Uppal-Warangal bus stand shift, Guntur mirchi Rs 28,000, Nalgonda 20-bed Nipah ward. District searches: Nalgonda, Nellore, Karimnagar, Khammam, Kurnool, Srikakulam, East Godavari/Kakinada, NTR/Vijayawada. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-09T21:05:00+05:30/2026-12-09T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 15:05 IST 12 Dec. Feeds branch last built 23:12 IST (76/77 ok) – older than 1 h, so used it plus search fallback; 1051 uncovered events since 15:05 after URL de-dup. add_repo tool not available; used existing clone. Published 6: TTD March 2027 quota from Dec 19 (Hans India 04:47 + TTD release; confirmed), RGIA customs 82 drones (Telangana Today 22:26 + Deccan Chronicle 00:04; confirmed), 23,069 wrong-side driving cases (Telangana Today 22:34 + IND Today; confirmed), AP HPV vaccine 4.91 lakh girls (DC 00:08; single), AP police stations Rs 71.15 cr tech (DC 00:32; single), Naidu passport-style land records in Kuppam (DC 22:52; single). Not opened / not found by search: Revanth Uppal flyover review (The Hindu), women reps family interference (Namasthe Telangana/Pawan Kalyan), President Dec 21 PJTSAU visit (ETV Bharat; earlier reported), Damodar ASHA remark (Siasat; sensitive, single), Kuppam elephant death (Andhra Jyothy; single), Kavitha Singareni plan (ANI), sarpanch death before oath (DC), dam safety panel Venkamma Cheruvu (DC). Duplicates: Bangladeshi women trafficking (couple held, 12 Dec), Nandyal car crash, insurance murder, Nagole car crash. Generic date searches returned no news. No district searches this run. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T05:05:00+05:30/2026-12-13T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 13,
+   "published": 5,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 21:05 IST 12 Dec. Feeds 05:12 IST (77/77 ok); 745 uncovered events since 21:05 after URL de-dup. add_repo tool not available; used existing clone. Published 5: TG paddy Rs 1,008 cr paid (Deccan Chronicle 23:32 + IND Today; confirmed; late), Kanaka Durga no protocol darshan during Bhavani Deeksha (The Hindu 23:34 via KhanList; single; late), AP National Lok Adalat 2,53,933 cases (The Hindu 23:12 per its feed, read via Matrix News; single; late), India-Canada CEPA concluded (AP/CBS 04:23 + IANS 05:07; confirmed), US stopgap funding signed (Al Jazeera 00:51; single). Duplicates: Nipah 7th case (already published 22:05), Indiramma insurance explainer (TV9; scheme covered 7 and 12 Dec), Nandyal car crash, Kuppam land records/HPV/police tech. Not opened / not found by search: Kuppam elephant kills herder (DC/Andhra Jyothy; search gave older Kuppam incidents), Anakapalli wrong-route crash 5 dead (Eenadu only; sensitive, single), 27,000 acres 51 industrial parks (TOI), Khelo India 2.83 lakh students (DC), Vizag T20 traffic curbs (DC), 17 t PDS rice Anakapalli (The Hindu), Uppal flyover review (The Hindu), Delimitation Act notified (Hans India). No district searches this run. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7008,6 +7008,116 @@
    "url": "https://www.siasat.com/go-burn-i-will-get-petrol-and-matchsticks-damodar-to-asha-workers-3599061/",
    "d": "2026-12-13",
    "w": "2026-12-13T05:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-procures-65-lmt-of-paddy-releases-1008-crore-to-farmers-2013367",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://indtoday.com/telangana-government-pays-%E2%82%B91008-crore-to-paddy-farmers/",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/no-protocol-darshan-at-vijayawada-kanaka-durga-temple-during-bhavani-deeksha-relinquishment/article71808492.ece",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/253933-cases-settled-in-national-lok-adalat-conducted-across-ap/article71808406.ece",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://ianslive.in/india-canada-seal-trade-deal-signing-in-2027--20261213042102",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/one-fresh-nipah-case-reported-in-telangana-1150969",
+   "d": "2026-12-13",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/telangana-indiramma-family-insurance-scheme-eligibility-benefits-and-registration-1979044.html",
+   "d": "2026-12-13",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdTc2N1UwRGZPY29JNm9uRWdDd0ZveExGUG1peHJLdTB6NVBSeHZ2RGNLVjBTUEpFMFhNQURWNVU2dThIN2RhamdLeHBqRWR4dGZCeGxQQzNUbDVtQnBVYmdoaEVXOWJmVGJQcTJ6NzdsbmNXZXRQVUxJd2VYalppdmR2MzJWOHJBNkdyNmh4ZmhWbmdLZWI2cmtiZ0ZTSnNkcl80ajNoR3JZLWd1TGphaU9ETFY3U200YmoyQkpCeVdWQdIBxwFBVV95cUxOZGQwOGowVlp5elVqdlF2TzNYbW91dkRwNU5NX2JPR3drYlEwUnRIa3V6NGdDVzBhS2dhY0NKd3ZfSy1MRmhkbVlrVUw5YnEtMWliV0cwUHRaQmZrdWNvUkpnaUJMLWF1SWFfLU94Y1NaT1k0eW9kMTY3dGRiMmhFU0MyYnhfZkJ2UW12ek5JTXJucHRjZllnTEpabnJLWmJJNXkyR0pKeE1fUTBtNDYxU1V2NmlONXJDMHR5T21nOWZlMHJxUGpv?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUJkVVo4TFlMZ0NzXzljc0VVamplU05VQUYtLU9GUlR1UUdFTmJ1dVpkUXlKUTQyenotYUU1Y1dWcUhDSkNWdl9Ha3JDc1pJY3dIWm9EUDA1ZjlVOWt6SWMtOTM3clJ3RGZldVVrdEpoOEQxZWtpaHBxSWQ0Q2VzUV82Wk1YYWsxc1c4UQ?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2dFQU0xT05pekh2SUtOcXZWcUZfdUt3MDgxai0wb2dIOThwUWFzVHM2Mk1VX1lnc3RKdjQwckpBUTA1QnZaZ1lsaFhoNk9DNW92OG8yMnhTX1hLaE41MWpETjFZNEVWV0xpZHdwOWI5cTNCLWlkRVFOOHRJaHlORGtTenN1dG9ha0FoZlR4ei1RYVpDSEg4Mkw3d2puTUMzMGJ2UkpnNnk0d9IBrwFBVV95cUxOMk9ySVpQajZOemM3REU5ZHhmcldRQlZIenFvdjN5a2hyS0VMbW5tSFJMcjVhS29JaTFFc00yeTkxM1Roc3Z4YjBhQjFXQ194MUpsbHJueV9RUTBMY2NsRFZVcVN0NHBDTk4zeUxKVWJrRkpRanR0bGZUN3BnM0hBZWRYRzN1NEtRSHJvTUlZWDVhcGQ4QkNlckNKSExveXV4cGtNVjZ0dW12SnpEUk1j?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdnR2eXhoYkRLODhBQ1BHcXQyaEVOTzlNNmxaT2h6ZF9vRGNTdzJ3QVJud1Q2RUNqMVQzZVliNlhzOUE1eHlIRXZNdWNVVFF6LXNlMDAwVzNrdmhxVjB4WmJzTnFsSnZEOEFFTjZ0Qi04djBwXzNRVmVDclNwMWFjRGFFOFFWQQ?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMV9ETkd4dlluNktHeVJNVDI1M0lJZVVmT3UxTEViUld1LW1FN0xQSDEwZzRYR1l0bWRGdzZuMGttanFzOWdsRzlpb3gzX2NKSXVvMm40b3BiT2V2cDVqb3M4UDZRRXBDbDBjLW5rZTFpNWotM1RxLTQydXBZMGVyRFhHSEhFTlNUOVFNczEwcTFhRGNuYWJkcDhKYzYzbkNGU184bHlvc3BtRVZVLVJXUHQ2NWJGSl85YUQ1YXB2NTRiUWtZR2F5TXcyUWM2OEFpWkJZ0gHaAUFVX3lxTE9rTVc4czRpTWlOaDNFWUFZazdKVXpRQlI3WnFuTW9fREo1OGFKTEFDc1lvdFlUQWd0Nm1oU1JHbHNEcUJURmM5dG5VY3JKQkkyc2tXMkpqNDVyOVJReTJROVFhMm1WeEJwOGRRTnpzSjZMWmpfejBfZGpyOHljQlIxRXRVOXE5QWpYQjFtU2x2R3h6TGhyZjBRbGJvb2tqMVBRWEdsY2FlN3RWejBGRWFKS0lPTkNpcWh6WTBHMVZLTEswVGxYelVQNzVjMnFmVnBielhtZVF2SFV3?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOUV95a2FWRHRaZDJrdkZEWEdvTTNJeUFWbTJSUzlGYWh5b2NGX0oyZkJjSXVvczhKR2ZtN21VWDdHY0hEVlJDQURVQmRVTFVPa0tHaFlFdDAyZ1dmZkxPZGtya3p2c0FrSGZNc1o3aVNDQ1h6LWZIS1c1cWdKd3UzOHh1eGNucDhFbExmeERQSk9kVEpDQmhqcTdOLXAxY3FES1NwaGFpQ2Z6QmpGaW1iNnBMTnRpc2tnZGxYOFFyc2ZValg2ajV2QVB1TFdaNGpvMWlpRGJhOWJGV2ZkdGNtVkZrOGhodzdydW9wU0J6b204WjRKS1luc2VCX1MzWGFWTG5EU0NWMXBLdnJXeExQTG0yTkRJWWptVjJXd001bUtMZ1lu0gGkAkFVX3lxTE5RX3lrYVZEdFpkMmt2RkRYR29NM0l5QVZtMlJTOUZhaHlvY0ZfSjJmQmNJdW9zOEpHZm03bVVYN0djSERWUkNBRFVCZFVMVU9rS0doWUV0MDJnV2ZmTE9ka3JrenZzQWtIZk1zWjdpU0NDWHotZkhLVzVxZ0p3dTM4eHV4Y25wOEVsTGZ4RFBKT2RUSkNCaGpxN04tcDFjcURLU3BoYWlDZnpCakZpbWI2cExOdGlza2dkbFg4UXJzZlVqWDZqNXZBUHVMV1o0am8xaWlEYmE5YkZXZmR0Y21WRms4aGh3N3J1b3BTQnpvbThaNEpLWW5zZUJfUzNYYVZMbkRTQ1YxcEt2cld4TFBMbTJORElZam1WMld3TTVtS0xnWW4?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNT2hjaEo4VEVYbkhSUF9rcWltaHBYTXMzSW1hRDlkM21acllZVDQ5TzAzV2h3X2o3eFJjZEtpUFJ6NE1zYnd3UnRZdUdqUnZQdDVoNWRvYlpLUVhEVDZyWkN0SU45WXFkazgxVW91a0JSX1doZWJ1cWoweGJJWkwwNnNwZ2s0SHJwZ1c1SndWTDlxazhsalVRWHNoTS1JUkRSUEVPampnWXRqWFYzWWZuVHZ4WnZlck1FbHBVSWw2SDN4ZXR4Wkhlekw3SnV4MnFLRTl0WWRMQVpxNmlCeWZuVWJyazlGcUJYOFRUejBvTERHbDlwanZ5MjBpOGhNbmhTWU9WRUhON3JyQzA4YWFXXzFMRGVDMWRrU3FPU1N4MNIBpAJBVV95cUxOUV95a2FWRHRaZDJrdkZEWEdvTTNJeUFWbTJSUzlGYWh5b2NGX0oyZkJjSXVvczhKR2ZtN21VWDdHY0hEVlJDQURVQmRVTFVPa0tHaFlFdDAyZ1dmZkxPZGtya3p2c0FrSGZNc1o3aVNDQ1h6LWZIS1c1cWdKd3UzOHh1eGNucDhFbExmeERQSk9kVEpDQmhqcTdOLXAxY3FES1NwaGFpQ2Z6QmpGaW1iNnBMTnRpc2tnZGxYOFFyc2ZValg2ajV2QVB1TFdaNGpvMWlpRGJhOWJGV2ZkdGNtVkZrOGhodzdydW9wU0J6b204WjRKS1luc2VCX1MzWGFWTG5EU0NWMXBLdnJXeExQTG0yTkRJWWptVjJXd001bUtMZ1lu?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDVoOHlieXVsWjlrQ3dRNDZJME4wS08xSXRLVEN1UXJiTl8yeEtpLW9XbnRNX1N0N2VuRWdDRlVidHQ1eS1SRkVYcFpYSkVfZ2FmcF9wV2d0V2N6YnNqdS1aa1dtNmpsVjJKb29ram95NjRkWmFHeC1BUU1EY0loNkQxbVgzSmxQN0RuNjZBTlZqbjFfNk1jTjhERWlKeEFCbUxoMGNNQm0tLW02RzdIcS10NEhwQzhPRjZLYWFKZW95dFA3TVRTSnZ4NE5hRWpwSEM4c18yZlBoSjRtM0tRd3BrRU5TTUYzUm5kTmlGb9IB9AFBVV95cUxPWWtrMU5COWhmY0syeHg4ZjBDeUdnYTVESlFEaDZFVmwtWVZLNVlGalRNNktpSjUwM2gtemV5enZDX1Vjd184d1NNMVRoR1dfaWVJYWQ3T0EydGJFNXNNWXlTME5qQ3JXN2JxQkZlT3IzUkJBT0xKSTROX1g2SkxUN0RYTkxFVV9penlxQnptOEFPTkF6bXpldFVBeHJpRktYb1ZqRUgzZ2dUQlVabFpHNEdyTUJDOW1NTUp5dVg2cU5fRGJHZ0RGb1dLdERXTFRvdVdOYkJ6eDVnbmh4R2VOU2ctcDhra05rR0dPcFRDVGszeXFm?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODVoZ0x1dTJ5LWZRUzVDZ1M2MWcyNVVRallHVW5aWWdMQkt0cktNYmJaSmZNbXN0REJMMG1YRm00Z2xrOXYwVEd1TE1xa3plcDktT25pVElpR1YzOFRsQWhlbV9fdjZHWnpIRFN5Z1JSMXpVMXM1aUN1NUd2QWE2NjVYRVNLbUIwbUhUMHR5RDd0cjJwVU5VX1A3U1U5RnFvUzNvdEF5X1J1eUtWcHJuSjdubzgzZVHSAbwBQVVfeXFMTnlMeW5zaE02WHZnQUJEZnpscTI3NGFCLURKTWpfUWxuN1AweWhSM1ZNRlFkSUFsRE9HN3dJZHVnbzVCMjBJaS1tcWhMWk5wbHpvOUU4N3F5U00zQ1ZCSHE4cEVQeGllSlRtd2FRUTRtWDBSUmxNbHl1Y09yb0NmVVBSbDB5RW5XNnlIa2JOSHNsdU9lQlNmRWd4NE8tQ1ZETEwyaWs2NkVQVUQ0SDQ2QzFvRmtSU1ZUdXlQcXM?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fQ3A4OVllVkc2c2pwQ3JTaEc4NmtWc1ZZVUQxdG9YRGlPdGY0S3F5Q2xEQkxlUzhLc3NFenNDVmRmUTc1RlVXWWZkakxfX0RnZzZpZmE5MHRWMlhuYmJuSlZtU3l5RExOZS1PS2pKdHF3R0pI?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUl4TTh6ZHBsNUZ3VzV6aG8xa1lZdWRWcDhXRzZpMGd4RE9PZW94czVuQUZjSmtTaFNCWUR6ME1IV1l4a0pIVExaRFNjVUJqaUJva0RGeVBOY1NKMDIwcHZEbkREajJIa0o2OXBWX2pyZTZwSTllRmEzLVY2eDZGajQ5bldlYTlVc2FncV9kTnpucFRiZFZUVWQtay01Qmxpb2lJVnFqT2pyX2R4bnoxeUFkOG9mT0xHUjNOMmRMRUhVX1czTGg4RlFR?oc=5",
+   "d": "2026-12-13",
+   "w": "published"
   }
  ]
 }
