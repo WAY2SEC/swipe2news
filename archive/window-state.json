@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T15:05:00+05:30",
+ "cutoff": "2026-12-13T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T13:05:00+05:30/2026-12-10T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST 10 Dec. Feeds 13:25 IST (72/75 ok). add_repo tool not available; used existing clone. Published 2: TG-EESL Rs 350 cr solar+BESS MoU (Telangana Today 13:03, single, routine); Kallur (Kurnool) Lokayukta asks Collector to examine cancelling illegal sale deeds (Hans 05:24 + DC, confirmed). Single source not published: Srikakulam Nipah control room / Vizianagaram isolation centres (The Hindu 13:14 only, health scare). Not eligible (published before lookback): President Murmu Hyderabad Dec 18 (DC 7 Dec), Japan-Kurnool eco-town (8 Dec), Anadrone Nellore plant (DC 9 Dec, Hans 04:29), DRDO-BDL Donakonda 1,400 acres (9 Dec; BW not openable), Fed rate hike (US release ~00:30 IST; Siasat 11:01 market piece not openable). Not opened (fetch permission/robots): Siasat Fed piece, BusinessWorld DRDO, V6/Vaartha Google links (special trains, Murmu), DC Wardhannapet Ayyappa accident (search found only 2 Dec item). Skipped: Netanyahu told to vacate office (development of 9 Dec Eisenkot vote card; wait for vote result). District searches: Nalgonda, Nellore returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T13:35:00+05:30/2026-12-10T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 06:35 IST 13 Dec. Feeds 14:40 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: Kavitha seeks Rs 15,000/month for toddy tappers + Singareni 21-day agitation from Dec 28, with Ponnam reply (Hans India 14:49 + Vaartha, ANI/Asianet, UNI; confirmed, claim), Cyberabad CP rides with 600 at Nallagandla cyclothon (Deccan Chronicle 14:24; single). Duplicate: CM congratulates Khelo India medalists (medals covered 12 Dec). Skipped (first published before lookback): Nandyal Rs 6.9 cr insurance murder (Hans India 12 Dec 03:27), Telangana SIR 4 lakh Form 7 deletions (DC 00:16), Dundigal 252 cadets incl 53 women (12 Dec), Suryapet buffalo DNA test (TV9 12 Dec), Palnadu tiger (11 Dec), Japan princess law (12 Dec), Ahobilam UN tourism (12 Dec). Single source sensitive: Damodar Rajanarasimha Nipah instructions, 99% of 273 negative (NTV 14:33). Not opened: Siasat/The Hindu/NPR feed URLs refused (not from search), ANI and India TV BJP national executive (client error)."
+  },
+  {
+   "window": "2026-12-13T15:05:00+05:30/2026-12-13T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST 13 Dec. Feeds 15:17 IST (75/75 ok). add_repo tool not available; used existing clone. Published 2: Tadbund rally to protect Tadbund/New Bowenpally Waqf graveyards from NH-44 corridor (Telangana Today 15:24 + Siasat 15:31; confirmed, sensitive religious site), Army board at Golconda Patancheru Darwaza disputed by ASI (Siasat 15:06; single, claim). Duplicates: KCR 'support BRS for Telangana' (The Hindu 14:53, covered 11 Dec), Gandhi Sarovar/lakes review (covered in Uppal flyover story). Skipped (old): Revanth 2036 Olympics host pages were PTI 9 Jul 2026. District searches (Warangal, Khammam, Nizamabad, Guntur, Srikakulam/Vizianagaram, Mancherial/Peddapalli, Tirupati/Chittoor, Vijayawada) returned tag pages only. Not opened (no search hit): DGCA IT-outage advisory, Winter session agenda (Siasat 11:42), Kadapa Bhairavakona school bus (only Dailyhunt/social). build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7958,6 +7958,36 @@
    "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
    "d": "2026-12-13",
    "w": "2026-12-13T15:05"
+  },
+  {
+   "url": "https://telanganatoday.com/thousands-rally-in-hyderabad-to-protect-200-year-old-tadbund-bowenpally-graveyards",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/protest-rally-in-tadbund-to-save-graveyards-from-nh-44-project-3599909/",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-army-claims-golcondas-patancheru-darwaza-as-its-land-3599887/",
+   "d": "2026-12-13",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/kcrs-new-political-pitch-support-brs-for-love-of-telangana-and-not-for-anger-against-congress/article71810279.ece",
+   "d": "2026-12-13",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/expedite-gandhi-sarovar-project-lakes-revival-revanth-reddy-3599613/",
+   "d": "2026-12-13",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://theprint.in/india/my-vision-is-to-see-hyderabad-hosting-olympics-in-2036-tgana-cm/2982374/",
+   "d": "2026-12-13",
+   "w": "skipped"
   }
  ]
 }
