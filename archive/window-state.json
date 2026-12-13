@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T20:35:00+05:30",
+ "cutoff": "2026-12-13T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T18:35:00+05:30/2026-12-10T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 3,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST 10 Dec. Feeds 18:46 IST (73/77 ok). add_repo tool not available; used existing clone. Typed feed URLs refused by fetch (PROVENANCE_REQUIRED) - only search-result URLs opened. Published 3: Khelo India opening-day traffic curbs at LB Stadium (Siasat 18:38 + NewsMeter 18:21, confirmed), ISB Telangana Climate Atlas - Hyderabad 40C days to nearly double by 2047 (Siasat 17:14, single, forecast, late-found), Heritage Foods Rs 75 cr paneer unit near Tirupati (Business Upturn 17:40, single, late-found). Skipped: Naidu Kuppam tour Dec 11-14 (The Hindu 18:27 not opened; Hans 05:14 and NewsMeter Telugu 08:20 before lookback), GScale Rs 1,000 cr Telangana datacentre MoU (all opened pages from 9 Dec - old, summit pledges already covered), BSNL Lok Adalat Dec 12 (The Hindu not opened; only aggregator copy). Not found by search: Telangana HC certificates-over-dues ruling (Law Trend; search gave only older rulings), consumer court AI roti maker (Livemint; only 6 Dec pages), Hyderabad CP FIT COP 2.0 (DC). Not attempted: Nipah toll five (already reflected), Upasana Pamba Apollo centre (Kerala), KCR remarks/KTR Nalgonda speech (single-source politics), Israel Eisenkot govt (Al Jazeera not opened). No district searches this run (time). check_news trim of archive/2026-12-09.json and build_previews index.html/en/hi/te/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-10T19:05:00+05:30/2026-12-10T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 12:05 IST 13 Dec. Feeds 20:34 IST (77/77 ok). add_repo tool not available; used existing clone. Published 4: Uttam urges no Yasangi paddy, Garidepally Suryapet (HMTV 18:46 + V6; confirmed), LRS 25% rebate likely extended to Mar 2027 (Deccan Chronicle 20:11; single, claim), Seethakka: ignore Nipah rumours, Mulugu toddy workers (HMTV 18:57 + Disha; confirmed), Indonesia army helicopter crash 6 dead (Antara 18:33 IST + Xinhua + FMT/AFP; confirmed). Not opened (search found no fresh page): Damodar toddy suspension/central team (The Hindu 20:15), Telangana Nipah surveillance (BusinessLine), ICI Konaseema cuisine (The Hindu), Hyderabad flood-forecast startup (The Hindu), AP ASHA uniforms (The Hindu), KIYG Telangana rowers (Hyderabad Mail). Single source sensitive not published: MEA on 4 Hyderabadis held in Saudi (Siasat only), mephentermine sale arrests (Siasat only). build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T20:35:00+05:30/2026-12-13T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 12:35 IST 13 Dec. Feeds 20:43 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: Telangana 7,687 road deaths in 2025 / 21 a day (Telangana Today 17:14, MoRTH data; single), Lambadi protest at CM residence over ST status (Namasthe Telangana 18:35 + Telangana Today 20:34; confirmed). Not opened (feed URLs refused without search result; searches returned only older pages): Hindu Chinese manja 275 bobbins + Siasat 5 held Rs 2.75 lakh, Hindu cyber victims Rs 55.87 cr, Tiruchanur Rathotsavam, ICI Konaseema cuisine, SCR efficiency awards, CPI(M) GO 177, Israel Oct 7 inquiry (France24/Al Jazeera), BCCI press advisory (Siasat/IE). Single source sensitive not published: Kuppam elephant death (The Hindu only), AP man dies in Russian military camp (Telugu outlets not opened). build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -8383,6 +8383,21 @@
    "url": "https://en.antaranews.com/news/449783/six-indonesian-soldiers-killed-in-army-helicopter-crash-in-west-java",
    "d": "2026-12-13",
    "w": "2026-12-13T20:35"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-road-accidents-claim-21-lives-daily",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/lambadi-groups-protest-at-cm-residence",
+   "d": "2026-12-13",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.ntnews.com/hyderabad/lambadis-protest-beforecm-revanth-reddy-home-in-hyderabad-2583444",
+   "d": "2026-12-13",
+   "w": "dup"
   }
  ]
 }
