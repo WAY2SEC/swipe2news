@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-13T14:05:00+05:30",
+ "cutoff": "2026-12-13T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T12:05:00+05:30/2026-12-10T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 04:05 IST 10 Dec. Feeds 12:23 IST (74/75 ok). add_repo tool not available; used existing clone. Published 2: Vizag Rs 2,200 cr Visakha Realty IT park approval cancelled (NewsMeter 11:08 + Hello Vizag, confirmed); AP AMRIT pharmacies in 18 teaching hospitals via HLL (Andhra Jyothy 11:15, single, routine). Already covered (duplicates): Hyundai R&D (9 Dec), NTPC Green 9 GW MoU (9 Dec clean power story), Khelo India Dec 11 opening (9 Dec), Taste of America/USDA (event 9 Dec), Afghanistan-Pakistan strikes (TT 9 Dec, before lookback). Not opened: Suryapet municipal workers protest (TT) and Osman Sagar GO 111 HC report (Siasat) - fetch permission timeout; APMDC Odisha coal block (TOI via Google News only, bigmint robots). Skipped: Nereducherla bike crash 2 dead (Disha 9 Dec before lookback; V6 Google link not openable). Jagtial last-rites family dispute (The Hindu single, death-related) not published. District searches (Khammam, Nellore, Adilabad/Nirmal, Srikakulam/Vizianagaram, Warangal/Hanumakonda, Kurnool/Nandyal, Mahabubnagar/Nagarkurnool) returned only tag/old pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-10T12:35:00+05:30/2026-12-10T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 1,
    "gaps": "Lookback from 05:35 IST 13 Dec. Feeds 13:43 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: Hyderabad misty mornings two more days per IMD (NewsMeter 13:37; forecast), Children's Parliament opposes Musi evictions (Siasat 13:33 + Deccan Chronicle; confirmed), Charlagudem reservoir delay, Marriguda (HMTV 10:36; single, claim), Karimnagar TNGOs at Delhi OPS rally (HMTV 13:09; single). Skipped (published 12 Dec, before lookback): Chilakaluripet Rs 2,125 cr investment invite (Oneindia/Andhra Jyothy), Kuppam 11 MoUs Rs 1,279 cr (DC 22:36), Srisailam Shiva deeksha viramana Dec 20-26 (HMTV/NTV/Andhra Prabha). Single source sensitive: Chityala 40 cattle lorry seized after Bajrang Dal stop (HMTV 13:46). Review: AAP Sydney festival deaths (no publication time). Not opened: andhravilas Srisailam (server error); Charlapalli-Bengaluru special trains, Telangana defence expo missiles, ORR AI surveillance (searches returned older pages). District searches: Nalgonda, Karimnagar/Warangal, Srikakulam/Vizianagaram. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-13T14:05:00+05:30/2026-12-13T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 06:05 IST 13 Dec. Feeds 14:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: ICMR/NIOH teams test bats and toddy in Jagtial for Nipah (Siasat 13:59 + Hans India; confirmed, sensitive health), Sri Lanka bowl first in Vizag ODI (Telangana Today/IANS 14:18; single). Single source sensitive: NIA to take over 3 Hyderabad trafficking cases (Telangana Today 14:25). Skipped (old): Chelgal toddy tappers IMFL pledge (DC 00:18, before lookback), Revanth 2036 Olympics pages found were July 2026. Not opened: ANI Telangana CM congratulates Sudarsan Pattnaik (fetch error). District searches (Adilabad/Nirmal, Mahabubnagar/Wanaparthy, Kadapa/Anantapur, Rajahmundry/Kakinada/Eluru, Sangareddy/Medak/Kamareddy, Ongole/Nellore, Suryapet/Bhongir/Jangaon) returned tag pages only. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7858,6 +7858,31 @@
    "url": "https://aapnews.aap.com.au/news/two-festival-deaths-renew-push-for-free-pill-testing",
    "d": "2026-12-13",
    "w": "review"
+  },
+  {
+   "url": "https://www.siasat.com/nipah-scare-central-teams-test-bats-toddy-in-jagtial-3599801/",
+   "d": "2026-12-13",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/sri-lanka-opts-to-bowl-against-india-in-first-odi-in-visakhapatnam",
+   "d": "2026-12-13",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/nia-to-take-over-hyderabad-human-trafficking-cases-involving-bangladeshi-women",
+   "d": "2026-12-13",
+   "w": "single"
+  },
+  {
+   "url": "https://www.siasat.com/jagtial-village-says-no-to-foreign-liquor-backs-toddy-amid-nipah-scare-3599740/",
+   "d": "2026-12-13",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/toddy-tappers-pledge-to-keep-imfl-out-of-functions-2013395",
+   "d": "2026-12-13",
+   "w": "skip"
   }
  ]
 }
