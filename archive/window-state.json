@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-14T08:35:00+05:30",
+ "cutoff": "2026-12-14T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-11T05:05:00+05:30/2026-12-11T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 7,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 21:05 IST 10 Dec. Feeds 05:15 IST (68/75 ok). add_repo tool not available; used existing clone. Feed URLs (thehindu.com etc.) refused by WebFetch unless from a search in this run; used search results. Published 7: Sindarov world chess champion (dpa/Yahoo 02:19, single), AP KHOJ talent hunt (Deccan Chronicle 22:24, single, late), AP Gulf-job training for women Konaseema (Hans India 02:35, single), HYDRAA removes 10 illegal borewells Kukatpally (Deccan Chronicle 23:48, single, late), Nellore 901 rice bags seized (Hans India 02:12, single), Cabinet ratifies High Seas Treaty (DD India 22:43 + AIR, confirmed), Navi Pillay Nobel speech (AP/WHEC 01:46 + Al Jazeera, confirmed). Duplicates: Nipah 7 dead (Deccan Herald - already covered 9-10 Dec), AMRIT pharmacies (published 10 Dec 12:35), SC cash-for-vote (published 15:35), EAGLE OG Kush assets (published). Skipped: TG groundwater Nov (report 3 Dec - old), 20 UDAs (8 Dec - old), Siddipet 10 yrs (Oct - old), Khelo India opening (only pre-event pages 9 Dec). Not found: Dr Reddy's fire (Disha), constable prelims date (10TV), Khammam ganja incineration, Legal Metrology ACB Hanumakonda (only aggregator). rotate_pics set artv: chess->rural-sports-ground, High Seas->coastal-fishing-harbour, Nobel->court-building (not edited by hand). build_previews index/lang/sitemap reverted."
-  },
   {
    "window": "2026-12-11T06:05:00+05:30/2026-12-11T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 00:05 IST 14 Dec. Feeds 08:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: IndiGo 269 flights cancelled in Microsoft Azure outage (DH+Oneindia+DeshGujarat), AP two free sarees each for 42,752 ASHA workers (DC+UNI, late-found 00:05). Duplicates: Nipah toddy suspension in Jagtial/Karimnagar (same Jagtial meeting already carded 13 Dec), Uttam Almatti objection (archive 13 Dec). Skipped: TGBIE inter fee Dec 18 (published 11 Dec). Not tried/not opened: Kavitha remarks, BRS vs Bandi Sanjay MLAs, SIM-binding (conflicting DoT reports 10/12 Dec), Paul Martin death (search returned no news page), many single-source Sakshi/Andhra Jyothy/Eenadu district items. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-14T08:35:00+05:30/2026-12-14T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 8,
+   "review": 0,
+   "gaps": "Lookback from 00:35 IST 14 Dec. Feeds 08:41 IST (77/77 ok). add_repo tool not available; used existing clone. Published 4: Dindi-Edula retired engineers' letter (V6, Nalgonda), TG town planning 60% vacancies (V6, claim), Trump Towers Hyderabad foundation Jan 30 (Andhra Jyothy), Paul Martin death (sensitive, Al Jazeera/AP + Global News). Skipped: Kuwait drone explosions (only Siasat for 14 Dec – single source, sensitive); Modi–Merz/JSW Ramayapatnam/OpenAI-Telangana/Nipah/Venkaiah stone fest/eco-town (pages found were older than lookback). Duplicates: Anakapalli bus crash, Indiramma cover, colleges bandh. Not opened: many single-source Sakshi/Andhra Jyothy/Eenadu district items, Hyderabad ₹9 cr fraud, ASR tribal couple (no second source found). build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7633,6 +7633,31 @@
    "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/tgbie-extends-last-date-for-march-2027-inter-exam-fee-payment-till-december-18-2013070",
    "d": "2026-12-14",
    "w": "skip"
+  },
+  {
+   "url": "https://www.v6velugu.com/retired-engineers-association-letter-to-telangana-government-as-request-to-give-water-to-dindi-from-edula",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/60-percent-positions-vaccant-in-telangana-town-planning-department-over-123-municipalities-and-12-corporations",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/business/trump-towers-hyderabad-foundation-ceremony-on-january-30-eric-trump-to-attend-1585471.html",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://globalnews.ca/news/12190999/paul-martin-death/",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/explosions-heard-in-kuwait-as-air-defences-counter-drone-threats-3600442/",
+   "d": "2026-12-14",
+   "w": "skipped"
   }
  ]
 }
