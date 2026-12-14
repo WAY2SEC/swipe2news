@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-14.json
 
-**168 error(s), 5 warning(s)**
+**168 error(s), 6 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-14.json
 
 ## Warnings
 
+- 14.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 14.12.2026: e/women-entrepreneurs used 2× (no similar picture left in the library – consider adding one)
 - 14.12.2026: e/housing-and-real-estate used 2× (no similar picture left in the library – consider adding one)
 - 14.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
