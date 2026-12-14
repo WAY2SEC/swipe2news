@@ -33,13 +33,20 @@ def new_record(t, rid, en, te, mandal=('Alair', 'ఆలేరు')):
     r.pop('revisions', None)
     return r
 
+def as_draft(t):
+    """Gate tests start from a draft copy of Aler (the real Aler is published), checks reset."""
+    r = rec(t, 'heritage/telangana/aler.json'); r['status'] = 'draft'
+    for k in r['verification']['checks']: r['verification']['checks'][k] = False
+    r['verification'].update(approved_by=None, approved_on=None, published_on=None)
+    put(t, 'heritage/telangana/aler.json', r); run(t, 'reindex'); return t
+
 def ready_for_approval(r):
     for k in r['verification']['checks']: r['verification']['checks'][k] = True
     r['awaiting_review'] = []
     return r
 
 # 1 real data validates
-t = sandbox(); c, o = run(t, 'validate'); test('real Aler and Lepakshi drafts validate', c == 0 and 'OK' in o, o)
+t = sandbox(); c, o = run(t, 'validate'); test('real Aler and Lepakshi records validate', c == 0 and 'OK' in o, o)
 
 # 2 duplicate by spelling in the same mandal is refused
 t = sandbox(); put(t, 'heritage/_incoming/x.json', new_record(t, 'TS-000002', 'Alair', 'ఆలేరు'))
@@ -66,26 +73,29 @@ t = sandbox(); put(t, 'heritage/_incoming/x.json', rec(t, 'heritage/telangana/al
 c, o = run(t, 'add', 'heritage/_incoming/x.json'); test('existing id cannot be added again', c == 1 and 'already exists' in o, o)
 
 # 7 approval gate: incomplete checks keep the draft
-t = sandbox(); c, o = run(t, 'approve', 'TS-000001', '--by', 'Test Editor')
+t = as_draft(sandbox()); c, o = run(t, 'approve', 'TS-000001', '--by', 'Test Editor')
 test('approve refused while checks incomplete', c == 1 and 'stays draft' in o and rec(t, 'heritage/telangana/aler.json')['status'] == 'draft', o)
 
 # 8 approval works when ready; old version kept in history; index updated
-t = sandbox(); put(t, 'heritage/telangana/aler.json', ready_for_approval(rec(t, 'heritage/telangana/aler.json')))
+t = as_draft(sandbox()); v0 = rec(t, 'heritage/telangana/aler.json')['version']; put(t, 'heritage/telangana/aler.json', ready_for_approval(rec(t, 'heritage/telangana/aler.json')))
 c, o = run(t, 'approve', 'TS-000001', '--by', 'Test Editor'); r = rec(t, 'heritage/telangana/aler.json')
 row = [x for x in rec(t, 'heritage/villages.json')['records'] if x['id'] == 'TS-000001'][0]
 test('approve when ready: approved, v2, history v1 kept, index synced',
-     c == 0 and r['status'] == 'approved' and r['version'] == 2 and (t / 'heritage/history/TS-000001/v1.json').exists() and row['status'] == 'approved', o)
+     c == 0 and r['status'] == 'approved' and r['version'] == v0 + 1 and (t / f'heritage/history/TS-000001/v{v0}.json').exists() and row['status'] == 'approved', o)
 
-# 9 publish needs both posters
+# 9 a poster marked approved must really exist
+r = rec(t, 'heritage/telangana/aler.json'); r['infographics']['te']['status'] = 'approved'; put(t, 'heritage/telangana/aler.json', r)
 c, o = run(t, 'publish', 'TS-000001', '--by', 'Test Editor')
-test('publish refused without approved posters', c == 1 and 'poster' in o, o)
+test('publish refused when an "approved" poster file is missing', c == 1 and 'file is missing' in o, o)
 
-# 10 publish works with posters
-r = rec(t, 'heritage/telangana/aler.json')
-for lang in ('te', 'en'):
-    (t / r['infographics'][lang]['file']).write_bytes(b'\x89PNG test'); r['infographics'][lang]['status'] = 'approved'
-put(t, 'heritage/telangana/aler.json', r); c, o = run(t, 'publish', 'TS-000001', '--by', 'Test Editor'); r = rec(t, 'heritage/telangana/aler.json')
-test('publish with approved posters', c == 0 and r['status'] == 'published' and r['verification']['published_on'], o)
+# 10 photos and posters may follow later (owner, 14 Dec 2026): publish works, with "coming soon" warnings
+r = rec(t, 'heritage/telangana/aler.json'); r['infographics']['te']['status'] = 'missing'; put(t, 'heritage/telangana/aler.json', r)
+c, o = run(t, 'publish', 'TS-000001', '--by', 'Test Editor'); r = rec(t, 'heritage/telangana/aler.json')
+test('publish with photos/posters pending: published, warned "coming soon"', c == 0 and r['status'] == 'published' and r['verification']['published_on'] and 'coming soon' in o, o)
+
+# 10b text checks are still required to go live
+t2 = as_draft(sandbox()); r2 = ready_for_approval(rec(t2, 'heritage/telangana/aler.json')); r2['verification']['checks']['telugu_review'] = False; put(t2, 'heritage/telangana/aler.json', r2)
+c, o = run(t2, 'approve', 'TS-000001', '--by', 'Test Editor'); test('India: approval still needs the Telugu review', c == 1 and 'telugu_review' in o, o)
 
 # 11 a correction keeps history, bumps version and sends the record back to review
 fix = copy.deepcopy(r); fix['intro']['en'] += ' (corrected)'; put(t, 'fix.json', fix)
@@ -101,7 +111,7 @@ put(t, 'heritage/photographs/credits.json', cr); put(t, 'heritage/telangana/aler
 c, o = run(t, 'validate'); test('photorealistic AI photo refused', c == 1 and 'AI scenery' in o, o)
 
 # 13 hand-edited index is caught
-t = sandbox(); idx = rec(t, 'heritage/villages.json'); idx['records'][0]['status'] = 'published'; put(t, 'heritage/villages.json', idx)
+t = sandbox(); idx = rec(t, 'heritage/villages.json'); idx['records'][0]['status'] = 'withdrawn'; put(t, 'heritage/villages.json', idx)
 c, o = run(t, 'validate'); test('hand-edited index row detected', c == 1 and 'out of date' in o, o)
 
 # 14 withdraw needs a reason (argparse enforces) and hides the record
@@ -143,7 +153,7 @@ r['awaiting_review'] = []; r['infographics'] = {'en': {'file': None, 'status': '
 c, o = run(t, 'approve', 'NG-000001', '--by', 'Test Editor')
 test('Nigeria: approval does not need a Telugu review', c == 0, o)
 c, o = run(t, 'publish', 'NG-000001', '--by', 'Test Editor')
-test('Nigeria: publish still blocked until the English poster is approved', c == 1 and 'en poster' in o, o)
+test('Nigeria: publish allowed with the English poster pending, warned', c == 0 and 'en poster not approved yet' in o, o)
 
 print(f'\n{PASS} passed, {FAIL} failed')
 sys.exit(1 if FAIL else 0)

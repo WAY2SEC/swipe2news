@@ -169,18 +169,24 @@ def check(rec, for_status=None):
     v = rec.get('verification', {})
     if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', v.get('last_checked') or ''): e('verification.last_checked must be YYYY-MM-DD')
     if st in ('approved', 'published'):
-        need = {'sources', 'english_review', 'photos', 'posters'} | (set() if is_ng(rec) else {'telugu_review'})
-        missing = [k for k, ok in (v.get('checks') or {}).items() if not ok] + sorted(need - set((v.get('checks') or {})))
+        # Text must be checked before a place goes live. Photos and posters may follow later (owner, 14 Dec 2026):
+        # the app shows a labelled "coming soon" frame until a verified photo / approved poster is added.
+        chk = v.get('checks') or {}
+        need = {'sources', 'english_review'} | (set() if is_ng(rec) else {'telugu_review'})
+        missing = sorted(k for k in need if not chk.get(k))
         if missing: e('editorial checks not complete: ' + ', '.join(missing))
-        if rec.get('awaiting_review'): e('items still awaiting review – verify, move or delete them first')
+        for k in ('photos', 'posters'):
+            if not chk.get(k): W.append(f'{k} still pending – shown as "coming soon" in the app')
+        if rec.get('awaiting_review'): W.append(f"{len(rec['awaiting_review'])} item(s) awaiting review – never shown to readers until verified and moved")
     if st == 'published':
         need = ['en'] if is_ng(rec) else ['te', 'en']          # Nigeria: English poster only
         gs = rec.get('infographics') or {}
         for lang in need:
-            if lang not in gs: e(f'{lang} poster missing from infographics')
+            if lang not in gs: W.append(f'{lang} poster slot missing – add it to infographics')
         for lang, g in gs.items():
-            if g.get('status') != 'approved' or not (ROOT / g.get('file', '')).exists():
-                e(f'{lang} poster not approved or file missing ({g.get("file")})')
+            if g.get('status') == 'approved' and not (ROOT / (g.get('file') or '')).exists():
+                e(f'{lang} poster marked approved but the file is missing ({g.get("file")})')
+            elif g.get('status') != 'approved': W.append(f'{lang} poster not approved yet – shown as "coming soon"')
         if not rec.get('hero_photo'): W.append('no hero photograph – the app shows a labelled empty frame')
     if rec.get('status') == 'published' and not v.get('approved_by'): e('published record has no approved_by')
     return E, W
@@ -304,7 +310,8 @@ def cmd_status(rid, target, by, reason=None):
     new_status, allowed_from = order[target]
     if r['status'] not in allowed_from: print(f'ERROR {rid}: cannot {target} a record that is {r["status"]}'); return 1
     if target != 'withdraw':
-        E, _ = check(r, for_status=new_status)
+        E, W = check(r, for_status=new_status)
+        for x in W: print(f'warn  {rid}: {x}')
         if E:
             for x in E: print(f'ERROR {rid}: {x}')
             print(f'{rid} stays {r["status"]}.'); return 1
