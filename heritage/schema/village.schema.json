@@ -10,7 +10,7 @@
     "srcRefs": { "type": "array", "items": { "type": "string" } },
     "field": { "type": "object", "properties": { "value": {}, "status": { "enum": ["verified", "secondary", "unverified", "not_verified"] }, "src": { "$ref": "#/$defs/srcRefs" } } },
     "item": {
-      "type": "object", "required": ["te", "en", "status", "scope", "src"],
+      "type": "object", "required": ["en", "status", "scope", "src"],
       "properties": {
         "te": { "type": "string" }, "en": { "type": "string" },
         "status": { "enum": ["documented", "tradition", "legend", "unverified"] },
@@ -21,17 +21,17 @@
   },
   "properties": {
     "schema": { "const": "s2n.heritage.v1" },
-    "id": { "type": "string", "pattern": "^(TS|AP)-[0-9]{6}$" },
+    "id": { "type": "string", "pattern": "^(TS|AP|NG)-[0-9]{6}$" },
     "slug": { "type": "string" },
     "status": { "enum": ["draft", "review", "approved", "published", "withdrawn"] },
     "version": { "type": "integer", "minimum": 1 },
-    "names": { "type": "object", "required": ["te", "en"], "properties": { "te": { "type": "string" }, "en": { "type": "string" }, "alt": { "type": "array", "items": { "type": "string" } }, "historical": { "type": "array", "items": { "type": "string" } } } },
+    "names": { "type": "object", "required": ["en"], "properties": { "te": { "type": "string" }, "en": { "type": "string" }, "alt": { "type": "array", "items": { "type": "string" } }, "historical": { "type": "array", "items": { "type": "string" } } } },
     "admin": {
-      "type": "object", "required": ["state", "district", "mandal", "type", "lgd"],
+      "type": "object", "required": ["state", "type"], "$comment": "India (TS/AP) also needs district, mandal, lgd and Telugu names; Nigeria (NG) needs country \"NG\" and lga, and no Telugu. tools/heritage/heritage.py enforces both",
       "properties": {
         "state": { "allOf": [{ "$ref": "#/$defs/bi" }], "properties": { "code": { "enum": ["TS", "AP"] } } },
-        "district": { "$ref": "#/$defs/bi" }, "mandal": { "$ref": "#/$defs/bi" },
-        "type": { "enum": ["revenue_village", "gram_panchayat", "municipality", "municipal_corporation", "census_town", "mandal_hq", "hamlet"] },
+        "district": { "$ref": "#/$defs/bi" }, "mandal": { "$ref": "#/$defs/bi" }, "country": { "enum": ["IN", "NG"] }, "lga": { "type": "object", "required": ["en"], "properties": { "en": { "type": "string" } } },
+        "type": { "enum": ["revenue_village", "gram_panchayat", "municipality", "municipal_corporation", "census_town", "mandal_hq", "hamlet", "community", "village", "town", "city", "lga_hq"] },
         "lgd": { "type": "object", "properties": { "code": { "type": ["string", "null"], "pattern": "^[0-9]{3,8}$" }, "status": { "type": "string" }, "src": { "$ref": "#/$defs/srcRefs" } } },
         "census2011": { "type": "object" }
       }

@@ -9,6 +9,7 @@ Heritage records are **never trimmed or rotated**, unlike `news.json`: every rec
 heritage/
 ├── villages.json            index: one short row per location (the app loads this first, ~0.4 KB per village)
 ├── telangana/<name>.json    full bilingual profile, loaded only when a reader opens it   (TS-000001 …)
+├── nigeria/<name>.json      Nigeria edition profile, English only, state → LGA → community   (NG-000001 …)
 ├── andhra-pradesh/<name>.json                                                            (AP-000001 …)
 ├── photographs/             real, rights-cleared photos only
 │   ├── credits.json         rights registry – same format as art/credits.json (EDITORIAL_IMAGE_POLICY.md §4a)
@@ -24,7 +25,8 @@ App screens: `villages/index.html` + `villages/app.js` (served at swipe2news.com
 
 ## Rules (enforced by `tools/heritage/heritage.py`)
 
-- Ids: `TS-000001` (Telangana), `AP-000001` (Andhra Pradesh). Never reused, never renumbered.
+- Ids: `TS-000001` (Telangana), `AP-000001` (Andhra Pradesh), `NG-000001` (Nigeria). Never reused, never renumbered.
+- Nigeria records: `admin.country` = `NG`, `admin.state.code` = a state code (`LA`, `OY`, `FC` for Abuja …), `admin.lga.en` = the Local Government Area, English only (no Telugu fields). Same evidence, photo and approval rules as India.
 - Status: `draft → review → approved → published` (or `withdrawn`). **The app shows only `published`.** `?preview=1` shows drafts to editors, clearly labelled.
 - Every documented fact, tradition or legend needs a source; legends sit only in `legends` and are labelled as legends.
 - Population needs its census year; codes (LGD, Census) show "not yet verified" until checked – never guessed.
@@ -63,3 +65,12 @@ The app's "Contribute your village history" form opens the reader's email to swi
 |---|---|---|---|
 | TS-000001 | Aler (ఆలేరు) | draft | LGD + Census codes, PIN check, real photo, both posters, Telugu/English review, one claim awaiting review |
 | AP-000001 | Lepakshi (లేపాక్షి) | draft | LGD code, official Census check, real photo, both posters, Telugu/English review, one claim awaiting review |
+
+## In the apps
+
+| App | Where | Opens |
+|---|---|---|
+| India (`/`) | More → below Farmers Calendar: “మన ఊరు · Village Heritage” | `/villages/?ed=in` (Telugu + English, TS/AP, district → mandal) |
+| Nigeria (`/ng/`) | Menu → Community: “🏛️ Our Heritage – community stories” | `/villages/?ed=ng` (English, 36 states + FCT → LGA) |
+
+Each link appears by itself once that edition has at least one **published** record. Before that, open the app once with `?villages=1` to see it on your phone (`?villages=0` hides it). A shared link (`#TS-…`, `#AP-…`, `#NG-…`) always opens the right edition.

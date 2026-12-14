@@ -6,6 +6,7 @@ Every command changes only the record(s) named, plus that record's row in herita
 and heritage/coverage-register.csv.
 
   python3 tools/heritage/heritage.py validate                 # check every record (CI runs this)
+  python3 tools/heritage/heritage.py reindex                  # rebuild index rows from records (after a schema change)
   python3 tools/heritage/heritage.py add heritage/_incoming/*.json
                                                              # daily: add new locations (as draft/review)
   python3 tools/heritage/heritage.py correct TS-000001 file.json --note "What changed and why"
@@ -26,15 +27,20 @@ INDEX = H / 'villages.json'
 REGISTER = H / 'coverage-register.csv'
 CREDITS = H / 'photographs' / 'credits.json'
 STATE_DIR = {'TS': 'telangana', 'AP': 'andhra-pradesh'}
+# Nigeria: one folder, state kept in the record (ISO 3166-2:NG codes, FC = FCT Abuja)
+NG_STATES = set('AB AD AK AN BA BY BE BO CR DE EB ED EK EN FC GO IM JI KD KN KT KE KO KW LA NA NI OG ON OS OY PL RI SO TA YO ZA'.split())
+def is_ng(r): return (r.get('admin', {}).get('country') == 'NG') or str(r.get('id', '')).startswith('NG-')
+def folder(r): return 'nigeria' if is_ng(r) else STATE_DIR.get(r.get('admin', {}).get('state', {}).get('code'))
 STATUSES = ['draft', 'review', 'approved', 'published', 'withdrawn']
 CLAIM = {'documented', 'tradition', 'legend', 'unverified'}
 SCOPE = {'village', 'town', 'mandal', 'district', 'state', 'nearby'}
-TYPES = {'revenue_village', 'gram_panchayat', 'municipality', 'municipal_corporation', 'census_town', 'mandal_hq', 'hamlet'}
+TYPES = {'revenue_village', 'gram_panchayat', 'municipality', 'municipal_corporation', 'census_town', 'mandal_hq', 'hamlet',
+         'community', 'village', 'town', 'city', 'lga_hq'}   # last five: Nigeria
 SRC_TYPES = {'official', 'secondary', 'news', 'unreviewed', 'community'}
 PHOTO_TYPES = {'original', 'press', 'licensed', 'cc', 'public-domain'}
 FIELD_ST = {'verified', 'secondary', 'unverified', 'not_verified'}
 TE = re.compile(r'[ఀ-౿]')
-ID = re.compile(r'^(TS|AP)-\d{6}$')
+ID = re.compile(r'^(TS|AP|NG)-\d{6}$')
 SECTIONS = ['history', 'culture', 'monuments', 'occupations', 'personalities', 'legends', 'awaiting_review']
 REG_COLS = ['id', 'state', 'district', 'mandal', 'name_en', 'name_te', 'type', 'status', 'version', 'researched_on',
             'last_checked', 'approved_by', 'published_on', 'hero_photo_cleared', 'posters_ready', 'notes']
@@ -59,6 +65,9 @@ def name_keys(rec):
     n = rec['names']
     return {norm(x) for x in [n.get('en', '')] + n.get('alt', []) + n.get('historical', []) if x}
 
+def local(r):
+    a = r['admin']; return a.get('lga') if is_ng(r) else a.get('mandal')
+
 def duplicates(rec, others):
     """Errors: same id / same LGD code / same place+name in the same mandal. Warnings: same name elsewhere."""
     errs, warns = [], []
@@ -70,11 +79,11 @@ def duplicates(rec, others):
         if a['lgd'].get('code') and a['lgd'].get('code') == oa['lgd'].get('code'):
             errs.append(f"same LGD code {a['lgd']['code']} as {o['id']}")
         if keys & name_keys(o):
-            same_place = a['state']['code'] == oa['state']['code'] and a['district']['en'] == oa['district']['en'] and a['mandal']['en'] == oa['mandal']['en']
+            same_place = is_ng(rec) == is_ng(o) and a['state']['code'] == oa['state']['code'] and local(rec)['en'] == local(o)['en'] and (is_ng(rec) or a['district']['en'] == oa['district']['en'])
             if same_place:
                 errs.append(f"duplicate of {o['id']} ({o['names']['en']}, same mandal)")
             else:
-                warns.append(f"same-name place as {o['id']} ({o['names']['en']}, {oa['mandal']['en']} mandal) – show mandal and district everywhere")
+                warns.append(f"same-name place as {o['id']} ({o['names']['en']}, {local(o)['en']}) – show the local area and state everywhere")
     return errs, warns
 
 # ---------- validation ----------
@@ -95,12 +104,19 @@ def check(rec, for_status=None):
     if not isinstance(rec.get('version'), int) or rec['version'] < 1: e('version must be an integer ≥ 1')
     n = rec.get('names', {})
     if not n.get('en'): e('names.en required')
-    if not TE.search(n.get('te', '')): e('names.te must be in Telugu script')
     a = rec.get('admin', {})
-    if a.get('state', {}).get('code') not in STATE_DIR: e('admin.state.code must be TS or AP')
-    elif not rec['id'].startswith(a['state']['code']): e('id prefix must match the state code')
-    for k in ('district', 'mandal'):
-        if not a.get(k, {}).get('en') or not TE.search(a.get(k, {}).get('te', '')): e(f'admin.{k} needs en and Telugu te')
+    ng = is_ng(rec)
+    if ng:
+        if a.get('country') != 'NG' or not str(rec.get('id', '')).startswith('NG-'): e('Nigeria records need id NG-000000 and admin.country "NG"')
+        if a.get('state', {}).get('code') not in NG_STATES: e('admin.state.code must be a Nigerian state code (e.g. LA, OY, FC)')
+        if not a.get('lga', {}).get('en'): e('admin.lga.en (Local Government Area) required')
+        if n.get('te'): e('Nigeria records must not carry Telugu names')
+    else:
+        if not TE.search(n.get('te', '')): e('names.te must be in Telugu script')
+        if a.get('state', {}).get('code') not in STATE_DIR: e('admin.state.code must be TS or AP')
+        elif not rec['id'].startswith(a['state']['code']): e('id prefix must match the state code')
+        for k in ('district', 'mandal'):
+            if not a.get(k, {}).get('en') or not TE.search(a.get(k, {}).get('te', '')): e(f'admin.{k} needs en and Telugu te')
     if a.get('type') not in TYPES: e(f"admin.type {a.get('type')!r} not allowed")
     lgd = a.get('lgd', {})
     if lgd.get('code') is not None and not re.fullmatch(r'\d{3,8}', str(lgd['code'])): e('admin.lgd.code must be the numeric LGD code')
@@ -130,7 +146,8 @@ def check(rec, for_status=None):
             w = f'{sec}[{i}]'
             if c.get('status') not in CLAIM: e(f'{w}: bad status')
             if c.get('scope') not in SCOPE: e(f'{w}: bad scope')
-            if not c.get('en') or not TE.search(c.get('te', '')): e(f'{w}: needs en and Telugu te')
+            if not c.get('en'): e(f'{w}: needs en')
+            if not ng and not TE.search(c.get('te', '')): e(f'{w}: needs Telugu te')
             if c.get('status') in ('documented', 'tradition', 'legend') and not c.get('src'): e(f'{w}: {c["status"]} item needs a source')
             if sec == 'legends' and c.get('status') not in ('legend', 'tradition'): e(f'{w}: legends must be labelled legend/tradition')
             if sec != 'legends' and sec != 'awaiting_review' and c.get('status') in ('legend', 'unverified'): e(f'{w}: {c["status"]} item belongs in legends/awaiting_review')
@@ -165,7 +182,7 @@ def check(rec, for_status=None):
 
 def all_records():
     out = {}
-    for d in STATE_DIR.values():
+    for d in list(STATE_DIR.values()) + ['nigeria']:
         for f in sorted((H / d).glob('*.json')):
             r = load(f); out[r.get('id', f.name)] = (f, r)
     return out
@@ -181,7 +198,7 @@ def validate_all(verbose=True):
         row = next((x for x in idx['records'] if x['id'] == rid), None)
         if not row: E.append('not listed in heritage/villages.json')
         elif row['status'] != r['status'] or row['version'] != r['version']: E.append('index row out of date (status/version) – run the script, do not hand-edit')
-        if f.parent.name != STATE_DIR.get(r['admin']['state']['code']): E.append(f'file must live in heritage/{STATE_DIR.get(r["admin"]["state"]["code"])}/')
+        if f.parent.name != folder(r): E.append(f'file must live in heritage/{folder(r)}/')
         for x in E: print(f'ERROR {rid}: {x}'); errs += 1
         if verbose:
             for x in W: print(f'warn  {rid}: {x}')
@@ -192,10 +209,13 @@ def validate_all(verbose=True):
 
 # ---------- writing (always one record at a time) ----------
 def index_row(r, path):
-    return {'id': r['id'], 'slug': r['slug'], 'status': r['status'], 'version': r['version'], 'te': r['names']['te'], 'en': r['names']['en'],
-            'alt': r['names'].get('alt', []), 'state': r['admin']['state']['code'], 'district': r['admin']['district'], 'mandal': r['admin']['mandal'],
+    a = r['admin']; ng = is_ng(r)
+    row = {'id': r['id'], 'country': 'NG' if ng else 'IN', 'slug': r['slug'], 'status': r['status'], 'version': r['version'], 'te': r['names'].get('te', ''), 'en': r['names']['en'],
+            'alt': r['names'].get('alt', []), 'state': a['state']['code'], 'state_name': {k: v for k, v in a['state'].items() if k != 'code'},
+            **({'lga': a['lga']} if ng else {'district': a['district'], 'mandal': a['mandal']}),
             'type': r['admin']['type'], 'file': str(path.relative_to(ROOT)).replace('\\', '/'),
             'thumb': r.get('thumb'), 'updated': today()}
+    return row
 
 def upsert_index(r, path):
     idx = load(INDEX); row = index_row(r, path)
@@ -207,8 +227,8 @@ def upsert_index(r, path):
 def upsert_register(r):
     rows = list(csv.DictReader(REGISTER.open(encoding='utf-8'))) if REGISTER.exists() else []
     v = r['verification']; g = r.get('infographics', {})
-    new = {'id': r['id'], 'state': r['admin']['state']['code'], 'district': r['admin']['district']['en'], 'mandal': r['admin']['mandal']['en'],
-           'name_en': r['names']['en'], 'name_te': r['names']['te'], 'type': r['admin']['type'], 'status': r['status'], 'version': r['version'],
+    new = {'id': r['id'], 'state': r['admin']['state']['code'], 'district': (r['admin'].get('district') or {}).get('en', ''), 'mandal': local(r)['en'],
+           'name_en': r['names']['en'], 'name_te': r['names'].get('te', ''), 'type': r['admin']['type'], 'status': r['status'], 'version': r['version'],
            'researched_on': next((x['date'] for x in r.get('revisions', []) if x.get('type') == 'created'), today()), 'last_checked': v.get('last_checked', ''),
            'approved_by': v.get('approved_by') or '', 'published_on': v.get('published_on') or '',
            'hero_photo_cleared': 'yes' if r.get('hero_photo') and credits().get(Path(r['hero_photo']).name, {}).get('status') == 'verified' else 'no',
@@ -223,8 +243,19 @@ def keep_history(path, r):
     d = H / 'history' / r['id']; d.mkdir(parents=True, exist_ok=True)
     save(d / f"v{r['version']}.json", r)
 
+def free_path(r):
+    """aler.json for the first place with that name; aler-<local-area>.json (then <ID>.json) for later same-name places.
+    Never returns a file that holds another record."""
+    base = re.sub(r'[^a-z0-9]+', '-', r['names']['en'].lower()).strip('-') or r['id'].lower()
+    area = re.sub(r'[^a-z0-9]+', '-', local(r)['en'].lower()).strip('-')
+    for name in (base, f'{base}-{area}', r['id'].lower()):
+        p = H / folder(r) / f'{name}.json'
+        if not p.exists() or load(p).get('id') == r['id']:
+            return p
+    raise SystemExit(f'ERROR: no free file name for {r["id"]}')
+
 def write_record(r, note, kind, path=None):
-    path = path or H / STATE_DIR[r['admin']['state']['code']] / (r['slug'].split('-')[0] + '.json')
+    path = path or free_path(r)
     save(path, r); upsert_index(r, path); upsert_register(r)
     return path
 
@@ -285,7 +316,7 @@ def cmd_status(rid, target, by, reason=None):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest='cmd', required=True)
-    sp.add_parser('validate')
+    sp.add_parser('validate'); sp.add_parser('reindex', help='rebuild index rows from the records (no record changes)')
     a = sp.add_parser('add'); a.add_argument('files', nargs='+')
     c = sp.add_parser('correct'); c.add_argument('id'); c.add_argument('file'); c.add_argument('--note', required=True); c.add_argument('--by', default='editor')
     for k in ('approve', 'publish', 'withdraw'):
@@ -293,6 +324,9 @@ def main(argv=None):
         if k == 'withdraw': x.add_argument('--reason', required=True)
     o = ap.parse_args(argv)
     if o.cmd == 'validate': return 1 if validate_all() else 0
+    if o.cmd == 'reindex':
+        idx = load(INDEX); idx['records'] = [dict(index_row(r, p), updated=next((x['updated'] for x in idx['records'] if x['id'] == r['id']), today())) for p, r in all_records().values()]
+        save(INDEX, idx); print(f"{len(idx['records'])} index rows rebuilt"); return 0
     if o.cmd == 'add': return cmd_add(o.files) or (1 if validate_all(verbose=False) else 0)
     if o.cmd == 'correct': return cmd_correct(o.id, o.file, o.note, o.by)
     return cmd_status(o.id, o.cmd, o.by, getattr(o, 'reason', None))

@@ -337,6 +337,13 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
     <a href="mailto:swipe2news@gmail.com?subject=News%20tip%20from%20Nigeria">Send news from your area <span>→</span></a>
     <a href="mailto:swipe2news@gmail.com?subject=Swipe2News%20Nigeria">Contact us <span>→</span></a>
     <a href="/ng/corrections.html">Corrections & how we check news <span>→</span></a>
+    <script>/* Our Heritage entry (Village Heritage library, Nigeria edition). Shows by itself once at least one Nigerian community is published in /heritage/villages.json.
+       Before that, open the app once with ?villages=1 to show it on this phone for checking (?villages=0 hides it again). */
+    (function(){try{var q=location.search,s=document.currentScript,K='w2s.ng.villages';if(/[?&]villages=1\b/.test(q))localStorage.setItem(K,'1');if(/[?&]villages=0\b/.test(q))localStorage.removeItem(K);
+    var show=function(){if(document.getElementById('heritageLink'))return;s.insertAdjacentHTML('afterend','<a id="heritageLink" href="/villages/?ed=ng">🏛️ Our Heritage – community stories <span>→</span></a>')};
+    if(localStorage.getItem(K)==='1'){show();return}
+    var go=function(){fetch('/heritage/villages.json').then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&(d.records||[]).some(function(r){return r.status==='published'&&r.country==='NG'}))show()}).catch(function(){})};
+    ('requestIdleCallback' in window)?requestIdleCallback(go,{timeout:4000}):setTimeout(go,2500)}catch(e){}})()</script>
   </div>
   <p style="font:500 12px/1.6 var(--ui);color:var(--muted)">Swipe2News Nigeria: short summaries in our own words, with the source and a link to the full story. FACT, CLAIM and OPINION labels show what is confirmed.</p>
 </div></div>

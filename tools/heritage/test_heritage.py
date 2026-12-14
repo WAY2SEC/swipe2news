@@ -108,5 +108,35 @@ c, o = run(t, 'validate'); test('hand-edited index row detected', c == 1 and 'ou
 t = sandbox(); c, o = run(t, 'withdraw', 'AP-000001', '--by', 'Test Editor', '--reason', 'Test')
 test('withdraw records status and reason', c == 0 and rec(t, 'heritage/andhra-pradesh/lepakshi.json')['status'] == 'withdrawn', o)
 
+# ---------- Nigeria (test-only records in a sandbox; never committed) ----------
+def ng_record(t, rid='NG-000001', en='Test Community', lga='Test LGA', state=('Lagos', 'LA')):
+    r = copy.deepcopy(rec(t, 'heritage/telangana/aler.json'))
+    r.update(id=rid, slug=en.lower().replace(' ', '') + '-test', status='draft', version=1)
+    r['names'] = {'en': en, 'alt': [], 'historical': []}
+    r['admin'] = {'country': 'NG', 'state': {'en': state[0], 'code': state[1]}, 'lga': {'en': lga}, 'type': 'community',
+                  'lgd': {'code': None, 'status': 'not_verified', 'src': []}, 'census2011': {'code': None, 'status': 'not_verified', 'src': []}}
+    r['intro'] = {'en': 'Test record used only by the automated tests.'}
+    for sec in ('history', 'culture', 'monuments', 'legends', 'awaiting_review'):
+        for c in r.get(sec, []): c.pop('te', None)
+    r['timeline'] = []; r['nearby'] = []; r.pop('revisions', None)
+    return r
+
+t = sandbox(); put(t, 'heritage/_incoming/ng.json', ng_record(t))
+c, o = run(t, 'add', 'heritage/_incoming/ng.json'); row = [x for x in rec(t, 'heritage/villages.json')['records'] if x['id'] == 'NG-000001']
+test('Nigeria record added under heritage/nigeria/ with LGA in the index',
+     c == 0 and (t / 'heritage/nigeria/test-community.json').exists() and row and row[0]['country'] == 'NG' and row[0]['lga']['en'] == 'Test LGA', o)
+
+t = sandbox(); put(t, 'heritage/_incoming/ng.json', ng_record(t, state=('Lagos', 'XX')))
+c, o = run(t, 'add', 'heritage/_incoming/ng.json'); test('Nigeria: unknown state code refused', c == 1 and 'Nigerian state code' in o, o)
+
+t = sandbox(); r = ng_record(t); r['names']['te'] = 'టెస్ట్'; put(t, 'heritage/_incoming/ng.json', r)
+c, o = run(t, 'add', 'heritage/_incoming/ng.json'); test('Nigeria: Telugu name refused', c == 1 and 'must not carry Telugu' in o, o)
+
+t = sandbox(); put(t, 'heritage/_incoming/a.json', ng_record(t)); run(t, 'add', 'heritage/_incoming/a.json')
+put(t, 'heritage/_incoming/b.json', ng_record(t, rid='NG-000002', en='Test Comunity'))
+c, o = run(t, 'add', 'heritage/_incoming/b.json'); test('Nigeria: duplicate spelling in the same LGA refused', c == 1 and 'duplicate of NG-000001' in o, o)
+put(t, 'heritage/_incoming/c.json', ng_record(t, rid='NG-000003', lga='Other LGA'))
+c, o = run(t, 'add', 'heritage/_incoming/c.json'); test('Nigeria: same name in another LGA allowed with warning', c == 0 and 'same-name place' in o, o)
+
 print(f'\n{PASS} passed, {FAIL} failed')
 sys.exit(1 if FAIL else 0)
