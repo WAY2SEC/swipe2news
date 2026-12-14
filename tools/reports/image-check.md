@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-14.json
 
-**168 error(s), 8 warning(s)**
+**168 error(s), 9 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-14.json
 
 ## Warnings
 
+- 14.12.2026: e/bus-stand-rush used 2× (no similar picture left in the library – consider adding one)
 - 14.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
 - 14.12.2026: e/municipal-council-meeting used 4× (no similar picture left in the library – consider adding one)
 - 14.12.2026: e/inflation-and-groceries used 2× (no similar picture left in the library – consider adding one)
