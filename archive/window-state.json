@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-14T09:35:00+05:30",
+ "cutoff": "2026-12-14T10:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-11T07:05:00+05:30/2026-12-11T08:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 23:05 IST 10 Dec. No 07:35 state found; window 07:05-08:05. Feeds 07:32 IST (77/77 ok). add_repo tool not available; used existing clone. Published 4: Khelo India Youth Games open today (Andhra Jyothy 06:00 + PIB + NewsMeter, confirmed), IRCTC drops compulsory Vande Bharat meals (Andhra Jyothy 05:11 + ETV Bharat, confirmed), India-Czech strategic partnership (Deccan Herald/PTI 02:07 + Business Standard, single), Nvidia anti-smuggling chip controls (dpa/Yahoo 05:48 + Al Jazeera, confirmed). Duplicate: BJP chargesheet/Smriti Irani (published 10 Dec). Skipped: Congress Mahalakshmi bus ride Rangareddy (Hans 06:49, single source party event), SC AP SEC candidate list (Oct 2026 - old), AP PG spot admissions (DC 8 Dec - old), Future City police T20 (TT 22:33 before lookback). Not found/opened: TG vigilance Rs 1,049 cr mining evasion (TOI), Rs 2,333 cr paddy discrepancies (TOI), AP advocates protection law (Eenadu robots), Nirmal husband murder arrest, ANI Czech page (fetch error). Search index returned few fresh TG/AP district pages. build_previews index/lang/sitemap reverted; imagecheck errors are pre-existing credits.json items."
-  },
   {
    "window": "2026-12-11T08:05:00+05:30/2026-12-11T08:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 01:05 IST 14 Dec. Feeds 09:12 IST (77/77 ok). add_repo tool not available; used existing clone. Published 3: Sri Lanka beat India by 6 wkts in Vizag 1st ODI (News24 + Daily Mirror), BRS dares Bandi Sanjay to name 5 MLAs (Hans India + Siasat, claim, sensitive), AP pulses area up 23% (NewsBytes + Deccan Chronicle). Duplicates: Nipah/toddy Jagtial ministers meeting (carded 13 Dec), Saina BJP executive, Swarnandhra 2047 meet, Harish Rao AP projects, zoo elephant adoption. Skipped: TGCSB cyber refund (possible overlap with 13 Dec Rs195 cr card), Siddipet road accident (sources describe different incidents), energy conservation week (no current page found). Not opened: Iran/US Hormuz mine claims (ANI, CNBC refused), Kavitha 'khadar' remarks (no page found), Modi-CEOs Miami (single source, no page), Hyderabad-Vijayawada traffic (only old pages). build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-14T09:35:00+05:30/2026-12-14T10:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 01:35 IST 14 Dec. Feeds 09:41 IST (73/77 ok). add_repo tool not available; used existing clone. Published 3: TG Rs 240 cr for soak pit/cattle shed bills (V6), Tirumala 24-hour darshan wait (Deccan Chronicle), LB Nagar NRI neurosurgeon Rs 9 cr fraud – 2 arrested (sensitive; HMTV + Siasat + TV9, late-found 08:04). Duplicate: Nandi awards (carded 13 Dec). Not opened/single source: Kuppam tusker deaths (no second page found), Nallamala tiger, Mancherial baobab, TIME100 Tarun Cherukuri, Hyd police Lok Adalat rank, Deputy EO final key (no current pages in search). 8 district searches (Khammam, Nizamabad, Kurnool, Nellore, Warangal, Srikakulam, Siddipet, Guntur) returned only old/tag pages. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7688,6 +7688,31 @@
    "url": "https://english.rtvlive.com/no-ban-on-toddy-sales-amid-nipah-concerns-telangana-ministers/",
    "d": "2026-12-14",
    "w": "dup"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-releases-rs-240-crore-for-pending-bills-of-soak-pits-cattle-shed-and-rural-works-",
+   "d": "2026-12-14",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tirumala-sees-heavy-devotee-rush-darshan-waiting-time-around-24-hours-2013685",
+   "d": "2026-12-14",
+   "w": "p"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/two-held-in-rs-9-cr-fraud-against-us-neurosurgeon-in-lb-nagar-224876",
+   "d": "2026-12-14",
+   "w": "p"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-us-based-neurosurgeon-cheated-of-rs-9-cr-two-arrested-3600455/",
+   "d": "2026-12-14",
+   "w": "p"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/hyderabad-kidnap-racket-busted-retired-neurosurgeon-rescued-after-alleged-rs-9-crore-extortion-and-seven-flats-grabbed-1979938.html",
+   "d": "2026-12-14",
+   "w": "p"
   }
  ]
 }
