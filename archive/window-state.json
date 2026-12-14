@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-14T05:05:00+05:30",
+ "cutoff": "2026-12-14T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T20:35:00+05:30/2026-12-10T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 12:35 IST 10 Dec. Feeds 20:40 IST (74/77 ok). add_repo tool not available; used existing clone. Typed feed URLs refused (PROVENANCE_REQUIRED); standard search returned old pages, extended search found fresh ones. Published 3: EAGLE Force Rs 15 cr OG Kush asset forfeiture (Siasat 20:39 + NewsMeter + NTV Telugu, confirmed, sensitive), AP rooftop solar proposal for 3.5 lakh BC families (Deccan Chronicle 20:36, single), Centre drops SIM-binding app shutdown plan (Reuters via KELO 20:12 + Business Upturn, single/claim). Skipped: CVR college food poisoning 80 students (Disha only - single source, sensitive health), Vijayawada foreign liquor seizure (Disha 9 Dec 18:11 - before lookback; Prajasakti robots), Ben-Gvir exit/Israel govt vote (Siasat only opened, NPR robots - single source, sensitive politics), HYDRAA deer/TTD Vaikunta/paddy pages found were old (2025, 18 Nov, 6 Dec, 16 Nov). Not found/opened: Shikara Jyothi Srisailam, T-Hub-Kheyti, Margasira utsavalu (The Hindu - only via feed, refused), SETL GScale MoU, Trump-China truce (only 2025 pages), Ganga treaty, Tata Sons RBI. No district searches this run (time). build_previews index.html/en/hi/te/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-10T21:05:00+05:30/2026-12-10T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 1,
    "gaps": "Lookback from 15:05 IST 13 Dec. Feeds branch stale (last built 23:15 IST 13 Dec, 75/75 ok) so search fallback used; overnight search results were mostly old pages. add_repo tool not available; used existing clone. Published 4 (all Deccan Chronicle, single, routine): Salar Jung collection exhibition (23:36), KIYG 49,700 student spectators (22:49, late), APSSDC free exam coaching 2,160 students (23:45), Gadkari on Tirupati multimodal bus terminal (22:37, late). Duplicate: Rayapudi CM meeting security/Guntur PGRS cancelled (event already published 13 Dec 17:35). Skipped: TG Congress executive Dec 15 on delimitation/SIR (single source, party politics); Geminid advisory (published 10 Dec, old). Review: Trump confirms Modi G20 meeting (indianewsnetwork, no publication time). Not opened (WebFetch refused feed URLs not from a search): 13 Hindu TG/AP items (ASHA uniforms, Navy Marathon, CWC Kakinada, Konaseema cuisine, Tiruchanur Rathotsavam, Stone Fest, resurvey appeal period, SCR awards, flood-forecast startup, Nizamabad sports land, Samagra Shiksha job mela, Dindi/Yedula, TJUDA GO 148) and Siasat MEA Lyrica follow-up (earlier Dec 9 coverage read; old). build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-14T05:05:00+05:30/2026-12-14T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 16,
+   "published": 10,
+   "late": 10,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "05:35 cutoff not used: previous run saved 05:05, so window 05:05-06:05. Lookback from 21:05 IST 13 Dec. Feeds 05:18 IST (75/75 ok). add_repo tool not available; used existing clone. All 10 published from Deccan Chronicle (single, routine, late-found 21:46-00:42): Pendyala lift water 7,000 acres, Siddipet Baddipadaga megalithic traces, Banaganapalle grievance call centre, 17 AP students to NCSC Raipur, Nannaya PG spot admissions Dec 15, Guntur job melas Dec 15/16/30, TG class VI/IX reports on WhatsApp, Swayam AP launch today, Vizag Stone Fest close (2 DC pieces), Kurnool swimmers 17 medals. Duplicates: IKJB Dec 18 deadline, Rs195 cr cyber refunds, Cyberabad cyclothon, Khelo India students, Gadkari Tirupati terminal. Not opened: DC Abids govt school water tankers (RATE_LIMIT; left unseen for retry). Many single-source TG/AP items (Sakshi/Andhra Jyothy district items) left uncovered for next runs. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7323,6 +7323,181 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-athletes-shine-at-khelo-india-2013636",
    "d": "2026-12-14",
    "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNWg2bUdBV3hRRlRrZzJfZGR6OUNUa3owbTVadC0wcjdpc0wxbzByZFRvYk1IaURIbHU4MHhMVWo2bGR1UHZfbmpWZnhENEgxSldyRExwS0U4YVp4OFpXejcyNG9CM2RNTWxNZHFiQVhUbkJBQWVNYTVPRWFra2g0T0VvLWlPWWtfR2VtSkVEUkZXUXIteGRfUXVrSm1KV1RXd3pQSlU4M1QwTTJrdDAwRk9YdHBsaVpXSXptd3BjXzZxVXFyaC0tTUk4aFh4NzhMb08xTzZsZzU4NEVZTlBMMjhSTEXSAeoBQVVfeXFMUFkxdnNHN19NYVdZMHdBYXlVU1dOdmdYMGk3RERiUVNuOWFaTUlpeUtSQmZ2WjJMNUh1R2dBVHotX1hOWmlZblkzdE1FUVNIZkZkeWN6dHZUNkZsV2ZMRy1JZ1pscWV3OXU2bGtnc042Q25KTWZNVm42RWdEcXM3SE53R0dlMnpGTWZ6SklyR0xobHN2TndVZHlVaEFzb0Fibi1TQUcyNVhGakFHSG1LaEl3bWMtRUltTkd6X0VnYkE3R3dsTmhUcnladi12WFhZc05ia2xwcVljd0pxVnNlMGV0Um5FYzVjajVn?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWTF2c0c3X01hV1kwd0FheVVTV052Z1gwaTdERGJRU245YVpNSWl5S1JCZnZaMkw1SHVHZ0FUei1fWE5aaVluWTN0TUVRU0hmRmR5Y3p0dlQ2RmxXZkxHLUlnWmxxZXc5dTZsa2dzTjZDbkpNZk1WbjZFZ0RxczdITndHR2UyekZNZnpKSXJHTGhsc3ZOd1VkeVVoQXNvQWJuLVNBRzI1WEZqQUdIbUtoSXdtYy1FSW1OR3pfRWdiQTdHd2xOaFRyeVp2LXZYWFlzTmJrbHBxWWN3SnFWc2UwZXRSbkVjNWNqNWfSAeoBQVVfeXFMUFkxdnNHN19NYVdZMHdBYXlVU1dOdmdYMGk3RERiUVNuOWFaTUlpeUtSQmZ2WjJMNUh1R2dBVHotX1hOWmlZblkzdE1FUVNIZkZkeWN6dHZUNkZsV2ZMRy1JZ1pscWV3OXU2bGtnc042Q25KTWZNVm42RWdEcXM3SE53R0dlMnpGTWZ6SklyR0xobHN2TndVZHlVaEFzb0Fibi1TQUcyNVhGakFHSG1LaEl3bWMtRUltTkd6X0VnYkE3R3dsTmhUcnladi12WFhZc05ia2xwcVljd0pxVnNlMGV0Um5FYzVjajVn?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUs0RWJFVlRuS1pRcEFJWVpHaW9rTUZVU1hkN1hSWVQzZXYxU1h5Qm12elJtRDMtQk5WSk4wTkVrbzZOTE9vMmNVemtlUllsX216NU9LVzBPMDE4aGJVVS1YSThHcjFKZWkzYXF6SzNTMklyOWlIWUJyX1I2VG9MRUtaY0JNcWE1a0w5X25EcktOSVd2dXJEWnNud09KVTlhVFl2REo3RzFYS3RUS2VyRERFdlYyY2ZOamVuSE9jVlfSAcYBQVVfeXFMTmllN1Jlb0pzRy1QVnMtdVF1NTJMWnc3ZGhEMTVac0FCRUR1VFd4N21fWm5sT2pIZ1YwTHI1OGdJUS0xano1SzZDQXh3ZG1ibHZEdkk1OUF3OHd3TG9oalJsOXlHOUstS3c4c3RySEtwZHhXUVB1ek92N2psNWswWkVMTEdpRkFkWklvVlZPUEVkNjV2ZUIyMERSZmVmdWhDOWRSeXRLMWhyU1hVb1RBZGloOTFZdVdTQWhUdVJ4NVQyOHRsNE1B?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWU3UmVvSnNHLVBWcy11UXU1MkxadzdkaEQxNVpzQUJFRHVUV3g3bV9abmxPakhnVjBMcjU4Z0lRLTFqejVLNkNBeHdkbWJsdkR2STU5QXc4d3dMb2hqUmw5eUc5Sy1LdzhzdHJIS3BkeFdRUHV6T3Y3amw1azBaRUxMR2lGQWRaSW9WVk9QRWQ2NXZlQjIwRFJmZWZ1aEM5ZFJ5dEsxaHJTWFVvVEFkaWg5MVl1V1NBaFR1Ung1VDI4dGw0TUHSAcYBQVVfeXFMTmllN1Jlb0pzRy1QVnMtdVF1NTJMWnc3ZGhEMTVac0FCRUR1VFd4N21fWm5sT2pIZ1YwTHI1OGdJUS0xano1SzZDQXh3ZG1ibHZEdkk1OUF3OHd3TG9oalJsOXlHOUstS3c4c3RySEtwZHhXUVB1ek92N2psNWswWkVMTEdpRkFkWklvVlZPUEVkNjV2ZUIyMERSZmVmdWhDOWRSeXRLMWhyU1hVb1RBZGloOTFZdVdTQWhUdVJ4NVQyOHRsNE1B?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWWhkYzJmZWN2UXFzdjNvaC0xbl9HeVh1RDUwcFJERE9icHdrODZ4eWNXOGVzaFlESzk1WUlZbzctX1NaUlU2UVBaeFJETFktTWxMbUQ5OU1HWkRud2s0UTdZOHBLVW42OGpnR0NabEdITVhDdG1nMmdfc3NvTnphRXRaNVhLcUVRUS1rZjM4Z3F4WnctMF9xZjRTSm9UMWVSYlR0SVI5TEFzMkJIOU9RRTZweHhVMlBKaU1NZUxKUjBNMzlVdUJjNFFubVlmTGVqczduZtIB1AFBVV95cUxOWWhkYzJmZWN2UXFzdjNvaC0xbl9HeVh1RDUwcFJERE9icHdrODZ4eWNXOGVzaFlESzk1WUlZbzctX1NaUlU2UVBaeFJETFktTWxMbUQ5OU1HWkRud2s0UTdZOHBLVW42OGpnR0NabEdITVhDdG1nMmdfc3NvTnphRXRaNVhLcUVRUS1rZjM4Z3F4WnctMF9xZjRTSm9UMWVSYlR0SVI5TEFzMkJIOU9RRTZweHhVMlBKaU1NZUxKUjBNMzlVdUJjNFFubVlmTGVqczduZg?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNzE0OFlYOWMzNFI4Y3I0WjF3S0VqNTdpZktiZzBveWpuX3phdGVZRThCYjdJeUVXblpZN1ViSnB1S0VFcF9EaEp2dFFfNTdyeURGVFltSGlWWlotdFhNeW9hWFBOWXoxNHZKaE1sMVdRNHN0QWdrZTZucHpsWnpHZmhOdmxOMDk2Ylp5YmhOSWotRW5HZmVWVVJyWTB2X1h2ei1jQ3BscXRsejF4MnlNY0JQdVBoNXVNYnZUVmxuSW9sOExxdUY1Uk5iOVZNUFFm0gHWAUFVX3lxTE9FcXpTdm1UTVF5UUVBX0dVQVM5aFAyOExkMi1VZHRnTGcwV2g2T3lGZHN3LWpNTjN2WXhQSnJFalBSNU5LMmdBNDlEbnhxd3RndUxjdEJOc0k3M1J0dUVLczVDdWpOTVZaMDJRaFA4SUdEODZYc3ZjemxVN05DVjRkWnFMUy10cjJ6aVZneXJlbFFFd2VIU1pkaXk2a3poNjR4anVGVmY3UmRiSXF2bEIxVXk4UTljWG1XcHBSWW5IMkdtWXJVNFFZV3BHNG1mLW1vQTcybkE?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ISnZwUGZuQlZKUFdGV3NZUGt3WEU3a1BoODR2WUQ4ZmFNdVlSYUpaY2pXLXRPYWtvX2tiSGg0ZmUwNEg0NHF6MkZIYUFkVVo0QVpjdTBacldKTFVKVmhJSE5ScE51N1RFU2lwbVp0eEtEZUdnTGU3NTdB?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdmJoYzFEMWRwTEZ1WTl2TS0wYjV1QVlGM0JKNVBiU3ZCSlpEQWRGUThZeU8wQWk0bXVTcFlrakJGN3poa29BSFNfZXVCU0x2MXQwRXdZOVFyN29HU1NLQV82TElXU2QxSW82RFdBU0stQS1ndUNPRjdpMnVyWDJxT19Cd2lkcWh5blBsaU1XY3lJT3F4YkhzSmt1al9hLThJcGJGaVp3cXNfTlJkS2NvenhuOVQtd1pTUVNCeTNZZXlOTnlsZDRSQVFnSFJlTEtobnpBTlI5Tk94M01Ca0Z4QmFwQ1kwUTVRS3E3QjlmM3lGQjNjR3NLZmY2YU13bnFRRVJDdnhucWhhZUs3SDZkS3VDa2_SAZQCQVVfeXFMUHZiaGMxRDFkcExGdVk5dk0tMGI1dUFZRjNCSjVQYlN2QkpaREFkRlE4WXlPMEFpNG11U3BZa2pCRjd6aGtvQUhTX2V1QlNMdjF0MEV3WTlRcjdvR1NTS0FfNkxJV1NkMUlvNkRXQVNLLUEtZ3VDT0Y3aTJ1clgycU9fQndpZHFoeW5QbGlNV2N5SU9xeGJIc0prdWpfYS04SXBiRmlad3FzX05SZEtjb3p4bjlULXdaU1FTQnkzWWV5Tk55bGQ0UkFRZ0hSZUxLaG56QU5SOU5PeDNNQmtGeEJhcENZMFE1UUtxN0I5ZjN5RkIzY0dzS2ZmNmFNd25xUUVSQ3Z4bnFoYWVLN0g2ZEt1Q2tv?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFQ2WURHXzVPTmFVQnpkalVwX3pMYlY2UDhwSUF4YVhtblFIem1XZFdvRDNLMlhCand6dFFnWnVHT0xfZmRIN2JOc3REcXFLcmdodG43U0JlWDVxRzFxdVZxbzhfNlpMVU5mT1Y1SW1FcmUtTlotTkx1U19yVTBQeHZHcWg1MC1oek9ZZE9JcnQ0SDdKd1Q3ZjRheWJvOWNDOUU4RkQ3NVY4RFQxWE5LX0FsdjdhTldzYVNEYk1ITmdXd9IBxwFBVV95cUxQcWxUeG5HYTFEeFZ0MTRXVU9sS3hkUEtPMTBMU0RkRDJYY2FyUkViUGJCUTM2RVFkRURMdkV2dTFxeURfdlRQQm5adFhTUGVDQ3FzV1JfSXhnZU5MYzEwWThWd2YzbkFtcWxtWWpPdnRiVG8xN1RPenV5OU1vMF80QnE2Rmtkc0xRR1lhNW81emxjMFhsZjZaLV9BdTZkYWZYMGxnck4tVVczMmM0MXh3c1VkQ0xjS2w1ZGtwbXlpaWlVTE80S2I4?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcWxUeG5HYTFEeFZ0MTRXVU9sS3hkUEtPMTBMU0RkRDJYY2FyUkViUGJCUTM2RVFkRURMdkV2dTFxeURfdlRQQm5adFhTUGVDQ3FzV1JfSXhnZU5MYzEwWThWd2YzbkFtcWxtWWpPdnRiVG8xN1RPenV5OU1vMF80QnE2Rmtkc0xRR1lhNW81emxjMFhsZjZaLV9BdTZkYWZYMGxnck4tVVczMmM0MXh3c1VkQ0xjS2w1ZGtwbXlpaWlVTE80S2I40gHHAUFVX3lxTFBxbFR4bkdhMUR4VnQxNFdVT2xLeGRQS08xMExTRGREMlhjYXJSRWJQYkJRMzZFUWRFREx2RXZ1MXF5RF92VFBCblp0WFNQZUNDcXNXUl9JeGdlTkxjMTBZOFZ3ZjNuQW1xbG1Zak92dGJUbzE3VE96dXk5TW8wXzRCcTZGa2RzTFFHWWE1bzV6bGMwWGxmNlotX0F1NmRhZlgwbGdyTi1VVzMyYzQxeHdzVWRDTGNLbDVka3BteWlpaVVMTzRLYjg?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQnhKWEdraWFGdEczQ240LWRPbld3UDVVa2ZNOFRtbHNKUGN5OTVaOVpxMEtWNnVkRzJpZ1ZOTVNlYTEwSXBEY2RYZUEwMXVKVWVORHFRbnVLbEtXWFF3TUtZeWdrTXFsVEtYc3kzbzBRX055UWZzZWE4QjRuYURYMm5iZDRkcTVVLVpFcWo3RkxHdmlVbWV5Rm5fcFRVUUE3aUdzRkhwOTBpRHk4V3JqaXhxY1ZBTzRDQTRqak5Xb0NnNU1tZFHSAcYBQVVfeXFMT0J4SlhHa2lhRnRHM0NuNC1kT25Xd1A1VWtmTThUbWxzSlBjeTk1WjlacTBLVjZ1ZEcyaWdWTk1TZWExMElwRGNkWGVBMDF1SlVlTkRxUW51S2xLV1hRd01LWXlna01xbFRLWHN5M28wUV9OeVFmc2VhOEI0bmFEWDJuYmQ0ZHE1VS1aRXFqN0ZMR3ZpVW1leUZuX3BUVVFBN2lHc0ZIcDkwaUR5OFdyaml4cWNWQU80Q0E0ampOV29DZzVNbWRR?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY2FESHlPcHpZT1pUVHZmVTNsaU5yeFh1ZjlQV1pPem9lRzdPb2hoMXJxdms0YnA3MFNldTJkUXNsWVJFeFJjc3Jfbk9RMXlTUUhfakFBMG9pLVk2VzU1SjQyU2tsQ2tYanNrVmhkU0Vyd0xPbjViTG5mcnBCakpha29yUlREV1lsSUI5Z2dPZDRLT0ZsV0dXNDZJSXNIZw?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQekxJLURhQmVLNWRORE5lMXlVdXlHNkVRaFhabnJwUlNOSjdFR3JpR2Rsa1g4UExSN1JvVk1EUm0tU3ExbWM3eWNqNXVzQUY5ZjZiTlNPQVlkbEZHV09HSjdCRndmMVhNU1FQM01nUXJvNWNYVUxQbXpkblhjbXZWNjlybGM5TkxHLVNJa1JfUnRjR0NpQUZKZE5Ha3lqdnNQeWNId0VNM0lvcHlncTFFRkR3OU9JdnRhWDBfd2hZQ1RfV0QwMERlTHNta9IB0AFBVV95cUxPMUl6T2o4WVRva3pkT2d0ejluT1ZhY19pUXE5Nnl2cEh4R3JEUnUyOWNlaEY2UmMtOU5JSGVpRU9nZGxWeS10OTVtci10T1NnNVlmY2R4UTlpdXNLejZZWU43ZG5nMWhMcjNKLVY2cUN5NXVHblZuTHBrRTlSbEpuM29VOUlMcDFWZ0lSbl83WUZhWUZfUE1BSWdTVF9ZbGtFZklDTlJRd2RZRWRxNk9CbzN3VWdkQzBubkJoV19NekJaS0FxX2RWRXpPaXpGcHFs?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMUl6T2o4WVRva3pkT2d0ejluT1ZhY19pUXE5Nnl2cEh4R3JEUnUyOWNlaEY2UmMtOU5JSGVpRU9nZGxWeS10OTVtci10T1NnNVlmY2R4UTlpdXNLejZZWU43ZG5nMWhMcjNKLVY2cUN5NXVHblZuTHBrRTlSbEpuM29VOUlMcDFWZ0lSbl83WUZhWUZfUE1BSWdTVF9ZbGtFZklDTlJRd2RZRWRxNk9CbzN3VWdkQzBubkJoV19NekJaS0FxX2RWRXpPaXpGcHFs0gHQAUFVX3lxTE8xSXpPajhZVG9remRPZ3R6OW5PVmFjX2lRcTk2eXZwSHhHckRSdTI5Y2VoRjZSYy05TklIZWlFT2dkbFZ5LXQ5NW1yLXRPU2c1WWZjZHhROWl1c0t6NllZTjdkbmcxaExyM0otVjZxQ3k1dUduVm5McGtFOVJsSm4zb1U5SUxwMVZnSVJuXzdZRmFZRl9QTUFJZ1NUX1lsa0VmSUNOUlF3ZFlFZHE2T0JvM3dVZ2RDMG5uQmhXX016QlpLQXFfZFZFek9pekZwcWw?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/stone-fest-union-minister-calls-for-value-addition-to-granite-sector/article71811148.ece",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMWZrUWVQMWFyempaOTU1Wmo4cFVuVjJhTEJHeC1SUTVUQUVvWnNhYjVaaFVCR0c1ODdxN2VWaHlKdmtta3haelo4bllQbi1jcHR5ZnN4aGxBSEdJb29XRFp6bHFCZDNvQ29LaS0yLWRMV2haSUlnRU0yWE5jSkNNWmk3QVgxdk43Mjg3d2xMWUltenpSU2ZDZjNkQWpVZE9WYW1rUC1rclR1RVFVQkJWNnlZTkNmdUw3R09ZVG9uNzJyeVlYbHlhTGZLWXRteEtfdTNJaS05aDRFZw?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNazBRcUtUMkdDNERkMWR6elRTMERuVHA1TXdwMVY1cXIyN0puLXlYTExxQllPWmNBR0M3NFFhdVZzZDZxWjZLQndUMm1TY2dZc2M5RkJzNUtBMFJaWGhQZHlGS0ZYd21MbUVydTZYYzFyaVdsYzFJUVFLd050ZjQtQVFLR0ItaFFiakxXSXJNa3hZdGtIcmdxaUwzQmd5MTNVV0htVGRpUW1LSHRHTDIzQlZ6M2RyZHRGN1lTN2tvc0NlTGNfVGtSOENn0gHPAUFVX3lxTFBVUTkwVUFac3EyX3NNSjNzc1ZqZEpWMjlpN2s1NklhNzZzSkZXZTJnUjJhZkQyTFdkS2VsVk5tSzhVWWVINUxHZjN3U0pyM3Q4VWFodTRMZHQ4MVk1ajBLdlY2RU1fZ3lGOWRDY2hfRG82T01vVGNnNzh5WDBtN25ZN1F5QmhHWm42dTdGd2NDYWhkdTRMQ1VENzJldHE4amhvbV9XbGQ2SXNmSXpzMjdjQlZVQkUxWVotSVJnQ1p1ZFdMNmRZSDg0cktjblhUYw?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMkhwclo5UUxHaWx6bElMbmdSZXZ1OTJocmRST1lFMjdmdEJzVGh0NjdFTFhUdV9MY3ZVQks5LUNHSGp5ZUVWY3VROTZ4U19XRU9qcDU3N294Z1UxX1FWdUpjeC1YN0hsSXRxbjZuckU3TE56aUlQQy1Rcjl4d09lbG5aYTJ0X0pnaFdhcmxobThDVDQxc0xUZU1QTXlEYlhUWW5MdUJoNERaSTJBOV83SHlHMjk0OXprcFlSQtIBwgFBVV95cUxOLTROeW13aTU3a0h3RzBEUmN0V0dFRHNlZDBreHFOT3oyenQtZm5MTUxBQmZjd2xsQ29aekF6dEFoQ2hOOGR0SWhBWUlMc2ZTMU5vV3hfai0tV1g3ZGRrMmtlb3FBMEhoT1YxXzhCbVA2NllIZkhVc1dKRklQVTNubnJLZGVpWVQ3T0xuR2lCSkdfdFFFeExCeExBRFVzVkY3VUVJQzhmLTRoM3lqSXVLdjZxUS16VXFBU1JaN1U3UTdKUQ?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZm55VFY1S285bDBHeFdGa182QWU3Q19RN3U2bklBZmVLMFh6R1N4Q0FOcUVOMVRLanNGLUhUSENrRl9CY3VNSGRINWY0WVhJZHJGWHNhejNHcHdPanZqbUlGLU9wQnVRRFQ3emhSSE01MG9OVkowem9mcTFJcXBwd3ZwcmUtbHFaUG9Pc0xTSzlTbjdmNS1IRW5iX0V5MFlEWWhZSU9fNklFa1Q0cFQxeVZwT2LSAboBQVVfeXFMTUc4MHNSaWJzYjJMOUNkZ3p6ZjV1SWJzSzJ4X3REb3N5bHJsZi0tZ1hrT1ZQbkZraFhqT2tDRWNOYXBpX3loakVSTktpYTZKeDJoYTlwNDRNV1ZjMDJNc0E2NU1hcjJHS3NCUkFqX0FscWRJRU5vMUlEeUhKcDhiQnJrYThuRnMyWFVTOTkzNlpZNU9aZDlIZmVZeHJzWGF1T2ZSUU8tVk1hbnE5XzBzdDFKQkdxN3o4ZjNR?oc=5",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/minister-releases-water-from-pendyala-pumping-scheme-2013618",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/traces-of-ancient-megalithic-burial-sites-discovered-in-telanganas-siddipet-district-2013619",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/banaganapalle-sarpanch-sets-up-call-centre-for-public-grievances-2013652",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/17-ap-students-selected-for-national-childrens-science-congress-2013651",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nannaya-university-pg-spot-admissions-from-dec-15-2013597",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/mega-job-mela-in-guntur-on-dec-15-16-and-30-2013570",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-sends-subject-wise-student-performance-reports-to-class-vi-ix-teachers-on-whatsapp-to-bridge-learning-gaps-2013621",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/swayam-ap-to-take-shg-products-to-global-markets-2013629",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/vizag-on-way-to-becoming-a-global-stone-hub-says-atchannaidu-2013581",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rammohan-naidu-calls-for-value-addition-in-granite-industry-2013637",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kurnool-swimmers-bag-17-medals-at-state-championships-2013567",
+   "d": "2026-12-14",
+   "w": "published"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzVZQ0ZIeE9zOXQyR283QnNKZzRVbFZfYTh3bXA3VHZpMmR2N2xjdHY4WWJYWGd0cUtEMS02YWxSQkJaVks3MWxudV9Vc1VSd21BNjBuUENrOVR4eW1lNDdOWUtMZjlKRUdpZGxPOThRd2FwRUlmLUdfUWxBTW1mY0JkM0RrUVlKZHVnd09zUjhSYjhPWmNJR1pqRHhoWGNzZ2RqMWF1TkI0N3RIMzV0cmRjSnBOZHlPVnZiS2d1X2xQTnFR0gHKAUFVX3lxTE1tTzRsWmRfbUZQX1BGWHN4SlpoMXZNLWJEclcwLWtRUG9EMzU2WGFYekNCQ2NTUTRqNlNXTjVrc255T0lfQk5rRXhfbmRMb2drN2djM1l5Ry1GWVJJbjZid1c2U3A0aHZFLXFsMDhEWlA0ZG5LTWlOTjBncV9PbjBrNjI1QlYtMjN4d2dNaVVPNWZ1b2tTQ1dfS1F2RkRYem1uNlBXcnZiYTB3VGJZNkhQaEJSLTNobkg5NEFlQzE0Z0lOV05yQXlBa1E?oc=5",
+   "d": "2026-12-14",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVc3U0hOVzRnOFVha1dhZnI0aS1hTnpwOWlLUnV2czB4TTRaUldYOGwxUmNRSEpXYklWUVdpUVRuTW1uY2t0R0ZoRDJOMzFXNWhPSVdGWHZ0YWdweldjX2xNUUhyLWk2bzBYVE5aaFJlYU9felJwRVNvNnpwQjItMWpCXzFuOXFjUXVmdC1BUWphbUtpNUQtNWtPQXR3T0lfS3c?oc=5",
+   "d": "2026-12-14",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcWwtVGctQTJOaTY1Q201aWZLTXdfNHd3SDVjNjlqMmRGODVKNDdzcEJNQW1POEU5ejZwQlJWR0Z1RXIzckZ2V3NfSF9YTk1wNzJnTTJZYWpnZzAxaU16blNjSU12U1RtMXZZVzZXVW9hUDdGaS1Qendkbm1DRmtjNUc4S052WTk4ak1WWlc1eG9JdDhBbzRxa3QzTkhIUlZvb3dMSGc2b2l3dlh5SXF1b0o0cllXSGlrRGRURkFHbW5VODIyV2x6bklZcW8xckFoalp2WTZSSzVkMUNMTkRockl1RDNLYWdRNEh5U0NDR0s?oc=5",
+   "d": "2026-12-14",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbmN3MDNXRENMNEVaSFJnd2ZKcnpDTGRFU2NhQzJ6QmFvNWtDVGVSc1RfWkZVYnl5bXVlVkRGTXJFWWFsZDVlUzdNZng3akJqbWFfREcxQ3ZNZVVYMTkzZ1UtbFc2TTlFVkdzVUU3ZnNIQUdNLUQ4ZFMwOGF6YnN4OEY1MlRlaVdPbjIwSWJRcHFmd1pEVThoNWYwb3hBakVmTlppOEhoZFRudW9PY1RvcHg3d2VnSnZkWkszOWZuZmV3V3pfa3I4RnhQRHRmZXRhWkRUSHkxWmpLZTRWMHo5SFNFdW5zWWVnc2fSAeoBQVVfeXFMT25jdzAzV0RDTDRFWkhSZ3dmSnJ6Q0xkRVNjYUMyekJhbzVrQ1RlUnNUX1pGVWJ5eW11ZVZERk1yRVlhbGQ1ZVM3TWZ4N2pCam1hX0RHMUN2TWVVWDE5M2dVLWxXNk05RVZHc1VFN2ZzSEFHTS1EOGRTMDhhemJzeDhGNTJUZWlXT24yMEliUXBxZndaRFU4aDVmMG94QWpFZk5aaThIaGRUbnVvT2NUb3B4N3dlZ0p2ZFpLMzlmbmZld1d6X2tyOEZ4UER0ZmV0YVpEVEh5MVpqS2U0VjB6OUhTRXVuc1llZ3Nn?oc=5",
+   "d": "2026-12-14",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb2FJN1dmcUhoRVB0VzFhZjd3b3FzTnc1WG1pSTZyT09zRkRlUEc5a1pOZzZyZmZvakZLSzNSSFplc0hGYnk1MjdESTVCMkdaSHRaWW1IYzVVS1RvUmVoOF83ZWp2aXhzdUo4SUVUM1hVQUZ2eFkxZ2dYZ2VHNnd4UXg5N3Q3YkJXYVpSQnB1RVdLckZ2SlI0dGMwSzZFQlVZQk90RVRnTU1WcU9PLTI4emczSHhMdW1pWGt1bl9id3IzVks4SG5jQXh1bWVYRFJj0gHWAUFVX3lxTE55LUQ2VDEyTkJhck93VC1qZm5fUVluTFhUTUVsMGJOekYtVmFsY0c0ZjBDTkJPdkxWNjZuWnpYUUN6eGMtOEtEcjFqR1BVaVF5blo3YVNTUE8zZXRqQ0gxZ05vZmFHeXU3a1dxaWxUV1p0dDUyeUVVckJHcVU5WUxvZlNNb0phWGMwVC14bGdHQ2pPbGQweWZDUnl0NjI5aWNEQmhsNHBoQnpOaURkVGFkZHBfWjEwN09ZbVlZQWFTOERxc3VQQ3hMazFGejNxRm51YmVWd1E?oc=5",
+   "d": "2026-12-14",
+   "w": "duplicate"
   }
  ]
 }
