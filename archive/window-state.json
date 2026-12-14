@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-14T08:05:00+05:30",
+ "cutoff": "2026-12-14T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T23:05:00+05:30/2026-12-11T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 2,
-   "sensitive": 3,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Night run; lookback from 15:05 IST 10 Dec. Feeds branch stale (23:15 IST, ~6 h old) – fell back to search; search index returned few fresh TG/AP pages. add_repo tool not available; used existing clone. Published 4: Eisenkot Israel PM (Times of Israel 01:47 + ABC + SBS, confirmed), Sharmila allegation on Jagan/YSR CBI cases (Hans India 02:30 + Telugu360, claim), KTR Nalgonda water-rights charge (Telangana Today 21:34 + Siasat/IANS, claim, late), Apple Kukatpally store (Siasat/Reuters 21:19 + ETV Bharat, late). Skipped: Vizag Stone Fest (only pre-event pages 2 & 8 Dec), Wall Street fall (only 2025 pages found). Not opened/found: Khelo India opening, groundwater levels, Malkajgiri DHEERA, AI leopard images, Khammam 36 kg ganja, Amaravati TDR bonds, Kurnool Nipah. build_previews index/lang/sitemap reverted."
-  },
   {
    "window": "2026-12-11T05:05:00+05:30/2026-12-11T06:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 23:05 IST 13 Dec. Feeds 07:11 IST (76/77 ok). add_repo tool not available; used existing clone. Published 9: Uravakonda CLDI ₹890 cr (DC), Kuppam P4 review (DC+Hans), Lokesh aid to orphaned Guntur sisters (DC+ETV, no names), Revanth Davos Jan 18 (DC), ASCI AI-environment conference (Hans), Turmeric Board Canada exports (Hans, Nizamabad), Canada pact boost for TG pharma (Hans), Trump 'very close' India deal + Modi G20 meet (Business Today), Gansu M5.8 quake 14 dead (sensitive, Xinhua+SCMP+CGTN). Duplicates: Harish KRMB letter, Sircilla rail, zoo elephant, Nipah, Lok Adalat cyber refunds, India-Canada CEPA conclusion, Samba tunnel, Nandi awards, IKJB. Skipped: KIYG Telangana gold (articles 20:08-21:46 13 Dec, before lookback); Paul Martin death (only Al Jazeera/AP readable – single source, sensitive). Not opened: ANI/IndiaTV Trump (client error), Semafor, US News (robots). Many single-source Sakshi/Andhra Jyothy/Eenadu district items not reached. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-14T08:05:00+05:30/2026-12-14T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 00:05 IST 14 Dec. Feeds 08:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: IndiGo 269 flights cancelled in Microsoft Azure outage (DH+Oneindia+DeshGujarat), AP two free sarees each for 42,752 ASHA workers (DC+UNI, late-found 00:05). Duplicates: Nipah toddy suspension in Jagtial/Karimnagar (same Jagtial meeting already carded 13 Dec), Uttam Almatti objection (archive 13 Dec). Skipped: TGBIE inter fee Dec 18 (published 11 Dec). Not tried/not opened: Kavitha remarks, BRS vs Bandi Sanjay MLAs, SIM-binding (conflicting DoT reports 10/12 Dec), Paul Martin death (search returned no news page), many single-source Sakshi/Andhra Jyothy/Eenadu district items. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7603,6 +7603,36 @@
    "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88",
    "d": "2026-12-14",
    "w": "seen"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/indigo-cancels-269-flights-amid-global-microsoft-outage-says-services-stabilising-4253179",
+   "d": "2026-12-14",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-to-distribute-two-sarees-each-to-42752-asha-workers-2013638",
+   "d": "2026-12-14",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/cooperate-with-temporary-nipah-restrictions-toddy-sales-to-resume-soon-health-minister-2013639",
+   "d": "2026-12-14",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/toddy-ban-will-go-after-nipah-clearance-says-health-minister-1151292",
+   "d": "2026-12-14",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-set-to-firmly-oppose-almatti-height-increase-1151282",
+   "d": "2026-12-14",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/tgbie-extends-last-date-for-march-2027-inter-exam-fee-payment-till-december-18-2013070",
+   "d": "2026-12-14",
+   "w": "skip"
   }
  ]
 }
