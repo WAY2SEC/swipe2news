@@ -169,11 +169,16 @@ def check(rec, for_status=None):
     v = rec.get('verification', {})
     if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', v.get('last_checked') or ''): e('verification.last_checked must be YYYY-MM-DD')
     if st in ('approved', 'published'):
-        missing = [k for k, ok in (v.get('checks') or {}).items() if not ok]
+        need = {'sources', 'english_review', 'photos', 'posters'} | (set() if is_ng(rec) else {'telugu_review'})
+        missing = [k for k, ok in (v.get('checks') or {}).items() if not ok] + sorted(need - set((v.get('checks') or {})))
         if missing: e('editorial checks not complete: ' + ', '.join(missing))
         if rec.get('awaiting_review'): e('items still awaiting review – verify, move or delete them first')
     if st == 'published':
-        for lang, g in (rec.get('infographics') or {}).items():
+        need = ['en'] if is_ng(rec) else ['te', 'en']          # Nigeria: English poster only
+        gs = rec.get('infographics') or {}
+        for lang in need:
+            if lang not in gs: e(f'{lang} poster missing from infographics')
+        for lang, g in gs.items():
             if g.get('status') != 'approved' or not (ROOT / g.get('file', '')).exists():
                 e(f'{lang} poster not approved or file missing ({g.get("file")})')
         if not rec.get('hero_photo'): W.append('no hero photograph – the app shows a labelled empty frame')

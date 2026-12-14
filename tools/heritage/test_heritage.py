@@ -138,5 +138,12 @@ c, o = run(t, 'add', 'heritage/_incoming/b.json'); test('Nigeria: duplicate spel
 put(t, 'heritage/_incoming/c.json', ng_record(t, rid='NG-000003', lga='Other LGA'))
 c, o = run(t, 'add', 'heritage/_incoming/c.json'); test('Nigeria: same name in another LGA allowed with warning', c == 0 and 'same-name place' in o, o)
 
+t = sandbox(); r = ng_record(t); r['verification']['checks'] = {'sources': True, 'english_review': True, 'photos': True, 'posters': True}
+r['awaiting_review'] = []; r['infographics'] = {'en': {'file': None, 'status': 'missing'}}; put(t, 'heritage/_incoming/ng.json', r); run(t, 'add', 'heritage/_incoming/ng.json')
+c, o = run(t, 'approve', 'NG-000001', '--by', 'Test Editor')
+test('Nigeria: approval does not need a Telugu review', c == 0, o)
+c, o = run(t, 'publish', 'NG-000001', '--by', 'Test Editor')
+test('Nigeria: publish still blocked until the English poster is approved', c == 1 and 'en poster' in o, o)
+
 print(f'\n{PASS} passed, {FAIL} failed')
 sys.exit(1 if FAIL else 0)
