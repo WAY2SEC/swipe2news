@@ -1,0 +1,187 @@
+[
+ {
+  "check": "IN-te local: no sideways overflow, nothing clipped",
+  "pass": true,
+  "detail": "in-aler-dogs"
+ },
+ {
+  "check": "IN-te local: headline ≤2 lines at default size",
+  "pass": true,
+  "detail": "2 lines, 5 words"
+ },
+ {
+  "check": "IN-te local: summary 25–40 words, ~4–6 lines",
+  "pass": true,
+  "detail": "28 words, 6 lines"
+ },
+ {
+  "check": "IN-te national: no sideways overflow, nothing clipped",
+  "pass": true,
+  "detail": "in-modi-pichai"
+ },
+ {
+  "check": "IN-te national: headline ≤2 lines at default size",
+  "pass": true,
+  "detail": "2 lines, 8 words"
+ },
+ {
+  "check": "IN-te national: summary 25–40 words, ~4–6 lines",
+  "pass": true,
+  "detail": "27 words, 6 lines"
+ },
+ {
+  "check": "IN-te world: no sideways overflow, nothing clipped",
+  "pass": true,
+  "detail": "in-oman-ship"
+ },
+ {
+  "check": "IN-te world: headline ≤2 lines at default size",
+  "pass": true,
+  "detail": "2 lines, 8 words"
+ },
+ {
+  "check": "IN-te world: summary 25–40 words, ~4–6 lines",
+  "pass": true,
+  "detail": "26 words, 6 lines"
+ },
+ {
+  "check": "Next / Prev buttons move one story",
+  "pass": true,
+  "detail": "0->1->0"
+ },
+ {
+  "check": "Swipe up moves to next story",
+  "pass": true,
+  "detail": "idx 1"
+ },
+ {
+  "check": "Save stores the story",
+  "pass": true,
+  "detail": "['in-temple-run']"
+ },
+ {
+  "check": "WhatsApp opens wa.me with story link",
+  "pass": true,
+  "detail": "http://localhost:8766/preview/global/index.html?s=in-temple-run&ed=in&lang=te"
+ },
+ {
+  "check": "Action buttons ≥48px tall (thumb reach, bottom of screen)",
+  "pass": true,
+  "detail": "[48, 48, 48, 48, 48]"
+ },
+ {
+  "check": "Resumes last position and shows newer-stories pill",
+  "pass": true,
+  "detail": "[1, 1, '↑ 1 కొత్త వార్తలు']"
+ },
+ {
+  "check": "Newer pill jumps to newest story",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Story Context: changed / why / unknown / source / updated / corrections",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Story Context source link is the published story's real source",
+  "pass": true,
+  "detail": "https://www.youtube.com/@subhashbandela4927"
+ },
+ {
+  "check": "IN-en local: headline 6–10 words, ≤2 lines",
+  "pass": true,
+  "detail": "7 words, 2 lines"
+ },
+ {
+  "check": "IN-en local: summary 35–50 words",
+  "pass": true,
+  "detail": "44 words"
+ },
+ {
+  "check": "IN-en national: headline 6–10 words, ≤2 lines",
+  "pass": true,
+  "detail": "9 words, 2 lines"
+ },
+ {
+  "check": "IN-en national: summary 35–50 words",
+  "pass": true,
+  "detail": "39 words"
+ },
+ {
+  "check": "IN-en world: headline 6–10 words, ≤2 lines",
+  "pass": true,
+  "detail": "9 words, 2 lines"
+ },
+ {
+  "check": "IN-en world: summary 35–50 words",
+  "pass": true,
+  "detail": "37 words"
+ },
+ {
+  "check": "Discover: edition + language chosen separately; Villages in Discover; Jobs → MyFuture",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "NG-en local: headline 6–10 words ≤2 lines, summary 35–50",
+  "pass": true,
+  "detail": "ng-ogba-fire · 9w/2l · 36w"
+ },
+ {
+  "check": "NG-en national: headline 6–10 words ≤2 lines, summary 35–50",
+  "pass": true,
+  "detail": "ng-gas-prices · 9w/2l · 35w"
+ },
+ {
+  "check": "NG-en world: headline 6–10 words ≤2 lines, summary 35–50",
+  "pass": true,
+  "detail": "ng-h2b-visas · 10w/2l · 43w"
+ },
+ {
+  "check": "Lagos reader also sees India home district under Local (tagged)",
+  "pass": true,
+  "detail": "['ng-ogba-fire', 'in-aler-dogs', 'in-temple-run']"
+ },
+ {
+  "check": "Large text (te): font enlarged, full summary kept, card scrolls, no overflow",
+  "pass": true,
+  "detail": "font 20.8px"
+ },
+ {
+  "check": "Large text (en): font enlarged, full summary kept, card scrolls, no overflow",
+  "pass": true,
+  "detail": "font 20.8px"
+ },
+ {
+  "check": "Text-first: zero story-image downloads, cards still complete",
+  "pass": true,
+  "detail": "0 image requests"
+ },
+ {
+  "check": "Deep link ng-h2b-visas opens that story in ng/en",
+  "pass": true,
+  "detail": "['ng-h2b-visas', 'ng', 'en']"
+ },
+ {
+  "check": "Deep link in-oman-ship opens that story in in/te",
+  "pass": true,
+  "detail": "['in-oman-ship', 'in', 'te']"
+ },
+ {
+  "check": "Deep link in-aler-dogs opens that story in in/en",
+  "pass": true,
+  "detail": "['in-aler-dogs', 'in', 'en']"
+ },
+ {
+  "check": "Shared WhatsApp link round-trips to same story + edition",
+  "pass": true,
+  "detail": "http://localhost:8766/preview/global/index.html?s=ng-h2b-visas&ed=ng&lang=en"
+ },
+ {
+  "check": "Live app index.html still loads (unchanged)",
+  "pass": true,
+  "detail": ""
+ }
+]

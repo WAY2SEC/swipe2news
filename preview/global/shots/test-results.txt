@@ -1,0 +1,38 @@
+PASS - IN-te local: no sideways overflow, nothing clipped · in-aler-dogs
+PASS - IN-te local: headline ≤2 lines at default size · 2 lines, 5 words
+PASS - IN-te local: summary 25–40 words, ~4–6 lines · 28 words, 6 lines
+PASS - IN-te national: no sideways overflow, nothing clipped · in-modi-pichai
+PASS - IN-te national: headline ≤2 lines at default size · 2 lines, 8 words
+PASS - IN-te national: summary 25–40 words, ~4–6 lines · 27 words, 6 lines
+PASS - IN-te world: no sideways overflow, nothing clipped · in-oman-ship
+PASS - IN-te world: headline ≤2 lines at default size · 2 lines, 8 words
+PASS - IN-te world: summary 25–40 words, ~4–6 lines · 26 words, 6 lines
+PASS - Next / Prev buttons move one story · 0->1->0
+PASS - Swipe up moves to next story · idx 1
+PASS - Save stores the story · ['in-temple-run']
+PASS - WhatsApp opens wa.me with story link · http://localhost:8766/preview/global/index.html?s=in-temple-run&ed=in&lang=te
+PASS - Action buttons ≥48px tall (thumb reach, bottom of screen) · [48, 48, 48, 48, 48]
+PASS - Resumes last position and shows newer-stories pill · [1, 1, '↑ 1 కొత్త వార్తలు']
+PASS - Newer pill jumps to newest story 
+PASS - Story Context: changed / why / unknown / source / updated / corrections 
+PASS - Story Context source link is the published story's real source · https://www.youtube.com/@subhashbandela4927
+PASS - IN-en local: headline 6–10 words, ≤2 lines · 7 words, 2 lines
+PASS - IN-en local: summary 35–50 words · 44 words
+PASS - IN-en national: headline 6–10 words, ≤2 lines · 9 words, 2 lines
+PASS - IN-en national: summary 35–50 words · 39 words
+PASS - IN-en world: headline 6–10 words, ≤2 lines · 9 words, 2 lines
+PASS - IN-en world: summary 35–50 words · 37 words
+PASS - Discover: edition + language chosen separately; Villages in Discover; Jobs → MyFuture 
+PASS - NG-en local: headline 6–10 words ≤2 lines, summary 35–50 · ng-ogba-fire · 9w/2l · 36w
+PASS - NG-en national: headline 6–10 words ≤2 lines, summary 35–50 · ng-gas-prices · 9w/2l · 35w
+PASS - NG-en world: headline 6–10 words ≤2 lines, summary 35–50 · ng-h2b-visas · 10w/2l · 43w
+PASS - Lagos reader also sees India home district under Local (tagged) · ['ng-ogba-fire', 'in-aler-dogs', 'in-temple-run']
+PASS - Large text (te): font enlarged, full summary kept, card scrolls, no overflow · font 20.8px
+PASS - Large text (en): font enlarged, full summary kept, card scrolls, no overflow · font 20.8px
+PASS - Text-first: zero story-image downloads, cards still complete · 0 image requests
+PASS - Deep link ng-h2b-visas opens that story in ng/en · ['ng-h2b-visas', 'ng', 'en']
+PASS - Deep link in-oman-ship opens that story in in/te · ['in-oman-ship', 'in', 'te']
+PASS - Deep link in-aler-dogs opens that story in in/en · ['in-aler-dogs', 'in', 'en']
+PASS - Shared WhatsApp link round-trips to same story + edition · http://localhost:8766/preview/global/index.html?s=ng-h2b-visas&ed=ng&lang=en
+PASS - Live app index.html still loads (unchanged) 
+37/37 checks passed

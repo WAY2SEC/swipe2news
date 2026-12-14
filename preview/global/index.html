@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Swipe2News™ – global preview (demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@500;700&display=swap">
+<style>
+/* PREVIEW ONLY – owner 15 Dec 2026. Not linked from the live app; the locked News Card Design System in /index.html is untouched. */
+:root{--plum:#4A0E3F;--plum-d:#2A0A24;--apricot:#F5A23A;--ivory:#FFFDF5;--ivory-2:#F6EFE3;--ink:#2B1A27;--muted:#6B5A66;--line:#E7DCCB;
+  --fs:16px; --lat:'Outfit','Noto Sans Devanagari',system-ui,sans-serif; --te:'Noto Sans Telugu','Outfit','Noto Sans Devanagari',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:var(--fs)}
+body{background:var(--ivory);color:var(--ink);font-family:var(--lat);height:100dvh;overflow:hidden;-webkit-tap-highlight-color:transparent}
+body.l-te{font-family:var(--te)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:var(--plum)}
+.app{display:flex;flex-direction:column;height:100dvh;max-width:480px;margin:0 auto;background:var(--ivory);position:relative}
+/* top */
+.top{display:flex;align-items:center;gap:.5rem;padding:.55rem .75rem .35rem;flex:0 0 auto}
+.wm{display:flex;align-items:flex-start;height:1.6rem}.wm img{height:100%;width:auto}.wm sup{font:700 .55rem var(--lat);color:var(--plum);margin-left:1px}
+.ed{margin-left:auto;display:flex;align-items:center;gap:.3rem;border:1.5px solid var(--plum);border-radius:999px;padding:.22rem .6rem;font-weight:700;font-size:.78rem;color:var(--plum);white-space:nowrap}
+.demo{background:var(--apricot);color:var(--plum-d);font:800 .68rem var(--lat);letter-spacing:.04em;text-align:center;padding:.2rem .5rem}
+/* tabs */
+.tabs{display:flex;gap:.4rem;padding:.45rem .75rem;flex:0 0 auto}
+.tab{flex:1;border-radius:999px;padding:.42rem .2rem;font-weight:700;font-size:.85rem;background:var(--ivory-2);color:var(--muted);border:1.5px solid transparent}
+.tab[aria-selected=true]{background:var(--plum);color:#fff}
+/* card */
+.stage{flex:1 1 auto;min-height:0;padding:0 .75rem;position:relative}
+.card{height:100%;background:#fff;border-radius:18px;box-shadow:0 2px 12px rgba(74,14,63,.10);overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
+.media{position:relative;aspect-ratio:3/2;flex:0 0 auto;background:var(--plum);overflow:hidden;border-radius:18px 18px 0 0}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.media .cr{position:absolute;left:.5rem;bottom:.45rem;background:rgba(0,0,0,.55);color:#fff;font-size:.68rem;padding:.12rem .45rem;border-radius:6px}
+.media.noimg{aspect-ratio:auto;padding:.9rem 1rem;background:linear-gradient(135deg,var(--plum),var(--plum-d))}
+.media.noimg .cr{display:none}
+.catpill{display:inline-block;background:var(--plum);color:#fff;font-weight:700;font-size:.74rem;padding:.18rem .6rem;border-radius:999px;border:1.5px solid var(--apricot)}
+.media .catpill{position:absolute;left:.6rem;top:.6rem}
+.media.noimg .catpill{position:static}
+.media.nopic .catpill{align-self:flex-start}
+.media.nopic{aspect-ratio:3/2;display:flex;flex-direction:column;justify-content:space-between;padding:1rem}
+.media.nopic .np-place{font-weight:800;font-size:1.9rem;line-height:1.15;color:#fff}
+body.l-te .media.nopic .np-place{font-size:1.7rem}
+.media.nopic .np-wm{position:static;width:42%;height:auto;opacity:.9;align-self:flex-end}
+.body{padding:.75rem 1rem .5rem;display:flex;flex-direction:column;gap:.45rem;flex:1 0 auto}
+.h{font-weight:800;font-size:1.32rem;line-height:1.3;color:var(--plum)}
+body.l-te .h{font-size:1.28rem;line-height:1.45}
+.meta{font-size:.74rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.15rem .5rem}
+.meta .home{color:var(--plum);font-weight:700}
+.p{font-size:1rem;line-height:1.55}
+body.l-te .p{font-size:1rem;line-height:1.75}
+.ctxbtn{align-self:flex-start;margin-top:.2rem;border:1.5px solid var(--plum);color:var(--plum);border-radius:999px;padding:.35rem .8rem;font-weight:700;font-size:.82rem}
+.newer{position:absolute;left:50%;transform:translateX(-50%);top:.5rem;z-index:3;background:var(--apricot);color:var(--plum-d);font-weight:800;font-size:.8rem;border-radius:999px;padding:.35rem .85rem;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.count{position:absolute;right:1.35rem;top:.6rem;z-index:2;background:rgba(0,0,0,.55);color:#fff;font:700 .7rem var(--lat);padding:.12rem .45rem;border-radius:999px}
+body.textfirst .count{top:.7rem}
+/* actions */
+.actions{display:flex;align-items:stretch;gap:.35rem;padding:.5rem .75rem;flex:0 0 auto}
+.act{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.05rem;min-height:48px;border-radius:12px;background:var(--ivory-2);color:var(--plum);font-weight:700;font-size:.68rem}
+.act .i{font-size:1.15rem;line-height:1}
+.act.nav{flex:.8;background:#fff;border:1.5px solid var(--line)}
+.act.wa{background:#1FAF55;color:#fff;flex:1.3}
+.act span:last-child{max-width:100%;overflow-wrap:anywhere;text-align:center}
+.act[aria-pressed=true]{background:var(--plum);color:#fff}
+.act:disabled{opacity:.35}
+/* bottom nav */
+.nav{display:flex;border-top:1px solid var(--line);background:#fff;flex:0 0 auto}
+.nb{flex:1;padding:.4rem 0 .5rem;display:flex;flex-direction:column;align-items:center;font-size:.68rem;font-weight:700;color:var(--muted);min-height:52px;justify-content:center}
+.nb .i{font-size:1.15rem}.nb[aria-current=page]{color:var(--plum)}
+/* screens */
+.screen{display:none;flex:1 1 auto;min-height:0;overflow-y:auto;padding:.6rem .9rem 1rem}
+.screen.on{display:block}
+#home.on{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.sec{background:#fff;border-radius:14px;padding:.8rem .9rem;margin-bottom:.7rem;box-shadow:0 1px 6px rgba(74,14,63,.06)}
+.sec h2{font-size:.95rem;color:var(--plum);margin-bottom:.45rem}
+.sec p.note{font-size:.76rem;color:var(--muted);margin-top:.35rem;line-height:1.45}
+.seg{display:flex;flex-wrap:wrap;gap:.4rem}
+.seg button{border:1.5px solid var(--plum);border-radius:999px;padding:.32rem .75rem;font-weight:700;font-size:.82rem;color:var(--plum)}
+.seg button[aria-pressed=true]{background:var(--plum);color:#fff}
+.seg button:disabled{opacity:.4;border-style:dashed}
+.row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.35rem 0;font-size:.88rem}
+.tile{display:flex;align-items:center;gap:.7rem;padding:.55rem 0;border-top:1px solid var(--line);font-size:.9rem}
+.tile:first-of-type{border-top:0}
+.tile .i{font-size:1.3rem;width:2rem;text-align:center}.tile small{display:block;color:var(--muted);font-size:.74rem}
+.sw{width:2.6rem;height:1.5rem;border-radius:999px;background:var(--line);position:relative;flex:0 0 auto}
+.sw::after{content:"";position:absolute;top:.15rem;left:.15rem;width:1.2rem;height:1.2rem;border-radius:50%;background:#fff;transition:.15s}
+.sw[aria-checked=true]{background:var(--plum)}.sw[aria-checked=true]::after{left:1.25rem}
+h1.title{font-size:1.15rem;color:var(--plum);margin:.2rem 0 .6rem}
+/* story context sheet */
+.sheet{position:absolute;inset:0;z-index:20;display:none;flex-direction:column;background:rgba(42,10,36,.45)}
+.sheet.on{display:flex}
+.sheet .panel{margin-top:auto;background:var(--ivory);border-radius:20px 20px 0 0;max-height:88%;overflow-y:auto;padding:.5rem 1rem 1.2rem}
+.grab{width:2.6rem;height:.3rem;border-radius:9px;background:var(--line);margin:.2rem auto .6rem}
+.sheet h3{font-size:.82rem;color:var(--plum);text-transform:uppercase;letter-spacing:.04em;margin:.8rem 0 .25rem}
+body.l-te .sheet h3{text-transform:none;letter-spacing:0;font-size:.9rem}
+.sheet .sh{font-weight:800;color:var(--plum);font-size:1.1rem;line-height:1.35}
+.sheet p,.sheet li{font-size:.92rem;line-height:1.6}
+.sheet .unk{background:#FFF4E0;border-left:4px solid var(--apricot);padding:.45rem .6rem;border-radius:8px}
+.sheet .srcbox{background:#fff;border-radius:12px;padding:.6rem .75rem;font-size:.85rem;line-height:1.6}
+.close{position:sticky;top:0;float:right;font-size:1.3rem;color:var(--plum);padding:.2rem .4rem}
+.toast{position:absolute;left:50%;bottom:7.5rem;transform:translateX(-50%);background:var(--plum-d);color:#fff;font-size:.8rem;padding:.4rem .8rem;border-radius:999px;display:none;z-index:30}
+body.textfirst .media:not(.noimg) img,body.textfirst .media:not(.noimg) .cr{display:none}
+body.textfirst .media:not(.noimg){aspect-ratio:auto;padding:.9rem 1rem;background:linear-gradient(135deg,var(--plum),var(--plum-d))}
+body.textfirst .media .catpill{position:static}
+</style>
+</head>
+<body class="l-te">
+<div class="app" id="app">
+  <div class="demo" id="demoBar"></div>
+  <header class="top">
+    <a class="wm" href="#" aria-label="Swipe2News"><img src="../../brand/swipe2news-wordmark.svg" alt="swipe2news"><sup>™</sup></a>
+    <button class="ed" id="edBtn" aria-label="Edition and language"></button>
+  </header>
+
+  <!-- HOME -->
+  <section class="screen on" id="home" aria-label="Home">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="stage" id="stage"></div>
+    <div class="actions" id="actions">
+      <button class="act nav" id="prev"><span class="i">‹</span><span data-t="prev"></span></button>
+      <button class="act" id="listen" aria-pressed="false"><span class="i">🔊</span><span data-t="listen"></span></button>
+      <button class="act" id="save" aria-pressed="false"><span class="i">🔖</span><span data-t="save"></span></button>
+      <button class="act wa" id="wa"><span class="i">⇪</span><span>WhatsApp</span></button>
+      <button class="act nav" id="next"><span class="i">›</span><span data-t="next"></span></button>
+    </div>
+  </section>
+
+  <!-- DISCOVER -->
+  <section class="screen" id="discover" aria-label="Discover"></section>
+  <!-- MYFUTURE -->
+  <section class="screen" id="myfuture" aria-label="MyFuture"></section>
+  <!-- SAVED -->
+  <section class="screen" id="saved" aria-label="Saved"></section>
+
+  <nav class="nav" id="nav">
+    <button class="nb" data-go="home"><span class="i">🏠</span><span data-t="home"></span></button>
+    <button class="nb" data-go="discover"><span class="i">🧭</span><span data-t="discover"></span></button>
+    <button class="nb" data-go="myfuture"><span class="i">🎯</span><span>MyFuture</span></button>
+    <button class="nb" data-go="saved"><span class="i">🔖</span><span data-t="saved"></span></button>
+  </nav>
+
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="ctxTitle"><div class="panel" id="panel"></div></div>
+  <div class="toast" id="toast"></div>
+</div>
+
+<script src="demo-stories.js"></script>
+<script>
+(function(){
+'use strict';
+const D = window.S2N_DEMO;
+const LS = {get(k,d){try{const v=localStorage.getItem('s2nG.'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},
+            set(k,v){try{localStorage.setItem('s2nG.'+k,JSON.stringify(v));}catch(e){}}};
+const T = {
+  te:{local:'స్థానికం',national:'జాతీయం',world:'ప్రపంచం',prev:'వెనుక',next:'తర్వాత',listen:'వినండి',stop:'ఆపు',save:'సేవ్',saved:'సేవ్ చేసినవి',
+      home:'హోమ్',discover:'డిస్కవర్',ctx:'ⓘ కథ నేపథ్యం',newer:n=>`↑ ${n} కొత్త వార్తలు`,
+      changed:'ఏం మారింది',why:'ఎందుకు ముఖ్యం',unknown:'ఇంకా తెలియనిది',source:'అసలు మూలం',updated:'చివరి అప్‌డేట్',corr:'సవరణలు',
+      nocorr:'ఈ వార్తకు సవరణలు లేవు.',also:'ఇతర మూలాలు',ai:'AI చిత్రణ',homeTag:'🏠 సొంత జిల్లా',end:'ఈ విభాగంలో అన్ని వార్తలూ చూశారు ✅',
+      demo:'డెమో · నమూనా వార్తలు · లైవ్ కాదు',copied:'లింక్ సిద్ధం',savedT:'సేవ్ అయింది',none:'ఇంకా ఏమీ సేవ్ చేయలేదు.'},
+  en:{local:'Local',national:'National',world:'World',prev:'Prev',next:'Next',listen:'Listen',stop:'Stop',save:'Save',saved:'Saved',
+      home:'Home',discover:'Discover',ctx:'ⓘ Story Context',newer:n=>`↑ ${n} newer ${n===1?'story':'stories'}`,
+      changed:'What changed',why:'Why it matters',unknown:'Still unknown',source:'Original source',updated:'Last updated',corr:'Corrections',
+      nocorr:'No corrections to this story.',also:'Also reported by',ai:'AI Illustration',homeTag:'🏠 Home district',end:"You're up to date in this section ✅",
+      demo:'DEMO · sample stories · not live',copied:'Link ready',savedT:'Saved',none:'Nothing saved yet.'}
+};
+const ED = {in:{flag:'🇮🇳',name:{te:'భారత్',en:'India'},langs:['te','en','hi'],tz:'Asia/Kolkata'},
+            ng:{flag:'🇳🇬',name:{te:'నైజీరియా',en:'Nigeria'},langs:['en'],tz:'Africa/Lagos'}};
+const DISTRICTS = [{id:'yadadri',te:'యాదాద్రి భువనగిరి (ఆలేరు)',en:'Yadadri Bhuvanagiri (Aler)'}];
+
+/* ---- state: edition + language are independent; never switched by GPS ---- */
+const q = new URLSearchParams(location.search);
+const st = {
+  ed: LS.get('ed','in'), lang: LS.get('lang','te'), tab: LS.get('tab','local'),
+  home: LS.get('home','yadadri'),            // India home district followed from any edition
+  textFirst: LS.get('textFirst',false), size: LS.get('size',1), saved: LS.get('saved',[])
+};
+if (q.get('ed') && ED[q.get('ed')]) st.ed = q.get('ed');
+if (q.get('lang')) st.lang = q.get('lang');
+if (!ED[st.ed].langs.includes(st.lang) || st.lang==='hi') st.lang = ED[st.ed].langs.includes('te') && st.lang!=='en' ? 'te' : 'en';
+let deep = q.get('s');
+
+const $ = s => document.querySelector(s);
+const t = k => T[st.lang][k];
+const txt = s => s[st.lang] || s.en;
+
+function storiesFor(tab){
+  let list = D[st.ed].filter(s => s.tab === tab);
+  // Lagos reader who also follows an Indian home district: mix it into Local, clearly tagged
+  if (tab==='local' && st.ed!=='in' && st.home) list = list.concat(D.in.filter(s=>s.tab==='local').map(s=>Object.assign({_home:true},s)));
+  return list.slice().sort((a,b)=> new Date(b.pub) - new Date(a.pub));
+}
+function findStory(id){ for (const ed of Object.keys(D)) { const s=D[ed].find(x=>x.id===id); if (s) return {s,ed}; } return null; }
+
+let list = [], idx = 0, newerCount = 0;
+
+function fmtTime(iso){
+  const d = new Date(iso);
+  const loc = st.lang==='te' ? 'te-IN' : (st.ed==='ng' ? 'en-NG' : 'en-IN');
+  return d.toLocaleString(loc,{day:'numeric',month:'short',hour:'numeric',minute:'2-digit',timeZone:ED[st.ed].tz});
+}
+
+function applyChrome(){
+  document.documentElement.lang = st.lang;
+  document.body.classList.toggle('l-te', st.lang==='te');
+  document.body.classList.toggle('textfirst', !!st.textFirst);
+  document.documentElement.style.setProperty('--fs', (16*st.size)+'px');
+  $('#demoBar').textContent = t('demo');
+  $('#edBtn').textContent = `${ED[st.ed].flag} ${ED[st.ed].name[st.lang]} · ${st.lang==='te'?'తెలుగు':'English'}`;
+  document.querySelectorAll('[data-t]').forEach(el => el.textContent = t(el.dataset.t));
+  $('#tabs').innerHTML = ['local','national','world'].map(k=>`<button class="tab" role="tab" data-tab="${k}" aria-selected="${st.tab===k}">${t(k)}</button>`).join('');
+}
+
+function posKey(){ return `pos.${st.ed}.${st.tab}`; }
+
+function load(){
+  list = storiesFor(st.tab);
+  idx = 0; newerCount = 0;
+  if (deep) {
+    const i = list.findIndex(s=>s.id===deep);
+    if (i>=0) idx = i;
+    deep = null;
+  } else {
+    const saved = LS.get(posKey(), null);              // resume last position…
+    const i = saved ? list.findIndex(s=>s.id===saved) : -1;
+    if (i>0) { idx = i; newerCount = i; }              // …but tell the reader newer stories exist above
+  }
+  render();
+}
+
+function cardHTML(s){
+  const L = txt(s);
+  const cr = s.ai ? t('ai') : (s.imgcr ? txt(s.imgcr) : '');
+  const media = (s.img && !st.textFirst)
+    ? `<div class="media"><img src="${s.img}" alt="" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="catpill">${L.cat}</span>${cr?`<span class="cr">${cr}</span>`:''}</div>`
+    : st.textFirst ? `<div class="media noimg"><span class="catpill">${L.cat}</span></div>`
+    : `<div class="media noimg nopic"><span class="catpill">${L.cat}</span><span class="np-place">${st.lang==='te'&&s.place?s.place:s.placeEn}</span><img class="np-wm" src="../../brand/swipe2news-wordmark-light.svg" alt=""></div>`;
+  const src = st.lang==='te' && s.src ? s.src : s.srcEn;
+  return `${media}<div class="body">
+      <h2 class="h" id="hd">${L.h}</h2>
+      <div class="meta"><span>${src}</span><span>·</span><time datetime="${s.pub}">${fmtTime(s.pub)}</time>${s._home?`<span class="home">${t('homeTag')}</span>`:''}</div>
+      <p class="p">${L.p}</p>
+      <button class="ctxbtn" id="ctxOpen">${t('ctx')}</button>
+    </div>`;
+}
+
+function render(){
+  const stage = $('#stage');
+  if (!list.length){ stage.innerHTML = `<div class="card"><div class="body"><p class="p">${t('end')}</p></div></div>`; updateButtons(); return; }
+  const s = list[idx];
+  stage.innerHTML = `${newerCount?`<button class="newer" id="newer">${t('newer')(newerCount)}</button>`:''}
+    <span class="count">${idx+1}/${list.length}</span>
+    <article class="card" id="card" data-id="${s.id}" data-ed="${s._home?'in':st.ed}" lang="${st.lang}">${cardHTML(s)}</article>`;
+  LS.set(posKey(), s.id);
+  const sv = st.saved.includes(s.id); $('#save').setAttribute('aria-pressed', sv);
+  $('#ctxOpen').onclick = openCtx;
+  if ($('#newer')) $('#newer').onclick = () => { idx = 0; newerCount = 0; render(); };
+  updateButtons(); bindSwipe($('#card'));
+}
+function updateButtons(){ $('#prev').disabled = idx<=0 || !list.length; $('#next').disabled = idx>=list.length-1 || !list.length; }
+function go(d){ const n = idx+d; if (n<0||n>=list.length) return; idx = n; if (idx < newerCount) newerCount = idx; stopSpeech(); render(); }
+
+function bindSwipe(el){
+  let y0=null,x0=null;
+  el.addEventListener('touchstart',e=>{y0=e.touches[0].clientY;x0=e.touches[0].clientX;},{passive:true});
+  el.addEventListener('touchend',e=>{ if(y0==null) return; const dy=e.changedTouches[0].clientY-y0, dx=e.changedTouches[0].clientX-x0;
+    const atTop = el.scrollTop<=0, atBottom = el.scrollTop+el.clientHeight >= el.scrollHeight-2;
+    if (Math.abs(dy)>60 && Math.abs(dy)>Math.abs(dx)) { if (dy<0 && atBottom) go(1); else if (dy>0 && atTop) go(-1); }
+    y0=null; },{passive:true});
+}
+
+/* ---- Listen / Save / WhatsApp ---- */
+let speaking=false;
+function stopSpeech(){ try{ speechSynthesis.cancel(); }catch(e){} speaking=false; $('#listen').setAttribute('aria-pressed','false'); $('#listen span:last-child').textContent=t('listen'); }
+$('#listen').onclick = () => {
+  if (speaking) return stopSpeech();
+  const s = list[idx]; if (!s) return; const L = txt(s);
+  try{ const u = new SpeechSynthesisUtterance(L.h+'. '+L.p); u.lang = st.lang==='te'?'te-IN':(st.ed==='ng'?'en-NG':'en-IN'); u.onend=stopSpeech; speechSynthesis.speak(u);
+       speaking=true; $('#listen').setAttribute('aria-pressed','true'); $('#listen span:last-child').textContent=t('stop'); }catch(e){}
+};
+$('#save').onclick = () => { const s=list[idx]; if(!s) return; const i=st.saved.indexOf(s.id);
+  if(i>=0) st.saved.splice(i,1); else { st.saved.unshift(s.id); toast(t('savedT')); } LS.set('saved',st.saved); render(); };
+function shareUrl(s){ const ed = s._home ? 'in' : st.ed; const lang = ed==='in' ? st.lang : 'en';
+  return `${location.origin}${location.pathname}?s=${encodeURIComponent(s.id)}&ed=${ed}&lang=${lang}`; }
+$('#wa').onclick = () => { const s=list[idx]; if(!s) return; const L=txt(s);
+  const url = shareUrl(s); window.__lastShare = url;
+  const msg = `*${L.h}*\n\n👉 ${url}\n\nSwipe2News – Know More. Scroll Less.`;
+  window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank'); };
+$('#prev').onclick = () => go(-1); $('#next').onclick = () => go(1);
+document.addEventListener('keydown',e=>{ if(!$('#home').classList.contains('on')||$('#sheet').classList.contains('on')) return;
+  if(e.key==='ArrowDown'||e.key==='ArrowRight') go(1); if(e.key==='ArrowUp'||e.key==='ArrowLeft') go(-1); });
+$('#tabs').addEventListener('click',e=>{ const b=e.target.closest('[data-tab]'); if(!b) return; st.tab=b.dataset.tab; LS.set('tab',st.tab); applyChrome(); load(); });
+
+/* ---- Story Context (one tap from every card) ---- */
+function openCtx(){
+  const s = list[idx]; const L = txt(s);
+  const src = st.lang==='te' && s.src ? s.src : s.srcEn;
+  const corr = (s.corrections||[]).length ? `<ul>${s.corrections.map(c=>`<li>${c}</li>`).join('')}</ul>` : `<p>${t('nocorr')}</p>`;
+  $('#panel').innerHTML = `<div class="grab"></div><button class="close" id="ctxClose" aria-label="Close">✕</button>
+    <div class="sh" id="ctxTitle">${L.h}</div>
+    <h3>${t('changed')}</h3><p>${L.changed}</p>
+    <h3>${t('why')}</h3><p>${L.why}</p>
+    ${L.unknown?`<h3>${t('unknown')}</h3><p class="unk">${L.unknown}</p>`:''}
+    <h3>${t('source')}</h3><div class="srcbox">${s.url?`<a href="${s.url}" target="_blank" rel="noopener" id="srcLink">${src} ↗</a>`:src}
+      ${(s.also||[]).length?`<br><span style="color:var(--muted)">${t('also')}:</span> ${s.also.map(a=>`<a href="${a.u}" target="_blank" rel="noopener">${a.n}</a>`).join(', ')}`:''}
+      <br><span style="color:var(--muted)">${t('updated')}:</span> <time datetime="${s.updated}">${fmtTime(s.updated)}</time></div>
+    <h3>${t('corr')}</h3>${corr}`;
+  $('#sheet').classList.add('on'); $('#ctxClose').onclick = closeCtx;
+}
+function closeCtx(){ $('#sheet').classList.remove('on'); }
+$('#sheet').addEventListener('click',e=>{ if(e.target.id==='sheet') closeCtx(); });
+
+/* ---- Discover: edition and language chosen independently ---- */
+function renderDiscover(){
+  const langBtn = (l,label) => `<button data-lang="${l}" aria-pressed="${st.lang===l}" ${ED[st.ed].langs.includes(l)&&l!=='hi'?'':'disabled'}>${label}</button>`;
+  const te = st.lang==='te';
+  $('#discover').innerHTML = `<h1 class="title">${t('discover')}</h1>
+  <div class="sec"><h2>${te?'వార్తల ఎడిషన్':'News edition'}</h2>
+    <div class="seg">${Object.keys(ED).map(k=>`<button data-ed="${k}" aria-pressed="${st.ed===k}">${ED[k].flag} ${ED[k].name[st.lang]}</button>`).join('')}</div>
+    <p class="note">${te?'మీరు ఎంచుకున్న ఎడిషనే ఉంటుంది. మీ లొకేషన్ (GPS) చూసి మేం మార్చం.':'Your edition stays as you set it. We never switch it based on your location (GPS).'}</p></div>
+  <div class="sec"><h2>${te?'చదివే భాష':'Reading language'}</h2>
+    <div class="seg">${langBtn('te','తెలుగు')}${langBtn('en','English')}${langBtn('hi','हिन्दी')}</div>
+    <p class="note">${te?'హిందీ ఈ డెమోలో లేదు. నైజీరియా ఎడిషన్ ఇంగ్లీష్‌లో మాత్రమే.':'Hindi is not in this demo. The Nigeria edition is in English only.'}</p></div>
+  <div class="sec"><h2>${te?'నా ప్రాంతాలు':'My places'}</h2>
+    <div class="row"><span>${te?'సొంత జిల్లా (భారత్)':'Home district (India)'}<br><b>${DISTRICTS[0][st.lang]}</b></span>
+      <button class="sw" role="switch" id="homeSw" aria-checked="${!!st.home}" aria-label="Follow home district"></button></div>
+    <p class="note">${te?'ఏ ఎడిషన్ చదువుతున్నా, సొంత జిల్లా వార్తలు ‘స్థానికం’లో కనిపిస్తాయి.':'Whatever edition you read, your home district appears under Local, tagged 🏠.'}</p></div>
+  <div class="sec"><h2>${te?'అన్వేషించండి':'Explore'}</h2>
+    <div class="tile"><span class="i">🏡</span><span>${te?'గ్రామాలు':'Villages'}<small>${te?'మీ ఊరి చరిత్ర, వివరాలు':'Village histories and local facts'}</small></span></div>
+    <div class="tile"><span class="i">🌾</span><span>${te?'రైతు స్వైప్':'Rythu Swipe'}<small>${te?'మండీ ధరలు, వాతావరణం':'Mandi prices and weather'}</small></span></div>
+    <div class="tile" data-go="myfuture"><span class="i">💼</span><span>${te?'ఉద్యోగాలు → MyFuture':'Jobs → MyFuture'}<small>${te?'ఉద్యోగాలు ఇప్పుడు MyFutureలో ఉన్నాయి':'Jobs now live under MyFuture'}</small></span></div></div>
+  <div class="sec"><h2>${te?'చదవడం':'Reading'}</h2>
+    <div class="row"><span>${te?'అక్షరాల పరిమాణం':'Text size'}</span><div class="seg">${[1,1.15,1.3].map((v,i)=>`<button data-size="${v}" aria-pressed="${st.size===v}">${['A','A+','A++'][i]}</button>`).join('')}</div></div>
+    <div class="row"><span>${te?'టెక్స్ట్ మాత్రమే (చిత్రాలు లేవు, డేటా ఆదా)':'Text-first (no images, saves data)'}</span>
+      <button class="sw" role="switch" id="tfSw" aria-checked="${!!st.textFirst}" aria-label="Text-first mode"></button></div></div>`;
+  const D_ = $('#discover');
+  D_.querySelectorAll('[data-ed]').forEach(b=>b.onclick=()=>{ st.ed=b.dataset.ed; if(!ED[st.ed].langs.includes(st.lang)) st.lang='en'; save(); });
+  D_.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{ st.lang=b.dataset.lang; save(); });
+  D_.querySelectorAll('[data-size]').forEach(b=>b.onclick=()=>{ st.size=+b.dataset.size; save(); });
+  $('#homeSw').onclick=()=>{ st.home = st.home?null:'yadadri'; save(); };
+  $('#tfSw').onclick=()=>{ st.textFirst=!st.textFirst; save(); };
+  D_.querySelectorAll('.tile[data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go));
+}
+function save(){ ['ed','lang','home','textFirst','size'].forEach(k=>LS.set(k,st[k])); applyChrome(); renderDiscover(); load(); }
+
+function renderMyFuture(){
+  const te = st.lang==='te';
+  $('#myfuture').innerHTML = `<h1 class="title">MyFuture</h1>
+   <div class="sec"><h2>💼 ${te?'ఉద్యోగాలు':'Jobs'}</h2><p class="note">${te?'ప్రస్తుత యాప్‌లోని ఉద్యోగాల విభాగం ఇక్కడికి మారుతుంది — జాబితా, బ్యాంక్ లోగోలు, గడువు తేదీలు అలాగే ఉంటాయి. (డెమో: లైవ్ జాబితా ఇక్కడ చూపడం లేదు.)':"The app's existing Jobs section moves here unchanged — listings, bank logos and last dates stay as they are. (Demo: live listings are not shown here.)"}</p></div>`;
+}
+function renderSaved(){
+  const items = st.saved.map(id=>findStory(id)).filter(Boolean);
+  $('#saved').innerHTML = `<h1 class="title">${t('saved')}</h1>` + (items.length ? items.map(({s})=>`<div class="sec"><b>${txt(s).h}</b></div>`).join('') : `<p class="note">${t('none')}</p>`);
+}
+function show(id){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on', s.id===id));
+  document.querySelectorAll('.nb').forEach(b=>b.setAttribute('aria-current', b.dataset.go===id?'page':'false'));
+  if (id==='discover') renderDiscover(); if (id==='myfuture') renderMyFuture(); if (id==='saved') renderSaved();
+  stopSpeech(); closeCtx();
+}
+$('#nav').addEventListener('click',e=>{ const b=e.target.closest('[data-go]'); if(b) show(b.dataset.go); });
+$('#edBtn').onclick = () => show('discover');
+function toast(m){ const x=$('#toast'); x.textContent=m; x.style.display='block'; clearTimeout(toast._t); toast._t=setTimeout(()=>x.style.display='none',1500); }
+
+/* deep link: open the exact story, in its own edition and tab */
+if (q.get('s')) { const f = findStory(q.get('s')); if (f) { st.ed = f.ed; st.tab = f.s.tab; if (!ED[st.ed].langs.includes(st.lang)) st.lang='en'; } }
+applyChrome(); load(); show('home');
+window.__s2n = { st, get current(){ return list[idx]; }, get idx(){ return idx; }, get count(){ return list.length; }, get newer(){ return newerCount; } };
+})();
+</script>
+</body>
+</html>
