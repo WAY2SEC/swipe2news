@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>మన ఊరు · Village Heritage – Swipe2News</title>
+<meta name="description" content="Swipe2News Village Heritage: sourced, bilingual history and culture of villages and towns in Telangana and Andhra Pradesh. Every Village Has a Story.">
+<meta name="theme-color" content="#4A0E3F">
+<link rel="canonical" href="https://swipe2news.com/villages/">
+<link rel="icon" href="../icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#4A0E3F;--plum2:#6A2A5E;--apr:#F5A23A;--bg:#FFFDF5;--sf:#fff;--ink:#202124;--body:#2E2E33;--mute:#5F5A62;--line:#ECE1D7;--tint:#F7EEE3;--ok:#0E7A3E;--wa:#0E7A3E}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans Telugu',Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{max-width:560px;margin:0 auto;min-height:100dvh;padding-bottom:env(safe-area-inset-bottom)}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--plum)}
+:focus-visible{outline:3px solid var(--apr);outline-offset:2px}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:8px 10px 8px 12px;background:var(--sf);border-bottom:1px solid var(--line)}
+header.top .ic{width:36px;height:36px;border-radius:9px}header.top .wm{height:32px;width:auto}header.top .sp{flex:1}
+.ib{min-width:44px;height:44px;border:0;background:none;color:var(--plum);border-radius:12px;display:grid;place-items:center;font-weight:700}
+.draft{background:#fde3bd;color:#5a2a00;font-size:13px;font-weight:700;padding:8px 14px;text-align:center}
+.hero{background:var(--plum);color:#fff;padding:20px 16px 26px;border-radius:0 0 26px 26px;text-align:center}
+.hero .te{font-size:25px;font-weight:700;line-height:1.35}.hero .en{color:var(--apr);font-weight:700;font-size:16px;font-family:Inter,sans-serif}
+.pad{padding:14px}
+.search{width:100%;border:1.5px solid var(--line);background:var(--sf);border-radius:99px;padding:12px 18px;min-height:50px;font-size:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:var(--sf);border-radius:99px;padding:6px 14px;min-height:44px;font-size:14px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+select{width:100%;border:1.5px solid var(--line);background:var(--sf);border-radius:12px;padding:10px;min-height:48px;font-size:16px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+h2{font-size:18px;color:var(--plum);margin:20px 0 8px;line-height:1.35}
+.note{font-size:13px;color:var(--mute);line-height:1.5}
+.card{display:block;width:100%;text-align:left;background:var(--sf);border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 3px #4a0e3f0f;color:inherit;text-decoration:none}
+.vrow{display:flex;gap:12px;align-items:center}
+.thumb{width:64px;height:64px;border-radius:14px;flex:none;background:var(--tint);object-fit:cover;display:grid;place-items:center;color:var(--plum);font-weight:700;font-size:22px}
+.vrow b{font-size:18px;line-height:1.3;display:block}.vrow small{color:var(--mute);font-size:13px;display:block}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--tint);color:var(--plum);font-family:Inter,'Noto Sans Telugu',sans-serif}
+.tag.doc{background:#d6f0df;color:#0b5a2e}.tag.leg{background:#e6e0f6;color:#3d2a7a}.tag.draftt{background:#fde3bd;color:#5a2a00}
+.rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
+.rail>*{scroll-snap-align:start;flex:0 0 82%}
+.story{background:var(--plum);color:#fff;border:0;border-radius:18px;padding:14px;text-align:left;min-height:150px;display:flex;flex-direction:column;gap:6px}
+.story .k{color:var(--apr);font-weight:700;font-size:13px}.story p{margin:0;font-size:15px;line-height:1.55}.story .s{margin-top:auto;font-size:12px;color:#f3dbe9}
+.railnav{display:flex;justify-content:flex-end;gap:6px;margin-top:4px}
+.empty{background:var(--tint);border-radius:16px;padding:16px;text-align:center}
+.btn{background:var(--plum);color:#fff;border:0;border-radius:14px;padding:11px 16px;font-weight:700;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.btn.alt{background:var(--sf);color:var(--plum);border:1.5px solid var(--plum)}.btn.wa{background:var(--wa)}.btn.w{width:100%}
+</style>
+<style>
+.photo{position:relative;aspect-ratio:3/2;background:var(--tint);display:grid;place-items:center;text-align:center;color:var(--mute);font-size:13px;padding:10px}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo .cr{position:absolute;right:8px;bottom:8px;background:#000a;color:#fff;font-size:11px;padding:2px 8px;border-radius:99px}
+.vname{padding:14px 16px 4px}
+.vname .te{font-size:32px;font-weight:700;line-height:1.25;color:var(--plum)}.vname .en{font-size:20px;font-weight:600;font-family:Inter,sans-serif}
+.where{color:var(--mute);font-size:14px}
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:10px 14px}
+.acts button,.acts a{min-height:56px;border:1px solid var(--line);background:var(--sf);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;font-weight:600;color:var(--plum);text-decoration:none}
+.acts .wa{background:var(--wa);border-color:var(--wa);color:#fff}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fact{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.fact span{display:block;font-size:12px;color:var(--mute)}.fact b{font-size:17px;color:var(--plum)}
+.sec{background:var(--sf);border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 0}
+.sec h3{margin:0 0 6px;font-size:16px;color:var(--plum)}
+.item{padding:8px 0;border-top:1px solid var(--line)}.item:first-of-type{border-top:0}
+.item p{margin:4px 0;font-size:16px;line-height:1.65;color:var(--body)}
+.srcl{font-size:12.5px;color:var(--mute)}.srcl a{font-weight:600}
+.tl{border-left:3px solid var(--line);margin-left:6px;padding-left:16px}.tl .e{position:relative;padding:4px 0 12px}
+.tl .e::before{content:"";position:absolute;left:-23.5px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--apr);border:2px solid var(--sf)}
+.tl .e.u::before{background:var(--line)}
+.legend{background:#f4f0fb;border-radius:14px;padding:10px 12px;font-size:13.5px;color:#3d2a7a;margin-bottom:8px}
+.posters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.poster{aspect-ratio:4/5;border:1.5px dashed var(--line);border-radius:14px;background:var(--tint);display:grid;place-items:center;text-align:center;font-size:13px;color:var(--mute);padding:8px;overflow:hidden}
+.poster img{width:100%;height:100%;object-fit:cover}
+button.poster{border-style:solid;border-color:var(--plum)}
+.viewer{position:fixed;inset:0;background:#000;z-index:50;display:flex;flex-direction:column;touch-action:none}
+.viewer .bar{display:flex;gap:6px;justify-content:flex-end;padding:8px;padding-top:max(8px,env(safe-area-inset-top))}
+.viewer .bar button{min-width:48px;min-height:48px;border-radius:24px;border:0;background:#ffffff26;color:#fff;font-size:20px;font-weight:700}
+.viewer .stage{flex:1;overflow:hidden;display:grid;place-items:center}
+.viewer img{max-width:100%;max-height:100%;transform-origin:center center;will-change:transform;user-select:none;-webkit-user-drag:none}
+form label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+form input[type=text],form textarea,form select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;min-height:48px;font-size:16px;background:var(--sf)}
+form textarea{min-height:110px}
+.ck{display:flex;gap:10px;align-items:flex-start;font-weight:500!important;font-size:14px!important}.ck input{width:22px;height:22px;flex:none;margin-top:3px;accent-color:var(--plum)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--plum);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;z-index:60;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90%;text-align:center}#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="../" aria-label="Swipe2News హోమ్"><img class="ic" src="../brand/app-icon-glow-tm-96.png" alt="" width="36" height="36"></a>
+  <img class="wm" src="../brand/wordmark-tagline-88.png" alt="Swipe2News – Know More. Scroll Less." height="32">
+  <span class="sp"></span>
+  <button class="ib" id="langBtn" type="button" aria-label="Switch language / భాష మార్చండి">EN</button>
+</header>
+<div id="app" aria-live="polite"><p class="pad note">లోడ్ అవుతోంది… / Loading…</p></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="pad">Village Heritage needs JavaScript. / ఈ పేజీకి జావాస్క్రిప్ట్ అవసరం.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

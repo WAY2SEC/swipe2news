@@ -1,0 +1,19 @@
+name: Heritage – check records
+# Runs on every change to the Village Heritage library. Blocks a pull request if any record fails
+# (missing sources, duplicates, unverified photo licences, bad ids). Publishes nothing.
+on:
+  pull_request:
+    paths: ['heritage/**', 'tools/heritage/**', 'villages/**']
+  push:
+    branches: [main]
+    paths: ['heritage/**', 'tools/heritage/**']
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate heritage records
+        run: python3 tools/heritage/heritage.py validate
+      - name: Toolkit tests
+        run: python3 tools/heritage/test_heritage.py

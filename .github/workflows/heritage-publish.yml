@@ -1,0 +1,52 @@
+name: Heritage – add, approve or publish a village
+# Owner/editor tool: GitHub → Actions → this workflow → "Run workflow".
+# · add      : moves every file in heritage/_incoming/ into the library as draft/review (daily Heritage Lab drop, 2 a day)
+# · approve  : marks one record approved – only if all editorial checks, sources and photo licences pass
+# · publish  : makes an approved record visible in the app – only if both posters are approved too
+# · withdraw : hides a record from the app, with a reason (history kept)
+# Every action changes only the named record, its index row and its register row. The archive is never rewritten.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to do"
+        type: choice
+        options: [add, approve, publish, withdraw]
+        default: add
+      id:
+        description: "Record id, e.g. TS-000001 (not needed for add)"
+        required: false
+      editor:
+        description: "Your name (recorded on the record)"
+        required: true
+      reason:
+        description: "Only for withdraw: one sentence why"
+        required: false
+concurrency: { group: heritage-edit, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run
+        env: { AC: "${{ inputs.action }}", ID: "${{ inputs.id }}", BY: "${{ inputs.editor }}", RS: "${{ inputs.reason }}" }
+        run: |
+          case "$AC" in
+            add)
+              shopt -s nullglob; files=(heritage/_incoming/*.json)
+              [ ${#files[@]} -eq 0 ] && { echo "Nothing in heritage/_incoming/"; exit 0; }
+              python3 tools/heritage/heritage.py add "${files[@]}"
+              git rm -q "${files[@]}" ;;
+            withdraw) python3 tools/heritage/heritage.py withdraw "$ID" --by "$BY" --reason "$RS" ;;
+            *) python3 tools/heritage/heritage.py "$AC" "$ID" --by "$BY" ;;
+          esac
+          python3 tools/heritage/heritage.py validate
+      - name: Save
+        run: |
+          git config user.name "Swipe2News Bot"; git config user.email news-bot@swipe2news.invalid
+          git add -A heritage
+          git diff --cached --quiet && { echo "nothing changed"; exit 0; }
+          git commit -m "Heritage: ${{ inputs.action }} ${{ inputs.id }} (${{ inputs.editor }})"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

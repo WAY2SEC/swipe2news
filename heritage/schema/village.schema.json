@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://swipe2news.com/heritage/schema/village.schema.json",
+  "title": "Swipe2News heritage record (s2n.heritage.v1)",
+  "description": "Reference for one location profile. tools/heritage/heritage.py enforces these rules plus cross-checks (sources exist, duplicates, photo licences, approval gates).",
+  "type": "object",
+  "required": ["schema", "id", "slug", "status", "version", "names", "admin", "intro", "sources", "verification", "revisions"],
+  "$defs": {
+    "bi": { "type": "object", "required": ["te", "en"], "properties": { "te": { "type": "string", "pattern": "[ఀ-౿]" }, "en": { "type": "string" } } },
+    "srcRefs": { "type": "array", "items": { "type": "string" } },
+    "field": { "type": "object", "properties": { "value": {}, "status": { "enum": ["verified", "secondary", "unverified", "not_verified"] }, "src": { "$ref": "#/$defs/srcRefs" } } },
+    "item": {
+      "type": "object", "required": ["te", "en", "status", "scope", "src"],
+      "properties": {
+        "te": { "type": "string" }, "en": { "type": "string" },
+        "status": { "enum": ["documented", "tradition", "legend", "unverified"] },
+        "scope": { "enum": ["village", "town", "mandal", "district", "state", "nearby"] },
+        "place": { "type": "string" }, "src": { "$ref": "#/$defs/srcRefs" }
+      }
+    }
+  },
+  "properties": {
+    "schema": { "const": "s2n.heritage.v1" },
+    "id": { "type": "string", "pattern": "^(TS|AP)-[0-9]{6}$" },
+    "slug": { "type": "string" },
+    "status": { "enum": ["draft", "review", "approved", "published", "withdrawn"] },
+    "version": { "type": "integer", "minimum": 1 },
+    "names": { "type": "object", "required": ["te", "en"], "properties": { "te": { "type": "string" }, "en": { "type": "string" }, "alt": { "type": "array", "items": { "type": "string" } }, "historical": { "type": "array", "items": { "type": "string" } } } },
+    "admin": {
+      "type": "object", "required": ["state", "district", "mandal", "type", "lgd"],
+      "properties": {
+        "state": { "allOf": [{ "$ref": "#/$defs/bi" }], "properties": { "code": { "enum": ["TS", "AP"] } } },
+        "district": { "$ref": "#/$defs/bi" }, "mandal": { "$ref": "#/$defs/bi" },
+        "type": { "enum": ["revenue_village", "gram_panchayat", "municipality", "municipal_corporation", "census_town", "mandal_hq", "hamlet"] },
+        "lgd": { "type": "object", "properties": { "code": { "type": ["string", "null"], "pattern": "^[0-9]{3,8}$" }, "status": { "type": "string" }, "src": { "$ref": "#/$defs/srcRefs" } } },
+        "census2011": { "type": "object" }
+      }
+    },
+    "pin": { "$ref": "#/$defs/field" }, "geo": { "type": "object" },
+    "population": { "allOf": [{ "$ref": "#/$defs/field" }], "properties": { "year": { "type": "integer" }, "scope": { "type": "string" } } },
+    "area_ha": { "$ref": "#/$defs/field" },
+    "hero_photo": { "type": ["string", "null"], "description": "path under heritage/photographs/, must have a verified entry in credits.json" },
+    "photos": { "type": "array", "items": { "type": "string" } },
+    "intro": { "$ref": "#/$defs/bi" },
+    "history": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "timeline": { "type": "array" },
+    "culture": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "monuments": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "occupations": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "personalities": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "legends": { "type": "array", "items": { "$ref": "#/$defs/item" } },
+    "awaiting_review": { "type": "array", "items": { "$ref": "#/$defs/item" }, "description": "never shown to readers; must be empty before approval" },
+    "nearby": { "type": "array" },
+    "infographics": { "type": "object", "properties": { "te": { "type": "object" }, "en": { "type": "object" } } },
+    "sources": { "type": "array", "items": { "type": "object", "required": ["id", "title", "publisher", "url", "type", "accessed"] } },
+    "verification": { "type": "object", "required": ["last_checked", "checks"] },
+    "revisions": { "type": "array" }
+  }
+}
