@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-14T06:05:00+05:30",
+ "cutoff": "2026-12-14T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-10T21:05:00+05:30/2026-12-10T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 6,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 13:05 IST 10 Dec. Window 21:05-22:05 (no 21:35 state saved, so START = last cutoff 21:05). Feeds 21:17 IST (74/75 ok). add_repo tool not available; used existing clone. Published 6: Hyderabad private tanker registration (Telangana Today 19:20 + Siasat + HMTV, confirmed, late), DRF rescues fawn at Nallagandla Lake (Telangana Today 15:56, single, late), MTAR Rs 1,000 cr Telangana MoU (Business Upturn 21:15 + Sahi, confirmed), Amaravati national archery meet Dec 25-Jan 4 (Deccan Chronicle 21:08 + UNI, confirmed), TIME Person of the Year Dario Amodei (ABC News 21:09, single), Trump to extend China trade truce (AP via TT News 20:28 + AFP via Business Recorder, confirmed). Skipped: Legal Metrology inspector ACB trap Hanumakonda (Deccan Chronicle only opened - single source, sensitive crime), Apple Kukatpally store opening (articles 9 Dec / 10 Dec 11:23 - before lookback), Sagarmala 2.0 (cabinet 9 Dec - old), DHEERA self-defence (pages from Sept/Nov - old). Not found by search: TG groundwater Nov (The Hindu), Khammam/Bhadradri ganja incineration (The Hindu), APPSC hall tickets (The Hindu). District searches: Nalgonda, Guntur/Vijayawada (nothing new). build_previews index.html/en/hi/te/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-10T22:05:00+05:30/2026-12-10T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "05:35 cutoff not used: previous run saved 05:05, so window 05:05-06:05. Lookback from 21:05 IST 13 Dec. Feeds 05:18 IST (75/75 ok). add_repo tool not available; used existing clone. All 10 published from Deccan Chronicle (single, routine, late-found 21:46-00:42): Pendyala lift water 7,000 acres, Siddipet Baddipadaga megalithic traces, Banaganapalle grievance call centre, 17 AP students to NCSC Raipur, Nannaya PG spot admissions Dec 15, Guntur job melas Dec 15/16/30, TG class VI/IX reports on WhatsApp, Swayam AP launch today, Vizag Stone Fest close (2 DC pieces), Kurnool swimmers 17 medals. Duplicates: IKJB Dec 18 deadline, Rs195 cr cyber refunds, Cyberabad cyclothon, Khelo India students, Gadkari Tirupati terminal. Not opened: DC Abids govt school water tankers (RATE_LIMIT; left unseen for retry). Many single-source TG/AP items (Sakshi/Andhra Jyothy district items) left uncovered for next runs. build_previews index/lang/sitemap.xml reverted."
+  },
+  {
+   "window": "2026-12-14T06:05:00+05:30/2026-12-14T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 22:05 IST 13 Dec. Feeds 06:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 1 (sensitive, confirmed: The Federal/PTI + ThePrint + Daily Jagran): Asansol Chinakuri No.3 colliery blast, 2 dead per ECL CMD, 48 feared trapped (outlets differ: 1 dead/42 trapped). Skipped as old (search found earlier-dated pages): Nipah 7th case (ANI 12 Dec), JSW Ramayapatnam port LoA (9-11 Dec), Chittoor elephant aid (DC 3 Dec), Vizag data-centre water (DC 12 Dec). Duplicates: Prakash Raj Kothagudem case (development 'salvo at Revanth' Hans 05:32 not added), colleges shut over fee reimbursement. Not opened: Hormuz five-tankers mines (fetched pages were Nov/Dec 6 incidents, current Hindu item not found), Paul Martin death, Samagra Shiksha job mela, TTD Chennai panel, Davos Jan 18, ASR tribal couple killing (single TOI, sensitive), Laxman cycle rally, AI resilience conference, 1971 veterans, many Sakshi/Andhra Jyothy district items (search did not surface them). District searches returned only tag pages. build_previews index/lang/sitemap.xml reverted."
   }
  ],
  "seen": [
@@ -7498,6 +7498,36 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb2FJN1dmcUhoRVB0VzFhZjd3b3FzTnc1WG1pSTZyT09zRkRlUEc5a1pOZzZyZmZvakZLSzNSSFplc0hGYnk1MjdESTVCMkdaSHRaWW1IYzVVS1RvUmVoOF83ZWp2aXhzdUo4SUVUM1hVQUZ2eFkxZ2dYZ2VHNnd4UXg5N3Q3YkJXYVpSQnB1RVdLckZ2SlI0dGMwSzZFQlVZQk90RVRnTU1WcU9PLTI4emczSHhMdW1pWGt1bl9id3IzVks4SG5jQXh1bWVYRFJj0gHWAUFVX3lxTE55LUQ2VDEyTkJhck93VC1qZm5fUVluTFhUTUVsMGJOekYtVmFsY0c0ZjBDTkJPdkxWNjZuWnpYUUN6eGMtOEtEcjFqR1BVaVF5blo3YVNTUE8zZXRqQ0gxZ05vZmFHeXU3a1dxaWxUV1p0dDUyeUVVckJHcVU5WUxvZlNNb0phWGMwVC14bGdHQ2pPbGQweWZDUnl0NjI5aWNEQmhsNHBoQnpOaURkVGFkZHBfWjEwN09ZbVlZQWFTOERxc3VQQ3hMazFGejNxRm51YmVWd1E?oc=5",
    "d": "2026-12-14",
    "w": "duplicate"
+  },
+  {
+   "url": "https://thefederal.com/category/states/east/west-bengal/bengal-coal-mine-blast-kills-2-48-feared-trapped-as-rescue-intensifies-266085",
+   "d": "2026-12-14",
+   "w": "pub"
+  },
+  {
+   "url": "https://theprint.in/india/1-worker-dead-48-feared-trapped-after-blast-at-coal-mine-in-bengal/3125663/",
+   "d": "2026-12-14",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.aninews.in/news/national/general-news/telangana-reports-one-new-nipah-virus-case-total-tally-reaches-720261212211219/",
+   "d": "2026-12-14",
+   "w": "old"
+  },
+  {
+   "url": "https://freepressjournal.in/business/jsw-infrastructure-wins-ramayapatnam-port-concession-1500-crore-premium-marks-andhra-pradesh-entry",
+   "d": "2026-12-14",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-announces-rs-10-lakh-aid-for-kin-of-farmer-killed-in-elephant-attack-2010351",
+   "d": "2026-12-14",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/jal-biradari-flags-water-biodiversity-risks-of-vizag-data-centres-2013095",
+   "d": "2026-12-14",
+   "w": "old"
   }
  ]
 }
