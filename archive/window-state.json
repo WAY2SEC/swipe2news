@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T07:05:00+05:30",
+ "cutoff": "2026-12-15T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-11T22:05:00+05:30/2026-12-11T23:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 6,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 14:05 IST. Feeds 22:13 IST (76 ok); 3,099 uncovered events (1,126 TG/AP). add_repo tool not available; used existing clone. Published 6: Revanth KIYG Olympic medals speech (DC 21:55 + UNI, confirmed), HYDRAA step wells (DC 21:34), Polavaram R&R March 2027 deadline (DC 22:03), Hyderabad 20C day-night gap (Telangana Today 15:48, late), Naidu solar homes/farms (UNI 22:34), Azharuddin Christmas review (INDToday 21:03). Old: AP Rs 185 cr AYUSH (Aug), TG 4,131 pre-primary schools (2,769 approved in May), VIMS Nipah ward (Hans 01:37 11 Dec), Singareni mines rescue medals (6 Dec card). Duplicates/follow-ups: Nipah 78 staff isolation (09:44), Nipah health bulletin. Not updated: Zaporizhzhia toll now 25 (FMT fetch failed). Skipped: Modi Toronto visit (no dated arrival report fetched). build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
-  },
   {
    "window": "2026-12-11T23:05:00+05:30/2026-12-12T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 1,
    "gaps": "Lookback from 22:05 IST 14 Dec. Feeds 06:19 IST (74/75 ok). add_repo tool not available; used existing clone. Published 3 new: Jagan on police age limit (Hans India 05:41 + ThePrint/PTI; sensitive party claim, lbl claim), APSRTC 3,000 AC e/CNG buses by Dec 2027 (DC + South First + Hans), ASR tops JSJB water awards / dashboard, Adilabad 3rd (DC + Hans). Updated 14 Dec trade card (_sid 102fpit) with India-US interim deal signing (Asianet/ANI 03:30; tariff details differ across reports). Duplicates/old: Nipah 7th case (12 Dec), Toshiba Rs 737 cr MoU (12 Dec), drought aid (14 Dec card). Skipped old: KL Rahul DC captain (Asianet 10 Dec; Namasthe 15 Dec page not opened). Review: Raoni dies at 94 (NPR robots refused, UPI client error). 8 district searches (Nalgonda, Khammam, Nizamabad, Guntur, Tirupati, Warangal, Kurnool, Visakhapatnam) returned only tag pages. Not reached (capacity): ~800 uncovered feed events incl. Mancherial Prajavani, Tiruchanur Panchami theertham, Kakinada soldier remains, Musi water for Suryapet farmers, Nandi award Pattikonda. index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-15T07:05:00+05:30/2026-12-15T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 23:05 IST 14 Dec. Feeds 07:14 IST (75/77 ok); feeds read via gh api (git fetch timed out). add_repo tool not available; used existing clone. Published 2: Warangal dense fog (V6 Velugu 07:04, single), Siddipet (Bejjanki) man found dead in US (AP7AM 06:42 + BIG TV + WIVK; sensitive, not named, cause unknown, canal vs lake differs). Duplicates: graduate MLC enrolment 11.89 lakh (14 Dec card), Chinakuri/Asansol mine blast (14 Dec card). Skipped old: Kuppam elephant (12 Dec), APPCB Vizag fines (11 Dec), AP panchayat Rs 992 cr (11 Dec), Riyadh blasts (Sep/Nov pages), Assembly Dec 27-28 (2025 page), Siddipet 2024 US death page. Not opened (no fetchable match): TG Assembly Dec 21-24 (News18), Centre Rs 21,000 cr borrowing (TOI), AP panchayats Rs 690 cr (Samayam/AJ), Anakapalli Rs 1.03 lakh cr data centres (Eenadu/AJ), G20 Europe-Putin (Guardian/AP), HC steel unit PIL (TOI). District searches: Nalgonda, Khammam, Srikakulam returned only tag pages (fewer than 8). index/lang/sitemap.xml from build_previews reverted."
   }
  ],
  "seen": [
@@ -6988,6 +6988,56 @@
    "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
    "d": "2026-12-15",
    "w": "review"
+  },
+  {
+   "url": "https://www.v6velugu.com/warangal-cold-weather-low-degrees-temparature-record-",
+   "d": "2026-12-15",
+   "w": "p"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890247/oggu-harish-siddipet-youth-found-dead-near-canal-in-usa",
+   "d": "2026-12-15",
+   "w": "p"
+  },
+  {
+   "url": "https://www.bigtvlive.com/telangana/telugu-student-dies-in-america-the-deceased-harish-hailed-from-siddipet-district.html",
+   "d": "2026-12-15",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/over-1189-lakh-graduates-enrol-for-mlc-polls-1151629",
+   "d": "2026-12-15",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/lone-elephant-kills-cattle-herder-in-kuppam-2013382",
+   "d": "2026-12-15",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/appcb-wants-vizag-industries-to-step-up-pollution-control-measures-2013106",
+   "d": "2026-12-15",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/rs-992-cr-deposited-in-panchayat-accounts-dy-cm-pawan-kalyan-2012943",
+   "d": "2026-12-15",
+   "w": "old"
+  },
+  {
+   "url": "https://www.siasat.com/loud-explosions-heard-in-riyadh-city-after-emergency-alerts-3582706/",
+   "d": "2026-12-15",
+   "w": "old"
+  },
+  {
+   "url": "https://newsmeter.in/politics/three-day-telangana-assembly-winter-session-likely-from-dec-27-or-28-seven-bills-to-replace-ordinances-760082",
+   "d": "2026-12-15",
+   "w": "old"
+  },
+  {
+   "url": "https://www.theweek.in/news/india/2026/12/14/west-bengal-coal-mine-explosion-several-feared-trapped.html",
+   "d": "2026-12-15",
+   "w": "dup"
   }
  ]
 }
