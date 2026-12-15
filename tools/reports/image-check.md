@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-15.json
 
-**168 error(s), 6 warning(s)**
+**168 error(s), 7 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-15.json
 
 ## Warnings
 
+- 15.12.2026: e/justice-scales used 2× (no similar picture left in the library – consider adding one)
 - 15.12.2026: e/cyber-fraud-complaint used 2× (no similar picture left in the library – consider adding one)
 - 15.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 15.12.2026: e/protest-dharna-chowk used 2× (no similar picture left in the library – consider adding one)
