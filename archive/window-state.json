@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T19:05:00+05:30",
+ "cutoff": "2026-12-15T19:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T17:05:00+05:30/2026-12-12T17:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 09:05 IST. Feeds 17:12 IST (76/77 ok); 512 uncovered events 13:30-17:35. add_repo tool not available; used existing clone. Published 3: Cameroonian black-money scam arrest (Telangana Today 17:00 + DC + NewsMeter; confirmed; accused not named), Siddipet Nipah suspects negative (DC 15:15 + NewsMeter Telugu; DMHO), APPSC Group-2 deadline to Dec 21 (NT News 16:22, single). Single source opened (not published): Hyderabad Bangladeshi women trafficking (Telangana Today 15:01; ANI refused), Hyderabad cocaine Rs 1.13 cr bust (UNI, paywall, time zone unclear). Not found by search: Konda Surekha meets AICC in-charge (Hans), Tirupati Flamingo Festival Jan 9-10 (The Hindu), MoRTH 2025 road deaths. Sakshi Education refused. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-12T17:35:00+05:30/2026-12-12T18:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 3,
    "gaps": "Lookback from 10:35 IST 15 Dec. Feeds 18:54 IST (74/77 ok). add_repo tool not available; used existing clone. Published 3: Tirumala Srivani darshans cancelled till Dec 17 (10TV 18:32 + Oneindia + Disha), Telangana ASHA pay assurance Rs 9,900 to Rs 12,150 (NTV 18:34 + Andhra Prabha, Vaartha, Disha), France fines Meta EUR 275m (Reuters via Korea Times 17:30 + AFP/Gulf News; late). Single source (not published): Konatham Dileep HC bail (Telangana Today 17:30; V6 not opened), Mancherial Kasipet 5-year-old drowns in well (Telangana Today 18:26; Disha gives different age), KTR denies egg-racket links (IANS/Punjab Kesari 18:34 no timezone; others not opened). Skipped: MONIN Rs 400 cr Sangareddy plant (published 11 Dec). index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-15T19:05:00+05:30/2026-12-15T19:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 4,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 11:05 IST 15 Dec. Feeds 19:12 IST (74/77 ok). add_repo tool not available; used existing clone. Published 4: KTR denies egg racket links (Nation Press/IANS 18:34 + 10TV + Namasthe Telangana; sensitive, claim), Singareni new mines ~6,000 jobs (DC 19:05), Telangana police 108 EVs (NewsMeter 18:58), Russia-Ukraine 3,404 prisoner swap (Irish Times/Bloomberg 11:40 GMT; late). Duplicates: Balanagar Rainbow school boy in pit (on app 12:35), KBR Park/Panjagutta steel flyover (on app 14 Dec). Skipped: China Gansu quake 62 dead (articles opened published 14 Dec 21:42 / 15 Dec 06:05 IST, before lookback); TGSRTC student buses + Guntur DLSA Lok Adalat (The Hindu, not indexed by search, not opened). index/lang/sitemap.xml from build_previews reverted."
   }
  ],
  "seen": [
@@ -7998,6 +7998,56 @@
    "url": "https://www.siasat.com/monin-opens-rs-400-cr-manufacturing-facility-in-sangareddy-3598748/",
    "d": "2026-12-15",
    "w": "2026-12-15T19:05"
+  },
+  {
+   "url": "https://www.nationpress.com/all/ktr-denies-links-to-hyderabad-egg-racket",
+   "d": "15.12.2026",
+   "w": "2026-12-15T19:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/new-coal-blocks-to-create-around-6000-new-jobs-extend-singarenis-life-2014169",
+   "d": "15.12.2026",
+   "w": "2026-12-15T19:35"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/malkajgiri-police-to-go-electric-with-56-vehicles-for-patrolling-781351",
+   "d": "15.12.2026",
+   "w": "2026-12-15T19:35"
+  },
+  {
+   "url": "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/",
+   "d": "15.12.2026",
+   "w": "2026-12-15T19:35"
+  },
+  {
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/boy-found-dead-in-rainwater-pit-on-rainbow-school-premises-case-registered-against-management/article71817702.ece",
+   "d": "15.12.2026",
+   "w": "2026-12-15T19:35"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890323/another-massive-flyover-in-hyderabad-steel-bridge-works-between-panjagutta-and-jubilee-hills-started",
+   "d": "15.12.2026",
+   "w": "2026-12-15T19:35"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1012635/earthquake-in-northwest-china-kills-at-least-62-damages-thousands-of-houses/story/",
+   "d": "15.12.2026",
+   "w": "2026-12-15T19:35"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/tgsrtc-plans-more-buses-on-busy-routes-to-improve-student-access/article71818199.ece",
+   "d": "15.12.2026",
+   "w": "2026-12-15T19:35"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/guntur-dlsa-tops-civil-case-settlements-in-seven-straight-lok-adalats/article71817763.ece",
+   "d": "15.12.2026",
+   "w": "2026-12-15T19:35"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/ktrs-familys-business-links-come-under-scrutiny-in-alleged-egg-trafficking-case/article71817093.ece",
+   "d": "15.12.2026",
+   "w": "2026-12-15T19:35"
   }
  ]
 }
