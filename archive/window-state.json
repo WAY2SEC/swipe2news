@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T13:35:00+05:30",
+ "cutoff": "2026-12-15T14:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T11:35:00+05:30/2026-12-12T12:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 03:35 IST. Feeds 11:44 IST (75/77 ok); 858 uncovered events since 03:35 not in seen (197 TG/AP). add_repo tool not available; used existing clone (fetched origin/main). Web search again indexes few of today's articles. Published 1: TG SAFE suspends licences of 6 spice/ginger-garlic paste units in Hyderabad CURE region (Telangana Today 11:15 + NewsMeter 12:02, confirmed). Duplicates: Alluri/Hukumpeta car crash (card 11 Dec), KIYG opening (cards 11 Dec), RTC driver heart attack (card 11 Dec), Vizag Bay Tech City (cabinet card 10 Dec). Skipped: Reliance $1.77bn KG-D6 settlement (first reported 11 Dec, before lookback). Not found by search: Palnadu tiger kills cow (TOI), Hyderabad ganja peddler cook (Sakshi), Rainbow Hospital fine (NewsMeter), Maharashtra gas leak (Andhra Jyothy), Adilabad RIMS threat call (HMTV), Amaravati-Hyderabad 40 km shorter (ETV/ABP), Jaishankar AI hackathon (TT). No India/world stories this run. build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
-  },
   {
    "window": "2026-12-12T12:05:00+05:30/2026-12-12T12:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 05:05 IST 15 Dec. Feeds 13:16 IST (71/75 ok); 999 uncovered TG/AP events. add_repo tool not available; used existing clone. Published 2: Kamareddy govt gynaecologist suicide (HMTV 12:48 + NewsMeter + BigTV, sensitive, no name/method, helpline added), SC orders AAIB Air India crash report in sealed cover (Business Today 12:53 + Bar and Bench). Duplicate: egg racket KTR allegations (Congress MP / police in HC; CM allegation covered 05:05). Skipped: Kotak outage (began 13-14 Dec, restored 14 Dec per Inc42; Hans 13:08 copy stale), Kuppam elephant deaths (The Hindu only, single source sensitive). Not opened (fetch permission refused): Rahul Gandhi on Trump photo-op (Telangana Today), Siasat cattle-theft gang Kamareddy, Al Jazeera OpenAI voice tool. No district searches this run. index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-15T13:35:00+05:30/2026-12-15T14:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 05:35 IST 15 Dec. Feeds 13:45 IST (76/77 ok); 1080 uncovered TG/AP events. add_repo tool not available; used existing clone. Published 2: SC to expunge Madras HC remarks on Christianity (LiveLaw 11:46 + Bar and Bench + Siasat, sensitive-religion, neutral), Trump 'takes two to tango' on Ukraine at G20 Doral (BBC via The Star 11:48 IST + NewsBytes). Duplicate: Jagan police age limit (covered 07:05). Skipped/old: Telangana Nipah 7th case (12 Dec, ET HealthWorld repost), Guntur job mela (DC 13 Dec), TTD Vaikunta darshan items (DC 7/10 Dec). Not opened (no indexed copy): Markapuram heliport (Samayam/Prime9), Sagar water to Markapuram (ETV Bharat), TG CEO SIR wrap-up (Siasat), Amaravati-Anantapur fog (ETV Bharat), Polavaram tunnel fact-check (Oneindia/Prime9), cattle theft gang (Siasat), NWDA Dec 16 meet (Prabha). District searches: 8 (Khammam, Warangal, Srikakulam, Nizamabad/Siddipet/Medak, Kakinada/Rajahmundry/Eluru, Nalgonda/Suryapet, Anantapur) - only tag pages. index/lang/sitemap.xml from build_previews reverted."
   }
  ],
  "seen": [
@@ -7553,6 +7553,21 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/kuppam-elephant-corridor-under-watch-after-man-animal-co",
    "d": "2026-12-15",
    "w": "2026-12-15T13:35"
+  },
+  {
+   "url": "https://www.livelaw.in/top-stories/supreme-court-churches-council-plea-for-expunction-of-madras-high-court-remarks-on-christianity-conversion-562587",
+   "d": "2026-12-15",
+   "w": "2026-12-15T14:05"
+  },
+  {
+   "url": "https://www.the-star.co.ke/news/world/2026-12-15-trump-says-it-takes-two-to-tango-to-end-war-in-ukraine-after-putin-addresses-g20",
+   "d": "2026-12-15",
+   "w": "2026-12-15T14:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/mega-job-mela-in-guntur-on-dec-15-16-and-30-2013570",
+   "d": "2026-12-15",
+   "w": "2026-12-15T14:05"
   }
  ]
 }
