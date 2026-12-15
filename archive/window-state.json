@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T18:35:00+05:30",
+ "cutoff": "2026-12-15T19:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T16:35:00+05:30/2026-12-12T17:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 2,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 08:35 IST. Feeds 16:11 IST (75/77 ok); 2980 uncovered events in feed. add_repo tool not available; used existing clone. Published 2: Naidu warns husbands of women reps (NTV Telugu 14:00, single), Neredmet woman killed - daughter and man suspected (Andhra Jyothy 12:54 + TV9 + IND Today; confirmed; no names, lbl claim). Duplicate: Haryana Sirsa Nipah alert (already published 11 Dec; today's update minor). Not opened: Prajasakti (robots). Not reached this run: Nellore idol seizure, Nellore sarpanch death, Chaitanyapuri student death (single source NewsMeter), Bangladeshi trafficking, Khelo India Hanumakonda, Hyundai R&D (published 10 Dec - old). build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-12T17:05:00+05:30/2026-12-12T17:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 1,
    "gaps": "Lookback from 10:05 IST 15 Dec. Feeds 18:13 IST but only 10/77 feeds ok (Eenadu, Sakshi, Andhra Jyothy, TV9, NTV, V6, Telangana Today, The Hindu, DC, Siasat, PIB and most district feeds failing). add_repo tool not available; used existing clone. Published 2: Attapur vendor attack 9 held incl 3 juveniles (Telangana Today 16:00 + Siasat 18:06; sensitive-crime, no names; late), Nalgonda Collector urges vegetable farming at Kothapalli, Anumula (HMTV 18:18, single, routine). Duplicates: Medak/Papannapet KGBV food poisoning 70 girls (Siasat 18:10; on app 11:35), tenant farmer ID online registration (The Hindu 17:43; on app 11:35). Review/single source: Suryapet rice mill raid, 6 child workers found (HMTV 17:20; minors, only one outlet). Old (before lookback): Hans India WOFA-2026 Vizag (04:51), Krushi Vaibhav Expo (05:27). Siasat BJP jobs not indexed. index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-15T18:35:00+05:30/2026-12-15T19:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 3,
+   "gaps": "Lookback from 10:35 IST 15 Dec. Feeds 18:54 IST (74/77 ok). add_repo tool not available; used existing clone. Published 3: Tirumala Srivani darshans cancelled till Dec 17 (10TV 18:32 + Oneindia + Disha), Telangana ASHA pay assurance Rs 9,900 to Rs 12,150 (NTV 18:34 + Andhra Prabha, Vaartha, Disha), France fines Meta EUR 275m (Reuters via Korea Times 17:30 + AFP/Gulf News; late). Single source (not published): Konatham Dileep HC bail (Telangana Today 17:30; V6 not opened), Mancherial Kasipet 5-year-old drowns in well (Telangana Today 18:26; Disha gives different age), KTR denies egg-racket links (IANS/Punjab Kesari 18:34 no timezone; others not opened). Skipped: MONIN Rs 400 cr Sangareddy plant (published 11 Dec). index/lang/sitemap.xml from build_previews reverted."
   }
  ],
  "seen": [
@@ -7958,6 +7958,46 @@
    "url": "https://www.siasat.com/telangana-70-girls-hospitalised-after-eating-egg-curry-at-hostel-3601880/",
    "d": "2026-12-15",
    "w": "seen"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/tirumala-darshan-update-srivani-darshans-cancelled-till-december-17-sh-1170126.html",
+   "d": "2026-12-15",
+   "w": "p"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/telangana-asha-workers-salary-hike-rs-12150-assurance-1045382.html",
+   "d": "2026-12-15",
+   "w": "p"
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261215/french-competition-watchdog-fines-meta-29535-mil-for-abusing-position-in-online-ad-market",
+   "d": "2026-12-15",
+   "w": "p"
+  },
+  {
+   "url": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices",
+   "d": "2026-12-15",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/hc-grants-bail-to-konatham-dileep",
+   "d": "2026-12-15",
+   "w": "review"
+  },
+  {
+   "url": "https://telanganatoday.com/five-year-old-boy-drowns-in-well-in-mancherial-district",
+   "d": "2026-12-15",
+   "w": "review"
+  },
+  {
+   "url": "https://english.punjabkesari.com/india/never-indulged-in-unethical-business-says-ktr-amid-allegations-in-oocyte-donation-racket",
+   "d": "2026-12-15",
+   "w": "review"
+  },
+  {
+   "url": "https://www.siasat.com/monin-opens-rs-400-cr-manufacturing-facility-in-sangareddy-3598748/",
+   "d": "2026-12-15",
+   "w": "skip"
   }
  ]
 }
