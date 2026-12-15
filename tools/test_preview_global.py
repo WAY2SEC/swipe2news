@@ -62,7 +62,7 @@ async def main():
         # navigation: Next/Prev buttons + touch swipe
         await pg.click("[data-tab=local]"); i0 = await pg.evaluate("__s2n.idx")
         await pg.click("#next"); i1 = await pg.evaluate("__s2n.idx"); await pg.click("#prev"); i2 = await pg.evaluate("__s2n.idx")
-        await pg.evaluate("""()=>{const c=document.querySelector('#card');const t=(y)=>new Touch({identifier:1,target:c,clientX:180,clientY:y});
+        await pg.evaluate("""()=>{const c=document.querySelector('#card');c.scrollTop=c.scrollHeight;const t=(y)=>new Touch({identifier:1,target:c,clientX:180,clientY:y});
             c.dispatchEvent(new TouchEvent('touchstart',{touches:[t(600)],changedTouches:[t(600)],bubbles:true}));
             c.dispatchEvent(new TouchEvent('touchend',{touches:[],changedTouches:[t(300)],bubbles:true}));}""")
         i3 = await pg.evaluate("__s2n.idx")
@@ -144,7 +144,7 @@ async def main():
         got = await pg.evaluate("[__s2n.current.id, __s2n.st.ed]"); check("Shared WhatsApp link round-trips to same story + edition", got == ["ng-h2b-visas", "ng"], share); await ctx.close()
 
         # 7 existing live app still loads its own navigation (preview did not touch it)
-        ctx, pg, log = await newpage(b, scale=1); await pg.goto("http://localhost:8766/index.html?admin=both")
+        ctx, pg, log = await newpage(b, scale=1); await pg.goto("http://localhost:8766/index.html?build=1&admin=both")
         await pg.wait_for_function("typeof window.cardImage==='function'", timeout=60000)
         check("Live app index.html still loads (unchanged)", True); await ctx.close()
         await b.close()
@@ -152,4 +152,5 @@ async def main():
     ok = sum(r[1] for r in results); print(f"\n{ok}/{len(results)} checks passed")
     json.dump([{"check": n, "pass": o, "detail": d} for n, o, d in results], open(f"{OUT}/results.json", "w"), ensure_ascii=False, indent=1)
 
-asyncio.run(main())
+if __name__ == '__main__':
+    asyncio.run(main())

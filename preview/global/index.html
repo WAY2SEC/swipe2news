@@ -21,7 +21,8 @@ a{color:var(--plum)}
 /* top */
 .top{display:flex;align-items:center;gap:.5rem;padding:.55rem .75rem .35rem;flex:0 0 auto}
 .wm{display:flex;align-items:flex-start;height:1.6rem}.wm img{height:100%;width:auto}.wm sup{font:700 .55rem var(--lat);color:var(--plum);margin-left:1px}
-.ed{margin-left:auto;display:flex;align-items:center;gap:.3rem;border:1.5px solid var(--plum);border-radius:999px;padding:.22rem .6rem;font-weight:700;font-size:.78rem;color:var(--plum);white-space:nowrap}
+.wm{min-width:0;flex:0 1 auto}.wm img{max-width:100%}
+.ed{margin-left:auto;min-width:0;white-space:normal!important;text-align:center;display:flex;align-items:center;gap:.3rem;border:1.5px solid var(--plum);border-radius:999px;padding:.22rem .6rem;font-weight:700;font-size:.78rem;color:var(--plum);white-space:nowrap}
 .demo{background:var(--apricot);color:var(--plum-d);font:800 .68rem var(--lat);letter-spacing:.04em;text-align:center;padding:.2rem .5rem}
 /* tabs */
 .tabs{display:flex;gap:.4rem;padding:.45rem .75rem;flex:0 0 auto}
@@ -102,12 +103,53 @@ body.l-te .sheet h3{text-transform:none;letter-spacing:0;font-size:.9rem}
 body.textfirst .media:not(.noimg) img,body.textfirst .media:not(.noimg) .cr{display:none}
 body.textfirst .media:not(.noimg){aspect-ratio:auto;padding:.9rem 1rem;background:linear-gradient(135deg,var(--plum),var(--plum-d))}
 body.textfirst .media .catpill{position:static}
+
+/* ---- story ring on the logo + Instagram-style viewer (preview 15 Dec 2026) ---- */
+.ring{position:relative;width:2.4rem;height:2.4rem;border-radius:50%;padding:3px;flex:0 0 auto;
+  background:conic-gradient(from 200deg,var(--apricot),#F07A1E,var(--plum),#8E2A7B,var(--apricot));animation:spin 6s linear infinite}
+.ring.seen{background:#CFC3B5;animation:none}
+.ring-in{display:block;width:100%;height:100%;border-radius:50%;background:var(--ivory);padding:2px;animation:spin 6s linear infinite reverse}
+.ring.seen .ring-in{animation:none}
+.ring-in img{width:100%;height:100%;border-radius:50%;display:block}
+.ring-n{position:absolute;right:-4px;top:-3px;min-width:1.1rem;height:1.1rem;border-radius:999px;background:var(--apricot);color:var(--plum-d);font:800 .62rem/1.1rem var(--lat);text-align:center;padding:0 .2rem;border:2px solid var(--ivory)}
+.ring.seen .ring-n{display:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.ring,.ring-in{animation:none}}
+.sv{position:fixed;inset:0;z-index:50;background:#000;display:none;max-width:480px;margin:0 auto}
+.sv.on{display:block}
+.sv-media{position:absolute;inset:0;background:linear-gradient(160deg,var(--plum),var(--plum-d))}
+.sv-media img{width:100%;height:100%;object-fit:cover;display:block}
+.sv-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 40%,rgba(20,4,16,.92) 78%)}
+.sv-bars{position:absolute;left:.6rem;right:.6rem;top:.6rem;display:flex;gap:4px;z-index:3}
+.sv-bars i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden}
+.sv-bars i b{display:block;height:100%;width:0;background:#fff}
+.sv-head{position:absolute;left:.75rem;right:.75rem;top:1.25rem;z-index:3;display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:700;font-size:.85rem}
+.sv-head img{width:2rem;height:2rem;border-radius:50%;border:2px solid var(--apricot)}
+.sv-head small{opacity:.8;font-weight:500}
+.sv-x{margin-left:auto;color:#fff;font-size:1.5rem;padding:.2rem .4rem}
+.sv-body{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:1rem 1.1rem 1.4rem;color:#fff;display:flex;flex-direction:column;gap:.55rem}
+.sv-body .catpill{align-self:flex-start}
+.sv-h{font-weight:800;font-size:1.55rem;line-height:1.3}
+body.l-te .sv-h{line-height:1.45;font-size:1.45rem}
+.sv-p{font-size:.98rem;line-height:1.55;opacity:.95}
+body.l-te .sv-p{line-height:1.7}
+.sv-meta{font-size:.72rem;opacity:.75}
+.sv-cr{position:absolute;right:.6rem;top:4rem;z-index:3;background:rgba(0,0,0,.5);color:#fff;font-size:.65rem;padding:.1rem .4rem;border-radius:5px}
+.sv-acts{display:flex;gap:.5rem;margin-top:.3rem}
+.sv-acts button{flex:1;min-height:46px;border-radius:999px;font-weight:800;font-size:.88rem}
+.sv-read{background:var(--apricot);color:var(--plum-d)}
+.sv-wa{background:#1FAF55;color:#fff;flex:.7!important}
+.sv-tap{position:absolute;top:4.5rem;bottom:9.5rem;z-index:2;width:35%}
+.sv-tap.l{left:0}.sv-tap.r{right:0;width:65%}
+.sv-np{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.5rem;color:#fff}
+.sv-np{padding-bottom:40%}.sv-np b{font-size:2.4rem}.sv-media .sv-np img{width:45%;height:auto;object-fit:contain;opacity:.9}
 </style>
 </head>
 <body class="l-te">
 <div class="app" id="app">
   <div class="demo" id="demoBar"></div>
   <header class="top">
+    <button class="ring" id="ringBtn" aria-label="Today's stories"><span class="ring-in"><img src="../../brand/swipe2news-icon.svg" alt=""></span><span class="ring-n" id="ringN"></span></button>
     <a class="wm" href="#" aria-label="Swipe2News"><img src="../../brand/swipe2news-wordmark.svg" alt="swipe2news"><sup>™</sup></a>
     <button class="ed" id="edBtn" aria-label="Edition and language"></button>
   </header>
@@ -141,6 +183,14 @@ body.textfirst .media .catpill{position:static}
 
   <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="ctxTitle"><div class="panel" id="panel"></div></div>
   <div class="toast" id="toast"></div>
+  <div class="sv" id="sv" role="dialog" aria-label="Stories">
+    <div class="sv-media" id="svMedia"></div>
+    <div class="sv-bars" id="svBars"></div>
+    <div class="sv-head"><img src="../../brand/swipe2news-icon.svg" alt=""><span>swipe2news<br><small id="svWhen"></small></span><button class="sv-x" id="svX" aria-label="Close">✕</button></div>
+    <span class="sv-cr" id="svCr"></span>
+    <button class="sv-tap l" id="svL" aria-label="Previous"></button><button class="sv-tap r" id="svR" aria-label="Next"></button>
+    <div class="sv-body" id="svBody"></div>
+  </div>
 </div>
 
 <script src="demo-stories.js"></script>
@@ -339,7 +389,7 @@ function renderDiscover(){
   $('#tfSw').onclick=()=>{ st.textFirst=!st.textFirst; save(); };
   D_.querySelectorAll('.tile[data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go));
 }
-function save(){ ['ed','lang','home','textFirst','size'].forEach(k=>LS.set(k,st[k])); applyChrome(); renderDiscover(); load(); }
+function save(){ ['ed','lang','home','textFirst','size'].forEach(k=>LS.set(k,st[k])); applyChrome(); renderDiscover(); load(); updateRing(); }
 
 function renderMyFuture(){
   const te = st.lang==='te';
@@ -360,10 +410,59 @@ $('#nav').addEventListener('click',e=>{ const b=e.target.closest('[data-go]'); i
 $('#edBtn').onclick = () => show('discover');
 function toast(m){ const x=$('#toast'); x.textContent=m; x.style.display='block'; clearTimeout(toast._t); toast._t=setTimeout(()=>x.style.display='none',1500); }
 
+
+/* ---- Stories on the logo: today's top stories of the chosen edition, newest first ---- */
+const SV_MS = 6000;
+let sv = {list:[], i:0, t0:0, left:SV_MS, timer:null, paused:false};
+function svStories(){ return D[st.ed].slice().sort((a,b)=>new Date(b.pub)-new Date(a.pub)).slice(0,5); }
+function svSeen(){ return LS.get('svSeen',[]); }
+function updateRing(){
+  const unseen = svStories().filter(s=>!svSeen().includes(s.id)).length;
+  $('#ringBtn').classList.toggle('seen', unseen===0); $('#ringN').textContent = unseen || '';
+}
+function svOpen(){
+  sv.list = svStories(); const seen = svSeen();
+  sv.i = Math.max(0, sv.list.findIndex(s=>!seen.includes(s.id)));
+  $('#svBars').innerHTML = sv.list.map(()=>'<i><b></b></i>').join('');
+  $('#sv').classList.add('on'); stopSpeech(); svShow();
+}
+function svClose(){ clearInterval(sv.timer); $('#sv').classList.remove('on'); updateRing(); }
+function svShow(){
+  const s = sv.list[sv.i]; const L = txt(s);
+  const seen = svSeen(); if(!seen.includes(s.id)){ seen.push(s.id); LS.set('svSeen',seen); }
+  const pic = s.img && !st.textFirst;
+  $('#svMedia').innerHTML = pic ? `<img src="${s.img}" alt="">` : `<div class="sv-np"><b>${st.lang==='te'&&s.place?s.place:s.placeEn}</b><img src="../../brand/swipe2news-wordmark-light.svg" alt=""></div>`;
+  $('#svCr').textContent = pic ? (s.ai ? t('ai') : (s.imgcr ? txt(s.imgcr) : '')) : ''; $('#svCr').style.display = $('#svCr').textContent ? '' : 'none';
+  $('#svWhen').textContent = fmtTime(s.pub);
+  const first = L.p.split(/(?<=[.!?।])\s+/)[0];
+  $('#svBody').innerHTML = `<span class="catpill">${L.cat}</span><div class="sv-h">${L.h}</div><div class="sv-p">${first}</div>
+    <div class="sv-meta">${st.lang==='te'&&s.src?s.src:s.srcEn}</div>
+    <div class="sv-acts"><button class="sv-read" id="svRead">${st.lang==='te'?'పూర్తి వార్త చదవండి':'Read full story'}</button><button class="sv-wa" id="svWa">WhatsApp</button></div>`;
+  $('#svRead').onclick = ()=>{ svClose(); st.tab = s.tab; LS.set('tab',st.tab); deep = s.id; applyChrome(); load(); show('home'); };
+  $('#svWa').onclick = ()=>{ const url=shareUrl(s); window.__lastShare=url; window.open('https://wa.me/?text='+encodeURIComponent(`*${L.h}*\n\n👉 ${url}\n\nSwipe2News – Know More. Scroll Less.`),'_blank'); };
+  [...$('#svBars').children].forEach((b,k)=>b.firstChild.style.width = k<sv.i?'100%':'0%');
+  sv.left = SV_MS; svRun();
+}
+function svRun(){
+  clearInterval(sv.timer); sv.t0 = Date.now(); const bar = $('#svBars').children[sv.i].firstChild; const start = SV_MS - sv.left;
+  sv.timer = setInterval(()=>{ if(sv.paused) return; const el = start + (Date.now()-sv.t0); bar.style.width = Math.min(100, el/SV_MS*100)+'%';
+    if (el >= SV_MS) svStep(1); }, 50);
+}
+function svStep(d){ const n = sv.i + d; if (n<0) { sv.i=0; return svShow(); } if (n>=sv.list.length) return svClose(); sv.i=n; svShow(); }
+function svPause(on){ if(on){ sv.paused=true; sv.left = Math.max(0, sv.left - (Date.now()-sv.t0)); } else { sv.paused=false; svRun(); } }
+$('#ringBtn').onclick = svOpen; $('#svX').onclick = svClose;
+$('#svL').onclick = ()=>svStep(-1); $('#svR').onclick = ()=>svStep(1);
+['#svL','#svR'].forEach(id=>{ const el=$(id); let hold=null;
+  el.addEventListener('pointerdown',()=>{ hold=setTimeout(()=>svPause(true),250); });
+  el.addEventListener('pointerup',e=>{ clearTimeout(hold); if(sv.paused){ svPause(false); e.preventDefault(); e.stopImmediatePropagation(); } }, true); });
+let svY=null; $('#sv').addEventListener('touchstart',e=>svY=e.touches[0].clientY,{passive:true});
+$('#sv').addEventListener('touchend',e=>{ if(svY!=null && e.changedTouches[0].clientY-svY>90) svClose(); svY=null; },{passive:true});
+document.addEventListener('keydown',e=>{ if(!$('#sv').classList.contains('on')) return; if(e.key==='Escape') svClose(); if(e.key==='ArrowRight') svStep(1); if(e.key==='ArrowLeft') svStep(-1); });
+
 /* deep link: open the exact story, in its own edition and tab */
 if (q.get('s')) { const f = findStory(q.get('s')); if (f) { st.ed = f.ed; st.tab = f.s.tab; if (!ED[st.ed].langs.includes(st.lang)) st.lang='en'; } }
-applyChrome(); load(); show('home');
-window.__s2n = { st, get current(){ return list[idx]; }, get idx(){ return idx; }, get count(){ return list.length; }, get newer(){ return newerCount; } };
+applyChrome(); load(); show('home'); updateRing();
+window.__sv = sv; window.__s2n = { st, get current(){ return list[idx]; }, get idx(){ return idx; }, get count(){ return list.length; }, get newer(){ return newerCount; } };
 })();
 </script>
 </body>
