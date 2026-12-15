@@ -177,11 +177,11 @@ Files: news.json, archive/2026-12-15.json
 
 ## Warnings
 
+- 15.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
 - 15.12.2026: e/justice-scales used 2× (no similar picture left in the library – consider adding one)
 - 15.12.2026: e/cyber-fraud-complaint used 2× (no similar picture left in the library – consider adding one)
 - 15.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 15.12.2026: e/protest-dharna-chowk used 2× (no similar picture left in the library – consider adding one)
-- 15.12.2026: e/imports-and-exports used 2× (no similar picture left in the library – consider adding one)
 - 15.12.2026: e/rainwater-harvesting used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
