@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T22:05:00+05:30",
+ "cutoff": "2026-12-15T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T19:35:00+05:30/2026-12-12T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 11:35 IST. Feeds 19:47 IST (77/77 ok); 370 uncovered TG/AP events 11:35-20:05. add_repo tool not available; used existing clone. Search index weak for same-day items. Published 2: Kuppam 3 industrial projects Rs 2,314.5 cr / 3,550 jobs + Rs 550 cr solar plant (The Hindu 19:29/19:55 via KhanList/1News; single), Khelo India TG women beat Kerala 73-47 in basketball (UNI 19:24; single). Not found by search: HYDRAA Khajaguda Rs250 cr park land, Ahobilam Rs25 cr hub, Guntur Lok Adalat 5-decade case, APNGOs OPS demand, degree/PG fee reimbursement dues, TG farmer 50 borewells, NIT Warangal conclave (RatedNews). check_news trim moved Dec-12 stories into archive/2026-12-11.json - reverted; build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-12T20:05:00+05:30/2026-12-12T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 21:05-22:05 (no 21:35 state found; cutoff was 21:05). Lookback from 13:05 IST. Feeds 21:19 IST (74/75 ok). add_repo tool not available; used existing clone. Published 4: Sangareddy/Ismailkhanpet auto crash 3 inter girls dead, 4 injured (Andhra Jyothy 20:38 + TV9 + V6; sensitive-accident, victims not named), KTR & wife legal notices to CM Revanth + 2 media houses, Rs 100 cr suit warning (Hans/IANS 20:51 + DC + TT; sensitive-politics, claim), SC allows boundary wall on 286 disputed acres Kukatpally (LawChakra 20:26 + Law Trend), Ambrane power bank output halted after BIS licence cancellation (Reuters via Deccan Herald 21:42, single, routine business). Duplicate: Medak food poisoning 70 (on app 11:35). Skipped: Araku Ultra (DC/Hindu summary published 12 Dec, old). Not opened (no search-result URL): Hindu trauma care 21 AP hospitals, Hindu red sanders 11 held, Siasat 70 tola gold theft, Siasat Hyderabad water 200 days, Hindu LPG connections resume, Hindu Bhadrachalam Teppotsavam, NDTV Profit NE monsoon deficit. District searches (Nizamabad, Srikakulam, Nellore, Adilabad, Karimnagar, Anantapur, Warangal, Khammam) returned only tag/old pages. index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-15T22:05:00+05:30/2026-12-15T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 5,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 22:05-23:05 (no 22:35 state found; cutoff was 22:05). Lookback from 14:05 IST. Feeds 22:34 IST (77/77 ok). add_repo tool not available; used existing clone. Published 5: Re Sustainability ₹1,100 cr India Circularity Park MoU (DC 22:03 + UNI), HC asks State to consider interim Jangaon Collector (TT 21:43, single, routine court), KIYG Day 5 Telangana 12 medals (Siasat 22:19 + UNI), H-NEW/Sultan Bazar 20 g MDMA, 3 held (TT 20:49 + Siasat 22:29; sensitive-crime, accused not named, outlets differ on value incl. phones), Kheerthi Ganta final WIM norm (TT 22:31, single). Duplicates: Hindu Raikal/Metpalli toddy ban (toddy curbs on app 17:05), KRMB Sagar visit (on app 13:05), Guardian German remigration office (AfD on app 20:05). Skipped: Vizag 52.4% GVA (NewsMeter 10 Dec, old; Hindu not opened), Tirumala VIP break cancellation (search returned only Nov items). Not opened: Hindu LPG new connections resume (only 2012/aggregator pages found), Hindu trauma care 21 AP hospitals, Hindu Nandi Awards annual, Samayam Amaravati ₹750 cr cancer hospital (search gave old items), DC World Bank Amaravati review (search gave old items). District searches (Nizamabad, Kurnool, Khammam, Visakhapatnam, Warangal, Nellore, Adilabad/Mancherial, Guntur/Vijayawada) returned only tag/old pages. index/lang/sitemap.xml from build_previews reverted."
   }
  ],
  "seen": [
@@ -8286,6 +8286,51 @@
   },
   {
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/asr-district-to-host-araku-ultra-from-february",
+   "d": "2026-12-15",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/business/in-other-news/re-sustainability-signs-mou-with-the-govt-of-telangana-for-1100-crore-india-circularity-park-2014241",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/business-economy/business-telngana-res-partnership/278200",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-hc-asks-state-to-appoint-interim-jangaon-collector",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/kiyg-2026-telangana-bags-4-silver-8-bronze-medals-on-day-5-3602082/",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/sports/sports-kiyg-telangana-medals/278475",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/drugs-seized",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-drug-peddlers-consumer-held-rs-2-4l-mdma-seized-3602055/",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-teenager-kheerthi-ganta-moves-closer-to-woman-grandmaster-title",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/regional/andhra-pradesh/rs-138-lakh-crore-in-output-vizag-leads-andhra-districts-in-economic-contribution-781023",
    "d": "2026-12-15",
    "w": "skipped"
   }
