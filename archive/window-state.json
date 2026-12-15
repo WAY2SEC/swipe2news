@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T15:05:00+05:30",
+ "cutoff": "2026-12-15T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T13:05:00+05:30/2026-12-12T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST. Feeds 13:14 IST (77/77 ok); ~1019 uncovered events since 05:05 not in seen (274 TG/AP). add_repo tool not available; used existing clone (up to date with origin/main). Web search again indexed few of today's articles. Published 2: Hayathnagar Netaji Nagar sinkhole on HMWSSB trunk sewer (Telangana Today 13:35, single, routine civic), AP credits Rs 1,111 cr kharif paddy dues (Andhra Pravasi 07:59, single, routine). Skipped (before lookback): Siasat 5 Nipah deaths (9 Dec, already covered), DC/Hans Nipah minister/MLA (8-10 Dec), Siasat Tadbund/Bowenpally graveyards (8 Dec), Hans Saikiran/Etikoppaka handicrafts awards (9-10 Dec), PIB handicrafts awards conferred (11 Dec 17:40). Already covered: Naidu proxy rule, Bay Tech City, Reliance KG, Puri-Tirupati sleeper, NTPC Green 9 GW. Not found by search: Cheriyal nakashi recognition (HMTV/Andhrajyothy today), Owaisi morphed images case (Siasat), 4 drug special courts (Andhrajyothy), Cyberabad 6,263 marital disputes (Hyderabad Mail), Odisha bonded labourers (NIE), Perecherla-Kondamodu road (ETV Bharat), electric sleeper bus (Oneindia), Adilabad library (HMTV). build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
-  },
   {
    "window": "2026-12-12T13:35:00+05:30/2026-12-12T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 06:35 IST 15 Dec. Feeds 14:46 IST (69/77 ok); 1081 uncovered TG/AP events. add_repo tool not available; used existing clone. Published 2: AP SHIGRA AI grievance system + Legal AI Stack app at collectors' meet (Deccan Chronicle PTI 12:28 + Telugu360 + HMTV + South First), MoS Mohol chartered plane emergency landing at Kolhapur (Tribune PTI 12:32, single). Skipped/old: Tirupati professor Guinness heart walk (first published 14 Dec 15:38 Asianet; The Hindu 15 Dec copy not opened), TG constable hall tickets/exam Dec 20 (12 Dec). Not opened (PROVENANCE_REQUIRED/4xx): Siasat dosa shops suspension, Siasat IMA backs PG doctors strike Dec 18, Telangana Today over-speeding 273 deaths + speeding crackdown, ANI/India TV Mohol. No indexed copy: Maharashtra Nipah advisory. District searches: 8 (Adilabad, Karimnagar, Nellore, Kurnool, Mahabubnagar, Vijayawada, Sangareddy, Kadapa) - only tag pages/old items. index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-15T15:05:00+05:30/2026-12-15T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 4,
+   "late": 2,
+   "sensitive": 3,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST 15 Dec. Feeds 15:17 IST (73/75 ok); 1007 uncovered TG/AP events. add_repo tool not available; used existing clone. Published 4: Kamareddy interstate cattle theft gang 7 arrested (HMTV 12:37 + Siasat + Disha, police), Nawabpet tribal couple killed in Pune crash (Telangana Today 14:59 + Disha, no names), Sadasivapet property row bus death (Telangana Today 12:41 + Siasat, claim, accused not named), Haemophilia emicizumab supply stopped since May (Telangana Today 14:42, single, claim; federation's unverified death allegation left out). Skipped: Pace Digitek Coal India BESS (award from 29 Oct), Bengal mine blast (already covered), trade deal/Nandi/Nipah follow-ups (covered). Direct feed URLs refused (PROVENANCE_REQUIRED); only search-result URLs open. No district searches this run (time). index/lang/sitemap.xml and tool-added archive/2026-12-14 change reverted."
   }
  ],
  "seen": [
@@ -7668,6 +7668,41 @@
    "url": "https://hmtvlive.com/telugu-news/amaravathi/cm-chandrababu-naidu-and-pawan-kalyan-launch-legal-ai-stack-app-in-ap-225518",
    "d": "2026-12-15",
    "w": "2026-12-15T15:05"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nizamabad/kamareddy-police-bust-interstate-cattle-theft-gang-7-arrested-225478",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/tribal-couple-killed-in-pune-accident-three-children-orphaned",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/bus-driver-allegedly-runs-over-uncle",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/key-haemophilia-drug-no-longer-free-in-telangana-govt-hospitals",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-police-bust-interstate-cattle-theft-gang-recover-15-cows-3601721/",
+   "d": "2026-12-15",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/property-row-ends-in-death-as-nephews-bus-runs-over-uncle-3601805/",
+   "d": "2026-12-15",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.constructionworld.in/energy-infrastructure/coal-and-mining/coal-india-awards-telangana-bess-project-to-pace-digitek/99604",
+   "d": "2026-12-15",
+   "w": "skip"
   }
  ]
 }
