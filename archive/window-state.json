@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T14:05:00+05:30",
+ "cutoff": "2026-12-15T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T12:05:00+05:30/2026-12-12T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 3,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 04:05 IST. Feeds 12:10 IST (75/77 ok); 921 uncovered events since 04:05 not in seen (249 TG/AP). add_repo tool not available; used existing clone (reset to origin/main). Web search again indexes few of today's articles. Published 3: TG HC lifts stay on POWERGRID Bidar-Kurnool line in Sangareddy (LiveLaw 11:00, single, routine court), consumer commission orders Rainbow Hospital to pay Rs 9.42 lakh (NewsMeter 11:39, single), Chhatrapati Sambhajinagar pharma gas leak kills 5 (NTV 11:27 + V6 12:05, confirmed, sensitive, other state). Duplicates: Nandi awards Dec 14-15 (card 9 Dec). Skipped: Vijayawada book festival (Hans 9 Dec, before lookback). Not found by search: NHAI Narasaraopet-Guntur tenders (GK Today), AP collectors' conference Dec 15-16 (HMTV), New Century Cement AP plant (BigMint), Nellore panchaloha idol six held (DC; sensitive single source anyway). Nipah Haryana/Asifabad items already covered 11 Dec. build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
-  },
   {
    "window": "2026-12-12T12:35:00+05:30/2026-12-12T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 05:35 IST 15 Dec. Feeds 13:45 IST (76/77 ok); 1080 uncovered TG/AP events. add_repo tool not available; used existing clone. Published 2: SC to expunge Madras HC remarks on Christianity (LiveLaw 11:46 + Bar and Bench + Siasat, sensitive-religion, neutral), Trump 'takes two to tango' on Ukraine at G20 Doral (BBC via The Star 11:48 IST + NewsBytes). Duplicate: Jagan police age limit (covered 07:05). Skipped/old: Telangana Nipah 7th case (12 Dec, ET HealthWorld repost), Guntur job mela (DC 13 Dec), TTD Vaikunta darshan items (DC 7/10 Dec). Not opened (no indexed copy): Markapuram heliport (Samayam/Prime9), Sagar water to Markapuram (ETV Bharat), TG CEO SIR wrap-up (Siasat), Amaravati-Anantapur fog (ETV Bharat), Polavaram tunnel fact-check (Oneindia/Prime9), cattle theft gang (Siasat), NWDA Dec 16 meet (Prabha). District searches: 8 (Khammam, Warangal, Srikakulam, Nizamabad/Siddipet/Medak, Kakinada/Rajahmundry/Eluru, Nalgonda/Suryapet, Anantapur) - only tag pages. index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-15T14:05:00+05:30/2026-12-15T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 6,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 06:05 IST 15 Dec. Feeds 14:10 IST (75/77 ok); 1134 uncovered TG/AP events. add_repo tool not available; used existing clone. Published 6: Hyderabad water cut Dec 16 (HMTV 11:50, HMWSSB), Osmania doctors' meal lizard allegation (Telangana Today 10:36 + TV9, claim), Guntur Rs 1 cr house theft (TV9 12:39 + HMTV, sensitive-crime, no victim name), AirTrunk Anakapalli data centre SIPC approval (AP7AM 09:06 + Andhra Jyothy + Vaartha, late), Delhi HC Vinesh ban on hold (ThePrint PTI 12:45), Qatari LNG tanker hit in Hormuz (Khaleej Times + New Arab + Siasat, sensitive-security, crew-injury conflict noted). Skipped: TG SAFE 4 eateries (NewsMinute item from 22 Nov, today's not found), Prabha Guntur theft copy (14 Dec, used TV9), TG gender-inclusion urban infra (The Hindu, not indexed). Not opened: Munsif Osmania (fetch error), Lok Adalat 9.68 lakh (LiveLaw not indexed), AP 12 Acts Telugu translation (ETV Bharat not indexed), Seeghra AI platform (not indexed). No district searches this run. index/lang/sitemap.xml from build_previews reverted."
   }
  ],
  "seen": [
@@ -7568,6 +7568,81 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/mega-job-mela-in-guntur-on-dec-15-16-and-30-2013570",
    "d": "2026-12-15",
    "w": "2026-12-15T14:05"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/telangana/hyderabad-water-supply-disruption-on-dec-16-10-hour-shutdown-in-jubilee-hills-gachibowli-madhapur-other-areas-check-full-list-225459",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/lizard-allegedly-found-in-ogh-doctors-meal-in-canteen",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/hyderabad/lizard-reportedly-found-in-doctors-food-at-hyderabads-osmania-hospital-1980889.html",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/thieves-steal-jewellery-worth-rs-1-crore-from-chartered-accountants-house-in-guntur-1980853.html",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/guntur/rs-1-crore-gold-diamond-theft-at-auditor-house-in-siddhartha-nagar-guntur-225457",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://prabhanews.com/massive-theft-in-guntur-property-worth-rs-1-crore-stolen/",
+   "d": "2026-12-15",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890264/flood-of-investments-to-ap-another-data-center-with-rs-1-lakh-crore-in-anakapalli",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-approves-112-lakh-crore-investments-creating-5065-jobs-1585753.html",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://vaartha.com/andhra-pradesh/ap-investments-airtrunk-data-center-anakapalli/820006/",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://theprint.in/sport/six-month-ban-on-wrestler-vinesh-phogat-suspended-delhi-hc/3126898/",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/six-month-ban-on-wrestler-vinesh-phogat-suspended-delhi-hc-3601710/",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.khaleejtimes.com/world/mena/qatari-lng-tanker-al-kharsaah-hit-december-14-2026",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.newarab.com/news/iran-us-tensions-simmer-qatari-tanker-hit-hormuz",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/qatari-tanker-hit-in-hormuz-iran-to-break-us-naval-blockade-3601672/",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thenewsminute.com/telangana/tg-safe-suspends-licences-of-four-hyderabad-eateries-over-food-safety-violations",
+   "d": "2026-12-15",
+   "w": "skip"
   }
  ]
 }
