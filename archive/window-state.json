@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T16:05:00+05:30",
+ "cutoff": "2026-12-15T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T14:05:00+05:30/2026-12-12T14:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 06:05 IST. Feeds 14:17 IST (75/75 ok); ~1009 uncovered events since 06:05 not in seen (235 TG/AP). add_repo tool not available; used existing clone (reset to origin/main). Search again indexed few of today's TG/AP articles. Published 2: Shilparamam/Madhapur 30+ GHMC vendor stalls fire (Hans India 12:29, single, no casualties reported), PVNR vet university 117 faculty posts (Siasat 13:36, single, routine). Skipped: Owaisi morphed-images case (Siasat 10:16 only verifiable source; Etemaad page empty, Telangana Today item is Dec 2025) – single source, sensitive; Gaza strikes on Eisenkot's first day (Arab News/ODT/Aaj 11 Dec, before lookback; figures differ 4 vs 10). Not found by search: Amaravati-Hyderabad 40 km shorter route (ETV Bharat), Sircilla weaver recorded dead (HMTV), IRCTC Warangal tours (Siasat), Kuppam Ambedkar statue (ThePrint), constable prelims hall tickets (Sakshi Education). build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-12T14:35:00+05:30/2026-12-12T15:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 1,
    "gaps": "Lookback from 07:35 IST 15 Dec. Feeds 15:49 IST (77/77 ok); 1107 uncovered TG/AP events. add_repo tool not available; used existing clone. Published 2: Kamareddy (Dongli) assistant lineman electrocution death (Deccan Chronicle 15:02 + Hans India + HMTV, sensitive-death, no name; outlets differ on site Lakshmapur vs Menoor), TG CEO tells DEOs to finish SIR work (Siasat 13:28, single, late). Skipped: Nadda NDA felicitation Vijayawada (Hans 05:07, before lookback). Review: Telangana EMRS admissions (Disha, page shows 06:28 and 11:58 IST - time unverifiable). Old/out of window: Hans Nipah bulletin (02:14), ICAI WOFA Vizag (11 Dec), KTR-Nalgonda MLC (12 Dec), APSRTC e-bus colours (05:46). Not indexed (search returned only old/tag pages): TOI Jangaon collector HC, TOI EV road tax, TOI Nipah 2.7 lakh houses, The Hindu Ramchander Rao jobs (single outlet, political), Telangana Today Khammam teacher/Narayanpet BC college/Cyberabad refunds/Arli cold, Vaayum BESS, Wanaparthy Saras mela. District searches: Nalgonda, Nizamabad, Karimnagar/Warangal/Khammam, Hyderabad, Vizag/Vijayawada. index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-15T16:05:00+05:30/2026-12-15T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 08:05 IST 15 Dec. Feeds 16:15 IST (70/75 ok); 907 uncovered TG/AP events (many already on app). add_repo tool not available; used existing clone. Published 2: SpiceJet cancellations to Dec 31 + SAT rejects BSE plea (Deccan Herald PTI 15:39, single), JFK El Al/Endeavor tails collide, 3 minor injuries (Deccan Herald Reuters 14:56 + The Week). Updated Papannapet KGBV food-poisoning card with TGHRC suo motu, report due Jan 18 (Deccan Chronicle 15:53) - duplicate event, no new card. Single source (political, not published): Ramchander Rao 'Congress betrayed youth' padayatra (Hans India PTI 15:13; ThePrint is same PTI copy and failed to open). Skipped: Raoni Metuktire death (published 14 Dec, before lookback). Not opened/not indexed: Jio Smart School TG (Eenadu best; search returned only old pages), Nalgonda SP Chinese manja ban (HMTV), Godavari-Cauvery TG share (The Hindu), ANI Medak, India TV SpiceJet, US News JFK (robots). District searches: Khammam, Srikakulam, Nizamabad, Tirupati, Nalgonda, Visakhapatnam, Peddapalli/Mancherial, Medak - only tag/old pages. index/lang/sitemap.xml and archive/2026-12-14 changes from build_previews reverted."
   }
  ],
  "seen": [
@@ -7743,6 +7743,56 @@
    "url": "https://www.thehansindia.com/news/cities/vijayawada/public-trust-behind-nda-victories-says-nadda-1151712",
    "d": "2026-12-15",
    "w": "old"
+  },
+  {
+   "url": "https://www.deccanherald.com/business/companies/spicejet-extends-cancellation-of-scheduled-flights-till-december-31-4254865",
+   "d": "2026-12-15",
+   "w": "2026-12-15T16:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanherald.com/world/us/tails-of-two-planes-collide-on-ground-at-new-yorks-jfk-airport-three-people-slightly-hurt-4254881",
+   "d": "2026-12-15",
+   "w": "2026-12-15T16:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tghrc-takes-suo-motu-cognizance-of-food-poisoning-at-medaks-kgbv-2014125",
+   "d": "2026-12-15",
+   "w": "2026-12-15T16:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/cong-govt-in-telangana-betrayed-youth-says-bjp-chief-ramchander-rao-1151860",
+   "d": "2026-12-15",
+   "w": "2026-12-15T16:35:00+05:30"
+  },
+  {
+   "url": "https://theprint.in/india/cong-govt-in-telangana-betrayed-youth-says-bjp-chief-ramchander-rao/3127115/",
+   "d": "2026-12-15",
+   "w": "2026-12-15T16:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/congress-betrayed-unemployed-youth-failed-to-deliver-jobs-bjp-telangana-chief-ramchander-rao/article71817209.ece",
+   "d": "2026-12-15",
+   "w": "2026-12-15T16:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmZaMFNnYUlVWlB2SXRubkZCQ2h1OXhTNTVEbEthYTFCYmhuUXQyQllUc0IxU3JUYzJ3ZGlZckN5Q0RHZFpFQm42R1E3bnJwbUJwc2owM3M5emhpbHZnN3lMUjVLV0F2YWVCYXBhYWpydmpNQk9RNFRQeDZQRHBfNU5iakctVmJsY0h3d3NUMHhqWnpQcHpnWjJfUGl3Y1BUcFBCcnNNcnpxMFVNRDRkQlNIOTI2YU5DX21ad3BMM1V5Z9IBxwFBVV95cUxOd0pCRG92ek9MeWJGVkRSVzJpYlcyTms4RVREWVZEcE51Z2g0RUt6NEp0Y2FwZlEzWlF2MVlXX18wdWV5UmR6ZU10dV9zajVzQ2hwa0pOcHEya3RxdTk0eWJ1b0tKNHZ3UnpZeEF0QTM0WmRwdVc0bGZMSElaRF9uanJNOFptRWkySDdwSXZZQTlQLUphZEhKdTRQTDU0RnpZWWJfMmVkWTJMSHpJZE9rdnoydDdCVDd1YlA5NEVDU0NCRlhWWmU4?oc=5",
+   "d": "2026-12-15",
+   "w": "2026-12-15T16:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRFA4TWZkQUtmSVpGYUVTT3BUTzlJa1pUQjg0MzFtNGVqeXd0a05oQXlBTjh2QzB4eDhURkg1QjNFWHp3djR0dWpaTmRRTUlMMUs3UFhsaXdReTBlZTZaTHdzaXhfQ3dtdXZTLTc0V3M1VGZSUTZwTV9mQ2toeDJuaVEydEhSMDFCcnMwN1lYSWhkRGkzVmlRZDNFQVY3NXdGdGppVXplNmhxLUtvMzFiYTBDVXBrMV91LVdvOXFCb1NYbk1UcHfSAcwBQVVfeXFMTU56QU9RTWNHOHdKYUNvVjktNEZsU0xJMlo5djBBM2JzQlE1Qm9SNEJOcG9JeV93OVcxUVI2RUE1di1WOUxsdnpVbEk5Q0k3UGZRczVYOUk1bU1xT0FWd2phZnV6V0wxNUtxMXlBSXlISEk0OWRkMHhKS01fbGNzVk1fcS1aLUZpcVJpUXBhOExwdXFmd09GU0haVFl2Wk81S2JkVTU3dUhEZ29aQjVkT0ZNNUxTazZrSFkwTHlaamVYY3owQ3lKajc1T2Vs?oc=5",
+   "d": "2026-12-15",
+   "w": "2026-12-15T16:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGIwQTNvdmRUazlQVm1sV3hDcGtVRmRid0E1MWluMHdyeVNaSTVXWXg1NEt5Yk1CcW13Yy1RYVh3VF95ZEtaU3lGZkc3RU9LTXBVa3Z2TDNOYXZPelowRlc0TjNmRWpFSHQ4YWpwUVhfVExPX1M5QWNjaHFkeU4zaUlTMzdVNElFdm5ZRnF4dlJKaElZbG0yZzR0ZDBmZkJIQmtDeEo1bU9WVjNXNm5JbdIBtgFBVV95cUxPLUJQYTJvbkU3WmFMbndjLUJDdmZ4N2ZFcEoweGxvWHg3WDdMSkhYQndVd3lGQTBfSXZBRzRteG9vai1OWVhZb19EVnIwNlVyR2JsUHhGZWFneHV2N2s0MWg1Y1BESlJYekJyVWtDYWRONFBwUlc2RU94RVdHRUVlUlBTbDBQdUlsMFJUdVpMVHkzVTh4T3pPQ0J6OWdRM0xjRXZmUnhrNGY2UE1LeUVvWjVwUjlMZw?oc=5",
+   "d": "2026-12-15",
+   "w": "2026-12-15T16:35:00+05:30"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNVNHQmVRd19tYlFnVFZKS0tXYTRwUVFIejJzUlVJQi1fbVhONkd3TEd5SjV1WURMVjJYa083T0RjdFRQWURHbTVZRVR5MTMwOVVsTXdXNzlqZzUyLWk5NmsyZlZhZi1hY3JRRm5pY1VqczM3Wnk1MUxxaDVZcGFkbC1pUF9WZXhDd1gzRDZpazlEVldlVEhUQUtrcWNsRkdUWG56MVo2dll4NDFNenN1cEZGWC1LRGpLYlEyS0hzR18td1hrVThEcHV30gHPAUFVX3lxTE82eUtyVmVvWndiWERZNUFyQmhpakNaZmNtNmxEQVlXOWZWUHMtTjdPQ3VicG5ZYy1ObmFFTjNTUlB4c2o3bkp1Qk5ZWVV0LTIwZDNMUEZVbW9ZeTZJamlFZU81S0ZORVJCQlJialE4cFVIZ2ctUGtkVkNpNFdJcHZhRVFiRDBZc0VrTVFRcmNneEdSSnhodXd4eEJiZUYxZmh1MnpwSmhCaVVtaE9fdHJsb2oxS0RHdTVKSDJDX090VXZMTktxd0VEODJXdXhoVQ?oc=5",
+   "d": "2026-12-15",
+   "w": "2026-12-15T16:35:00+05:30"
   }
  ]
 }
