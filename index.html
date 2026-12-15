@@ -3950,6 +3950,10 @@ async function shareCard(viaWA){ const s=LIST[cur]; if(!s) return;
   if(viaWA){ try{ window.gtag&&gtag('event','share_whatsapp',{}); }catch(e){}
     /* WhatsApp's own link carries text only; a photo can only go through the phone's share menu. Phones that can share pictures get photo + full news + link there; others open WhatsApp with the text and link (its preview shows our card). */
     if(!(window.isSecureContext && navigator.canShare && !(IOS && CRIOS))){ openWADirect(text); return; }
+    /* owner 15 Dec 2026: "WhatsApp button should come with the link, text and image" – WhatsApp on iPhone keeps only one of
+       picture or text from the share menu (Apple/WhatsApp limit), so on iPhone the button sends text + link in ONE message and
+       WhatsApp shows our card picture as the link preview. Android sends picture + text + link together through the share menu. */
+    if(IOS){ openWADirect(text); return; }
     viaWA=false; }
   let b=(cardCache.k===keyOf(s))?cardCache.blob:null;
   if(IOS && (CRIOS||STANDALONE) && window.isSecureContext){
@@ -3983,7 +3987,7 @@ async function shareCard(viaWA){ const s=LIST[cur]; if(!s) return;
     } else why='no-file-share';
     showCardImage(b, text, why); return;
   }
-  if(!b && navigator.canShare) b=await timeout(prepCard(),2500);
+  if(!b && navigator.canShare) b=await timeout(prepCard(),4000); // phones keep the tap valid ~5 s
   if(b && navigator.canShare){
     const f=cardFile(b), data={files:[f], text};
     if(navigator.canShare(data)){
@@ -4743,8 +4747,14 @@ setTimeout(alertInvite, 60000);
     V.querySelector('.lgread').onclick=()=>{ close(); try{ window.gtag&&gtag('event','logo_stories_read',{lang:LG()}); }catch(e){}
       if(typeof view!=='undefined'&&view!=='home'&&typeof setView==='function') setView('home');
       if(LIST.some(x=>sid(x)===id)){ JUMP=id; renderFeed(); } else location.href='/?s='+encodeURIComponent(id); };
-    V.querySelector('.lgwa').onclick=()=>{ const url='https://swipe2news.com/s/'+id+'.html';
-      openWADirect ? openWADirect(`*${s.h}*\n\n${first}\n\n👉 ${url}\n\nSwipe2News – Know More. Scroll Less.`) : window.open('https://wa.me/?text='+encodeURIComponent(s.h+' '+url),'_blank'); };
+    const item=LIST.find(x=>sid(x)===id)||s; let cp=null; setTimeout(()=>{ if(!V.hidden&&sv.L[sv.i]===o&&!cp){ try{ cp=cardImage(item); }catch(e){} } },1500);
+    V.querySelector('.lgwa').onclick=async()=>{ const text=shareText(item); try{ window.gtag&&gtag('event','share_whatsapp',{from:'logo_stories'}); }catch(e){}
+      /* same rule as the card button (owner 15 Dec 2026): Android = picture + text + link together; iPhone = text + link (preview shows the card) */
+      if(!IOS && window.isSecureContext && navigator.canShare){ pause(true);
+        let b=null; try{ b=await timeout(cp||cardImage(item),4000); }catch(e){}
+        if(b){ const data={files:[cardFile(b)],text}; if(navigator.canShare(data)){ try{ await navigator.share(data); return; }catch(e){ if(e&&e.name==='AbortError'){ pause(false); return; } } } }
+        pause(false); }
+      openWADirect(text); };
     [...V.querySelector('.lgb').children].forEach((b,k)=>b.firstChild.style.width=k<sv.i?'100%':'0%'); sv.left=MS; run(); }
   function run(){ clearInterval(sv.timer); sv.t0=Date.now(); const bar=V.querySelector('.lgb').children[sv.i].firstChild, st0=MS-sv.left;
     sv.timer=setInterval(()=>{ if(sv.paused) return; const el=st0+(Date.now()-sv.t0); bar.style.width=Math.min(100,el/MS*100)+'%'; if(el>=MS) step(1); },50); }
