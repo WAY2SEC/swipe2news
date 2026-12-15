@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T19:35:00+05:30",
+ "cutoff": "2026-12-15T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T17:35:00+05:30/2026-12-12T18:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 09:35 IST. Feeds 17:40 IST (70/77 ok); 313 uncovered TG/AP events 09:35-18:05. add_repo tool not available; used existing clone. Published 3: Allagadda car crash 4 women killed (NT News 16:57 + Disha + Andhra Prabha; confirmed; no victim names; sources differ on injured person), TG constable PWT hall tickets (Daily Jagran 16:20 + AglaSem), Puigdemont returns to Spain (AP via ABC News; pub 2:33 AM US time assumed ET = 13:03 IST). Skipped: Triphos Power AP MoU (published 7-8 Dec, old). Not found/opened by search: TG 8 IAS reshuffle (The Hindu/Telangana Today), Almatti FRL Telangana concerns (Telangana Today), Naidu Ambedkar statue Kuppam (ThePrint), AK-203 Sher (only Aug 2026 test-fire pages found). RTE refused. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-12T18:05:00+05:30/2026-12-12T18:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 11:05 IST 15 Dec. Feeds 19:12 IST (74/77 ok). add_repo tool not available; used existing clone. Published 4: KTR denies egg racket links (Nation Press/IANS 18:34 + 10TV + Namasthe Telangana; sensitive, claim), Singareni new mines ~6,000 jobs (DC 19:05), Telangana police 108 EVs (NewsMeter 18:58), Russia-Ukraine 3,404 prisoner swap (Irish Times/Bloomberg 11:40 GMT; late). Duplicates: Balanagar Rainbow school boy in pit (on app 12:35), KBR Park/Panjagutta steel flyover (on app 14 Dec). Skipped: China Gansu quake 62 dead (articles opened published 14 Dec 21:42 / 15 Dec 06:05 IST, before lookback); TGSRTC student buses + Guntur DLSA Lok Adalat (The Hindu, not indexed by search, not opened). index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-15T19:35:00+05:30/2026-12-15T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 11:35 IST 15 Dec. Feeds 19:50 IST (75/77 ok). add_repo tool not available; used existing clone. Direct feed URLs refused by fetch (search-result URLs only). Published 4: CM Revanth invites President Murmu to Khelo India closing (DC 19:44 + NationPress), Hyderabad tops big-city drunk-driving crashes in MoRTH 2025 report (Siasat 19:38, single, routine stats), HC bail to Konatham Dileep (Telangana Today 17:30 + NT News 16:43; sensitive-court, late), Saxony-Anhalt AfD premier remigration office (Asharq Al-Awsat/dpa 16:27 + Reuters via JPost; sensitive-politics, late). Duplicates: Bhatti power-demand review (on app 18:05), Khelo India The Hindu copy. Skipped: Vizag steel plant SMS-2 fire (Sakshi 08:25 / DC 08:55, before lookback, no casualties). Not opened: TOI Telangana rice 33% price surge, The Hindu BRS river-waters charge, The Hindu ICAI Vizag forum, The Hindu meteors study (no search-result URL). index/lang/sitemap.xml from build_previews reverted."
   }
  ],
  "seen": [
@@ -8048,6 +8048,106 @@
    "url": "https://www.thehindu.com/news/national/telangana/ktrs-familys-business-links-come-under-scrutiny-in-alleged-egg-trafficking-case/article71817093.ece",
    "d": "2026-12-15",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/revanth-invites-president-murmu-to-khelo-india-closing-ceremony-2014183",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nationpress.com/national/cm-invites-president-to-khelo-india-closing",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/cm-invites-president-murmu-to-khelo-india-valedictory-ceremony/article71818536.ece",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/1-in-10-drunk-driving-crashes-in-big-cities-occur-in-hyderabad-3601975/",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://ntnews.com/telangana/high-court-grants-bail-to-konatham-dileep-2584948",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://english.aawsat.com/world/5352901-german-far-right-state-leader-announces-%E2%80%98remigration%E2%80%99-office",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.jpost.com/international/article-918294",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://sakshi.com/telugu-news/andhra-pradesh/fire-accident-visakhapatnam-steel-plant-2988204",
+   "d": "2026-12-15",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/deputy-cm-asks-power-utilities-to-gear-up-to-meet-spike-in-energy-demand/article71817913.ece",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://ntvtelugu.com/telangana-news/telangana-power-demand-bhatti-vikramarka-energy-review-1045339.html",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/energy-telangana-dy-cm-15ms17/277865",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQc3FXemYzV3hNWnRNR2w1R2RHVXJacE81dXkwdk5ncUY0TnJKUW5Ia1lZNWNacmxFWUkxVVBia001OXV1QUZqZW0zMFZiRlNvOXZMNmdMTktURzRCS3BFX0NpZG14dnQ0NnpsVkZQRXNCTVdpdWxDd1lYMEw0TnBnSVg0SE1tQUtMM2tGNDdhRGlxVDd4dHpNUEx0dnFXbHpDdXVwSWp1V25ZTkZnWFp2czNWc2hwWFNMVm9fRUJFZThfa3RDNExqdlQycl9Ndzlwc2gwVkpDZ2xibGJZekJ1RGdyWnJPMWJMOE5SadIB8gFBVV95cUxPX1JkelVHeUhQVHE3NEhHemh6MEcxRTU5VlRyczFib2VWT2JySTliTUhnSTBkUTNtQU9CVEd6UjNEU2V5T05yc2d0NnNnVUhVOTRYaDVUUDl5S3hwekUybTRhcTQxUi1lNGlBbV9sMTBob3pqZWtobWVhSmJvcFJ1OGgzSFBGYnBtSV8xR2lEaTU5MXNfZzZaLVJBUkNaZjFIWDVHaGJiQ2ozTy1NVVhaQ1JucVNzdmpXbFI1MjFRbDg0QU5YbndfQlZMUWd2N1ExanhNZlFiTGZKaUQ5UTRRbS05d2NHbG40NjhxMXNWcWxMUQ?oc=5",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDVsaGxkUHJuUG9aMVlGSU1RQ05lbHd1bFFyOERKSDZ1ci1rUzJ1amJkR3NZSWs4OVJER3VpMkhyTUtKNWM1dEpHOHFRT1JMV3pCSndXZEhWcWUzZk5XQ3FPTFhsSUxjSUx5MzVFUVBreGo5U1liR0twaXlXNmNwUUVhZ0Fwb1NNSHNEM3h0YjRaYXRkR2lwdHlWaGpPUnRpU0phb0FOYnZwUdIBrwFBVV95cUxPdzF2Nmw0ZHpEUHZYUmJPdzVQdWxuRHhoZDJKTkgxaTNoMUVtSU5oWlZiZWJuQWxtTG8yT3NsTjBrVUxlamluT2x2UUJRbHJiVUtjQTJmUGc1NDhiZ2MwWXVMS3J3M0dIZndody05Qm9HTThvLTRSUFhJeFNyMGd0TkhVM0xCZXd3YkVRdUV3RmItcHMydzN2X050MlZkN3dzY0dQRXlXOEN3elRkdTBN?oc=5",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ0N3Q25NaWczYURka3JyYVhhU3VLcHFPR0JxaGVuendUcDZuczM0TE8za3VLaHJkOURtdW5OQUh5d2JZazQ1VTgwN1Z2WDVJcWdjR0wyc1dQRm5tUDZkRlc1UTItWlpMV1JacFhJelk1U0xUSVR2QnIwLU50RHVCanNR?oc=5",
+   "d": "2026-12-15",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNElvZi10NEkxYkdQeEgyOEJfZDNjbno5OURUZzh3b1N6YWwwQlhNU2dHSDFfQUhJSEYyUHJWaU5sMkRXQy10RU1PaDRlX0ZudVFXSzRteUlReHNsUmdrR2JPbmFRZjhRdXZ4U3R6NFV1a3JzbTBpSjlfVUNDQmNQclZva0pNX3d0OG1Yb3VwUmhGWHZvaXVuX2QxMDYtUQ?oc=5",
+   "d": "2026-12-15",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdlNHRHFWTk9JRzZidGhYWnhFRXctcV8xZWxkSWM4XzRpeFNfOGxycmRaTHVyWURMd3RiRWs2REtjZDJBZnc3dDU4UFp3ekEzckdzMy1WY0pqYWJjVlA5TVZwRklrdFlUWmRSNm5qb3BWbTZjblBsM1BES0NiVzdTbDBzVnBWSWFhLWRyUjRuY3hEUVVFcHJRdXd30gGfAUFVX3lxTE8yd1VhZ3FNVlpwVDllNVh4cllDcDFFN1N2cUhkcnNZVHNCUjZHTDQ3ck44RTMyTW04c0EyUlc5eVA5cC1wNXlLZW5oWkxCQmZyLS1jMWU3OVc2UjhlVHNUMWtscm9xZld3MVl0STlnUE1Od2Q5SWpseGNJQnV0M05tbTB2R2EwX08xZGsxXzNDTTJMSkZsNUsybFZFVFFSYw?oc=5",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk9WdkltU1RfeEtNeW9ja2tiZEJVNC1PZzYzZzB0YVpHUkFYbDlDb3pDU0FxM0xvMGpSaEQ3MmpBZG1CNm1XYUpmYmxQVk1FWENSNVpsVlU2N1ZoeEQ3WVJRQTBRZEw3b2JYQWhmbmpnVEhXbDRwalRPdmltSzlKRzhnNHdkdVlPTlZuNGlaWjJNRkdLaXFhLWRod01JQjJ6cC1ZN2k4b2VvcWtNaHhXTkZhVE1tbHFYQy1TVE9iNkZtbVdTS19v?oc=5",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOTJSSHBlSDN6MDhQeE9SQUJicklBVVBvZFZpcVp1Y2Y0dU03ZXQwRFBLa3NtYTFIRmtYZzlRWmZEYUF5TGVGM3pqLXBmN2tybmxtVHZraGZGekRGQ0xNRldNWjktZGx3ODItdGk3MzcxcFpQQWl6ZXAwSC1VdnBQeWR1N3kyalhqT2pQRWZFMk1pM3N3YXV4XzVoNzJVQjhCTTZYNjhrWEhVeXNQbjdaUjlBNTPSAboBQVVfeXFMTzRpRGQ1d05ncHhBb0d5akxCSTF2TTVsYjlZbjAtN3ZhQWR3bEU3QnBqc1oydk4yZDdKdXlGZXdSb0I3UDE2OGZZOTlValBuLU9xYi01MFhXU244enhnUlBZOUpGaWtlMXI3bnYtME1EUHVaMk1SWWdJS2tZYXNGZndzN3QxTDBHZEFZc20yaVhXOU03cVZ1c2c5QzBVMUQyb2I0MWt3b2RKMlRFY0wwNEs2cDVYSGxxYXN3?oc=5",
+   "d": "2026-12-15",
+   "w": "duplicate"
   }
  ]
 }
