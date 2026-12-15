@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T06:05:00+05:30",
+ "cutoff": "2026-12-15T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-11T21:05:00+05:30/2026-12-11T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 8,
-   "review": 0,
-   "gaps": "START from cutoff 21:05 (21:35 run did not save state). Lookback from 13:05 IST. Feeds 21:12 IST (77/77 ok); 1,357 uncovered events in lookback. add_repo tool not available; used existing clone. Published 2: KCR Erravelli appeal to back BRS (Telangana Today 20:17 + TV9, 10TV; claim, confirmed), Bandlaguda murder 8 arrested + juvenile (Siasat 18:06 + IndToday; police, confirmed, no names). Old (not eligible): MTAR Rs 1,000 cr MoU (Business Today 08:24 11 Dec, UNI 10 Dec; The Hindu 18:54 copy not found in search), AFA graduation parade Dec 12 (PIB/Telangana Today 8 Dec), Kerala crash Hyderabad couple (Onmanorama 10 Dec), Kadapa red sanders (UNI 10 Dec), Nizamabad Nipah scare (8 Dec), Jamlam village DLSA (V6 09:55). Skipped: 'first EV sleeper bus' claim disputed (NueGo earlier); Enugu Ravinder Reddy Dec 16 = follow-up of existing card. Not found in search: Pranahita AP objection (Samayam), Anakapalli land issue, Kurnool MSME parks, AP pension Jan system, crop insurance policy (The Hindu 21:02), Oman stranded woman (The Hindu 19:25), Addanki community halls, Tirupati DGP conference. build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
-  },
   {
    "window": "2026-12-11T22:05:00+05:30/2026-12-11T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 21:05 IST 14 Dec (window 05:05-06:05). Feeds 05:18 IST (75/75 ok). add_repo tool not available; used existing clone. Published 3: Miryalaguda RTC hire-bus drivers protest (Hans India 01:59, single, lbl claim), AP thermal plants low on coal (Deccan Chronicle 00:07, single), Morocco first ambassador to Israel (Arab News/AFP + Times of Israel). Duplicates: Naidu local-body conclave (same event as 14 Dec Nadda/Pawan cards), Kakinada fishermen families (10 Dec card), constable hall tickets (12 Dec card), IndiGo/Azure outage (14 Dec card), Godavari-Cauvery link. Skipped old: Karimnagar AYUSH hospital (sanction Jan 2026), Karnataka Nipah border alerts (9-11 Dec), Suryapet tiger (2-4 Dec). Not opened (fetch permission refused): The Hindu, BBC, Guardian, France24, Siasat (Shah-Owaisi). Not reached (capacity/time): ~230 other uncovered TG/AP feed events. No district searches. index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-15T06:05:00+05:30/2026-12-15T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 1,
+   "gaps": "Lookback from 22:05 IST 14 Dec. Feeds 06:19 IST (74/75 ok). add_repo tool not available; used existing clone. Published 3 new: Jagan on police age limit (Hans India 05:41 + ThePrint/PTI; sensitive party claim, lbl claim), APSRTC 3,000 AC e/CNG buses by Dec 2027 (DC + South First + Hans), ASR tops JSJB water awards / dashboard, Adilabad 3rd (DC + Hans). Updated 14 Dec trade card (_sid 102fpit) with India-US interim deal signing (Asianet/ANI 03:30; tariff details differ across reports). Duplicates/old: Nipah 7th case (12 Dec), Toshiba Rs 737 cr MoU (12 Dec), drought aid (14 Dec card). Skipped old: KL Rahul DC captain (Asianet 10 Dec; Namasthe 15 Dec page not opened). Review: Raoni dies at 94 (NPR robots refused, UPI client error). 8 district searches (Nalgonda, Khammam, Nizamabad, Guntur, Tirupati, Warangal, Kurnool, Visakhapatnam) returned only tag pages. Not reached (capacity): ~800 uncovered feed events incl. Mancherial Prajavani, Tiruchanur Panchami theertham, Kakinada soldier remains, Musi water for Suryapet farmers, Nandi award Pattikonda. index/lang/sitemap.xml from build_previews reverted."
   }
  ],
  "seen": [
@@ -6923,6 +6923,71 @@
    "url": "https://thesouthfirst.com/karnataka/karnataka-steps-up-nipah-surveillance-in-five-districts-bordering-telangana-minister-advises-against-panic/",
    "d": "2026-12-15",
    "w": "2026-12-15T06:05:00+05:30"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/jagan-accuses-naidu-of-cutting-police-recruitment-age-limit-1151749",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/india/jagan-demands-restoration-of-upper-age-limit-for-police-recruitment-in-andhra/3126564/",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/apsrtc-to-introduce-3000-ac-electric-cng-buses-by-december-2027-2013956",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://thesouthfirst.com/andhrapradesh/apsrtc-to-induct-3000-ac-electric-and-cng-buses-by-december-2027-phase-out-diesel-fleet/",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/apsrtc-gives-new-colour-identity-to-electric-buses-1151756",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/asr-tops-national-dashboard-with-1049-lakh-water-conservation-works-2013901",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-tops-national-jal-sanchay-jan-bhagidari-awards-1151711",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/business/india-and-us-sign-landmark-interim-trade-deal-targeting-500-billion-articleshow-nft4rxw",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://barlekhatoday.com/en/news/bn-20261214-22132",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.outlookindia.com/national/telangana-reports-one-new-nipah-case-taking-total-to-seven",
+   "d": "2026-12-15",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/toshiba-subsidiary-inks-pact-with-telangana-govt-to-invest-rs-737-cr-in-new-manufacturing-facilities-2012618",
+   "d": "2026-12-15",
+   "w": "skipped"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/sports/kl-rahul-appointed-delhi-capitals-captain-as-axar-patel-steps-down-articleshow-70lcuo3",
+   "d": "2026-12-15",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+   "d": "2026-12-15",
+   "w": "review"
   }
  ]
 }
