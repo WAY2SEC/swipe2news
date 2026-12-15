@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T09:35:00+05:30",
+ "cutoff": "2026-12-15T10:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T07:05:00+05:30/2026-12-12T08:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 6,
-   "late": 6,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 23:05 IST 11 Dec. 07:35 run left no state, so window 07:05-08:05. Feeds 07:13 IST (76/77 ok); 722 uncovered events since 23:05 not in seen (222 TG/AP). add_repo tool not available; used existing clone. Published 6: Hyundai 678 acres at NIMZ (DC 23:13), PCA booklet/Acting CJ (DC 23:41), Mulapeta port deferred to May 2027 (DC 23:39), AP pension central share to bank from Jan 2027 (DC 00:44), Vijayawada Sarvottam Station Shield (DC 00:20 + PTI/ThePrint, confirmed), APPCB Vizag industries review (DC 00:57). Skipped: Karimnagar convictions (Hans 10 Dec, old), DC Sept NSAP pension article (old). Nipah TG update (Samayam 06:52) not verified - no 2nd outlet found. Eenadu-only items not opened. No India/world stories this run. build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
-  },
   {
    "window": "2026-12-12T08:05:00+05:30/2026-12-12T08:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 01:05 IST 15 Dec. Feeds 08:41 IST (76/77 ok); 686 uncovered events since 01:05. add_repo tool not available; used existing clone. Published 0: ~30 searches (headline, outlet and 8 district searches) returned no indexed copy of any article published after 01:05 today. Skipped old: DC Tirumala 18-hour wait (11 Dec), DC/Hans no new Nipah cases 78 negative (11 Dec), DC Godavari boating festival Rs 1 cr (00:56 IST, before lookback). Not opened: Vizag data centre review (NIE), Metrowater tankers (Hindu), Hyd winter water crisis (Hans), APSRTC e-bus colours (Hans/ETV), TG Assembly Dec 21-24 (News18/HMTV), Naidu local-body roadmap (Hans/NIE), Rs 21,000 cr TG borrowing (TOI), AP grievance survey (NIE), Vizag steel plant fire (Sakshi), Medak steel PCB report (Hans), Kondapalli Urs (NIE), Stone Fest (NIE), Kakinada 18 fishermen (DC, permission error), Riyadh blasts (Siasat). DC listing pages served only stored copies from 13-14 Dec."
+  },
+  {
+   "window": "2026-12-15T09:35:00+05:30/2026-12-15T10:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 3,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 01:35 IST 15 Dec. Feeds branch 08:41 IST (older than 1 h; 76/77 ok) – used with search fallback. add_repo tool not available; used existing clone. Published 3: Houthi missile intercepted over Riyadh (Siasat 07:12 + FMT/AFP + Gulf News, confirmed, sensitive-security, no casualties), Budagatlapalem fishing harbour Rs 444.75 cr (Hans 05:48, single), Kurnool women powerlifters 23 medals (Hans 06:07, single). Duplicate: Naidu Local Leadership conference (Asianet/ANI 05:30) – same event as Pawan Kalyan card of 14 Dec. Not opened (no indexed copy): AP panchayats Rs 690 cr, TG govt schools 42,000 fewer students, 11.89 lakh graduate MLC enrolment, SC suicide websites, Mahesh Goud on BRS. Fewer than 8 district searches. index/lang/sitemap.xml from build_previews reverted. CBS Kingdom Tower page is 9 Dec (old)."
   }
  ],
  "seen": [
@@ -7088,6 +7088,41 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/no-new-nipah-cases-in-telangana-as-all-78-samples-test-negative-2013010",
    "d": "2026-12-15",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/loud-blasts-in-riyadh-as-saudi-arabia-warns-of-potential-danger-3601498/",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/saudi-coalition-intercepts-houthi-ballistic-missile-fired-at-riyadh",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://gulfnews.com/world/mena/saudi-coalition-says-intercepted-houthi-ballistic-missile-fired-at-riyadh-1.500783956",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/government-clears-rs-445-cr-fishing-harbour-for-srikakulam-1151758",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/kurnool-women-powerlifters-shine-at-state-championship-bag-23-medals-1151766",
+   "d": "2026-12-15",
+   "w": "published"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/naidu-calls-for-collective-efforts-to-make-ap-development-unstoppable-articleshow-rzeeogf",
+   "d": "2026-12-15",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+   "d": "2026-12-15",
+   "w": "old"
   }
  ]
 }
