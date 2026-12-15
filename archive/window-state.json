@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-15T10:35:00+05:30",
+ "cutoff": "2026-12-15T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T08:35:00+05:30/2026-12-12T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 3,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 00:35 IST. Feeds 08:41 IST (76/77 ok); 724 uncovered events since 00:35 not in seen (185 TG/AP). add_repo tool not available; used existing clone. Web search indexes few of today's articles; only Hans India pages could be found reliably. Published 3: KRMB chairman Nagarjuna Sagar visit from Dec 14 (Hans 04:49), Rangareddy 18 mandals deficit rain (Hans 04:20), Ethel Caterham dies at 117 (BBC/Yahoo 01:09 + LongeviQuest, confirmed). Duplicates: Chaitanyapuri student death (card 11 Dec), Ponguleti re-survey review (card 11 Dec), AP panchayats Rs 992 cr (11 Dec), pushkaralu Kumbh-style (11 Dec), hate speech bill (11 Dec). Skipped (sensitive single source): two TGSRTC staff deaths, AICC MLC war rooms (party politics). Nipah Jagtial/Karimnagar feed item is a recap of 9 Dec figures, no new development verified. Not opened: TG constable hall ticket (only exam-portal sources), Nuapada labourers rescue (NIE/TOI not found), AP green hydrogen 2.2 lakh cr (TOI not found; similar card 11 Dec), Naidu Godavari ghats/proxy rule (NIE not found). build_previews index/lang/sitemap.xml reverted; imagecheck errors pre-existing credits.json items."
-  },
   {
    "window": "2026-12-12T09:05:00+05:30/2026-12-12T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 02:05 IST 15 Dec. Feeds 10:10 IST (75/77 ok); 822 uncovered events since 02:05. add_repo tool not available; used existing clone. Published 5: Chevella loan-app blackmail death (Siasat 09:55 + TV9, confirmed, sensitive-suicide, no names/method), Khammam CP ganja crackdown (Hans 06:00), Tiruchanoor Panchami Theertham (Hans 05:55), Khammam 11-yr-old film music director (Hans 05:45), Microsoft IIS flaw hits US govt (Business Standard/AP 08:06 + Security Affairs/Reuters, confirmed). Single source (sensitive, not published): NSU Tirupati student dengue death + protest (Hans 05:58), Vizag steel plant SMS-2 fire (DC 08:55, details awaited), MP Arvind ROB claims (V6 10:02). Old/outside window: Kamareddy NH-161 mother-baby crash (Vaartha/Prabha/Asianet 14 Dec; TOI 04:42 not opened), Turmeric Board CEPA (Hans 14 Dec 06:05), TTD VIP break (7 Dec), OGH lizard (TT 10:36, after END – next run). Not opened (no indexed copy): KGBV Papannapet, Bhoiguda timber fire, Begum Bazaar dosa shops, insurer Rs 74,284, colleges bandh, Asifabad toddy protest, Anakapalli data centre, digital arrest Rs 1.31 cr, Mahesh Goud BRS, MLC 11.89 lakh, AP panchayats Rs 690 cr. Fewer than 8 district searches (4)."
+  },
+  {
+   "window": "2026-12-15T10:35:00+05:30/2026-12-15T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 4,
+   "late": 4,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 02:35 IST 15 Dec. Feeds 10:44 IST (77/77 ok); 211 uncovered events first seen since 08:30. add_repo tool not available; used existing clone. Published 4: Mailardevpally Bolero-bike crash 2 dead (TT 10:09 + Siasat 10:55, confirmed, sensitive-accident, no names), Ranga Reddy consumer commission orders insurer to pay Rs 74,284 (Siasat 09:44, single), New Bhoiguda timber depot minor fire (TT 09:32, single), Modi's 3 G20 initiatives in Miami (Siasat/IANS 09:37, single). Old/outside lookback: Guntur job mela (DC 13 Dec 21:57), Pioneer TG fog forecast (14 Dec 14:47), Nipah 7th case (DC 12 Dec). Not opened (no indexed copy): PRLIS national status, Godavari-Cauvery interlink, Metro Phase-1 independent engineer, KBR Park corridor pillar, Khelo India Goutham 2nd gold, TG CEO Dec 16 deadline, World Bank/ADB Amaravati (Hans fetch refused), KRMB at Sagar, Chamanapalli R&R, railway linen loss, AP 12 laws Telugu, Nirmal Israel job fraud, Begum Bazaar dosa shops, US student death (ETV, sensitive). Fewer than 8 district searches (2 combined). index/lang/sitemap.xml from build_previews reverted."
   }
  ],
  "seen": [
@@ -7176,6 +7176,41 @@
   },
   {
    "url": "https://vaartha.com/telangana/kamareddy-road-accident-car-overturns-mother-daughter-dead-nh161/819424",
+   "d": "2026-12-15",
+   "w": "old"
+  },
+  {
+   "url": "https://telanganatoday.com/two-youths-killed-in-road-accident-in-hyderabad",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://siasat.com/hyderabad-two-killed-as-bolero-trolley-rams-into-motorcycle-3601592",
+   "d": "2026-12-15",
+   "w": "dup"
+  },
+  {
+   "url": "https://siasat.com/hyderabad-insurer-told-to-pay-rs-74284-over-rejected-medical-claims-3601567",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/fire-at-new-bhoiguda-timber-depot",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://siasat.com/pm-modi-proposes-three-g20-initiatives-for-global-south-3601566",
+   "d": "2026-12-15",
+   "w": "pub"
+  },
+  {
+   "url": "https://dailypioneer.com/weather/december-15-weather-report-chilly-nights-in-north-telangana-dense-morning-fog-in-east-and-central-telangana-expected",
+   "d": "2026-12-15",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-reports-seventh-nipah-case-in-karimnagar-2013334",
    "d": "2026-12-15",
    "w": "old"
   }
