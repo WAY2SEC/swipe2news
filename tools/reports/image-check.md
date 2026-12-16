@@ -177,9 +177,9 @@ Files: news.json, archive/2026-12-16.json
 
 ## Warnings
 
+- 16.12.2026: e/software-work used 3× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/entrance-exam-preparation used 2× (no similar picture left in the library – consider adding one)
-- 16.12.2026: e/software-work used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/justice-scales used 2× (no similar picture left in the library – consider adding one)
