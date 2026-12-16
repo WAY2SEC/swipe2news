@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T16:05:00+05:30",
+ "cutoff": "2026-12-16T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T14:05:00+05:30/2026-12-13T14:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 06:05 IST 13 Dec. Feeds 14:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: ICMR/NIOH teams test bats and toddy in Jagtial for Nipah (Siasat 13:59 + Hans India; confirmed, sensitive health), Sri Lanka bowl first in Vizag ODI (Telangana Today/IANS 14:18; single). Single source sensitive: NIA to take over 3 Hyderabad trafficking cases (Telangana Today 14:25). Skipped (old): Chelgal toddy tappers IMFL pledge (DC 00:18, before lookback), Revanth 2036 Olympics pages found were July 2026. Not opened: ANI Telangana CM congratulates Sudarsan Pattnaik (fetch error). District searches (Adilabad/Nirmal, Mahabubnagar/Wanaparthy, Kadapa/Anantapur, Rajahmundry/Kakinada/Eluru, Sangareddy/Medak/Kamareddy, Ongole/Nellore, Suryapet/Bhongir/Jangaon) returned tag pages only. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T14:35:00+05:30/2026-12-13T15:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 15:35-16:05. Lookback from 07:35 IST 16 Dec. Feeds 15:47 IST, 76/77 ok. add_repo not available; used existing clone. No new card; updated 15 Dec Chhattisgarh Assembly card (_sid ji9soy) with new development: panel under Minister Ramvichar Netam, session adjourned sine die (Hitavada + Pioneer + DH), officials removed (Pioneer, attributed); re-listed in news.json. Duplicates: Chintoor IAS caning probe (09:35 card), Hyderabad Metro takeover (09:35 card), TTD Vaikuntha registrations (DC 10 Dec/Hans 6 Dec, old). Skipped: TG ex-sarpanch bats/Nipah (Siasat, not found). Not opened: APIIC land handover (BusinessLine), Andhra labourer GATE (ET), SC male sexual-assault victims (Vaartha), Karimnagar AYUSH hospital, Bhupalpally ASHA. District searches: Nizamabad/Kamareddy, Tirupati/Chittoor, Warangal/Khammam - tag pages only. index/lang/sitemap from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T16:05:00+05:30/2026-12-16T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 11,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 6,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 16:05-16:35. Lookback from 08:05 IST 16 Dec. Feeds 16:13 IST, 75/77 ok. add_repo not available; used existing clone. Published 3: Manchu Manoj & Bhuma Mounika announce political entry at Allagadda (AP7AM 14:42 + Oneindia 14:53; party/constituency not named; outlets differ jayanti/vardhanti, not stated), T-Hub-Launch Texas startup corridor (Siasat 15:49 + UNI 15:27), TGHRC investigation wing 64% vacant per India Justice Report (Siasat 15:54 + ThePrint/PTI). Duplicates: Sangareddy auto crash 3 girls (15 Dec 22:05 card), Medak KGBV food poisoning (15 Dec 11:35), Hyderguda 9 women rescued (15 Dec 21:05), Jangaon Collector HC (15 Dec 23:05), Naidu financial crime bureau (13:05 card), HYDRAA Amberpet (14:35). Single source: Asifabad jeep-auto crash 2 dead (Telangana Today only). Skipped: Hasina return security (ThePrint 14 Dec, old), Pike River NZ charges (ABC 07:17 IST before lookback; Al Jazeera copy not opened). Not opened (typed feed URLs refused): Hyderabad wife staged gold theft (ETV/V6/NTV), AP IJR 6,000 complaints (The Hindu), APIIC land handover (BusinessLine). District searches: Karimnagar, Visakhapatnam, Khammam/Bhadradri, Tirupati/Chittoor, Adilabad/Nirmal/Mancherial, Eluru/W Godavari/Kakinada, Mahabubnagar/Wanaparthy/Gadwal, Kurnool/Anantapur - tag pages only. index/lang/sitemap and 15 Dec archive edits from build_previews reverted."
   }
  ],
  "seen": [
@@ -7058,6 +7058,56 @@
    "url": "https://www.deccanherald.com/india/warning-to-bjp-rahul-gandhi-after-tribals-storm-chhattisgarh-assembly-asks-party-govt-to-talk-to-protesters-4256212",
    "d": "2026-12-16",
    "w": "dup"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890457/we-are-entering-politics-will-announce-mounika-constituency-soon-says-manchu-manoj",
+   "d": "2026-12-16",
+   "w": "2026-12-16T16:35:00+05:30"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/andhra-pradesh/manchu-manoj-announces-political-entry-confirms-contesting-in-next-elections-details-here-519459.html",
+   "d": "2026-12-16",
+   "w": "2026-12-16T16:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/t-hub-partners-with-us-firm-to-help-hyderabad-startups-expand-3602456/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T16:35:00+05:30"
+  },
+  {
+   "url": "https://www.uniindia.com/business-economy/tech-telangana-t-hub-partnership-16dc5/278955",
+   "d": "2026-12-16",
+   "w": "2026-12-16T16:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/for-3-years-telangana-human-rights-commission-had-no-one-heading-it-3602515/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T16:35:00+05:30"
+  },
+  {
+   "url": "https://telanganatoday.com/two-killed-four-injured-in-asifabad",
+   "d": "2026-12-16",
+   "w": "2026-12-16T16:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/hc-raps-jangaon-collector-over-ai-orders-seeks-stand-in-officer-3602208/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T16:35:00+05:30"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394",
+   "d": "2026-12-16",
+   "w": "2026-12-16T16:35:00+05:30"
+  },
+  {
+   "url": "https://theprint.in/world/bangladesh-security-forces-on-high-alert-amid-tensions-linked-to-hasinas-planned-return/3126287/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T16:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-orders-financial-crime-bureau-in-andhra-pradesh-police/article71821418.ece",
+   "d": "2026-12-16",
+   "w": "2026-12-16T16:35:00+05:30"
   }
  ]
 }
