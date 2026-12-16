@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T06:05:00+05:30",
+ "cutoff": "2026-12-16T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T21:05:00+05:30/2026-12-12T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 4,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 1,
-   "gaps": "Lookback from 13:05 IST. Feeds 21:11 IST (only 11/77 feeds OK in status.json); 111 uncovered events since 13:05 after URL de-dup. add_repo tool not available; used existing clone. Published 4: Nipah 7th case Karimnagar (Telangana Today 21:04 + Siasat 21:18; sensitive, confirmed), KIYG first TG gold swimmer Baggu Goutham (Telangana Today 19:45 + IANS 19:26; late), Vijayawada 37th book festival Jan 1-11 (The Hindu 20:10 via KhanList; single; venue omitted - Hindu and Hans India differ), IRCTC Bharat Gaurav pilgrim trains stop at Warangal/Kazipet (Siasat 14:01; late; single). Skipped (old, first published before lookback): Enugu Ravinder Reddy rejoining BRS Dec 16 (DC 11 Dec 21:29), TG HC failed-business directors ruling (LiveLaw 11 Dec 19:25). Single source/wire only: Houthi Saada prison strike 55 dead (AFP copies only). Review (no verifiable time): Degree/PG fee reimbursement dues + Dec 14 bandh (Matrix News, no time; The Hindu not opened). Not opened: typed feed URLs refused (PROVENANCE_REQUIRED); ANI Nipah, RatedNews; Over-speeding 88% road deaths (The Hindu 20:11) not found by search. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-12T22:05:00+05:30/2026-12-12T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 05:05-06:05 (05:05 run state). Lookback from 21:05 IST 15 Dec. Feeds fresh (05:13 IST, 75/77 ok, 808 uncovered events in lookback). add_repo tool not available; used existing clone. Feed URLs (thehindu/france24/guardian) refused by fetch proxy; WebSearch with allowed_domains rejected; plain searches mostly returned old pages, exact-headline extended searches worked. Published 5: SCCL rescue teams to Bengal (Hans 00:05 + Hindu), Nalgonda Jal Sanchay award (DC 22:42, HMTV/TOI), NTRUHS 99.31% (DC 21:58 + Hindu), Chandrampalem FOB Vizag (DC 02:27 + Hindu), Zelenskyy ready to step down (Korea Times/Reuters 04:55 + ABC). Duplicates: Sangareddy inter students crash, SHIGRA launch, toddy curbs. Skipped old: GVMC mayor oath (Hans 3 Dec), Sonia FIR court (14:56 15 Dec). Not opened (left uncovered for next run): Guntur-Tirupati Exp to Trichy, Polavaram June (Eenadu/Vaartha), Devadula one-year target, TTD smart bus stops, Lammasingi domes, Green Hydrogen summit, Modi G20 nuclear, G20 declaration. District searches not done this run. index/lang/sitemap from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T06:05:00+05:30/2026-12-16T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 7,
+   "late": 7,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Window 06:05-07:05 (06:35 run left no state; cutoff was 06:05). Lookback from 22:05 IST 15 Dec. Feeds fresh (06:21 IST, 74/75 ok, 766 uncovered in lookback). add_repo tool not available; used existing clone. Published 7: Devadula review (Hans 04:54 + TMV), HC lakes prohibited list (DC 00:05), Gurukul CET Feb 21 (DC 01:52), Hyderabad 70% tax (DC 23:34), SC turns away AP judicial officers (LawChakra 22:20 + LiveLaw), US agent murder charge (PBS/AP 01:15 + ABC; sensitive, names withheld), Jack Clark AI claim (Telegraph/AOL 03:35, lbl claim). Duplicates: AP Jal Sanchay (published 14 Dec), Jagtial toddy relaxation. Skipped old (feed times wrong): Anakapalli car-bus crash (13 Dec), Cyclone Murasu NDRF (Nov), SC AP SEC candidate list (Oct), Murmu Dec 18 visit (11 Dec), MONIN plant (9 Dec); GVMC mayor oath skipped (conflicting reports on date). 8 district searches (Adilabad, Warangal, Nellore, Anantapur, Mahabubnagar, Nizamabad, Srikakulam, Mancherial/Peddapalli) returned only tag/old pages. index/lang/sitemap from build_previews reverted."
   }
  ],
  "seen": [
@@ -6033,6 +6033,71 @@
    "url": "https://www.thehansindia.com/amp/news/cities/visakhapatnam/mukka-sravani-to-take-oath-as-mayor-tomorrow-1148092",
    "d": "2026-12-16",
    "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/uttam-pitches-for-speedy-execution-of-devadula-lift-irrigation-project-1152103",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-hc-directs-upload-all-lake-details-in-hmda-with-survey-numbers-in-prohibitory-list-2014321",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-gurukul-entrance-test-on-feb-21-apply-by-jan-21-2014342",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-core-region-generates-70-of-telanganas-tax-revenue-2014302",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://lawchakra.in/supreme-court/andhra-judicial-officers/",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/nation/immigration-officer-charged-with-murder-in-shooting-death-of-alex-pretti-in-minneapolis",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aol.com/articles/humans-no-longer-keep-pace-220537000.html",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-wins-jal-sanchay-awards-for-second-year-2014330",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://newsonair.gov.in/five-killed-two-seriously-injured-in-car-bus-collision-in-andhra-pradesh/",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://ddindia.co.in/2026/11/ndrf-deploys-three-teams-from-tamil-nadu-to-andhra-pradesh-ahead-of-cyclone-murasu-landfall/",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/amp/news/cities/hyderabad/president-murmu-to-arrive-in-hyderabad-on-dec-18-for-winter-sojourn-1150537",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/business/monin-opens-rs-400-crore-manufacturing-rd-facility-in-telanganas-sangareddy-1150482",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.livelaw.in/top-stories/supreme-court-rejects-andhra-pradesh-judicial-officers-plea-for-transparency-in-district-judge-recruitment-promotion-quota-0-vacancies-562730",
+   "d": "2026-12-16",
+   "w": "skipped"
   }
  ]
 }
