@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T15:05:00+05:30",
+ "cutoff": "2026-12-16T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T13:05:00+05:30/2026-12-13T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST 13 Dec. Feeds 13:13 IST. add_repo tool not available; used existing clone. Published 4: Cyberabad CP orders Madhapur pub/hotel licence checks (NewsMeter 12:32 + Siasat; confirmed), consumer commission orders SBI General to pay Rs 38.10 lakh for burnt tipper (NewsMeter 12:57; single), crocodile caught on Kadem project road, Nirmal (HMTV 11:04; single, late-found), over 1,000 rescued at Zoji La (Tribune/PTI 10:09 + DH + Jagran; confirmed, late-found; other-state slot). Duplicate: IE India-Canada deal dairy exclusions (deal covered 06:05). Skipped: Vizianagaram explosives factory blasts (first report 03:04, before lookback), OpenAI-CM meeting (first reported 12 Dec). Not opened: UNI ORR AI cameras (fetch error), India TV Zoji La. Pakistan convoy attack: no current source found. Generic TG/AP and district searches (Mahabubnagar, Prakasam, Eluru) returned tag pages only. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T13:35:00+05:30/2026-12-13T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 14:35-15:05. Lookback from 06:35 IST 16 Dec. Feeds 14:48 IST, 75/77 ok. add_repo tool not available; used existing clone. Published 4: AP SIR final roll 3.78 cr, 38.27 lakh fewer (NTV 13:27 + TV9 14:22 + Hans 14:42; election, confirmed), Sangareddy GGH superintendent suspended by Collector + TGGDA objection (Telangana Today 14:45/13:31), NAREDCO Amaravati Property Festival Dec 18-20 (The Hindu 14:15 + Hans), NSTR wireless network plan (The Hindu 14:06). Duplicates: TG SAFE Nirmal 8 eateries (already in 12:35 card pts), AP crime rate/DGP (13:05 card), AP Rs15,000 auto scheme (11:35 card). Skipped: TG police constable hall ticket (Careers360 12 Dec, old). Not opened / not verified: India-EU FTA signing (not yet confirmed signed), Saudi Riyadh missile interception (single), two police vehicles overturn (Disha/Prabha single-ish), Gachibowli bus hub (Oneindia only). District searches: Adilabad, Kurnool/Nandyal, Warangal/Hanumakonda, Nellore/Prakasam, Mahabubnagar/Nagarkurnool, Kakinada/East Godavari, Medak/Siddipet, Anantapur/Kadapa - mostly tag/epaper pages. index/lang/sitemap from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T15:05:00+05:30/2026-12-16T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 15:05-15:35. Lookback from 07:05 IST 16 Dec. Feeds 15:13 IST, 77/77 ok. add_repo not available; used existing clone. Published 1: SC lists Umar Khalid/Sharjeel Imam bail pleas for Jan 8 (Verdictum 14:32 + The Pioneer; outlets differ on 'interim bail refused' wording, card says no relief today). Duplicates: Hyderabad 790 stamp papers forgery (09:35 card). Skipped: TG EV road-tax exemption feedback (DC/Hans 14-15 Dec, before lookback), Naidu collectors meet preview (DC 14 Dec). Single source: ED searches on Subhash Chandra (PTI copy via Outlook Business/Siasat). Not opened: feed URLs typed from list refused by WebFetch (Siasat LPG/LNG, The Hindu Ramchander Rao jobs claim, Siasat ED); search found no fetchable copy of DC car-showroom robbery (Nalgonda), AP police age-limit (NewsMeter/TeluguBulletin), GRIET deemed status (HMTV), Karimnagar AYUSH hospital (Medical Buyer). District searches: Nalgonda, Khammam, Srikakulam/Vizianagaram, Kurnool/Anantapur, Nizamabad/Kamareddy, Guntur/Vijayawada, Mancherial/Peddapalli, Hyderabad - tag pages only. index/lang/sitemap from build_previews reverted."
   }
  ],
  "seen": [
@@ -6993,6 +6993,26 @@
    "url": "https://news.careers360.com/telangana-police-constable-hall-ticket-2026-out-download-link-tgprb-in-recruitment-exam-date-timings",
    "d": "2026-12-16",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.verdictum.in/supreme-court/umar-khalid-sharjeel-imam-bail-plea-on-january-8-larger-reference-can-decided-later-1627875",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.outlookbusiness.com/corporate/ed-searches-against-subhash-chandra-essel-group-in-money-laundering-case",
+   "d": "2026-12-16",
+   "w": "single"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-seeks-public-feedback-as-ev-tax-exemption-nears-end-2013935",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-to-review-governance-development-at-collectors-meet-2013926",
+   "d": "2026-12-16",
+   "w": "skipped"
   }
  ]
 }
