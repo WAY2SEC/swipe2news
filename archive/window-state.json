@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T19:35:00+05:30",
+ "cutoff": "2026-12-16T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T17:35:00+05:30/2026-12-13T18:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 6,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 09:35 IST 13 Dec. Feeds 17:42 IST (76/77 ok). add_repo tool not available; used existing clone. Published 3: CM orders on Indiramma family insurance, 18 lakh families yet to register, deadline Dec 18 (Disha 12:07; single), Godavari Pushkaralu on Kumbh scale, Rs 226 cr works at Dharmapuri (Hans India 11:11 + IND Today; confirmed), megalithic cairn burial found in Devaruppula, Jangaon (HMTV 17:02; single). Duplicates: Prakash Raj case (10:05), Mallepally lift (10:05), RK Beach lifeguard (13:05), India-Canada deal (06:05), Naidu women reps' relatives (12 Dec), AP Kumbh-scale Pushkaralu (11 Dec). Single source not published: Tandur task force gambling raid naming councillors (V6 17:19; sensitive), JD(U) Sanjay Jha national president (UNI 12:06; ANI page failed). District searches returned only tag pages. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T18:05:00+05:30/2026-12-13T18:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 19:05-19:35. Lookback from 11:05 IST 16 Dec. Feeds 19:15 IST, 72/75 ok. add_repo not available; used existing clone. Published 2: GRES/Gokaraju deemed university (Telangana Today 17:49, single routine), Nandi Awards Ravi Shankar walkout row and AP fact-check video (Daily Jagran 17:28 + FPJ; lbl claim). Skipped: Khammam 4 held in 130 burglary cases (Telangana Today only - single source sensitive), Kavitha says plot against KTR / shadow cabinet (only Andhra Jyothy 12:27 opened; The Hindu fetch refused - single opened, sensitive), TG SSC colour photos on certificates (TT 19:37, after window end - next run). Duplicates: Modi in Brussels EU pact (existing card). Not opened: The Hindu Kavitha, India TV Nandi, Munsif Gokaraju. Generic TG/AP searches returned tag pages only. index/lang/sitemap edits from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T19:35:00+05:30/2026-12-16T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 7,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Window 19:35-20:05. Lookback from 11:35 IST 16 Dec. Feeds 19:48 IST, 75/77 ok. add_repo not available; used existing clone. Published 7: Governor summons Assembly 9th session Dec 21 (Asianet 20:00, official GO 37; follows 15 Dec 'likely' card), TG SSC colour photos/QR hall tickets (TT 19:37), KIYG Telangana 26 medals 8th (Organiser 19:10), Excise 2026 review 26,279 cases/19,159 arrests (NewsMeter 19:10), TG SAFE Know Your Outlet + Food Safety Act penalties (NewsMeter 19:36), TG rice prices +33%/Nov CPI 6.68% (Pioneer 14:12, late), Sharmila alleges 38 lakh AP vote deletions (Oneindia 19:35 + Disha; claim). Skipped: IND v SL 2nd ODI (result not yet in any source; next run). Duplicates: AP SIR final list (15:05 card), WOFA Vizag (05:05 card). Not found: HUDCO Rs9,161 cr HAM loan (The Hindu), Hemalatha Tirupati ZP, Housing Board EMD, Pawan Kalyan CCTV court remark. index/lang/sitemap edits reverted. imagecheck 168 pre-existing errors (credits.json), none on new cards."
   }
  ],
  "seen": [
@@ -7443,6 +7443,56 @@
    "url": "https://www.thehindu.com/news/national/telangana/cm-and-harish-targeting-ktr-to-finish-brs-kavitha/article71822887.ece",
    "d": "2026-12-16",
    "w": "skipped"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/telangana-governor-summons-assembly-for-ninth-session-on-december-21-articleshow-2htatgx",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-ssc-certificates-set-for-makeover",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://organiser.org/2026/12/16/432985/bharat/khelo-india-youth-games-2026-telangana-climbs-to-eighth-with-26-medals-maharashtra-leads-with-81/",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/top-stories/telanganas-drug-crackdown-in-2026-38-tonnes-of-ganja-seized-19159-arrested-781431",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/top-stories/ordering-food-online-telangana-warns-food-adulterators-of-up-to-10-years-in-prison-rs-10-lakh-fine-781435",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://dailypioneer.com/telangana/rice-prices-up-33-in-telangana-as-state-inflation-outpaces-national-average",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/andhra-pradesh/ys-sharmila-alleges-38-lakh-voter-deletions-in-ap-under-sir-accuses-chandrababu-and-modi-of-conspir-519497.html",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/ys-sharmila-makes-sensational-allegations-regarding-the-disappearance-of-votes-in-ap-609054",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://ianslive.in/2nd-odi-record-breaking-rohit-slams-179-as-india-post-3978-against-sri-lanka--20261216182924",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://theprint.in/india/andhra-cm-calls-on-icai-members-to-mentor-local-entrepreneurs/3128459/",
+   "d": "2026-12-16",
+   "w": "duplicate"
   }
  ]
 }
