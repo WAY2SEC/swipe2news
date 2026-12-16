@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T05:05:00+05:30",
+ "cutoff": "2026-12-16T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-12T20:35:00+05:30/2026-12-12T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 3,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 12:35 IST. Feeds 20:42 IST (76/77 ok); 1010 uncovered TG/AP events. add_repo tool not available; used existing clone. Published 3: Bandi Sanjay 3,000 PPE kits for Nipah teams Karimnagar/Jagtial (Hindudayashankar 17:32 + ManaSakshi 19:07; Hans India says 1,500 for Jagtial - said so; confirmed), Passport Mela ~4,000 served (Telangana Today 20:37; single), Kolanu Bharathi temple Rs 1.40 cr from Srisailam Devasthanam (Deccan Chronicle 20:05; single). Duplicates: Class 10 sit-ups death (covered 11 Dec), special TET 86.25% (covered 11 Dec). Skipped: Salman Khan rowdy-sheet/PD Act (single source Siasat, sensitive), Vinod Kumar CURE-PURE-RARE criticism (party claim, only Telangana Today opened; RatedNews failed), Kodangal lorry crash (first reported 11 Dec). Not found: NDTV Hyderabad defence firm Rs 500 cr, Tirumala alert (News18/Vaartha). District searches (Nalgonda, Khammam, Visakhapatnam, Kurnool, Nizamabad, Vijayawada, Warangal) returned only tag pages. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-12T21:05:00+05:30/2026-12-12T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 23:05-05:05 (overnight). Lookback from 15:05 IST 15 Dec. Feeds stale (last 23:15 IST, 72/75 ok) – used feed list plus search fallback. add_repo tool not available; used existing clone. Published 4: EAGLE Force drug ring 22 held (DC 23:12 + Hans 01:05 + ETV; sensitive-crime, accused not named), Bengal Chinakuri mine blast toll 5, 53 trapped (Siasat/PTI 22:57 + DH + Onmanorama; sensitive-deaths, update of 14 Dec card), WOFA Vizag Dec 16-18 (DC 20:46 + DC/PTI), Tesla EU assisted-driving approval (Electrek 18:12 + Euronews/Yahoo). Skipped: Mukka Sravani GVMC mayor oath (TNM 10 Dec, old; Hindu 22:58 not opened), Nipah 41 negative (ETV live blog only, no article opened), Devadula review (ETV live blog only). Not opened: Siasat TG SAFE 51 licences, Siasat Trump-Modi deal, Hindu Vizag foot overbridge. District searches (Karimnagar/Peddapalli, Nizamabad/Kamareddy, Tirupati/Chittoor, Guntur/Nellore/Kurnool, Khammam/Bhadradri, Srikakulam/Vizianagaram/Kakinada) returned only tag/old pages. index/lang/sitemap.xml from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T05:05:00+05:30/2026-12-16T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 13,
+   "published": 5,
+   "late": 4,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 05:05-06:05 (05:05 run state). Lookback from 21:05 IST 15 Dec. Feeds fresh (05:13 IST, 75/77 ok, 808 uncovered events in lookback). add_repo tool not available; used existing clone. Feed URLs (thehindu/france24/guardian) refused by fetch proxy; WebSearch with allowed_domains rejected; plain searches mostly returned old pages, exact-headline extended searches worked. Published 5: SCCL rescue teams to Bengal (Hans 00:05 + Hindu), Nalgonda Jal Sanchay award (DC 22:42, HMTV/TOI), NTRUHS 99.31% (DC 21:58 + Hindu), Chandrampalem FOB Vizag (DC 02:27 + Hindu), Zelenskyy ready to step down (Korea Times/Reuters 04:55 + ABC). Duplicates: Sangareddy inter students crash, SHIGRA launch, toddy curbs. Skipped old: GVMC mayor oath (Hans 3 Dec), Sonia FIR court (14:56 15 Dec). Not opened (left uncovered for next run): Guntur-Tirupati Exp to Trichy, Polavaram June (Eenadu/Vaartha), Devadula one-year target, TTD smart bus stops, Lammasingi domes, Green Hydrogen summit, Modi G20 nuclear, G20 declaration. District searches not done this run. index/lang/sitemap from build_previews reverted."
   }
  ],
  "seen": [
@@ -5786,6 +5786,251 @@
   },
   {
    "url": "https://etvbharat.com/te/state/live-blog--15th-december-2026-latest-top-news-information-across-telangana-tgs26121500630",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/sccl-sends-three-mine-rescue-teams-to-west-bengal/article71819460.ece",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUNDOTNSSVBIUnhHbktXc2RHbGN3ZFhjV2ozbmxZYjdvZHpVMzFLM0ZGTTFiZG1SZHA1ZmVSZGJtckdjT2FpY3p4RXpxOE5WR0RZd1NVSnR3dnNBUFJmLVdhY29BQ2V3MTBGOFNQTzhhcGV5Z1RKaW9LMHhoSFhTQUN2SE1hcHozR21nRDA0eHVGa0t2RkUtNURZYXViVXJMbnhkNjZobk5TMzV0Y2xqSWxVTC0zUXQ4cHfSAcABQVVfeXFMUDNjUkxMVVVxc0hTd0s5QXZFVG5sUTI1UDBrTVVWdXVHanprYmp5MjFubTdXT1psMmVweHdLT2EzZ2dnbm5WOEVZbEY4RGFvM3VfNXBBV01UWUZDYXBveTN6Tmt0djJwVUI2MVZLMDJrN0wtbnBzMEE0YVdyUEhscC1wenNJenYtSVRlSDAwUFVVQ1JnY2xDenlCWTdXejVZMVJiXzNreUJNZjVQTWNMelF4RHVTanVsV3M2ZGlmRnlY?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYzQ4X3hHdDRNMkxpOTZGZlB1S0dydU5DVk1lMWJLSC1LUFNBc0pLdFJsMVZaT092TUk3cGFIbkhHemEybm5LOUFaYkU0MmJXdHRjUE14eUE1UEFTY1E4TzdlcUZ0SW5sSHNBdGZMcEVraEduVVo5SlgzWU5kNzJ3WUVrbXY0TVdKb3lXVExUR0NkWXRNZnZKazY5MU1lZ2w3aF9DQVJGemhkSzhsazZCZFBxbWoxRlNO0gG-AUFVX3lxTFB1ZS16NUg4SHNMdERDZkw3R3FMRGZyZG9xRHpwY1dmOFJDZ0VmOUNEMzdCVFpIUV9pRXVBSUMxbkVuWVphRWV3Q3FIUnFtZnNzR2pyNm5ZQk1DbkZhNDN4NEY1UzdNZEVyeWZBWjdXazZNVmd0MDVwSUZ2ekdBcGNZT3R6OTVrZnVVSVZfNU9JR1JFY0ItZ3ZQUW5uWkI1NEdqNjNmUVVPS1VDdkZSYVcxQWYwdzhwNmxXc3ZRUUE?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNWtjTmRQMUpsRzdHZEwtT1Z5THhEY2kwMDRhdlp0NXNsQnpVUUE3UVhDYjJ0LWRubjE4Mlo5YnFpempOMzFvYmV2ZzY5ak9QZTFyLXYycGtLMHFFR3plOG1zU2dlMDhZSURDTDVfUV92LWMwWExpOUZ5TW1OVDY4LUtqV2hzUlA0QkxmbHZvM1dZTWhQMWpiTkgzeVE0aEhHeHlXYjV3YTRWSkswXzhvd0J0VlUwX1Jz0gG-AUFVX3lxTE1EUWZRRVIyWnRIc1FCQ3YxUS1GU2RHYmZGYWpoWlZsdWNyOVJSdU5ORFlTRXFkMF9zSk5zeTBkOFdWSGlXRVduYUZvVFhjMFROUk10UWlCOHVxQ2QyVzlUODAwVlpvejd3UGNFRmxaSTVfNGtYcjRfcTZSRG9Dd3ItZVd6bjB0Sk8zNUJmLV8wcEJtY2FUS3RHdUJlVk5CUnVqQzFkUWJ2MWFTeGxsU2FBMk4yWjREWkZiUWFLOXc?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSEE1cUJzMzNWLUx5ZGNjUWpJYXFiOUxFWXNYSDNiOGhyd3pRYzNSaUdtcG9GLTJ5NExVVlh2RmtrQWpLbGlsZjNkX1hIZi02OFhkRk12LUZ1TmtHQnlOc09FV3NPc1F0dFpYdFdaN0QtZmNCS0d5ODRIQU5rblFmeVJTX1puaDBfQnZIVDFrT1RDUWRRT1ZyNU5valQ5RTJLN2NmQjZXTjRwZjRaU1VZTjVrZGxJQ2JDRHdlZlkya1VQWDVNRnRNTEExc2zSAdIBQVVfeXFMTVdlZ3pGc3lTY0ZUY3BLdVR1VXpHRUJlY3R3UjV0RjNicGxGcmR5NjRRUW5pUVY1VUVMdktxYzBnS2VjR05UQ3BZNmdxWWZabE5tU2xTdTRkeFhhSEJHVWVBU1RvdDU3MWEySnhaMXZKR0pfVV9yOVd3aUFmbS1UZk5kZ0JrWGlGNnhRV3VfQ21EVmJMQU9VaXdxNk9ySWNqZmQ5c0dQNW5WbXdSWEZkTmxkQVN6RU9icC00c01pVUVJcnlTdk80RWJwOUpOYS1hX2pn?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JX256TUltWGpKR21BZWZHVEUxcTdWN3J2QkRVQjdTMEFyRnBFeWROSUw5R0h2b0RZOUo2WHE5dXdHc0lLNE1YOUpvZk5WbFphd3NGemZpRUJWWDdCazFqMkVsbEF1UEw2bFZHdmFRYUNwV2xhVVl0dmhR?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcnM0YVZPWGt2b3RPNmZaZ0RKS1NlVEJIOXhIRGpjR3MzZng5eTBZTzd6Z0xiWnRlcGIxbk9pREl6alkwTXRHa0p4czR5Z2RFWktiMS1WS1JiM1ZFUUNPU0hPeFFKQ1I4RHFhS0dxRldhT3JNd3hKRlljejFIZ0pWV2JSZGxMWHJGRGdsUnVqYjR1ckQwRURNcEoybnR3d2Nyb1pnN2Y3YXpYNmVoaERvdXJR0gG3AUFVX3lxTFBtdDZFdkZrZmFlcDNuV1gzTVJrdjA1WjJjRUcyV3c5SVNQXzloTk1YNjVOcXBzVGliNW1YaFhrQTRwQWpTTzRvTU9KSjI4eUxGSWlLX0JTZTJucTJKRmt3WDJQd3QwaHltdzJCVkRRblE2Z0ZtVzM0RHBDSGxzeTRnM0tCSWRJZGgyQ0xNM1FUX2dvZFJuSlBtX3I0ejJJWmIzWWl2YTVHd0I3Wi1qQWJsOS1iY09Eaw?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR3NfbU45ZHVkM3JZWFcySmtQdXYtbHVrQlFkVDdaYTVvWTBlVWZDM1J0Z0J5RmM4U2pnN3ZzbURyRWxrZWRwUGVENjZhU084NVI2RzB5cm1rN09TZ1lsSmQ1RkJ3VlhIWk9JdG82LU5zVnJqYVdGdjhTSmgzRDR6M0Z2Y1JPUjlrbDh5aUJXMklQRENoXzJEbjJhVFdGNjBJdE5mQ3U2M1k4Z3BHaXRycjYyYUg0MlYtcjhXd3V2QlNfMVZINzg1ZHFVaWs3R0RNZFB5dENIRV9uTEU2a1RNSdIB5gFBVV95cUxOVXZPVnkxOG5QVkJ2QVBKRmpBdnd2MFd1Uk5hZ0w1b0U2X29zV1VkWGhOSEdoRzlDbFNPdVpKc0hiR0syMVhqX0NTN1g5dzMzbE0tcjVYMnl2V19QVnI2WGRxQ2tnZ29nUmpON3pTNEx3T1pFejR2dzN4dFRtS0QtM1p5R1NOUEJMcnZScnNfRWV1TzFOZGRieXQ2eUIzWUJpeUNpVDRGazg0a2JXSEcxNTRoYlI5c3hLNmo4TGw1Sk5GQUIzc1hPcEFNUzFMWDlSSExtaFpDOXE0bDBsZi1INndqYkZHZw?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ntruhs-records-9931-pass-rate-in-super-speciality-exams/article71819261.ece",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQjVvNFhmT1ZPZEpsTmNRdGFlVk1TbjZpa1ExUnJmMU1TWWg1WHdicnpBN0NsbU5NbUJBemlObHRnaGlSQTdQN0FTRmJjb2tscXdBSXotbFRNbkpwbGo2Z0Q2MVVYekFBNjZIc0lsY25SYUdiVDJENVcxRm1RZ2NNSUtVVU8xZlNIWGFGMlkzOGE0cm5NZmdKbGpGdnBsRmEyUm93VEdZU1FJNkd4bDVQV3NSZUFPN3dJNmo5T1dNOUgtbUU0N2RFaNIBzwFBVV95cUxPS05HTWxJeFkxaFpqMW1hN2hpSUZvdXJ3alptXzY0SUhLeWhNWG51MEh0X1Zaa1l0V3pMSDdWaGZDS3BQSVlpV1BIdVV6WmtNY1pSSmd6QUhWa1F0b3MzMEN0OTdQSDdsbjZOM0xCSU15ekVPQmZ4LVIwb0k3UzVpMkxPQ21JcEJKakJzcGVwZU43QU1HWlZrbG93NTROYmY1MkZkVTByd05iRjBIcDluM2Nrc05zdWNTcnFMZDJ2ZlhvSXhNQ0NuTy1IYml1akU?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY3NCZzNmZ3lhQXdDUkdKX2l0X29xX3hNczNUcDgzNXVNY1NqYkFoWTJqNk52bU1KMXN2TWFua1J3RHY3WTZNMlNqWk85RHBvX1lrbHUteEJFNlhUQWZHLVFHWHN3UTBXX2lyRExTbDRES0kwelYtSHRFV3BxRmlKYXpaVmtWVllyYzhROWhVYnpOeF91WVk0d25BbC1nUTc5MmZrSS1HUDV5Q0p0WHd2TkhackhBNW5NQjRFOHlhNEhyWHVldnR6WTAxaHd1Ul9ERUtz0gHYAUFVX3lxTE5zNF80MFBKVnJhcUpDVWNTcGNCRWh3TUpscF92M1pKRHY4N2hCdVdjVU9BRDliNnMySWFrWTJ4c040SzlvTS1ObUVPZGs4Rl9fajBPS2M0Zk02UmV6cEJZdXl4WEtFbkEtR3E5V0UwVGNqbFFkbnJqU0lCenJRMDg2SWZPSExoVlNwWjNnQ0FOQU5VQjhWb2k4WVZBdjlvT1ZfdHhNVE1QcjJraF9WYUxwUERETFJSSEhVY254UjVyVmxIUllmeWRUZkNxT0VlX3hNb25TSTlYUQ?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/foot-overbridge-opened-at-chandrampalem-in-vizag/article71818978.ece",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNjJ2bTZMWlZKZ3NwUF9zQWNDMHh1UktBMFVHS0k1Vm56V3pMTzhwQ3BZQlFYYS1Ydk4tVmFUTF9SUWgxTEJMQTFwYUpxVXczNEY3NFdRaS1uZlZKcXRpQ0RNeHNySmRMa3lxYy1vWjFxLVo4SHI3ckJyYy12cHp6WGhIRFEwUTg5RUg1M3NsOWJVeHZtZVBMQXZFaE5UUjJxY1dhV3dCU3c5LXFNVl94NUFrTmdIeHNYWjZyMXJCRdIBxgFBVV95cUxPQ2JNdUM5eXE5LUE4SjZYZ1BIMHhieDVMNW1ra1hTclZjcktxSHJJYnVRekw0UlVOTGs1aHZOVHRUazVqYmVvdm5sVE9qbWhDUkFiZzN0UUpmWjFTUEpmTWJCSEgzNkQ1Z0hLY3ZWaVNCRXZWYmJrUEprbmNMeWtCWW1iZVV1aWxUTUFCSmhnSzBQRExBemFMakRuaTU4MjAxbnVWVlVpSC1VVDEwREJYVHhuOUdQUDFiUWV1Nk1nbVVrakxWY1E?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUpmSHRzUlVzcDBhbkRNNDVvZ0xRb3FOSTBEZEFXOEZjRFpRWWZ1VVZURG12VTRGMnVUM040bnloMDlkRlRIRmZKcFBBMDMwbUpLbGEzZVJaa3gwTGNRR1UxbDNNMUtRcnN1RExsSkh2RHo3bWM5aHBOc3k2OWZxMjk5SmFuc0U2N3luSDZWVmRsYzhycjdJdF92OE5EV2tsQ3lHcWhhbGRyalREMzM1QUpCUm5HNDQ0ZFhsV9IBwgFBVV95cUxQMy1BZHgwN2Fuc1FvdFhjWm5zTlgtWHBheGZsMGhJMml1dG0wdEdyNy1lblg0M2pxZUhzT2hCaWZRWUVwblMyN3JsS0dBYkVUS09IdWlhSVRYNS0yTC1KVS1XQTR1RzhkZTkwOWpiSXJoWVVqM1NrajF2N1RJZm9JRjllTUpCLWVpdGVJXzVGQ2pMdUlRdlRPaDJyUmhWVTQxYkNWNEpoNENUMTFNeUJac3pveEtNTDlqTGhPYjZkckhYZw?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXJKR3N3UGk0MVZaSlA0TnBOM0ZqNklrSTRBVnZ3TVpLZTdraE1wMTc0Nk9PNnoyVjRaY0s2YU9oRG02dUVwX1N2NmdrajVWVExVVW9WM0ZoaGxlUlpFNnRTSTI1S1lMRERqU1I3NEozb3prVzdQM29PSlFzNFVWejVkUDgzdzFWZDRJN2ZmdVMxTFpLMm5kU0NxQ09RRlV2ZFI3OW9IWldMb29nVWZz0gG3AUFVX3lxTFBaUXdvdXJDRzRnX2wtTDdvS3Y1eDdXODk3akh1NU1SSkI0bXI2R3ktbnVpN25QN2RmZEgyeDdlSUlITkRQSldGU3ZxVkd4dkk3NlFfNDlXbllfcnR1ek5qUnFUVTBOYTlOMHhhUzgtSk5LbTN3eFRzSjQ5X3RXYWN1VTFWSHFjd0VhbXBMbGdERVJOeU16VHFiS0RWSzNIQmI1VWZoQzZiYXBMYUlTblJUMzhvSlhtQQ?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeU8ySTR5YWpJMjNSYXBMNDh1SWZQVEVWU3VXNU9XZ01rLUI4OThwYkY1OFpfSkE3bnV1V2NONUIzZTgweWkwS0VHY0hkbko3eEdZT1lrc05Wd01VWGN3MjM4ZUFMNzhHMzVnZUw4RlFhcTljWW5kUkIyWDVsSmF6WVFOWTU0dFlzSjRhZllpczVxeXZkVGtQMnJLZXh4MDdodVdKYXRwLWdJbnp3T1hpcHRxb2pUX3Bvd3A4Q3cyY3k5SG5CVWktV3c4YTlxYV9hemV3QWIyRlY5S1pxQTBjTHU4Y2lkci1oOGtZU3RXVnFZSkhNallmUVdDVVBWSkVFM2p30gGIAkFVX3lxTE96ckotcU9WeWRLS2hlc3RHX211TXRUdUo5N3JKT2RLRWRWRHRDbW9zcllZZGp5R3REMEJGUGoza0I0Qld6ZWJ5OFN3T3AwenN4RnhmVzdFLUpXNkxQdk5lU25mVVVIcnE4blRtRGlxMG0wXzMycTdyNVQ2b19XeXZoNGlHRkFIcjFORDRyRnJpUHlscFdRMUlxRXZ5M3NuR04zZ1lIMTdxUG9iSTJueHROaUhOejlyaGVjV01vVU9wMlBobXBzOFp2V2RqVWh6bDJIUWYyRGkxVFpuNHlCZ3JlSW5tejJsN0lFU0dqdG9MZVZRQ3hBMTRIajBCVUZzV1hpQnpuWTg0cA?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMVBZTzRoX0NxQmxSXzc5Z190NnJ6WTE0WkZqZEhKQmhJQ1VzSXlVRnJSQTFZLUgwYlU1NHdJa251dDBuVnd2QWdST1hwSU1mR1FmWlNfUGJvOUxjcmFiZGhOOWpaVEVaa2lBVWg0MXljdWZVWUhiYkZaTjNjR3FjRnFrcGxMWGhHM1k5Tk9QNzB4S1RRVlpBV3ZMblZvYl9yVHZTU1p4MFlacVRQaHpBeDRVNmVBbmRobjU2WG5VS2RyZ0V4?oc=5",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmdhVWpJa2dpUTU4b2JKSGk4MzVBUlE3d1JPV1M1T1QwUHFKZlNjS1BOSmpvVTlHVk5IRTVZTmdOQkh4YU1rRjVkMkFGNHdkcllGM1lySlRzdTFMbHlNOTVIVmZTa0NnZ1Q2TkhEQ0xLLV9yQVhjbkkzWHNueGFHQlFEalQ1blduY1k2d2VtNmZST2VzdHhIYUwyTzJiQWgyWHpLUUgwSQ?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV2NCYlJyWV9xVng3R08wQVJ5RElPNW5KZ1NCdnAwN0ZlVE1vTk5oQTVkUmVGUHZGd1ZiVUtacGpQcUNJeFNTNlZmcGEtdU1RQUhOOFkwZzR2NGdFRm90VHQyQ2dtd01XSktfa1ZvTDF2dGlZTmFUc25KcFN1Z0g1VjZVSFRCeThvdUFlRDZ1TlhlcGJQZzBsaGc5MjNVM2dUT0VTZUZ3?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHRxUW9DZk1oNVB6WWx3ZnF6cXd6eWpyaEJveVBONjZEb19KVFZwZU9KT3Y2cDJuOXNXdUtvMzBCclBCVGdzX2pZUDFhWHdkdGlFWE5fakg5VDlFTjREZEhjd1hFQlh4cGJtYk9LY25GOWJZbjBLZEF3cmRZeEhkZU94LURfWW1aeGJGSXZFVkVvMHBsM202bVBrMmtDMXNaUW9OTDF3NDk4TERjV1E?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUxRa1YtdkRqVzZUWlN1WFRiTG5MbHNuWEpTc2lIdkkwVjNONThHSXVfaFRuN244dXF4ZDdXeldMdVk4S2stdjd3Uk5fQm5ZeWJzbklKZTlBbmljdzU4TXIwejZqb3kxNUNpUVBKSDBWZkhQcHZZVnlKVmFJa3hTSnVucEp0TkV1VXdVdjUxa1dZNFdTY1ZqSDlYTG5FYUtWcXpVVkQ3SlRnaHRS?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR3VfRVhfR0JZN2RNUE9hbE0wWHBHSXB3OFc2RXU5VFZETGVKY0ZxeEtYQkY3bjk1NjRlYzlFMHo5dXNFLWswOFpEVlJnYVNHY2x6RkFFSkg1Z1l4WUdLOEFEaExYV2lVRmVTdk16SDY5V2VmSTJzVmZaX050Z1VpQmdFOVA5c3FZcVN6RnBneVdmaFJoTmpCOV9UVUpMdVFweXNZdmRlTnN5VFHSAasBQVVfeXFMUEd1X0VYX0dCWTdkTVBPYWxNMFhwR0lwdzhXNkV1OVRWRExlSmNGcXhLWEJGN245NTY0ZWM5RTB6OXVzRS1rMDhaRFZSZ2FTR2NsekZBRUpINWdZeFlHSzhBRGhMWFdpVUZlU3ZNekg2OVdlZkkyc1ZmWl9OdGdVaUJnRTlQOXNxWXFTekZwZ3lXZmhSaE5qQjlfVFVKTHVRcHlzWXZkZU5zeVRR?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2pQc05wV2hYbVZtRDRjdUxoQzdacnc4ZkxRUkh0YlZ2dVRLMnpBaGF2VWpUd0UyQk9Ha2JQMk9vaWUtS0ptMVNTbHd5a2ptdXhJZFU2RGZMVGlJb2dwNDVQbmVOcWRaVVItM0VDcXZuQXdFbU1QcTZQQzdwQ19FLXVrRHRVZ1RHal9TNC10cVE2d0ZTRHFnRjZkR0ZOcGlYbjVjbFFPWE5aYU9MaldwNG5ldWFjV04tOEI2OXRha1BfSGs?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV1hlSldWQ0gwd1JYdEcxNjdlNmZSdFF4Z3RwNW1RY1dhNWZ0LXJtQkVxZUFLTlBsY2FiSEhVNGRUdDN6TlNKZDZqaS1iMFpLR1VERHlDcXhITHhReFNzSHNkeFBPbkdwaHJDM0NlYkZXWDh6SGlWMFM3Y3FKUG54ZnE1eUZ6b2xQWVNhTE9DOU12dmtxeGxZSHdDek9ic25WWkNrbS1NdU9pOGd0UzNwTXdsMENjRXNTaWln0gHAAUFVX3lxTFBpS3VOOG9FNDZCS3FNSmZSNHprQnlGTnJ2dUpwWHEyUDBWbjZhRHdYcDdOMy0wcWJDVXZVeGFpb2xmTnFGd2RNYjlaSE1vd2FtSHVXNExXRU8xa1ozX2NSOEpFc3dxXzNwT2ZlaUQybFdKajg1T19PZ0NzMjM3NWNqZXdiM2RoYkRjTWpra0VaUDN2UTkzaGZIZzlZM3Y4cXpIdWJ0ekdDODJVWWt1R3NzeGdtMWxBb2JuS2h1Mk1kbw?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOclRCcW8xMDlhOVgyOFZ2V3AzM1hGT3ZGbGMzQ28yclAzM2ExelVwa3JyTzl6bk1FRFV2a0ZoeFljbFJzUEEzMnRZLW80eFFmTFkyejZHX3IycDI5R1lQdEc3aHh0QkVMVGd1d2dzc1RNaTZwdFdFX0xOT2JrV2o2ZjJHVHRRZ2dEQXpOMjZFU1o0R1dmOTAwTUlQQ3FhN3FSc2lQdXpNOGZoRkFrYjhKRV9iRnNOYmVxM2drTkZYRkRBN2ZyX0h0dUJiZDlnVFlIZ1ZIMkhNMA?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZGpVWE8wcnkxZy1VNGFUNjhpNTdIR0VidnVIWkNOMTlYQ3BKYmNHdlRkNEszYy1iTUVDMWFMRmtrR0FRMjdmWm1QUWdmZXM1U3RnSEE5ZkNCTFpROXRRckZoNExueVY3SVY1dGZGZllQU0x4WjZNQWI4VTBlMTUxTWFWZnctdHUwZVJWbEY5U0dkY2pvVDVud1VmREV2RkJfLTl4SG9uTkxFQi15WU1fRkhYdDd6dm9ValhSRVoxeXQxb1FFWVp6M0tVVUpIQdIB0wFBVV95cUxQdTJyNFJuUHFJTGI0RUtndWFWWGhvdEpVMW9qc3F1RldnSHZwSGdURFB1a0FaRzJ6RUxCaTR6Z0RVX0xQQlBZNzgxYmozZHV0SW1tSUI4YWtNR05GSmZOMGZNdHRPTXA5dWNKa05kZEJaUjM3UGhlSEpCN1FEZkthLWVscUMwZ20tbGpQcmZtQk92RjVDUm9UUF94aXBJMUYxUGV6bnlobDNZWTVjRlFkRkkwbDJyckN0RUZMR1VWckJhWThYSEp0eDdHbldFSGl6d3BJ?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRTFSQ3d5UGFjWklQLXBsQ2JfWE5tNnpyclNzZzAzaFRpYzM5Wk9KN3ZLZURDa0dTTDNVUG95WTF0NnB6Q0JsVFVwNnJwQWl1YzhjMG10bWNkemdMQ1plYjFIcHhhTUhFaU1Gcy1UOF9tVU9jOXVKMFh2SnpxcmJMaUk2YUk3d3VWUW9LeGo2VlFUR1p2emI3MXBVay1tWkd4eEcxUzgtalZjdDlWR19QUnRiZ19SUQ?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUNodkdkNEFMU0hGZmpydjRMQWFZMlp2Zl94RTg5cFQwYjh5ZXc5THRNVFpUbnJxWENpTXZwQmttQzBwMzA1TzFQOVF6YTI4a3llaFAxVlBPSkY5YWsteVM0eTJNRjJ1R2Nad1JPSzVpUEFHRjNNb1kyLWlVUlhWTjRkdlNqSHdBQnZ4SDEtOW1nQ2pUX1BIUnRxcE5qQWM?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU0JYVHVEUkhxMkpsSzByTDZRZzIyUzU1RVhsRjd1WTRpNXJJWHRCS0o5SDhOWUR5VzJLYURkZ0tVY0RBWWZPY2stY0hMSC1FUkNJREJ3eHdXeWkyVnhublU4TlBadC1KbGtqS2tpRXBBV3dHem5xZm5pLVNqVXFCcnlaRW9jelVhWFhRRWh3TDhZYktOUHBCVzU1am53NW9Ec2UzSWE2OU85T1hneUFqRXNxWkVwWlh3cm1rM0pobkZndDZuUXNCRS1Ic9IB0AFBVV95cUxQd1dlQndNcmtKeDJFeW5xNGs5VXZ4dC1ZSjlzRXhKb05MaE5tMzcyMW9fLVQ2bGxZS2ZpVkpHWUZyVHZlZU5lNjRyNUl4d2RPYmdwZzhIMmJzUVlaQ3JzeVRiTV9QOHhuLTFDWjlmVnlKOXBTcGdKUjBqY0RCd1VLUjRydi1qSGNnSE01VGpoZ0VQYWtJZEU0dzlzWGpOT3N2SUFsVV9uRHVkeHdPbk5scVRLMUtjZmlUTEh1Y2pEY1F5X091RWZRTEhPSFE2MHdl?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1d1FJT25oclo1WVNQeEhLVi1VZHVUTEUzYklnSGttZ0YxMTJVYWdDMGJZdkFULTNKRGNXdm82ZmFSZUhteF9XMV9WZlc3R2h4MktSZnhYQmRNaUdOazN5MVlTX3F0dkg2NkJscVMycTU?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ1QxX3FqVFZRYV9SSy1SQ2tObFljbE5IRnd0T0JsYTV4YWlISjB2dnpxc091T3dGWUhQZmIwQ09ldlB5bFQzbjlSODh2RGpBb0xoMTRXaDctN3Z4WEIzVXZsRk9HaXVlMkdIYVljdTZiZ2RDQlNlSmZaS1U2SnJXR20zeVFUVmpYR0VHS2luOTZNZmYtWDZlbjcwRWI5RHdQVjRIdko1d3FrM2Z5dTR2X3FEaW83b1hqcENiajRQZw?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjdudl9fNjZSMmNSQkRUUV94a0d6RVYtdWdrTW9JSTR6bWlRMnNoQkwwRXlCeU8tSlRvWlpfdkNOUXVjcDI3ck94cFA0RGNSSjdvOU9aUXlXeWFnZzF6YVZsa0ZMbHJkRjN3YlEteDllTTVUTHlJcGh0TXlUMC1xY3JNVGlvRmJkaFZzNkJhSmtEak0xTnp3ZzFWTEVpcGNnekVJQ09yVmMzMG8z0gGyAUFVX3lxTFBlZWZkZFBNN2RhT1J1VFpXY28xRmlTNjVCLU1nVW5KRHJPSmU0alNYSkhSSDlhUkVOSVRjN3lHLVR3ZFJNcjBvQXpyZjNSdGlwRzNSZld4MlZnRlVaZjhGQkZvaEMzOXNtSmpDOTJBdmZaeGxsczRoenFsSk5lNHFWdlBRQjNBREc5SjVDS0FITmJjWWFHRnR0TkZoSHhTQXh0QjByV0YzS3FPWWlyazNmckE?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU2NLUllsbHB5dTM3LWx3SG9teXlScXRYd25rMFlERkV6bHotZUtTZWRkMzZtZWhkMnBYUnBpcDNfZXVzNndVY0VDblRxMHJjZ1AxSlJKMjRvLXQtZTk5NUJMR29FXzNHVS1IeDdHcDBkdC0zVlFraWwzVjFZXzJjcW9RRE1wWDl0Tm4wS2NOVGt6U3NrVkpEZktpVXNVNkEyWVluak5FNXZwUkhqbVBLWXBEdGRJWkItN3pxNEt0Q3cwTHNlek51NExR?oc=5",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/mukka-shravani-to-be-sworn-in-as-gvmc-mayor-on-december-16/article71819097.ece",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR0xNVjg1ZW56WDlxT1g0UHF0em9PeWVVNG9oV1lyckR1NXpfUVdOREZaUlZ2cnR5bkpGN2NfaThzWmpYQm9qSnBSTFl2QmdSdWhuLWFEeFhMTnBoVUl0bmlMRGNyTndyMnFJQWZBcHpEQTF2cnlwUV80dXltWUUxTUg5bjEzNmdYd2xWaWlRSTZleXI2dzI3bHdWRkRDR3NRQS02ZzkzQWlrZWozN2kyOW5YNFBlVG0wWnpCUHpsQS1vdGNlQmdJelRCRGnSAdMBQVVfeXFMTzdWYmR6Yjh2bmYxTHdNTkJFWC1ENVBoWWFqZjZELS1iSWJTSV9FM2pIQVVlNUI1UnlDcDg3Mnp3UkM5UjI3LXZaU05tRHc0T3BPQm5tM1ZxNkk0eVY0aWFMaU9JUzg2S2ZaS2RNc05ybVRtWFhscVIweFlYVGZ4U2xyRThGMGE5cFRwbVdEVFNNQ0JyWlV1NFNMTTlJVVVNcXp4cUQ1VTNQUk5rTnd4dDFpUjlSSWNsTV84Z0EtY3lBc2EzQzZCSk1mYzhnWDVmVU9CTQ?oc=5",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR0pzbTRvVmhOOHVrQVItb0thR3B1VUl5dVlocFFlMXRVT3pnd2ZPT0NrR29ZblZWMXZLYWMwVkdlSkhnUENLMnFrLVFpRy1zZllFLUwtb19aRThYMjdCSGx4TnZnOWFqeEhJdFRZcFptd3g3aGt0VDNrTWl0WGl4U2l3MXdXTG9oOEtjdDBhbE9Bc3QwZGtFMUQ4UWtrNkhtQkpjdnFXWXVNVTF2djRvZUItNTM2MTBfcktuMEJn?oc=5",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalFjd2haRkxkeUROWWZaLTNJU1hSQUNITHh3eUVhS2RHa2RMQTRLNlFzTFJ6bE93UWYtbWZub3FiclMyaXNlYU9QX0dwOHA0SjNxeWRfcUZRWlgyT09WeHFNeU82WVdOd0lHRzA1U3pZSHl1MGhqbVpPbWVobl9UUkYxMGFzbjVSclNhclpWZHhhOF9VMno0NGpZRWdrQXFZeE1BeXdaR2c?oc=5",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLW5yQmZvSVI2NzlscUlpeFhLMzQyUmJ2ckZuOVg0WXZOODU1VnhObXM5ZW9sVG1KYVBvdG5wTHhyMGpoSFVqSmdJTUdNeUxXMmYzdlNyUGtFR3NYcndXelpOYTdsMFpuS2E0X2wzd1JiVW1uRHJMYVE4X3pSZzRNemJzTDZlSXBNTmNHSmtmR0c2U1BGOW9zNU9qNUlYNEJpM08waEk1SmJXTzcxQ19rQS1BTWFzUkRsT0o0SXgybFFPbjBSV3V4VVl3ZnF0LUJkQzR5UnE2bTdnVUs2NEtManl5UQ?oc=5",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSnNjcmphYVl0TTBKemJEZzNkWUp4amsyWTRxbExmX2hsRGcwU3JkTUE1X094UGxqcHRuMzV5d3FWNE43bVJRNlN3c3I2MV9XNk1tdjhBQVZ1eXo0YVVkRFFwSFA0RjlQaTF5QTRNOVlvYmlRczJjVkozb1pIUmpsR0w1U0JtMERPbDZMZXFiSTBDLWEwODUwQVA2RWo5Z3NWV290T0RUeVc2TTd1WlVmSTk5NDBfX3gyM210UTNfMXl4RTZBc21fQVdpTEpNckozYTlwVXNGZ1pJd19HaHpTR2tha0hXNWluQldZbFdISzhPblXSAfgBQVVfeXFMTk9RZXVjY0hBam1WS3pFTlNQcWZsb3RrRVZDQTg0ZFpsVGFNSFREOWZSbzl1b1JXdjZOWnBydWlQSnMxOVVjR2RPc3dscXhyR1IxWVU4U3lFdkl1d0lsZ1VzNHpBY0xseFdOaTVxQTFyeEhHRmxacUZCOTk5Y2E5WDZBU1Q1UVJWQm5WbVA1YUxwQ2Y5WXo2bjZQVVh6eDNnUnZEa2k1VDlfVmZoYk5Xdnpqa3FQOG9mUHZUOEptSUZBa0o3NW1kZFk5eW5mQWxIUHhJVDJjM3F5VXRNNFoxQU54N01oM20ydUZlajY0Um1rbHREbVN4ekQ?oc=5",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU2U1UUlyUFF6SHdUZy1BNUpDbHg4Q2pIVjRING16NXYyMFNnOFZLb0kxLVZWQUw1d2owWFlPdHl3VG5DYjZrLVp6ZkxiRExOLUNPZmw2TEdYOEFWUGVGY1ozeDg1cW12X1ZnTEEzX1F5QlJYS1pJeUJmV0dUT0xWeVF2UW1WTDJRelZRdUNaWHV3aFF1WF81aFVid9IBmwFBVV95cUxNU2U1UUlyUFF6SHdUZy1BNUpDbHg4Q2pIVjRING16NXYyMFNnOFZLb0kxLVZWQUw1d2owWFlPdHl3VG5DYjZrLVp6ZkxiRExOLUNPZmw2TEdYOEFWUGVGY1ozeDg1cW12X1ZnTEEzX1F5QlJYS1pJeUJmV0dUT0xWeVF2UW1WTDJRelZRdUNaWHV3aFF1WF81aFVidw?oc=5",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/khammam/sccl-deploys-three-mine-rescue-teams-to-west-bengal-colliery-1151998",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/nalgonda-district-bags-national-level-award-for-water-conservation-2014264",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ntr-varsity-records-9931-pass-percentage-in-super-speciality-exams-2014239",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/foot-over-bridge-opened-near-chandrampalem-school-2014356",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-is-ready-to-step-down-if-russia-stops-the-war",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-16/vlodymyr-zelenskyy-willing-to-step-down/107505300",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-naidu-launches-shigra-legal-ai-stack-to-speed-up-governance-2014252",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/amp/news/cities/visakhapatnam/mukka-sravani-to-take-oath-as-mayor-tomorrow-1148092",
    "d": "2026-12-16",
    "w": "skip"
   }
