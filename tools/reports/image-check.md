@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-16.json
 
-**168 error(s), 16 warning(s)**
+**168 error(s), 17 warning(s)**
 
 ## Errors
 
@@ -177,7 +177,10 @@ Files: news.json, archive/2026-12-16.json
 
 ## Warnings
 
-- 16.12.2026: e/legal-aid-consultation used 2× (no similar picture left in the library – consider adding one)
+- 16.12.2026: e/imports-and-exports used 3× (no similar picture left in the library – consider adding one)
+- 16.12.2026: e/rainwater-harvesting used 2× (no similar picture left in the library – consider adding one)
+- 16.12.2026: e/court-building used 3× (no similar picture left in the library – consider adding one)
+- 16.12.2026: e/cricket-match used 3× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/land-record-verification used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/board-examination-hall used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
@@ -185,12 +188,10 @@ Files: news.json, archive/2026-12-16.json
 - 16.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/government-school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/software-work used 3× (no similar picture left in the library – consider adding one)
-- 16.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/entrance-exam-preparation used 2× (no similar picture left in the library – consider adding one)
+- 16.12.2026: e/legal-aid-consultation used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
-- 16.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/justice-scales used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/school-classroom used 2× (no similar picture left in the library – consider adding one)
-- 16.12.2026: e/imports-and-exports used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
