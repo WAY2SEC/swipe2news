@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T10:35:00+05:30",
+ "cutoff": "2026-12-16T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T08:35:00+05:30/2026-12-13T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 00:35 IST 13 Dec. Feeds 08:43 IST (77/77 ok); 694 uncovered events since 00:35 after URL de-dup. add_repo tool not available; used existing clone. Published 2: AP NH-44 barrier-free tolling at Amakathadu/Kasepalli/Marur from Feb (AP7AM 08:33; single), US envoy Gor says India-US trade deal close, Modi at Miami G20 Dec 14-15 (Telangana Today/IANS 08:27 + 08:38; single). Duplicates: India-Canada nuclear group/21 outcomes (Canada deal published 04:23), Nipah new Karimnagar case (published). Skipped: Nellore sarpanch heart-attack death (DC/ap7am/NT 12 Dec 14:50-18:11, before lookback); Geminid meteor shower Hyderabad (Telangana Today 10 Dec). Not found/opened: AP police station modernisation (Vaartha), Prakash Raj case (Prajasakti), drug-free Telangana Eagle award (Sakshi), Panjagutta woman constable death (sensitive; not confirmed by 2 outlets), Srisailam Shiva Deeksha, CJI on AI (Hans). Only 2 regional searches (AP, Telangana) this run; results were wiki/epaper pages. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T09:05:00+05:30/2026-12-13T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 10:05-10:35. Lookback from 02:05 IST 16 Dec. Feeds 10:13 IST, 77/77 ok, 818 uncovered in lookback (many already covered under other outlets). add_repo tool not available; used existing clone. Published 1 new: Pawan Kalyan ex-PA arrested at Mangalagiri (South First 09:15 + DC; sensitive, no name). Updated Bengal mine card to 18 dead (_sid kept; Hans 10:25 + DH/Reuters + Logical Indian). Skipped: Nalgonda ex-sarpanch bat-fry stunt (health-misinformation risk), Anakapalli crash (13 Dec, old), SHRC IJR report (PTI 15 Dec 23:45, pre-lookback). Duplicate: Medak/egg-racket/metro items already on site. Not opened: Eenadu (robots), Google News-only items. Search index lag heavy; district searches not done. index/lang/sitemap from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T10:35:00+05:30/2026-12-16T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 10:35-11:05. Lookback from 02:35 IST 16 Dec. Feeds 10:42 IST, 76/77 ok. add_repo tool not available; used existing clone. Published 4: Vizag mayor Mukka Sravani oath (AJ 09:30), Attapur night patrols (Siasat 10:15), AP HC PIL on Class 10 mole checks (Bar and Bench 04:17), Telangana 17 golds national roller skating (V6 09:44). Updated Chinturu gurukul card: AP govt orders probe (AJ 08:25 + South First; _sid kept). Single source (sensitive, not published): Sangareddy two police vehicles overturned (AJ 10:42). Duplicates: Old City stamp-paper gang (Siasat 10:15 = 09:35 deed fraud), Sangareddy auto crash. Not opened (Google News only): Hyderabad Metro restructure (Disha), TG SIR 73.9 lakh deletions (Hyderabad Mail; election, needs official/2 sources), KTR egg-racket notices (TNM), AP 30 blackspots (AJ), Konatham Dilip HC relief (Vaartha). Search index lag heavy; district searches not done. index/lang/sitemap from build_previews reverted."
   }
  ],
  "seen": [
@@ -6398,6 +6398,41 @@
    "url": "https://newsonair.gov.in/five-killed-two-seriously-injured-in-car-bus-collision-in-andhra-pradesh/",
    "d": "2026-12-16",
    "w": "2026-12-16T10:35"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/visakhapatnam/mukka-sravani-takes-oath-as-mayor-of-visakha-suchi-1586136.html",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/attapur-police-crack-down-on-late-night-activity-after-stabbing-3602186/",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.barandbench.com/news/litigation/pil-before-andhra-pradesh-high-court-challenges-physical-inspection-of-class-10-students-skin-moles-for-exam-id",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-skaters-win-17-gold-medals-at-64th-national-roller-skating-championship-in-bengaluru",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/guntur/ap-government-orders-probe-into-chinturu-gurukulam-school-incident-vk-1586128.html",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://andhrajyothy.com/2026/telangana/medak/sangareddy-police-vehicle-accidents-suchi-1586148.html",
+   "d": "2026-12-16",
+   "w": "single"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-gang-used-old-stamp-papers-to-grab-disputed-properties-3602192/",
+   "d": "2026-12-16",
+   "w": "duplicate"
   }
  ]
 }
