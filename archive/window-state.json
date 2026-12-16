@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T08:35:00+05:30",
+ "cutoff": "2026-12-16T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T05:05:00+05:30/2026-12-13T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 13,
-   "published": 5,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 21:05 IST 12 Dec. Feeds 05:12 IST (77/77 ok); 745 uncovered events since 21:05 after URL de-dup. add_repo tool not available; used existing clone. Published 5: TG paddy Rs 1,008 cr paid (Deccan Chronicle 23:32 + IND Today; confirmed; late), Kanaka Durga no protocol darshan during Bhavani Deeksha (The Hindu 23:34 via KhanList; single; late), AP National Lok Adalat 2,53,933 cases (The Hindu 23:12 per its feed, read via Matrix News; single; late), India-Canada CEPA concluded (AP/CBS 04:23 + IANS 05:07; confirmed), US stopgap funding signed (Al Jazeera 00:51; single). Duplicates: Nipah 7th case (already published 22:05), Indiramma insurance explainer (TV9; scheme covered 7 and 12 Dec), Nandyal car crash, Kuppam land records/HPV/police tech. Not opened / not found by search: Kuppam elephant kills herder (DC/Andhra Jyothy; search gave older Kuppam incidents), Anakapalli wrong-route crash 5 dead (Eenadu only; sensitive, single), 27,000 acres 51 industrial parks (TOI), Khelo India 2.83 lakh students (DC), Vizag T20 traffic curbs (DC), 17 t PDS rice Anakapalli (The Hindu), Uppal flyover review (The Hindu), Delimitation Act notified (Hans India). No district searches this run. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T06:05:00+05:30/2026-12-13T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Window 08:05-08:35. Lookback from 00:05 IST 16 Dec. Feeds fresh (08:12 IST, 76/77 ok, 746 uncovered in lookback). add_repo tool not available; used existing clone. Published 4: Srisailam break darshan Dec 20-26 (DC 00:13), AP HC DSC-2025 sports quota Kurnool (Andhra Jyothy 05:35 + TV9), Trump India coal/$500bn claim with Goyal caveat (Business Standard 07:43 + Tribune + ThePrint, lbl claim), Yadagirigutta free insurance plan (10TV 07:24). Duplicates: AP fishermen bail, Tirupati dengue, ASHA incentive (already published). Skipped old/pre-lookback: CBN collectors conference (ap7am 15 Dec 13:13), Godavari Pushkaralu DGP review (Disha 15 Dec), Darfur drone strike 160 (AP 15 Dec), Guntur-Tirupati Exp to Trichy (announced 12 Dec). Not opened: Prajasakti (robots). District searches not done this run. index/lang/sitemap from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T08:35:00+05:30/2026-12-16T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 6,
+   "late": 4,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 08:35-09:05. Lookback from 00:35 IST 16 Dec. Feeds fresh (08:41 IST, 77/77 ok, 708 uncovered in lookback). add_repo tool not available; used existing clone. Published 5 new: India-US deal legal scrubbing (Statesman 08:09 + Tribune/ANI + IANS), Hyderabad LPG connections without subsidy (Siasat 08:13), Tirumala 16-hour wait (DC 08:26 + TTD bulletin), Nizamabad turmeric price fall (Disha 08:11), Singur 10 days water (Namasthe 03:24 + Vaartha). Updated Bengal mine card to 8 dead (_sid kept; Siasat/IANS + Hans + Deccan Herald; sensitive-deaths). Skipped: RWA GST appeal (Hyderabad Mail, March 2026), crop-loan deadline extension (Samayam/Eenadu not opened; NT item 9 Dec). Duplicate: toddy relaxation Karimnagar. Not opened: Eenadu (robots), Kurnool flights (Eenadu only, no other outlet found). District searches not done this run. index/lang/sitemap from build_previews reverted."
   }
  ],
  "seen": [
@@ -6251,6 +6251,46 @@
   },
   {
    "url": "https://tv9telugu.com/andhra-pradesh/guntur-tirupati-express-extended-to-tiruchirappalli-from-december-16-1980986.html",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thestatesman.com/world/india-us-interim-trade-deal-to-undergo-legal-scrubbing-before-cabinet-nod-formal-signature-1503674919.html",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/new-cooking-gas-connections-resume-in-hyderabad-but-without-subsidy-3602160/",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tirumala-16-hour-wait-for-sarvadarshanam-2014371",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dishadaily.com/telugunews/the-fall-in-turmeric-prices-has-caused-deep-concern-among-farmers-even-before-the-arrival-of-the-new-harvest-608874",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/hyderabad/looming-water-emergency-in-west-city-singur-dries-up-borewells-fail-and-tanker-prices-soar-2585219",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/bengal-mine-tragedy-50-workers-still-trapped-death-toll-at-8-3602163/",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://hyderabadmail.com/hyderabad-rwas-gst-exemption-maintenance-charges-appeal/",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.ntnews.com/nalgonda/crop-loans-rescheduling-deadline-should-be-extended-2580487",
    "d": "2026-12-16",
    "w": "skipped"
   }
