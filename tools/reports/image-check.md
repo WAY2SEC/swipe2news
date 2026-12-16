@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-16.json
 
-**168 error(s), 14 warning(s)**
+**168 error(s), 15 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-16.json
 
 ## Warnings
 
+- 16.12.2026: e/land-record-verification used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/board-examination-hall used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/inflation-and-groceries used 2× (no similar picture left in the library – consider adding one)
