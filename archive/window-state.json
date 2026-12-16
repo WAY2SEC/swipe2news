@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T13:05:00+05:30",
+ "cutoff": "2026-12-16T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T11:05:00+05:30/2026-12-13T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 03:05 IST 13 Dec. Feeds 11:10 IST (76/77 ok); 84 uncovered events first seen after 10:15. add_repo tool not available; used existing clone. Published 3: Siddipet Kondapaka fog bus hits pedestrian, 1 dead (Hans India 10:51 + Andhra Jyothy 09:33 + Vaartha 09:17; confirmed; sensitive; no names), 4,000 more pre-primary schools 2027-28 proposal (Vaartha 10:44 + HMTV 07:50; confirmed), TG National Lok Adalat 1,95,544 cases settled (Deccan Chronicle 10:42; single, routine). Skipped: Gurukul class 5-9 notification (HMTV original not found; Sakshi Education page refused), Charlagudem reservoir (HMTV not found). Duplicate: India-Canada CEPA (covered 06:05). Not opened: V6 silk-shed subsidies, V6 agri college holidays for President visit. No district sweep this run. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T11:35:00+05:30/2026-12-13T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 12:35-13:05. Lookback from 04:35 IST 16 Dec. Feeds 12:45 IST, 73/77 ok (TV9 Telugu, Anantapur en, topic AP govt, topic India failing). add_repo tool not available; used existing clone. Published 1: AP CM law-and-order review at collectors' conference day 2 - crime down 11.8% per DGP, Trishul 363 drug hotspots (PTI/ThePrint 12:47). Duplicate/update: Nirmal TG SAFE 15 eateries, 7 licences suspended (Siasat 12:41) added to the 12:35 TG SAFE card pts + srcs; AP rice cap Rs79 (South First 12:35) = 12:05 rice card. Skipped: TG HC on advocates' Rs5 lakh health cover (DC 12 Dec). Not opened: Vijayawada-Hyderabad NH accident traffic jam (Siasat 12:41, search found only old items), AP 6,000 human-rights complaints IJR (The Hindu; only aggregators found), Vande Bharat sleeper to Tirupati (Samayam). District searches: Mahabubnagar, Kurnool, Kakinada, Siddipet - only tag pages. index/lang/sitemap from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T13:05:00+05:30/2026-12-16T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Window 13:05-13:35. Lookback from 05:05 IST 16 Dec. Feeds 13:34 IST, 76/77 ok (Deccan Chronicle failing). add_repo tool not available; used existing clone. Published 3: TG SAFE acts on 140 medical shops over illegal abortion kits (The Hindu 12:51 via KhanList + Siasat 15 Dec), AP e-file ranking Atchannaidu first again (HMTV 12:53), Pathirana Rs 28 cr record IPL buy by MI (MyKhel 12:50 + CricTracker 13:08). Duplicates: Chintoor IAS officer sent to GAD (IANS/NationPress 12:56, DC, AP7AM 'veto') = 09:35 card already says GAD; Hyderabad Metro L&T exit/Ajith Reddy MD = 09:35 card; Census BC column = 09:35 card. Skipped: Kavitha shadow cabinet/'second wicket KTR' remarks (political, only Telugu web outlets, no openable article), Jubilee Hills stabbing over Rs350 (HMTV single, crime), man and girlfriend found dead (Siasat only, sensitive). Not opened: AP SIR final voter list 38 lakh fewer (NTV 13:27 via Google News; search found only Nov draft-roll items - election, needs cross-check), Makthal Rs25 cr mini stadium (HMTV, Google News only), Crompton AP rooftop solar order. District searches not done. index/lang/sitemap from build_previews reverted. imagecheck reports 168 pre-existing errors (credits.json), none on new stories."
   }
  ],
  "seen": [
@@ -6678,6 +6678,176 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUURrTUxaOUE4ajR3TTd2amxBbUllVk9FRG9CTjV2eVlFZzcxeXlHdF9UcC1SaUhxcHVESmw0U0FHaEh0TTJSZmI5MDVvVW1PdGRmOUdseTBpeU1HV194UU5JY0FFOUJZWGlNZlNvVExpQ1FDai1hTHY2b1hVM1phZkFMUDQxb0w0OE5HUGJPeWRDSjdIOThlbG9OQmVmOVhILXFEdQ?oc=5",
    "d": "2026-12-16",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-safe-initiates-action-against-140-medical-shops-over-illegal-sale-of-abortion-kits/article71819636.ece",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://www.siasat.com/illegal-abortion-kit-sales-tg-safe-suspends-51-shop-licences-3602081/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/amaravathi/minister-atchannaidu-tops-e-files-disposal-again-cm-praises-ministers-225969",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://www.mykhel.com/cricket/ipl-2027-full-list-of-records-broken-by-matheesha-pathirana-at-mini-auction-461995.html",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://www.crictracker.com/social-tracker-cricket/watch-matheesha-pathirana-breaks-ipl-auction-records-as-mumbai-indians-make-mammoth-28-crore-bid-8943/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://www.nationpress.com/national/andhra-ias-officer-sent-to-gad-after-caning",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ias-officer-narendra-padal-thrashes-gurukulam-teacher-caught-on-cctv-2014411",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRVkyb0dmbVJvekVyQ2VIcG5mbUM4Y2xZUHFfM3RUeGY2VXJ1Ym16dGFEYUMwRHVBN1BOaTh3UHpXUjQyWEI3SXhHTU1QY2cwdjVwVHlyQy1tbEdjaFZMU3lFald3VS1zTkFZNl81UFVCOWRQYkFnM0pZVk5HVVhndjcxcURCSnRfdThCak93Q3BPSHNFRjBYVXlaSW1PUjdSdGlBTm5UQmlvSC05V250RFpsRWpPNXJEQlhlTVp5VDJraVpubGJsd0lJQzBqeGwySTBLcHdJeWZrVWFnNFRIRDFFaXZycUdER0J2WXY2WHZfcjTSAfoBQVVfeXFMTXFhRURkVUxXYlg3d01yVTYzc1ZmeVpkUEpiRmFiMmFMbDlDZllBSjNkQjNOVzV2WEtGTURkSXFaMjU0cGp4ck5VTHRSZjV2NFdPOXdPRnhLd0VkLW5RcmJHamoxVmVaVWg2RmVCYXVRcVdWbU5BU3FpMWtfcnRzQndjSnRjbTZWaWFDOTdQaUNkSjdKYzRadG9qSEg3RndPSnU2ZktlbUktZ3NEdkJiOFRCYTVqMkRWM0tGSVJ3TkJ3bVRjWVd5ZGtnOVBRdVNfRVZUOGJsY3BuTjJfcVZ0bmUzbXhKdzRIcDRHM0pZMDRpZnhSU1NMSXF3dw?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3VSbVJ0V183eDFJbUZoVUs2ZENXOWV5Y1h0Y21maHVwTGwyQ3VBNExSOElDSlYwal85N1FFQWxrem03cndJUkVkNmRqcDMzYl9KZWF5M3BwaEhFTXNIN19EeGF3WTZvdlhjdXA2OGVMbGtKdEswX182MHEzVDFmQm1ZenNUTU9NTkpiWEp0T29ZMGYzeWdha09XM3BwVWgzbmx4T0UzRlBGQXFhby1KWDBmc09ZSVltQl9rdkt6WjNXSTVLNlhmMG5IWW9pMnkydGI5cnc0R080ZDNrZ1BQdW54d2RhT19mcGJZ?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://www.siasat.com/govt-acquires-entire-equity-held-by-lt-in-hyderabad-metro-3602341/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1NTeXdoN3h4LXBlZ2w4aUh2OUhWS2pITjhiNDJsaHk5cmRHX0g0Y1hSTmc2Z3g3T295bHJkQnBoY0NmOG1mNUt0VDN6c2w0X3dhdDlCcElCYVZhcG5za2V2MTVHWkdLVUlOTjNUNzN4RU81cnR6RXh0bjhKNm5ZTVZ0SzQ5QVpaejVPbFNPenN2ZXfSAZgBQVVfeXFMTjhOQ05KNmRXSDgwNDlwUEhLWGpUUVZ4ZTYzWkU4R3VOTlF1UE1QWGlWTTFpcTNQel84a190TDRLeEVwN05sUWQ5WTV0N0lKeTluaG5mampNQWMyOTQ0X0ZyUll3OXpmelNyME5XcVNXSEM0S05yN0RiN2d2U195Z09fUG9QelRKTS1UVmpQUHdUaXZ0S1RPMmo?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZS01dVlzYlE1bWg4S3BSaVR0eDZHOFhLMTQyVHc3UmJRZkxZUTlYd2RqSVNrNFVRY0xxRkxyaWFtOUZnZkgzLWd6VVpTd0R6TDQ2c3ZnVFVjazVtNHBCQ1JMcERFVXEtZlZGa1VXd2RUTjlTZU5Dc2RCYXVhSU9IbFhZMERIWV9LdnJiYlczRjNadUdoNmtnbnYyUDBUZ1ducmpHNFhBVHBkZjlFaWlYQ0Y4MW10a0JKeGc5VDlOQ0pZajdpMkdKU1NaNkhsZ1FxSl9CbGZZYV9fNnBKbmdXQkJsTkjSAesBQVVfeXFMTnZ6TGJ1dnA4TlZXMEZlM3FFX0JzcWRxc24xa3ZtMUNtaUotV2NVYTNpOGwyQWI1aTMteDZNZS1vVThDOGdKYXV6NjhIUVJHU3cwWkQxQmpvME9DTzBmM1FDMExhcU8wdDduNmkzTkRQdTBjS1ZpSnFYQzZVQWFLVGVNOGFfVVJ0bWkyUTdyN2ZjTmhrdEJqYzNkUXRkaUdOQklxSTBoY0dhU3VDWHB6VF81YmhocExvbkFzaDZUWEREekdNUGd5TjQxZHFxWk9kT3QwZGFYbG1CaUp0NmstZzVzX3BUVHhBX1A5bw?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://www.siasat.com/behind-locked-door-man-girlfriend-found-dead-in-telangana-3602318/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUG1TalQwY0JUSkNZMmpVRnl2Nnl2ZXYxOXNISDZXc0hpTXJWLW1CVEZKVDQtdHZNdEd2b2F4MDR1TDV1ellkMUtHTWRjTlVQVlZRWnlRWG0wd2FNLW91NHlOQnQtQzQtbG5BQkpXbmltQ0hEdUFhamMyVzdjUXgyUjlpU2ZjNlNHdlRtX9IBkgFBVV95cUxQNkViRG96MkwyUFVfcTRUcmlWRzlLbDJoemwxQ2JJREt2dWdvUVJtZmZMVzU1RkZYMGszbHI1WVBfLWVrQThtQmNjZ2ozV2lBTS1adHlQUS1pNFBXMFkxeW9ma2hSLVU3Z0Jjd3Ewbnc0OENyRTYxYUpEU0JvVldVY3p2dXFqV0Y1X18tV2dzNEUtZw?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnhTbWlvakJNc2l5eEc1QWhyMXJCa2dDZ0F3SW4xOGJXX2R1M1pqOUxaYzZMYXpwNFd6bVVvQU1vQzJaWGlOamQ0MXI5M1ZtX3NjSHNkLWR4QjF6R29wbU9zaFVvaURscXppQ0NVUEtPYkxxSVV0REUwUEo1aEZ6MzJoVVBjekRtc1hidElJU3BEZjjSAZgBQVVfeXFMTnA2cDVOMlZTX252UHo5MWhBa1hPZUlyOUhSeGw3V21xbmJJU2xUTEpVang3enlSQzBES1ozWC1YSVdRN0hoeHRYS040cnRVckFYUlZuOUoyU2pXVTA3SzBvNnZUbjE1NXBrbVpLckRtYlNvaG5LbzNqdnhwU3B4NUlveGZZSjlZTVBCQVJhT1pfQkRqRjFWNU0?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZTk1VzQtdkhmQnprVWpON2I2N2UyZ3JSYkNBTnItZWliRE12WDVZZ2x4QmJlUkNXaklpNkdNWGh3ZGJJaFFsMzQwbEg5TjhqSmRLUHIyVW1QSDFNamU5MFMwZ2RQTmNkTWpnSm04YlNKaUdmWmVrVThyck5DM3dfSDd4UzJqRUViU3dKaFlrd3BfNU9jLXNod1Y4NzVIQWlVbmkxQnJKanNZSUXSAbABQVVfeXFMT2lnU2hiX3JjVFBtNVNPVzRzOWhEYWZpRjN5Q01UX2h6b1hCRUM0Uk5WT013d19KVnIwbWd6c3ZpeVMtam15MjdSTzZ6TzRyazVvUXJRR2FQTkxMVHNBZVkwTEpRbG1LZm1tdURiVEdISFBEUEU2M0U1b2poajN6dTRuYWZKREtBdV9ELUZiNVZld1d6NHE1NjZwM1Y4d2RTY3BlZGFnUE1yb2VQd25ZcnA?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYzNwNC1vbXpidklKN0lFYlBqU0VQaEJOcy1Nck03SzloRTZmRTlaWGZ0dmxUOVphT2dQWmxIczdnRWFTdVlCaXp3bEt3bHc1ZU56RldkcHdNZUtGQkFRWjV0QXMxdzJMV1Fpa1g1T25pd29reTNmZGpoWlR2TndMLXVGdFc3alg3cGlkS053dk43XzNwcjgxbmlFeG93NmJsVDE4dGpraXVtUXVxWHRVckFsZmNFNlRTdFo3SGVoOTltOTBsS2syenVveVUwWUxUTXAxVW1zZ3hWSWZxRlUyS0dn?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjlELXg3bTZSdm14bU4ydkswZ0JDMzRyU2FsQVV5WFpoVlg4LUQ2TGktWTVOdjFHWWhES1NiMDR1ZkZMaFhDY05RcUEzRnBCRnBWVEs4S0RXdC15bExmUHN6VVA3bWpoaFpMSl9EMmJkMFI0Nk92LU84LUoxb2NJclBqbWdtSl9IR3hQbmQ5SjZLaW8yZmFGSVdFR2xGT0J0U2F0Vy1Rdl93aXBZZi1OdXdlelAtZ9IBuwFBVV95cUxQcE9xbmtxS1c0Z3h6eFJkSHRoYTB2TmgxZEMyWDVjS0RRbllPQk9GYmNkWEZ4QUthLVhsMXpZUWdibDhRMmtqNjduR0lMMG82WHdZLTRxTHY5RVZLSU1Qa1JTOXhhVTI3bUdjc0FKb1ZQbzItMG1oS0NCdkY3RlUyVjhIRTVKMXZfaHBsR0k2RkVBWVFYMkE4bnJkZG9CQk1ISHY0TUM0Q0J1TDIyRFhkV00xbjl2and0VFQ4?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLVZPejhyM19iX2tMeFJYSzN2eFdEajVTVm5mMklMQS13Z1VGempvZkNGY2d0czdNQjBGR19wbHlELXIwYzZTbEF5Ml95S25oR3BQZUdIX1hDS08ydjV2aEJUQ1dqOFBNSUtxbGRMV2U1NDhCMHNOLTRpYmF0NHliT09PUE16bUFZZGpkclhURkMxYzFWVkZFR1JlME1kWFlZVkU0djBkbnlGMUlEamNDUFRTWEx6RXpkZ2hfMVVFUVVwSWx4anVfNnozSVoxUm0tOTB6NzdEWWtwMjg?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://www.siasat.com/pathirana-becomes-ipls-costliest-buy-srh-land-hetmyer-for-rs-2-cr-3602317/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaVFXbkFPV2lVRE5NMXdTUXlCcVJuTUFhaWtjRnhQVjJkSHNXXzFzX2Y5dVJIYWh4cWNuMlpWVzRSd19HandQU0dYNjJiUFRnU1ZRNW9XOU9JOUZuel9maHJuRzNnNlJKQmtJOGFTcTZrbVdON2Y0NkNaX2hjNG1CVkN2ZGxQandzbFpnM1Y4UVVydXFjZDZJWkRONGEtUdIBowFBVV95cUxQVS1jZ0pvZVF3bGpYWHNLZkdfTlBmOWhCdU91Snc2SHRYeGRqN01EZUJkY2x5cTRxX2pVT2N2MXdKM3VGOFc3c2VVd3lPZTdXVGFkV05fdEdNYUZJWC1vUG5nUXZhV2ZFTjl5VW8ycmxrQ2xpazV4aDE4eHZ5Q3RWal9VRTEwZGtFRC1hQk1lY2RzMml6Y1diWk9GSnZhNHk2RHJB?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUQxYU9ETS1GdldkZkdUeW80bUtnVVNmZWlyUGZHeXhBaDZuRmUxOG0wSTRDdHhGbV93Nmt6M0JZajdrUDVQSUJYc0Q5R0VFSFdSTUphNXd2VERzbFBTWDlRc19UVkt1ckV6TE9MRE8waXBPc0EwSHhudmUwNmIwTjAxYnFVbkg2OHVCc0hDX3loTnlZRWgyVGVya2JjOGg3M0w4ZWM5aVRMSXfSAasBQVVfeXFMUE1EMWFPRE0tRnZXZGZHVHlvNG1LZ1VTZmVpclBmR3l4QWg2bkZlMThtMEk0Q3R4Rm1fdzZrejNCWWo3a1A1UElCWHNEOUdFRUhXUk1KYTV3dlREc2xQU1g5UXNfVFZLdXJFekxPTERPMGlwT3NBMEh4bnZlMDZiME4wMWJxVW5INjh1QnNIQ195aE55WUVoMlRlcmtiYzhoNzNMOGVjOWlUTEl3?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN013RnE5cUs1cHNfV0JfLUJseV92dEdZWXE2LXpRdXoxSWlLcE12U1RnR1M2cTZkT29fR1JQTGtya0VpbFkxb09yM2F6UUdoUGdudXVQU0UybHZ5MEd2SEo5dmRmWHBkb0tOVFZtRGF3TVdXT0pnY3R2M3MyQUVUNkdEc014RUpNWm5wRHJZaEVHdGtoNGJXazBIZ2dEbUNwb0dFT04tN3BBUllJWFZiV2I0TnFLRnJM0gG-AUFVX3lxTFBfeFRYNEE2RE53YWN3Z1k3OEduSTJzR01NVENvVURPWkhaN0hQbXljSDdyeE8tTkRlYWxRUHdzUEVVOTFfTkk5NERXaU44dkJLdkFFZV9zVVB0Z2JzWkItaEVVMG1UMkQ5RjB2STRrd3h6am5SZTVSYXhJUnUySkFmSFEybDNnQllUaTB1ZGoyUnpJQXFHNFNTOEdNMGxLUEdPc0gxWVdhYmR3aElhTTc5N1JrUnRENXpOVl9TQVE?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0UzcElIMXpnRFdOYThVdjBUWDBNU04xeW1rd2pPM211dHIxazZjZzVNSFd5Qm5hYVg3NFJTRUZxRWtyMFpwNEFSMzZvNTlhbVluRWRPQlVzZmkxRGRXaVNjWlRCR2RNQnl1T2puZU5KWHlWNEM5LW40Z3RoMkRKN0hVczMtOTl3N05OOTIwTTNSQXh5TUppbGFWWQ?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcHJqa0RmZGo1ZFpHcTFZdTVaTVJhc0xZbTNRZTZXUnpSTERHM2xmNjA0a3R4Z2dOUUI5OFhpZXRHNWFlMjRHcGhaYjliM3lueEt1R2tfUTViQ3d6YXBjcXY0NmxGcHdGLUtKaEp1ZExQX3BpZHc0aS0yZG15dl9CX1UwYVRuLU9BU2plX3hJN1J5ZUNxWTk5N0I5M0x3enJnZld4MHotT09IUDl2c3NsbXEzM1dqeWxhNlVPdGVmMkZYNTZhc3B5d2Y0bG5zTnpEckF5YTZCdmo1eFF0QzFlQ0t6VkNiQjBFSm8zOUM3WdIB9AFBVV95cUxQYW9mRlplemRKMG1tRXBQTS1xT0IyRWdqYjlOaFhHOTJmT0FWdFZvUkZrTGMtamJsRVFDSzBoaWx2OW8zbUpkTkxMeGt6amRIUHN4MmFxMmljMmxNZTFSeWNwYUYyVS0yd19ORFlBTU44SmtMUDhqdEd4bjVBTWlaUk5XZ1hFRzhUOXBOV2J2Z2Z4RDhLRnBmWkJLWFZubFUyT1RuZ1l4ejVSSXNuNklmTjRxeXlqV0JBR19IaWdBRF9oNXYwVWM0NDhZU3Fad1VFcjRnUUFtSmVXcU12T3VwT0ZCd21IaWFObnVMQUZCUHZGc3JQ?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0xWRWI1Z3ZJWTZwZDlzU2k1YXVxTi13MGhKRTNUbGdqQnNVSUV1bG5tNzBjek1aUFpKOFEybWliVkVlSUlncEZkV1JjYlRkWmYzRS05YWQ2amQtejkzQkwyYkZqVFA0TS0xeVZxemJQMkhvS213aWl6YmFVLXpCUHVDcGgzWGx2aHBkV2VVYWhxb0lXYUhQeQ?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://www.siasat.com/census-2027-bc-bodies-urge-cm-revanth-to-ensure-separate-column-3602380/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdmdmdHl6clJBbXZRY285ZlFxbkNUXzdLU2pyaFJiNmtqckJaOTZKUVptTU10M3l1WV9xRzlOREF6bW9UWG9YLWVSekFURkZVOU5oR291M3hqZ3FKTzNXd2pyOW1ZMVowMm90dW91NnJmMWJSeXBhZzV3UklPQmdTUURkWG5Ya0FGU29kdzJOSGZ1S3o3czQyV2ZVRlFYMkliY3cxdUJsN3RLWmRTemlYRHJuN2lwYXhs?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFMwanRvX3ZkTC1mSU00UGZ0WGZLNklzOHZzU243aXVNRjlVaXFEQWJyRnpLS3gySVk0YWhKVEtVMll5NDdMSHYwUWcxUUhScU9lMW5kc3hyamVRUEhwZjdmVGI1ZThzNkZLQjhoSkFFMmlreERkbmpDcUxCN3AwekIyUEpITW02eGhUclN4RDZCcDFfbURDWVp1UnBRMmE0ZnVOdWwtaW1oemNnWENPYnlRSTZhcXp0bkg1WHkyeGJUWTNoRWpybzZUWks?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSU5JMjBRTlB6RWctNXRsaTBpTUtsVURHQmkwSjlDSDRtWlNkdU5xdDY5eXROSk13SFRNRkZteEdWdnVFNjVtRHVrNkFGUWs5NGNpUWtkbWNJTE5odjllVDg2RWtjN2NTWlFHbm11bG9VN05GMWJ4T0xUOGpFMWE1djdDMzExd0ZCX0xsWmZLZHp5c0RCQ3NtUFloTVRhalRFQnFn0gGoAUFVX3lxTE95TC1OZjRwSzFFV0lsOHlwYTlVamtmOFhyVzFyNUJFVXljSzN0dU9ydjdUMWM1VnQzT0tBNHdINFczb1BCZGRnMlZGYjZURDVIbXA5dTU2SEo3U2daWmhRekZTNUxSc2syLVotOVhpTDNVaEllbzFnWmw3anFxeER2Y0ktSWZ1QUlSc19pdFh3c2UxWF9WMmk2emRLOFFqSzR4RWVwUkY2cw?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdTFyNlJXWk1YQUhnV3BaZlFob094TU9EUlF5aHFaYU5KRDR4THFxLVU0dFNTNGg5ZVpRdEdOSmRpeHlKNDFQeFZDNWE4cFdXcEdaNmJybnFlS1hSeGVpd1BUZjRBSTVPdGE3dkVYdFBPeWNuQk9faEM1cHhRMzRaazYtaEZwOGhIQUpoQzdoOGNQN24xMEJhREw2SjFWMlA4ZmJHX2VHY0FOSGhuWVROcnRXYVZkaDF1aGtjX2g3OGFsVldpMkQ0bzhMZGRna2R2bFVWOGdtNDFmTGozQ2VnVl9rTE52RDhzSmxj?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSmNtUnc3cXpvVkNraEp3ZGhBcXM0NWdmbDhnNHlIbmtZRjE5dGRndHJDQlowZThhYjU5ZEVLOXc1UjVjTE1lRFM4Slp0bzFNT014Sm9oSjRFY3FwcDBiYlJ0U2J0ZFlTOXNTTHlwMkUwc1A5RTAyTHZndmRzbXJtdVA4bm94VmFKT0dvdjN0UFVxdl9xOWI1aGJRUkZOZmxFWFJUZWRobGo3T2FGanBlaEEzbFhqWk1lT0V0TU1ZUVl2MDg5Z29SbVJna1d2N3JwZzNieFlYS3c?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdEdCRnlOcGpMaTVPc3Y2dFVJTVhIWkN2a0J4SEs1NHBhNXlEbVlKeU01b2F1QjJkX0tiZmN2Rk93UWhFLUFIZ2R1OUh0RVNJWkp5cDVpTXI5TUk5MWlEc1JVVnlpeWZ5ekY1bEN1bjBicHMzaHRfeVloclRWS0s0YXlqV2RFaS1PZTFiTTNWU2tQTzEyNWNmcFA5VlNxaC1ra3ZOd2h0UFhCa1pVRklPcFRQY0dWZmt2RnV4TDRsWWhhQmM5b2hwVXRXVmZXWXYwR3JweTRkVFNCenJrSWxORmcxSlB4YkJFNjhwb3pjcDlYLUwwU3hfRDgwS2t0eFVYT3hxVE44cDBEbGQx0gGSAkFVX3lxTE5xM0dZZ1F4aVlFOV91WGt2QWJZOVhfR1Vqc0NhcFFkdzk3WEM0andmVi0xRk1BVDB6REVLNmIwdmp6SGg2Uko5TlBnV3lhYlp1UFk2UkdIVnBma21FUnUxYXNtRXRNYUdndWhFMEZVc2gyaWczZEdpRWktMEwwNmJlRXpJUkdIcGpOSHpOajNhY050N19JSzRuT0xZOHFPbXYtVEh0Wl9fOFhoVnZlbmV3eUpnMXdpZEFfbmxIR3ZVeDZkdERSSEhBbTBoaWFzVkU3cndoTjdCV05lTF9iMktPWUc3Q05HZXB3SFItMVZYUnFlU2x6czZrZi1SRmljVDZkcWlKUDhHS3FvUzIxcGdLdUE?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUTFhMmFHSUdmUWJOLXBXQkZNcDZ4dlFJRFl4clNTOWVyeGtBMnk2TWZEQlJKNmFJRWF6eHdObGpZUVVjLTZiamZnemxmSzZRenUwZG1LWlg1XzdjQ2FSSDNpYkxLQnZRc0xrTlVTMGt6WnlrTFRzYkljeUEyWTNqVGE5Q2tHVGJvV3lhTHlkU2VxSmtUdHBkVm1xczdGTE53RUNIdy1JYUhkTjczQ0RlVGFHZEYzYlpJX0tVbHJ6QkhjdDgwZnJxLVNiOXQtVXF0Y25FYkc3R3JaRWk5UHFIay0xRlk4TlBvc0dHUG1xUml3UHpzQjJsbnFiNXVFdw?oc=5",
+   "d": "2026-12-16",
+   "w": "2026-12-16T13:35"
   }
  ]
 }
