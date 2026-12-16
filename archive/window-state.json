@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T17:35:00+05:30",
+ "cutoff": "2026-12-16T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T15:35:00+05:30/2026-12-13T16:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 07:35 IST 13 Dec. Feeds 15:43 IST (77/77 ok). add_repo tool not available; used existing clone. Published 4: Sangareddy consumer commission fines gynaecologist/hospital for revealing patient details in Google review reply (Siasat 15:38; single), Shadnagar Farooqnagar plastic godown fire, no casualties reported (V6 15:37; single), BJP 95-member national executive with Saina Nehwal and Konda Vishweshwar Reddy as special invitees (The News Mill/ANI 14:27 + FPJ; confirmed), Putin says Sarmat ICBM in service (Cyprus Mail/Reuters 13:53 + Modern Diplomacy; confirmed). Not opened: ANI Gadkari/Jay Shah Tirumala (client error). No search hit: AP witchcraft couple murder (TOI), The Hindu Telangana finances/Rythu Bharosa, Chilakaluripet Rs 2,125 cr, Lokesh Guntur orphaned girls, ORR speed cameras. Broad TG/AP searches returned only wiki/tag pages. build_previews index/lang/sitemap.xml reverted. Copycheck OK; check_news moved 2 trimmed stories into archive 2026-12-12."
-  },
   {
    "window": "2026-12-13T16:05:00+05:30/2026-12-13T16:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 17:05-17:35. Lookback from 09:05 IST 16 Dec. Feeds 17:16 IST, 74/75 ok. add_repo not available; used existing clone. Published 1: Jana Sena show-cause notices to Kakinada MP Uday Srinivas and P. Gannavaram MLA Giddi Satyanarayana over B-forms (TV9 16:31 + Telugu360 17:21; lbl claim). Skipped: Kavitha TRS shadow cabinet (Siasat 9 Dec, old), Cyclone Arnab Chennai-AP flights (Oct 2026 event, old). Not opened: Newsmeter Telugu Jana Sena (fetch permission), The Hindu CII India-US pact AP exporters, The Hindu TG power borewell tool, The Hindu Naidu 13.90% growth (site-limited search refused). District searches: Nalgonda, Siddipet/Medak, Guntur/Prakasam, Nellore/Kadapa - tag pages only. index/lang/sitemap and 15 Dec archive edits from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T17:35:00+05:30/2026-12-16T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 12,
+   "published": 4,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Window 17:35-18:05. Lookback from 09:35 IST 16 Dec. Feeds 17:44 IST, 76/77 ok. add_repo not available; used existing clone. Published 4: TGSRTC merger committee per Ponnam (Siasat 17:07 + DC 10:13), ACB catches Nampally RI Rs25,000 bribe (V6 16:38 + Disha 17:35; accused not named), Satavahana Univ 2-day AI summit (HMTV 17:05, single routine), Mohali district Congress chief shot dead in Chandigarh (PTI/ThePrint 16:46 + Logical Indian; victim not named). Skipped: KCR revenue notices Erravalli (10TV 17:13 only - single source, sensitive), AP DSC revised CBT (Karmasandhan 7 Dec, old), AP police constable last date (conflicts with earlier deadline-extension card). Duplicates: Konatham Dileep HC release (15 Dec 20:05 card), Jal Sanchay district awards (TG water awards cards), Chintoor caning, Old City deed fraud, HYDRAA Amberpet drain. Not found in search: Deputy CM expenditure targets (The Hindu), TG power borewell tool (The Hindu), AP land resurvey 62.5% (Disha), Vizag-Vikarabad specials (Oneindia), RGUKT Basara MoU, onion price drop. index/lang/sitemap edits from build_previews reverted."
   }
  ],
  "seen": [
@@ -7288,6 +7288,51 @@
    "url": "https://www.siasat.com/trs-shadow-cabinet-to-monitor-telangana-cm-ministers-kavitha-3597229/",
    "d": "2026-12-16",
    "w": "2026-12-16T17:35"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-to-form-committee-to-expedite-rtc-merger-process-3602525/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T18:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/ponnam-announces-committee-to-study-rtc-employees-merger-with-govt-2014386",
+   "d": "2026-12-16",
+   "w": "2026-12-16T18:05"
+  },
+  {
+   "url": "https://www.v6velugu.com/acb-raids-at-nampally-mro-office",
+   "d": "2026-12-16",
+   "w": "2026-12-16T18:05"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/hyderabad/acb-conducts-a-surprise-raid-at-the-nampally-mro-office-revenue-inspector-ri-caught-red-handed-while-accepting-a-bribe-609020",
+   "d": "2026-12-16",
+   "w": "2026-12-16T18:05"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/karimnagar/karimnagar-2-day-ai-summit-begins-at-satavahana-univ-226112",
+   "d": "2026-12-16",
+   "w": "2026-12-16T18:05"
+  },
+  {
+   "url": "https://theprint.in/india/punjab-congress-leader-shot-dead-outside-party-office-in-chandigarh/3128301/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T18:05"
+  },
+  {
+   "url": "https://thelogicalindian.com/mohali-congress-chief-shot-137402/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T18:05"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/telangana/revenue-officials-serve-notices-to-former-cm-kcr-sh-1170508.html",
+   "d": "2026-12-16",
+   "w": "2026-12-16T18:05"
+  },
+  {
+   "url": "https://www.karmasandhan.com/ap-dsc-exam-date-2026/",
+   "d": "2026-12-16",
+   "w": "2026-12-16T18:05"
   }
  ]
 }
