@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T19:05:00+05:30",
+ "cutoff": "2026-12-16T19:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T17:05:00+05:30/2026-12-13T17:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 09:05 IST 13 Dec. Feeds 17:19 IST (74/75 ok). add_repo tool not available; used existing clone. Published 3: Rajanarasimha Nipah review in Jagtial (Deccan Chronicle 15:06 + NewsMeter + UNI; confirmed, sensitive-health), Amaravati 'Local Leadership - Swarnandhra 2047' conference Monday (Hans India/IANS 16:23 + Nation Press; confirmed), fire in phone-deposit room at Arasavalli temple, no injuries (Hans India 15:29 + Eenadu; confirmed). Duplicates: Nandyal car crash 4 women (covered 12 Dec 18:05), Serbia blast toll 13 (covered 12 Dec 14:05), KIYG opening (began 11 Dec). Skipped (old): Suryapet buffalo DNA test (TV9 12 Dec 09:54), Nandi awards Dec 14-15 Vijayawada (Hans 12 Dec), Khammam sugarcane (00:25), Nizamabad KIYG table tennis (10 Dec). Single source: Adilabad illegal blasting arrests (V6 09:32), BRS rebuts Bandi Sanjay (Siasat 17:06). Not opened / no hit: Harsha Bhogle-Lokesh Vizag airport, Medchal bus-pregnant woman death, Indiramma insurance new orders (only old pages). build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T17:35:00+05:30/2026-12-13T18:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 18:35-19:05. Lookback from 10:35 IST 16 Dec. Feeds 18:47 IST, 76/77 ok. add_repo not available; used existing clone. Published 3: Narayanpet mines AD caught by ACB taking Rs2.5 lakh (NewsMeter 18:27 + NT + Disha; accused not named; demand Rs3L vs Rs5L noted), Bhu Bharati re-survey notices to KCR at Erravalli (V6 18:17 + 10TV 17:13), KTR Banswada rally attacks Pocharam (NT 18:12 + Disha 18:14; lbl claim). Duplicates: Ukraine-Russia 3,404 prisoner swap final stage with Witkoff/Kushner in Belarus (BBC/AP; card 15 Dec 19:35), HRC suo motu cases (16:35 card). Skipped: Tirupati Telangana couple suicide (V6 only, single source sensitive). Not opened/searched: Deputy CM pre-budget Dec 29 (earlier skipped as old), oocyte racket custody (HT only), Vizag corporators funds (HMTV, not found). Generic TG/AP and district searches returned tag pages only. index/lang/sitemap edits from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T19:05:00+05:30/2026-12-16T19:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Window 19:05-19:35. Lookback from 11:05 IST 16 Dec. Feeds 19:15 IST, 72/75 ok. add_repo not available; used existing clone. Published 2: GRES/Gokaraju deemed university (Telangana Today 17:49, single routine), Nandi Awards Ravi Shankar walkout row and AP fact-check video (Daily Jagran 17:28 + FPJ; lbl claim). Skipped: Khammam 4 held in 130 burglary cases (Telangana Today only - single source sensitive), Kavitha says plot against KTR / shadow cabinet (only Andhra Jyothy 12:27 opened; The Hindu fetch refused - single opened, sensitive), TG SSC colour photos on certificates (TT 19:37, after window end - next run). Duplicates: Modi in Brussels EU pact (existing card). Not opened: The Hindu Kavitha, India TV Nandi, Munsif Gokaraju. Generic TG/AP searches returned tag pages only. index/lang/sitemap edits from build_previews reverted."
   }
  ],
  "seen": [
@@ -7413,6 +7413,36 @@
    "url": "https://whdh.com/news/witkoff-and-kushner-arrive-in-belarus-for-major-russia-ukraine-prisoner-exchange/",
    "d": "2026-12-16",
    "w": "2026-12-16T18:35/19:05"
+  },
+  {
+   "url": "https://telanganatoday.com/gres-gets-deemed-to-be-university-recognition",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thedailyjagran.com/entertainment/news/nandi-awards-row-ap-government-shares-video-after-ravi-shankar-claims-his-name-was-not-called-10340166",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.freepressjournal.in/entertainment/nandi-awards-controversy-ravi-shankar-stands-by-his-decision-to-walk-out-andhra-pradesh-government-denies-ignoring-him",
+   "d": "2026-12-16",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/four-accused-in-130-burglary-cases-held",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://andhrajyothy.com/2026/telangana/hyderabad/kalvakuntla-kavitha-makes-sensational-comments-on-illegal-egg-donation-case-and-ktr-vk-1586171.html",
+   "d": "2026-12-16",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/cm-and-harish-targeting-ktr-to-finish-brs-kavitha/article71822887.ece",
+   "d": "2026-12-16",
+   "w": "skipped"
   }
  ]
 }
