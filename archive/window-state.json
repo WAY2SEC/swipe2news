@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T12:05:00+05:30",
+ "cutoff": "2026-12-16T12:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T10:05:00+05:30/2026-12-13T10:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 02:05 IST 13 Dec. Feeds 10:16 IST (75/75 ok); 91 uncovered events first seen after 09:15. add_repo tool not available; used existing clone. Published 4 (all V6 Velugu, single, routine): Godavari-Cauvery link NWDA AGM Dec 16 (09:50), Medchal Lok Adalat praised by Acting CJ (09:51), Bhatti meets journalists' union/PCI (09:37), Layosha two sub-junior national badminton titles (09:36). Single source sensitive: Haiti Carrefour evacuation (Al Jazeera AP/Reuters only). Skipped (before lookback/old): road deaths 1.85 lakh 2025 MoRTH (12 Dec), SIM-binding rule (Oct news), Gandhi Sarovar foundation (7 Dec), Mancherial/GVMC Lok Adalat (12 Dec 23:53 / 13 Dec 01:21 – GVMC borderline, not used). Duplicate: Kamareddy railway employee award (SCR awards covered 12 Dec). Not opened: NIE Lok Adalat 4.57 lakh TG, NIE Nipah migrant deaths, Siasat Russian crude. District searches thin (Nizamabad, Nellore returned tag pages). build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T10:35:00+05:30/2026-12-13T11:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 11:35-12:05. Lookback from 03:35 IST 16 Dec. Feeds 11:43 IST, 76/77 ok. add_repo tool not available; used existing clone. Published 2: Telangana dense fog in 11 districts (Siasat 11:00 + Hans 09:15 + INDToday), AP open-market rice prices cut, BPT ₹64 (Hans 11:29 + DC 15 Dec 22:57). Skipped: CBI arrests 3 Vizag ED officials (ANI 15 Dec 20:50, pre-lookback), TG cabinet expansion by month-end (speculation). Duplicates: Hyderguda trafficking rescue (NIE 08:48 = 15 Dec card), Kamareddy doctor death (15 Dec card). Not opened: Green Hydrogen Summit Dec 17 (The Hindu fetch blocked), Telangana 120 forest tourism projects, BA consumer case, AP crime rate 11.8% (Google News only, search found no article). District searches not done. index/lang/sitemap from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T12:05:00+05:30/2026-12-16T12:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 4,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Window 12:05-12:35. Lookback from 04:05 IST 16 Dec. Feeds 12:16 IST. add_repo tool not available; used existing clone. Published 4: Parvathipuram Manyam thresher overturn kills 2 women labourers (HMTV 12:03 + BigTV + Andhra Prabha; sensitive, no names), Prof Chilukuri Santhamma dies in Vizag (HMTV 11:43 + Disha; age 97/98 differs), TGSAFE suspends licences of 2 eateries (DC 11:50), Modi to sign India-EU FTA in Brussels today (Gujarat Samachar 08:39 citing Reuters). Skipped: Lokesh on data-centre pollution (Gulte 01:37, pre-lookback; The Hindu 11:47 not opened), Bima Sugam launch (15 Dec), HMWSSB 16 Dec shutdown (announced 14 Dec), Kurnool-Tirupati/Chennai flights, AP industrial nodes land rules, Tummala micro-irrigation (Eenadu only, no other article found). 8 district searches done (Khammam, Nalgonda, Srikakulam, Adilabad, Nellore, Visakhapatnam, Karimnagar, Guntur) – only tag pages, no new items. index/lang/sitemap from build_previews reverted."
   }
  ],
  "seen": [
@@ -6493,6 +6493,151 @@
    "url": "https://www.aninews.in/news/national/general-news/cbi-arrests-three-ed-officials-for-allegedly-demanding-rs-1-crore-bribe-from-delhi-businessman20261215205022/",
    "d": "2026-12-16",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/vizianagaram/two-farm-workers-die-as-paddy-thresher-overturns-in-parvathipuram-225950",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://www.bigtvlive.com/andhra-pradesh/two-women-labourers-killed-paddy-threshing-machine-overturns-krishnapalli.html",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://prabhanews.com/paddy-threshing-machine-overturns-two-killed/",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/visakhapatnam/veteran-physics-professor-chilukuri-santhamma-passes-away-at-97-in-vizag-225936",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/eminent-physicist-and-educator-professor-chilukuri-santhamma-passes-away-at-98-608895",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tgsafe-suspends-licences-of-2-eateries-over-safety-violations-2014412",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://english.gujaratsamachar.com/news/national/modi-to-sign-india-eu-trade-deal-in-brussels-today-but-the-investment-pact-europe-wanted-has-missed-the-deadline-41673548056",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://www.gulte.com/political-news/448391/big-worry-about-data-centres-lokesh-clarified-on-vizag",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://www.angelone.in/news/market-updates/irdai-regulated-bima-sugam-goes-live-with-new-vehicle-insurance-facility",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://munsifdaily.com/tg-safe-recommends-suspension-of-licences-of/",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM2JIaHRrclkzN1JsZk5yS1I1WC1Xc1NYVEg4dV84NDdjdTFlV2dwWlN3N1BEQTlhQzFFdHRBd1BUbGxMY0dTQjdvUGxQQkhUajFQRkQ1R3cwWTNGSTJpeUtHbFBJVU1aWW5lNXhienFuYzZ3a0xsUjFGWU13dmg1aVpWMDFNcWFNYnlv?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakdiNjJXZVhiRG1Pbng3c04zQnJpRDdMaG5XdWI3TGxNU1lGR3dBUzctVTlzWGJqMHBKQnVpYk80M2R2U2Jxbk9Dd1d6eFdvX3NLUnZkd1FCaU9NM3hSZEI5Tl9GZW54WEpRMGwzTzlKNnExRXp1QldadWdmR0N1emFTTjNoT0xVcE81bDdOVFd3NzkybldzMFg3eXRxVlI0NFdaTnE5S0ZsaUZnSHJRcFFYNXdndDcybFUxbk4wY9IBxAFBVV95cUxPbFhwd3hYclRUVjhMcnIzeXBmM0RXTjlYdlRpSFpVaTFEUlFvV2FqVzcyOHJNRGd6TjNENG1sdnc3UjY1UDZLcWt4WG9NSml0RW1QWW5IS3N1WUNNanhzeWZPcGRrRWMzZ0s1djhEZ3dveEVScl9sb0t6TUIwVlliLUVSbG1YdGRDLTBGQzJ4eDk0VGZaYXM0eGJrNjdULWdEenpkNmp6TlBwOEdDOVFCRHA5SXdUWkN0M0pCd3JxWnhfZUV5?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3T0JzTnpIUmtxT2NhWXpQYmZvcGJtTDRCV1MwUE5HdFQ1dF9GNmFfZmZjVmRhUTRxbkxuUk9KX24xZWdkcC1rRUZVWHNWdV9fUFByQktTLTlNdm5LbDAtY3NkNW5sLWFwSmdnNm9HU0g4aTRtbE0w?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZktLVUxVTlhCalNoNExLeE1GN09scjhLMXNWVTgtaXpVNWRlQnhMYWV4YmhNVGUyWHl1RVV5VEpYTjlUYjBVTVdkaHhsYlpNNnpJUmV4VVFHUDdHenRSTEhjTzlMdloweVdSOWRBTTlHRWZ1QlpMcURaV1hySjZpR1o1MHNhRjlpdzNOcDNkR1ozOGlRSUZRRExBaGV0ZjJZX2ZpU05KbTVma1NVcjRyeFlQdmNSRnczeGp3?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40eUV1TWRVbVVNZzMzaWdDVU9ncWpXbE0tQzE5M0xxNFNOV2M4RTRoZmZaRHZPNkZla1puNmlGTEZqYUF2T25oR2hncGVxUW1rVnA1V2piLWg2V2M5NWNDdXlEY01GTy1RSmxNZUw0ekI5dWV6YmfSAXZBVV95cUxONHlFdU1kVW1VTWczM2lnQ1VPZ3FqV2xNLUMxOTNMcTRTTldjOEU0aGZmWkR2TzZGZWtabjZpRkxGamFBdk9uaEdoZ3BlcVFta1ZwNVdqYi1oNldjOTVjQ3V5RGNNRk8tUUpsTWVMNHpCOXVlemJn?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdDJ5R1E5ZE92TEh1eHBqempCckNEV0t1MTBUWVp4RDBXT1pBNHNUV0pqTFBkMlZLYVByaUU0RmVqaUpmTUttRU4zaldlSnVhaWdJdHFZZFkxbEYtMG03VGlGSzdGSmdEZGZ4LTJpXzVFd1ByckJ3bEVGMWE5VFJDXy1iZlFGT2U2VlBXWTY2U0VJREgyVFh1MUM3WDVLa3RmUW5HVm1qbEJfSzNBNFF2eU12OEowOEF5SG9FMdIBwgFBVV95cUxOSjk2SUhjRmw3ekVmYW9lN3FxTFh6ZXBGMW5mRTFQU0lyaE5McVotb0ZHc2RCdnU5U1pSTXhYUDYtSXFxSHR3ZUlyZ1lncmg1amJTNEFSZUN2R0I4NFh1aE9HZm93dzcxM3BELTlIQUlPUlVmZ0NUSm9rRkxnNFotOTJ5ZF9KRWhEVHJUdHF0WjJZaDJLMjZQRXhZLUxsMjVfYTVMYk1fMXBlNVJhX2phTlhOeTJjMkY5ZmtySUlwbGZTUQ?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PTFNWSGhOMHl0ak5EVjBaTE9KM2Y3cnI1SldlYngyaVZfdnI1WVIwYXhlY0Vpay0yd0puN2lDTXhfV0l6Vlhrdmo5aERHZnNBVnRtTU9CWlpta1A3SmxZTVV0R0JNYjBVa2pIU1M1bkNDbHB3Sk5DX1ZRWUHSAXxBVV95cUxOT0xTVkhoTjB5dGpORFYwWkxPSjNmN3JyNUpXZWJ4MmlWX3ZyNVlSMGF4ZWNFaWstMndKbjdpQ014X1dJelZYa3ZqOWhER2ZzQVZ0bU1PQlpabWtQN0psWU1VdEdCTWIwVWtqSFNTNW5DQ2xwd0pOQ19WUVlB?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTE0Z3JhTHNUNFBNRmR4MGJRU3lfYWx3d3FwaVg2V2Z5YzQtSUU5UlI4bUVEZUllSnFfZ2otX3drd0RpVURndGZNNGtxbF9kTlJDZzduODVtNW9nZW5YbldPdGdxYk1aRVUyQ3VuVGcxRDhVQjBrZmFVR3lzNFZaZlV1OFVldFplX3d0aTRiZ1dhYzh1Y04yWFhOcGk3TzEydmNOcE1IRQ?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBka1gycVFDZDFKRXF3R2ZhVDhCNUlKQ3BJeW9JRkdXczdoWjZ0Y1VBR3FpR01td1dLY3dTRkx2S05rU1dKOW02UV83bXhKU3FXTnhieVVBMjhtdmJWSGNKNmNHV0VUelJtTVRBcGZDZXZOa1JtRlZtOHdFQk_SAXxBVV95cUxQZGtYMnFRQ2QxSkVxd0dmYVQ4QjVJSkNwSXlvSUZHV3M3aFo2dGNVQUdxaUdNbXdXS2N3U0ZMdktOa1NXSjltNlFfN214SlNxV054YnlVQTI4bXZiVkhjSjZjR1dFVHpSbU1UQXBmQ2V2TmtSbUZWbTh3RUJP?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWxRMkZzWVFMT3FrSkltekRNcnJEQlRRZWd1MzF1TnFaYjZPeVBZSHVEZHpzY0tnUkFtWDFvNHNRdHA5QXhfS09wU0RVZGozNTUxUnMtVzdFRVp2aU5hU1RyQVRhOVFuN183eFVZV0JtZEVORWZ1N0FQdE1vcmlMV2V2b3lJOU5rcmFVT1luLTNqV29FcFRvN1lSR1FWeFJZOEo0aTc5MWQ1VGgyVHpn?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-data-centres-designed-for-clean-air-lokesh-on-mit-study-of-pollution-seen-from-space/article71820859.ece",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRFBOOHczQU5UQ1Z3Y196ZFA1Y0tXUjRXd05UT2xLQXFMU0oyaTVBb0JlLVVqZm9KQi1mZWJRVUVRVURBemtZU1F2UkY1Qy1SdkJrS3Rvb3F0Q2p2YlVQdHYyMHQwUVJmU09KbVJ5aVJrazByNHBVc1RJNEpPUTVrYnhlWTVPYm5CU0xvTnNHVkFNX1lzWlB4VTFZQnhLQWpxRHlub0VMdVJhaTI1LXRpWGYyZU1RUXZRYnlNZGVDY0paQWxGbEtTZ0VJY2JqRmlWdjBfSTFVOVF4S21IX1VFbFNJT3JZbUtSb25VSzBvaEcwY013UWdiQzFoVExMSEZhTXJr0gGKAkFVX3lxTE5ha19zMVlYY0ZqZ1p1cnctakloZTZDOVlacGR6aWFweTFkWmxyNEMxT2JXSk1zWVFOblZ6dVBXS3BreFdjR1pWRDFQbmR6OTVVbkRyYUl4QWxEX2FpdjZEbzJRT0xjLWNudWNCRkkyMEdUZUt0R1lPVzJ3cHU5YzBETUFzNGs3aENwX3VDZnRIUHFqSFBSTmw1R1FJc0lZbXc3ZmZ6eW5zUFpCTS05QmxjNm9ENHV1cmItSWo2WUhta2c5VHVoWVZVSFgtZzZMV1RHcHJad25NT2F1UHp5SmdGaTZJeWJRZHZyZlBtTjFNamlucU14eUR3VV91ZThqSTRlZkVBN1VCZzRn?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzlOMnNsVlZfSFZ1b3lhNzNiZFo5UnpGRVRfVkdQeE83YUdqTmx2d1htMHdvMVZiUFZfVk8tX0k2d2FUMUZoNkV3NGMzaDVnTm5Cb3diVkliOTY2TGNTNjBCZjd5UlNGdmUwQWdINndqTWI5MDhqTlM4X09CNkk2b3ZZd0w4b0RfUkw0SUVENzdnUlZENnVOQTVNbjZFSXVQTkVZSl9GNUVVNzVsUmV2VlZGMA?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVDRGbWhFd2xoek5XYnA4bHNxM051Z2Uwems2U3MyZjhHMTRoWk85YU1NMkZyWGhiYnZXelMtbjVtTWU4WmM4SmZTRVVzLWYyMXBQVHhvYncyUTlqampNdHNBSEJ6RC02ZURLeWhhUlFmRVlScWpCczI2M2VKM2hNWFhFS3Q4emtWV2syc21PR0ZCQTdKd3dQVzVoNGhRVTVPc1dwQlI5OUZoOTVsNU1Cel91ODTSAboBQVVfeXFMUGgtSEpxWDZhRmlVNEFReDF6Yzk1ckd2ejhRVmx1dGFjelJXdlFiQ2w4N0JCOGdoellRaFVSZ0hWbER1MWJqMURyM05YZHJuamlQX0NnY3BROHo0N0NDelVhVVNsTGljVExsTkZEU2ROV2xiTXhNSEJzLV9FZTg3RkpBS0Q3Z08tNmd1dXhUczE3d29OdHRJWEhGbGIxQnk0bnlKNTdqVFd4eHI4Rkttd2Fxa2ZYUGVQd1FB?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEdzY0ZQVUdGd3YwWDRBb1hUb2JBeHRWcmZvT3V4TmUtcGppZ3d4akF0NU5rcWQwVHRUTjdRd3dsaVNqTVhmQWxqaHdPOFNEd041LVZTcUxXa1F3bVBUZnpNLU00TEFhQXhIMGZSZVM1YlZFSnJFYTd1WXl3eDlJV1NUbzBYRDZ1aTBUbml1YThHQUV5QW1DY08zOG9SdFdubFlfVFJTRHNBbHRTSzQxb3R1UjI?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmZvWjZjaTVZMXRkcVdzZW9pUHdEQTZIZ0hrbWhKTURxZGtyR2Vqc3BYVEtvQ3REd1JIZk5JWldxeXZ0djlYVVlqRmlmcmktSDFOMHd3MWxvNThNekFxWDJZVDlQSzMzejN4NGtLaV9KZFhOMlRpMU1uclN4OVBncDAwckltdzg4NDNIZ3JyNDh1OTN1bzJLTVpHOUd3aVpUNk91UTl2aFRwWW5vOWhhX1l5UUZhRlHSAbwBQVVfeXFMTWRwNTNJdmQzSV82TnUxc3dsdWFMTFpjYmNkNW5GMXc3dnVxV2s3cU9qNmtRZU1FamF2Y0V6dU9qelIzT0dHVDZPVHBUc3hvWU5vQ3lwMFBfZlNKZ3NqOWZBdnNzMDAxVTMxVW1wUHl6VGlXZHN1ckV5U0hBLTRhRmNVb292NXhVZWVGRTBnQ3E3T1UxdWJnM0tQYmw5WFV6WUlYNVpNWThCb01Yal9mMGFYUjNPenU4T01NODM?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGROWTJwQnQ4NEJsR3BkUzR2ZmQwWER2ZmtFLW9LSUJqR2VNYVh0TFdWaXlGSFNaVllBLWFHQ2Y1dGF2OVdRMk5JZUV5RjFqV01mbVNkeF9taDQxRWJsUHF1RDBMM2hfOW9ITGdFQTdZbFMtMzRuMEl3T1VUaWphd2w0Vzh4OXFGRVYyZnBFUkw2Z0xJLVoxMDdCZmF2NkxDT1hQXzFWYjBnMGRyQkowOVE3VGt4LWZWVXlaWmpEQXBybHFCbUHSAcsBQVVfeXFMUEJRQnViY1VBcXMyOFJydjRLTjZPeEdGWUE4TnJSNExneWpKVXVkYU1uSzc3ZDY4OTVqcGtKczIxb1hGTkJzWGJGNlUzWVFvdHJuZl9sMExOSWtBSWM0Z29UUHNwVHdtdGlNcG1kTC15SExUS3BHQk9FQnF3X2VLbURYVFVVTkJhaTVZdVlJWUpybk90ak5TdVAwbTZLRUlha19NYktiX2R3UDVSMHYxSWhOTlNMUllxNThGT3NBRnFmSVkxaEJOWWtEUFU?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSTJ0S3BFcjZQQ1IzLXZ0WmtYXzVTQkdaRDBtUDV1OWFhVk9heE1zWm1PVjYxRE5uOUpKSm5IZ0JZcDZKNnAzMUFnMEYzNkthMXJ4cDdXaXZRSkowSXl4WENGblowUUVuZTFiRS0yOE9GQXJTX3htOVE0MHpuNWNyTl9SSTViUENwdHk4YU10MGMxaFF3M3pVMUtTSFVJNHRac1NUQTZiUF9ZVkFDN3g4OW5KVzF0U2VMUjFtcVJycDk?oc=5",
+   "d": "2026-12-16",
+   "w": "12:35"
   }
  ]
 }
