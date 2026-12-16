@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T20:05:00+05:30",
+ "cutoff": "2026-12-16T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T18:05:00+05:30/2026-12-13T18:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 10:05 IST 13 Dec. Feeds 18:11 IST (75/77 ok). add_repo tool not available; used existing clone. Feed URLs not found by search are refused by fetch (provenance), so only search-found pages opened. Published 2: TGCSB Rs 195.56 cr cyber-fraud refunds in 2026 (Telangana Today 17:01 + Deccan Chronicle 15:42; confirmed), AP manufacturing largest industrial subsector 12.44% (The Hindu 17:56 via KhanList; single). Single source not published: Kuppam elephant attack kills 75-yr-old farmer, Pawan orders aid (The Hindu 18:07; sensitive-death), Asifnagar Chinese manja 5 held incl. 2 minors (Siasat 18:00; Andhrajyothy only as Google link). Duplicates: Prakash Raj FIR (10:05), Amaravati local reps meet (17:35), Indiramma insurance (18:05). Skipped: Revanth 2036 Olympics dream (search found only July 2026 pages). Not opened: Jay Shah at Tirumala, Harsha Bhogle-Lokesh Vizag airport, Lokesh help for orphaned Guntur girls. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T18:35:00+05:30/2026-12-13T19:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 19:35-20:05. Lookback from 11:35 IST 16 Dec. Feeds 19:48 IST, 75/77 ok. add_repo not available; used existing clone. Published 7: Governor summons Assembly 9th session Dec 21 (Asianet 20:00, official GO 37; follows 15 Dec 'likely' card), TG SSC colour photos/QR hall tickets (TT 19:37), KIYG Telangana 26 medals 8th (Organiser 19:10), Excise 2026 review 26,279 cases/19,159 arrests (NewsMeter 19:10), TG SAFE Know Your Outlet + Food Safety Act penalties (NewsMeter 19:36), TG rice prices +33%/Nov CPI 6.68% (Pioneer 14:12, late), Sharmila alleges 38 lakh AP vote deletions (Oneindia 19:35 + Disha; claim). Skipped: IND v SL 2nd ODI (result not yet in any source; next run). Duplicates: AP SIR final list (15:05 card), WOFA Vizag (05:05 card). Not found: HUDCO Rs9,161 cr HAM loan (The Hindu), Hemalatha Tirupati ZP, Housing Board EMD, Pawan Kalyan CCTV court remark. index/lang/sitemap edits reverted. imagecheck 168 pre-existing errors (credits.json), none on new cards."
+  },
+  {
+   "window": "2026-12-16T20:05:00+05:30/2026-12-16T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 20:05-20:35. Lookback from 12:05 IST 16 Dec. Feeds 20:13 IST, 76/77 ok. add_repo not available; used existing clone. Published 3: Kavitha 19-member TRS shadow cabinet (Siasat 20:09 + UNI + HMTV; allegations left out, lbl fact), Ponguleti re-survey review / new passbooks in new year (Andhra Jyothy 19:08), Medak collector: avoid Yasangi paddy (Disha 18:56). Skipped as old: Godavari-Cauvery Ichampally nod (14 Dec articles; The Hindu 19:53 not opened), EV tax exemption feedback (14-15 Dec), HUDCO Rs9,161 cr loan (Sep 2026 articles). Pending: IND v SL 2nd ODI not finished (SL chasing 398) - next run. Not opened: Tirupati ZP Hemalatha (aggregator snippet only). index/lang/sitemap edits reverted."
   }
  ],
  "seen": [
@@ -7493,6 +7493,36 @@
    "url": "https://theprint.in/india/andhra-cm-calls-on-icai-members-to-mentor-local-entrepreneurs/3128459/",
    "d": "2026-12-16",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/kavitha-announces-shadow-cabinet-as-congress-govt-watchdog-3602637/",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-land-resurvey-pattadar-passbooks-vvnp-1586220.html",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/medak/avoid-paddy-cultivation-during-the-rabi-yasangi-season-farmers-should-lean-towards-alternative-crops-collector-pratima-singh-609062",
+   "d": "2026-12-16",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-backs-godavari-cauvery-link-via-ichampally-3601331/",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-seeks-public-feedback-as-ev-tax-exemption-nears-end-2013935",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.v6velugu.com/-telangana-ham-roads-hudco-sanctions-%E2%82%B99161-crore-loan-for-%E2%82%B919300-crore-road-projects",
+   "d": "2026-12-16",
+   "w": "skip"
   }
  ]
 }
