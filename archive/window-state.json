@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T14:35:00+05:30",
+ "cutoff": "2026-12-16T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T12:35:00+05:30/2026-12-13T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 4,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 04:35 IST 13 Dec. Feeds 13:02 IST (76/77 ok). add_repo tool not available; used existing clone. Published 4: BSF finds 150 m tunnel in Samba (NTV 12:40 + Oneindia 11:47; confirmed; sensitive security), Siddipet–Sircilla rail trial run targeted late January (Vaartha 12:25; single), GVMC lifeguard saves 7 at RK Beach (Deccan Chronicle 12:08; single, no casualties), Indo-Sri Lanka Maitri Setu cycle rally leaves Kurnool (HMTV 10:08; single, late-found via district sweep). Skipped (old): Telangana Patrika railway trial-run page (Sep 2025), Naidu elephant-attack aid (3 Dec), Hans India Aavakai Amaravati and NTR voter-enrolment (11 Dec), Kurnool Lokayukta (10 Dec), TOI gynaecologist Google-review order (reported 11 Dec). Not opened: NewsMeter SBI tipper claim, HMTV Guntur crop-insurance deadline, HMTV creators conclave, Kisna marathon, Vinesh Phogat HC hearing (searches returned older pages). District searches: Nalgonda, Kurnool, Nizamabad/Adilabad, Guntur/Vijayawada, Khammam/Warangal, Tirupati/Nellore, Karimnagar/Mahabubnagar, Srikakulam/Kakinada. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T13:05:00+05:30/2026-12-13T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 14:05-14:35. Lookback from 06:05 IST 16 Dec. Feeds 14:13 IST, 77/77 ok. add_repo tool not available; used existing clone. Published 3: HYDRAA 1.5 km Amberpet storm-water drain (HMTV 13:47), TG HC: BNSS 43(5) night-arrest rule for women is directory (Siasat 14:01 + LiveLaw), oocyte racket Rs 6.71 cr transfers (DC 10:54 + NewsMeter, sensitive, no names). Duplicates: AP road-safety 7,529 deaths and Financial Crime Bureau (South First/The Hindu) = 13:05 card; Khelo India TG gold = KIYG cards. Skipped: Green Hydrogen Summit Dec 17 (only DC 15 Dec 21:22 opened, before lookback; The Hindu 11:07 not opened), TG cabinet expansion 'likely' (speculation). Not opened / cross-check: AP SIR final roll 38.27 lakh fewer (South First/NTV via Google News only; search found only draft-roll items), Reuters India Nov crude imports, The Hindu NSTR wireless overhaul, CPI(M) Vizag hills allegation (single, political), Andhra man dies in Russian army (Brut single). Typed feed URLs refused by WebFetch. index/lang/sitemap from build_previews reverted."
+  },
+  {
+   "window": "2026-12-16T14:35:00+05:30/2026-12-16T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 4,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Window 14:35-15:05. Lookback from 06:35 IST 16 Dec. Feeds 14:48 IST, 75/77 ok. add_repo tool not available; used existing clone. Published 4: AP SIR final roll 3.78 cr, 38.27 lakh fewer (NTV 13:27 + TV9 14:22 + Hans 14:42; election, confirmed), Sangareddy GGH superintendent suspended by Collector + TGGDA objection (Telangana Today 14:45/13:31), NAREDCO Amaravati Property Festival Dec 18-20 (The Hindu 14:15 + Hans), NSTR wireless network plan (The Hindu 14:06). Duplicates: TG SAFE Nirmal 8 eateries (already in 12:35 card pts), AP crime rate/DGP (13:05 card), AP Rs15,000 auto scheme (11:35 card). Skipped: TG police constable hall ticket (Careers360 12 Dec, old). Not opened / not verified: India-EU FTA signing (not yet confirmed signed), Saudi Riyadh missile interception (single), two police vehicles overturn (Disha/Prabha single-ish), Gachibowli bus hub (Oneindia only). District searches: Adilabad, Kurnool/Nandyal, Warangal/Hanumakonda, Nellore/Prakasam, Mahabubnagar/Nagarkurnool, Kakinada/East Godavari, Medak/Siddipet, Anantapur/Kadapa - mostly tag/epaper pages. index/lang/sitemap from build_previews reverted."
   }
  ],
  "seen": [
@@ -6933,6 +6933,66 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-and-pralhad-joshi-to-open-green-hydrogen-summit-on-december-17/article71818752.ece",
    "d": "2026-12-16",
    "w": "skipped"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/amaravathi/ap-sir-final-voter-list-2026-released-3-78-crore-voters-1045640.html",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/ap-sir-final-voter-list-released-total-voters-drop-by-38-27-lakh-check-district-wise-count-1981631.html",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/andhra-pradesh-final-roll-lists-records-378-crore-voters-1152224",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://thesouthfirst.com/telugu/news-updates/38-27-lakh-drop-in-ap-voters-after-sir-4-16-crore-before-revision-3-78-crore-in-final-list/",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/sangareddy-hospital-superintendent-suspended",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/doctors-question-sangareddy-suspension",
+   "d": "2026-12-16",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/naredco-to-hold-amaravati-property-festival-in-vijayawada-from-december-18/article71821505.ece",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/amaravati-property-festival-from-dec-18-1152120",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-plans-wireless-overhaul-in-nagarjunasagar-srisailam-tiger-reserve/article71821498.ece",
+   "d": "2026-12-16",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/nirmal-eateries-under-tg-safe-scanner-rats-cockroaches-found-3602285/",
+   "d": "2026-12-16",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://khanlist.com/story/telangana-safe-directs-eight-eateries-in-nirmal-to-a7324fe5",
+   "d": "2026-12-16",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.careers360.com/telangana-police-constable-hall-ticket-2026-out-download-link-tgprb-in-recruitment-exam-date-timings",
+   "d": "2026-12-16",
+   "w": "duplicate"
   }
  ]
 }
