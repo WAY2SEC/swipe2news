@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-16T20:35:00+05:30",
+ "cutoff": "2026-12-16T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T18:35:00+05:30/2026-12-13T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST 13 Dec. Feeds 18:47 IST (75/77 ok). add_repo tool not available; used existing clone. Published 4: Harish Rao letter to KRMB on AP Palnadu grid/Varikapudisela works (Namasthe Telangana 17:55 + Disha; confirmed, claim, political), Charlapalli-Bengaluru Christmas special trains Dec 24/25 (Disha 18:28; single), Mini Medaram jatara amenities lacking (Deccan Chronicle 18:38; single, claim), Pope Leo XIV names 7 cardinals (AP via CP24 18:06; single; France24 refused). Skipped (old): Nadda to meet 400 BJP reps in Vijayawada Dec 14 (DC 12 Dec 20:50). Not opened: Gadkari Rs 600 cr Tirupati roads (only 2023 pages found), AP Rs 90 cr Arasavalli/Vedagiri temples (Eenadu only), Telangana 7,687 road deaths 2025 (no hit). Single source sensitive not published: AP man dies in Russian army camp (Namasthe 18:41). build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T19:05:00+05:30/2026-12-13T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 20:05-20:35. Lookback from 12:05 IST 16 Dec. Feeds 20:13 IST, 76/77 ok. add_repo not available; used existing clone. Published 3: Kavitha 19-member TRS shadow cabinet (Siasat 20:09 + UNI + HMTV; allegations left out, lbl fact), Ponguleti re-survey review / new passbooks in new year (Andhra Jyothy 19:08), Medak collector: avoid Yasangi paddy (Disha 18:56). Skipped as old: Godavari-Cauvery Ichampally nod (14 Dec articles; The Hindu 19:53 not opened), EV tax exemption feedback (14-15 Dec), HUDCO Rs9,161 cr loan (Sep 2026 articles). Pending: IND v SL 2nd ODI not finished (SL chasing 398) - next run. Not opened: Tirupati ZP Hemalatha (aggregator snippet only). index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-16T20:35:00+05:30/2026-12-16T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 12,
+   "published": 6,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Window 20:35-21:05. Lookback from 12:35 IST 16 Dec. Feeds 20:43 IST, 77/77 ok. add_repo not available; used existing clone. Published 6: TG pre-budget meetings from Dec 29 (Telangana Today 20:47 + Hans + Siasat), Uttam: Godavari-Cauvery link via Inchampalli, 74 TMC sought (Deccan Chronicle 20:16), SC collegium recommends Justice Ashwani Kumar Mishra (DC 20:13 + LiveLaw + Bar&Bench), cold returns Dec 20 / fog Dec 17 (Pioneer 14:49, private forecaster, forecast), Cyberabad property tax dues drive (NewsMeter 20:05), Women's Commission letters to PM/President on oocyte racket (Andhra Jyothy 19:32 + IANS/The Hawk; sensitive, no clinic/accused named). Skipped: AP PMAY 10,709 houses Rs2.5 lakh (Dec 4/8 articles, old), HMWS&SB 200-day water crisis (overlaps Singur 10-day card), Himateja Adilabad IPL (Disha only, not found), Orvakal park (only aggregator copy). Pending: IND v SL 2nd ODI result (India 397/8; SL chasing, not finished) - next run. Duplicates: Excise 26,279 cases (Hindu; 20:05 card), TG SAFE Rs1.86 cr seizures (existing TG SAFE cards). index/lang/sitemap edits reverted. imagecheck 168 pre-existing errors, none on new cards."
   }
  ],
  "seen": [
@@ -7521,6 +7521,86 @@
   },
   {
    "url": "https://www.v6velugu.com/-telangana-ham-roads-hudco-sanctions-%E2%82%B99161-crore-loan-for-%E2%82%B919300-crore-road-projects",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/pre-budget-meetings-from-december-29-for-2027-28-fiscal",
+   "d": "2026-12-16",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/telangana-dy-cm-bhatti-vikramarka-calls-for-pre-budget-meetings-from-dec-29-1152262",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-deputy-cm-to-hold-pre-budget-meetings-from-dec-29-3602631/",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/nation/uttam-backs-inchampalli-as-source-insists-on-protecting-states-968-tmc-allocation-2014567",
+   "d": "2026-12-16",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/nation/sc-collegium-picks-justice-mishra-to-become-cji-in-2033-2014565",
+   "d": "2026-12-16",
+   "w": "p"
+  },
+  {
+   "url": "https://www.livelaw.in/top-stories/supreme-court-collegium-recommends-ph-cj-justice-ashwani-kumar-mishra-as-judge-of-supreme-court-562885",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.barandbench.com/news/collegium-recommends-elevation-of-justice-ashwani-kumar-mishra-to-supreme-court",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://dailypioneer.com/telangana/dense-fog-likely-across-telangana-on-december-17-cold-weather-to-return-from-december-20",
+   "d": "2026-12-16",
+   "w": "p"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/property-tax-collection-to-get-stricter-in-cyberabad-officials-told-to-chase-pending-dues-781437",
+   "d": "2026-12-16",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-women-commission-writes-to-pm-and-president-and-national-women-commission-over-illegal-egg-trade-vk-1586224.html",
+   "d": "2026-12-16",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehawk.in/news/india/oocyte-donation-racket-telangana-womens-commission-seeks-intervention-of-prez-pm",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.bigtvlive.com/telangana/egg-donation-irregularities-telangana-womens-commission-seeks-national-level-probe.html",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://tennews.in/oocyte-donation-racket-telangana-womens-commission-seeks-intervention-of-prez-pm/",
+   "d": "2026-12-16",
+   "w": "dup"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/ap-government-approves-10709-houses-under-pmay-urban-2-0-1972776.html",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/pmay-urban-2-0-10709-houses-approved-in-andhra-pradesh-sh-1167762.html",
+   "d": "2026-12-16",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-rejects-polavaram-as-source-for-godavari-cauvery-link",
    "d": "2026-12-16",
    "w": "skip"
   }
