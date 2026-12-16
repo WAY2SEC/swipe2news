@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-16.json
 
-**168 error(s), 10 warning(s)**
+**168 error(s), 14 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,10 @@ Files: news.json, archive/2026-12-16.json
 
 ## Warnings
 
+- 16.12.2026: e/board-examination-hall used 2× (no similar picture left in the library – consider adding one)
+- 16.12.2026: e/food-safety-inspection used 2× (no similar picture left in the library – consider adding one)
+- 16.12.2026: e/inflation-and-groceries used 2× (no similar picture left in the library – consider adding one)
+- 16.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/government-school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/software-work used 3× (no similar picture left in the library – consider adding one)
 - 16.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
