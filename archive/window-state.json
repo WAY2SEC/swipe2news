@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T08:05:00+05:30",
+ "cutoff": "2026-12-17T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T23:05:00+05:30/2026-12-14T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 1,
-   "gaps": "Lookback from 15:05 IST 13 Dec. Feeds branch stale (last built 23:15 IST 13 Dec, 75/75 ok) so search fallback used; overnight search results were mostly old pages. add_repo tool not available; used existing clone. Published 4 (all Deccan Chronicle, single, routine): Salar Jung collection exhibition (23:36), KIYG 49,700 student spectators (22:49, late), APSSDC free exam coaching 2,160 students (23:45), Gadkari on Tirupati multimodal bus terminal (22:37, late). Duplicate: Rayapudi CM meeting security/Guntur PGRS cancelled (event already published 13 Dec 17:35). Skipped: TG Congress executive Dec 15 on delimitation/SIR (single source, party politics); Geminid advisory (published 10 Dec, old). Review: Trump confirms Modi G20 meeting (indianewsnetwork, no publication time). Not opened (WebFetch refused feed URLs not from a search): 13 Hindu TG/AP items (ASHA uniforms, Navy Marathon, CWC Kakinada, Konaseema cuisine, Tiruchanur Rathotsavam, Stone Fest, resurvey appeal period, SCR awards, flood-forecast startup, Nizamabad sports land, Samagra Shiksha job mela, Dindi/Yedula, TJUDA GO 148) and Siasat MEA Lyrica follow-up (earlier Dec 9 coverage read; old). build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-14T05:05:00+05:30/2026-12-14T06:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 07:05-08:05 (07:35 run did not save state). Lookback from 23:05 IST 16 Dec. Feeds 07:14 IST, 77/77 ok. add_repo not available; used existing clone. Search mostly surfaced old articles. Published 3 (all Hans India, single, routine): AP KHOJ Olympic talent hunt GO, SC bank pension revision (Vijayawada), GVMC VER works review. Duplicate/update: AP police age limit (covered 16 Dec; added next = deadline Dec 26 5pm + Hans srcs to archive), pre-budget reviews Dec 29 (covered). Skipped: Konatham Dileep release (TT/Siasat published before lookback; ANI 06:48 not opened). Old: crop-loan moratorium (2 Dec), Salar Jung exhibition (13 Dec), Kazipet RMU (7 Dec), UNSC SG race (Nov/Dec 4), Deepthi Jeevanji (20 Oct). index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-17T08:05:00+05:30/2026-12-17T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 00:05 IST 17 Dec. Feeds 08:12 IST, 76/77 ok. add_repo not available; used existing clone. Feed 'covered' flags stale: T-Hub/Launch Texas, Yeswanth SRH, new passbooks, KCR survey notice, oocyte panel letter already published (duplicates). Published 3: TTD SSD tokens halted till Jan 1 (Andhra Jyothy 05:06, single), Google $1bn FTC kids-AI settlement (Al Jazeera+AP+Reuters), UN SG pick fails 11th time (AP+Al Jazeera). Skipped old: Indiramma insurance Dec 18 deadline (articles 21 Nov-14 Dec), Nikhat Zareen (2022/2025 pages). Not opened (search surfaced only old pages): food-safety action 80% (TOI), HUDCO HAM loan (Eenadu), AP LPG freeze (NIE), AP HC Reliance data centre (NIE), Narayana FSI review (NIE), AP free patta registration, Harish Nipah claim (single source), Visakha-Vikarabad train. index/lang/sitemap edits reverted."
   }
  ],
  "seen": [
@@ -6388,6 +6388,41 @@
    "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/salar-jung-collection-goes-on-display-2013620",
    "d": "2026-12-17",
    "w": "old"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ttd-suspends-ssd-tokens-for-tirumala-darshan-until-january-1-1586409.html",
+   "d": "2026-12-17",
+   "w": "08:35"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools",
+   "d": "2026-12-17",
+   "w": "08:35"
+  },
+  {
+   "url": "https://www.whec.com/ap-top-news/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/",
+   "d": "2026-12-17",
+   "w": "08:35"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
+   "d": "2026-12-17",
+   "w": "08:35"
+  },
+  {
+   "url": "https://www.siasat.com/indiramma-bima-cm-wants-all-eligible-families-enrolled-by-dec-18-3600580/",
+   "d": "2026-12-17",
+   "w": "08:35"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/dec-18-deadline-to-register-for-family-life-insurance-scheme-1149944",
+   "d": "2026-12-17",
+   "w": "08:35"
+  },
+  {
+   "url": "https://telanganatoday.com/national-boxing-championships-telanganas-nikhat-zareen-begins-campaign-in-style",
+   "d": "2026-12-17",
+   "w": "08:35"
   }
  ]
 }
