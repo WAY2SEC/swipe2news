@@ -4805,7 +4805,7 @@ setTimeout(alertInvite, 60000);
   setInterval(upd,15000); setTimeout(upd,1200); setTimeout(upd,4000);
   /* one-time tour for every reader (also existing installs), te/en/hi – owner 15 Dec 2026 */
   function tour(){ try{
-    if(store.get(KTOUR,0)) return; const ob=$('onb'), cp=$('ctyPick'); const busy=(cp&&!cp.hidden)||(ob&&!ob.hidden&&getComputedStyle(ob).display!=='none'&&ob.getClientRects().length)||(document.querySelector('.lgsv:not([hidden])'))||!$('alertCard').hidden||!$('sheet').hidden||$('mysTour')||(typeof view!=='undefined'&&view!=='home');
+    if(store.get(KTOUR,0)) return; const ob=$('onb'), cp=$('ctyPick'); const busy=(cp&&!cp.hidden)||!!$('s2nTour')||(ob&&!ob.hidden&&getComputedStyle(ob).display!=='none'&&ob.getClientRects().length)||(document.querySelector('.lgsv:not([hidden])'))||!$('alertCard').hidden||!$('sheet').hidden||$('mysTour')||(typeof view!=='undefined'&&view!=='home');
     if(busy||!list().length){ setTimeout(tour,6000); return; }
     store.set(KTOUR,Date.now()); let k=0; const o=document.createElement('div'); o.className='lgtour'; document.body.appendChild(o);
     const draw=()=>{ const r=ring.getBoundingClientRect(), t=X().t[k], last=k===t.length+0&&false;
@@ -4900,7 +4900,7 @@ setTimeout(alertInvite, 60000);
     if(!q.has('build')){
       // content first: no forced language screen (language stays in the ☰ menu); just the swipe tutorial once
       // first open: the 5-step welcome (owner approved 15 Nov 2026); readers who already saw the old swipe tip don't get it again
-      if(!store.get('tutDone',0)&&!store.get('onbDone',0)&&q.get('onb')!=='1') setTimeout(()=>{ try{ openOnb(); }catch(e){ $('tut').hidden=false; } },700);
+      if(!store.get('tutDone',0)&&!store.get('onbDone',0)&&q.get('onb')!=='1') setTimeout(()=>{ if(store.get('onbDone',0)) return; try{ openOnb(); }catch(e){ $('tut').hidden=false; } },700); /* the one-time country + language welcome (country.js) replaces it for new readers */
     }
   }catch(e){}
   $('tutOk').onclick=()=>{ $('tut').hidden=true; store.set('tutDone',1); };
@@ -4959,6 +4959,6 @@ setTimeout(alertInvite, 60000);
   document.addEventListener('click',e=>{ const g=e.target.closest('.gal'); if(!g) return; e.stopPropagation(); e.preventDefault(); const r=g.getBoundingClientRect(); step(g,(e.clientX-r.left)<r.width/3?-1:1); g._t=Date.now(); },true);
   setInterval(()=>{ document.querySelectorAll('.gal').forEach(g=>{ const r=g.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight||r.right<0||r.left>innerWidth) return; if(Date.now()-(g._t||0)<6000) return; step(g,1); }); },3000);
 })();
-</script><script src="/country.js?v=20261217a" defer></script>
+</script><script src="/country.js?v=20261217b" defer></script>
 </body>
 </html>
