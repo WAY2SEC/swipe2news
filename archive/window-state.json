@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T10:05:00+05:30",
+ "cutoff": "2026-12-17T10:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T08:05:00+05:30/2026-12-14T08:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 00:05 IST 14 Dec. Feeds 08:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: IndiGo 269 flights cancelled in Microsoft Azure outage (DH+Oneindia+DeshGujarat), AP two free sarees each for 42,752 ASHA workers (DC+UNI, late-found 00:05). Duplicates: Nipah toddy suspension in Jagtial/Karimnagar (same Jagtial meeting already carded 13 Dec), Uttam Almatti objection (archive 13 Dec). Skipped: TGBIE inter fee Dec 18 (published 11 Dec). Not tried/not opened: Kavitha remarks, BRS vs Bandi Sanjay MLAs, SIM-binding (conflicting DoT reports 10/12 Dec), Paul Martin death (search returned no news page), many single-source Sakshi/Andhra Jyothy/Eenadu district items. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-14T08:35:00+05:30/2026-12-14T09:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 01:35 IST 17 Dec. Feeds 09:49 IST, 72/77 ok. add_repo not available; used existing clone. Published 5: Khammam National Water Award (Hans, single), Khammam Rs 11.5 cr synthetic track (Hans, single), Vizag-Vikarabad Christmas trains (Andhra Jyothy+Oneindia; sources differ on Vizag departure time, omitted), Avakai Amaravati festival Vijayawada (Hans+Tribune PTI), AMTZ BioSphere genomics centre (Hans+Hello Vizag). Duplicates: TG SAFE annual figures/drug crackdown (same 16 Dec presser as 'Eateries records online'), Godavari-Cauvery link nod (covered), Naidu collectors conference Rs 50L reward (covered), Santhamma, AP SIR voter tally, Inter merger draft. Skipped: Zaheerabad SUV crash 2 dead (sensitive, DC only), Hyderabad office absorption 30% (opened pages dated before lookback; The Hindu page not reached). Not opened: Explorer tiger Amrabad (TOI), Governor Bhadradri tour (pre-event only). index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-17T10:05:00+05:30/2026-12-17T10:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 11,
+   "published": 6,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 02:05 IST 17 Dec. Feeds 10:13 IST, 76 ok. add_repo not available; used existing clone. Published 6: AP house-patta fee waiver (Andhra Jyothy+NewsMeter+AP7AM), TTD Vaikuntha Ekadasi review 61 temples (Hans, single), Kurnool new corporation office (Hans, single), Tirupati AIIA campus bid (AJ, single), China says Trump open to more chip exports (Tribune ANI + Korea Times AP, claim), Hyderabad Metro photowalk (Hans, single). Skipped: Abids hotel 5 Bangladeshis held (sensitive, Siasat only), Nipah temple advisory (DC 00:35, before lookback), Mahabubnagar/Gadwal water awards (14-16 Dec, old), Sangareddy 3 students killed (16 Dec 06:10, before lookback), Uttam Almatti (tmv page no time). Duplicates: Syria peacekeepers (covered 16 Dec), Bengal mine third arrest (update of covered event, not applied). Not opened: ANI Ravula Sridhar Reddy Palnadu (client error), Eenadu. index/lang/sitemap edits reverted."
   }
  ],
  "seen": [
@@ -6548,6 +6548,106 @@
    "url": "https://www.aninews.in/news/national/general-news/telangana-gives-conditional-nod-to-godavari-cauvery-link-seeks-50-pc-water-share20261217084037/",
    "d": "2026-12-17",
    "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/andhra-pradesh-government-waives-registration-fees-for-poor-beneficiaries-under-housing-scheme-1586405.html",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/andhra-pradesh/ap-govt-waives-stamp-duty-and-registration-fees-for-pmay-and-housing-scheme-beneficiaries-781443",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890541/ap-government-waives-stamp-duty-and-registration-fees-for-housing-beneficiaries",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/extensive-arrangements-at-61-ttd-temples-for-vaikuntha-ekadasi-1152403",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/kmc-pushes-for-speedy-completion-of-new-municipal-office-1152417",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/tirupati-makes-strong-bid-to-host-all-india-institute-of-ayurveda-campus-1586354.html",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/usa-news/china-says-trump-offered-to-sell-more-us-chips/",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/world/20261217/chinas-xi-says-trump-told-him-us-could-export-more-computing-chips-to-china",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/metro-photowalk-captures-hyderabad-landmarks-1152341",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/five-bangladeshi-nationals-held-in-hyderabad-hotel-raid-3602802/",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/nipah-advisory-to-temples-over-bat-eaten-fruits-2014685",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.channelhyderabad.com/2026/12/mahabubnagar-national-water-award-jal.html",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-tops-south-zone-in-national-water-awards-3602175/",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/medak/sangareddy-road-accident-three-intermediate-girl-students-killed-1586105.html",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://newsmeter.in/crime/hyderabad-human-trafficking-whatsapp-chats-expose-bangladesh-link-in-brothel-racket-9-women-rescued-781376",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/brs-urges-krmb-to-stop-palnadu-and-varikepudisela-projects-1152050",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tiger-explorer-enters-amarabad-reserve-in-telangana-2013975",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://tmv.in/article/uttam-kumar-reddy-seeks-centres-intervention-against-almatti-dam-height-increase",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/nation/current-affairs/third-accused-arrested-in-connection-with-bengal-coal-mine-blast-2014739",
+   "d": "2026-12-17",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/israeli-artillery-strike-kills-two-nepalese-peacekeepers-in-syria",
+   "d": "2026-12-17",
+   "w": "duplicate"
   }
  ]
 }
