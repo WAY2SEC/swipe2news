@@ -106,13 +106,14 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
   header{padding-top:max(7px,env(safe-area-inset-top));padding-bottom:6px} p.sum{line-height:1.5} .acts button,.acts a{min-height:46px} .acts .wa{min-height:36px}
   .dock .prev,.dock .next,.dwa{width:40px;height:40px} .mys{height:40px} .gcard h2{font-size:40px} .gcard .sub{font-size:17px} }
 /* 3 tabs under the header (owner 27 Nov 2026) */
-.etabs{flex:none;display:flex;gap:4px;margin:0 12px 6px;padding:4px;border-radius:16px;background:#2E0827;box-shadow:0 4px 14px rgba(46,8,39,.18)}
-.etabs button{flex:1 1 auto;min-width:0;height:36px;padding:0 6px;border:0;border-radius:12px;background:transparent;color:#FFFDF5;font:700 13px var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .2s,color .2s}
+.etabs{flex:none;display:flex;gap:4px;margin:0 12px 6px;padding:4px;border-radius:16px;background:#2E0827;box-shadow:0 4px 14px rgba(46,8,39,.18);overflow-x:auto;scrollbar-width:none}.etabs::-webkit-scrollbar{display:none}
+.etabs button{flex:1 0 auto;min-width:0;height:36px;padding:0 6px;border:0;border-radius:12px;background:transparent;color:#FFFDF5;font:700 13px var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .2s,color .2s}
 .etabs button.el{color:#F5A23A}
 .etabs button[aria-selected=true]{background:#FFFDF5;color:var(--plum);box-shadow:0 1px 4px rgba(0,0,0,.25)}
 .etabs button.el[aria-selected=true]{background:#F5A23A;color:#2E0827}
 .etabs .vdot{width:8px;height:8px;border-radius:50%;background:#0E7A3E;box-shadow:0 0 0 2px #FFFDF5;flex:none}
 @media (max-height:760px){ .etabs button{height:32px;font-size:13px} .etabs{margin-bottom:4px} }
+@media (max-width:400px){ .etabs{gap:2px;padding:3px;margin-left:8px;margin-right:8px} .etabs button{padding:0 4px;font-size:12.5px;gap:4px} }
 /* Nigeria Decides 2027 card */
 .ecard{background:linear-gradient(160deg,#5A1450,var(--deep));color:#FFFDF5;overflow-y:auto}
 .ecard .eh{padding:18px 18px 4px;position:relative}.ecard .kick{font:800 11px var(--ui);letter-spacing:2.2px;color:#F5A23A}
@@ -291,6 +292,7 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 <nav class="etabs" id="tabs" role="tablist" aria-label="News sections">
   <button type="button" role="tab" data-tab="you" aria-selected="true">For You</button>
   <button type="button" role="tab" data-tab="elec" aria-selected="false" class="el"><i class="vdot"></i>Election ’27</button>
+  <button type="button" role="tab" data-tab="biz" aria-selected="false">Business</button>
   <button type="button" role="tab" data-tab="local" aria-selected="false">📍 <span id="tabLoc">Local</span></button>
   <button type="button" role="tab" data-tab="jobs" aria-selected="false">💼 Jobs</button>
 </nav>
@@ -437,6 +439,10 @@ document.documentElement.style.setProperty('--fs',FS+'px');
 const isNews=s=>!!s&&!s.greet&&!s.svc&&!s.elec&&!s.pick&&!s.job&&!s.jobhead;
 const ELX=/\b(INEC|elections?|electoral|2027 polls?|governorship|presidential (poll|race|candidate|election)|primar(y|ies)|PVCs?|voters?|BVAS|IReV|campaigns?|running mate|manifesto)\b/i;
 const isElec=s=>(s.sec||[]).includes('election')||ELX.test((s.h||'')+' '+(s.p||''));
+/* Business tab (owner, 17 Dec 2026): stock market, naira, banks, oil & gas, trade, companies */
+const BIZ=/\b(stocks?|shares?|NGX|NASD|equit(y|ies)|market (cap|capitali[sz]ation)|investors?|naira|dollars?|forex|FX|exchange rates?|CBN|Central Bank|interest rates?|MPR|inflation|GDP|economy|economic|banks?|banking|recapitali[sz]ation|fintech|sukuk|bonds?|Treasury bills?|T-bills?|Eurobond|listing|IPO|dividends?|profits?|revenue|earnings|turnover|firms?|compan(y|ies)|business(es)?|SMEs?|start-?ups?|investments?|trade|trading|traders?|exports?|imports?|tariffs?|Afreximbank|AfDB|IMF|World Bank|Dangote|refiner(y|ies)|crude|oil price|oil and gas|petrol price|diesel|PMS|LPG|CNG|NNPC|NUPRC|NMDPRA|telecoms?|MTN|Airtel|insurance|PenCom|SEC|FIRS|tax(es)?|levy|customs duty|manufactur\w+|factory|commodit(y|ies)|cocoa|gold price|prices?|steel|broadband|airlines?|Air Peace)\b/;
+const BIZNOT=/\b(budget|killed|bandits?|kidnap\w*|election|INEC|campaign|governorship|trade words|mourns?|died?|APC|PDP|ADC|Accord|Labour Party|flyovers?|Putin|health reforms|vandals)\b/i;
+const isBiz=s=>{const t=s.h||''; const p=(s.p||'').split('. ')[0]; return (BIZ.test(t)||((s.sec||[]).includes('business')&&BIZ.test(p)))&&!BIZNOT.test(t);};
 let JOBS=[], JUP='';
 function sid(s){ let h=5381; const t=(s.url||'')+'|'+(s.h||''); for(let k=0;k<t.length;k++) h=((h<<5)+h+t.charCodeAt(k))|0; return (h>>>0).toString(36); }
 function when(s){ try{ const d=new Date(s.pub); return d.toLocaleString('en-NG',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Africa/Lagos'})+' WAT'; }catch(e){ return (s.d||'')+' '+(s.t||''); } }
@@ -449,6 +455,7 @@ const inState=s=>STATE&&((s.loc||'')+' '+(s.cat||'')+' '+(s.h||'')).toLowerCase(
 function build(keep){
   const cur=keep&&list[i]&&isNews(list[i])?sid(list[i]):'';
   if(TAB==='elec'){ let L=ALL.filter(isElec); list=[{elec:1}].concat(L); i=cur?Math.max(0,list.findIndex(s=>isNews(s)&&sid(s)===cur)):0; return; }
+  if(TAB==='biz'){ list=[{svc:'ngn'}].concat(ALL.filter(isBiz)); i=cur?Math.max(0,list.findIndex(s=>isNews(s)&&sid(s)===cur)):0; return; }
   if(TAB==='jobs'){ const G=JOBS.filter(j=>j.gov), O=JOBS.filter(j=>!j.gov), L=[]; for(let a=0,b=0;a<G.length||b<O.length;){ if(a<G.length) L.push(G[a++]); for(let k=0;k<3&&b<O.length;k++) L.push(O[b++]); }
     list=[{jobhead:1},{svc:'ngn'}].concat(L.map(j=>({job:j}))); /* Naira rates right after the Jobs heading (owner, 15 Dec 2026) */ i=0; if(!JOBS.length) loadJobs(); return; }
   if(TAB==='local'){ const L=STATE?ALL.filter(inState):[]; list=L.length?L:[{pick:STATE?'none':'choose'}]; i=cur?Math.max(0,list.findIndex(s=>isNews(s)&&sid(s)===cur)):0; return; }
