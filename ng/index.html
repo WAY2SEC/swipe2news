@@ -554,7 +554,7 @@ function card(s){
   const isNew=M.prevVisit&&new Date(s.pub).getTime()>M.prevVisit;
   const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), PIC=own?'/art/ng/'+esc(s.pic):(LK?'/art/ng/lib/'+LK:''), CR=own?s.cr:(LK?(LIB_AI.has(LK)?'AI Illustration':LIB_LOGO.has(LK)?'':(LIB_REP.has(LK)?'Representative image':'File photo')+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):''); // EDITORIAL_IMAGE_POLICY: generic scenes say Representative image
   return `<article class="card" id="card">
-    <div class="pic${PIC?' has'+(LIB_LOGO.has(LK)?' lg':''):''}">${PIC?`<picture><source srcset="${PIC}.webp" type="image/webp"><img class="ph" src="${PIC}.jpg" alt=""></picture>${LIB_LOGO.has(LK)?'':'<i class="shade"></i>'}${CR?`<span class="cr">${esc(CR)}</span>`:''}`:'<img class="mark" src="/art/logo.svg" alt="">'}
+    <div class="pic has${PIC&&LIB_LOGO.has(LK)?' lg':''}">${PIC?`<picture><source srcset="${PIC}.webp" type="image/webp"><img class="ph" src="${PIC}.jpg" alt=""></picture>${LIB_LOGO.has(LK)?'':'<i class="shade"></i>'}${CR?`<span class="cr">${esc(CR)}</span>`:''}`:'<picture><source srcset="/art/logo-card.webp" type="image/webp"><img class="ph" src="/art/logo-card.jpg" alt="Swipe2News"></picture>'}
       <i class="dot"></i></div>
     <div class="body">
       <div class="ctl"><span>🕒 ${mins} min read</span><span class="sp"></span><button type="button" id="aa" aria-label="Text size">aA</button><button type="button" id="say" aria-pressed="false">▷ Listen</button><a class="rep" href="mailto:swipe2news@gmail.com?subject=${encodeURIComponent('Report – Nigeria story '+id)}&body=${encodeURIComponent('Story: '+s.h+'\n'+share+'\n\nWhat is wrong:\n')}" data-act aria-label="Report a problem with this story" title="Report a problem">⚑</a></div>
@@ -622,7 +622,7 @@ async function storyImage(s){   // 9:16 story picture (owner, 2 Dec 2026): photo
       if(LIB_LOGO.has(LK)){ x.fillStyle='#FFFDF5'; x.fillRect(0,0,W,PH); const r2=Math.min(W*.75/im.width,PH*.8/im.height); x.drawImage(im,(W-im.width*r2)/2,(PH-im.height*r2)/2,im.width*r2,im.height*r2); }
       else { const r=Math.max(W/im.width,PH/im.height), iw=im.width*r, ih=im.height*r; x.save(); x.beginPath(); x.rect(0,0,W,PH); x.clip(); x.drawImage(im,(W-iw)/2,(PH-ih)*.3,iw,ih); x.restore(); } }
     catch(e){ x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); } }
-  else { x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); try{ const lg=await loadImg('/icon-512.png'); x.drawImage(lg,W/2-140,PH/2-140,280,280); }catch(e){} }
+  else { x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); try{ const im=await loadImg('/art/logo-card.jpg'); const r=Math.max(W/im.width,PH/im.height), iw=im.width*r, ih=im.height*r; x.save(); x.beginPath(); x.rect(0,0,W,PH); x.clip(); x.drawImage(im,(W-iw)/2,(PH-ih)/2,iw,ih); x.restore(); }catch(e){} } // owner 17 Dec 2026: standard no-photo banner
   const cr=own?s.cr:(LK?(LIB_AI.has(LK)?'AI Illustration':LIB_LOGO.has(LK)?'':(LIB_REP.has(LK)?'Representative image':'File photo')+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):'');
   if(cr){ x.font='600 26px "Noto Sans",sans-serif'; const tw=x.measureText(cr).width; x.fillStyle='rgba(0,0,0,.5)'; x.fillRect(W-tw-60,28,tw+34,48); x.fillStyle='#fff'; x.fillText(cr,W-tw-43,61); }
   // Swipe2News bar right after the picture

@@ -143,7 +143,7 @@ def main():
         k = sid(s); keep.add(k)
         if not (s.get("pic") and s["pic"] != "logo") and LIB.get(id(s)):
             s = dict(s, pic="lib/" + LIB[id(s)])
-        img = f"/ng/cards/{k}.jpg" if (s.get("pic") and s["pic"] != "logo" and card(s, k)) else "/art/ng/og.jpg"
+        img = f"/ng/cards/{k}.jpg" if (s.get("pic") and s["pic"] != "logo" and card(s, k)) else "/art/logo-card-og.jpg"
         body = page(s, k, img)
         p = os.path.join(ROOT, "ng/s", k + ".html")
         if not os.path.exists(p) or open(p, encoding="utf-8").read() != body:
