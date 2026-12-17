@@ -56,6 +56,7 @@ textarea{min-height:140px;resize:vertical}input:focus,select:focus,textarea:focu
     </div>
   </section>
 
+  <a class="btn" id="admGo" href="/admin/" hidden style="display:flex;align-items:center;justify-content:center;text-decoration:none;background:#4A0E3F;color:#fff">🛡️ అడ్మిన్ పోర్టల్ తెరవండి ›</a>
   <div class="who" id="who" hidden><span class="av" id="whoAv"></span><span><b id="whoName"></b><small id="whoSt"></small></span><button type="button" id="out">లాగ్ అవుట్</button></div>
 
   <!-- 2. join -->
@@ -132,7 +133,7 @@ function showWho(){ const u=G.user(); if(!u) return; $('whoName').textContent=(M
 async function load(){
   const r=await G.call({action:'gme'});
   if(!r.ok){ if(r.error==='login'){ G.signOut(); views(['vIn']); return; } views(['vIn']); $('inErr').textContent=r.error==='setup'?'సేవ ఇంకా సిద్ధం కాలేదు – కొద్దిసేపట్లో ప్రయత్నించండి.':'ఇంటర్నెట్ సమస్య – మళ్లీ ప్రయత్నించండి.'; $('inErr').hidden=false; return; }
-  ME=r; showWho(); try{ if(r.admin) localStorage.setItem('s2n.admin','1'); }catch(e){}
+  ME=r; showWho(); try{ if(r.admin) localStorage.setItem('s2n.admin','1'); }catch(e){} $('admGo').hidden=!r.admin;
   const st=r.rep?r.rep.status:'';
   if(!r.rep||st==='rejected'){ $('jName').value=(r.rep&&r.rep.name)||r.name||''; views(['vJoin','vRules']); return; }
   if(st==='pending'){ views(['vWait']); return; }
