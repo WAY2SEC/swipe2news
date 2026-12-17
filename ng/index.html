@@ -141,6 +141,13 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 .pcard{background:var(--cream);align-items:center;justify-content:center;text-align:center;padding:24px}.pcard .ico{font-size:44px}.pcard h2{font:800 22px var(--ui);color:var(--plum);margin:10px 0 6px}.pcard p{color:var(--muted);font:500 15px/1.5 var(--ui);margin-bottom:16px}
 /* ⚽ football bar (owner 27 Nov 2026) */
 .fbar[hidden],.fbub[hidden]{display:none!important}
+.tbar[hidden]{display:none!important}
+.tbar{flex:none;display:flex;align-items:center;gap:8px;margin:0 12px 6px;height:34px;padding:0 8px 0 4px;border:0;border-radius:12px;background:linear-gradient(90deg,#B45309,#92400E);color:#fff;overflow:hidden;cursor:pointer;box-shadow:0 3px 10px rgba(180,83,9,.25);font:700 13px var(--ui);text-align:left}
+.tbar .tb-l{flex:none;width:26px;height:26px;border-radius:50%;background:#FFFDF5;display:grid;place-items:center;font-size:15px}.tbar .tb-t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tbar b{color:#FFE2B8}
+.trow{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.trow .tn{flex:1;min-width:0}.trow .tn b{display:block;font:800 14px var(--ui)}.trow .tn span{font:500 12px var(--ui);color:var(--muted)}
+.trow .td{flex:none;font:800 13px var(--ui);padding:4px 9px;border-radius:99px;background:#E8F5EC;color:#0E7A3E}.trow .td.s{background:#FFF4E5;color:#9A3412}.trow .td.h{background:#B91C1C;color:#fff}
+.tal{display:flex;gap:8px;margin:10px 0}.tal button{flex:1;height:42px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font:800 13px var(--ui);color:var(--ink)}.tal button.on{background:var(--plum);border-color:var(--plum);color:#FFFDF5}
+@media (max-height:760px){.tbar{height:30px;margin-bottom:4px}}
 .fbar{flex:none;display:flex;align-items:center;gap:8px;margin:0 12px 6px;height:34px;padding:0 6px 0 4px;border:0;border-radius:12px;background:linear-gradient(90deg,#0E7A3E,#0B5E30);color:#fff;overflow:hidden;cursor:pointer;box-shadow:0 3px 10px rgba(14,122,62,.25)}
 .fbar .fb-l{flex:none;width:26px;height:26px;border-radius:50%;background:#FFFDF5;display:grid;place-items:center;font-size:15px}
 .fbar .fb-run{flex:1;min-width:0;white-space:nowrap;overflow:hidden;font:700 13px var(--ui);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 92%,transparent)}
@@ -308,6 +315,7 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
   <button type="button" role="tab" data-tab="local" aria-selected="false">📍 <span id="tabLoc">Local</span></button>
   <button type="button" role="tab" data-tab="jobs" aria-selected="false">💼 Jobs</button>
 </nav>
+<button class="tbar" id="tbar" type="button" hidden aria-label="Traffic updates"><span class="tb-l">🚦</span><span class="tb-t" id="tbT"></span><span class="fb-go">›</span></button>
 <button class="fbar" id="fbar" type="button" hidden aria-label="Football scores"><span class="fb-l">⚽</span><span class="fb-run" id="fbRun"></span><span class="fb-go">›</span></button>
 <div class="fbub" id="fbub" hidden role="button" tabindex="0" aria-label="Live match score"><span class="fbx" id="fbx" aria-label="Hide">×</span><div class="fbt1"><i></i>LIVE · FOOTBALL<span class="fbbr">swipe2news<u>.</u></span></div><b id="fbS"></b><em id="fbN"></em><span class="fbs"><img src="/art/logo.svg" alt="Swipe2News"></span></div>
 <main id="stage"><div class="empty">Loading Nigeria news…</div></main>
@@ -769,7 +777,7 @@ function stopSay(){ if(speaking&&'speechSynthesis' in window) speechSynthesis.ca
 
 /* ☰ menu */
 const sheets=['menu','cSheet','sSheet','pSheet','tSheet','mSheet','vSheet'];
-function closeAll(){ sheets.forEach(x=>$(x).hidden=true); }
+function closeAll(){ sheets.forEach(x=>$(x).hidden=true); delete $('vT').dataset.tr; }
 function hello(){ const g={morning:'Good morning',afternoon:'Good afternoon',evening:'Good evening',night:'Good night'}[slot()];
   $('hi').textContent=g+(NAME?', '+NAME:'')+' 👋'; $('nameBtn').textContent=NAME?'Edit name ›':'Tell us your name ›';
   $('stName').textContent=STATE||'All Nigeria'; if($('tabLoc')) $('tabLoc').textContent=STATE?STATE.replace('FCT ',''):'Local'; $('savedN').textContent=SAVED.length+' stor'+(SAVED.length===1?'y':'ies');
@@ -942,6 +950,23 @@ function fbBubble(){ const el=$('fbub'), L=FB.filter(m=>m.state==='in'&&!FBH.inc
 setTimeout(()=>{ try{ if(!(navigator.connection&&navigator.connection.saveData)) ['morning','afternoon','evening','night'].forEach(n=>fetch('/art/ng/flash/'+n+'.webp').catch(()=>{})); }catch(e){} },8000);
 loadFB(); setInterval(()=>{ if(!document.hidden) loadFB(); },60000);
 loadEL(); setInterval(()=>{ if(!document.hidden&&(TAB==='elec'||elLive())) loadEL(); },60000);
+/* 🚦 traffic: editions/ng/traffic.json (TomTom live traffic, every 15 min) – bar when a road is 10+ min slower than normal, sheet, alerts (tags traffic_lagos / traffic_abuja) */
+let TR=null;
+const trFresh=()=>TR&&TR.routes&&TR.routes.length&&(Date.now()-new Date(TR.updated))<45*60000;
+const trHeavy=()=>trFresh()?TR.routes.filter(r=>r.delay_min>=(TR.heavy_min||10)):[];
+async function loadTR(){ try{ const r=await fetch('/editions/ng/traffic.json',{cache:'no-cache'}); if(!r.ok) return; TR=await r.json(); trBar(); if(!$('vSheet').hidden&&$('vT').dataset.tr) trSheet(); if(q.get('traffic')&&!loadTR.done){ loadTR.done=1; trSheet(); } }catch(e){} }
+function trBar(){ const b=$('tbar'), H=trHeavy(); if(!H.length){ b.hidden=true; return; } const c=STATE&&/abuja|fct/i.test(STATE)?'Abuja':STATE==='Lagos'?'Lagos':''; const L=(c?H.filter(r=>r.city===c):[]).concat(H); const r=L[0];
+  $('tbT').innerHTML=`${esc(r.name.split(' (')[0])} <b>+${r.delay_min} min</b>${H.length>1?' · '+(H.length-1)+' more':''}`; b.hidden=false; }
+function trSheet(){ closeAll(); delete $('vT').dataset.fb; $('vT').dataset.tr='1'; $('vT').textContent='🚦 Traffic now'; const A=LS.get('tral',[]), hv=(TR&&TR.heavy_min)||10;
+  const rows=trFresh()?['Lagos','Abuja'].map(c=>{ const R=TR.routes.filter(r=>r.city===c); return R.length?`<div class="fbg">${c}</div>`+R.map(r=>`<div class="trow"><div class="tn"><b>${esc(r.name.split(' (')[0])}</b><span>${esc(r.from)} → ${esc(r.to)} · ${r.now_min} min now (usually ${r.normal_min})</span></div><span class="td ${r.delay_min>=hv?'h':r.delay_min>=5?'s':''}">${r.delay_min>=1?'+'+r.delay_min+' min':'Clear'}</span></div>`).join(''):''; }).join(''):`<p class="note">${TR&&TR.error==='not connected yet'?'🚦 Live traffic is being connected – coming soon.':'Traffic data is not available right now. Please check again later.'}</p>`;
+  $('vBody').innerHTML=`<p class="note">Roads 10+ minutes slower than normal show in the bar at the top. Alerts for your city:</p><div class="tal">${['Lagos','Abuja'].map(c=>`<button type="button" data-tra="${c}" class="${A.includes(c)?'on':''}">${A.includes(c)?'🔔 ':''}${c} alerts</button>`).join('')}</div>${rows}<p class="note">Live traffic data: TomTom${TR&&TR.updated?' · checked '+esc(TR.updated.slice(11,16))+' WAT':''}. Times are estimates for a car; checked every 15 minutes, 6 am–11 pm.</p>`;
+  $('vBody').querySelectorAll('[data-tra]').forEach(b=>b.onclick=()=>trAlerts(b.dataset.tra)); $('vSheet').hidden=false; }
+function trAlerts(c){ let A=LS.get('tral',[]); const on=!A.includes(c); A=on?A.concat(c):A.filter(x=>x!==c);
+  const apply=OS=>{ try{ OS.User.addTags({traffic_lagos:A.includes('Lagos')?'1':'',traffic_abuja:A.includes('Abuja')?'1':''}); }catch(e){} };
+  if(on&&!ALON){ askAlerts(); OneSignalDeferred.push(async OS=>{ if(OS.Notifications.permission){ apply(OS); LS.set('tral',A); trSheet(); toast('🚦 '+c+' traffic alerts on'); } }); return; }
+  loadOS(); OneSignalDeferred.push(async OS=>apply(OS)); LS.set('tral',A); trSheet(); toast(on?'🚦 '+c+' traffic alerts on':c+' traffic alerts off'); }
+$('tbar').onclick=()=>trSheet();
+loadTR(); setInterval(()=>{ if(!document.hidden) loadTR(); },5*60000);
 if(q.get('fb')) setTimeout(()=>$('fbar').click(),900);
 
 async function loadJobs(){ try{ const r=await fetch('/editions/ng/jobs.json',{cache:'no-cache'}); if(!r.ok) return; const d=await r.json(); JOBS=d.jobs||[]; JUP=d.updated||'';

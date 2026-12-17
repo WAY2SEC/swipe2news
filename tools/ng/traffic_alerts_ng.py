@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Swipe2News Nigeria – heavy-traffic alerts. Only readers who turned on traffic alerts for their city
+(tags edition=ng AND traffic_lagos=1 / traffic_abuja=1). One alert per city per run, listing the worst roads that are
+10+ minutes slower than normal; the same road (and direction) at most once every 2 hours; none 22:00–06:00 WAT."""
+import datetime as dt, json, os, sys, urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+APP_ID = '4f354e28-c33a-4836-8a3a-f25d58b2ba49'
+SITE = 'https://swipe2news.com/'
+DATA = os.path.join(ROOT, 'editions', 'ng', 'traffic.json')
+STATE = os.path.join(ROOT, 'push', 'traffic-ng.json')
+WAT = dt.timezone(dt.timedelta(hours=1))
+
+
+def main():
+    dry = '--dry' in sys.argv
+    key = os.environ.get('ONESIGNAL_REST_KEY', '').strip()
+    now = dt.datetime.now(WAT)
+    if now.hour >= 22 or now.hour < 6:
+        print('quiet hours'); return
+    d = json.load(open(DATA, encoding='utf-8'))
+    heavy = d.get('heavy_min', 10)
+    try: st = json.load(open(STATE, encoding='utf-8'))
+    except Exception: st = {}
+    st = {k: v for k, v in st.items() if (now - dt.datetime.fromisoformat(v)).total_seconds() < 6 * 3600}
+    for city in sorted({r['city'] for r in d.get('routes', [])}):
+        bad = [r for r in d['routes'] if r['city'] == city and r['delay_min'] >= heavy and
+               (r['id'] not in st or (now - dt.datetime.fromisoformat(st[r['id']])).total_seconds() >= 7200)]
+        if not bad: continue
+        top = bad[:3]
+        title = f'🚦 Heavy traffic in {city}'
+        text = ' · '.join(f'{r["name"].split(" (")[0]} ({r["from"]}→{r["to"]}) +{r["delay_min"]} min' for r in top) + '. Source: TomTom live traffic.'
+        body = {'app_id': APP_ID, 'target_channel': 'push',
+                'filters': [{'field': 'tag', 'key': 'edition', 'relation': '=', 'value': 'ng'}, {'operator': 'AND'},
+                            {'field': 'tag', 'key': 'traffic_' + city.lower(), 'relation': '=', 'value': '1'}],
+                'headings': {'en': title}, 'contents': {'en': text[:180]}, 'url': SITE + 'ng/?traffic=1',
+                'chrome_web_icon': SITE + 'icon-192.png', 'chrome_web_badge': SITE + 'icon-192.png',
+                'web_push_topic': 'ng-traffic-' + city.lower(), 'ttl': 3600}
+        ok = True
+        if dry or not key:
+            print(f'[{"dry" if dry else "no key"}] {title} | {text}')
+        else:
+            try:
+                req = urllib.request.Request('https://api.onesignal.com/notifications', data=json.dumps(body).encode(),
+                                             headers={'Content-Type': 'application/json', 'Authorization': 'Key ' + key})
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    res = json.loads(r.read().decode() or '{}')
+                print('sent', title, res.get('id'), res.get('errors') or ''); ok = bool(res.get('id'))
+            except Exception as e:
+                print('FAILED', e); ok = False
+        if ok:
+            for r in top: st[r['id']] = now.isoformat(timespec='minutes')
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    json.dump(st, open(STATE, 'w', encoding='utf-8'), indent=1)
+
+
+if __name__ == '__main__':
+    main()

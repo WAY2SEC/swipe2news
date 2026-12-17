@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""Swipe2News Nigeria – traffic watch (TomTom Routing API, live traffic; free plan, 2,500 requests/day).
+Checks each route in tools/ng/traffic_routes.json in both directions and writes editions/ng/traffic.json.
+Delay = live travel time − free-flow travel time. Runs every 15 min, 06:00–23:00 WAT (traffic-ng.yml).
+Needs the secret TOMTOM_KEY; without it, writes an empty file with error "not connected yet". Usage: [--dry]"""
+import concurrent.futures as cf, datetime as dt, json, os, sys, urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+CFG = json.load(open(os.path.join(ROOT, 'tools', 'ng', 'traffic_routes.json'), encoding='utf-8'))
+OUT = os.path.join(ROOT, 'editions', 'ng', 'traffic.json')
+WAT = dt.timezone(dt.timedelta(hours=1))
+
+
+def one(key, r, rev):
+    pts = [r['a']] + r.get('via', []) + [r['b']]
+    if rev: pts = pts[::-1]
+    locs = ':'.join(f'{p[0]},{p[1]}' for p in pts)
+    url = (f'https://api.tomtom.com/routing/1/calculateRoute/{locs}/json?key={key}&traffic=true&travelMode=car'
+           '&routeType=fastest&computeTravelTimeFor=all&departAt=now')
+    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Swipe2News/1.0'}), timeout=25) as f:
+        s = json.load(f)['routes'][0]['summary']
+    now, free = s['travelTimeInSeconds'], s.get('noTrafficTravelTimeInSeconds') or s['travelTimeInSeconds']
+    return {'id': r['id'] + ('-r' if rev else ''), 'route': r['id'], 'city': r['city'], 'name': r['name'],
+            'from': r['bn'] if rev else r['an'], 'to': r['an'] if rev else r['bn'],
+            'km': round(s['lengthInMeters'] / 1000, 1), 'now_min': round(now / 60), 'normal_min': round(free / 60),
+            'delay_min': max(0, round((now - free) / 60))}
+
+
+def main():
+    key = os.environ.get('TOMTOM_KEY', '').strip()
+    out = {'updated': dt.datetime.now(WAT).isoformat(timespec='minutes'), 'source': 'TomTom', 'heavy_min': CFG['heavy_min'], 'error': '', 'routes': []}
+    if not key:
+        out['error'] = 'not connected yet'
+    else:
+        jobs = [(r, rev) for r in CFG['routes'] for rev in (False, True)]
+        errs = []
+        with cf.ThreadPoolExecutor(4) as ex:
+            for j, res in zip(jobs, ex.map(lambda x: _safe(key, *x), jobs)):
+                if isinstance(res, dict): out['routes'].append(res)
+                else: errs.append(f'{j[0]["id"]}: {res}')
+        if errs: out['error'] = '; '.join(errs)[:300]
+        out['routes'].sort(key=lambda x: -x['delay_min'])
+    print(f'{len(out["routes"])} directions checked; heavy: ' + ', '.join(f'{x["name"]} {x["from"]}→{x["to"]} +{x["delay_min"]}' for x in out['routes'] if x['delay_min'] >= CFG['heavy_min']) + (f' | error: {out["error"]}' if out['error'] else ''))
+    if '--dry' not in sys.argv:
+        json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
+def _safe(key, r, rev):
+    try: return one(key, r, rev)
+    except Exception as e: return str(e)[:80].replace(key, '***')
+
+
+if __name__ == '__main__':
+    main()
