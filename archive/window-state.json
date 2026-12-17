@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T13:05:00+05:30",
+ "cutoff": "2026-12-17T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T11:05:00+05:30/2026-12-14T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 03:05 IST 14 Dec. Feeds 11:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: Modi-Pichai AI talks in Miami (IANS + Hans India), Nellore overnight police nakabandi (Hans India 04:46, late-found). Duplicates: Nipah 99% negative/Jagtial review (Hans/Hindu-Beloud; carded 13 Dec 'Minister reviews Nipah steps'), constable suicide/ACP harassment (carded 13 Dec Begumpet constable). Skipped (published before lookback/old): Mangalhat steroid racket (TT 13 Dec 18:35), Explorer tiger Nallamala (10-11 Dec), AP 50,000 hotel rooms and TG eco-town (only old pages found), Indiramma insurance (only older pages). Not opened: The Hindu Nipah (fetch refused), ANI Modi-Pichai, Telangana Today Gadwal burglary (fetch refused), Kuppam tusker (no current page). District searches (Karimnagar/Khammam/Nizamabad, Guntur/Nellore/Kurnool/Srikakulam) mostly gave tag/old pages. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-14T11:35:00+05:30/2026-12-14T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 04:35 IST 17 Dec. Feeds 12:42 IST, 75/77 ok. add_repo not available; used existing clone. Published 3: Pralhad Joshi meets Naidu before Green Hydrogen Summit (Hans India+NTV), JNTUA 400 kW rooftop solar plant (Hans), lorry kills 40 sheep near Kalyandurg (Hans). Skipped as old: DC Hyderabad fog 15 Dec, DC Mirchowk stamp-paper forgery 16 Dec 14:47. Many feed items already seen/covered (Metro takeover, Yeswanth IPL, voter rolls, EAGLE bust, MONIN, Bay Tech City). Not opened: Adilabad player RR (no matching result), Hyderabad office absorption (Hindu not found), Metilla inscription, AP C-section (only older articles found), ASHA pay, Vizag AC bus pass. Tirupati couple suicide attempt and caning IAS transfer: sensitive/update, not published. Few district searches. index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-17T13:05:00+05:30/2026-12-17T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 05:05 IST 17 Dec. Feeds 13:11 IST, 75/77 ok. add_repo not available; used existing clone. Published 4: Chikkadpally scooter 211 challans (DC+Siasat), Cyberabad 2026 crime report -8.7% (NTV, single routine), Jazan power plant hit, coalition blames Houthis (Siasat+Asharq Al-Awsat, sensitive, lbl claim), Meta 2-hour teen limit in US (Hans+Gizmodo+Android Headlines). Skipped as old: Matrix Pharmacorp R&D centre (16 Dec 18:32), TG women's basketball KIYG gold (16 Dec / 17 Dec 00:33), Hyderabad tanker demand (Hans 15 Dec). Not opened: NTV Hyderabad water threat, TV9 LKG/UKG 4,000 schools, Vakiti Srihari 2036 Olympics, Delhi fog flights. Chittoor CA murder-suicide: sensitive, not cross-checked this run. No district searches beyond feed. index/lang/sitemap edits reverted."
   }
  ],
  "seen": [
@@ -6843,6 +6843,46 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-police-arrest-4-in-property-forgery-case-seize-790-backdated-stamp-papers-2014462",
    "d": "2026-12-17",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/scooter-found-with-211-pending-challans-worth-rs213-lakh-in-chikkadpally-2014761",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-rider-flees-police-scooter-has-rs-2-13l-unpaid-challans-3602928/",
+   "d": "2026-12-17",
+   "w": "dup"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/cyberabad-police-crime-report-2026-drugs-cybercrime-road-accidents-1046055.html",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/power-plant-in-saudi-arabias-jazan-hit-coalition-blames-houthis-3602921/",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://english.aawsat.com/gulf/5353660-houthi-projectile-strikes-power-plant-saudi-arabia%E2%80%99s-jazan-region",
+   "d": "2026-12-17",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/tech/meta-to-introduce-two-hour-screen-time-limit-for-teens-on-instagram-facebook-1152497",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://dailypioneer.com/business/matrix-pharmacorp-unveils-200000-sq-ft-rd-centre-in-hyderabads-genome-valley",
+   "d": "2026-12-17",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-women-win-basketball-gold-shreyans-clinches-honours",
+   "d": "2026-12-17",
+   "w": "skip"
   }
  ]
 }
