@@ -428,7 +428,7 @@ const LBL={fact:'FACT',claim:'CLAIM',opinion:'OPINION',forecast:'FORECAST'}; con
 const $=id=>document.getElementById(id), esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const q=new URLSearchParams(location.search);
 const LS={get(k,d){ try{ const v=localStorage.getItem('s2n.ng.'+k); return v==null?d:JSON.parse(v); }catch(e){ return d; } }, set(k,v){ try{ localStorage.setItem('s2n.ng.'+k,JSON.stringify(v)); }catch(e){} }};
-let ALL=[], list=[], i=0, sec='all', TAB='you';
+let ALL=[], list=[], i=0, sec='all', TAB='you'; { const t=q.get('tab'); if(['elec','biz','local','jobs'].includes(t)) TAB=t; } /* alert links can open a tab, e.g. /ng/?tab=biz */
 // reading memory (My Swipe) – phone only
 const M=Object.assign({read:{},seen:{},hist:[],last:'',visit:0,prevVisit:0},LS.get('mys',{}));
 M.prevVisit=M.visit||0; M.visit=Date.now();
