@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T10:35:00+05:30",
+ "cutoff": "2026-12-17T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T08:35:00+05:30/2026-12-14T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 8,
-   "review": 0,
-   "gaps": "Lookback from 00:35 IST 14 Dec. Feeds 08:41 IST (77/77 ok). add_repo tool not available; used existing clone. Published 4: Dindi-Edula retired engineers' letter (V6, Nalgonda), TG town planning 60% vacancies (V6, claim), Trump Towers Hyderabad foundation Jan 30 (Andhra Jyothy), Paul Martin death (sensitive, Al Jazeera/AP + Global News). Skipped: Kuwait drone explosions (only Siasat for 14 Dec – single source, sensitive); Modi–Merz/JSW Ramayapatnam/OpenAI-Telangana/Nipah/Venkaiah stone fest/eco-town (pages found were older than lookback). Duplicates: Anakapalli bus crash, Indiramma cover, colleges bandh. Not opened: many single-source Sakshi/Andhra Jyothy/Eenadu district items, Hyderabad ₹9 cr fraud, ASR tribal couple (no second source found). build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-14T09:05:00+05:30/2026-12-14T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 02:05 IST 17 Dec. Feeds 10:13 IST, 76 ok. add_repo not available; used existing clone. Published 6: AP house-patta fee waiver (Andhra Jyothy+NewsMeter+AP7AM), TTD Vaikuntha Ekadasi review 61 temples (Hans, single), Kurnool new corporation office (Hans, single), Tirupati AIIA campus bid (AJ, single), China says Trump open to more chip exports (Tribune ANI + Korea Times AP, claim), Hyderabad Metro photowalk (Hans, single). Skipped: Abids hotel 5 Bangladeshis held (sensitive, Siasat only), Nipah temple advisory (DC 00:35, before lookback), Mahabubnagar/Gadwal water awards (14-16 Dec, old), Sangareddy 3 students killed (16 Dec 06:10, before lookback), Uttam Almatti (tmv page no time). Duplicates: Syria peacekeepers (covered 16 Dec), Bengal mine third arrest (update of covered event, not applied). Not opened: ANI Ravula Sridhar Reddy Palnadu (client error), Eenadu. index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-17T10:35:00+05:30/2026-12-17T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 02:35 IST 17 Dec. Feeds 10:43 IST, 76 ok. add_repo not available; used existing clone. Published 4: TG School Education Charitable Trust (Andhra Jyothy+South First), Gannavaram fog flight delays (NewsMeter+Disha; outlets differ on flight origin, said so), Nandyal Ijtema 410 police (HMTV+DC), TTD Alipiri skyway proposal (TV9, single, written as proposal). Skipped as old (before lookback): Himateja RR Rs 30 lakh (16 Dec 19:57), TG Assembly session from Dec 21 (DC 00:15), Gaganyaan parachute test (16 Dec), MONIN Rs 400 cr unit (15 Dec), Gannavaram AJ/DC pages (9 Dec). Not opened: NIE LPG freeze, NIE Reliance data centre HC, Metilla inscription. 8 district searches returned only tag pages. index/lang/sitemap edits reverted."
   }
  ],
  "seen": [
@@ -6648,6 +6648,76 @@
    "url": "https://telanganatoday.com/israeli-artillery-strike-kills-two-nepalese-peacekeepers-in-syria",
    "d": "2026-12-17",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-school-education-charitable-trust-government-schools-donations-1586377.html",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://thesouthfirst.com/telugu/news-updates/telangana-government-sets-up-school-education-charitable-trust-to-strengthen-government-schools",
+   "d": "2026-12-17",
+   "w": "dup"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/andhra-pradesh/dense-fog-disrupts-flight-operations-at-gannavaram-airport-delhi-indigo-flight-circles-in-air-781457",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/fog-blankets-gannavaram-airport-609180",
+   "d": "2026-12-17",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kurnool/nandyal-ijtema-security-410-police-personnel-deployed-says-asp-226323",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kurnool/nandyal-ijtema-arrangements-tdp-leader-firoz-inspects-75-acre-venue-226321",
+   "d": "2026-12-17",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/elaborate-security-arrangements-for-2-day-ijtema-in-nandyal-2014614",
+   "d": "2026-12-17",
+   "w": "dup"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/tirumala-ttd-plans-skywalks-and-cable-bridges-on-footpaths-to-protect-devotees-from-wildlife-1982222.html",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://telugu.oneindia.com/sports/rajasthan-royals-add-kodimela-himateja-of-adilabad-telangana-to-their-roster-base-price-rs-30-lakh-519501.html",
+   "d": "2026-12-17",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/adilabad-rajasthan-royals-sign-himateja-for-rs-30-lakh-226249",
+   "d": "2026-12-17",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/assembly-winter-session-from-dec-21-2014674",
+   "d": "2026-12-17",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/gannavaram-airport-dense-fog-indigo-flight-suchi-1583913.html",
+   "d": "2026-12-17",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.bigtvlive.com/andhra-pradesh/indigo-flight-circles-over-gannavaram-airport-due-to-dense-fog.html",
+   "d": "2026-12-17",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/gannavaram-airport-operations-hit-by-dense-fog-flights-delayed-2012197",
+   "d": "2026-12-17",
+   "w": "skip"
   }
  ]
 }
