@@ -1552,6 +1552,26 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .story.nc>.text.ncmore>.srow::before{content:"";position:absolute;left:calc(-1 * var(--nc-pad));right:calc(-1 * var(--nc-pad));bottom:100%;height:30px;background:linear-gradient(rgba(255,253,245,0),var(--nc-paper));pointer-events:none}
 :root[data-theme="dark"] .story.nc>.text.ncmore>.srow::before{background:linear-gradient(rgba(28,18,25,0),var(--nc-paper))}
 </style>
+<style id="card-white-v2">
+/* owner 17 Dec 2026 ("go live"): India uses the Nigeria look – header with edition badge, white card, Nigeria-style source bar, no AI chip, campaign strip in free space */
+#homeLogo .edbr b{display:block;font:800 21px/1 'Outfit',sans-serif;letter-spacing:-.02em;color:#4A0E3F}
+#homeLogo .edbr b i{color:#F5A23A;font-style:normal}
+#homeLogo .edbr small{display:inline-flex;align-items:center;gap:4px;margin-top:3px;font:800 10px/1 'Outfit',sans-serif;letter-spacing:.14em;color:#fff;background:#0E7A3E;border-radius:5px;padding:3px 6px}
+@media (max-width:360px){#homeLogo .edbr b{font-size:19px}}
+.s2n.nc,.s2n.nc .text,.s2n.nc .spacer{background:#fff!important}
+.s2n.nc .srow,.s2n.nc .srow::before,.s2n.nc .srow::after{background-color:#fff!important}
+.s2n.nc .srow{box-shadow:none!important;border-top:1px solid #EFE6EA!important;padding-top:9px!important;margin-top:6px!important;display:flex!important;align-items:center!important;gap:10px!important}
+.s2n.nc .srow .aic{display:none!important}
+.s2n.nc .srcb{flex:1!important;min-width:0!important;display:flex!important;align-items:center!important;gap:4px!important}
+.s2n.nc .srcb small{font-weight:600!important;font-size:12.5px!important;color:#7A6872!important}
+.s2n.nc .srcfull{flex:1!important;display:flex!important;align-items:center!important;gap:8px!important;min-width:0!important}
+.s2n.nc .srcfull a.sn{color:#2B1A24!important;font-weight:800!important;text-decoration:none!important;font-size:13px!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.s2n.nc .srcfull a.fn{margin-left:auto!important;flex:none!important;display:flex!important;align-items:center!important;gap:6px!important;padding:8px 12px!important;border:1.5px solid #4A0E3F!important;border-radius:12px!important;background:transparent!important;color:#4A0E3F!important;font-weight:800!important;font-size:13px!important;box-shadow:none!important;white-space:nowrap!important}
+.s2n.nc .camp{margin-top:8px;flex:none;display:flex;align-items:center;gap:8px;min-height:34px;padding:4px 5px 4px 10px;border-radius:12px;background:#FFF6EA;border:1px solid #F6D9B3;text-decoration:none;color:#4A0E3F}
+.s2n.nc .camp .ci{font-size:15px;line-height:1}
+.s2n.nc .camp .ct{flex:1;min-width:0;font:700 12.5px/1.25 'Outfit','Noto Sans Telugu','Noto Sans Devanagari',sans-serif;color:#4A0E3F}
+.s2n.nc .camp .cb{flex:none;padding:6px 10px;border-radius:10px;background:#4A0E3F;color:#fff;font:800 12.5px/1 'Outfit','Noto Sans Telugu','Noto Sans Devanagari',sans-serif;white-space:nowrap}
+</style>
 <style id="logo-stories">
 /* owner 15 Dec 2026: story ring on the app icon + Instagram-style viewer (separate from the locked card design) */
 #homeLogo .lgring{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;padding:2.5px;flex:0 0 auto;cursor:pointer;
@@ -1596,7 +1616,7 @@ html.lgopen,html.lgopen body{overflow:hidden}
 <body>
 <div class="shell">
   <header>
-    <a href="/?cards=1" id="homeLogo" aria-label="Swipe2News హోమ్ – మొదటి వార్త"><img class="hicon" src="brand/app-icon-glow-tm-96.png" alt="" width="38" height="38" onerror="this.onerror=null;this.src='icon-192.png'"><img class="lockup" src="brand/wordmark-tagline-88.png" alt="Swipe2News – Know More. Scroll Less." height="40"></a>
+    <a href="/?cards=1" id="homeLogo" aria-label="Swipe2News హోమ్ – మొదటి వార్త"><img class="hicon" src="/art/logo.svg" alt="" width="38" height="38" onerror="this.onerror=null;this.src='icon-192.png'"><span class="edbr"><b>swipe2news<i>.</i></b><small>🇮🇳 INDIA</small></span></a>
     <button class="place" id="placeBtn" type="button" aria-label="ప్రాంతం మార్చండి"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="placeName">తెలంగాణ</span></button>
     <button class="icon homeb" id="homeBtn" type="button" aria-label="హోమ్ · Home" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></button>
     <button class="icon menub" id="menuBtn" type="button" aria-label="మెనూ · Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -2684,6 +2704,23 @@ function sumAlign(sm,over){ if(!sm||!sm.textContent.trim()||!sm.clientWidth) ret
   sm.style.setProperty('font-size',best.f+'px','important'); sm.style.setProperty('letter-spacing',best.ls+'px'); }
 /* owner 1 Dec 2026: when a story card still has empty space under the text, it shows a "promote your business / contact us"
    bar there (paid ads for the reader's district come first, when there are any). Nothing is shown when there is no room. */
+/* owner 17 Dec 2026: campaign strip – only in real free space under the report line, never pushes the story into scrolling */
+const CAMP_TX={te:[['📢','మా WhatsApp ఛానల్‌లో చేరండి','చేరండి','wa'],['👨‍👩‍👧','Swipe2News‌ను మీ కుటుంబంతో పంచుకోండి','షేర్','share'],['📍','మీ ఊరి వార్త పంపండి – రిపోర్టర్ అవ్వండి','పంపండి','reporter']],
+ en:[['📢','Join our WhatsApp channel','Join','wa'],['👨‍👩‍👧','Share Swipe2News with your family','Share','share'],['📍','Send your village news – become a reporter','Send','reporter']],
+ hi:[['📢','हमारे WhatsApp चैनल से जुड़ें','जुड़ें','wa'],['👨‍👩‍👧','Swipe2News परिवार के साथ शेयर करें','शेयर','share'],['📍','अपने गाँव की ख़बर भेजें – रिपोर्टर बनें','भेजें','reporter']]};
+const CAMP_WA='https://whatsapp.com/channel/0029Vb9nNd8CBtxIYFryH138';
+function campStrip(c,tx){ tx.querySelectorAll('.camp').forEach(e=>e.remove()); if(!c.classList.contains('nc')||tx.scrollHeight>tx.clientHeight+1) return;
+  const r=tx.querySelector('.rpt')||tx.querySelector('.srow'); if(!r) return;
+  const i=Math.max(0,cards.indexOf(c)), M=CAMP_TX[LG()]||CAMP_TX.te, m=M[i%M.length];
+  const st=LIST[i]||{}; if(st.kind==='promo'||/మృతి|మరణ|హత్య|నేరం|ప్రమాద|ఆత్మహత్య|అత్యాచార|దాడి|అరెస్ట్|మోసం|కోర్టు|వరద|తుపాను|విషాద|condolence|crime|court|cyber|death|dead|died|killed|murder|accident|suicide|rape|assault|arrest|fraud|flood|cyclone|मौत|हत्या|हादसा|अपराध|गिरफ्तार/i.test([st.cat,st.h,st.pic,st.en&&st.en.h,st.en&&st.en.cat].join(' '))) return; /* never next to sad or sensitive news */
+  let href=CAMP_WA; try{ if(m[3]!=='wa') href=SPACE_TX[m[3]].link(); }catch(e){}
+  const a=document.createElement('a'); a.className='camp'; a.href=href; a.target='_blank'; a.rel='noopener';
+  a.innerHTML='<span class="ci" aria-hidden="true">'+m[0]+'</span><span class="ct">'+esc(m[1])+'</span><span class="cb">'+esc(m[2])+' ›</span>';
+  r.after(a);
+  const ft=c.querySelector('.cfoot'), fr=ft&&ft.getBoundingClientRect(), lim=(fr&&fr.height?fr.top:tx.getBoundingClientRect().bottom)-3;
+  const ov=tx.scrollHeight-tx.clientHeight; if(ov>0&&ov<=14) a.style.marginBottom=(-ov)+'px'; /* only the text box's bottom padding: let the strip use it */
+  if(tx.scrollHeight>tx.clientHeight+1||a.getBoundingClientRect().bottom>Math.min(lim,tx.getBoundingClientRect().bottom)){ a.remove(); return; }
+  a.addEventListener('click',e=>{ e.stopPropagation(); try{ window.gtag&&gtag('event','space_click',{space:'camp:'+m[3],at:'story'}); }catch(_){} }); }
 function gapAd(c,tx,over){ const old=tx.querySelector('.gapad'); if(old) old.remove(); const C=CONFIG.SPACE; if(!C||!C.on) return;
   const nc=c.classList.contains('nc'); const sr=tx.querySelector('.srow'); let free;
   if(nc){ /* V1.0 card: the bar goes at the end of the reading area, only into real empty space – it never pushes the story into scrolling */
@@ -2743,7 +2780,7 @@ function ncFit(c){ const tx=c.querySelector('.text'); if(!tx) return;
   const over=()=>tx.scrollHeight>tx.clientHeight+1;
   const ex=['.kpts','.w3.nx','.w3.why','.w3l'].map(q=>tx.querySelector(q)).filter(Boolean); /* least important first */
   ex.forEach(e=>e.style.display=''); for(const e of ex){ if(!over()) break; e.style.display='none'; }
-  try{ gapAd(c,tx,over); }catch(e){}
+  try{ campStrip(c,tx); }catch(e){}
   ncMore(tx);
   if(c===cards[cur] && window.fsPlace) setTimeout(fsPlace,0); }
 function fit(c){ // make the card fit the screen: hide the least important parts first

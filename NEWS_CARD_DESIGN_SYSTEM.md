@@ -120,3 +120,11 @@ python3 tools/card_visual_check.py --dark   # screenshots + layout checks at 6 w
 ## Not part of this change
 
 GitHub Pages publishing, the `news.json` schema, feed schedules, GitHub Actions, news fetching, share-photo layouts and the website (`/web`, `/s/*.html`) are unchanged. No backend, paid API or new dependency was added: Inter is loaded through the existing Google Fonts request.
+
+## Owner-approved change – 17 Dec 2026 ("go live")
+India cards use the Nigeria look, in `<style id="card-white-v2">` (the locked block itself is unchanged):
+- Header: app icon (logo story ring kept) + "swipe2news." wordmark + green "🇮🇳 INDIA" edition badge, like "🇳🇬 NIGERIA".
+- Card body white (#fff) instead of cream.
+- Source bar: thin top line, "మూలం: <source>" left, outlined plum "పూర్తి వార్త ↗" button right. The small "AI సారాంశం" chip is removed (AI pictures keep their own label).
+- Campaign strip (`campStrip()`): one cream line under the report line, only when there is real free space above the dock and never on sad/sensitive stories; rotates WhatsApp channel / share with family / become a reporter (te/en/hi).
+- New country editions use the same look.
