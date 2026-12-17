@@ -1,0 +1,49 @@
+name: Announcement push (India)
+
+# One-off announcement to India readers (no edition tag, or edition = in), run by hand:
+# GitHub -> Actions -> "Announcement push (India)" -> Run workflow, fill in the texts.
+# Uses the existing repo secret ONESIGNAL_REST_KEY. Sends a real push to all India alert subscribers.
+
+on:
+  workflow_dispatch:
+    inputs:
+      title: { description: "Title", required: true }
+      te:    { description: "Telugu line", required: true }
+      en:    { description: "English line", required: true }
+      url:   { description: "Link to open", required: true, default: "https://swipe2news.com/?stories=1" }
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send announcement push
+        env:
+          ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+          T: ${{ inputs.title }}
+          TE: ${{ inputs.te }}
+          EN: ${{ inputs.en }}
+          URL: ${{ inputs.url }}
+        shell: python
+        run: |
+          import json, os, sys, urllib.request, urllib.error
+          body = {
+              "app_id": "4f354e28-c33a-4836-8a3a-f25d58b2ba49",
+              "filters": [
+                  {"field": "tag", "key": "edition", "relation": "not_exists"},
+                  {"operator": "OR"},
+                  {"field": "tag", "key": "edition", "relation": "=", "value": "in"},
+              ],
+              "headings": {"en": os.environ["T"]},
+              "contents": {"en": os.environ["TE"] + "\n" + os.environ["EN"]},
+              "url": os.environ["URL"],
+              "ttl": 43200,
+          }
+          req = urllib.request.Request("https://api.onesignal.com/notifications",
+              data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+              headers={"Authorization": "Key " + os.environ["ONESIGNAL_REST_KEY"], "Content-Type": "application/json; charset=utf-8"},
+              method="POST")
+          try:
+              with urllib.request.urlopen(req) as r:
+                  print(r.status, r.read().decode())
+          except urllib.error.HTTPError as e:
+              print("OneSignal returned", e.code, e.read().decode()); sys.exit(1)

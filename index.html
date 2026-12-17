@@ -38,7 +38,7 @@ setTimeout(box,12000);setTimeout(box,25000);})();
  if(window.__s2nGo)return; // Nigerian reader: the edition guard above is moving them to /ng/
  document.documentElement.classList.add('rdr'); // a real reader: show the loading screen, not the search-engine texts stay on this page
  var ist=new Date(Date.now()+(330+new Date().getTimezoneOffset())*60000), mins=ist.getHours()*60+ist.getMinutes();
- var plain=!['cards','s','d','dates','saved','jobs','tip','build','l','sharecard','wishes','sec','q','mys'].some(function(k){return q.has(k);});
+ var plain=!['cards','s','d','dates','saved','jobs','tip','build','l','sharecard','wishes','sec','q','mys','stories'].some(function(k){return q.has(k);});
  var seen=''; try{seen=sessionStorage.getItem('s2n.morningSeen')||'';}catch(e){}
  if(mins>=330&&mins<540&&plain&&seen!==new Date().toDateString()){location.replace('/morning/');return;}
  var app=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true||document.referrer.indexOf('android-app://')===0;
@@ -1551,6 +1551,46 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .story.nc>.text.ncmore>.srow::before{content:"";position:absolute;left:calc(-1 * var(--nc-pad));right:calc(-1 * var(--nc-pad));bottom:100%;height:30px;background:linear-gradient(rgba(255,253,245,0),var(--nc-paper));pointer-events:none}
 :root[data-theme="dark"] .story.nc>.text.ncmore>.srow::before{background:linear-gradient(rgba(28,18,25,0),var(--nc-paper))}
 </style>
+<style id="logo-stories">
+/* owner 15 Dec 2026: story ring on the app icon + Instagram-style viewer (separate from the locked card design) */
+#homeLogo .lgring{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;padding:2.5px;flex:0 0 auto;cursor:pointer;
+  background:conic-gradient(from 200deg,#F5A23A,#F07A1E,#4A0E3F,#8E2A7B,#F5A23A);animation:lgspin 6s linear infinite}
+#homeLogo .lgring>.hicon{width:100%!important;height:100%!important;border-radius:50%;background:#FFFDF5;border:2px solid #FFFDF5;object-fit:cover;animation:lgspin 6s linear infinite reverse}
+#homeLogo .lgring.seen{background:#CFC3B5;animation:none}#homeLogo .lgring.seen>.hicon{animation:none}
+#homeLogo .lgring.lgoff{background:none;animation:none;padding:0}#homeLogo .lgring.lgoff>.hicon{animation:none;border-radius:inherit;border:0}
+#homeLogo .lgring .lgn{position:absolute;right:-4px;top:-3px;min-width:17px;height:17px;border-radius:9px;background:#F5A23A;color:#2A0A24;font:800 10px/17px Outfit,system-ui,sans-serif;text-align:center;font-style:normal;padding:0 3px;border:2px solid #FFFDF5}
+#homeLogo .lgring.seen .lgn,#homeLogo .lgring.lgoff .lgn{display:none}
+@keyframes lgspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#homeLogo .lgring,#homeLogo .lgring>.hicon{animation:none}}
+.lgsv{position:fixed;inset:0;z-index:9000;background:#000;max-width:520px;margin:0 auto;font-family:Outfit,'Noto Sans Telugu',system-ui,sans-serif}
+.lgsv[hidden]{display:none}
+.lgsv .lgm{position:absolute;inset:0;background:linear-gradient(160deg,#4A0E3F,#2A0A24)}
+.lgsv .lgm>img{width:100%;height:100%;object-fit:cover;display:block}
+.lgsv .lgm::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 40%,rgba(20,4,16,.93) 78%)}
+.lgsv .lgnp{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding-bottom:40%;color:#fff;text-align:center}
+.lgsv .lgnp b{font-size:34px;line-height:1.3;padding:0 20px}.lgsv .lgnp img{width:45%;height:auto;opacity:.9}
+.lgsv .lgb{position:absolute;left:10px;right:10px;top:max(10px,env(safe-area-inset-top));display:flex;gap:4px;z-index:3}
+.lgsv .lgb i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden}.lgsv .lgb b{display:block;height:100%;width:0;background:#fff}
+.lgsv .lgh{position:absolute;left:12px;right:12px;top:calc(max(10px,env(safe-area-inset-top)) + 12px);z-index:3;display:flex;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:14px;line-height:1.25}
+.lgsv .lgh img{width:32px;height:32px;border-radius:50%;border:2px solid #F5A23A;background:#FFFDF5}.lgsv .lgh small{opacity:.8;font-weight:500}
+.lgsv .lgx{margin-left:auto;color:#fff;font-size:24px;padding:4px 8px;background:none;border:0}
+.lgsv .lgcr{position:absolute;right:10px;top:calc(max(10px,env(safe-area-inset-top)) + 58px);z-index:3;background:rgba(0,0,0,.5);color:#fff;font-size:11px;padding:2px 6px;border-radius:5px;max-width:70%}
+.lgsv .lgt{position:absolute;top:90px;bottom:170px;z-index:2;background:none;border:0}.lgsv .lgt.l{left:0;width:35%}.lgsv .lgt.r{right:0;width:65%}
+.lgsv .lgbody{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:16px 18px calc(22px + env(safe-area-inset-bottom));color:#fff;display:flex;flex-direction:column;gap:9px}
+.lgsv .lgcat{align-self:flex-start;background:#4A0E3F;border:1.5px solid #F5A23A;border-radius:999px;padding:3px 10px;font-weight:700;font-size:12px}
+.lgsv .lgH{font-weight:800;font-size:23px;line-height:1.42}.lgsv .lgP{font-size:15.5px;line-height:1.65;opacity:.95}.lgsv .lgS{font-size:11.5px;opacity:.75}
+.lgsv .lgA{display:flex;gap:8px;margin-top:4px}.lgsv .lgA button{flex:1;min-height:46px;border-radius:999px;border:0;font:800 14px Outfit,'Noto Sans Telugu',sans-serif}
+.lgsv .lgread{background:#F5A23A;color:#2A0A24}.lgsv .lgwa{background:#1FAF55;color:#fff;flex:.7!important}
+html.lgopen,html.lgopen body{overflow:hidden}
+.lgtour{position:fixed;inset:0;z-index:9100}
+.lgtour .lghole{position:fixed;border-radius:50%;box-shadow:0 0 0 9999px rgba(20,4,16,.72),0 0 0 3px #F5A23A;pointer-events:none}
+.lgtour .lgtip{position:fixed;left:14px;right:14px;max-width:420px;background:#FFFDF5;color:#2B1A27;border-radius:16px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.35);font-family:Outfit,'Noto Sans Telugu',sans-serif}
+.lgtour .lgtip::before{content:"";position:absolute;left:24px;top:-8px;width:16px;height:16px;background:#FFFDF5;transform:rotate(45deg)}
+.lgtour .lgtip b{display:block;color:#4A0E3F;font-size:17px;margin-bottom:4px}.lgtour .lgtip p{font-size:14.5px;line-height:1.6}
+.lgtour .lgdots{display:flex;gap:5px;margin:10px 0 4px}.lgtour .lgdots i{width:7px;height:7px;border-radius:50%;background:#E7DCCB}.lgtour .lgdots i.on{background:#4A0E3F}
+.lgtour .lgtb{display:flex;justify-content:flex-end;gap:8px;margin-top:6px}.lgtour .lgtb button{border:0;border-radius:999px;padding:9px 16px;font:700 14px Outfit,'Noto Sans Telugu',sans-serif}
+.lgtour .lgskip{background:none;color:#6B5A66}.lgtour .lgnext{background:#4A0E3F;color:#fff}
+</style>
 </head>
 <body>
 <div class="shell">
@@ -1564,7 +1604,7 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
     <button class="icon" id="setBtn" type="button" aria-label="సెట్టింగ్స్"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
   </header>
   <nav class="tabs" id="tabs" aria-label="విభాగాలు"></nav>
-  <main class="feed" id="feed" aria-label="వార్తలు"><!--SSR--><div class="ssr" lang="en"><h1>Swipe2News – Telangana, Andhra Pradesh, India &amp; World news in short</h1><p>Know More. Scroll Less. Short, sourced news from every district of Telangana and Andhra Pradesh, plus the most important news from India and the world – in Telugu, English and Hindi. Every story names and links its original source.</p><p><a href="/en/">English news</a> · <a href="/te/">తెలుగు వార్తలు</a> · <a href="/hi/">हिन्दी खबरें</a> · <a href="/web/">Latest news website</a> · <a href="/install.html">Install the app</a> · <a href="/mandi/">Mandi prices</a> · <a href="/?jobs=1">Jobs</a></p><h2>Top stories</h2><ul><li><a href="/s/1ach3kn?l=en">EICC: Indian firms must adapt</a> <small>The Tribune (ANI) · 14.12.2026 18:45</small></li><li><a href="/s/st1g81?l=en">₹1,100 cr recycling park for TG</a> <small>The Tribune · 14.12.2026 18:35</small></li><li><a href="/s/189j7mo?l=en">AP tops water saving awards</a> <small>Asianet Newsable (ANI) · 14.12.2026 18:05</small></li><li><a href="/s/x9d3ag?l=en">Alive, but listed dead</a> <small>HMTV · 14.12.2026 18:05</small></li><li><a href="/s/1nilexr?l=en">Chaitanya apologises to AP</a> <small>HMTV · 14.12.2026 18:35</small></li><li><a href="/s/yy36zs?l=en">Puttapaka farmers protest RRR</a> <small>Siasat Daily · 14.12.2026 17:05</small></li><li><a href="/s/sfbg26?l=en">Israel orders Oct 7 inquiry</a> <small>Al Jazeera · 14.12.2026 17:35</small></li><li><a href="/s/hwd3cf?l=en">Imports widen trade deficit</a> <small>Asianet Newsable (ANI) · 14.12.2026 16:35</small></li><li><a href="/s/1axqhzb?l=en">Peddapalli halts toddy sales</a> <small>HMTV · 14.12.2026 17:05</small></li><li><a href="/s/1rf8cqx?l=en">Nandi Awards presented</a> <small>NTV Telugu · 14.12.2026 17:35</small></li><li><a href="/s/1bcvjl4?l=en">Retail inflation rises to 6.17%</a> <small>Business Standard · 14.12.2026 16:35</small></li><li><a href="/s/15vrhkb?l=en">Missile hits ship off Oman</a> <small>Sambad English (IANS) · 14.12.2026 16:05</small></li><li><a href="/s/1z0xzo3?l=en">FM meets states on Budget</a> <small>Open Magazine (ANI) · 14.12.2026 16:05</small></li><li><a href="/s/1ec7xp1?l=en">Rajasthan passes UCC Bill</a> <small>Deccan Herald (PTI) · 14.12.2026 17:05</small></li><li><a href="/s/11zp2j7?l=en">Amaravati a top capital: Nadda</a> <small>HMTV · 14.12.2026 18:35</small></li><li><a href="/s/104y7jb?l=en">Graduate MLC roll on Dec 30</a> <small>Siasat · 14.12.2026 15:35</small></li><li><a href="/s/1on18l1?l=en">Hyderabad home sales pick up</a> <small>Siasat · 14.12.2026 15:05</small></li><li><a href="/s/9uiwfu?l=en">India Gate rice batch recalled</a> <small>The Federal (PTI) · 14.12.2026 14:35</small></li><li><a href="/s/r8jqwr?l=en">Pipeline burst hits Medak</a> <small>Telangana Today · 14.12.2026 14:05</small></li><li><a href="/s/st18qq?l=en">WhatsApp, Instagram go down</a> <small>Telugu Post · 14.12.2026 18:35</small></li><li><a href="/s/1tk3i3j?l=en">Cut mineral imports: Kishan</a> <small>HMTV · 14.12.2026 14:35</small></li><li><a href="/s/ww4trb?l=en">Wholesale inflation eases a bit</a> <small>Business Today · 14.12.2026 13:35</small></li><li><a href="/s/1mbbk14?l=en">Harish wants Miyapur sale off</a> <small>Namasthe Telangana · 14.12.2026 13:35</small></li><li><a href="/s/ic0u5e?l=en">HC rejects Volkswagen tax plea</a> <small>Business Today · 14.12.2026 13:05</small></li></ul><p class="ssrf"><a href="/about.html">About</a> · <a href="/editorial-policy.html">Editorial policy</a> · <a href="/editorial-policy.html#corrections">Corrections</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p><p class="ssrw">Loading news… · వార్తలు లోడ్ అవుతున్నాయి…</p></div><!--/SSR--></main>
+  <main class="feed" id="feed" aria-label="వార్తలు"><!--SSR--><div class="ssr" lang="en"><h1>Swipe2News – Telangana, Andhra Pradesh, India &amp; World news in short</h1><p>Know More. Scroll Less. Short, sourced news from every district of Telangana and Andhra Pradesh, plus the most important news from India and the world – in Telugu, English and Hindi. Every story names and links its original source.</p><p><a href="/en/">English news</a> · <a href="/te/">తెలుగు వార్తలు</a> · <a href="/hi/">हिन्दी खबरें</a> · <a href="/web/">Latest news website</a> · <a href="/install.html">Install the app</a> · <a href="/mandi/">Mandi prices</a> · <a href="/?jobs=1">Jobs</a></p><h2>Top stories</h2><ul><li><a href="/s/1m4vf3z?l=en">SC relief for bank pensioners</a> <small>The Hans India · 17.12.2026 08:05</small></li><li><a href="/s/1qw0kvs?l=en">AP schools hunt for Olympians</a> <small>The Hans India · 17.12.2026 08:05</small></li><li><a href="/s/axyajc?l=en">GVMC reviews VER works</a> <small>The Hans India · 17.12.2026 08:05</small></li><li><a href="/s/xg062m?l=en">World CA meet opens in Vizag</a> <small>The Hans India · 17.12.2026 07:05</small></li><li><a href="/s/1bn8vni?l=en">Two held over Nvidia chip theft</a> <small>The American Bazaar · 17.12.2026 05:05</small></li><li><a href="/s/13ash3k?l=en">Harish slams river-link nod</a> <small>Deccan Chronicle · 17.12.2026 07:05</small></li><li><a href="/s/1o3vjzu?l=en">Israel clears West Bank homes</a> <small>Reuters (Yahoo News) · 17.12.2026 07:05</small></li><li><a href="/s/98gg90?l=en">₹14,000 an acre for fodder</a> <small>Namasthe Telangana · 17.12.2026 07:05</small></li><li><a href="/s/1lzxjme?l=en">Pulicat fishing row flares up</a> <small>Deccan Chronicle · 17.12.2026 05:05</small></li><li><a href="/s/7a8npc?l=en">APSRTC staff threaten strike</a> <small>The Hindu · 17.12.2026 05:05</small></li><li><a href="/s/fedavp?l=en">AP has more women voters</a> <small>Deccan Chronicle · 17.12.2026 05:05</small></li><li><a href="/s/e95cdm?l=en">AP plans ITI-to-degree path</a> <small>The Hindu · 17.12.2026 05:05</small></li><li><a href="/s/1dul8vi?l=en">AP mega PTM on December 22</a> <small>The Hindu · 17.12.2026 05:05</small></li><li><a href="/s/1m75y4h?l=en">US honour for Satheesh Reddy</a> <small>The Hawk (IANS) · 17.12.2026 07:05</small></li><li><a href="/s/q4htv2?l=en">World Bank funds for TG health</a> <small>Deccan Chronicle · 17.12.2026 05:05</small></li><li><a href="/s/13jqa3c?l=en">Tanker sinks off Djibouti</a> <small>Al Jazeera (AFP, Reuters) · 17.12.2026 07:05</small></li><li><a href="/s/dc3o6g?l=en">HYDRAA hits illegal water trade</a> <small>The Siasat Daily · 17.12.2026 05:05</small></li><li><a href="/s/13btcb8?l=en">Critical care blocks get heads</a> <small>Deccan Chronicle · 17.12.2026 05:05</small></li><li><a href="/s/qpxwca?l=en">₹3,000 cr for Pushkaralu works</a> <small>Deccan Chronicle · 17.12.2026 05:05</small></li><li><a href="/s/1e7nwl0?l=en">Shamshabad lake reclaimed</a> <small>The Siasat Daily · 16.12.2026 23:05</small></li><li><a href="/s/1mi43a2?l=en">Bandi orders NHM jobs probe</a> <small>The Hans India · 17.12.2026 06:05</small></li><li><a href="/s/f646jy?l=en">HC flags AI-made land orders</a> <small>Deccan Chronicle · 17.12.2026 06:05</small></li><li><a href="/s/1qkp1f7?l=en">India beat Sri Lanka by 96 runs</a> <small>Ada Derana · 16.12.2026 22:05</small></li><li><a href="/s/1m3ty1o?l=en">No new Nipah cases in TG</a> <small>Telangana Today · 17.12.2026 06:05</small></li></ul><p class="ssrf"><a href="/about.html">About</a> · <a href="/editorial-policy.html">Editorial policy</a> · <a href="/editorial-policy.html#corrections">Corrections</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p><p class="ssrw">Loading news… · వార్తలు లోడ్ అవుతున్నాయి…</p></div><!--/SSR--></main>
   <div class="installbar" id="installBar" hidden role="dialog" aria-label="యాప్ ఇన్‌స్టాల్">
     <img src="art/logo.svg" alt="">
     <div class="t"><b>Swipe2News యాప్‌ను హోమ్ స్క్రీన్‌కు జోడించండి</b><span>ఉచితం · ఒక్క టచ్‌తో వార్తలు · 🔔 అలర్ట్‌లు</span></div>
@@ -3910,6 +3950,10 @@ async function shareCard(viaWA){ const s=LIST[cur]; if(!s) return;
   if(viaWA){ try{ window.gtag&&gtag('event','share_whatsapp',{}); }catch(e){}
     /* WhatsApp's own link carries text only; a photo can only go through the phone's share menu. Phones that can share pictures get photo + full news + link there; others open WhatsApp with the text and link (its preview shows our card). */
     if(!(window.isSecureContext && navigator.canShare && !(IOS && CRIOS))){ openWADirect(text); return; }
+    /* owner 15 Dec 2026: "WhatsApp button should come with the link, text and image" – WhatsApp on iPhone keeps only one of
+       picture or text from the share menu (Apple/WhatsApp limit), so on iPhone the button sends text + link in ONE message and
+       WhatsApp shows our card picture as the link preview. Android sends picture + text + link together through the share menu. */
+    if(IOS){ openWADirect(text); return; }
     viaWA=false; }
   let b=(cardCache.k===keyOf(s))?cardCache.blob:null;
   if(IOS && (CRIOS||STANDALONE) && window.isSecureContext){
@@ -3943,7 +3987,7 @@ async function shareCard(viaWA){ const s=LIST[cur]; if(!s) return;
     } else why='no-file-share';
     showCardImage(b, text, why); return;
   }
-  if(!b && navigator.canShare) b=await timeout(prepCard(),2500);
+  if(!b && navigator.canShare) b=await timeout(prepCard(),4000); // phones keep the tap valid ~5 s
   if(b && navigator.canShare){
     const f=cardFile(b), data={files:[f], text};
     if(navigator.canShare(data)){
@@ -4639,6 +4683,105 @@ setTimeout(alertInvite, 60000);
   }catch(e){} }
   setTimeout(show,5000);
   try{ $('alertYes').addEventListener('click',()=>{ try{ if(window.gtag) gtag('event','alert_campaign_yes',{c:K,lang:LG()}); }catch(e){} }); }catch(e){}
+}catch(e){} })();
+/* owner 15 Dec 2026: "create circle at our logo" + "go live and inform everyone with a tour".
+   Instagram-style stories on the app icon: the newest 5 news stories of the reader's edition, in their language.
+   Coloured turning ring = unseen stories (count badge), grey = all seen. Tap icon → full-screen slides
+   (tap right = next, left = back, hold = pause, swipe down / ✕ = close, 6 s each). Wordmark still goes Home.
+   The news card design is not touched. Pictures use the same photo/AI rules and labels as the cards. */
+(function(){ try{
+  const MS=6000, KSEEN='lgsSeen', KTOUR='lgsTour20261215';
+  const TX={
+    te:{read:'పూర్తి వార్త చదవండి',close:'మూసివేయండి',open:'ఈరోజు స్టోరీలు',
+        t:[['కొత్తది! 🎉','మా లోగోకి రంగు రింగ్ వచ్చింది. దాన్ని నొక్కితే ఈరోజు ముఖ్య వార్తలు ఇన్‌స్టాగ్రామ్ స్టోరీల్లా చూడొచ్చు.'],
+           ['ఎలా చూడాలి?','కుడివైపు ట్యాప్ చేస్తే తర్వాతి స్టోరీ, ఎడమవైపు ట్యాప్ చేస్తే వెనుకటిది. నొక్కి పట్టుకుంటే ఆగుతుంది, కిందకు లాగితే మూసుకుంటుంది.'],
+           ['పూర్తి వార్త ఒక్క ట్యాప్‌లో','‘పూర్తి వార్త చదవండి’ నొక్కితే ఆ వార్త కార్డ్ తెరుచుకుంటుంది. రంగు రింగ్ కనిపిస్తే కొత్త స్టోరీలు ఉన్నట్టు.']],
+        next:'తర్వాత',skip:'వద్దు',go:'ఇప్పుడే చూడండి'},
+    en:{read:'Read full story',close:'Close',open:"Today's stories",
+        t:[['New! 🎉',"Our logo now has a colour ring. Tap it to see today's top news as stories, like Instagram."],
+           ['How it works','Tap the right side for the next story, the left side to go back. Hold to pause, swipe down to close.'],
+           ['Full story in one tap','Tap “Read full story” to open that news card. A colour ring means new stories are waiting.']],
+        next:'Next',skip:'Skip',go:'Watch now'},
+    hi:{read:'पूरी ख़बर पढ़ें',close:'बंद करें',open:'आज की स्टोरीज़',
+        t:[['नया! 🎉','हमारे लोगो पर अब रंगीन रिंग है। इसे दबाएँ और आज की ख़ास ख़बरें इंस्टाग्राम स्टोरी की तरह देखें।'],
+           ['कैसे देखें?','दाईं ओर टैप करें तो अगली स्टोरी, बाईं ओर टैप करें तो पिछली। दबाकर रखें तो रुकेगी, नीचे खींचें तो बंद।'],
+           ['पूरी ख़बर एक टैप में','“पूरी ख़बर पढ़ें” दबाएँ तो वही ख़बर खुलेगी। रंगीन रिंग मतलब नई स्टोरीज़।']],
+        next:'आगे',skip:'छोड़ें',go:'अभी देखें'}};
+  const X=()=>TX[LG()]||TX.te;
+  const icon=document.querySelector('#homeLogo .hicon'); if(!icon) return;
+  const ring=document.createElement('span'); ring.className='lgring'; ring.setAttribute('role','button'); ring.tabIndex=0;
+  icon.parentNode.insertBefore(ring,icon); ring.appendChild(icon);
+  const badge=document.createElement('i'); badge.className='lgn'; ring.appendChild(badge);
+  const ts=s=>{ const t=Date.parse(s.pub||''); return isNaN(t)?0:t; };
+  function list(){ return (NEWS.stories||[]).filter(s=>s&&!s.kind&&s.h).slice().sort((a,b)=>ts(b)-ts(a)).slice(0,5); }
+  const seen=()=>{ const v=store.get(KSEEN,[]); return Array.isArray(v)?v:[]; };
+  function upd(){ const L=list(); if(!L.length){ ring.classList.add('lgoff'); return; } ring.classList.remove('lgoff');
+    const u=L.filter(s=>!seen().includes(sid(s))).length; ring.classList.toggle('seen',!u); badge.textContent=u||'';
+    ring.setAttribute('aria-label',X().open+(u?` (${u})`:'')); }
+  let V=null, sv={L:[],i:0,t0:0,left:MS,timer:0,paused:false};
+  function build(){ V=document.createElement('div'); V.className='lgsv'; V.hidden=true; V.setAttribute('role','dialog'); V.setAttribute('aria-modal','true');
+    V.innerHTML=`<div class="lgm"></div><div class="lgb"></div><div class="lgh"><img src="/brand/swipe2news-icon.svg" alt=""><span>swipe2news<br><small class="lgw"></small></span><button type="button" class="lgx">✕</button></div>
+      <span class="lgcr"></span><button type="button" class="lgt l" aria-label="‹"></button><button type="button" class="lgt r" aria-label="›"></button><div class="lgbody"></div>`;
+    document.body.appendChild(V);
+    V.querySelector('.lgx').onclick=close; V.querySelector('.lgt.l').onclick=()=>step(-1); V.querySelector('.lgt.r').onclick=()=>step(1);
+    V.querySelectorAll('.lgt').forEach(el=>{ let h=0; el.addEventListener('pointerdown',()=>{ h=setTimeout(()=>pause(true),250); });
+      el.addEventListener('click',e=>{ clearTimeout(h); if(sv.paused){ pause(false); e.stopImmediatePropagation(); } },true); });
+    let y=null; V.addEventListener('touchstart',e=>y=e.touches[0].clientY,{passive:true});
+    V.addEventListener('touchend',e=>{ if(y!=null&&e.changedTouches[0].clientY-y>90) close(); y=null; },{passive:true});
+    document.addEventListener('keydown',e=>{ if(V.hidden) return; if(e.key==='Escape') close(); if(e.key==='ArrowRight') step(1); if(e.key==='ArrowLeft') step(-1); }); }
+  function open(){ sv.L=list(); if(!sv.L.length) return; if(!V) build(); const s0=seen();
+    sv.i=Math.max(0,sv.L.findIndex(s=>!s0.includes(sid(s))));
+    V.querySelector('.lgb').innerHTML=sv.L.map(()=>'<i><b></b></i>').join(''); V.querySelector('.lgx').setAttribute('aria-label',X().close);
+    V.hidden=false; document.documentElement.classList.add('lgopen'); try{ speechSynthesis.cancel(); }catch(e){}
+    try{ window.gtag&&gtag('event','logo_stories_open',{lang:LG(),n:sv.L.length}); }catch(e){} showS(); }
+  function close(){ clearInterval(sv.timer); if(V) V.hidden=true; document.documentElement.classList.remove('lgopen'); upd(); }
+  function showS(){ const o=sv.L[sv.i], s=tr(o), id=sid(o); const sn=seen(); if(!sn.includes(id)){ sn.push(id); store.set(KSEEN,sn.slice(-200)); }
+    const ph=storyPhoto(o); let art=''; try{ art=artImg(o); }catch(e){} const useArt=!ph&&art&&!/logo/.test(art);
+    const pic=ph||(useArt?art:''); const cr=ph?(o.imgcr||''):(useArt?artDisc(o):'');
+    V.querySelector('.lgm').innerHTML=pic?`<img src="${esc(pic)}" alt="">`:`<div class="lgnp"><b>${esc(s.loc||s.cat||'')}</b><img src="/brand/swipe2news-wordmark-light.svg" alt=""></div>`;
+    const c=V.querySelector('.lgcr'); c.textContent=cr; c.hidden=!cr;
+    V.querySelector('.lgw').textContent=[o.d,o.t].filter(Boolean).join(' · ');
+    const p=String(s.p||''); const first=(p.match(/^.*?[.!?।](\s|$)/)||[p])[0].trim();
+    V.querySelector('.lgbody').innerHTML=`${s.cat?`<span class="lgcat">${esc(s.cat)}</span>`:''}<div class="lgH">${esc(s.h)}</div><div class="lgP">${esc(first)}</div>
+      ${s.src?`<div class="lgS">${esc(s.src)}</div>`:''}<div class="lgA"><button type="button" class="lgread">${X().read}</button><button type="button" class="lgwa">WhatsApp</button></div>`;
+    V.querySelector('.lgread').onclick=()=>{ close(); try{ window.gtag&&gtag('event','logo_stories_read',{lang:LG()}); }catch(e){}
+      if(typeof view!=='undefined'&&view!=='home'&&typeof setView==='function') setView('home');
+      if(LIST.some(x=>sid(x)===id)){ JUMP=id; renderFeed(); } else location.href='/?s='+encodeURIComponent(id); };
+    const item=LIST.find(x=>sid(x)===id)||s; let cp=null; setTimeout(()=>{ if(!V.hidden&&sv.L[sv.i]===o&&!cp){ try{ cp=cardImage(item); }catch(e){} } },1500);
+    V.querySelector('.lgwa').onclick=async()=>{ const text=shareText(item); try{ window.gtag&&gtag('event','share_whatsapp',{from:'logo_stories'}); }catch(e){}
+      /* same rule as the card button (owner 15 Dec 2026): Android = picture + text + link together; iPhone = text + link (preview shows the card) */
+      if(!IOS && window.isSecureContext && navigator.canShare){ pause(true);
+        let b=null; try{ b=await timeout(cp||cardImage(item),4000); }catch(e){}
+        if(b){ const data={files:[cardFile(b)],text}; if(navigator.canShare(data)){ try{ await navigator.share(data); return; }catch(e){ if(e&&e.name==='AbortError'){ pause(false); return; } } } }
+        pause(false); }
+      openWADirect(text); };
+    [...V.querySelector('.lgb').children].forEach((b,k)=>b.firstChild.style.width=k<sv.i?'100%':'0%'); sv.left=MS; run(); }
+  function run(){ clearInterval(sv.timer); sv.t0=Date.now(); const bar=V.querySelector('.lgb').children[sv.i].firstChild, st0=MS-sv.left;
+    sv.timer=setInterval(()=>{ if(sv.paused) return; const el=st0+(Date.now()-sv.t0); bar.style.width=Math.min(100,el/MS*100)+'%'; if(el>=MS) step(1); },50); }
+  function step(d){ const n=sv.i+d; if(n<0){ sv.i=0; return showS(); } if(n>=sv.L.length) return close(); sv.i=n; showS(); }
+  function pause(on){ if(on){ sv.paused=true; sv.left=Math.max(0,sv.left-(Date.now()-sv.t0)); } else { sv.paused=false; run(); } }
+  ring.addEventListener('click',e=>{ e.preventDefault(); e.stopPropagation(); open(); },true);
+  ring.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(); } });
+  window.lgsOpen=open; window.lgsUpd=upd;
+  /* keep the ring in step with the feed (first load, refresh, language change) */
+  setInterval(upd,15000); setTimeout(upd,1200); setTimeout(upd,4000);
+  /* one-time tour for every reader (also existing installs), te/en/hi – owner 15 Dec 2026 */
+  function tour(){ try{
+    if(store.get(KTOUR,0)) return; const ob=$('onb'); const busy=(ob&&!ob.hidden&&getComputedStyle(ob).display!=='none'&&ob.getClientRects().length)||(document.querySelector('.lgsv:not([hidden])'))||!$('alertCard').hidden||!$('sheet').hidden||$('mysTour')||(typeof view!=='undefined'&&view!=='home');
+    if(busy||!list().length){ setTimeout(tour,6000); return; }
+    store.set(KTOUR,Date.now()); let k=0; const o=document.createElement('div'); o.className='lgtour'; document.body.appendChild(o);
+    const draw=()=>{ const r=ring.getBoundingClientRect(), t=X().t[k], last=k===t.length+0&&false;
+      o.innerHTML=`<i class="lghole" style="left:${r.left-6}px;top:${r.top-6}px;width:${r.width+12}px;height:${r.height+12}px"></i>
+        <div class="lgtip" style="top:${r.bottom+16}px"><b>${t[0]}</b><p>${t[1]}</p><div class="lgdots">${X().t.map((_,j)=>`<i class="${j===k?'on':''}"></i>`).join('')}</div>
+        <div class="lgtb"><button type="button" class="lgskip">${X().skip}</button><button type="button" class="lgnext">${k<X().t.length-1?X().next:X().go}</button></div></div>`;
+      o.querySelector('.lgskip').onclick=()=>{ o.remove(); try{ window.gtag&&gtag('event','tour_logo_stories',{step:k+1,action:'skip'}); }catch(e){} };
+      o.querySelector('.lgnext').onclick=()=>{ if(k<X().t.length-1){ k++; draw(); } else { o.remove(); try{ window.gtag&&gtag('event','tour_logo_stories',{step:k+1,action:'done'}); }catch(e){} open(); } }; };
+    draw(); try{ window.gtag&&gtag('event','tour_logo_stories',{step:1,action:'show',lang:LG()}); }catch(e){}
+  }catch(e){} }
+  const q=new URLSearchParams(location.search);
+  if(q.has('stories')) setTimeout(function w(){ if(list().length) open(); else setTimeout(w,700); },900);
+  else if(!q.has('build')) setTimeout(tour,2500);
+  if(q.get('tour')==='stories') store.set(KTOUR,0);
 }catch(e){} })();
 </script>
 <script>try{document.querySelectorAll('img.wgreet').forEach(function(i){if(Date.now()<new Date(i.dataset.until).getTime()){i.src=i.dataset.src;i.hidden=false}})}catch(e){}</script>

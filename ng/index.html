@@ -450,7 +450,7 @@ function build(keep){
   const cur=keep&&list[i]&&isNews(list[i])?sid(list[i]):'';
   if(TAB==='elec'){ let L=ALL.filter(isElec); list=[{elec:1}].concat(L); i=cur?Math.max(0,list.findIndex(s=>isNews(s)&&sid(s)===cur)):0; return; }
   if(TAB==='jobs'){ const G=JOBS.filter(j=>j.gov), O=JOBS.filter(j=>!j.gov), L=[]; for(let a=0,b=0;a<G.length||b<O.length;){ if(a<G.length) L.push(G[a++]); for(let k=0;k<3&&b<O.length;k++) L.push(O[b++]); }
-    list=[{jobhead:1}].concat(L.map(j=>({job:j}))); i=0; if(!JOBS.length) loadJobs(); return; }
+    list=[{jobhead:1},{svc:'ngn'}].concat(L.map(j=>({job:j}))); /* Naira rates right after the Jobs heading (owner, 15 Dec 2026) */ i=0; if(!JOBS.length) loadJobs(); return; }
   if(TAB==='local'){ const L=STATE?ALL.filter(inState):[]; list=L.length?L:[{pick:STATE?'none':'choose'}]; i=cur?Math.max(0,list.findIndex(s=>isNews(s)&&sid(s)===cur)):0; return; }
   let L=sec==='all'?ALL.slice():ALL.filter(s=>(s.sec||[]).includes(sec));
   if(STATE){ const a=L.filter(inState), b=L.filter(s=>!inState(s)); L=a.concat(b); }

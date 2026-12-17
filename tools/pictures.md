@@ -130,7 +130,7 @@ Old generic keys (c/…, n/…, cv/…, s/…) are no longer accepted for new st
 - traffic jam/diversion → e/traffic-congestion · flyover/RUB → e/flyover-construction · trains → e/railway-station-departures · airport → e/airport-travel · air cargo (cargo terminal, freighters, ULD) → e/air-cargo (the app picks it automatically for any airport + cargo story)
 - defence & security forces → the app shows that force's official emblem automatically (e/logo-army, -navy, -iaf, -bsf, -crpf, -cisf, -itbp, -nsg, -spg, -assam-rifles, -ndrf, -ncc, -rpf, -territorial-army, -ssb; Army/Navy/Air Force only for India's own forces) · - any Khelo India (ఖేలో ఇండియా) story → the app shows the official Khelo India Youth Games 2026 logo automatically (e/logo-khelo-india) · - any RSS (ఆర్ఎస్ఎస్ / రాష్ట్రీయ స్వయంసేవక్ సంఘ్) story → the app shows the owner's RSS picture automatically (e/logo-rss; not for attacks, arrests or deaths) · - any HYDRAA story → the app shows HYDRAA's logo automatically (e/logo-hydraa) · lake → e/lake-pollution · tiger/forest → e/forest-conservation · animal rescue → e/wildlife-rescue · heritage/inscriptions → e/warangal-heritage-conservation
 - handloom/Pochampally → e/handloom-weaving · small shops/artisans → e/small-business-shop · women safety/harassment → e/women-safety-help-desk
-Foreign stories: w/<city> or n/<continent> (never an e/ picture with an Indian landmark). Temples: d/<district> or c/devotional. Gold/silver: e/gold-and-silver-prices.
+Foreign stories: w/<city> or n/<continent> (never an e/ picture with an Indian landmark). Temples: d/<district> or c/devotional. Gold/silver: e/gold-and-silver-prices (e/gold-price-fall when prices fall – owner picture, 15 Dec 2026).
 
 ### Civic Issues
 e/potholes-and-broken-roads · e/overflowing-open-drain · e/neighbourhood-garbage-dump · e/waterlogged-street · e/broken-streetlights · e/stray-dog-management · e/footpath-encroachment · e/public-toilet-maintenance · e/neglected-public-park · e/municipal-complaint-visit
@@ -181,7 +181,7 @@ e/cyclone-coastal-warning · e/heavy-monsoon-rain · e/heatwave-afternoon · e/d
 e/lake-pollution · e/river-cleanup · e/tree-plantation · e/air-pollution · e/waste-segregation · e/plastic-waste-collection · e/forest-conservation · e/wildlife-rescue · e/stray-cattle-on-roads · e/rainwater-harvesting · e/unauthorized-sand-mining
 
 ### Business Economy and Money
-e/stock-market-movement · e/gold-and-silver-prices · e/inflation-and-groceries · e/banking-services · e/digital-payments · e/small-business-shop · e/industrial-production · e/housing-and-real-estate · e/fuel-price-concern · e/imports-and-exports · e/bank-loan-consultation · e/atm-out-of-service
+e/stock-market-movement · e/gold-and-silver-prices · e/gold-price-fall · e/inflation-and-groceries · e/banking-services · e/digital-payments · e/small-business-shop · e/industrial-production · e/housing-and-real-estate · e/fuel-price-concern · e/imports-and-exports · e/bank-loan-consultation · e/atm-out-of-service
 
 ### Technology Science and Media
 e/artificial-intelligence · e/mobile-network-coverage · e/data-privacy · e/space-rocket-launch · e/satellite-communication · e/scientific-research · e/electric-mobility-technology · e/digital-newsroom · e/misinformation-verification · e/robotics-training
