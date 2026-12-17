@@ -11,7 +11,9 @@ WAT = dt.timezone(dt.timedelta(hours=1)); NOW = dt.datetime.now(dt.timezone.utc)
 FEEDS = [('MyJobMag', 'https://www.myjobmag.com/jobsxml.xml', False), ('Hot Nigerian Jobs', 'https://www.hotnigerianjobs.com/feed/', False),
          ('Jobzilla', 'https://www.jobzilla.ng/feed/', False), ('Jobs in Nigeria', 'https://www.jobsinnigeria.careers/feed/', False),
          ('Google News', 'https://news.google.com/rss/search?q=%22recruitment+portal%22+OR+%22recruitment+exercise%22+Nigeria+when:7d&hl=en-NG&gl=NG&ceid=NG:en', True)]
-GOV = re.compile(r'\b(nigerian army|army|navy|air force|police|nscdc|immigration|customs service|civil defence|federal fire service|correctional service|inec|nnpc|central bank of nigeria|cbn|nysc|n-power|npower|federal government|state government|ministry of|civil service commission|recruitment portal|shortlist)\b', re.I)   # public-sector only
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gov_rule import is_gov          # owner 17 Dec 2026: GOVT only when the employer is a public body
+import check_official_jobs as OFF    # verified jobs with deadlines (editions/ng/official-jobs.json)
 JUNK = re.compile(r'\b(scam|fake|beware|lure|trafficking|cyberfraud|war)\b', re.I)
 
 def get(u):
@@ -41,15 +43,33 @@ for name, url, news in FEEDS:
             seen.add(key); n += 1
             m = re.search(r'\bat\s+(.+)$', t)
             jobs.append({'t': t[:140], 'co': (m.group(1)[:70] if m and not news else ''), 'src': src, 'url': link,
-                         'time': (d or NOW).astimezone(WAT).isoformat(timespec='minutes'), 'gov': bool(news or GOV.search(t))})
+                         'time': (d or NOW).astimezone(WAT).isoformat(timespec='minutes'), 'gov': is_gov(t, m.group(1) if m and not news else '')})
         status.append(f'{name}: {n}')
     except Exception as e:
         status.append(f'{name}: FAILED {str(e)[:60]}')
 jobs.sort(key=lambda j: j['time'], reverse=True)
+# Verified official items first (only those that pass the checker and are not closed), soonest deadline first.
+off = []
+try:
+    od = json.load(open(os.path.join(ROOT, 'editions', 'ng', 'official-jobs.json'), encoding='utf-8')); bad, _ = OFF.check(od)
+    badids = {b.split(':')[0] for b in bad}
+    for it in od.get('items', []):
+        st = OFF.status(it, NOW.astimezone(WAT))
+        if it['id'] in badids or st in ('closed', 'cancelled'): continue
+        c = it['closes']
+        off.append({'t': it['title'], 'co': it['org'], 'src': it['org'] + ' (official site)', 'url': it['url'], 'time': it['verified_at'] + 'T00:00+01:00',
+                    'gov': bool(it.get('gov')), 'v': 1, 'id': it['id'], 'kind': it.get('kind', 'job'), 'who': it.get('who', ''), 'loc': it.get('location', ''),
+                    'opens': it.get('opens'), 'closes': c, 'st': st, 'checked': it['verified_at'], 'hist': it.get('history', [])})
+    off.sort(key=lambda j: OFF.end(j['closes']))
+    status.append(f'official: {len(off)}')
+except FileNotFoundError:
+    pass
+keys = {re.sub(r'[^a-z0-9]', '', j['t'].lower())[:70] for j in off}
+jobs = [j for j in jobs if re.sub(r'[^a-z0-9]', '', j['t'].lower())[:70] not in keys]
 gov = [j for j in jobs if j['gov']][:30]; rest = [j for j in jobs if not j['gov']][:120]
-out = {'updated': NOW.astimezone(WAT).isoformat(timespec='minutes'), 'jobs': gov + rest, 'sources': status}
+out = {'updated': NOW.astimezone(WAT).isoformat(timespec='minutes'), 'jobs': off + gov + rest, 'sources': status}
 if len(out['jobs']) < 10 and os.path.exists(OUT):
     sys.exit('too few jobs this time – keeping the old list: ' + '; '.join(status))
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-print(f"{len(out['jobs'])} jobs ({len(gov)} government) · " + ' · '.join(status))
+print(f"{len(out['jobs'])} jobs ({len(off)} verified, {len(gov)} government) · " + ' · '.join(status))
