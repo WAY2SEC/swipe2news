@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T15:05:00+05:30",
+ "cutoff": "2026-12-17T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T13:05:00+05:30/2026-12-14T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST 14 Dec. Feeds 13:12 IST (76/77 ok). add_repo tool not available; used existing clone. Published 2: Harish Rao demands Miyapur land auction be cancelled (Namasthe Telangana + Telangana Today + Telugu Post; political claim), WPI eases to 11.92% in Nov (Business Today + Nation Press + Upstox). Not published: Nalgonda groundwater 42.7% deficit (only aggregator pages, The Hindu page not found), TG synthetic drugs warning (NewsMobile not opened; MedGate single secondary), Hyderabad tanker surge 181% (Munsif not opened, others old), Telangana milk imports (Hyderabad Mail page not found). Not opened: Chittoor RTC bus-lorry 7 injured. 8 district searches (Khammam, Nizamabad, Anantapur, Kakinada, Sangareddy, Srikakulam, Mahabubnagar, Kadapa) gave only tag/old pages. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-14T13:35:00+05:30/2026-12-14T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 06:35 IST 17 Dec. Feeds 14:42 IST, 76/77 ok. add_repo not available; used existing clone. Published 2: Vadakpally fort rock park Rs 9.80 cr (Sangareddy, TT), Kannepalli villagers resist forest trenches (Asifabad, TT, claim). Duplicate: Sankranti holidays 2027 (covered 8-9 Dec). Skipped: TG data-centre power subsidy (policy from 7 Dec, old), Al Jazeera Iraq al-Zaidi (analysis feature). Not opened: Hindu Hyderabad office space 30%, Hindu AP ASHA pay, Moneycontrol data centres (no direct links found). index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-17T15:05:00+05:30/2026-12-17T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 0,
+   "published": 0,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST 17 Dec. Feeds 15:11 IST, 74/77 ok. add_repo not available; used existing clone. Nothing published: opened items were all older than lookback - DC ASHA 25% wage hike (15 Dec 22:55), DC TGCET-2027 apply by Jan 21 (16 Dec 01:52), DC/Siasat HMWSSB next 200 days water plan (15 Dec), DC Singur dead storage (8 Dec); Hyderabad Metro takeover (Moneycontrol 16 Dec 16:45, takeover itself from May) old; TOI Jangaon interim collector (TT 15 Dec) old. Duplicate: TG Assembly from Dec 21. Not opened: Siasat (fetch refused: ASHA felicitation, Seethakka VB-G RAM G, Skoda price hike), Hindu Matrix Pharmacorp R&D centre (no direct link found), Eenadu/Disha Hyderabad Book Fair from Dec 18 (no direct link). District searches Adilabad, Nizamabad, Mancherial, Mahabubnagar, Kakinada, Nellore, Kadapa, Eluru: only tag pages, nothing new."
   }
  ],
  "seen": [
@@ -6973,6 +6973,26 @@
    "url": "https://aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups",
    "d": "2026-12-17",
    "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/intuc-asha-workers-union-thanks-cm-revanth-for-25-wage-hike-2014277",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/next-200-days-critical-for-hmwssb-in-view-of-el-nio-2014236",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/next-200-days-crucial-for-hyderabad-drinking-water-supply-3602037/amp/",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/singur-reservoir-reaches-dead-storage-level-2012110",
+   "d": "2026-12-17",
+   "w": "skipped"
   }
  ]
 }
