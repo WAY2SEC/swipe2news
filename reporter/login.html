@@ -132,6 +132,7 @@ function showWho(){ const u=G.user(); if(!u) return; $('whoName').textContent=(M
   const st=ME&&ME.rep?ME.rep.status:''; $('whoSt').textContent=st==='active'?'✓ ఆమోదించిన రిపోర్టర్':st==='pending'?'⏳ ఆమోదం కోసం వేచి ఉంది':u.email; }
 async function load(){
   const r=await G.call({action:'gme'});
+  if(!r.ok&&r.error==='device'){ $('stopTx').innerHTML='🔒 ఈ Gmail ఇప్పటికే వేరే ఫోన్‌లో వాడుతున్నారు. ఒక Gmail ఒకే ఫోన్‌లో మాత్రమే పని చేస్తుంది.<br>మీరు ఫోన్ మార్చితే Swipe2News ను WhatsApp లో సంప్రదించండి – అడ్మిన్ రీసెట్ చేస్తారు.'; views(['vStop']); $('who').hidden=true; return; }
   if(!r.ok){ if(r.error==='login'){ G.signOut(); views(['vIn']); return; } views(['vIn']); $('inErr').textContent=r.error==='setup'?'సేవ ఇంకా సిద్ధం కాలేదు – కొద్దిసేపట్లో ప్రయత్నించండి.':'ఇంటర్నెట్ సమస్య – మళ్లీ ప్రయత్నించండి.'; $('inErr').hidden=false; return; }
   ME=r; showWho(); try{ if(r.admin) localStorage.setItem('s2n.admin','1'); }catch(e){} $('admGo').hidden=!r.admin;
   const st=r.rep?r.rep.status:'';
@@ -172,6 +173,7 @@ $('vSend').addEventListener('submit',async e=>{ e.preventDefault(); const err=m=
   const b=$('sGo'); b.disabled=true; b.textContent=VIDEO?'వీడియో అప్‌లోడ్ అవుతోంది…':'పంపుతోంది…';
   const r=await G.call({action:'gsubmit',district:$('sDist').value,place,headline:$('sHead').value.trim(),text,photo:PHOTO,video:VIDEO},180000);
   b.disabled=false; b.textContent='📤 వార్త పంపండి';
+  if(!r.ok&&r.error==='device') return err('🔒 ఈ Gmail వేరే ఫోన్‌లో వాడుతున్నారు – Swipe2News ను సంప్రదించండి');
   if(!r.ok) return err(r.error==='short'?'వివరాలు ఇంకా రాయండి':r.error==='pending'?'మీ రిపోర్టర్ ఆమోదం ఇంకా రాలేదు':r.error==='stopped'?'మీ అనుమతి ఆపివేశాం':'పంపడం కుదరలేదు – ఇంటర్నెట్ చూసి మళ్లీ ప్రయత్నించండి');
   try{ gtag&&gtag('event','reporter_submit',{video:VIDEO?1:0,photo:PHOTO?1:0}); }catch(x){}
   $('doneTx').innerHTML=`✅ ధన్యవాదాలు ${esc(r.name||'')}! మీ వార్త అందింది.<br>Swipe2News అడ్మిన్ ఆమోదించిన తర్వాత యాప్‌లో వస్తుంది.`;

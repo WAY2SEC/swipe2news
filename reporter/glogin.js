@@ -43,6 +43,7 @@
       if (!t) { try { google.accounts.id.prompt(); } catch (e) {} return Promise.resolve({ ok: false, error: 'login' }); }
       if (!window.W2S_NEWSROOM) return Promise.resolve({ ok: false, error: 'setup' });
       body.token = t;
+      try { var d = localStorage.getItem('w2s.dev'); if (!d) { d = 'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10); localStorage.setItem('w2s.dev', d); } body.dev = d; } catch (e) {}
       var ctl = window.AbortController ? new AbortController() : null, tm = ctl ? setTimeout(function () { ctl.abort(); }, ms || 30000) : 0;
       return fetch(window.W2S_NEWSROOM, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body), signal: ctl ? ctl.signal : undefined })
         .then(function (r) { return r.json(); })

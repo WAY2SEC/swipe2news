@@ -101,7 +101,7 @@ function drawReps(){
     return `<div class="rq" data-e="${esc(r.email)}"><span class="av">${esc((r.name||'?')[0])}</span><span class="ri"><b>${esc(r.name)}</b><small>📧 ${esc(r.email)}<br>📞 ${esc(ph)} · 📍 ${esc([r.village,r.mandal,r.district].filter(Boolean).join(', '))}${r.about?'<br>'+esc(r.about):''}<br>${esc(r.time)}</small></span>
     <span class="bt"><a class="gh" href="tel:${esc(ph)}">📞</a><a class="gh" href="https://wa.me/${esc(wn)}" target="_blank" rel="noopener" style="background:#25D366;color:#fff">WhatsApp</a>${btns}</span></div>`; };
   $('list').innerHTML=`<h2>కొత్త అభ్యర్థనలు (${P.length})</h2>`+(P.map(r=>row(r,'<button type="button" class="ap" data-s="active">ఆమోదించు</button><button type="button" class="rj" data-s="rejected">వద్దు</button>')).join('')||'<div class="empty">కొత్త అభ్యర్థనలు లేవు</div>')
-    +`<h2>రిపోర్టర్లు (${A.length})</h2>`+(A.map(r=>row(r,'<button type="button" class="rj" data-s="stopped">ఆపు</button>')).join('')||'<div class="empty">ఇంకా లేరు</div>')
+    +`<h2>రిపోర్టర్లు (${A.length})</h2>`+(A.map(r=>row(r,(r.device?'<button type="button" class="gh" data-s="resetdevice">📱 ఫోన్ రీసెట్</button>':'')+'<button type="button" class="rj" data-s="stopped">ఆపు</button>')).join('')||'<div class="empty">ఇంకా లేరు</div>')
     +(S.length?`<h2>ఆపివేసినవారు (${S.length})</h2>`+S.map(r=>row(r,'<button type="button" class="ap" data-s="active">మళ్లీ అనుమతించు</button>')).join(''):''); }
 $('tabs').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; TAB=b.dataset.t; draw(); });
 $('list').addEventListener('click',async e=>{
@@ -114,7 +114,7 @@ $('list').addEventListener('click',async e=>{
     if(r.ok){ const x=ITEMS.find(i=>i.id===q.dataset.id); x.status=r.status; toast(ok?'✓ ఆమోదించారు – తర్వాతి పబ్లిషింగ్ రన్‌లో యాప్‌లో వస్తుంది':'✕ తిరస్కరించారు – రిపోర్టర్‌కు కారణం కనిపిస్తుంది'); draw(); $('nNew').textContent=ITEMS.filter(x=>x.status==='pending').length||''; }
     else { b.disabled=false; toast('కుదరలేదు – మళ్లీ ప్రయత్నించండి',1); } return; }
   if(rq&&e.target.closest('button[data-s]')){ const s=e.target.closest('button').dataset.s; const r=await G.call({action:'gsetrep',email:rq.dataset.e,status:s});
-    if(r.ok){ const x=REPS.find(i=>i.email===rq.dataset.e); x.status=r.status; toast(s==='active'?'✓ రిపోర్టర్‌ను ఆమోదించారు':'రిపోర్టర్ ఆపివేశారు'); drawReps(); $('nReps').textContent=REPS.filter(x=>x.status==='pending').length||''; }
+    if(r.ok){ const x=REPS.find(i=>i.email===rq.dataset.e); x.status=r.status; if(r.reset) x.device=0; toast(r.reset?'📱 ఫోన్ రీసెట్ చేశారు – కొత్త ఫోన్‌లో లాగిన్ అవ్వొచ్చు':s==='active'?'✓ రిపోర్టర్‌ను ఆమోదించారు':'రిపోర్టర్ ఆపివేశారు'); drawReps(); $('nReps').textContent=REPS.filter(x=>x.status==='pending').length||''; }
     else toast('కుదరలేదు – మళ్లీ ప్రయత్నించండి',1); }
 });
 $('out').onclick=()=>{ G.signOut(); show('in'); };

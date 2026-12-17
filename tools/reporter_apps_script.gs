@@ -77,7 +77,7 @@ function clean_(t, n) { return String(t || '').replace(/[<>]/g, '').slice(0, n);
    The Google Client ID is public (not a secret). */
 const CLIENT_ID = '302174042806-31pv74kha8e611q51h1d39pu6ha42e5n.apps.googleusercontent.com';
 const OWNER_EMAILS = ['swipe2news@gmail.com'];
-const GCOLS = ['email','name','phone','district','mandal','village','about','status','time','sub','note'];
+const GCOLS = ['email','name','phone','district','mandal','village','about','status','time','sub','note','device'];  // device: one Gmail = one phone (owner 17 Dec 2026)
 function guser_(t) {
   t = String(t || ''); if (t.length < 100) return null;
   const c = CacheService.getScriptCache(), k = 'g' + Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, t)).slice(0, 40);
@@ -92,21 +92,31 @@ function guser_(t) {
 function isAdmin_(e) { if (OWNER_EMAILS.indexOf(e) >= 0) return true; const a = sheet_('Admins'); if (!a) return false;
   return a.getDataRange().getValues().slice(1).some(r => String(r[0]).trim().toLowerCase() === e); }
 function greps_() { let r = sheet_('GReporters'); if (!r) { r = book_().insertSheet('GReporters'); r.appendRow(GCOLS); r.setFrozenRows(1); } return r; }
-function grows_() { const v = greps_().getDataRange().getValues(); return v.slice(1).map((r, i) => { const o = { _row: i + 2 }; GCOLS.forEach((c, j) => o[c] = String(r[j])); return o; }); }
+function grows_() { const g = greps_(); if (g.getLastColumn() < GCOLS.length) g.getRange(1, 1, 1, GCOLS.length).setValues([GCOLS]); const v = g.getDataRange().getValues(); return v.slice(1).map((r, i) => { const o = { _row: i + 2 }; GCOLS.forEach((c, j) => o[c] = String(r[j])); return o; }); }
 function now_() { return Utilities.formatDate(new Date(), 'Asia/Kolkata', 'dd.MM.yyyy HH:mm'); }
 function notify_(subject, body) { try { MailApp.sendEmail(OWNER_EMAILS[0], subject, body); } catch (x) {} }
 function colsOk_() { const s = sheet_('Submissions'); if (s.getLastColumn() < COLS.length) s.getRange(1, 1, 1, COLS.length).setValues([COLS]); }
 function gdo_(b) {   // returns a response object, or null when the action is not a Google-login action
   if (!/^g(me|join|submit|mine|list|photo|video|decide|reps|setrep)$/.test(String(b.action || ''))) return null;
   const u = guser_(b.token); if (!u) return { ok: false, error: 'login' };
-  const admin = isAdmin_(u.email), me = grows_().find(r => r.email === u.email);
+  const admin = isAdmin_(u.email), me = grows_().find(r => r.email === u.email), dev = clean_(b.dev, 40);
+  /* owner 17 Dec 2026: a reporter's Gmail works only on the first phone it signed in on (admins are not limited) */
+  if (me && !admin) {
+    if (me.device && dev && me.device !== dev) {
+      const n = CacheService.getScriptCache(), nk = 'dv' + me._row;
+      if (!n.get(nk)) { n.put(nk, '1', 21600); notify_('⚠️ Swipe2News: ' + me.name + ' – same Gmail on another phone (blocked)',
+        'Gmail: ' + u.email + '\nThis Gmail tried to sign in on a second phone and was blocked.\nIf the reporter really changed phones, open https://swipe2news.com/admin/ → Reporters → "📱 ఫోన్ రీసెట్".'); }
+      return { ok: false, error: 'device' };
+    }
+    if (!me.device && dev) greps_().getRange(me._row, GCOLS.indexOf('device') + 1).setValue(dev);
+  }
   if (b.action === 'gme') return { ok: true, email: u.email, name: u.name, admin: admin,
     rep: me ? { status: me.status, name: me.name, phone: me.phone, district: me.district, mandal: me.mandal, village: me.village } : null };
   if (b.action === 'gjoin') {
     const phone = String(b.phone || '').replace(/[^\d+]/g, '');
     if (clean_(b.name, 60).length < 3 || !/^\+?\d{10,13}$/.test(phone)) return { ok: false, error: 'details' };
     const row = [u.email, clean_(b.name, 60), "'" + phone, clean_(b.district, 40), clean_(b.mandal, 40), clean_(b.village, 60), clean_(b.about, 400),
-      me ? me.status : 'pending', me ? me.time : now_(), u.sub, me ? me.note : ''];
+      me ? me.status : 'pending', me ? me.time : now_(), u.sub, me ? me.note : '', (me && me.device) || dev];
     if (me) greps_().getRange(me._row, 1, 1, GCOLS.length).setValues([row]); else greps_().appendRow(row);
     if (!me) notify_('🎙️ New Swipe2News reporter request – ' + clean_(b.name, 60),
       'Name: ' + clean_(b.name, 60) + '\nGmail: ' + u.email + '\nMobile: ' + phone + '\nPlace: ' + clean_(b.village, 60) + ', ' + clean_(b.mandal, 40) + ', ' + clean_(b.district, 40) +
@@ -142,9 +152,11 @@ function gdo_(b) {   // returns a response object, or null when the action is no
     s.getRange(r._row, COLS.indexOf('status') + 1).setValue(st); s.getRange(r._row, COLS.indexOf('note') + 1).setValue(clean_(b.note, 300) + ' · ' + u.email);
     return { ok: true, status: st };
   }
-  if (b.action === 'greps') return { ok: true, items: grows_().reverse().map(r => { delete r.sub; return r; }) };
+  if (b.action === 'greps') return { ok: true, items: grows_().reverse().map(r => { delete r.sub; r.device = r.device ? 1 : 0; return r; }) };
   if (b.action === 'gsetrep') {
     const r = grows_().find(x => x.email === String(b.email || '').toLowerCase()); if (!r) return { ok: false, error: 'missing' };
+    if (b.status === 'resetdevice') { greps_().getRange(r._row, GCOLS.indexOf('device') + 1).setValue('');
+      greps_().getRange(r._row, GCOLS.indexOf('note') + 1).setValue(now_() + ' · phone reset · ' + u.email); return { ok: true, status: r.status, reset: true }; }
     const st = ['active', 'stopped', 'rejected'].indexOf(b.status) >= 0 ? b.status : 'pending';
     greps_().getRange(r._row, GCOLS.indexOf('status') + 1).setValue(st); greps_().getRange(r._row, GCOLS.indexOf('note') + 1).setValue(now_() + ' · ' + u.email);
     return { ok: true, status: st };
