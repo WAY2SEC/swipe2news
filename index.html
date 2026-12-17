@@ -29,7 +29,7 @@ addEventListener('error',function(e){if(e&&e.message&&e.message!=='Script error.
 addEventListener('unhandledrejection',function(e){var r=e&&e.reason;errs.push('async: '+(r&&(r.message||r)));});
 setTimeout(box,12000);setTimeout(box,25000);})();
 </script>
-<script>/* S2N edition: India and Nigeria readers each see only their own news (owner 27 Nov 2026). Anyone in Nigeria gets Nigeria, everyone else India. Owner: ?admin=both (off: ?admin=off) – also gives this page its own home-screen app. */(function(){try{var P='in',ls=localStorage,q=new URLSearchParams(location.search),A='s2n.admin',E='s2n.ed';if(q.get('admin')==='both')ls.setItem(A,'1');if(q.get('admin')==='off')ls.removeItem(A);if(ls.getItem(A)==='1'){var mf=document.querySelector('link[rel=manifest]'),own='/owner/'+(P==='in'?'in':'ng')+'.webmanifest';if(mf)mf.href=own;else document.write('<link rel=manifest href='+own+'>');return;}if(/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent))return;var go=function(c){var u=(P!=='ng'&&c==='NG')?'/ng/'+(q.has('source')?'?source='+encodeURIComponent(q.get('source')):''):(P!=='in'&&c!=='NG')?'/':'';if(u){window.__s2nGo=1;location.replace(u);}};ls.removeItem(E);var ng=function(){go('NG');};var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}if(tz==='Africa/Lagos')return ng();if(tz==='Asia/Kolkata'||tz==='Asia/Calcutta')return go('IN');var g=(ls.getItem('s2n.geo')||'').split('|');if(g[0]&&Date.now()-(+g[1]||0)<3*864e5)return g[0]==='NG'?ng():go(g[0]);fetch('https://get.geojs.io/v1/ip/country.json').then(function(r){return r.json();}).then(function(j){var c=String(j.country||'').toUpperCase();if(c){ls.setItem('s2n.geo',c+'|'+Date.now());if(c==='NG')ng();else go(c);}}).catch(function(){if(P!=='in')location.replace('/');});}catch(e){}})();</script>
+<script>/* S2N edition: India and Nigeria readers each see only their own news (owner 27 Nov 2026). Anyone in Nigeria gets Nigeria, everyone else India. Owner: ?admin=both (off: ?admin=off) – also gives this page its own home-screen app. */(function(){try{var P='in',ls=localStorage,q=new URLSearchParams(location.search),A='s2n.admin',E='s2n.ed';if(q.get('admin')==='both')ls.setItem(A,'1');if(q.get('admin')==='off')ls.removeItem(A);if(ls.getItem(A)==='1'){var mf=document.querySelector('link[rel=manifest]'),own='/owner/'+(P==='in'?'in':'ng')+'.webmanifest';if(mf)mf.href=own;else document.write('<link rel=manifest href='+own+'>');return;}if(/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent))return;var go=function(c){var u=(P!=='ng'&&c==='NG')?'/ng/'+(q.has('source')?'?source='+encodeURIComponent(q.get('source')):''):(P!=='in'&&c!=='NG')?'/':'';if(u){window.__s2nGo=1;location.replace(u);}};var sv=ls.getItem(E);if(sv==='ng'||sv==='in')return go(sv==='ng'?'NG':'IN');go=function(c){window.__s2nGuess=c;try{window.dispatchEvent(new Event('s2nguess'))}catch(e){}};var ng=function(){go('NG');};var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}if(tz==='Africa/Lagos')return ng();if(tz==='Asia/Kolkata'||tz==='Asia/Calcutta')return go('IN');var g=(ls.getItem('s2n.geo')||'').split('|');if(g[0]&&Date.now()-(+g[1]||0)<3*864e5)return g[0]==='NG'?ng():go(g[0]);fetch('https://get.geojs.io/v1/ip/country.json').then(function(r){return r.json();}).then(function(j){var c=String(j.country||'').toUpperCase();if(c){ls.setItem('s2n.geo',c+'|'+Date.now());if(c==='NG')ng();else go(c);}}).catch(function(){});}catch(e){}})();</script>
 <script>
 /* 5:30–9:00 am India time: everyone opening swipe2news.com (website or installed app) gets the Morning Briefing first, once per visit.
    Other times: phones and the installed app open the swipe cards; laptops and desktops get the news website. */
@@ -38,6 +38,7 @@ setTimeout(box,12000);setTimeout(box,25000);})();
  if(window.__s2nGo)return; // Nigerian reader: the edition guard above is moving them to /ng/
  document.documentElement.classList.add('rdr'); // a real reader: show the loading screen, not the search-engine texts stay on this page
  var ist=new Date(Date.now()+(330+new Date().getTimezoneOffset())*60000), mins=ist.getHours()*60+ist.getMinutes();
+ if(!/^(in|ng)$/.test(localStorage.getItem('s2n.ed')||''))return; // owner 17 Dec 2026: country not chosen yet – show the country choice first, not the Morning Briefing
  var plain=!['cards','s','d','dates','saved','jobs','tip','build','l','sharecard','wishes','sec','q','mys','stories'].some(function(k){return q.has(k);});
  var seen=''; try{seen=sessionStorage.getItem('s2n.morningSeen')||'';}catch(e){}
  if(mins>=330&&mins<540&&plain&&seen!==new Date().toDateString()){location.replace('/morning/');return;}
@@ -4767,7 +4768,7 @@ setTimeout(alertInvite, 60000);
   setInterval(upd,15000); setTimeout(upd,1200); setTimeout(upd,4000);
   /* one-time tour for every reader (also existing installs), te/en/hi – owner 15 Dec 2026 */
   function tour(){ try{
-    if(store.get(KTOUR,0)) return; const ob=$('onb'); const busy=(ob&&!ob.hidden&&getComputedStyle(ob).display!=='none'&&ob.getClientRects().length)||(document.querySelector('.lgsv:not([hidden])'))||!$('alertCard').hidden||!$('sheet').hidden||$('mysTour')||(typeof view!=='undefined'&&view!=='home');
+    if(store.get(KTOUR,0)) return; const ob=$('onb'), cp=$('ctyPick'); const busy=(cp&&!cp.hidden)||(ob&&!ob.hidden&&getComputedStyle(ob).display!=='none'&&ob.getClientRects().length)||(document.querySelector('.lgsv:not([hidden])'))||!$('alertCard').hidden||!$('sheet').hidden||$('mysTour')||(typeof view!=='undefined'&&view!=='home');
     if(busy||!list().length){ setTimeout(tour,6000); return; }
     store.set(KTOUR,Date.now()); let k=0; const o=document.createElement('div'); o.className='lgtour'; document.body.appendChild(o);
     const draw=()=>{ const r=ring.getBoundingClientRect(), t=X().t[k], last=k===t.length+0&&false;
@@ -4921,5 +4922,6 @@ setTimeout(alertInvite, 60000);
   document.addEventListener('click',e=>{ const g=e.target.closest('.gal'); if(!g) return; e.stopPropagation(); e.preventDefault(); const r=g.getBoundingClientRect(); step(g,(e.clientX-r.left)<r.width/3?-1:1); g._t=Date.now(); },true);
   setInterval(()=>{ document.querySelectorAll('.gal').forEach(g=>{ const r=g.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight||r.right<0||r.left>innerWidth) return; if(Date.now()-(g._t||0)<6000) return; step(g,1); }); },3000);
 })();
-</script></body>
+</script><script src="/country.js?v=20261217a" defer></script>
+</body>
 </html>
