@@ -335,3 +335,4 @@ Use ONLY when the story is about that one party's own action (joins, quits, wins
 
 ## w/ – world cities (world news datelined there)
 - w/barcelona · w/beijing · w/cairo · w/cape-town · w/dubai · w/istanbul · w/lagos · w/london · w/moscow · w/new-york · w/paris · w/petra · w/rio-de-janeiro · w/rome · w/singapore · w/sydney · w/tokyo · w/venice
+- Export / import (owner 17 Dec 2026, AI, Indian flag cropped out, automatic when the headline says export/import/port/shipment): sugar → e/sugar-port-1 … -6 (rotate) · rice → e/rice-export-port · edible/palm oil → e/edible-oil-port · wheat/grain → e/grain-export-port · bottled water → e/bottled-water-port · other trade → e/trade-port-goods. Never on crime/seizure/smuggling/death stories.

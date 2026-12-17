@@ -1270,4 +1270,22 @@ if(typeof window!=='undefined'){ window.artDisc=artDisc; window.artAssignDay=art
     return a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
 
+/* owner 17 Dec 2026: export/import pictures (AI, flag-free) – only when the headline is about trade/ports; picked by story, rotating */
+(function(){ const _ap=artPlan;
+  const TRADE=/ఎగుమతి|దిగుమతి|ఎగుమతుల|దిగుమతుల|ఓడరేవు|పోర్టు|షిప్‌?మెంట్|\bexports?\b|\bimports?\b|exported|imported|shipments?|\bports?\b|निर्यात|आयात|बंदरगाह/i;
+  const SAD=/హత్య|మృత|మరణ|ప్రమాద|ఆత్మహత్య|అరెస్ట్|స్మగ్లింగ్|murder|death|died|accident|suicide|arrest|smuggl|seiz/i;
+  const G=[[/చక్కెర|పంచదార|\bsugar\b|चीनी/i,['e/sugar-port-1','e/sugar-port-2','e/sugar-port-3','e/sugar-port-4','e/sugar-port-5','e/sugar-port-6']],
+    [/బియ్యం|\brice\b|basmati|चावल/i,['e/rice-export-port']],
+    [/వంట\s?నూనె|పామాయిల్|ఆయిల్\s?పామ్|edible\s?oil|palm\s?oil|sunflower\s?oil|soya?\s?oil|खाद्य\s?तेल/i,['e/edible-oil-port']],
+    [/గోధుమ|ధాన్యం|ధాన్యాల|\bwheat\b|\bgrains?\b|गेहूं|अनाज/i,['e/grain-export-port']],
+    [/(?:మంచి)?నీళ్ల\s?సీసా|వాటర్\s?బాటిల్|bottled\s?water|packaged\s?(?:drinking\s?)?water|mineral\s?water/i,['e/bottled-water-port']]];
+  const hsh=t=>{ let h=0; for(const c of String(t||'')) h=(h*31+c.charCodeAt(0))|0; return Math.abs(h); };
+  artPlan=function(s){ const a=_ap(s); if(!s) return a; if(a&&a.bg&&/^e\/(photo-|logo-|party-)/.test(a.bg)) return a;
+    const t=[s.h,s.statl,(s.en&&s.en.h)||''].join(' ').replace(/‌|‍/g,'');
+    if(SAD.test(t)||!TRADE.test(t)) return a;
+    for(const [rx,l] of G) if(rx.test(t)) return {m:'land',bg:l[hsh(s.h)%l.length]};
+    if(!a||a.m==='logo'||!a.bg) return {m:'land',bg:'e/trade-port-goods'};
+    return a; };
+  if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
 (function(){ const _ap=artPlan; artPlan=function(s){ if(s&&s.noart) return {m:'logo'}; return _ap(s); }; if(typeof window!=='undefined') window.artPlan=artPlan; })();
