@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T06:05:00+05:30",
+ "cutoff": "2026-12-17T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T21:05:00+05:30/2026-12-13T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 4,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "21:35 run left no state, so window started at 21:05 cutoff. Lookback from 13:05 IST 13 Dec. Feeds 21:17 IST (74/75 ok). add_repo tool not available; used existing clone. Published 4: No new Nipah cases, 75 samples negative (Telangana Today 21:25 + IND Today; confirmed), Skyroot one-launch-a-week target (TT/IANS 19:52; single), JNTU-Raidurgam BRTS Rs 3.5 cr safety works (TT 18:31; single, claim), Hyderabad Runners 1,794 shoes for govt schools (TT 19:35; single). Single source sensitive not published: Mangalhat steroid/mephentermine sale arrests (TT read; Siasat not opened), Nellore Jonnavada tractor-scooter crash 3 dead (10TV read; The Hindu not opened, Eenadu robots), Mancherial courier-franchise fraud arrest (TT only), Jadcherla MLA vs R&B minister (TT only, party politics). Not opened (WebFetch permission not granted): The Hindu Nellore crash, Nipah 99% negative, Nizamabad sports land, Stone Fest granite; Siasat mephentermine; TT World Cup tickets. Old: Nagole minor car crash (TT 12 Dec 08:18). build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T22:05:00+05:30/2026-12-13T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 05:05-06:05 (05:35 run did not save state). Lookback from 21:05 IST 16 Dec. Feeds 05:19 IST, 75/75 ok. add_repo not available; used existing clone. Feed URLs not returned by WebSearch were refused by fetch, and search mostly surfaced old articles. Published 3: Nipah 36 samples negative (Telangana Today 21:15 + ThePrint/PTI + DC; sensitive), Bandi Sanjay orders NHM recruitment probe (Hans 22:26 + DC; claim, sensitive), HC on AI-made revenue orders, Jangaon Collector to appear Dec 17 (DC 22:22). Skipped old: Cyclone Arnab/Murasu items (Oct articles), SC AP SEC candidate list (Oct). Duplicates: KTR poaching claim (Banswada speech covered), TGSRTC merger panel, Old City deed fraud. Not opened: Salar Jung gallery (Siasat), EPFO drive, AP bonded labour, KTR-Revanth (Hindu), Canada-Iran, Google settlement - direct feed links refused. index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-17T06:05:00+05:30/2026-12-17T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 6,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 06:05-07:05 (06:35 run did not save state). Lookback from 22:05 IST 16 Dec. Feeds 06:21 IST, 75/75 ok. add_repo not available; used existing clone. Published 6: Harish Rao on Godavari-Cauvery link (DC+Hans; claim, sensitive), Seethakka Rs14,000/acre fodder aid (NT, single), Satheesh Reddy AIAA Fellow (IANS+AJ+NationPress), WOFA Vizag opened by Nirmala/Naidu (Hans+DC), tanker sunk off Djibouti, 4 missing (Al Jazeera+gCaptain+MarEx; sensitive), Israel advances 3,104 West Bank homes (Reuters, single). Duplicates: Jagtial toddy 18 mandals (toddy easing covered 15 Dec), Assembly from Dec 21 (Governor summons covered). Skipped: Tirumala Tiruppavai (only 2016 TTD page found), AP CID Rs7cr job fraud (no 2nd established outlet; sensitive single source). Not opened/not tried: Almatti AP objection (Eenadu only), 886 AP municipal posts (AJ), Karimnagar AYUSH hub, crop loan moratorium (DC) - left for next run. index/lang/sitemap edits reverted."
   }
  ],
  "seen": [
@@ -6293,6 +6293,51 @@
    "url": "https://www.thehansindia.com/news/cities/hyderabad/committee-soon-to-study-tgsrtc-merger-process-1152338",
    "d": "2026-12-17",
    "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/harish-rao-says-godavari-cauvery-link-puts-telanganas-water-rights-at-risk-2014706",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/elangana-offers-%E2%82%B914000-per-acre-to-farmers-switching-from-paddy-to-fodder-cultivation-godavari-pushkaralu-works-reviewed-2586116",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehawk.in/news/states-and-uts/telangana/telangana-andhra-pradesh-cms-congratulate-satheesh-reddy-on-rare-honour",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/india-will-emerge-as-global-hub-for-financial-services-nirmala-1152370",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.yahoo.com/news/world/articles/israel-approves-advancement-settlement-plans-201610977.html",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://andhrajyothy.com/2026/telangana/karimnagar/jagtial-permission-granted-for-the-sale-of-toddy-across-18-mandals-1586290.html",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://the420.in/andhra-pradesh-cid-launches-hunt-in-%e2%82%b97-crore-job-fraud-racket-two-arrested/",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.tirumala.org/tiruppavai-to-replace-suprabhatam-from-dec-17-3/",
+   "d": "2026-12-17",
+   "w": "skipped"
   }
  ]
 }
