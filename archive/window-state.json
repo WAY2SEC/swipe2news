@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T20:35:00+05:30",
+ "cutoff": "2026-12-17T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T18:35:00+05:30/2026-12-14T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 1,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST 14 Dec. Feeds 18:48 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: TG 2027-28 Budget guidelines, proposals by Dec 28 (Telangana Today 18:02), Centre praises TG anti-drug campus strategy (Telangana Today 18:34 + NewsMeter 16:55). Updated + corrected Oman ship card with Embassy confirmation (IANS 17:39 + Gulf News + Siasat): attack on Dec 13 not Monday, 11 crew all Indian. Not opened (typed URLs refused, search gave no match): NTR dist tractor-scooty crash (feed group mixed different accidents), The Hindu winter-chill and 1,632 pedestrian deaths, Nadendla rice millers (Vaartha), Kandukur gold theft (AP7AM). Skipped: Srisailam Shiva Deeksha viramana (Hans 13 Dec 05:42, before lookback). District searches (Nalgonda, Karimnagar, Guntur) gave tag pages only. index/lang/sitemap.xml from build_previews reverted."
-  },
   {
    "window": "2026-12-14T19:05:00+05:30/2026-12-14T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 11,
    "review": 0,
    "gaps": "Lookback from 12:05 IST. Feeds 20:12 IST, 77/77 ok. add_repo not available; used existing clone. Published 7: Harish Rao open letter to Speaker (DC 19:41 + TT 17:08 + South First, claim), Revanth: 8 kinds of global universities (V6 19:03, claim), Bharat Gaurav 7-Jyotirlinga train from Secunderabad (NT 19:26 + HMTV 19:42), Komuravelli Mallanna kalyanam Jan 3 review (HMTV 18:50 + Disha), Sircilla El Nino dry-land crops (HMTV 19:02), Dubbaka Balaji Rs 4 cr gold crowns (HMTV 17:14), Peddapalli land re-survey 50 acres/day (Andhra Prabha 14:19). Single source sensitive (not published): Damodar ART Act licence warning in egg-racket probe (Andhra Jyothy 19:11 only, names firm/accused counts). Old/before lookback: TG SSC colour photos (TT 16 Dec 19:37), AP rice price caps cut (Hans 16 Dec / DC 15 Dec), NH-44 MLFF barrier-free tolls (13-16 Dec), Kakani Somasila stir (15 Dec), AP PG spot admissions (8 Dec), natural dye fest (Dec 2025), rare earth magnet plant (15 Dec). Skipped: Moderna/Merck bladder vaccine (only aggregator/AI-drafted pages), Telangana cold Dec 19 (dup of 19:05 fog story), lorry kills 44 sheep (dup 13:05). Not found: TG nursing posts opened to men, Governor Sandralabodu lift irrigation, GVMC Velampeta deadline (only aggregator copies), Visakha Economic Region 20 lakh jobs, Hyderabad Instamart ₹72,053 tip (only aggregator)."
+  },
+  {
+   "window": "2026-12-17T20:35:00+05:30/2026-12-17T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 12:35 IST. Feeds 21:04 IST, 77/77 ok. add_repo not available; used existing clone. Published 2 (both late-found): Revanth invites Maryland delegation to invest (The Hawk/IANS 20:14 + NewsMeter 20:56), India to import 2-3 mn t sugar (Deccan Herald 19:42 + ThePrint/PTI). Single source sensitive (not published): YSRCP disputes AP 15.7% growth projection (The News Mill/ANI inputs only). Duplicates: Revanth IAS valedictory remarks (same event as 20:35 global varsities card), Cyberabad annual crime/cybercrime report (13:35 card), T-Hub innovators (16 Dec), Zelenskyy-Modi invite (20:05 card). Old: Polavaram tunnel lining wall (event 15-16 Dec; ThePrint/NT). Not opened (direct Hindu links refused, no search hit): HC sets aside Jangaon Collector AI orders (Hindu 20:24; only aggregator copy found), Kakinada green molecules to Japan 2029, Vizag kho-kho Dec 20-21, Governor Sandralabodu lift irrigation. Not found: TG nursing posts for men, Lokesh VER 20 lakh jobs, Solara Rs 225 cr. District searches Nalgonda, Srikakulam, Nellore, Medak/Sangareddy: tag/old pages only."
   }
  ],
  "seen": [
@@ -7428,6 +7428,41 @@
    "url": "https://stockanalysis.com/news/moderna-merck-cancer-vaccine-bladder-cancer-trial/",
    "d": "2026-12-17",
    "w": "skip"
+  },
+  {
+   "url": "https://www.thehawk.in/news/states-and-uts/telangana/revanth-reddy-invites-maryland-to-invest-in-telangana",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/nation/from-global-knowledge-hub-to-china-plus-one-telangana-makes-its-pitch-to-maryland-781499",
+   "d": "2026-12-17",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanherald.com/business/india-to-import-2-3-million-tonnes-of-sugar-amid-production-shortfall-4258254",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/economy/india-to-import-2-3mn-ton-sugar-in-2026-27-to-meet-demand-prices-may-ease-further-food-secy/3129621/",
+   "d": "2026-12-17",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/ysrcp-disputes-andhra-govts-2026-27-growth-rate-projection/",
+   "d": "2026-12-17",
+   "w": "single-source"
+  },
+  {
+   "url": "https://theprint.in/india/governance/main-dam-structure-completely-safe-says-naidu-govt-after-polavaram-project-lining-wall-collapse/3128332/",
+   "d": "2026-12-17",
+   "w": "old"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/polavaram-retaining-wall-collapses-again-water-floods-right-canal-approach-tunnel-2584613",
+   "d": "2026-12-17",
+   "w": "old"
   }
  ]
 }
