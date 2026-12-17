@@ -1,7 +1,6 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 108 to fix · 0 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (1 older ones stay in archive/) so phones load it fast
+## news.json: 60 stories · 106 to fix · 0 to look at · 0 fixed automatically
 - ERROR: #1 "వేతనం హామీపై ఆశా వర్కర్ల సంబరం": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #1 "వేతనం హామీపై ఆశా వర్కర్ల సంబరం": en headline "ASHA workers hail pay promise" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #1 "వేతనం హామీపై ఆశా వర్కర్ల సంబరం": hi headline "वेतन वादे पर आशा वर्करों का जश्न" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -108,8 +107,6 @@
 - ERROR: #58 "కొత్త మున్సిపాలిటీలకు 886 పోస్టులు": en headline "886 posts for new civic bodies" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #59 "ఆహార తనిఖీలు మూడింతలు": hi headline "तेलंगाना में खाद्य जांच तिगुनी" is too long for ONE line (330px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #60 "ఎప్‌స్టీన్ బిల్లుకు ట్రంప్ వీటో": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "సర్కారు బడుల కోసం కొత్త ట్రస్ట్": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "సర్కారు బడుల కోసం కొత్త ట్రస్ట్": en headline "New trust for TG govt schools" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 1 story(ies), e.g. "జేఎన్‌టీయూలో సోలార్ ప్లాంట్". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
