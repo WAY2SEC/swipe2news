@@ -4508,7 +4508,8 @@ $('closeDates').onclick=()=>{ $('dateSheet').hidden=true; };
 let BASE=[], EXTRA=new Map(), loadingMore=false;
 function mergeAll(){
   const seen=new Set(), out=[];
-  const add=s=>{ const k=keyOf(s); if(seen.has(k)) return; seen.add(k); out.push(s); };
+  const hk=s=>'h:'+String(s.h||'').replace(/[\s\u200c\u200d.,:!?'"‘’“”–—-]/g,'').toLowerCase();   /* owner 17 Dec 2026: the same story posted again on another day (other source link) is shown only once */
+  const add=s=>{ const k=keyOf(s), h=hk(s); if(seen.has(k)||(s.h&&seen.has(h))) return; seen.add(k); if(s.h) seen.add(h); out.push(s); };
   BASE.forEach(add);
   [...EXTRA.keys()].sort().reverse().forEach(iso=>EXTRA.get(iso).forEach(add));
   NEWS.stories=out;
