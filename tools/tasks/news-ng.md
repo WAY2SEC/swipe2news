@@ -25,6 +25,10 @@ duplicates, Mixed approval for sensitive news, neutrality, pictures, corrections
   then stories carried by several outlets (`n` ≥ 2), then useful single-outlet news from established outlets.
 - Mix: politics/government, business, money and the naira, Lagos and other states, security, sports, plus 1–3 big
   world or Africa stories that matter to Nigerians.
+- **Business tab (owner, 17 Dec 2026):** every run includes at least 6 business stories when the feeds have them: stock
+  market (NGX, NASD, market value), naira and FX, CBN and banks, bonds/sukuk/T-bills, oil and gas, fuel and diesel prices,
+  trade and exports, company results and deals, SMEs and start-ups. Give them `sec: ["business"]` and put the market words
+  in the headline (e.g. "NGX", "naira", "shares", "bank") so the app's Business tab picks them up. Same own-words rules.
 - Skip: celebrity gossip, rumours, single-source accusations, sponsored posts, horoscopes, graphic crime detail.
 - Politics: report what each side did or said, neutrally. Campaign rallies only when there is real news in them.
 
