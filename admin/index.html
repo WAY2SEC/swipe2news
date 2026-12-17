@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Swipe2News అడ్మిన్</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#4A0E3F"><link rel="icon" href="/favicon-48.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Noto+Sans+Telugu:wght@500;700;800&display=swap">
+<style>
+:root{--plum:#4A0E3F;--deep:#2A0A24;--apr:#F5A23A;--ink:#222;--mu:#6B5A66;--line:#E7DCE2;--ok:#0E7A3E;--no:#B3261E;--f:Outfit,'Noto Sans Telugu',sans-serif}
+*{box-sizing:border-box}html,body{margin:0;background:#FFFDF9;color:var(--ink);font-family:var(--f)}
+.top{display:flex;align-items:center;gap:10px;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;background:#fff;border-bottom:1px solid #F0E6EA;position:sticky;top:0;z-index:5}
+.top a{display:flex;align-items:center;gap:9px;text-decoration:none}.top img{width:34px;height:34px;border-radius:9px}.top b{font:800 19px Outfit;color:var(--plum)}.top b i{color:var(--apr);font-style:normal}
+.top .tag{margin-left:auto;font:800 11px Outfit;letter-spacing:.08em;padding:5px 9px;border-radius:7px;color:#fff;background:var(--plum)}
+.top button{border:0;background:none;color:var(--plum);font:800 13px var(--f);min-height:40px;cursor:pointer}
+main{max-width:640px;margin:0 auto;padding:12px 14px 48px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 12px;position:sticky;top:59px;background:#FFFDF9;z-index:4}
+.tabs button{flex:none;border:0;padding:9px 13px;border-radius:999px;font:800 13.5px var(--f);background:#F3EAEE;color:var(--plum);cursor:pointer;min-height:40px}.tabs button.on{background:var(--plum);color:#fff}
+.q{background:#fff;border-radius:18px;box-shadow:0 2px 10px rgba(74,14,63,.1);overflow:hidden;margin-bottom:12px}
+.q .ph{display:block;width:100%;max-height:260px;object-fit:cover;background:#F3EAEE}
+.q .qb{padding:12px 14px}.q .qm{font-size:12.5px;color:var(--mu);font-weight:700;line-height:1.5}.q h3{margin:6px 0;font-size:17px;line-height:1.35}
+.q p{margin:0;font-size:14px;line-height:1.6;color:#3A2A34;white-space:pre-wrap}
+.q .more{border:0;background:none;color:var(--plum);font:800 13px var(--f);padding:6px 0;cursor:pointer}
+.acts{display:flex;gap:8px;margin-top:12px}.acts button{flex:1;border:0;padding:12px 6px;border-radius:12px;font:800 14.5px var(--f);cursor:pointer;min-height:48px}
+.ap{background:var(--ok);color:#fff}.rj{background:#FDECEC;color:var(--no)}.gh{background:#F3EAEE;color:var(--plum)}
+textarea{width:100%;margin-top:10px;font:600 14px/1.45 var(--f);border:1.5px solid var(--line);border-radius:12px;padding:10px}
+.badge{display:inline-block;font:800 11px var(--f);padding:3px 8px;border-radius:6px}.b-p{background:#FFF1DC;color:#9A5B00}.b-ok{background:#E3F5EA;color:var(--ok)}.b-no{background:#FDECEC;color:var(--no)}
+.rq{display:flex;align-items:center;flex-wrap:wrap;gap:10px;background:#fff;border-radius:16px;padding:12px;margin-bottom:10px;box-shadow:0 1px 6px rgba(74,14,63,.08);font-size:14px}
+.rq .av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--apr);color:var(--deep);display:grid;place-items:center;font:800 16px Outfit}
+.rq .ri{flex:1 1 180px;min-width:0}.rq .ri b{display:block}.rq .ri small{display:block;color:var(--mu);line-height:1.45;word-break:break-word}
+.rq .bt{display:flex;gap:6px;flex-wrap:wrap}.rq .bt a,.rq .bt button{border:0;border-radius:10px;padding:9px 11px;font:800 13px var(--f);cursor:pointer;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.card{background:#fff;border-radius:18px;box-shadow:0 2px 10px rgba(74,14,63,.08);padding:18px;display:grid;gap:12px;text-align:center}
+.gbox{display:flex;justify-content:center;min-height:48px}
+.mu{color:var(--mu);font-size:13.5px;line-height:1.55;margin:0}
+.msg{border-radius:12px;padding:12px 14px;font-weight:800;font-size:14px;line-height:1.55}.msg.ok{background:#E6F4EA;color:var(--ok)}.msg.err{background:#FDECEC;color:var(--no)}
+.toast{position:fixed;left:14px;right:14px;bottom:calc(18px + env(safe-area-inset-bottom));max-width:520px;margin:0 auto;background:var(--ok);color:#fff;border-radius:14px;padding:13px 15px;font-weight:800;font-size:14px;box-shadow:0 10px 26px rgba(0,0,0,.3);z-index:9}
+.empty{text-align:center;color:var(--mu);padding:30px 10px}
+h2{font-size:16px;color:var(--plum);margin:14px 2px 8px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="top"><a href="/"><img src="/art/logo.svg" alt=""><b>swipe2news<i>.</i></b></a><span class="tag">ADMIN</span><button type="button" id="out" hidden>లాగ్ అవుట్</button></header>
+<main>
+  <section class="card" id="vIn" hidden>
+    <b style="font-size:20px;color:var(--plum)">🛡️ అడ్మిన్ లాగిన్</b>
+    <p class="mu">Swipe2News అడ్మిన్లు, ఎడిటర్లు మాత్రమే. మీ Gmail తో లాగిన్ అవ్వండి.</p>
+    <div class="gbox" id="gBtn"></div>
+    <div class="msg err" id="inErr" hidden></div>
+  </section>
+  <section id="vApp" hidden>
+    <div class="tabs" id="tabs">
+      <button type="button" data-t="new" class="on">కొత్తవి <span id="nNew"></span></button>
+      <button type="button" data-t="ok">ఆమోదించినవి</button>
+      <button type="button" data-t="no">తిరస్కరించినవి</button>
+      <button type="button" data-t="reps">రిపోర్టర్లు <span id="nReps"></span></button>
+    </div>
+    <div id="list"></div>
+  </section>
+</main>
+<div class="toast" id="toast" hidden></div>
+<script src="/reporter/config.js"></script>
+<script src="/reporter/glogin.js"></script>
+<script>
+const $=id=>document.getElementById(id), esc=s=>String(s==null?'':s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+let ITEMS=[], REPS=[], TAB='new';
+function toast(m,bad){ const t=$('toast'); t.textContent=m; t.style.background=bad?'#B3261E':'#0E7A3E'; t.hidden=false; clearTimeout(toast._t); toast._t=setTimeout(()=>t.hidden=true,3500); }
+async function start(){
+  const r=await G.call({action:'gme'});
+  if(!r.ok){ if(r.error==='login'){ G.signOut(); show('in'); return; } show('in'); $('inErr').textContent=r.error==='setup'?'కొత్త న్యూస్‌రూమ్ స్క్రిప్ట్ ఇంకా డిప్లాయ్ కాలేదు.':'ఇంటర్నెట్ సమస్య – మళ్లీ ప్రయత్నించండి.'; $('inErr').hidden=false; return; }
+  if(!r.admin){ try{ localStorage.removeItem('s2n.admin'); }catch(e){} show('in'); $('inErr').textContent='ఈ Gmail ('+r.email+') కి అడ్మిన్ అనుమతి లేదు.'; $('inErr').hidden=false; return; }
+  try{ localStorage.setItem('s2n.admin','1'); }catch(e){}
+  show('app'); await refresh(); }
+function show(v){ $('vIn').hidden=v!=='in'; $('vApp').hidden=v!=='app'; $('out').hidden=v!=='app'; if(v==='in') G.button($('gBtn')); }
+async function refresh(){ $('list').innerHTML='<div class="empty">లోడ్ అవుతోంది…</div>';
+  const [a,b]=await Promise.all([G.call({action:'glist'}),G.call({action:'greps'})]);
+  ITEMS=a.ok?a.items:[]; REPS=b.ok?b.items:[];
+  const nn=ITEMS.filter(x=>x.status==='pending').length, nr=REPS.filter(x=>x.status==='pending').length;
+  $('nNew').textContent=nn?nn:''; $('nReps').textContent=nr?nr:''; draw(); }
+function draw(){
+  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===TAB));
+  if(TAB==='reps') return drawReps();
+  const L=ITEMS.filter(x=>TAB==='new'?x.status==='pending':TAB==='ok'?(x.status==='approved'||x.status==='published'):x.status==='rejected');
+  $('list').innerHTML=L.length?L.map(card).join(''):'<div class="empty">ఇక్కడ ఏమీ లేవు ✓</div>';
+  L.forEach(x=>{ if(x.photo) G.call({action:'gphoto',id:x.id}).then(r=>{ const im=document.querySelector(`img[data-id="${x.id}"]`); if(r.ok&&im){ im.src=r.data; im.hidden=false; } }); }); }
+function card(x){
+  const st=x.status==='published'?['b-ok','✓ యాప్‌లో ఉంది']:x.status==='approved'?['b-ok','✓ ఆమోదించారు – తర్వాతి రన్‌లో యాప్‌లో']:x.status==='rejected'?['b-no','✕ తిరస్కరించారు']:['b-p','⏳ కొత్తది'];
+  const long=String(x.text||'').length>260;
+  return `<article class="q" data-id="${esc(x.id)}"><img class="ph" data-id="${esc(x.id)}" alt="" hidden>
+  <div class="qb"><span class="badge ${st[0]}">${st[1]}</span><div class="qm">${esc(x.reporter)} · ${esc(x.district)} · ${esc(x.place)} · ${esc(x.time)}${x.photo?' · 📷':''}${x.video?' · 🎬':''}${x.pin==='G'?'':' · PIN'}</div>
+  <h3>${esc(x.headline||String(x.text||'').slice(0,80))}</h3><p class="tx" data-full="${long?1:0}">${esc(long?String(x.text).slice(0,260)+'…':x.text)}</p>${long?'<button type="button" class="more">పూర్తిగా చదవండి ⌄</button>':''}
+  ${x.video?`<div class="acts"><button type="button" class="gh vid">🎬 వీడియో చూడండి</button></div>`:''}
+  ${x.link?`<p class="mu" style="margin-top:8px"><a href="${esc(x.link)}">ప్రచురించిన లింక్ ›</a></p>`:''}
+  ${x.status==='pending'?`<textarea placeholder="ఎడిటర్ నోట్ (ఐచ్ఛికం) – ఉదా: హెడ్‌లైన్ మార్చండి / ఎందుకు తిరస్కరించారు" maxlength="300"></textarea>
+  <div class="acts"><button type="button" class="ap">✓ ఆమోదించి పోస్ట్</button><button type="button" class="rj">✕ తిరస్కరించు</button></div>`:''}
+  ${x.status==='rejected'?`<div class="acts"><button type="button" class="gh undo">↩ మళ్లీ ఆమోదించు</button></div>`:''}</div></article>`; }
+function drawReps(){
+  const P=REPS.filter(r=>r.status==='pending'), A=REPS.filter(r=>r.status==='active'), S=REPS.filter(r=>r.status==='stopped'||r.status==='rejected');
+  const row=(r,btns)=>{ const ph=String(r.phone||'').replace(/^'/,''), wa=ph.replace(/\D/g,''), wn=wa.length===10?'91'+wa:wa;
+    return `<div class="rq" data-e="${esc(r.email)}"><span class="av">${esc((r.name||'?')[0])}</span><span class="ri"><b>${esc(r.name)}</b><small>📧 ${esc(r.email)}<br>📞 ${esc(ph)} · 📍 ${esc([r.village,r.mandal,r.district].filter(Boolean).join(', '))}${r.about?'<br>'+esc(r.about):''}<br>${esc(r.time)}</small></span>
+    <span class="bt"><a class="gh" href="tel:${esc(ph)}">📞</a><a class="gh" href="https://wa.me/${esc(wn)}" target="_blank" rel="noopener" style="background:#25D366;color:#fff">WhatsApp</a>${btns}</span></div>`; };
+  $('list').innerHTML=`<h2>కొత్త అభ్యర్థనలు (${P.length})</h2>`+(P.map(r=>row(r,'<button type="button" class="ap" data-s="active">ఆమోదించు</button><button type="button" class="rj" data-s="rejected">వద్దు</button>')).join('')||'<div class="empty">కొత్త అభ్యర్థనలు లేవు</div>')
+    +`<h2>రిపోర్టర్లు (${A.length})</h2>`+(A.map(r=>row(r,'<button type="button" class="rj" data-s="stopped">ఆపు</button>')).join('')||'<div class="empty">ఇంకా లేరు</div>')
+    +(S.length?`<h2>ఆపివేసినవారు (${S.length})</h2>`+S.map(r=>row(r,'<button type="button" class="ap" data-s="active">మళ్లీ అనుమతించు</button>')).join(''):''); }
+$('tabs').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; TAB=b.dataset.t; draw(); });
+$('list').addEventListener('click',async e=>{
+  const q=e.target.closest('.q'), rq=e.target.closest('.rq');
+  if(q&&e.target.closest('.more')){ const x=ITEMS.find(i=>i.id===q.dataset.id); q.querySelector('.tx').textContent=x.text; e.target.remove(); return; }
+  if(q&&e.target.closest('.vid')){ const r=await G.call({action:'gvideo',id:q.dataset.id}); if(r.ok) window.open(r.url,'_blank','noopener'); else toast('వీడియో తెరవలేకపోయాం',1); return; }
+  if(q&&(e.target.closest('.ap')||e.target.closest('.rj')||e.target.closest('.undo'))){
+    const ok=!e.target.closest('.rj'), note=(q.querySelector('textarea')||{}).value||''; const b=e.target.closest('button'); b.disabled=true;
+    const r=await G.call({action:'gdecide',id:q.dataset.id,decision:ok?'approve':'reject',note});
+    if(r.ok){ const x=ITEMS.find(i=>i.id===q.dataset.id); x.status=r.status; toast(ok?'✓ ఆమోదించారు – తర్వాతి పబ్లిషింగ్ రన్‌లో యాప్‌లో వస్తుంది':'✕ తిరస్కరించారు – రిపోర్టర్‌కు కారణం కనిపిస్తుంది'); draw(); $('nNew').textContent=ITEMS.filter(x=>x.status==='pending').length||''; }
+    else { b.disabled=false; toast('కుదరలేదు – మళ్లీ ప్రయత్నించండి',1); } return; }
+  if(rq&&e.target.closest('button[data-s]')){ const s=e.target.closest('button').dataset.s; const r=await G.call({action:'gsetrep',email:rq.dataset.e,status:s});
+    if(r.ok){ const x=REPS.find(i=>i.email===rq.dataset.e); x.status=r.status; toast(s==='active'?'✓ రిపోర్టర్‌ను ఆమోదించారు':'రిపోర్టర్ ఆపివేశారు'); drawReps(); $('nReps').textContent=REPS.filter(x=>x.status==='pending').length||''; }
+    else toast('కుదరలేదు – మళ్లీ ప్రయత్నించండి',1); }
+});
+$('out').onclick=()=>{ G.signOut(); show('in'); };
+G.init({onSignIn:start, button:$('gBtn')}).then(ok=>{ if(!ok) show('in'); });
+</script>
+</body>
+</html>

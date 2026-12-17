@@ -15,8 +15,8 @@ const FOLDER     = 'Swipe2News reporter photos';
 // no editor click needed. The publishing task still screens each story; a risky one (crime allegation naming someone,
 // death, communal tension, child, graphic photo…) stays "pending" with a 🤖 note for the editor. The editor can still
 // ❌ reject a pending story before the next run. Set to false to go back to editor-only approval.
-const AUTO_APPROVE = true;
-const COLS = ['id','time','pin','reporter','district','place','lat','lng','headline','text','photo','status','note','link'];
+const AUTO_APPROVE = false;   // owner 17 Dec 2026: nothing posts until an admin approves it in the app (Admin portal)
+const COLS = ['id','time','pin','reporter','district','place','lat','lng','headline','text','photo','status','note','link','video','email'];  // video + email added 17 Dec 2026 (Google login)
 // "Review": web news that the news tasks HOLD for the editor (crime allegations, deaths, communal, elections, emergencies,
 // conflicting reports). The editor approves at /editor/ (tab "వెబ్ వార్తలు"); the reporter-stories task publishes approved ones.
 const RCOLS = ['id','time','risk','headline','source','url','story','status','note','link'];
@@ -69,10 +69,95 @@ function reporter_(pin) {
 }
 function clean_(t, n) { return String(t || '').replace(/[<>]/g, '').slice(0, n); }
 
+
+/* ===== Google login for reporters and admins (owner 17 Dec 2026) =====
+   Reporters sign in with Google at https://swipe2news.com/reporter/login.html – their Gmail, name and mobile number are saved
+   in the "GReporters" sheet (private). An admin approves them once. Admins (OWNER_EMAILS + emails in the "Admins" sheet)
+   approve or reject stories at https://swipe2news.com/admin/ ; approved stories go live at the next publishing run.
+   The Google Client ID is public (not a secret). */
+const CLIENT_ID = '302174042806-31pv74kha8e611q51h1d39pu6ha42e5n.apps.googleusercontent.com';
+const OWNER_EMAILS = ['swipe2news@gmail.com'];
+const GCOLS = ['email','name','phone','district','mandal','village','about','status','time','sub','note'];
+function guser_(t) {
+  t = String(t || ''); if (t.length < 100) return null;
+  const c = CacheService.getScriptCache(), k = 'g' + Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, t)).slice(0, 40);
+  const hit = c.get(k); if (hit) return JSON.parse(hit);
+  const r = UrlFetchApp.fetch('https://oauth2.googleapis.com/tokeninfo?id_token=' + encodeURIComponent(t), { muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) return null;
+  const j = JSON.parse(r.getContentText());
+  if (j.aud !== CLIENT_ID || String(j.email_verified) !== 'true' || !/accounts\.google\.com$/.test(String(j.iss))) return null;
+  const u = { email: String(j.email).toLowerCase(), name: String(j.name || ''), sub: String(j.sub || '') };
+  c.put(k, JSON.stringify(u), 600); return u;
+}
+function isAdmin_(e) { if (OWNER_EMAILS.indexOf(e) >= 0) return true; const a = sheet_('Admins'); if (!a) return false;
+  return a.getDataRange().getValues().slice(1).some(r => String(r[0]).trim().toLowerCase() === e); }
+function greps_() { let r = sheet_('GReporters'); if (!r) { r = book_().insertSheet('GReporters'); r.appendRow(GCOLS); r.setFrozenRows(1); } return r; }
+function grows_() { const v = greps_().getDataRange().getValues(); return v.slice(1).map((r, i) => { const o = { _row: i + 2 }; GCOLS.forEach((c, j) => o[c] = String(r[j])); return o; }); }
+function now_() { return Utilities.formatDate(new Date(), 'Asia/Kolkata', 'dd.MM.yyyy HH:mm'); }
+function notify_(subject, body) { try { MailApp.sendEmail(OWNER_EMAILS[0], subject, body); } catch (x) {} }
+function colsOk_() { const s = sheet_('Submissions'); if (s.getLastColumn() < COLS.length) s.getRange(1, 1, 1, COLS.length).setValues([COLS]); }
+function gdo_(b) {   // returns a response object, or null when the action is not a Google-login action
+  if (!/^g(me|join|submit|mine|list|photo|video|decide|reps|setrep)$/.test(String(b.action || ''))) return null;
+  const u = guser_(b.token); if (!u) return { ok: false, error: 'login' };
+  const admin = isAdmin_(u.email), me = grows_().find(r => r.email === u.email);
+  if (b.action === 'gme') return { ok: true, email: u.email, name: u.name, admin: admin,
+    rep: me ? { status: me.status, name: me.name, phone: me.phone, district: me.district, mandal: me.mandal, village: me.village } : null };
+  if (b.action === 'gjoin') {
+    const phone = String(b.phone || '').replace(/[^\d+]/g, '');
+    if (clean_(b.name, 60).length < 3 || !/^\+?\d{10,13}$/.test(phone)) return { ok: false, error: 'details' };
+    const row = [u.email, clean_(b.name, 60), "'" + phone, clean_(b.district, 40), clean_(b.mandal, 40), clean_(b.village, 60), clean_(b.about, 400),
+      me ? me.status : 'pending', me ? me.time : now_(), u.sub, me ? me.note : ''];
+    if (me) greps_().getRange(me._row, 1, 1, GCOLS.length).setValues([row]); else greps_().appendRow(row);
+    if (!me) notify_('🎙️ New Swipe2News reporter request – ' + clean_(b.name, 60),
+      'Name: ' + clean_(b.name, 60) + '\nGmail: ' + u.email + '\nMobile: ' + phone + '\nPlace: ' + clean_(b.village, 60) + ', ' + clean_(b.mandal, 40) + ', ' + clean_(b.district, 40) +
+      '\n\nApprove in the app: https://swipe2news.com/admin/');
+    return { ok: true, status: me ? me.status : 'pending' };
+  }
+  if (b.action === 'gsubmit') {
+    if (!me || me.status !== 'active') return { ok: false, error: me ? me.status : 'notreporter' };
+    const text = clean_(b.text, 3000); if (text.length < 30) return { ok: false, error: 'short' };
+    const id = Utilities.formatDate(new Date(), 'Asia/Kolkata', 'yyMMddHHmmss') + '-' + Math.floor(Math.random() * 900 + 100);
+    let photo = '', video = '';
+    if (b.photo && /^data:image\/jpeg;base64,/.test(b.photo) && b.photo.length < 2800000)
+      photo = folder_().createFile(Utilities.newBlob(Utilities.base64Decode(b.photo.split(',')[1]), 'image/jpeg', id + '.jpg')).getId();
+    if (b.video && /^data:video\/[\w.+-]+;base64,/.test(b.video) && b.video.length < 34000000)
+      video = folder_().createFile(Utilities.newBlob(Utilities.base64Decode(b.video.split(',')[1]), 'video/mp4', id + '.mp4')).getId();
+    colsOk_();
+    sheet_('Submissions').appendRow([id, now_(), 'G', me.name, clean_(b.district, 40) || me.district, clean_(b.place, 80) || me.mandal,
+      Number(b.lat) || '', Number(b.lng) || '', clean_(b.headline, 160), text, photo, 'pending', '', '', video, u.email]);
+    notify_('📰 New story from ' + me.name + ' – ' + (clean_(b.headline, 80) || text.slice(0, 60)), text.slice(0, 600) + '\n\nApprove in the app: https://swipe2news.com/admin/');
+    return { ok: true, id: id, name: me.name };
+  }
+  if (b.action === 'gmine') return { ok: true, items: rows_().filter(r => String(r.email) === u.email).slice(-30).reverse()
+    .map(r => ({ id: r.id, time: r.time, headline: r.headline || String(r.text).slice(0, 80), status: r.status, note: r.note, link: r.link })) };
+  if (!admin) return { ok: false, error: 'admin' };
+  if (b.action === 'glist') return { ok: true, items: rows_().slice(-80).reverse().map(r => Object.assign({}, r, { photo: r.photo ? 1 : 0, video: r.video ? 1 : 0 })) };
+  if (b.action === 'gphoto') { const r = rows_().find(x => x.id === b.id); if (!r || !r.photo) return { ok: false };
+    return { ok: true, data: 'data:image/jpeg;base64,' + Utilities.base64Encode(DriveApp.getFileById(r.photo).getBlob().getBytes()) }; }
+  if (b.action === 'gvideo') { const r = rows_().find(x => x.id === b.id); if (!r || !r.video) return { ok: false };
+    return { ok: true, url: 'https://drive.google.com/file/d/' + r.video + '/view' }; }
+  if (b.action === 'gdecide') {
+    const r = rows_().find(x => x.id === b.id); if (!r) return { ok: false, error: 'missing' };
+    const st = b.decision === 'approve' ? 'approved' : 'rejected', s = sheet_('Submissions');
+    s.getRange(r._row, COLS.indexOf('status') + 1).setValue(st); s.getRange(r._row, COLS.indexOf('note') + 1).setValue(clean_(b.note, 300) + ' · ' + u.email);
+    return { ok: true, status: st };
+  }
+  if (b.action === 'greps') return { ok: true, items: grows_().reverse().map(r => { delete r.sub; return r; }) };
+  if (b.action === 'gsetrep') {
+    const r = grows_().find(x => x.email === String(b.email || '').toLowerCase()); if (!r) return { ok: false, error: 'missing' };
+    const st = ['active', 'stopped', 'rejected'].indexOf(b.status) >= 0 ? b.status : 'pending';
+    greps_().getRange(r._row, GCOLS.indexOf('status') + 1).setValue(st); greps_().getRange(r._row, GCOLS.indexOf('note') + 1).setValue(now_() + ' · ' + u.email);
+    return { ok: true, status: st };
+  }
+  return { ok: false, error: 'not allowed' };
+}
+
 function doPost(e) {
   let b = {}; try { b = JSON.parse(e.postData.contents); } catch (x) { return out_({ ok: false, error: 'bad request' }); }
+  if (/^g(me|mine|list|photo|video|reps)$/.test(String(b.action || ''))) { try { return out_(gdo_(b)); } catch (x) { return out_({ ok: false, error: 'server' }); } }   // read-only: no lock
   const lock = LockService.getScriptLock(); lock.waitLock(20000);
   try {
+    const gr = gdo_(b); if (gr) return out_(gr);
     if (b.action === 'join') {   // new reporter application from https://swipe2news.com/reporter/join.html
       const phone = String(b.phone || '').replace(/\D/g, '');
       if (clean_(b.name, 60).length < 3 || !/^[6-9]\d{9}$/.test(phone) || Number(b.age) < 18) return out_({ ok: false, error: 'details' });
@@ -115,6 +200,10 @@ function doPost(e) {
           (AUTO_APPROVE && r.status === 'pending' && String(r.note || '').indexOf('🤖') !== 0)).map(r => Object.assign({}, r,
         { auto: r.status === 'pending', photo_data: r.photo ? Utilities.base64Encode(DriveApp.getFileById(r.photo).getBlob().getBytes()) : '' }));
       return out_({ ok: true, items: items });
+    }
+    if (b.action === 'video' && b.key === BOT_KEY) {   // the publishing task fetches a reporter's video by story id
+      const r = rows_().find(x => x.id === b.id); if (!r || !r.video) return out_({ ok: false });
+      return out_({ ok: true, data: Utilities.base64Encode(DriveApp.getFileById(r.video).getBlob().getBytes()) });
     }
     if (b.action === 'published' && b.key === BOT_KEY) {
       const r = rows_().find(x => x.id === b.id); if (!r) return out_({ ok: false });

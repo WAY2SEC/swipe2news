@@ -290,6 +290,15 @@
       b.innerHTML = (L === 'te' ? '🌍 దేశం · భాష' : L === 'hi' ? '🌍 देश · भाषा' : '🌍 Country · Language') + '<small>' + (cur ? cur.flag + ' ' + esc(cur.name) : '') + ' ›</small>';
       b.onclick = function (e) { e.preventDefault(); e.stopPropagation(); open(true); };
       host.parentNode.insertBefore(b, host.nextSibling);
+      /* reporter Google login + admin portal (owner 17 Dec 2026). GLOGIN goes true once the new newsroom script is deployed. */
+      var GLOGIN = false; try { GLOGIN = GLOGIN || ls.getItem('s2n.glogin') === '1'; } catch (x) {}
+      if (!GLOGIN || P !== 'in') return;
+      var mk = function (href, ic, t, sub) { var a = document.createElement('a'); a.className = 'ctyRow'; a.href = href; a.style.textDecoration = 'none';
+        a.innerHTML = ic + ' ' + t + '<small>' + sub + ' ›</small>'; return a; };
+      var rep = mk('/reporter/login.html', '🎙️', L === 'en' ? 'Reporter login' : L === 'hi' ? 'रिपोर्टर लॉगिन' : 'రిపోర్టర్ లాగిన్', L === 'en' ? 'Send your village news' : L === 'hi' ? 'गाँव की ख़बर भेजें' : 'మీ ఊరి వార్త పంపండి');
+      b.parentNode.insertBefore(rep, b.nextSibling);
+      var isAdm = false; try { isAdm = ls.getItem('s2n.admin') === '1'; } catch (x) {}
+      if (isAdm) rep.parentNode.insertBefore(mk('/admin/', '🛡️', L === 'en' ? 'Admin' : L === 'hi' ? 'एडमिन' : 'అడ్మిన్', L === 'en' ? 'Approve news' : L === 'hi' ? 'ख़बरें मंज़ूर करें' : 'వార్తలు ఆమోదించండి'), rep.nextSibling);
     }
     new MutationObserver(addRow).observe(document.body, { childList: true, subtree: true });
 
