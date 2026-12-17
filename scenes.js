@@ -1288,4 +1288,11 @@ if(typeof window!=='undefined'){ window.artDisc=artDisc; window.artAssignDay=art
     return a; };
   if(typeof window!=='undefined') window.artPlan=artPlan; })();
 
-(function(){ const _ap=artPlan; artPlan=function(s){ if(s&&s.noart) return {m:'logo'}; return _ap(s); }; if(typeof window!=='undefined') window.artPlan=artPlan; })();
+/* owner 17 Dec 2026: "when wrong ones and when you don't have the same image for that news" → our standard banner.
+   A story marked pic "logo" keeps an automatic picture only when it is an exact match: official logos, leaders' licensed photos,
+   party logos, Parliament / Assembly / Secretariat, named festivals and temples, court, named welfare schemes, the export/import set, weather. */
+(function(){ const _ap=artPlan;
+  const EXACT=/^e\/(logo-|photo-|party-|parliament|telangana-secretariat|telangana-assembly|bathukamma|bonalu|medaram|court-building|court-hearing|justice-scales|tirumala|indrakeeladri|sabarimala|hanuman-hill|paddy-procurement|cbi-|sugar-port|rice-export-port|edible-oil-port|grain-export-port|bottled-water-port)|^s\//;
+  artPlan=function(s){ if(s&&s.noart) return {m:'logo'}; const a=_ap(s);
+    if(s&&String(s.pic||'')==='logo'&&a&&a.m!=='logo'&&a.m!=='wx'&&!(a.bg&&EXACT.test(a.bg))) return {m:'logo'};
+    return a; }; if(typeof window!=='undefined') window.artPlan=artPlan; })();

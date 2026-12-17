@@ -525,6 +525,8 @@ function ngAssignDay(list){ const used={}, out=new Map(), rows=(list||[]).filter
     u[v]=(u[v]||0)+1; if(v!==k) out.set(s.h,v); });
   NG_DAY=out; return out; }
 artNG=function(s){ const k=_artNG0(s); return (k&&NG_DAY&&s&&NG_DAY.has(s.h))?NG_DAY.get(s.h):k; };
+/* owner 17 Dec 2026: no exact picture for the news → our standard banner. Only leaders' own photos and official logos stay automatic. */
+{ const _ngR=artNG, LEAD=new Set(LEADERS.map(x=>x[0])); artNG=function(s){ const k=_ngR(s); return k&&(LEAD.has(k)||LIB_LOGO.has(k))?k:''; }; }
 function card(s){
   if(s.jobhead){ const g=JOBS.filter(j=>j.gov).length, o=JOBS.length-g;
     return `<article class="card jcard jhead" id="card"><div class="jtop"><span class="jico">💼</span><div><b>Jobs in Nigeria</b><small>${JOBS.length?`${o} vacancies · ${g} government recruitment`:'Loading the latest vacancies…'}</small></div></div>
