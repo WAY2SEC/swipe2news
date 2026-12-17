@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-17.json
 
-**168 error(s), 8 warning(s)**
+**168 error(s), 9 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-17.json
 
 ## Warnings
 
+- 17.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
