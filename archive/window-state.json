@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T11:05:00+05:30",
+ "cutoff": "2026-12-17T11:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T09:05:00+05:30/2026-12-14T09:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 01:05 IST 14 Dec. Feeds 09:12 IST (77/77 ok). add_repo tool not available; used existing clone. Published 3: Sri Lanka beat India by 6 wkts in Vizag 1st ODI (News24 + Daily Mirror), BRS dares Bandi Sanjay to name 5 MLAs (Hans India + Siasat, claim, sensitive), AP pulses area up 23% (NewsBytes + Deccan Chronicle). Duplicates: Nipah/toddy Jagtial ministers meeting (carded 13 Dec), Saina BJP executive, Swarnandhra 2047 meet, Harish Rao AP projects, zoo elephant adoption. Skipped: TGCSB cyber refund (possible overlap with 13 Dec Rs195 cr card), Siddipet road accident (sources describe different incidents), energy conservation week (no current page found). Not opened: Iran/US Hormuz mine claims (ANI, CNBC refused), Kavitha 'khadar' remarks (no page found), Modi-CEOs Miami (single source, no page), Hyderabad-Vijayawada traffic (only old pages). build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-14T09:35:00+05:30/2026-12-14T10:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 02:35 IST 17 Dec. Feeds 10:43 IST, 76 ok. add_repo not available; used existing clone. Published 4: TG School Education Charitable Trust (Andhra Jyothy+South First), Gannavaram fog flight delays (NewsMeter+Disha; outlets differ on flight origin, said so), Nandyal Ijtema 410 police (HMTV+DC), TTD Alipiri skyway proposal (TV9, single, written as proposal). Skipped as old (before lookback): Himateja RR Rs 30 lakh (16 Dec 19:57), TG Assembly session from Dec 21 (DC 00:15), Gaganyaan parachute test (16 Dec), MONIN Rs 400 cr unit (15 Dec), Gannavaram AJ/DC pages (9 Dec). Not opened: NIE LPG freeze, NIE Reliance data centre HC, Metilla inscription. 8 district searches returned only tag pages. index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-17T11:05:00+05:30/2026-12-17T11:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 03:05 IST 17 Dec. Feeds 11:12 IST, 77/77 ok. add_repo not available; used existing clone. Published 1: Trump vetoes Epstein files bill (Forbes+Gulf News AFP+Al Jazeera). Not opened: Siasat 886 municipal posts and land-survey farmers (fetch permission not granted; other sources not found), Eenadu Hyderabad scooty challans. Duplicate: AP registration/stamp duty waiver (TV9; covered 10:35). Skipped: Coal India BESS Telangana (old, Mar/Oct 2026), Telangana HC bail to BRS leader (sensitive, single source), Kolkata CEO office fire (other state, not opened). Only 1 district search; index/lang/sitemap edits reverted."
   }
  ],
  "seen": [
@@ -6718,6 +6718,26 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/gannavaram-airport-operations-hit-by-dense-fog-flights-delayed-2012197",
    "d": "2026-12-17",
    "w": "skip"
+  },
+  {
+   "url": "https://www.forbes.com/sites/siladityaray/2026/12/17/trump-vetoes-bill-seeking-release-of-more-epstein-files/",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+   "d": "2026-12-17",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/revanth-reddy-clears-886-posts-in-new-municipalities-in-telangana-3602827/",
+   "d": "2026-12-17",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://www.siasat.com/protect-farmers-interests-in-land-survey-says-telangana-minister-3602818/",
+   "d": "2026-12-17",
+   "w": "not-opened"
   }
  ]
 }
