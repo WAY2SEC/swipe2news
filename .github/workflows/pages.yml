@@ -39,7 +39,9 @@ jobs:
           du -sh ../_site
       - uses: actions/upload-pages-artifact@v3
         with: {path: ../_site}
+      # 17 Dec 2026: deploy-pages sometimes looked for the artifact before GitHub listed it ("No artifacts named github-pages")
+      - run: sleep 25
       - id: dep
         uses: actions/deploy-pages@v4
         with:
-          timeout: 1500000   # 25 min: GitHub's file sync sometimes takes >10 min (11 Dec 2026 timeout)
+          timeout: 600000   # GitHub's maximum (larger values are cut to this)
