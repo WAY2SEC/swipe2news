@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T09:05:00+05:30",
+ "cutoff": "2026-12-17T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T06:05:00+05:30/2026-12-14T07:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 1,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 22:05 IST 13 Dec. Feeds 06:13 IST (77/77 ok). add_repo tool not available; used existing clone. Published 1 (sensitive, confirmed: The Federal/PTI + ThePrint + Daily Jagran): Asansol Chinakuri No.3 colliery blast, 2 dead per ECL CMD, 48 feared trapped (outlets differ: 1 dead/42 trapped). Skipped as old (search found earlier-dated pages): Nipah 7th case (ANI 12 Dec), JSW Ramayapatnam port LoA (9-11 Dec), Chittoor elephant aid (DC 3 Dec), Vizag data-centre water (DC 12 Dec). Duplicates: Prakash Raj Kothagudem case (development 'salvo at Revanth' Hans 05:32 not added), colleges shut over fee reimbursement. Not opened: Hormuz five-tankers mines (fetched pages were Nov/Dec 6 incidents, current Hindu item not found), Paul Martin death, Samagra Shiksha job mela, TTD Chennai panel, Davos Jan 18, ASR tribal couple killing (single TOI, sensitive), Laxman cycle rally, AI resilience conference, 1971 veterans, many Sakshi/Andhra Jyothy district items (search did not surface them). District searches returned only tag pages. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-14T07:05:00+05:30/2026-12-14T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 00:35 IST 17 Dec. Feeds 08:43 IST, 77/77 ok. add_repo not available; used existing clone. Search mostly surfaced old pages; extended/domain searches partly rejected by proxy. Published 5: Indiramma cement Rs230/bag app (10TV, single), Kalikota Suramma canals 43,100 acres (DC+Hans), Nirmal Jal Sanchay award again (Hans, single), Salar Jung 75 / Governor Telangana gallery (DC+Siasat), JKGSS Gulf samithi award (Hans, single). Skipped: Nipah temple advisory (sensitive health; DC only established outlet), AP free registration (no page opened). Not opened: KRMB-2 Krishna arguments, food safety 122 t, Enfield plant land row (NIE), Tirupati Ayurveda campus (AJ), US Sudan TPS, Australia cyber attack. Duplicate: India condemns Israeli strike on UN post (Shell hits UN post covered 16 Dec). index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-17T09:05:00+05:30/2026-12-17T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 01:05 IST 17 Dec. Feeds 09:12 IST, 76 ok. add_repo not available; used existing clone. Feed URLs refused by WebFetch unless surfaced by a search; standard search mostly returned old pages, extended search worked. Published 3: India-Belgium 8 pacts/strategic partnership (Siasat PTI + DD India), Nikhat Zareen opening win (Hans IANS, single), Le Pen Cassation ruling (Al Jazeera + Reuters). Skipped: Kalapather black-magic killing (sensitive, Siasat only = single source). Duplicates: Metro new MD Ajith Reddy (covered 16 Dec), Naidu 30-month deadline. Not opened/old pages only: AP free registration for housing, 886 municipal posts, AP data centre policy, Srujana UPSC, Shahbad Dairy fire (Delhi). index/lang/sitemap edits reverted."
   }
  ],
  "seen": [
@@ -6463,6 +6463,41 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/nipah-advisory-to-temples-over-bat-eaten-fruits-2014685",
    "d": "2026-12-17",
    "w": "skipped-single-source"
+  },
+  {
+   "url": "https://www.siasat.com/india-belgium-sign-8-deals-including-counterterrorism-mobility-3602789/",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/sports/nikhat-zareen-poonam-sakshi-minakshi-off-to-a-winning-start-in-elite-womens-national-boxing-1152407",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/nikhat-zareen-off-to-a-winning-start-in-elite-womens-national-boxing-3602780/",
+   "d": "2026-12-17",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+   "d": "2026-12-17",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/man-beaten-to-death-over-suspicion-of-black-magic-in-kalapather-3602801/",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/shahbad-dairy-fire-leaves-25-shanties-gutted-one-person-injured",
+   "d": "2026-12-17",
+   "w": "skipped"
   }
  ]
 }
