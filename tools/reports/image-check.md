@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-17.json
 
-**168 error(s), 14 warning(s)**
+**168 error(s), 16 warning(s)**
 
 ## Errors
 
@@ -178,6 +178,8 @@ Files: news.json, archive/2026-12-17.json
 ## Warnings
 
 - photo without verification status (imgver): వేతనం హామీపై ఆశా వర్కర్ల సంబరం
+- 17.12.2026: e/digital-classroom used 2× (no similar picture left in the library – consider adding one)
+- 17.12.2026: e/charminar used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/railway-station-departures used 3× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/government-school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/school-classroom used 2× (no similar picture left in the library – consider adding one)
