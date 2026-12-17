@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="te"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swipe2News – Reporter login & Admin portal (preview)</title>
+<style>
+body{margin:0;background:#1E061A;font-family:Outfit,"Noto Sans Telugu",sans-serif;color:#222}
+.wrap{display:grid;grid-template-columns:repeat(3,390px);gap:28px;padding:28px;width:max-content}
+.lab{color:#F5A23A;font:800 20px Outfit,sans-serif;margin:0 0 10px}
+.ph{width:390px;height:800px;border-radius:30px;overflow:hidden;background:#FFFDF9;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.top{display:flex;align-items:center;gap:10px;padding:16px 16px 12px;background:#fff;border-bottom:1px solid #F0E6EA}
+.top img{width:34px;height:34px;border-radius:9px}.top b{font:800 19px Outfit;color:#4A0E3F}.top b i{color:#F5A23A;font-style:normal}
+.top .tag{margin-left:auto;font:800 11px Outfit;letter-spacing:.1em;padding:5px 9px;border-radius:7px;color:#fff;background:#0E7A3E}.top .tag.ad{background:#4A0E3F}
+.pad{padding:16px}
+h2{margin:4px 0 6px;font-size:22px;color:#4A0E3F}h2 small{display:block;font-size:14px;color:#6B5A66;font-weight:600}
+p.mu{color:#6B5A66;font-size:14px;line-height:1.5;margin:4px 0 14px}
+.menu{background:#fff;border-radius:18px;box-shadow:0 2px 10px rgba(74,14,63,.08);overflow:hidden}
+.mi{display:flex;align-items:center;gap:12px;padding:15px 16px;border-top:1px solid #F3EAEE;font-size:16px;font-weight:700}.mi:first-child{border-top:0}
+.mi .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:19px;background:#FDF1E2}
+.mi small{display:block;font-size:12.5px;color:#6B5A66;font-weight:600}.mi .ar{margin-left:auto;color:#B9A9B2;font-size:20px}
+.mi.hl{background:#FFF7EC}.mi .new{margin-left:auto;font:800 11px Outfit;color:#fff;background:#F5A23A;border-radius:999px;padding:4px 8px}
+.gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:54px;border-radius:14px;border:1.5px solid #DADCE0;background:#fff;font:700 16px Outfit,"Noto Sans Telugu";color:#3c4043}
+.gbtn svg{width:22px;height:22px}
+.hero{border-radius:22px;padding:22px 18px;background:linear-gradient(160deg,#4A0E3F,#2A0A24);color:#fff;text-align:center;margin-bottom:18px}
+.hero .bi{font-size:46px}.hero b{display:block;font-size:20px;margin-top:6px}.hero span{display:block;font-size:13.5px;opacity:.85;margin-top:6px;line-height:1.5}
+.st{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.5;margin:10px 2px;color:#3A2A34}.st i{flex:none;width:24px;height:24px;border-radius:50%;background:#4A0E3F;color:#fff;font:800 12px Outfit;display:grid;place-items:center;font-style:normal}
+.who{display:flex;align-items:center;gap:10px;background:#F2FBF5;border:1px solid #CDEBD8;border-radius:14px;padding:10px 12px;margin-bottom:12px;font-size:14px}
+.who .av{width:36px;height:36px;border-radius:50%;background:#4A0E3F;color:#fff;display:grid;place-items:center;font:800 15px Outfit}.who b{display:block}.who small{color:#0E7A3E;font-weight:700}
+label{display:block;font-size:13.5px;font-weight:800;color:#4A0E3F;margin:10px 0 5px}
+.in{border:1.5px solid #E7DCE2;border-radius:12px;background:#fff;padding:11px 12px;font-size:15px;color:#222;min-height:44px}
+.in.ta{min-height:92px;line-height:1.45;font-size:14px}
+.row2{display:flex;gap:8px}.row2>div{flex:1}
+.media{display:flex;gap:8px;margin-top:4px}.media div{flex:1;border:1.5px dashed #D9C7D1;border-radius:12px;padding:10px;text-align:center;font-size:13px;font-weight:700;color:#4A0E3F;background:#FFF9F3}
+.media div.ok{border-style:solid;border-color:#0E7A3E;color:#0E7A3E;background:#F2FBF5}
+.chk{display:flex;gap:8px;align-items:flex-start;font-size:13px;margin:12px 0;color:#3A2A34;font-weight:600}.chk i{flex:none;width:20px;height:20px;border-radius:6px;background:#0E7A3E;color:#fff;font-style:normal;display:grid;place-items:center;font-size:13px}
+.go{display:block;width:100%;min-height:54px;border:0;border-radius:999px;background:linear-gradient(180deg,#FFC061,#F5A23A);color:#2A0A24;font:800 17px Outfit,"Noto Sans Telugu"}
+.tabs{display:flex;gap:6px;margin:0 0 12px}.tabs span{padding:8px 12px;border-radius:999px;font-size:13px;font-weight:800;background:#F3EAEE;color:#4A0E3F}.tabs span.on{background:#4A0E3F;color:#fff}
+.q{background:#fff;border-radius:18px;box-shadow:0 2px 10px rgba(74,14,63,.1);overflow:hidden;margin-bottom:12px}
+.q img{display:block;width:100%;height:150px;object-fit:cover}
+.q .qb{padding:12px}.q .qm{font-size:12px;color:#6B5A66;font-weight:700}.q h3{margin:4px 0 6px;font-size:17px;color:#222;line-height:1.35}
+.q p{margin:0;font-size:13.5px;line-height:1.5;color:#3A2A34}
+.acts{display:flex;gap:8px;margin-top:12px}.acts span{flex:1;text-align:center;padding:11px 6px;border-radius:12px;font-weight:800;font-size:14px}
+.acts .ap{background:#0E7A3E;color:#fff}.acts .ed{background:#F3EAEE;color:#4A0E3F}.acts .rj{background:#FDECEC;color:#B3261E}
+.badge{display:inline-block;font:800 11px Outfit;padding:3px 8px;border-radius:6px}.b-p{background:#FFF1DC;color:#9A5B00}.b-ok{background:#E3F5EA;color:#0E7A3E}.b-no{background:#FDECEC;color:#B3261E}
+.mine{background:#fff;border-radius:14px;padding:12px;margin-bottom:8px;box-shadow:0 1px 6px rgba(74,14,63,.08);font-size:14px}.mine b{display:block;margin:4px 0 2px}
+.toast{position:absolute;left:16px;right:16px;bottom:22px;background:#0E7A3E;color:#fff;border-radius:16px;padding:14px;font-size:14.5px;font-weight:700;line-height:1.45;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.demo{position:absolute;top:10px;right:-34px;transform:rotate(35deg);background:#F5A23A;color:#2A0A24;font:800 10px Outfit;padding:4px 40px;letter-spacing:.1em}
+.rq{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:12px;margin-bottom:8px;box-shadow:0 1px 6px rgba(74,14,63,.08);font-size:14px}
+.rq .av{width:38px;height:38px;border-radius:50%;background:#F5A23A;color:#2A0A24;display:grid;place-items:center;font:800 15px Outfit}.rq b{display:block}.rq small{color:#6B5A66}
+.rq .ok{margin-left:auto;background:#0E7A3E;color:#fff;border-radius:10px;padding:8px 12px;font-weight:800;font-size:13px}
+</style></head><body><div class="wrap">
+
+<!-- 1 menu -->
+<div><div class="lab">1. ☰ Menu – new rows</div><div class="ph"><div class="demo">PREVIEW</div>
+<div class="top"><img src="/art/logo.svg" alt=""><b>swipe2news<i>.</i></b><span class="tag">🇮🇳 INDIA</span></div>
+<div class="pad"><h2>మెనూ<small>Menu</small></h2>
+<div class="menu">
+ <div class="mi"><span class="ic">🌍</span><span>దేశం · భాష<small>India · తెలుగు</small></span><span class="ar">›</span></div>
+ <div class="mi"><span class="ic">🔖</span><span>సేవ్ చేసిన వార్తలు<small>Saved</small></span><span class="ar">›</span></div>
+ <div class="mi hl"><span class="ic">🎙️</span><span>రిపోర్టర్ లాగిన్<small>Reporter login · మీ ఊరి వార్త పంపండి</small></span><span class="ar">›</span></div>
+ <div class="mi hl"><span class="ic">🛡️</span><span>అడ్మిన్<small>Admin · మీకు మాత్రమే కనిపిస్తుంది</small></span><span class="new">3 కొత్తవి</span></div>
+ <div class="mi"><span class="ic">💼</span><span>ఉద్యోగాలు<small>Jobs</small></span><span class="ar">›</span></div>
+ <div class="mi"><span class="ic">🔔</span><span>అలర్ట్స్<small>Alerts</small></span><span class="ar">›</span></div>
+</div>
+<p class="mu" style="margin-top:14px">“అడ్మిన్” వరుస మీరు, మీ ఎడిటర్లు Gmailతో లాగిన్ అయితేనే కనిపిస్తుంది. పాఠకులకు కనిపించదు.</p>
+</div></div></div>
+
+<!-- 2 reporter sign in -->
+<div><div class="lab">2. Reporter login (no PIN)</div><div class="ph"><div class="demo">PREVIEW</div>
+<div class="top"><img src="/art/logo.svg" alt=""><b>swipe2news<i>.</i></b><span class="tag">రిపోర్టర్</span></div>
+<div class="pad">
+<div class="hero"><div class="bi">🎙️</div><b>మీ ఊరి రిపోర్టర్ అవ్వండి</b><span>మీ ఊరి వార్తలు ఫోటో, వీడియోతో పంపండి. PIN గుర్తుంచుకోవాల్సిన పని లేదు.</span></div>
+<div class="gbtn"><svg viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Google తో లాగిన్ · Sign in with Google</div>
+<div class="st"><i>1</i><span>మీ Gmail తో ఒక్కసారి లాగిన్ అవ్వండి.</span></div>
+<div class="st"><i>2</i><span>మీ పేరు, జిల్లా, మండలం ఇవ్వండి – అడ్మిన్ ఒక్కసారి ఆమోదిస్తారు.</span></div>
+<div class="st"><i>3</i><span>తర్వాత ఎప్పుడైనా వార్త పంపండి – ఫోన్‌లో లాగిన్ అలాగే ఉంటుంది.</span></div>
+<p class="mu" style="margin-top:14px">మీ ఫోన్ నంబర్, పాస్‌వర్డ్ మేం అడగం. Google మీ ఈమెయిల్, పేరు మాత్రమే మాకు ఇస్తుంది.</p>
+</div></div></div>
+
+<!-- 3 send news -->
+<div><div class="lab">3. Send news (logged in)</div><div class="ph"><div class="demo">PREVIEW</div>
+<div class="top"><img src="/art/logo.svg" alt=""><b>swipe2news<i>.</i></b><span class="tag">రిపోర్టర్</span></div>
+<div class="pad" style="padding-top:12px">
+<div class="who"><span class="av">H</span><span><b>హరిప్రసాద్</b><small>✓ ఆమోదించిన రిపోర్టర్ · జగిత్యాల · మల్యాల</small></span></div>
+<div class="row2"><div><label>జిల్లా</label><div class="in">జగిత్యాల</div></div><div><label>మండలం / ఊరు</label><div class="in">మల్యాల</div></div></div>
+<label>శీర్షిక (ఐచ్ఛికం)</label><div class="in">ఆశా వర్కర్ల సంబరాలు</div>
+<label>ఏం జరిగింది?</label><div class="in ta">ఆశా వర్కర్ల నెలవారీ గౌరవ వేతనాన్ని రూ.9,900 నుంచి రూ.12,150కు పెంచేందుకు ప్రభుత్వం హామీ ఇవ్వడంతో…</div>
+<label>ఫోటో · వీడియో</label><div class="media"><div class="ok">📷 ఫోటో ✓</div><div class="ok">🎬 వీడియో ✓</div><div>➕ ఇంకా</div></div>
+<div class="chk"><i>✓</i><span>ఈ సమాచారం నిజమని నేను నిర్ధారించాను. ఫోటో/వీడియో నేనే తీశాను.</span></div>
+<button class="go">వార్త పంపండి ›</button>
+</div></div></div>
+
+<!-- 4 my stories -->
+<div><div class="lab">4. Reporter sees the status</div><div class="ph"><div class="demo">PREVIEW</div>
+<div class="top"><img src="/art/logo.svg" alt=""><b>swipe2news<i>.</i></b><span class="tag">రిపోర్టర్</span></div>
+<div class="pad"><h2>నా వార్తలు<small>My stories</small></h2>
+<div class="mine"><span class="badge b-ok">✓ ప్రచురించారు</span><b>వేతనం హామీపై ఆశా వర్కర్ల సంబరం</b><small style="color:#6B5A66">17 డిసెంబర్ · రా. 9:00 · లింక్ షేర్ చేయండి ›</small></div>
+<div class="mine"><span class="badge b-p">⏳ అడ్మిన్ పరిశీలనలో</span><b>ఉదాహరణ: మల్యాలలో రోడ్డు మరమ్మతు పనులు</b><small style="color:#6B5A66">ఇప్పుడే పంపారు</small></div>
+<div class="mine"><span class="badge b-no">✕ ప్రచురించలేదు</span><b>ఉదాహరణ: వివరాలు సరిపోలేదు</b><small style="color:#B3261E">కారణం: ఎక్కడ, ఎప్పుడు జరిగిందో రాయండి</small></div>
+<div class="toast">✅ మీ వార్త అందింది! అడ్మిన్ ఆమోదించగానే యాప్‌లో వస్తుంది. మీకు నోటిఫికేషన్ వస్తుంది.</div>
+</div></div></div>
+
+<!-- 5 admin queue -->
+<div><div class="lab">5. Admin portal – approve & post</div><div class="ph"><div class="demo">PREVIEW</div>
+<div class="top"><img src="/art/logo.svg" alt=""><b>swipe2news<i>.</i></b><span class="tag ad">ADMIN</span></div>
+<div class="pad" style="padding-top:12px">
+<div class="tabs"><span class="on">కొత్తవి 3</span><span>ప్రచురించినవి</span><span>తిరస్కరించినవి</span><span>రిపోర్టర్లు 1</span></div>
+<div class="q"><img src="/photos/2026-12-17-mallial-asha-workers.jpg" alt="">
+<div class="qb"><div class="qm">హరిప్రసాద్ · జగిత్యాల · మల్యాల · 20:53 · 📷 1 · 🎬 1</div>
+<h3>ఆశా వర్కర్లకు గౌరవ వేతనం పెంపు.. సీఎం, మంత్రి, ఎమ్మెల్యే చిత్రపటాలకు పాలాభిషేకం..</h3>
+<p>తెలంగాణ రాష్ట్రంలో ఆశా వర్కర్ల నెలవారీ గౌరవ వేతనాన్ని రూ.9,900 నుంచి రూ.12,150కు పెంచేందుకు ప్రభుత్వం హామీ ఇవ్వడంతో…</p>
+<div class="acts"><span class="ap">✓ ఆమోదించి పోస్ట్</span><span class="ed">✎ మార్చు</span><span class="rj">✕</span></div></div></div>
+<p class="mu">“ఆమోదించి పోస్ట్” నొక్కగానే Claude వార్తను మన స్టైల్‌లో (తెలుగు, English, Hindi) రాసి యాప్‌లో పోస్ట్ చేస్తుంది.</p>
+</div></div></div>
+
+<!-- 6 admin reporters -->
+<div><div class="lab">6. Admin approves new reporters</div><div class="ph"><div class="demo">PREVIEW</div>
+<div class="top"><img src="/art/logo.svg" alt=""><b>swipe2news<i>.</i></b><span class="tag ad">ADMIN</span></div>
+<div class="pad" style="padding-top:12px">
+<div class="tabs"><span>కొత్తవి</span><span>ప్రచురించినవి</span><span>తిరస్కరించినవి</span><span class="on">రిపోర్టర్లు 1</span></div>
+<h2 style="font-size:18px">కొత్త రిపోర్టర్ అభ్యర్థనలు</h2>
+<div class="rq"><span class="av">S</span><span><b>ఉదాహరణ: సురేష్</b><small>s••••@gmail.com · యాదాద్రి · ఆలేరు</small></span><span class="ok">ఆమోదించు</span></div>
+<h2 style="font-size:18px;margin-top:18px">రిపోర్టర్లు</h2>
+<div class="rq"><span class="av" style="background:#4A0E3F;color:#fff">H</span><span><b>హరిప్రసాద్</b><small>జగిత్యాల · మల్యాల · 1 వార్త</small></span><span class="ok" style="background:#F3EAEE;color:#B3261E">ఆపు</span></div>
+<p class="mu">ఎవరైనా తప్పుడు వార్తలు పంపితే “ఆపు” నొక్కండి – వెంటనే వారు వార్తలు పంపలేరు.</p>
+<div class="toast" style="background:#4A0E3F">🛡️ అడ్మిన్ లాగిన్: మీ Gmail, మీరు చేర్చిన ఎడిటర్ల Gmail మాత్రమే.</div>
+</div></div></div>
+
+</div></body></html>
