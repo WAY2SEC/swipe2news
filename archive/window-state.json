@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T16:05:00+05:30",
+ "cutoff": "2026-12-17T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T14:05:00+05:30/2026-12-14T14:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 2,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 06:05 IST 14 Dec. Feeds 14:13 IST (76/77 ok). add_repo tool not available; used existing clone. Published 2: Kishan Reddy at IIT Hyderabad critical minerals symposium (HMTV + BigTV Live), FSSAI orders India Gate basmati batch recall (The Federal/PTI + Siasat/IANS + National Herald). Skipped: SIM binding from Jan 1 (DoT statement 12 Dec, before lookback), Alwal TIMS opening next month (rehash of 10 Nov minister statement, no new fact), Hyderabad eco town 80 acres (announced 2025, rehash), Kambalapalli tiger (duplicate of 13:05 tiger card), Nipah toddy curbs (already carded 13 Dec), Sagar water/Uttam ₹10,000 cr (already carded 10:35). Not opened: LB Nagar–Khammam Rajdhani buses (Hyderabad Mail/Vaartha pages not found in search). 8 district searches (Adilabad, Mancherial, Jagtial, Nirmal, Prakasam, Nandyal, Vizianagaram, Krishna) gave only tag/old pages. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-14T14:35:00+05:30/2026-12-14T15:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 07:35 IST 17 Dec. Feeds 15:11 IST, 74/77 ok (not refreshed since). add_repo not available; used existing clone. Nothing published. Single source (sensitive): Minister Vivek before ED (NT News 16:01; TNIE/Hyderabad Mail not opened), Chintoor ITDA PO removed (AJ live 12:38, update to 16 Dec story), Krishna job fraud Rs 60 lakh complaint (AJ live). Duplicates: Green Hydrogen Summit opening (covered 13:05), TG HC AI revenue orders (covered 06:05). Skipped: TTD Rs 1.76 cr Annaprasadam donation (AJ live: too few facts for card), Hyderabad Book Fair from Dec 18 (only older Siasat/DC pages), ThePrint hydrogen review (11 Dec, old). Not opened: Sircilla/Siddipet train January (TV9/Asianet/Vaartha), Alwyn-Miyapur flyover Rs 530 cr (HMTV), Guntur-Tirupati train extension (ETV), Explorer tiger Amrabad (TOI), AP fog alert (Vaartha). District searches Khammam, Srikakulam: only tag pages."
+  },
+  {
+   "window": "2026-12-17T16:05:00+05:30/2026-12-17T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 08:05 IST. Feeds 15:11 IST (older than 1 h, not refreshed), 74/77 ok; searched as fallback. add_repo not available; used existing clone. Published: Sara Duterte conviction (Philstar+ABC), Amaravati Quantum Valley (Hans India 15:46), Djibouti ship card updated with 2 Indians missing (Tribune/ANI+TT/IANS). Skipped as old: Gurukul TGCET (DC 16 Dec), ASHA pay hike (15 Dec), Naidu tariff pieces (Feb/May 2026). Not opened: the420 data centre subsidy, ANI Gulf of Aden, andhraheadlines. District searches Nalgonda, Kurnool, Karimnagar, Nellore: only tag/old pages."
   }
  ],
  "seen": [
@@ -7003,6 +7003,61 @@
    "url": "https://theprint.in/india/cm-naidu-pushes-andhra-to-become-green-hydrogen-hub/3124126/",
    "d": "2026-12-17",
    "w": "old"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/quantum-valley-to-be-launched-in-amaravati-in-february-2027-1152551",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/world/deeply-worrisome-india-condemns-attack-on-chinese-bulk-carrier-in-gulf-of-aden-two-indians-feared-missing",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/two-indians-among-four-missing-after-projectile-hit-chinese-flagged-ship-in-gulf-of-aden",
+   "d": "2026-12-17",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aninews.in/news/world/middle-east/2-indian-nationals-missing-after-chinese-flagged-ship-sinks-in-gulf-of-aden-shipping-minister-sonowal20261217095151/",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-gurukul-entrance-test-on-feb-21-apply-by-jan-21-2014342",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/intuc-asha-workers-union-thanks-cm-revanth-for-25-wage-hike-2014277",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/telangana-agrees-to-hike-remuneration-to-asha-workers-1151894",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.newkerala.com/news/a/andhra-pradesh-cm-rules-out-power-tariff-hike-408.htm",
+   "d": "2026-12-17",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.gulte.com/shorts/408930/no-more-power-tariff-hike-in-ap-till-elections",
+   "d": "2026-12-17",
+   "w": "skipped"
   }
  ]
 }
