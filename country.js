@@ -291,7 +291,7 @@
       b.onclick = function (e) { e.preventDefault(); e.stopPropagation(); open(true); };
       host.parentNode.insertBefore(b, host.nextSibling);
       /* reporter Google login + admin portal (owner 17 Dec 2026). GLOGIN goes true once the new newsroom script is deployed. */
-      var GLOGIN = false; try { GLOGIN = GLOGIN || ls.getItem('s2n.glogin') === '1'; } catch (x) {}
+      var GLOGIN = true; try { GLOGIN = GLOGIN || ls.getItem('s2n.glogin') === '1'; } catch (x) {}
       if (!GLOGIN || P !== 'in') return;
       var mk = function (href, ic, t, sub) { var a = document.createElement('a'); a.className = 'ctyRow'; a.href = href; a.style.textDecoration = 'none';
         a.innerHTML = ic + ' ' + t + '<small>' + sub + ' ›</small>'; return a; };
