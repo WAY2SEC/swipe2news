@@ -1,8 +1,8 @@
 # Image policy check
 
-Files: news.json, archive/2026-12-17.json
+Files: news.json, archive/2026-12-18.json
 
-**168 error(s), 19 warning(s)**
+**172 error(s), 7 warning(s)**
 
 ## Errors
 
@@ -174,26 +174,18 @@ Files: news.json, archive/2026-12-17.json
 - credits.json e/aircraft-at-gate: missing/unknown status
 - credits.json e/flight-window-view: missing/unknown status
 - credits.json e/airport-terminal-passengers: missing/unknown status
+- credits.json ng/lib/uba: missing/unknown status
+- credits.json ng/lib/dangote-logo: missing/unknown status
+- credits.json ng/lib/bua: missing/unknown status
+- credits.json ng/lib/glo: missing/unknown status
 
 ## Warnings
 
 - photo without verification status (imgver): వేతనం హామీపై ఆశా వర్కర్ల సంబరం
 - photo without verification status (imgver): కొమురవెల్లి కల్యాణానికి ఏర్పాట్లు
-- 17.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/school-classroom used 3× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/government-school-classroom used 3× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/justice-scales used 2× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/charminar used 2× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/railway-station-departures used 3× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/digital-classroom used 2× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/community-police-meeting used 3× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/scientific-research used 3× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/rainwater-harvesting used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/government-school-classroom used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/drinking-water-scheme used 2× (no similar picture left in the library – consider adding one)
+- 17.12.2026: e/school-classroom used 2× (no similar picture left in the library – consider adding one)
+- 17.12.2026: e/government-school-classroom used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
