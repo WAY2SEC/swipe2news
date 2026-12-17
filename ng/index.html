@@ -116,7 +116,7 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 @media (max-width:400px){ .etabs{gap:2px;padding:3px;margin-left:8px;margin-right:8px} .etabs button{padding:0 4px;font-size:12.5px;gap:4px} }
 /* Nigeria Decides 2027 card */
 .ecard{background:linear-gradient(160deg,#5A1450,var(--deep));color:#FFFDF5;overflow-y:auto}
-.ecard .eh{padding:18px 18px 4px;position:relative}.ecard .kick{font:800 11px var(--ui);letter-spacing:2.2px;color:#F5A23A}
+.ecard .eh{padding:18px 18px 4px;position:relative}.ecard .kick{font:800 11px var(--ui);letter-spacing:2.2px;color:#F5A23A;padding-right:56px}
 .ecard .flag{position:absolute;right:16px;top:16px;width:42px;height:28px;border-radius:5px;background:linear-gradient(90deg,#0E7A3E 33%,#fff 33% 66%,#0E7A3E 66%)}
 .ecard .ebig{font:800 72px/1 var(--ui);margin-top:10px;color:#FFFDF5}.ecard .ebig small{font:700 20px var(--ui);margin-left:6px}
 .ecard .lead{font:600 15px/1.4 var(--ui);margin-top:4px}
@@ -126,6 +126,18 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 .ecard .kd li{list-style:none;position:relative;padding:0 0 9px 18px;font:700 13px var(--ui)}.ecard .kd li:before{content:'';position:absolute;left:0;top:4px;width:9px;height:9px;border-radius:50%;background:#F5A23A}.ecard .kd li.dn:before{background:#0E7A3E}
 .ecard .kd li span{display:block;font:500 12px var(--ui);color:var(--muted)}
 .ecard .foot{padding:10px 18px 16px;font:600 12px var(--ui);opacity:.9}.ecard .foot a{color:#F5A23A}
+.ecard .rlive{display:inline-flex;align-items:center;gap:6px;font:800 11px var(--ui);letter-spacing:1.6px;color:#2E0827;background:#F5A23A;border-radius:99px;padding:4px 10px;margin-top:8px}.ecard .rlive i{width:7px;height:7px;border-radius:50%;background:#B91C1C;animation:elp 1.4s infinite}@keyframes elp{50%{opacity:.25}}
+.ecard .rtest{display:inline-block;margin:8px 0 0 6px;font:800 11px var(--ui);background:#fff;color:#B91C1C;border-radius:99px;padding:4px 10px}
+.ecard .rcount{font:800 40px/1 var(--ui);margin-top:10px}.ecard .rcount small{font:700 15px var(--ui);margin-left:6px}
+.ecard .rb{margin:10px 18px 0;padding:10px 12px;background:#FFFDF5;color:var(--ink);border-radius:14px}
+.ecard .rb h3{font:800 11px var(--ui);letter-spacing:1.5px;color:var(--muted);margin-bottom:6px}
+.ecard .rr{padding:6px 0;border-top:1px solid #EFE4EA}.ecard .rr:first-of-type{border-top:0}.ecard .rr .n{display:flex;justify-content:space-between;gap:8px;font:800 14px var(--ui)}.ecard .rr .n small{font:600 12px var(--ui);color:var(--muted)}
+.ecard .rr .bar{height:6px;border-radius:9px;background:#EFE4EA;margin-top:4px;overflow:hidden}.ecard .rr .bar i{display:block;height:100%;background:#5A1450;border-radius:9px}
+.ecard .rwin{margin:10px 18px 0;padding:10px 12px;border-radius:14px;background:#0E7A3E;color:#fff;font:800 14px/1.35 var(--ui)}.ecard .rwin small{display:block;font:600 12px var(--ui);opacity:.9}
+.ecard .rup{margin:10px 18px 0;padding:10px 12px;background:rgba(255,253,245,.12);border-radius:14px}.ecard .rup h3{font:800 11px var(--ui);letter-spacing:1.5px;color:#F5A23A;margin-bottom:6px}
+.ecard .rup li{list-style:none;font:600 13px/1.35 var(--ui);padding:4px 0}.ecard .rup li b{color:#F5A23A;margin-right:6px}.ecard .rup a{color:#FFFDF5;text-decoration:underline}
+.ecard .racts{display:flex;gap:8px;padding:10px 18px 0}.ecard .racts button{flex:1;height:44px;border-radius:12px;border:0;font:800 14px var(--ui);background:#FFFDF5;color:#2E0827}.ecard .racts button.al{background:#F5A23A}
+.elst{padding:8px 0;border-bottom:1px solid var(--line)}.elst .h{display:flex;justify-content:space-between;font:800 15px var(--ui)}.elst .h small{font:700 11px var(--ui);padding:2px 8px;border-radius:99px;background:#0E7A3E;color:#fff}.elst .h small.p{background:#EFE4EA;color:var(--muted)}.elst .v{font:500 13px/1.5 var(--ui);color:var(--muted);margin-top:2px}
 .pcard{background:var(--cream);align-items:center;justify-content:center;text-align:center;padding:24px}.pcard .ico{font-size:44px}.pcard h2{font:800 22px var(--ui);color:var(--plum);margin:10px 0 6px}.pcard p{color:var(--muted);font:500 15px/1.5 var(--ui);margin-bottom:16px}
 /* ⚽ football bar (owner 27 Nov 2026) */
 .fbar[hidden],.fbub[hidden]{display:none!important}
@@ -451,6 +463,30 @@ function hour(){ return +new Date().toLocaleString('en-GB',{hour:'2-digit',hour1
 function slot(){ const h=hour(); return h>=5&&h<12?'morning':h>=12&&h<17?'afternoon':h>=17&&h<21?'evening':'night'; }
 const inState=s=>STATE&&((s.loc||'')+' '+(s.cat||'')+' '+(s.h||'')).toLowerCase().includes(STATE.replace('FCT ','').toLowerCase());
 
+/* 🗳️ Election 2027 live results (editions/ng/election.json; test board: ?eltest=1). INEC declarations only – see tools/tasks/election-ng.md */
+let EL=null;
+async function loadEL(){ try{ const r=await fetch(q.get('eltest')?'/editions/ng/election-test.json':'/editions/ng/election.json',{cache:'no-cache'}); if(!r.ok) return; const d=await r.json(); const ch=!EL||EL.updated!==d.updated; EL=d; if(ch&&TAB==='elec'&&list[i]&&list[i].elec) show(0); }catch(e){} }
+const elLive=()=>EL&&(EL.mode==='live'||EL.mode==='final');
+const elNum=n=>Number(n||0).toLocaleString('en-NG');
+const elT=t=>{ try{ return new Date(t).toLocaleString('en-NG',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Africa/Lagos'})+' WAT'; }catch(e){ return ''; } };
+function elTotals(){ const C=EL.candidates||[], D=(EL.states||[]).filter(x=>x.declared), T={}; C.forEach(c=>T[c.id]=0); D.forEach(x=>C.forEach(c=>T[c.id]+=Number((x.votes||{})[c.id]||0))); const sum=Object.values(T).reduce((a,b)=>a+b,0); return {C,D,T,sum}; }
+function elHTML(){ const {C,D,T,sum}=elTotals(), tot=EL.states_total||37, W=EL.winner&&C.find(c=>c.id===EL.winner.id), U=(EL.updates||[]).slice(0,4), on=LS.get('elal',false);
+  return `<article class="card ecard" id="card"><div class="eh"><i class="flag"></i><div class="kick">NIGERIA DECIDES 2027 · ${esc(EL.race_label||'PRESIDENTIAL ELECTION')}</div>
+    <span class="rlive"><i></i>${EL.mode==='final'?'FINAL – DECLARED BY INEC':'RESULTS LIVE'}</span>${EL.test?'<span class="rtest">TEST DATA – NOT REAL</span>':''}
+    <div class="rcount">${D.length}<small>of ${tot} states declared by INEC</small></div><div class="lead">Updated ${esc(elT(EL.updated))}</div></div>
+    ${W?`<div class="rwin">INEC declares ${esc(W.name)} (${esc(W.party)}) winner<small>${esc(elT(EL.winner.at))} · ${esc(EL.winner.src||'INEC')}</small></div>`:''}
+    ${EL.race==='governorship'?`<div class="rb"><h3>GOVERNORS DECLARED BY INEC</h3>${D.length?D.slice().sort((x,y)=>String(y.at).localeCompare(String(x.at))).map(x=>`<div class="rr"><div class="n"><span>${esc(x.st)}</span><span>${esc(x.winner_name||'')} <small>${esc(x.winner_party||'')}</small></span></div></div>`).join(''):'<p class="note">No state declared yet.</p>'}</div>`:`<div class="rb"><h3>VOTES IN DECLARED STATES · INEC ORDER</h3>${C.length?C.map(c=>{ const v=T[c.id]||0, pc=sum?v/sum*100:0; return `<div class="rr"><div class="n"><span>${esc(c.name)} <small>${esc(c.party)}</small></span><span>${elNum(v)} <small>${pc.toFixed(1)}%</small></span></div><div class="bar"><i style="width:${pc.toFixed(1)}%"></i></div></div>`; }).join(''):'<p class="note">Candidates appear here from INEC’s official list.</p>'}</div>`}
+    ${U.length?`<div class="rup"><h3>LIVE UPDATES</h3><ul>${U.map(u=>`<li><b>${esc(elT(u.t).replace(/^\d+ \w+, /,''))}</b>${esc(u.text)}${u.url?` <a href="${esc(u.url)}" target="_blank" rel="noopener" data-act>${esc(u.src||'Source')} ↗</a>`:''}</li>`).join('')}</ul></div>`:''}
+    <div class="racts"><button type="button" id="elSt">All ${tot} states ›</button><button type="button" id="elAl" class="al">${on?'🔔 Alerts on':'🔔 Results alerts'}</button></div>
+    <div class="foot">Only results declared by INEC and reported the same by at least 2 trusted outlets. No early counts, no party tallies. Every candidate shown the same way. <a href="https://inecnigeria.org" target="_blank" rel="noopener" data-act>INEC ↗</a></div></article>`; }
+function elStates(){ closeAll(); delete $('vT').dataset.fb; $('vT').textContent='🗳️ Results by state'; const C=EL.candidates||[];
+  const S=(EL.states||[]).slice().sort((a,b)=>(b.declared-a.declared)||a.st.localeCompare(b.st));
+  $('vBody').innerHTML=(EL.test?'<p class="note"><b>TEST DATA – not real results.</b></p>':'')+S.map(x=>`<div class="elst"><div class="h"><span>${esc(x.st)}</span><small class="${x.declared?'':'p'}">${x.declared?(x.corrected?'Corrected · ':'')+'Declared '+esc(elT(x.at).replace(/^\d+ \w+, /,'')):'Not yet declared'}</small></div>${x.declared?`<div class="v">${EL.race==='governorship'?esc((x.winner_name||'')+' ('+(x.winner_party||'')+') declared winner'):C.map(c=>esc(c.party)+' '+elNum((x.votes||{})[c.id])).join(' · ')}</div>`:''}</div>`).join('')+'<p class="note">Source: INEC state declarations at the national collation centre, Abuja, confirmed by at least 2 trusted outlets.</p>';
+  $('vSheet').hidden=false; }
+function elAlerts(){ const on=!LS.get('elal',false); const apply=OS=>{ try{ OS.User.addTags({elec:on?'1':''}); }catch(e){} };
+  if(on&&!ALON){ askAlerts(); OneSignalDeferred.push(async OS=>{ if(OS.Notifications.permission){ apply(OS); LS.set('elal',true); show(0); toast('🔔 You’ll get an alert each time INEC declares a state'); } }); return; }
+  loadOS(); OneSignalDeferred.push(async OS=>apply(OS)); LS.set('elal',on); show(0); toast(on?'🔔 Results alerts on':'Results alerts off'); }
+
 /* the card list: greeting first (All), state stories first, read stories leave (like India) */
 function build(keep){
   const cur=keep&&list[i]&&isNews(list[i])?sid(list[i]):'';
@@ -542,6 +578,7 @@ function card(s){
   if(s.svc){ const T={jobs:['💼','Jobs in Nigeria','Latest vacancies and recruitment','See all jobs ›'],wx:['⛅','Weather','<span id="wxP">'+esc(STATE||'Lagos')+'</span> today','Full forecast ›'],ngn:['₦','Naira today','Exchange rates','All rates ›']}[s.svc];
     return `<article class="card scard" id="card"><div class="shd"><span class="ico">${T[0]}</span><div><b>${T[1]}</b><small>${T[2]}</small></div></div><div class="sbody" id="svcBody"><p class="sum" style="color:var(--muted)">Loading…</p></div>
       <button class="opt pri" type="button" style="margin:0 14px 14px;width:auto" data-svc="${s.svc}">${T[3]}</button></article>`; }
+  if(s.elec&&elLive()) return elHTML();
   if(s.elec){ const W=d=>Math.max(0,Math.ceil((new Date(d+'T08:00:00+01:00')-Date.now())/864e5)), P=W('2027-01-16'), G=W('2027-02-06'), today=new Date().toISOString().slice(0,10);
     const KD=[['2026-11-28','Sat 28 Nov 2026','Nationwide mock accreditation & voting'],['2026-12-15','Tue 15 Dec 2026',"Final voters' register"],['2027-01-14','Thu 14 Jan 2027','Presidential campaigns end'],['2027-01-16','Sat 16 Jan 2027','Presidential & National Assembly'],['2027-02-06','Sat 6 Feb 2027','Governorship & State Assemblies']];
     const n=list.filter(isNews).length;
@@ -597,6 +634,7 @@ function show(dir){
   if($('homeB')) $('homeB').onclick=()=>{ i=0; show(-1); };
   if(s.svc) svcFill(s.svc);
   if(s.pick&&$('pickSt')) $('pickSt').onclick=()=>$('stBtn').click();
+  if(s.elec&&$('elSt')){ $('elSt').onclick=elStates; $('elAl').onclick=elAlerts; }
   if(isNews(s)){ const k=sid(s); M.seen[k]=Date.now(); M.last=k; saveM(); readT=setTimeout(()=>markRead(s),6000);
     $('sv').onclick=()=>{ const on=SAVED.includes(k); SAVED=on?SAVED.filter(x=>x!==k):[k].concat(SAVED).slice(0,100); LS.set('saved',SAVED); markRead(s); show(0); toast(on?'Removed from saved':'🔖 Saved'); };
     $('dWa').onclick=e=>{ markRead(s); waPhoto(s,e); };
@@ -903,6 +941,7 @@ function fbBubble(){ const el=$('fbub'), L=FB.filter(m=>m.state==='in'&&!FBH.inc
 /* keep all four greeting pictures on the phone (service-worker cache) so the flash works offline */
 setTimeout(()=>{ try{ if(!(navigator.connection&&navigator.connection.saveData)) ['morning','afternoon','evening','night'].forEach(n=>fetch('/art/ng/flash/'+n+'.webp').catch(()=>{})); }catch(e){} },8000);
 loadFB(); setInterval(()=>{ if(!document.hidden) loadFB(); },60000);
+loadEL(); setInterval(()=>{ if(!document.hidden&&(TAB==='elec'||elLive())) loadEL(); },60000);
 if(q.get('fb')) setTimeout(()=>$('fbar').click(),900);
 
 async function loadJobs(){ try{ const r=await fetch('/editions/ng/jobs.json',{cache:'no-cache'}); if(!r.ok) return; const d=await r.json(); JOBS=d.jobs||[]; JUP=d.updated||'';
