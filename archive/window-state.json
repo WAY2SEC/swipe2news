@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T13:35:00+05:30",
+ "cutoff": "2026-12-17T14:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T11:35:00+05:30/2026-12-14T12:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 03:35 IST 14 Dec. Feeds 11:47 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: Gadkari Tirupati-Pileru highway in 6 months (Andhra Jyothy + AP7AM + AIR, late-found 05:02), Kuwait army intercepts drones / IRGC claim on Ali Al Salem (Siasat + Gulf News + Gulf Business, sensitive security). Duplicates: TGCSB Rs 55.87 cr refund (Lok Adalat/cyber refunds carded 13 Dec), Mancherial foreign job scam arrest (Jagtial accused carded 13 Dec), degree college bandh & Almatti (carded). Skipped: Puri-Tirupati Vande Bharat (only Vaartha/AP7AM, no page found), Khammam Tummala model city (only older pages). 8 district searches (Warangal, Srikakulam/Vizianagaram, Nalgonda/Suryapet, Karimnagar/Peddapalli, Prakasam, Eluru/West Godavari, Mahabubabad/Mulugu, Chittoor/Annamayya) gave only tag/old pages. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-14T12:05:00+05:30/2026-12-14T12:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 05:05 IST 17 Dec. Feeds 13:11 IST, 75/77 ok. add_repo not available; used existing clone. Published 4: Chikkadpally scooter 211 challans (DC+Siasat), Cyberabad 2026 crime report -8.7% (NTV, single routine), Jazan power plant hit, coalition blames Houthis (Siasat+Asharq Al-Awsat, sensitive, lbl claim), Meta 2-hour teen limit in US (Hans+Gizmodo+Android Headlines). Skipped as old: Matrix Pharmacorp R&D centre (16 Dec 18:32), TG women's basketball KIYG gold (16 Dec / 17 Dec 00:33), Hyderabad tanker demand (Hans 15 Dec). Not opened: NTV Hyderabad water threat, TV9 LKG/UKG 4,000 schools, Vakiti Srihari 2036 Olympics, Delhi fog flights. Chittoor CA murder-suicide: sensitive, not cross-checked this run. No district searches beyond feed. index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-17T13:35:00+05:30/2026-12-17T14:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 05:35 IST 17 Dec. Feeds 13:41 IST, 75/77 ok. add_repo not available; used existing clone. Published 2: TG draft policy merging Intermediate into school education, suggestions till Dec 31 (NewsMeter+DC), Asansol Chinakuri mine toll rises to 33 (Al Jazeera/Reuters+FPJ, sensitive, update of 16 Dec card that had aged out of news.json). Skipped as old: Guntur-Tirupati express extended to Tiruchirappalli (HMTV 15 Dec, AJ 11 Dec), APSRTC 3,000 e/CNG buses (South First 14 Dec), Konatham Dileep interim bail (15 Dec), Goyal 3 trade deals (15 Dec). Not opened: Vivek before ED (TNIE), Odisha workers brick kiln (Hindu), Gopanpally ganja, Kolkata CEO office fire (other-state limit). Few district searches (Nalgonda, Warangal, Srikakulam: nothing new). index/lang/sitemap edits reverted."
   }
  ],
  "seen": [
@@ -6881,6 +6881,36 @@
   },
   {
    "url": "https://telanganatoday.com/telangana-women-win-basketball-gold-shreyans-clinches-honours",
+   "d": "2026-12-17",
+   "w": "skip"
+  },
+  {
+   "url": "https://newsmeter.in/education/proposed-one-education-system-for-classes-1-to-12-telangana-invites-feedback-from-parents-students-781451",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/unified-school-system-planned-from-2027-2014678",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.freepressjournal.in/india/asansol-coal-mine-blast-death-toll-rises-to-33-after-15-more-bodies-located-rescue-operations-enter-day-4",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/guntur/gunturtirupati-express-extended-up-to-tiruchirappalli-225767",
+   "d": "2026-12-17",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/prakasam/railways-good-news-for-devotees-1584652.html",
    "d": "2026-12-17",
    "w": "skip"
   }
