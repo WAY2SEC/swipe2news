@@ -99,27 +99,22 @@
       /* menu row */
       '.ctyRow{display:flex;align-items:center;gap:10px;width:calc(100% - 36px);margin:6px 18px 10px;padding:12px 14px;border-radius:14px;background:#FDEBD2;color:#2A0A24;font:700 15px Outfit,"Noto Sans Telugu",sans-serif;border:0;text-align:left;cursor:pointer}' +
       '.ctyRow small{margin-left:auto;font-weight:600;color:#6B5A66}' +
-      /* tour */
-      '#s2nTour{position:fixed;inset:0;z-index:9400;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(20px + env(safe-area-inset-top)) 22px calc(20px + env(safe-area-inset-bottom));text-align:center;color:#fff;font-family:' + F + ';' +
-      'background:radial-gradient(80% 50% at 50% 0%,rgba(245,162,58,.22),transparent 65%),rgba(30,6,26,.97)}' +
-      '#s2nTour .tsk{position:absolute;top:calc(12px + env(safe-area-inset-top));right:14px;min-height:44px;padding:0 14px;border:0;background:none;color:#fff;opacity:.75;font:600 15px ' + F + ';cursor:pointer}' +
-      '#s2nTour .tst{font:800 12px/1 Outfit,"Noto Sans Telugu",sans-serif;letter-spacing:.12em;color:#F5A23A;margin-bottom:14px}' +
-      '#s2nTour .tph{position:relative;width:190px;height:250px;margin:0 auto 24px}' +
-      '#s2nTour .tcd{position:absolute;inset:0;border-radius:20px;background:#fff;box-shadow:0 16px 36px rgba(0,0,0,.45);overflow:hidden;text-align:left;color:#222}' +
-      '#s2nTour .tcd .im{height:44%;background:linear-gradient(135deg,#4A0E3F,#B34A2E 70%,#F5A23A)}#s2nTour .tcd .ln{height:10px;margin:12px 14px 0;border-radius:5px;background:#E9DDE4}#s2nTour .tcd .ln.s{width:55%}#s2nTour .tcd .ln.h{height:13px;background:#4A0E3F;width:80%}' +
-      '#s2nTour .tcd.b{transform:scale(.92) translateY(10px);opacity:.5}#s2nTour .st0 .tcd.a{animation:tSw 2.6s ease-in-out infinite}' +
-      '#s2nTour .thd{position:absolute;right:-8px;bottom:44px;font-size:48px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}#s2nTour .st0 .thd{animation:tHd 2.6s ease-in-out infinite}' +
-      '#s2nTour .fs{position:absolute;right:12px;bottom:14px;padding:6px 10px;border-radius:10px;border:1.5px solid #4A0E3F;color:#4A0E3F;font:800 11px ' + F + ';animation:tPu 1.4s ease-in-out infinite}' +
-      '#s2nTour .st1 .ln:not(.h){background:#F3D9B8}' +
-      '#s2nTour .ls{position:absolute;left:12px;right:12px;bottom:16px;display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:999px;border:1.5px solid #4A0E3F;color:#4A0E3F;font:800 12px ' + F + '}' +
-      '#s2nTour .bars{display:flex;gap:3px;align-items:flex-end;height:16px;margin-left:auto}#s2nTour .bars i{width:4px;height:6px;background:#F5A23A;border-radius:2px;animation:tBar .9s ease-in-out infinite}' +
-      '#s2nTour .bars i:nth-child(2){animation-delay:.15s}#s2nTour .bars i:nth-child(3){animation-delay:.3s}#s2nTour .bars i:nth-child(4){animation-delay:.45s}' +
-      '@keyframes tSw{0%,25%{transform:none}60%,100%{transform:translateX(-150%) rotate(-12deg);opacity:0}}@keyframes tHd{0%,20%{transform:none}60%{transform:translateX(-130px)}61%,100%{transform:none}}' +
-      '@keyframes tPu{0%,100%{box-shadow:0 0 0 0 rgba(245,162,58,.7)}50%{box-shadow:0 0 0 8px rgba(245,162,58,0)}}@keyframes tBar{0%,100%{height:4px}50%{height:16px}}' +
-      '#s2nTour h2{font-size:25px;font-weight:800;margin:0 0 8px}#s2nTour p{font-size:15.5px;line-height:1.55;opacity:.9;margin:0 auto 16px;max-width:340px}' +
-      '#s2nTour .try{min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);background:none;color:#fff;font:700 15px ' + F + ';cursor:pointer;margin-bottom:14px}' +
-      '#s2nTour .dts{display:flex;gap:7px;justify-content:center;margin:4px 0 18px}#s2nTour .dts i{width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.3);transition:width .2s}#s2nTour .dts i.on{width:22px;background:#F5A23A}' +
-      '#s2nTour .nx{min-width:250px;min-height:56px;border:0;border-radius:999px;background:linear-gradient(180deg,#FFC061,#F5A23A);color:#2A0A24;font:800 18px ' + F + ';cursor:pointer;box-shadow:0 8px 22px rgba(245,162,58,.4)}';
+      /* in-app tour (spotlight on real cards) */
+      '#s2nTour{position:fixed;inset:0;z-index:9400;pointer-events:none;font-family:' + F + '}' +
+      '#s2nTour.k0{background:linear-gradient(180deg,transparent 0,transparent 45%,rgba(20,4,17,.55) 100%)}' +
+      '#s2nTour .th{position:fixed;border-radius:16px;box-shadow:0 0 0 9999px rgba(20,4,17,.72),0 0 0 3px #F5A23A,0 0 26px 6px rgba(245,162,58,.6);transition:all .3s ease}' +
+      '#s2nTour .tw{position:fixed;font-size:44px;line-height:1;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5));transform:translate(-50%,0)}' +
+      '#s2nTour.k0 .tw{animation:tHd 2.2s ease-in-out infinite}#s2nTour.k1 .tw,#s2nTour.k2 .tw{animation:tTap 1.3s ease-in-out infinite}' +
+      '@keyframes tHd{0%,15%{transform:translate(-50%,0);opacity:1}65%{transform:translate(-190px,0);opacity:1}66%,100%{transform:translate(-50%,0);opacity:0}}' +
+      '@keyframes tTap{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-10px)}}' +
+      '#s2nTour .tb{position:fixed;left:14px;right:14px;max-width:420px;margin:0 auto;pointer-events:auto;background:#4A0E3F;color:#FFFDF5;border:1px solid rgba(245,162,58,.5);border-radius:20px;padding:14px 16px 14px;box-shadow:0 16px 40px rgba(0,0,0,.5);transition:top .3s ease}' +
+      '#s2nTour .tt{display:flex;align-items:center;justify-content:space-between;font:800 12px/1 Outfit,"Noto Sans Telugu",sans-serif;letter-spacing:.08em;color:#F5A23A}' +
+      '#s2nTour .tsk{min-height:40px;padding:0 4px 0 14px;border:0;background:none;color:#fff;opacity:.75;font:600 14px ' + F + ';cursor:pointer}' +
+      '#s2nTour .tb b{display:block;font-size:20px;margin:2px 0 4px}#s2nTour .tb b.ok{font-size:22px;text-align:center;margin:10px 0}' +
+      '#s2nTour .tb p{margin:0;font-size:15px;line-height:1.55;opacity:.95}' +
+      '#s2nTour .tf{display:flex;align-items:center;justify-content:space-between;margin-top:12px;min-height:8px}' +
+      '#s2nTour .dts{display:flex;gap:6px}#s2nTour .dts i{width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.3)}#s2nTour .dts i.on{width:20px;background:#F5A23A}' +
+      '#s2nTour .nx{min-height:46px;padding:0 20px;border:0;border-radius:999px;background:linear-gradient(180deg,#FFC061,#F5A23A);color:#2A0A24;font:800 16px ' + F + ';cursor:pointer}';
     var st = document.createElement('style'); st.id = 'cty-style'; st.textContent = css; document.head.appendChild(st);
 
     var ICON = {
@@ -215,52 +210,75 @@
     }
     window.s2nCountry = function () { open(true); };
 
-    /* ---- tour: how to swipe · read · listen (once, after the first welcome) ---- */
+    /* ---- in-app tour on the real cards: swipe · read · listen (once, after the first welcome) ---- */
     var TT = {
-      te: { st: 'దశ', sk: 'దాటవేయి', nx: 'తర్వాత ›', end: 'చదవడం మొదలుపెట్టండి ›', fs: 'పూర్తి వార్త ↗', ls: '▶ వినండి', tr: '🔊 ఇప్పుడే విని చూడండి',
-        say: 'స్వైప్ టూ న్యూస్‌కు స్వాగతం. వార్తలను ఇలా విని తెలుసుకోవచ్చు.', vl: 'te-IN',
-        s: [['స్వైప్ చేయండి', 'ఎడమకు స్వైప్ చేస్తే తర్వాతి వార్త. కుడికి స్వైప్ చేస్తే మునుపటి వార్త.'],
-          ['చదవండి', 'ఒక్కో వార్త సుమారు 60 పదాల్లోనే. పూర్తి వివరాలు కావాలంటే ‘పూర్తి వార్త’ నొక్కండి.'],
-          ['వినండి', '‘▶ వినండి’ నొక్కితే వార్తను చదివి వినిపిస్తాం. పనిలో ఉన్నా వార్తలు వినొచ్చు.']] },
-      en: { st: 'STEP', sk: 'Skip', nx: 'Next ›', end: 'Start reading ›', fs: P === 'ng' ? 'Read original ↗' : 'Full story ↗', ls: '▶ Listen', tr: '🔊 Try it now',
-        say: 'Welcome to Swipe2News. This is how you can listen to the news.', vl: P === 'ng' ? 'en-NG' : 'en-IN',
-        s: [['Swipe', 'Swipe left for the next story. Swipe right to go back.'],
-          ['Read', 'Every story in about 60 words. Tap ‘' + (P === 'ng' ? 'Read original source' : 'Full story') + '’ for all the details.'],
-          ['Listen', 'Tap ‘▶ Listen’ and we read the story aloud – news even when your hands are busy.']] },
-      hi: { st: 'चरण', sk: 'छोड़ें', nx: 'आगे ›', end: 'पढ़ना शुरू करें ›', fs: 'पूरी ख़बर ↗', ls: '▶ सुनें', tr: '🔊 अभी सुनकर देखें',
-        say: 'स्वाइप टू न्यूज़ में आपका स्वागत है। ख़बरें ऐसे सुन सकते हैं।', vl: 'hi-IN',
-        s: [['स्वाइप करें', 'बाएँ स्वाइप करें – अगली ख़बर। दाएँ स्वाइप करें – पिछली ख़बर।'],
-          ['पढ़ें', 'हर ख़बर क़रीब 60 शब्दों में। पूरी जानकारी के लिए ‘पूरी ख़बर’ दबाएँ।'],
-          ['सुनें', '‘▶ सुनें’ दबाएँ, हम ख़बर पढ़कर सुनाएँगे – काम करते हुए भी ख़बरें सुनें।']] }
+      te: { st: 'దశ', sk: 'దాటవేయి', nx: 'తర్వాత ›', end: 'చదవడం మొదలుపెట్టండి ›', ok: 'బాగుంది! 👍',
+        s: [['స్వైప్ చేసి చూడండి', 'ఈ వార్తను ఎడమకు స్వైప్ చేయండి – తర్వాతి వార్త వస్తుంది. కుడికి స్వైప్ చేస్తే మునుపటి వార్త.'],
+          ['చదవండి', 'ఒక్కో వార్త సుమారు 60 పదాల్లోనే. పూర్తి వివరాలు కావాలంటే ఈ ‘పూర్తి వార్త’ బటన్ నొక్కండి.'],
+          ['వినండి', 'ఈ ‘▶ వినండి’ నొక్కి చూడండి – వార్తను చదివి వినిపిస్తాం. పనిలో ఉన్నా వార్తలు వినొచ్చు.']] },
+      en: { st: 'STEP', sk: 'Skip', nx: 'Next ›', end: 'Start reading ›', ok: 'Great! 👍',
+        s: [['Try a swipe', 'Swipe this story to the left – the next story comes. Swipe right to go back.'],
+          ['Read', 'Every story in about 60 words. For all the details, tap this ‘' + (P === 'ng' ? 'Read original source' : 'Full story') + '’ button.'],
+          ['Listen', 'Tap this ‘▶ Listen’ button – we read the story aloud, even when your hands are busy.']] },
+      hi: { st: 'चरण', sk: 'छोड़ें', nx: 'आगे ›', end: 'पढ़ना शुरू करें ›', ok: 'बढ़िया! 👍',
+        s: [['स्वाइप करके देखें', 'इस ख़बर को बाएँ स्वाइप करें – अगली ख़बर आएगी। दाएँ स्वाइप करें – पिछली ख़बर।'],
+          ['पढ़ें', 'हर ख़बर क़रीब 60 शब्दों में। पूरी जानकारी के लिए यह ‘पूरी ख़बर’ बटन दबाएँ।'],
+          ['सुनें', 'यह ‘▶ सुनें’ बटन दबाकर देखें – हम ख़बर पढ़कर सुनाएँगे।']] }
     };
+    function vis(sels) { /* first matching element that is on screen */
+      for (var i = 0; i < sels.length; i++) { var l = document.querySelectorAll(sels[i]);
+        for (var j = 0; j < l.length; j++) { var r = l[j].getBoundingClientRect(); if (r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < innerHeight && r.left < innerWidth && r.right > 0) return l[j]; } }
+      return null; }
+    var TG = P === 'ng'
+      ? { card: ['#card'], read: ['#card a.orig', '#card .srcbar'], listen: ['#card #say', '#say'] }
+      : { card: ['.story.s2n:not([hidden])'], read: ['.story.s2n:not([hidden]) .srcfull a.fn', '.story.s2n:not([hidden]) .srow'], listen: ['.story.s2n:not([hidden]) .lis', '#listenBtn'] };
+    function cardKey() { var c = vis(TG.card); if (!c) return ''; var h = c.querySelector('h1,h2'); return (h && h.textContent || '').slice(0, 60); }
     function tour() {
-      try { if (ls.getItem('s2n.tourPending') !== '1') return; ls.removeItem('s2n.tourPending'); } catch (x) { return; }
-      var L = prefLang() || (P === 'ng' ? 'en' : 'te'), t = TT[L] || TT.en, k = 0;
-      var o = document.createElement('section'); o.id = 's2nTour'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); document.body.appendChild(o);
-      var stop = function () { try { speechSynthesis.cancel(); } catch (x) {} };
-      var close = function () { stop(); o.remove(); try { window.gtag && gtag('event', 'tour_swipe_done', { step: k + 1 }); } catch (x) {} try { window.dispatchEvent(new Event('s2ntourdone')); } catch (x) {} };
-      function draw() {
-        var s = t.s[k], ph;
-        if (k === 0) ph = '<div class="tcd b"><div class="im"></div><div class="ln h"></div><div class="ln"></div></div><div class="tcd a"><div class="im"></div><div class="ln h"></div><div class="ln"></div><div class="ln s"></div></div><div class="thd">👆</div>';
-        else if (k === 1) ph = '<div class="tcd"><div class="im"></div><div class="ln h"></div><div class="ln"></div><div class="ln"></div><div class="ln s"></div><span class="fs">' + esc(t.fs) + '</span></div>';
-        else ph = '<div class="tcd"><div class="im"></div><div class="ln h"></div><div class="ln"></div><div class="ln s"></div><span class="ls">' + esc(t.ls) + '<span class="bars"><i></i><i></i><i></i><i></i></span></span></div>';
-        o.setAttribute('aria-label', s[0]);
-        o.innerHTML = '<button type="button" class="tsk">' + esc(t.sk) + '</button><div class="tst">' + esc(t.st) + ' ' + (k + 1) + ' / 3</div>' +
-          '<div class="tph st' + k + '" aria-hidden="true">' + ph + '</div><h2>' + esc(s[0]) + '</h2><p>' + esc(s[1]) + '</p>' +
-          (k === 2 && 'speechSynthesis' in window ? '<button type="button" class="try">' + esc(t.tr) + '</button>' : '') +
-          '<div class="dts" aria-hidden="true">' + [0, 1, 2].map(function (i) { return '<i' + (i === k ? ' class="on"' : '') + '></i>'; }).join('') + '</div>' +
-          '<button type="button" class="nx">' + esc(k < 2 ? t.nx : t.end) + '</button>';
-        o.querySelector('.tsk').onclick = close;
-        o.querySelector('.nx').onclick = function () { if (k < 2) { k++; stop(); draw(); } else close(); };
-        var tr = o.querySelector('.try'); if (tr) tr.onclick = function () { try { stop(); var u = new SpeechSynthesisUtterance(t.say); u.lang = t.vl; u.rate = .95;
-          var v = (speechSynthesis.getVoices() || []).filter(function (x) { return (x.lang || '').toLowerCase().indexOf(t.vl.slice(0, 2)) === 0; })[0]; if (v) u.voice = v;
-          speechSynthesis.speak(u); window.gtag && gtag('event', 'tour_listen_try', { lang: L }); } catch (x) {} };
-        var n = o.querySelector('.nx'); if (n) n.focus();
+      try { if (ls.getItem('s2n.tourPending') !== '1') return; } catch (x) { return; }
+      var L = prefLang() || (P === 'ng' ? 'en' : 'te'), t = TT[L] || TT.en, k = 0, tries = 0, key0 = '', o, hole, bub, hand, tick = null;
+      /* wait until the first real card is on screen (and no other window covers it) */
+      var wait = setInterval(function () {
+        tries++; var cp = document.getElementById('ctyPick'), busy = (cp && !cp.hidden) || document.querySelector('.lgsv:not([hidden])');
+        if (!busy && cardKey()) { clearInterval(wait); start(); } else if (tries > 60) clearInterval(wait);
+      }, 250);
+      function start() {
+        try { ls.removeItem('s2n.tourPending'); } catch (x) {}
+        o = document.createElement('div'); o.id = 's2nTour'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-live', 'polite');
+        o.innerHTML = '<div class="th"></div><div class="tw">👆</div><div class="tb"></div>'; document.body.appendChild(o);
+        hole = o.querySelector('.th'); hand = o.querySelector('.tw'); bub = o.querySelector('.tb');
+        key0 = cardKey(); draw(); tick = setInterval(update, 300);
+        try { window.gtag && gtag('event', 'tour_swipe_show', { lang: L }); } catch (x) {}
       }
-      var x0 = null; o.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
-      o.addEventListener('touchend', function (e) { if (x0 == null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
-        if (dx < -50) { if (k < 2) { k++; stop(); draw(); } else close(); } else if (dx > 50 && k > 0) { k--; stop(); draw(); } }, { passive: true });
-      draw(); try { window.gtag && gtag('event', 'tour_swipe_show', { lang: L }); } catch (x) {}
+      function close() { clearInterval(tick); if (o) o.remove(); try { window.gtag && gtag('event', 'tour_swipe_done', { step: k + 1 }); } catch (x) {} try { window.dispatchEvent(new Event('s2ntourdone')); } catch (x) {} }
+      function next() { if (k < 2) { k++; draw(); } else close(); }
+      function target() { return k === 0 ? vis(TG.card) : vis(k === 1 ? TG.read : TG.listen); }
+      function draw() {
+        var s = t.s[k];
+        bub.innerHTML = '<div class="tt"><span>' + esc(t.st) + ' ' + (k + 1) + ' / 3</span><button type="button" class="tsk">' + esc(t.sk) + '</button></div>' +
+          '<b>' + esc(s[0]) + '</b><p>' + esc(s[1]) + '</p><div class="tf"><span class="dts">' + [0, 1, 2].map(function (i) { return '<i' + (i === k ? ' class="on"' : '') + '></i>'; }).join('') + '</span>' +
+          (k === 0 ? '' : '<button type="button" class="nx">' + esc(k < 2 ? t.nx : t.end) + '</button>') + '</div>';
+        bub.querySelector('.tsk').onclick = close; var n = bub.querySelector('.nx'); if (n) n.onclick = next;
+        o.className = 'k' + k; update();
+      }
+      function update() {
+        if (!o || !o.parentNode) { clearInterval(tick); return; }
+        if (k === 0 && key0 && cardKey() && cardKey() !== key0) {   /* the reader swiped a real card */
+          bub.innerHTML = '<b class="ok">' + esc(t.ok) + '</b>'; k = 1; setTimeout(draw, 900); key0 = ''; return; }
+        var el = target(), r = el ? el.getBoundingClientRect() : null;
+        if (!r) { hole.style.display = 'none'; return; }
+        var pad = k === 0 ? 0 : 8;
+        hole.style.display = k === 0 ? 'none' : 'block';
+        hole.style.left = (r.left - pad) + 'px'; hole.style.top = (r.top - pad) + 'px'; hole.style.width = (r.width + pad * 2) + 'px'; hole.style.height = (r.height + pad * 2) + 'px';
+        hand.style.display = 'block';
+        if (k === 0) { hand.style.left = (r.left + r.width * .62) + 'px'; hand.style.top = (r.top + r.height * .45) + 'px'; }
+        else { hand.style.left = (r.left + Math.min(r.width * .5, 60)) + 'px'; hand.style.top = (r.bottom + 2) + 'px'; }
+        var bh = bub.offsetHeight || 160, up = k === 0 ? false : (r.top + r.height / 2 > innerHeight / 2);
+        var top = k === 0 ? innerHeight - bh - 110 : up ? Math.max(12, r.top - pad - bh - 16) : Math.min(innerHeight - bh - 12, r.bottom + pad + 54);
+        bub.style.top = top + 'px';
+      }
+      /* tapping the real Listen button finishes the tour; it keeps playing */
+      document.addEventListener('click', function lc(e) { if (!o || !o.parentNode || k !== 2) return; var el = target();
+        if (el && el.contains(e.target)) { document.removeEventListener('click', lc, true); setTimeout(function () { try { window.gtag && gtag('event', 'tour_listen_try', { lang: L }); } catch (x) {} close(); }, 400); } }, true);
     }
 
     /* ☰ menu: "🌍 Country · Language" row (India: Explore sheet; Nigeria: menu panel) */
