@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T15:35:00+05:30",
+ "cutoff": "2026-12-17T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T13:35:00+05:30/2026-12-14T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 3,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 05:35 IST 14 Dec. Feeds 13:42 IST (76/77 ok). add_repo tool not available; used existing clone. Published 3: TG private degree/PG colleges bandh over 5 years of fee dues (Siasat + TNM), Makthal BC residential school students protest food (Telangana Today, single, lbl claim), Medak Macharam Mission Bhagiratha pipeline burst (Telangana Today). Updated IndiGo outage card points: Microsoft says Azure restored, Centre to ensure full refunds, 43 Hyderabad cancellations (Punjab Kesari/IANS + Siasat/PTI). Duplicates: OpenAI-Telangana roadmap (carded 12 Dec), Azure restoration (merged into IndiGo card). Skipped: TPCC executive Dec 15 (published 13 Dec / 05:26, before lookback), Owaisi delimitation abstention (rehash of 4 Dec remarks), Nandyal TDP-YSRCP clash (Sakshi and Andhra Jyothy give opposite accounts; sensitive, not cross-checkable), Hyderabad graveyard suspicious package (Siasat only, security story). Not opened: NIE Almatti dam opposition (only old pages), Vaartha eco-town (only 2025 pages). 8 district searches (Warangal, Nalgonda, Guntur, Tirupati, Karimnagar, Siddipet/Medak, Eluru/West Godavari, Vijayawada) gave only tag/old pages. build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-14T14:05:00+05:30/2026-12-14T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 07:05 IST 17 Dec. Feeds 15:11 IST, 74/77 ok. add_repo not available; used existing clone. Nothing published: opened items were all older than lookback - DC ASHA 25% wage hike (15 Dec 22:55), DC TGCET-2027 apply by Jan 21 (16 Dec 01:52), DC/Siasat HMWSSB next 200 days water plan (15 Dec), DC Singur dead storage (8 Dec); Hyderabad Metro takeover (Moneycontrol 16 Dec 16:45, takeover itself from May) old; TOI Jangaon interim collector (TT 15 Dec) old. Duplicate: TG Assembly from Dec 21. Not opened: Siasat (fetch refused: ASHA felicitation, Seethakka VB-G RAM G, Skoda price hike), Hindu Matrix Pharmacorp R&D centre (no direct link found), Eenadu/Disha Hyderabad Book Fair from Dec 18 (no direct link). District searches Adilabad, Nizamabad, Mancherial, Mahabubnagar, Kakinada, Nellore, Kadapa, Eluru: only tag pages, nothing new."
+  },
+  {
+   "window": "2026-12-17T15:35:00+05:30/2026-12-17T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 0,
+   "late": 0,
+   "sensitive": 3,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 07:35 IST 17 Dec. Feeds 15:11 IST, 74/77 ok (not refreshed since). add_repo not available; used existing clone. Nothing published. Single source (sensitive): Minister Vivek before ED (NT News 16:01; TNIE/Hyderabad Mail not opened), Chintoor ITDA PO removed (AJ live 12:38, update to 16 Dec story), Krishna job fraud Rs 60 lakh complaint (AJ live). Duplicates: Green Hydrogen Summit opening (covered 13:05), TG HC AI revenue orders (covered 06:05). Skipped: TTD Rs 1.76 cr Annaprasadam donation (AJ live: too few facts for card), Hyderabad Book Fair from Dec 18 (only older Siasat/DC pages), ThePrint hydrogen review (11 Dec, old). Not opened: Sircilla/Siddipet train January (TV9/Asianet/Vaartha), Alwyn-Miyapur flyover Rs 530 cr (HMTV), Guntur-Tirupati train extension (ETV), Explorer tiger Amrabad (TOI), AP fog alert (Vaartha). District searches Khammam, Srikakulam: only tag pages."
   }
  ],
  "seen": [
@@ -6993,6 +6993,16 @@
    "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/singur-reservoir-reaches-dead-storage-level-2012110",
    "d": "2026-12-17",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/minister-gaddam-vivek-venkataswamy-appears-before-the-ed-for-questioning-2586489",
+   "d": "2026-12-17",
+   "w": "single"
+  },
+  {
+   "url": "https://theprint.in/india/cm-naidu-pushes-andhra-to-become-green-hydrogen-hub/3124126/",
+   "d": "2026-12-17",
+   "w": "old"
   }
  ]
 }
