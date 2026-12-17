@@ -1,5 +1,7 @@
 # Nigeria news task – Swipe2News Nigeria (owner's instruction, 24 Nov 2026)
 
+**OWNER RULE – 17 Dec 2026 (app is live on Google Play): when in ANY doubt about a picture, use our standard Swipe2News logo picture.** Set `pic: "logo"` and no `img`. Doubt includes: who owns it or whether we may use it, whether it really shows THIS event/person/place, a near-miss library scene, an AI picture that could look like a real event, people's faces, government seals, other outlets' logos or watermarks. Use `img` only for photos the owner or our reporter sent, or official government/company press photos you are sure about; use an e/ library picture only when it exactly matches the event. The logo card is always safe.
+
 Readers: people in Nigeria (the Nigeria page /ng/ opens only on phones set to Nigerian time). English only.
 This task writes ONLY `editions/ng/news.json` and `editions/ng/corrections.json`. Never touch `news.json`, `archive/`,
 `jobs.json`, other `editions/`, the India tasks, phone alerts or any other file.

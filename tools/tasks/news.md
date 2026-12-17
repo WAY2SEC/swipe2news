@@ -1,5 +1,7 @@
 # Swipe2News — half-hour news edition (instructions for the scheduled task)
 
+**OWNER RULE – 17 Dec 2026 (app is live on Google Play): when in ANY doubt about a picture, use our standard Swipe2News logo picture.** Set `pic: "logo"` and no `img`. Doubt includes: who owns it or whether we may use it, whether it really shows THIS event/person/place, a near-miss library scene, an AI picture that could look like a real event, people's faces, government seals, other outlets' logos or watermarks. Use `img` only for photos the owner or our reporter sent, or official government/company press photos you are sure about; use an e/ library picture only when it exactly matches the event. The logo card is always safe.
+
 Know More. Scroll Less. Short Telugu news (with English and Hindi versions) for https://swipe2news.com, repo WAY2SEC/swipe2news.
 The task fires at :05 and :35 past each hour, 05:05–23:35 India time (from 14 Nov 2026; the 05:05 run covers the night since the last 23:35 run). Use the real current date and time in India (Asia/Kolkata).
 Unattended cloud run: don't ask questions; decide and continue.

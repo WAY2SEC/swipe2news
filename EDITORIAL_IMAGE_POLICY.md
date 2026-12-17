@@ -1,5 +1,7 @@
 # Swipe2News™ — Editorial Image Protection Policy
 
+**OWNER RULE – 17 Dec 2026 (app is live on Google Play): when in ANY doubt about a picture, use our standard Swipe2News logo picture.** Set `pic: "logo"` and no `img`. Doubt includes: who owns it or whether we may use it, whether it really shows THIS event/person/place, a near-miss library scene, an AI picture that could look like a real event, people's faces, government seals, other outlets' logos or watermarks. Use `img` only for photos the owner or our reporter sent, or official government/company press photos you are sure about; use an e/ library picture only when it exactly matches the event. The logo card is always safe.
+
 **Status:** Permanent policy · adopted 2 Dec 2026 · applies to every edition (India/Telugu, English, Hindi, Nigeria, state editions), the app, the website, previews, the e-paper, daily cards and push images.
 
 This policy governs **which picture a story may carry, how it is labelled, and what record we keep about it**. It does **not** change the approved news card design: the 3:2 editorial image area, layout, colours, fonts and label positions stay exactly as they are. Only the picture chosen, the label text and the stored metadata are in scope.

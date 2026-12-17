@@ -1,5 +1,7 @@
 # Swipe2News — village reporters' stories (scheduled task, :20 past each hour 06:20–22:20 IST)
 
+**OWNER RULE – 17 Dec 2026 (app is live on Google Play): when in ANY doubt about a picture, use our standard Swipe2News logo picture.** Set `pic: "logo"` and no `img`. Doubt includes: who owns it or whether we may use it, whether it really shows THIS event/person/place, a near-miss library scene, an AI picture that could look like a real event, people's faces, government seals, other outlets' logos or watermarks. Use `img` only for photos the owner or our reporter sent, or official government/company press photos you are sure about; use an e/ library picture only when it exactly matches the event. The logo card is always safe.
+
 Publish reporters' stories from the newsroom (Google Apps Script web app in reporter/config.js, window.W2S_NEWSROOM) into https://swipe2news.com (repo WAY2SEC/swipe2news). Fully automatic: no manual approval, but with the safeguards below. The newsroom KEY is given in the scheduled task's own prompt — never write it into any file. Unattended run: don't ask questions.
 
 1. GET THE REPO: mcp__claude-code-remote__add_repo owner "WAY2SEC", repo "swipe2news", access "push"; `git clone --depth 1 https://github.com/WAY2SEC/swipe2news /home/claude/swipe2news`. Read the newsroom URL from reporter/config.js. If empty, stop with "newsroom not connected yet".
