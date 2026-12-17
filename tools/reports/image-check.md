@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-17.json
 
-**168 error(s), 4 warning(s)**
+**168 error(s), 5 warning(s)**
 
 ## Errors
 
@@ -177,6 +177,7 @@ Files: news.json, archive/2026-12-17.json
 
 ## Warnings
 
+- 17.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/scientific-research used 3× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/rainwater-harvesting used 2× (no similar picture left in the library – consider adding one)
