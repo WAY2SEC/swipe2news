@@ -518,7 +518,7 @@ const ICO={save:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stro
    Leaders' photos only when the leader is the subject (named in the first words, not the target of an attack/probe);
    never people photos or sports pictures on crime, death or disaster stories (those get an agency logo or the logo card). */
 const LIB_CR={atiku:'Wikimedia Commons','lagos-house':'Wikimedia Commons',rail:'Wikimedia Commons',nafdac:'Wikimedia Commons'};
-const LIB_LOGO=new Set(['uba','dangote-logo','bua','efcc','police','coat-of-arms','ncdc','nema','ncc','nnpc','immigration','frsc','inec','customs','cbn','nafdac']);
+const LIB_LOGO=new Set(['glo','uba','dangote-logo','bua','efcc','police','coat-of-arms','ncdc','nema','ncc','nnpc','immigration','frsc','inec','customs','cbn','nafdac']);
 /* EDITORIAL_IMAGE_POLICY (2 Dec 2026): generic scene photos – not the story's own event – are labelled "Representative image" */
 const LIB_REP=new Set(['airport','army','navy','airforce','nscdc','basketball','boxing','football','brt','city-road','lagos-traffic','farm','flood','fuel-station','hospital','market','naira','power','rail','refinery','port','school','stadium']);
 const LIB_AI=new Set(['lagos-skyline','ballot-box','okada-keke','party-meeting','vote-counting','campaign-rally','nollywood','mosque','church','nysc','generator','okada-keke-2']);
@@ -526,7 +526,7 @@ const LEADERS=[['tinubu',/\b(Tinubu|President Bola)\b/],['shettima',/\bShettima\
 const SENS=/\b(kill\w*|dead|death|dies|died|murder\w*|attack\w*|kidnap\w*|abduct\w*|bandit\w*|gunmen|rape\w*|explosion|blast|crash\w*|accident|fire|burn\w*|stab\w*|shot|shoot\w*|lynch\w*|suicide|corpse|bod(y|ies)|victims?|injur\w*)\b/i;
 const TARGET=/\b(against|slams?|attacks?|accus\w*|blasts?|knocks?|criticis\w*|probes?|probing|sues?|sued|petition\w*|arrest\w*|impeach\w*|tackles?|faults?|condemns?|mocks?|insults?|query|queries|summons?|invites?|vs\.?|versus)\b/i;
 const TOPIC=[
- ['uba',/\b(UBA|United Bank for Africa)\b/],['bua',/\bBUA\b/],['dangote-logo',/\bDangote\b/],
+ ['glo',/\b(Glo|Globacom)\b/], ['uba',/\b(UBA|United Bank for Africa)\b/],['bua',/\bBUA\b/],['dangote-logo',/\bDangote\b/],
  ['vote-counting',/\b(collation|vote count\w*|counting of votes|results? (sheet|upload|declared))\b/i],['ballot-box',/\b(polls?|voting|voters?|ballots?|elections?|by-elections?|PVCs?|polling units?)\b/i],['inec',/\b(INEC|BVAS|IReV)\b/i],['campaign-rally',/\b(rall(y|ies)|campaigns?)\b/i],['party-meeting',/\b(primar(y|ies)|convention|caucus|NEC|NWC|defect\w*|party (meeting|leaders|members)|APC|PDP|ADC|NDC|LP|Labour Party|NNPP)\b/],['efcc',/\b(EFCC|ICPC)\b/],['nscdc',/\b(NSCDC|Civil Defence)\b/i],['frsc',/\b(FRSC|Road Safety)\b/i],
  ['immigration',/\b(Immigration|NIS|passports?|visas?)\b/],['customs',/\b(Customs|NCS)\b/],['nafdac',/\b(NAFDAC|fake drugs?|counterfeit)\b/i],['ncdc',/\b(NCDC|cholera|Lassa|mpox|outbreak|diphtheria|meningitis)\b/i],
  ['nema',/\b(NEMA|SEMA|emergency management)\b/i],['flood',/\b(flood\w*|downpour|rainstorm)\b/i],['airforce',/\b(Air Force|NAF|airstrikes?|air strikes?)\b/i],['navy',/\b(Navy|naval|NNS)\b/i],
