@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-17T05:05:00+05:30",
+ "cutoff": "2026-12-17T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-13T20:35:00+05:30/2026-12-13T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 12:35 IST 13 Dec. Feeds 20:43 IST (77/77 ok). add_repo tool not available; used existing clone. Published 2: Telangana 7,687 road deaths in 2025 / 21 a day (Telangana Today 17:14, MoRTH data; single), Lambadi protest at CM residence over ST status (Namasthe Telangana 18:35 + Telangana Today 20:34; confirmed). Not opened (feed URLs refused without search result; searches returned only older pages): Hindu Chinese manja 275 bobbins + Siasat 5 held Rs 2.75 lakh, Hindu cyber victims Rs 55.87 cr, Tiruchanur Rathotsavam, ICI Konaseema cuisine, SCR efficiency awards, CPI(M) GO 177, Israel Oct 7 inquiry (France24/Al Jazeera), BCCI press advisory (Siasat/IE). Single source sensitive not published: Kuppam elephant death (The Hindu only), AP man dies in Russian military camp (Telugu outlets not opened). build_previews index/lang/sitemap.xml reverted."
-  },
   {
    "window": "2026-12-13T21:05:00+05:30/2026-12-13T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 23:05-05:05 (overnight). Lookback from 15:05 IST 16 Dec. Feeds 00:27 IST (stale >1h at run time; 75/75 ok), supplemented with searches. add_repo not available; used existing clone. Published 11: TG World Bank Rs4,150 cr health plan (DC+Disha+Prabha), Pushkaralu Rs3,000 cr permanent works (DC), 23 critical care blocks in-charge supts (DC), HYDRAA illegal water trade (Siasat), Orvakal Rs80,000 cr (DC+Hindu), AP Mega PTM Dec 22 (Hindu), APSRTC strike notice Jan 11 (Hindu), AP 3.78 cr voters (DC), AP ITI-to-degree pathway (Hindu), Pulicat fishermen row (DC+PTI; sensitive, accounts differ), Nvidia chip theft 2 arrested in California (American Bazaar+IndiaBlooms; sensitive, nationality attributed to Fox News). Skipped: Amaravati FSI (only headline via aggregator), Vizag kidney transplant inquiry (single source, sensitive). Duplicates: T-Hub Texas, TGSCW egg racket. Typed feed URLs refused by fetch. index/lang/sitemap edits reverted."
+  },
+  {
+   "window": "2026-12-17T05:05:00+05:30/2026-12-17T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 05:05-06:05 (05:35 run did not save state). Lookback from 21:05 IST 16 Dec. Feeds 05:19 IST, 75/75 ok. add_repo not available; used existing clone. Feed URLs not returned by WebSearch were refused by fetch, and search mostly surfaced old articles. Published 3: Nipah 36 samples negative (Telangana Today 21:15 + ThePrint/PTI + DC; sensitive), Bandi Sanjay orders NHM recruitment probe (Hans 22:26 + DC; claim, sensitive), HC on AI-made revenue orders, Jangaon Collector to appear Dec 17 (DC 22:22). Skipped old: Cyclone Arnab/Murasu items (Oct articles), SC AP SEC candidate list (Oct). Duplicates: KTR poaching claim (Banswada speech covered), TGSRTC merger panel, Old City deed fraud. Not opened: Salar Jung gallery (Siasat), EPFO drive, AP bonded labour, KTR-Revanth (Hindu), Canada-Iran, Google settlement - direct feed links refused. index/lang/sitemap edits reverted."
   }
  ],
  "seen": [
@@ -6253,6 +6253,46 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/inquiry-launched-into-unauthorised-kidney-transplant-at-city-hospital-in-visakhapatnam/article71824007.ece",
    "d": "2026-12-17",
    "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/all-36-nipah-samples-test-negative",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://theprint.in/india/no-new-nipah-cases-in-telangana-tally-remains-at-seven-five-deaths/3128731/",
+   "d": "2026-12-17",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-reports-no-fresh-nipah-cases-2014698",
+   "d": "2026-12-17",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/karimnagar/health-department-needs-emergency-treatment-says-bandi-sanjay-1152280",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-health-department-needs-emergency-treatment-says-bandi-2014686",
+   "d": "2026-12-17",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-hc-flags-ai-passed-revenue-orders-2014617",
+   "d": "2026-12-17",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.aninews.in/news/national/politics/ktr-accuses-congress-of-poaching-10-brs-mlas-challenges-rahul-gandhi-to-disclose-amount-paid20261216225309/",
+   "d": "2026-12-17",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/committee-soon-to-study-tgsrtc-merger-process-1152338",
+   "d": "2026-12-17",
+   "w": "dup"
   }
  ]
 }
