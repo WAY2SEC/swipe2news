@@ -177,13 +177,13 @@ Files: news.json, archive/2026-12-17.json
 
 ## Warnings
 
+- 17.12.2026: e/railway-station-departures used 3× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/government-school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
-- 17.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
 - 17.12.2026: e/community-police-meeting used 3× (no similar picture left in the library – consider adding one)
