@@ -21,7 +21,7 @@
           states: [
             { code: 'TG', name: 'Telangana', te: 'తెలంగాణ', hi: 'तेलंगाना', page: '/', place: 'TS' },
             { code: 'AP', name: 'Andhra Pradesh', te: 'ఆంధ్రప్రదేశ్', hi: 'आंध्र प्रदेश', page: '/', place: 'AP' },
-            { code: 'RJ', name: 'Rajasthan', te: 'రాజస్థాన్', hi: 'राजस्थान', page: '/rj/', languages: ['hi', 'en'], def: 'hi' }
+            { code: 'RJ', name: 'Rajasthan', te: 'రాజస్థాన్', hi: 'राजस्थान', page: '/rj/', languages: ['hi', 'en'], def: 'hi', hold: true }   /* owner 18 Dec 2026: Rajasthan on hold – not offered in the list (only on /rj/ itself, so its readers can switch). Remove hold to offer it again */
           ] },
         { code: 'NG', name: 'Nigeria', te: 'నైజీరియా', hi: 'नाइजीरिया', flag: '🇳🇬', ed: 'ng', enabled: true, languages: ['en'], def: 'en' }
         /* later, when their feeds are live: GH, KE, ZA, ET, GB, US, AE, MY, ID */
@@ -55,7 +55,8 @@
       return c.def;
     }
     /* the reader's state: the one chosen here, else the state of the saved district */
-    function stBy(c, k) { return (c.states || []).filter(function (s) { return s.code === k; })[0]; }
+    function stList(c) { return (c.states || []).filter(function (s) { return !s.hold || P === 'rj'; }); }
+    function stBy(c, k) { return stList(c).filter(function (s) { return s.code === k; })[0]; }
     function placeSt() { try { var k = (JSON.parse(ls.getItem('w2s.prefs') || 'null') || {}).place || ''; return k === 'AP' || k.indexOf('ap-') === 0 ? 'AP' : k === 'st-RJ' ? 'RJ' : 'TG'; } catch (e) { return 'TG'; } }
     function curSt(c) { return c.states ? stBy(c, P === 'rj' ? 'RJ' : placeSt()) || c.states[0] : null; }
     function LC() { return sst && sst.languages ? sst : sel; }   /* languages of the chosen state, else of the country */
@@ -179,7 +180,7 @@
       var items = k === 'c'
         ? COUNTRIES.map(function (c) { var s = sub(c); return { v: c.code, on: c.code === sel.code, h: '<span class="fl">' + c.flag + '</span><span><b>' + esc(c.name) + '</b>' + (s ? '<small>' + esc(s) + '</small>' : '') + '</span>' }; })
         : k === 's'
-        ? sel.states.map(function (c) { var s = native(c); return { v: c.code, on: c.code === sst.code, h: '<span><b>' + esc(c.name) + '</b><small>' + esc(s) + '</small></span>' }; })
+        ? stList(sel).map(function (c) { var s = native(c); return { v: c.code, on: c.code === sst.code, h: '<span><b>' + esc(c.name) + '</b><small>' + esc(s) + '</small></span>' }; })
         : LC().languages.map(function (l) { var L = CFG.languages[l]; return { v: l, on: l === lang, h: '<span><b>' + esc(L.name) + '</b>' + (l !== 'en' ? '<small>' + esc(L.native) + '</small>' : '') + '</span>' }; });
       var ttl = k === 'c' ? t.cty : k === 's' ? t.sta : t.lng; sheet.setAttribute('aria-label', ttl);
       sheet.innerHTML = '<div class="sh"><div class="gr" aria-hidden="true"></div><h2>' + esc(ttl) + (lo.cty ? '<small>' + esc(k === 'c' ? lo.cty : k === 's' ? lo.sta : lo.lng) + '</small>' : '') + '</h2><div role="radiogroup">' +
