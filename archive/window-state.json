@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-18T06:05:00+05:30",
+ "cutoff": "2026-12-18T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T21:05:00+05:30/2026-12-14T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 13,
-   "published": 4,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 13:05 IST 14 Dec (window 21:05-22:05; 21:35 run left no state). Feeds 21:12 IST (75/77 ok; UN News, DW empty). add_repo tool not available; used existing clone. Published 4: KBR Park steel flyover first pier (Telangana Today 20:46, single), Hyderabad 10-hour water cut Dec 16 (Telangana Today 20:37, single), Dantalapally MPDO office locked over rent (Deccan Chronicle 19:02 + Hans India + Namasthe Telangana), Vasseur quits Ferrari (Al Jazeera 16:23 IST, single). Single source (sensitive, not published): UK accuses Russia FSB of energy cyberattack (Al Jazeera only; LBC/gov.uk results were 2022 pages). Skipped: TG no new Nipah cases (daily bulletin via TT only, similar card 13 Dec), toddy no-ban (Dec 11 pages), KL Rahul DC captain (first reported 10 Dec). Not opened (no fetchable match): The Hindu EV tax-exemption expiry, NH accidents rank, 500 m school drug buffer, SHIGRA, Nellore hostels CSR, Guntur mutation mela, Sagar Kavach; DC graduate MLC 1.29 lakh (search returned older pages). No district searches this run. index/lang/sitemap.xml from build_previews reverted."
-  },
   {
    "window": "2026-12-14T22:05:00+05:30/2026-12-14T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 21:05 IST 17 Dec. Feeds 05:17 IST, 74/75 ok. add_repo not available; used existing clone. thehindu.com refused (permission). Standard search does not index fresh news; extended does. Single-source sensitive: Wardhannapet MLA toddy (Hans), Kakinada 7-year jail (DC). Duplicates: Cyberabad annual report (Siasat x2, Hans), deputy sarpanch polls, popcorn seed (Aug), corvettes (2 Nov). Skipped: EPF writ petitions, Nipah Thursday bulletin and Nigeria grid (first published before lookback)."
+  },
+  {
+   "window": "2026-12-18T06:05:00+05:30/2026-12-18T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 19,
+   "published": 18,
+   "late": 16,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 22:05 IST 17 Dec. 06:35 run left no state. Feeds 06:20 IST, 72/75 ok. add_repo not available; used existing clone. Duplicates: Cyberabad Rs 60 cr refunds (annual report), Sircilla alternative crops, TG school enrolment, Essar. Old: EOS-05 satellite (Sept), 21 kg ganja (14:00 17 Dec), 600 temples (18:28). Not opened: AU distance exam (Hindu), wildlife board robotic elephants (TOI)."
   }
  ],
  "seen": [
@@ -6603,6 +6603,121 @@
    "url": "https://thehansindia.com/news/cities/warangal/congress-mla-drinks-palm-toddy-to-reassure-workers-amid-nipah-fears-1152721",
    "d": "2026-12-18",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/mukhyaamshalu/abn-andhrajyothy-today-breaking-news-live-updates-in-telugu-news-18th-december-2026-3747.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-high-court-orders-interim-relief-in-reliance-ai-data-centre-land-acquisition-1586806.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-attracts-20000-crore-investments-from-three-major-groups-2014998",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/apsrtc-tightens-norms-on-deployment-of-staff-for-od-duties-1152830",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/vit-ap-students-earn-nasa-recognition-for-discovering-critical-cybersecurity-flaw-1152812",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/west-godavari/job-drive-1586665.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/srikakulam/maha-saura-yagam-to-be-held-in-arasavalli-from-the-20th-1586663.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/bc-commission-issues-fresh-notice-to-sultania",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-appoints-five-officials-joint-study-tummidihatti-barrage-project-1586766.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/revanth-reddy-message-ias-officers-telangana-brand-ambassadors-harvard-mcrhrd-1586713.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-govt-adviser-says-top-priority-for-education-development-2014985",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-drug-free-state-ganja-drugs-minister-jupally-krishna-rao-1586752.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/vijayawada-water-contamination-at-petrol-bunk-accidental-1152693",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/vizianagaram/paddy-procurement-at-a-snails-pace-1586633.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/west-godavari/grass-and-cereal-fodders-problem-in-west-dist-1586661.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.millenniumpost.in/big-stories/anti-doping-law-gst-reforms-among-six-bills-on-parliaments-winter-session-agenda-687412",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/business/market-compass/tamo-to-hike-vehicle-prices-from-jan-1-1152841",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/karimnagar/alternative-crops-should-be-encouraged-1586650.html",
+   "d": "2026-12-18",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-government-school-admissions-tops-south-india-ranks-third-nationally-1586720.html",
+   "d": "2026-12-18",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-5000-temple-construction-ttd-erk-1586564.html",
+   "d": "2026-12-18",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/seven-arrested-in-odisha-to-hyderabad-marijuana-supply-network/article71828085.ece",
+   "d": "2026-12-18",
+   "w": "old"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/india/india-gets-eye-in-sky-as-isro-launches-first-imaging-sat-into-orbit",
+   "d": "2026-12-18",
+   "w": "old"
   }
  ]
 }
