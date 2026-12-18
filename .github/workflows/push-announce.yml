@@ -11,6 +11,7 @@ on:
       te:    { description: "Telugu line", required: true }
       en:    { description: "English line", required: true }
       url:   { description: "Link to open", required: true, default: "https://swipe2news.com/?stories=1" }
+      image: { description: "Picture (optional): full https link to a JPG/PNG on swipe2news.com, about 2:1 (e.g. 1440x720)", required: false, default: "" }
 
 jobs:
   send:
@@ -23,6 +24,7 @@ jobs:
           TE: ${{ inputs.te }}
           EN: ${{ inputs.en }}
           URL: ${{ inputs.url }}
+          IMG: ${{ inputs.image }}
         shell: python
         run: |
           import json, os, sys, urllib.request, urllib.error
@@ -38,6 +40,9 @@ jobs:
               "url": os.environ["URL"],
               "ttl": 43200,
           }
+          img = os.environ.get("IMG", "").strip()
+          if img:  # big picture in the alert: Chrome/web, Android app and iPhone
+              body.update({"chrome_web_image": img, "big_picture": img, "ios_attachments": {"pic": img}})
           req = urllib.request.Request("https://api.onesignal.com/notifications",
               data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
               headers={"Authorization": "Key " + os.environ["ONESIGNAL_REST_KEY"], "Content-Type": "application/json; charset=utf-8"},
