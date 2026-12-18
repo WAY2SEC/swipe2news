@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Swipe2News Nigeria – heavy-traffic alerts. Only readers who turned on traffic alerts for their city
 (tags edition=ng AND traffic_lagos=1 / traffic_abuja=1). One alert per city per run, listing the worst roads that are
-10+ minutes slower than normal; at most one alert per city every 2 hours, the same road at most once every 2 hours; none 22:00–06:00 WAT."""
+10+ minutes slower than normal; while traffic is heavy, one alert per city every 30 minutes (owner, 18 Dec 2026); none 22:00–06:00 WAT."""
 import datetime as dt, json, os, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -25,10 +25,10 @@ def main():
     st = {k: v for k, v in st.items() if (now - dt.datetime.fromisoformat(v)).total_seconds() < 6 * 3600}
     for city in sorted({r['city'] for r in d.get('routes', [])}):
         bad = [r for r in d['routes'] if r['city'] == city and r['delay_min'] >= heavy and
-               (r['id'] not in st or (now - dt.datetime.fromisoformat(st[r['id']])).total_seconds() >= 7200)]
+               (r['id'] not in st or (now - dt.datetime.fromisoformat(st[r['id']])).total_seconds() >= 1700)]
         if not bad: continue
-        last = st.get('city_' + city)   # at most one traffic alert per city every 2 hours
-        if last and (now - dt.datetime.fromisoformat(last)).total_seconds() < 7200: continue
+        last = st.get('city_' + city)   # owner, 18 Dec 2026: while traffic is heavy, one alert per city every 30 minutes, until 10 pm
+        if last and (now - dt.datetime.fromisoformat(last)).total_seconds() < 1700: continue
         top = bad[:3]
         eta = lambda r: (now + dt.timedelta(minutes=r['now_min'])).strftime('%I:%M %p').lstrip('0').lower()
         r0 = top[0]
