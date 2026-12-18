@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-18T07:05:00+05:30",
+ "cutoff": "2026-12-18T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-14T22:05:00+05:30/2026-12-14T23:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 14:05 IST 14 Dec. Feeds 22:12 IST (73/77 ok). add_repo tool not available; used existing clone. Published 3: Midwest Energy rare earth magnet plant at IDA Bollaram (Business Standard 19:57 + ThePrint/PTI + Dawn/AFP), AP SHIGRA AI grievance system (Deccan Chronicle 21:59 + IANS), Nakrekal MLA drinks toddy amid Nipah (Siasat 22:00 + FPJ/PTI; sensitive, lbl claim). Duplicate: TG Godavari-Cauvery conditional nod (same event as 21:05 Polavaram card). Skipped (old): CM-OpenAI meeting (12 Dec), Mars Telangana (9 Dec PR wire), TG 1,632 pedestrian deaths (Oct 2026 pages). Not opened (no fetchable match): Karimnagar AYUSH hospital, T-Works-Renvion, TG 4 national water awards, Jagan police age limit, Tummala NITI Aayog. General TG/AP date searches returned only home/tag pages; no district searches this run. index/lang/sitemap.xml from build_previews reverted."
-  },
   {
    "window": "2026-12-14T23:05:00+05:30/2026-12-15T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 22:05 IST 17 Dec. 06:35 run left no state. Feeds 06:20 IST, 72/75 ok. add_repo not available; used existing clone. Duplicates: Cyberabad Rs 60 cr refunds (annual report), Sircilla alternative crops, TG school enrolment, Essar. Old: EOS-05 satellite (Sept), 21 kg ganja (14:00 17 Dec), 600 temples (18:28). Not opened: AU distance exam (Hindu), wildlife board robotic elephants (TOI)."
+  },
+  {
+   "window": "2026-12-18T07:05:00+05:30/2026-12-18T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 18,
+   "published": 16,
+   "late": 14,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 6,
+   "skipped": 7,
+   "review": 0,
+   "gaps": "Lookback from 23:05 IST 17 Dec. Feeds 07:29 IST, 70/75 ok. add_repo not available; used existing clone. Single-source sensitive: Warangal West MLA on pensions (Hans). Not opened: custodial death bail (NIE), wildlife board robotic elephants (TOI), 886 posts already covered. check_news --fix wrongly copied 8 trimmed 18 Dec cards into the 17 Dec archive; reverted."
   }
  ],
  "seen": [
@@ -6718,6 +6718,161 @@
    "url": "https://www.tribuneindia.com/news/india/india-gets-eye-in-sky-as-isro-launches-first-imaging-sat-into-orbit",
    "d": "2026-12-18",
    "w": "old"
+  },
+  {
+   "url": "https://www.v6velugu.com/nasha-mukth-telangana-befofe-2029-adivasi-welfare-say-governor-siv-paratap-sukla",
+   "d": "2026-12-18",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/kurnool/ijtima-begins-1586599.html",
+   "d": "2026-12-18",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/tirumala-vaikunta-dwara-darshan-arrangements-completed-for-10-days-1586810.html",
+   "d": "2026-12-18",
+   "w": "dup"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/andhra-pradesh/all-devotess-are-requested-to-use-of-public-transport-during-vaikunta-ekadashi-tirumala-for-darshan-519649.html",
+   "d": "2026-12-18",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-government-school-students-future-innovation-challenge-thub-66-projects-1586721.html",
+   "d": "2026-12-18",
+   "w": "dup"
+  },
+  {
+   "url": "https://hospitalitybizindia.com/news-track/krishna-gvk-plans-inr-400-crore-five-star-hotel-near-hyderabad-airport/",
+   "d": "2026-12-18",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.hngn.com/articles/274158/20261217/newsom-commute-166-death-sentences-court-balks-rest.htm",
+   "d": "2026-12-18",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details",
+   "d": "2026-12-18",
+   "w": "skip"
+  },
+  {
+   "url": "https://prabhanews.com/swachh-bharat-cleanliness-drive-at-gundlapochampally-railway-station/",
+   "d": "2026-12-18",
+   "w": "skip"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/nhai-invites-tenders-for-915-crore-nh-544d-expansion-in-andhra-pradesh-1979678.html",
+   "d": "2026-12-18",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/congress-mla-slams-centre-for-neglecting-pensioners-welfare-1152717",
+   "d": "2026-12-18",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/vijayawada-mock-parliament-organised-1152855",
+   "d": "2026-12-18",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-seeks-centre%E2%80%99s-approval-for-hyderabad-metro-rail-phase-2-expansion",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-demands-fair-share-krishna-river-waters-tribunal-hearing-1586735.html",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-urges-centre-to-stop-karnataka-almaty-dam-height-increase-1586753.html",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-cm-chandrababu-to-launch-13-quantum-innovations-at-amaravati-quantum-leap-day-1586733.html",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/rapid-strides-towards-the-gandhi-sarovar-project-government-prepares-the-action-plan-609374",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/telangana-lift-irrigation-projects-raise-water-concerns-in-ap-1586745.html",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-go-59-go-118-property-regularisation-new-applications-1586729.html",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/visakhapatnam/priority-for-resolving-public-issues-1586685.html",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/collector-says-naxal-free-polavaram-district-is-historic-achievement-2015021",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/rajahmundry/tribal-welfare-helped-in-eliminating-naxals-collector-k-dinesh-kumar-1152840",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-to-inaugurate-missions-showcasing-indigenous-aerospace-technology-2014988",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/eluru/eluru-good-governance-week-prashasan-gaon-ki-ore-dec-18-226845",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/kurnool/training-for-sarpanches-1586605.html",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/fitness-arena-opens-at-ashoka-college-1152719",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/vijayawada-elocution-competitions-held-1152774",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/2-iranian-spies-jailed-in-uk-for-targeting-london-based-journalists-3603332/",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.v6velugu.com/-egg-racket-controversy-women%E2%80%99s-congress-protests-against-ktr-across-telangana-",
+   "d": "2026-12-18",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/mahila-congress-seeks-probe-into-alleged-ktr-family-links-to-fertility-scam-2014983",
+   "d": "2026-12-18",
+   "w": "pub"
   }
  ]
 }
