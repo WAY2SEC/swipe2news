@@ -39,6 +39,7 @@ Publish reporters' stories from the newsroom (Google Apps Script web app in repo
    Swipe2News – Know More. Scroll Less.
    ```
    Facts only from the published story; keep attribution ("…అని ఆరోపణ") and the same safeguards on names. Send it after the "Deploy website" run that contains the story has succeeded, so the link and its preview work; if that takes more than 10 minutes, send it anyway and say the link may need a few more minutes.
+   WHATSAPP CARD (owner standard, 18 Dec 2026): for EVERY story published in this run also make the 1080×1920 card: `python3 tools/whatsapp_card.py <sid> [<sid> …] --out <scratch folder outside the repo>`. Look at each card with Read (right photo, Telugu letters drawn properly, nothing cut), then send the JPGs with SendUserFile together with the text. The card is drawn by the app's own approved share-card design – never change that design. Do not commit the cards. If a card fails, send the text and link anyway and say so.
 
 TELUGU STYLE: follow tools/tasks/telugu_style.md for every Telugu word (clear, respectful, natural when read aloud).
 
