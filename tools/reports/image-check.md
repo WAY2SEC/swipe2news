@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-18.json
 
-**172 error(s), 30 warning(s)**
+**172 error(s), 31 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,7 @@ Files: news.json, archive/2026-12-18.json
 
 ## Warnings
 
+- photo without verification status (imgver): ఆలేరు ఆసుపత్రిలో జేసీ పర్యటన
 - 18.12.2026: e/hospital-outpatient-queue used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/bus-stand-rush used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/municipal-council-meeting used 5× (no similar picture left in the library – consider adding one)
