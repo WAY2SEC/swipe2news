@@ -182,7 +182,7 @@ Files: news.json, archive/2026-12-18.json
 ## Warnings
 
 - photo without verification status (imgver): ఆలేరు ఆసుపత్రిలో జేసీ పర్యటన
-- 18.12.2026: e/protest-dharna-chowk used 9× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/protest-dharna-chowk used 10× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/bus-stand-rush used 8× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/government-school-classroom used 10× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/government-exam-aspirants used 2× (no similar picture left in the library – consider adding one)
