@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-18.json
 
-**172 error(s), 31 warning(s)**
+**172 error(s), 33 warning(s)**
 
 ## Errors
 
@@ -182,15 +182,21 @@ Files: news.json, archive/2026-12-18.json
 ## Warnings
 
 - photo without verification status (imgver): ఆలేరు ఆసుపత్రిలో జేసీ పర్యటన
+- 18.12.2026: e/veterinary-camp used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/government-school-classroom used 5× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/bus-stand-rush used 5× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/road-widening used 3× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/charminar used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/protest-dharna-chowk used 6× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/primary-health-centre used 3× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/justice-scales used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hospital-outpatient-queue used 2× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/bus-stand-rush used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/municipal-council-meeting used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/court-hearing used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/drinking-water-scheme used 8× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/food-manufacturing used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/paddy-transplanting used 2× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/protest-dharna-chowk used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/school-classroom used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/tank-bund used 2× (no similar picture left in the library – consider adding one)
@@ -201,15 +207,11 @@ Files: news.json, archive/2026-12-18.json
 - 18.12.2026: e/water-tanker-village used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/legal-aid-consultation used 2× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/justice-scales used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/vaccination-clinic used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/primary-health-centre used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/digital-classroom used 4× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/government-school-classroom used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hyderabad-landmarks used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/road-widening used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
