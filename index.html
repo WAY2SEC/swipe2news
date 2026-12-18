@@ -1631,8 +1631,11 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .s2n .cfoot.dock.dock2::before,.s2n .cfoot.dock.dock2::after{display:none!important}
 .s2n .cfoot.dock.dock2>*{pointer-events:auto}
 .s2n .cfoot.dock.dock2 .dprev,.s2n .cfoot.dock.dock2 .dnext,.s2n .cfoot.dock.dock2 .ca.sv,.s2n .cfoot.dock.dock2 .ca.dl,.s2n .cfoot.dock.dock2 .ca.sh,.s2n .cfoot.dock.dock2 .dsep,.s2n .cfoot.dock.dock2 .dprog{display:none!important}
-.s2n .cfoot.dock.dock2 .dcw{background:#4A0E3F!important;border-radius:999px!important;padding:6px 14px!important;box-shadow:0 4px 14px rgba(46,8,39,.25)}
-.s2n .cfoot.dock.dock2 .ca.dwa{margin-left:auto!important;width:52px!important;height:52px!important;box-shadow:0 6px 18px rgba(37,211,102,.45)!important}
+.s2n .cfoot.dock.dock2 .dcw{background:#fff!important;border:1.5px solid #4A0E3F!important;border-radius:999px!important;padding:6px 14px!important;box-shadow:none!important;transition:none!important}
+.s2n .cfoot.dock.dock2 .dcw .dcount,.s2n .cfoot.dock.dock2 .dcw .dcount *,.s2n .cfoot.dock.dock2 .dcw .mysl{color:#4A0E3F!important;opacity:1!important}
+.s2n .cfoot.dock.dock2 .ca.dwa{margin-left:auto!important;width:52px!important;height:52px!important;background:#fff!important;border:1.5px solid #25D366!important;box-shadow:none!important}
+.s2n .cfoot.dock.dock2 .ca.dwa svg path{fill:#25D366!important}
+:root[data-theme="dark"] .s2n .cfoot.dock.dock2 .dcw,:root[data-theme="dark"] .s2n .cfoot.dock.dock2 .ca.dwa{background:transparent!important}
 .story.nc .sline{display:flex!important;align-items:center}
 .story.nc .sline .slsave{margin:-6px 0 -6px auto;flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid #4A0E3F;background:#fff;color:#4A0E3F;display:grid;place-items:center;padding:0;cursor:pointer}
 .story.nc .sline .slsave.on{background:#4A0E3F;color:#F5A23A}.story.nc .sline .slsave.on svg{fill:#F5A23A}

@@ -282,12 +282,13 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 .toast.on{opacity:1}
 
 /* owner 18 Dec 2026: no bottom bar – only MySwipe (left) and WhatsApp (right); Save sits on the date line */
-.dock{background:none!important;box-shadow:none!important;overflow:visible!important;padding:0!important;pointer-events:none}
+.dock{box-shadow:none!important;overflow:visible!important;pointer-events:none}
 .dock>*{pointer-events:auto}
 .dock .prev,.dock .next,.dock #sv,.dock #sh{display:none!important}
 .dock .dicons{margin-left:auto;background:none!important}
-.dock .mys{background:var(--deep)!important;border-radius:999px;padding:0 14px;box-shadow:0 4px 14px rgba(46,8,39,.25)}
-.dock .dwa{width:52px!important;height:52px!important;box-shadow:0 6px 18px rgba(37,211,102,.45)}
+.dock{background:#fff!important;margin:0!important;padding:6px 12px max(8px,env(safe-area-inset-bottom))!important;border-radius:0!important}
+.dock .mys{background:#fff!important;border:1.5px solid var(--deep)!important;border-radius:999px;padding:0 14px;box-shadow:none!important;color:var(--deep)!important}.dock .mys *{color:var(--deep)!important}
+.dock .dwa{width:52px!important;height:52px!important;background:#fff!important;border:1.5px solid #25D366!important;box-shadow:none!important}.dock .dwa svg path{fill:#25D366!important}
 .meta .msv{margin-left:auto;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--deep);background:#fff;color:var(--deep);display:grid;place-items:center;padding:0;cursor:pointer}
 .meta .msv.on{background:var(--deep);color:#F5A23A}.meta .msv.on svg{fill:#F5A23A}
 </style>
