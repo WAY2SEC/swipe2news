@@ -128,3 +128,6 @@ India cards use the Nigeria look, in `<style id="card-white-v2">` (the locked bl
 - Source bar: thin top line, "మూలం: <source>" left, outlined plum "పూర్తి వార్త ↗" button right. The small "AI సారాంశం" chip is removed (AI pictures keep their own label).
 - Campaign strip (`campStrip()`): one cream line under the report line, only when there is real free space above the dock and never on sad/sensitive stories; rotates WhatsApp channel / share with family / become a reporter (te/en/hi).
 - New country editions use the same look.
+
+## Change 18 Dec 2026 (owner-approved preview)
+- Side padding `--nc-pad` 18px → 12px (`<style id="card-full-width-v3">`), so text uses more of the card width. Text stays left-aligned (no justify rule above). Fonts, sizes, weights, line heights and the 3:2 image are unchanged.
