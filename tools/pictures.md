@@ -342,3 +342,5 @@ Use ONLY when the story is about that one party's own action (joins, quits, wins
 - A story with no exact photo/picture (pic "logo") now gets our own line-art drawing for its topic from `art/l/` (court, police, hospital, school, farm, rain, election, govt, money, train, bus, temple, candle, ambulance, fire, cyber, sports …). The topic comes from the headline first, then the section, then the summary (`artLineFor` in scenes.js).
 - About 1 in 4 of these cards keeps the swipe2news logo banner, so readers don't see the logo on every card. `noart` stays the banner.
 - These are our own vector drawings (not AI, not photos), labelled "చిత్రణ / Illustration / चित्रण". Never use them to suggest a real event photo.
+
+- Nigeria (18 Dec 2026): same rule in ng/index.html (`lineNG`, English topic list incl. oil, naira, football, security shield); label "Illustration"; about 1 in 4 no-photo cards keep the banner.

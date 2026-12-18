@@ -572,6 +572,51 @@ function ngAssignDay(list){ const used={}, out=new Map(), rows=(list||[]).filter
 artNG=function(s){ const k=_artNG0(s); return (k&&NG_DAY&&s&&NG_DAY.has(s.h))?NG_DAY.get(s.h):k; };
 /* owner 17 Dec 2026: no exact picture for the news → our standard banner. Only leaders' own photos and official logos stay automatic. */
 { const _ngR=artNG, LEAD=new Set(LEADERS.map(x=>x[0])); artNG=function(s){ const k=_ngR(s); return k&&(LEAD.has(k)||LIB_LOGO.has(k))?k:''; }; }
+/* owner 18 Dec 2026 ("same go for nigeria too"): no exact picture → our own line-art drawing for the topic (/art/l/, label "Illustration");
+   about 1 in 4 of these cards keeps the swipe2news banner. Never a wrong photo. */
+const NG_LINE=[
+ [/\b(?:passes away|passed away|died|dies|death|tribute|condolence|funeral|burial|mourn\w*)\b/i,'candle'],
+ [/\b(?:fire|blaze|inferno|explosion|explodes?)\b/i,'fire'],
+ [/\b(?:accident|crash|collision|tanker|auto crash)\b/i,'ambulance'],
+ [/\b(?:cyber|online fraud|scam|hack\w*|OTP|ponzi|EFCC)\b/i,'cyber'],
+ [/\b(?:court|judge|bail|verdict|tribunal|justice|lawsuit|sued|arraign\w*)\b/i,'court'],
+ [/\b(?:bandits?|kidnap\w*|terror\w*|Boko Haram|ISWAP|army|military|troops|soldiers|insecurity|security|DSS)\b/i,'shield'],
+ [/\b(?:police|arrest\w*|suspects?|robbery|theft|murder\w*|NDLEA|drugs?|cult\w*)\b/i,'police'],
+ [/\b(?:INEC|elections?|voters?|polls?|candidates?|aspirants?|primar(?:y|ies)|ballot|governorship race|campaign)\b/i,'election'],
+ [/\b(?:protest\w*|strike|NLC|TUC|ASUU|picket\w*|demonstrat\w*)\b/i,'protest'],
+ [/\b(?:non-oil|exports?|imports?|T-bills?|treasury|bonds?|yields?|interest rates?|MPR)\b/i,'money-ng'],
+ [/\b(?:Hajj|pilgrims?|Umrah)\b/i,'plane'],
+ [/\b(?:football|Super Eagles|Falcons|NPFL|AFCON|goals?|striker|sent off|Rangers|Enyimba|Pillars|Ajax|Arsenal|Chelsea|Barcelona|Madrid|Getafe|Premier League|LaLiga|Champions League)\b/i,'football'],
+ [/\b(?:oil|crude|NNPC|refiner\w*|Dangote refinery|petrol|fuel|pipeline|PMS|diesel|gas)\b/i,'oil'],
+ [/\b(?:train|railway|rail|NRC)\b/i,'train'],
+ [/\b(?:flight|airport|airline|aviation|NCAA|FAAN)\b/i,'plane'],
+ [/\b(?:road|highway|bridge|expressway|BRT|bus|transport|okada|keke)\b/i,'road'],
+ [/\b(?:power|electricity|grid|TCN|DisCo\w*|blackout|tariff band|solar)\b/i,'power'],
+ [/\b(?:water|borehole|dam)\b/i,'water'],
+ [/\b(?:flood\w*|rain\w*|storm|NiMet|weather)\b/i,'rain'],
+ [/\b(?:heat ?wave|harmattan|dust haze)\b/i,'sun'],
+ [/\b(?:farm\w*|crops?|harvest|agric\w*|food prices|maize|rice|cassava|fertili[sz]er)\b/i,'farm'],
+ [/\b(?:hospital|health|doctors?|nurses?|disease|cholera|lassa|malaria|NCDC|medical|vaccin\w*)\b/i,'hospital'],
+ [/\b(?:school|students?|pupils?|exams?|WAEC|NECO|JAMB|UTME|universit\w*|polytechnic|teachers?|education|NELFUND|UNILAG|vice-chancellor|VC|lecturers?|NYSC|corps members)\b/i,'school'],
+ [/\b(?:jobs?|recruitment|vacanc\w*|unemploy\w*|hiring)\b/i,'jobs'],
+ [/\b(?:football|Super Eagles|Falcons|NPFL|AFCON|goal|striker|match|league|Premier League)\b/i,'football'],
+ [/\b(?:medal|champion\w*|tournament|olympic\w*|athlet\w*|boxing|basketball|sports?)\b/i,'sports'],
+ [/\b(?:movie|film|Nollywood|actor|actress|singer|album|music|Afrobeats|celebrity|BBNaija)\b/i,'cinema'],
+ [/\b(?:women|woman|girls?|female)\b/i,'women'],
+ [/\b(?:naira|budget|CBN|bank\w*|loans?|tax\w*|revenue|inflation|economy|billion|trillion|N\d|₦|stock|NGX|debt)\b/i,'money-ng'],
+ [/\b(?:AI|tech\w*|startup\w*|software|internet|telecom\w*|NCC|digital|app)\b/i,'tech'],
+ [/\b(?:meeting|summit|talks|conference|review)\b/i,'meeting'],
+ [/\b(?:Senate|House of Reps|Reps|National Assembly|lawmakers?|bill|minister\w*|FEC|Tinubu|Presidency|governor|government|federal|state assembly)\b/i,'govt'],
+ [/\b(?:APC|PDP|LP|Labour Party|ADC|NNPP|party|rally|defect\w*|leader|speech|alleg\w*)\b/i,'speech'],
+ [/\b(?:forest|wildlife|tiger|lion|zoo)\b/i,'forest'],
+ [/\b(?:village|community|communities|rural|LGA|council)\b/i,'village'],
+ [/\b(?:US|USA|China|UK|Russia|Ghana|world|global|international|ECOWAS|AU|UN)\b/i,'world'],
+ [/\b(?:Lagos|Abuja|city|cities|estate|housing)\b/i,'city'],
+];
+const ngHs=t=>{ let h=5381; for(let i=0;i<t.length;i++) h=((h<<5)+h+t.charCodeAt(i))|0; return h>>>0; };
+function lineNG(s){ if(!s||s.noart) return ''; if(ngHs((s.url||'')+'|'+(s.h||''))%4===0) return '';   // ~1 in 4: the swipe2news banner
+  for(const t of [[s.h,s.statl].join(' '), s.cat, String(s.p||'').slice(0,160)]) { const u=String(t||''); if(u) for(const [rx,k] of NG_LINE) if(rx.test(u)) return k; } return 'city'; }
+window.__lineNG=lineNG;
 function card(s){
   if(s.jobhead){ const g=JOBS.filter(j=>j.gov).length, o=JOBS.length-g;
     return `<article class="card jcard jhead" id="card"><div class="jtop"><span class="jico">💼</span><div><b>Jobs in Nigeria</b><small>${JOBS.length?`${o} vacancies · ${g} government recruitment`:'Loading the latest vacancies…'}</small></div></div>
@@ -607,7 +652,7 @@ function card(s){
     <div class="hint">Swipe for today's top stories ›</div></article>`; }
   const id=sid(s), share=location.origin+'/ng/s/'+id+'.html', mins=Math.max(1,Math.round(((s.p||'').split(/\s+/).length+(s.h||'').split(/\s+/).length)/200));
   const isNew=M.prevVisit&&new Date(s.pub).getTime()>M.prevVisit;
-  const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), PIC=own?'/art/ng/'+esc(s.pic):(LK?'/art/ng/lib/'+LK:''), CR=own?s.cr:(LK?(LIB_AI.has(LK)?'AI Illustration':LIB_LOGO.has(LK)?'':(LIB_REP.has(LK)?'Representative image':'File photo')+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):''); // EDITORIAL_IMAGE_POLICY: generic scenes say Representative image
+  const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), LN=(own||LK)?'':lineNG(s), PIC=own?'/art/ng/'+esc(s.pic):(LK?'/art/ng/lib/'+LK:(LN?'/art/l/'+LN:'')), CR=LN?'Illustration':own?s.cr:(LK?(LIB_AI.has(LK)?'AI Illustration':LIB_LOGO.has(LK)?'':(LIB_REP.has(LK)?'Representative image':'File photo')+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):''); // EDITORIAL_IMAGE_POLICY: generic scenes say Representative image
   return `<article class="card" id="card">
     <div class="pic has${PIC&&LIB_LOGO.has(LK)?' lg':''}">${PIC?`<picture><source srcset="${PIC}.webp" type="image/webp"><img class="ph" src="${PIC}.jpg" alt=""></picture>${LIB_LOGO.has(LK)?'':'<i class="shade"></i>'}${CR?`<span class="cr">${esc(CR)}</span>`:''}`:'<picture><source srcset="/art/logo-card.webp" type="image/webp"><img class="ph" src="/art/logo-card.jpg" alt="Swipe2News"></picture>'}
       <i class="dot"></i></div>
@@ -672,14 +717,14 @@ async function storyImage(s){   // 9:16 story picture (owner, 2 Dec 2026): photo
   const W=1080,H=1920,c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
   try{ await document.fonts.ready; }catch(e){}
   x.fillStyle='#FFFDF5'; x.fillRect(0,0,W,H);
-  const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), src=own?'/art/ng/'+s.pic+'.jpg':(LK?'/art/ng/lib/'+LK+'.jpg':'');
+  const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), LN=(own||LK)?'':lineNG(s), src=own?'/art/ng/'+s.pic+'.jpg':(LK?'/art/ng/lib/'+LK+'.jpg':(LN?'/art/l/'+LN+'.jpg':''));
   const PH=820;
   if(src){ try{ const im=await loadImg(src);
       if(LIB_LOGO.has(LK)){ x.fillStyle='#FFFDF5'; x.fillRect(0,0,W,PH); const r2=Math.min(W*.75/im.width,PH*.8/im.height); x.drawImage(im,(W-im.width*r2)/2,(PH-im.height*r2)/2,im.width*r2,im.height*r2); }
       else { const r=Math.max(W/im.width,PH/im.height), iw=im.width*r, ih=im.height*r; x.save(); x.beginPath(); x.rect(0,0,W,PH); x.clip(); x.drawImage(im,(W-iw)/2,(PH-ih)*.3,iw,ih); x.restore(); } }
     catch(e){ x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); } }
   else { x.fillStyle='#4A0E3F'; x.fillRect(0,0,W,PH); try{ const im=await loadImg('/art/logo-card.jpg'); const r=Math.max(W/im.width,PH/im.height), iw=im.width*r, ih=im.height*r; x.save(); x.beginPath(); x.rect(0,0,W,PH); x.clip(); x.drawImage(im,(W-iw)/2,(PH-ih)/2,iw,ih); x.restore(); }catch(e){} } // owner 17 Dec 2026: standard no-photo banner
-  const cr=own?s.cr:(LK?(LIB_AI.has(LK)?'AI Illustration':LIB_LOGO.has(LK)?'':(LIB_REP.has(LK)?'Representative image':'File photo')+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):'');
+  const cr=LN?'Illustration':own?s.cr:(LK?(LIB_AI.has(LK)?'AI Illustration':LIB_LOGO.has(LK)?'':(LIB_REP.has(LK)?'Representative image':'File photo')+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):'');
   if(cr){ x.font='600 26px "Noto Sans",sans-serif'; const tw=x.measureText(cr).width; x.fillStyle='rgba(0,0,0,.5)'; x.fillRect(W-tw-60,28,tw+34,48); x.fillStyle='#fff'; x.fillText(cr,W-tw-43,61); }
   // Swipe2News bar right after the picture
   const BY=PH, BH=130; x.fillStyle='#4A0E3F'; x.fillRect(0,BY,W,BH); x.fillStyle='#F5A23A'; x.fillRect(0,BY+BH-6,W,6);
