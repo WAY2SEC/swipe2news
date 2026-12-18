@@ -31,3 +31,6 @@ Publish reporters' stories from the newsroom (Google Apps Script web app in repo
 TELUGU STYLE: follow tools/tasks/telugu_style.md for every Telugu word (clear, respectful, natural when read aloud).
 
 Rules: in the repo change only news.json, archive/, photos/rep-*.jpg, photos/off-*.jpg and what build_previews.py generates. Never download photos of people from the web yourself — only the editor's uploads (2c) and reporters' photos. Never put the KEY in any file. Do not post anywhere, do not send email, do not create or change scheduled tasks. Finish with one line: reporter / web stories published / not published, published yes/no.
+
+## Never a wrong photo (owner, 18 Dec 2026 – top rule)
+Use a photo only when it is the exact person, place or event of this story. If there is any doubt, set pic "logo": the app then shows our topic line-art drawing (or the logo banner). Never use a photo of a different person, a different place, a different incident or an old event. A wrong picture is worse than no picture.

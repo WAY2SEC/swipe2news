@@ -82,3 +82,6 @@ duplicates, Mixed approval for sensitive news, neutrality, pictures, corrections
 ## 5. Report
 Finish with one line: how many stories were added, the newest headline, and how many feeds
 worked (from status.json).
+
+## Never a wrong photo (owner, 18 Dec 2026 – top rule)
+Use a photo only when it is the exact person, place or event of this story. If there is any doubt, set pic "logo": the app then shows our topic line-art drawing (or the logo banner). Never use a photo of a different person, a different place, a different incident or an old event. A wrong picture is worse than no picture.
