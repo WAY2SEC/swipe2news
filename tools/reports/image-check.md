@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-18.json
 
-**172 error(s), 13 warning(s)**
+**172 error(s), 15 warning(s)**
 
 ## Errors
 
@@ -181,9 +181,12 @@ Files: news.json, archive/2026-12-18.json
 
 ## Warnings
 
+- 18.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/digital-classroom used 4× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/government-school-classroom used 4× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/bus-stand-rush used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/municipal-council-meeting used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/government-school-classroom used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hyderabad-landmarks used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/drinking-water-scheme used 4× (no similar picture left in the library – consider adding one)
@@ -192,6 +195,5 @@ Files: news.json, archive/2026-12-18.json
 - 18.12.2026: e/road-widening used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/school-classroom used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/digital-classroom used 3× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
