@@ -23,25 +23,25 @@ def main():
     try: st = json.load(open(STATE, encoding='utf-8'))
     except Exception: st = {}
     st = {k: v for k, v in st.items() if (now - dt.datetime.fromisoformat(v)).total_seconds() < 6 * 3600}
-    for city in sorted({r['city'] for r in d.get('routes', [])}):
-        bad = [r for r in d['routes'] if r['city'] == city and r['delay_min'] >= heavy and
-               (r['id'] not in st or (now - dt.datetime.fromisoformat(st[r['id']])).total_seconds() >= 1700)]
-        if not bad: continue
-        last = st.get('city_' + city)   # owner, 18 Dec 2026: while traffic is heavy, one alert per city every 30 minutes, until 10 pm
-        if last and (now - dt.datetime.fromisoformat(last)).total_seconds() < 1700: continue
-        top = bad[:3]
+    # owner, 18 Dec 2026: "Push alert for all Nigerians" – one alert for every Nigeria reader with alerts on
+    # (except readers who switched traffic alerts off: tag traffic_off=1), every 30 minutes while traffic is heavy, until 10 pm.
+    bad = [r for r in d.get('routes', []) if r['delay_min'] >= heavy]
+    last = st.get('all')
+    if bad and not (last and (now - dt.datetime.fromisoformat(last)).total_seconds() < 1700):
+        bad.sort(key=lambda r: (r['city'] != 'Lagos', -r['delay_min']))
         eta = lambda r: (now + dt.timedelta(minutes=r['now_min'])).strftime('%I:%M %p').lstrip('0').lower()
-        r0 = top[0]
+        r0 = bad[0]
+        more = [r for r in bad[1:] if r['route'] != r0['route']][:2]
         title = f'🚦 {r0["from"]} → {r0["to"]}: +{r0["delay_min"]} min traffic'
         text = (f'Leave now, arrive about {eta(r0)} ({r0["now_min"]} min, usually {r0["normal_min"]}).'
-                + ''.join(f' Also slow: {r["from"]} → {r["to"]} +{r["delay_min"]} min.' for r in top[1:2])
-                + ' Live traffic: TomTom.')
+                + (' Also slow: ' + ', '.join(f'{r["from"]} → {r["to"]} +{r["delay_min"]}' for r in more) + '.' if more else '')
+                + ' Tap for all roads. Live traffic: TomTom.')
         body = {'app_id': APP_ID, 'target_channel': 'push',
                 'filters': [{'field': 'tag', 'key': 'edition', 'relation': '=', 'value': 'ng'}, {'operator': 'AND'},
-                            {'field': 'tag', 'key': 'traffic_' + city.lower(), 'relation': '=', 'value': '1'}],
-                'headings': {'en': title}, 'contents': {'en': text[:180]}, 'url': SITE + 'ng/?traffic=1',
+                            {'field': 'tag', 'key': 'traffic_off', 'relation': 'not_exists'}],
+                'headings': {'en': title}, 'contents': {'en': text[:200]}, 'url': SITE + 'ng/?traffic=1',
                 'chrome_web_icon': SITE + 'icon-192.png', 'chrome_web_badge': SITE + 'icon-192.png',
-                'web_push_topic': 'ng-traffic-' + city.lower(), 'ttl': 3600}
+                'web_push_topic': 'ng-traffic', 'ttl': 1800}
         ok = True
         if dry or not key:
             print(f'[{"dry" if dry else "no key"}] {title} | {text}')
@@ -54,9 +54,7 @@ def main():
                 print('sent', title, res.get('id'), res.get('errors') or ''); ok = bool(res.get('id'))
             except Exception as e:
                 print('FAILED', e); ok = False
-        if ok:
-            for r in top: st[r['id']] = now.isoformat(timespec='minutes')
-            st['city_' + city] = now.isoformat(timespec='minutes')
+        if ok: st['all'] = now.isoformat(timespec='minutes')
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
     json.dump(st, open(STATE, 'w', encoding='utf-8'), indent=1)
 
