@@ -39,6 +39,10 @@ def sid(s):  # same id as the app (index.html sid()), so the alert opens that ex
 
 def when(s):
     try: return datetime.datetime.fromisoformat(str(s.get('pub') or ''))
+    except Exception: pass
+    try:  # stories without "pub" (e.g. reporter stories): use d "DD.MM.YYYY" + t "HH:MM" as IST
+        dd, mm, yy = str(s.get('d') or '').split('.'); hh, mi = str(s.get('t') or '').split(':')
+        return datetime.datetime(int(yy), int(mm), int(dd), int(hh), int(mi), tzinfo=datetime.timezone(datetime.timedelta(hours=5, minutes=30)))
     except Exception: return None
 
 def text(s, lang):
