@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-18.json
 
-**172 error(s), 57 warning(s)**
+**172 error(s), 58 warning(s)**
 
 ## Errors
 
@@ -183,23 +183,26 @@ Files: news.json, archive/2026-12-18.json
 
 - photo without verification status (imgver): సీఎంకు యాదగిరిగుట్ట ఆహ్వానం
 - photo without verification status (imgver): ఆలేరు ఆసుపత్రిలో జేసీ పర్యటన
-- 18.12.2026: e/coastal-fishing-harbour used 3× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/hyderabad-landmarks used 5× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/primary-health-centre used 6× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/digital-citizen-service-centre used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/government-school-classroom used 12× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/hitec-city-2 used 4× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/digital-classroom used 11× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/vaccination-clinic used 5× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/coastal-fishing-harbour used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/substation-repair used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/fisheries-worker-safety used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/power-cut-at-home used 2× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/public-health-coverage-desk used 6× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/government-school-classroom used 11× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/hospital-outpatient-queue used 6× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/water-tanker-village used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/transformer-repair used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/municipal-council-meeting used 15× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/digital-classroom used 11× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/school-classroom used 12× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/road-widening used 11× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/paddy-transplanting used 6× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/hyderabad-landmarks used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hospital-ward used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/rice-farmers used 7× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/school-classroom used 11× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/recruitment-notification used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/tractor-ploughing used 6× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/nellore-aquaculture used 2× (no similar picture left in the library – consider adding one)
@@ -209,23 +212,21 @@ Files: news.json, archive/2026-12-18.json
 - 18.12.2026: e/tank-bund used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/drinking-water-scheme used 9× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/community-police-meeting used 7× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/public-health-coverage-desk used 6× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/protest-dharna-chowk used 12× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/office-hiring-interview used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/charminar used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/justice-scales used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/bus-stand-rush used 8× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/government-exam-aspirants used 2× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/hospital-outpatient-queue used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/war-aid used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/court-building used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/water-tanker-supply used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hitec-city used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/hitec-city-2 used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/legal-aid-consultation used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/cyber-fraud-phone used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hospital-bed-shortage used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/rural-sports-ground used 4× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/primary-health-centre used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/gulf-city-alert used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/space-rocket-launch used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/job-fair-interviews used 2× (no similar picture left in the library – consider adding one)
