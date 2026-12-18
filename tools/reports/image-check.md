@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-18.json
 
-**172 error(s), 28 warning(s)**
+**172 error(s), 30 warning(s)**
 
 ## Errors
 
@@ -181,7 +181,11 @@ Files: news.json, archive/2026-12-18.json
 
 ## Warnings
 
-- 18.12.2026: e/drinking-water-scheme used 6× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/drinking-water-scheme used 8× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/food-manufacturing used 4× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/paddy-transplanting used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/protest-dharna-chowk used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/school-classroom used 5× (no similar picture left in the library – consider adding one)
@@ -189,9 +193,7 @@ Files: news.json, archive/2026-12-18.json
 - 18.12.2026: e/vaccination-clinic used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/court-building used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/protest-dharna-chowk used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/bus-stand-rush used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/food-manufacturing used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/rice-farmers used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/water-tanker-village used 2× (no similar picture left in the library – consider adding one)
