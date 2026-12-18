@@ -27,6 +27,18 @@ Publish reporters' stories from the newsroom (Google Apps Script web app in repo
 6. MARK PUBLISHED only after a successful push: {"action":"published","key":KEY,"id","link":"https://swipe2news.com/s/<sid>"} for reporter items, {"action":"reviewpublished",…} for web items.
 
 7. SendUserMessage only when something happened: counts, each "<Telugu headline> – <reporter> (PIN <pin>, <place>) – https://swipe2news.com/s/<sid>" (mark sensitive ones and what was withheld), items not published with reasons, photos not used, "Published: yes/no".
+   READY-TO-PASTE WHATSAPP TEXT (owner standard, 18 Dec 2026): for EVERY story published in this run, add the text below in the same message, each story in its own code block so the owner can copy it. You only write the text; never post it to WhatsApp.
+   ```
+   *<headline exactly as on the site>*
+
+   <short Telugu line 1: the main fact>
+   <short Telugu line 2: the next useful detail>
+
+   👉 https://swipe2news.com/s/<sid>.html?v=1
+
+   Swipe2News – Know More. Scroll Less.
+   ```
+   Facts only from the published story; keep attribution ("…అని ఆరోపణ") and the same safeguards on names. Send it after the "Deploy website" run that contains the story has succeeded, so the link and its preview work; if that takes more than 10 minutes, send it anyway and say the link may need a few more minutes.
 
 TELUGU STYLE: follow tools/tasks/telugu_style.md for every Telugu word (clear, respectful, natural when read aloud).
 
