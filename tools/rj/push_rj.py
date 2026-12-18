@@ -17,10 +17,11 @@ FEED = os.path.join(ROOT, 'editions', 'rj', 'news.json')
 STATE = os.path.join(ROOT, 'push', 'state-rj.json')
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 SITE = 'https://swipe2news.com/'
-SLOTS = [((6, 7, 8, 9, 10), 'morning', {'hi': '☀️ सुप्रभात, राजस्थान!', 'en': '☀️ Good morning, Rajasthan!'}),
-         ((12, 13, 14, 15), 'afternoon', {'hi': '🌤️ दोपहर की ताज़ा ख़बर', 'en': "🌤️ This afternoon's top story"}),
-         ((17, 18, 19), 'evening', {'hi': '🌆 शाम की अहम ख़बर', 'en': "🌆 This evening's top story"}),
-         ((20, 21), 'night', {'hi': '🌙 शुभ रात्रि – आज की अहम ख़बर', 'en': "🌙 Good night – today's top story"})]
+# Rajasthani greetings (owner, 18 Dec 2026): राम-राम सा / खम्मा घणी सा – the way people greet each other in Rajasthan.
+SLOTS = [((6, 7, 8, 9, 10), 'morning', {'hi': '☀️ राम-राम सा! सुप्रभात, राजस्थान', 'en': '☀️ Ram Ram sa! Good morning, Rajasthan'}),
+         ((12, 13, 14, 15), 'afternoon', {'hi': '🌤️ खम्मा घणी सा! दोपहर री ताज़ा ख़बर', 'en': "🌤️ Khamma Ghani sa! This afternoon's top story"}),
+         ((17, 18, 19), 'evening', {'hi': '🌆 राम-राम सा! सांझ री अहम ख़बर', 'en': "🌆 Ram Ram sa! This evening's top story"}),
+         ((20, 21, 22), 'night', {'hi': '🌙 शुभ रात्रि सा – आज री अहम ख़बर', 'en': "🌙 Good night, sa – today's top story"})]
 
 
 def sid(s):  # same id as /ng/ (and index.html)
@@ -66,10 +67,12 @@ def main():
     sent_any = False
     for lang in ('hi', 'en'):
         t = top if lang == 'hi' else dict(top, **(top.get('en') or {}))
+        lf = ([{'field': 'tag', 'key': 'lang', 'relation': '=', 'value': 'en'}] if lang == 'en'
+              else [{'field': 'tag', 'key': 'lang', 'relation': '!=', 'value': 'en'}])
+        # owner, 18 Dec 2026: /rj/ readers (edition=rj) AND India-app readers who chose Rajasthan in their settings (place=st-RJ)
         body = {'app_id': APP_ID, 'target_channel': 'push',
-                'filters': [{'field': 'tag', 'key': 'edition', 'relation': '=', 'value': 'rj'}, {'operator': 'AND'}]
-                           + ([{'field': 'tag', 'key': 'lang', 'relation': '=', 'value': 'en'}] if lang == 'en'
-                              else [{'field': 'tag', 'key': 'lang', 'relation': '!=', 'value': 'en'}]),
+                'filters': [{'field': 'tag', 'key': 'edition', 'relation': '=', 'value': 'rj'}] + lf + [{'operator': 'OR'},
+                            {'field': 'tag', 'key': 'place', 'relation': '=', 'value': 'st-RJ'}] + lf,
                 'headings': {'en': slot[1][lang]}, 'contents': {'en': short(t['h'] + ' – ' + (t.get('p') or ''), 150)},
                 'url': SITE + 'rj/?s=' + sid(top) + '&lang=' + lang, 'chrome_web_icon': SITE + 'icon-192.png', 'chrome_web_badge': SITE + 'icon-192.png',
                 'web_push_topic': 'rj-top-' + lang, 'ttl': 6 * 3600}
