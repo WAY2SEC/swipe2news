@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-18T13:05:00+05:30",
+ "cutoff": "2026-12-18T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-15T11:05:00+05:30/2026-12-15T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 6,
-   "late": 5,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 03:05 IST 15 Dec. Feeds 11:16 IST (75/75 ok); 920 uncovered events in lookback. add_repo tool not available; used existing clone. Feed URLs typed directly were refused (Siasat dosa shops, OGH lizard not opened). Published 6: TG Rs 21,000 cr borrowing nod (Siasat 11:04, single), Papannapet KGBV girls ill (TT 09:24 + Andhra Jyothy + HMTV, confirmed, sensitive-health, no names), TG govt school enrolment down 42,000 (TV9 + HMTV), tenant farmer Farmer ID mandatory (Andhra Jyothy + Vaartha), TG 16 national water awards (V6 + Namasthe Telangana), AP Rs 690 cr to panchayats (Andhra Jyothy + Vaartha). Old: Kuppam elephant death (DC 12 Dec). Fewer than 8 district searches (1). index/lang/sitemap.xml from build_previews reverted."
-  },
   {
    "window": "2026-12-15T11:35:00+05:30/2026-12-15T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 04:35 IST 18 Dec. Feeds 13:01 IST, 72/77 ok. add_repo not available; existing clone used. Single-source sensitive: arrest of ex-minister Kakani at Nellore (Disha opened; Sakshi listed but not openable) - NOT in seen, retry next run as an update of the 05:05 card. Duplicates: Raymond/Lokesh, Sara Duterte reaction. Skipped: NMDC 408 jobs (readable page before lookback), private weather forecast. Not opened/found: Guntur adulterated chilli powder, prisons staffing, onion prices, YTPS ash slurry. About 72 web calls; uncovered TG/AP events remain."
+  },
+  {
+   "window": "2026-12-18T13:05:00+05:30/2026-12-18T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 20,
+   "published": 14,
+   "late": 11,
+   "sensitive": 4,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 05:05 IST 18 Dec. Feeds 13:31 IST, 66/77 ok. add_repo not available; existing clone used. Published includes 2 updates (Kakani arrest, Peru toll 19; both keep their _sid). Single-source sensitive: Nagpur (Chennur) suspected murder (HMTV; Eenadu not openable) - NOT in seen. The Hindu URLs from the feed refused and not found by search: Tirumala ghat vehicles blacklisted, YSRCP on 15.7% growth, YTPS ash slurry, Dravidian University, IIITDM Kurnool, AP farmers' debts. Not found: Nirmal petrol bunk, FitCop 2.0, Karimnagar Pex, prisons staffing. Basara Pushkaralu dates (HMTV 13:41) is after this window - for next run. About 95 of 100 web calls; uncovered TG/AP events remain."
   }
  ],
  "seen": [
@@ -8393,6 +8393,126 @@
    "url": "https://www.dishadaily.com/telangana/cold-weather-to-intensify-in-the-state-609430",
    "d": "2026-12-18",
    "w": "skipped"
+  },
+  {
+   "url": "https://telugu.asianetnews.com/andhra-pradesh/former-minister-kakani-govardhan-reddy-arrested-in-nellore-articleshow-ycmyv6l",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/nellore/former-minister-kakani-govardhan-reddy-placed-under-house-arrest-in-nellore-vk-1586862.html",
+   "d": "2026-12-18",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/former-minister-kakani-govardhan-reddy-arrested-609434",
+   "d": "2026-12-18",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/karimnagar/cp-goush-alam-orders-curbs-ahead-of-prbt-2026-exam-226949",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/brs-condemns-ap-s-diversion-of-tungabhadra-waters",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/thummilla-and-jogulamba-lift-schemes-hit-as-farmers-cite-low-water-levels-and-alleged-diversion-2586949",
+   "d": "2026-12-18",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.ntnews.com/warangal-rural/jangaon/patelgudem-former-sarpanch-ponnala-shekhar-reddy-dies-in-road-accident-2587145",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/warangal/ex-sarpanch-ponnala-shekhar-reddy-dies-in-hit-and-run-226916",
+   "d": "2026-12-18",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.ntnews.com/adilabad/theft-at-venkateswara-swamy-temple-hundi-box-broken-open-and-cash-stolen-2587232",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/adilabad/theft-at-the-historic-gangapur-balaji-temple-609424",
+   "d": "2026-12-18",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/rangareddy/hyderabad-nagarjuna-sagar-road-expansion-1586856.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/basar-gangaputra-samithi-cleans-godavari-ghats-seeks-more-boats-226980",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/mahaboobnagar/awareness-drive-under-national-leprosy-program-226936",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://prabhanews.com/pasara-center-lighting-restoration-sarpanch-sumalatha-request-minister-seethakka/",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://prabhanews.com/dhanurmasam-temple-procession-sri-ranganayaka-swamy-temple-alair/",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/adilabad/panic-caused-by-a-massive-python-locals-beat-it-to-death-2587219",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/health/diabetes-alert-average-diagnosis-age-drops-from-43-to-38-mumbai-study-reveals-sj-1586869.html",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/diabetes-diagnosed-5-years-earlier-average-age-drops-from-43-to-38",
+   "d": "2026-12-18",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.arabnews.com/world/mudslide-kills-at-least-19-in-peruvian-andes-3016936",
+   "d": "2026-12-18",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-theatre-festival-season-2-dates-plays-ticket-prices-3603432/",
+   "d": "2026-12-18",
+   "w": "skipped"
+  },
+  {
+   "url": "https://hyderabadmail.com/raidurg-bus-stop-commuters-construction-dust-tgsrtc-services",
+   "d": "2026-12-18",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/national/vijay-gifted-scorpio-car-accident-tharahai-cuthbert-1586871.html",
+   "d": "2026-12-18",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/ex-minister-baswaraj-saraiah-brother-allegedly-murdered-in-warangal-1152875",
+   "d": "2026-12-18",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thedailyjagran.com/india/news/former-telangana-minister-basavaraju-saraiah-brother-stabbed-to-death-at-his-warangal-home-10340387",
+   "d": "2026-12-18",
+   "w": "duplicate"
   }
  ]
 }
