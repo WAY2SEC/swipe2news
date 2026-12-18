@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-18.json
 
-**172 error(s), 16 warning(s)**
+**172 error(s), 20 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,10 @@ Files: news.json, archive/2026-12-18.json
 
 ## Warnings
 
+- 18.12.2026: e/rice-farmers used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/water-tanker-village used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/municipal-council-meeting used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/primary-health-centre used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
