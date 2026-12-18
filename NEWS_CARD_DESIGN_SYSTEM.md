@@ -130,4 +130,4 @@ India cards use the Nigeria look, in `<style id="card-white-v2">` (the locked bl
 - New country editions use the same look.
 
 ## Change 18 Dec 2026 (owner-approved preview)
-- Side padding `--nc-pad` 18px → 12px (`<style id="card-full-width-v3">`), so text uses more of the card width. Text stays left-aligned (no justify rule above). Fonts, sizes, weights, line heights and the 3:2 image are unchanged.
+- Side padding `--nc-pad` 18px → 12px was tried and reverted the same day (owner: "text should not wider"). Side padding stays 18px.
