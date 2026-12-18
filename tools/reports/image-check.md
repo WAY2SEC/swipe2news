@@ -183,6 +183,7 @@ Files: news.json, archive/2026-12-18.json
 
 - photo without verification status (imgver): సీఎంకు యాదగిరిగుట్ట ఆహ్వానం
 - photo without verification status (imgver): ఆలేరు ఆసుపత్రిలో జేసీ పర్యటన
+- 18.12.2026: e/scientific-research used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/water-tanker-village used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/tank-bund used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/drinking-water-scheme used 9× (no similar picture left in the library – consider adding one)
@@ -196,7 +197,6 @@ Files: news.json, archive/2026-12-18.json
 - 18.12.2026: e/paddy-transplanting used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/road-widening used 10× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/justice-scales used 4× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/scientific-research used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/tractor-ploughing used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/municipal-council-meeting used 12× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/bus-stand-rush used 8× (no similar picture left in the library – consider adding one)
