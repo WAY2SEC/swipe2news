@@ -753,7 +753,9 @@ let swipes=0; const _go=go; go=function(d){ _go(d); swipes++;
   if(swipes===2&&pushOK&&Notification.permission==='default'&&Date.now()-LS.get('asked',0)>7*864e5&&free()) $('ask').hidden=false; };
 
 applyLang(); tabUI();
-if(first) openWel(); else if(DIST!==null){ try{ localStorage.setItem('s2n.region','RJ'); }catch(e){} }
+/* ?peek=1 (owner 18 Dec 2026, announcement alert to India readers): open Rajasthan news WITHOUT changing the reader's saved location – no welcome, whole state, nothing saved unless the reader picks a district */
+const PEEK=q.has('peek');
+if(first&&!PEEK) openWel(); else if(DIST!==null&&!PEEK){ try{ localStorage.setItem('s2n.region','RJ'); }catch(e){} }
 if(DIST===null) DIST='';
 load();
 })();
