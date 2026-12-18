@@ -30,8 +30,12 @@ def main():
         last = st.get('city_' + city)   # at most one traffic alert per city every 2 hours
         if last and (now - dt.datetime.fromisoformat(last)).total_seconds() < 7200: continue
         top = bad[:3]
-        title = f'🚦 Heavy traffic in {city}'
-        text = ' · '.join(f'{r["name"].split(" (")[0]} ({r["from"]}→{r["to"]}) +{r["delay_min"]} min' for r in top) + '. Source: TomTom live traffic.'
+        eta = lambda r: (now + dt.timedelta(minutes=r['now_min'])).strftime('%I:%M %p').lstrip('0').lower()
+        r0 = top[0]
+        title = f'🚦 {r0["from"]} → {r0["to"]}: +{r0["delay_min"]} min traffic'
+        text = (f'Leave now, arrive about {eta(r0)} ({r0["now_min"]} min, usually {r0["normal_min"]}).'
+                + ''.join(f' Also slow: {r["from"]} → {r["to"]} +{r["delay_min"]} min.' for r in top[1:2])
+                + ' Live traffic: TomTom.')
         body = {'app_id': APP_ID, 'target_channel': 'push',
                 'filters': [{'field': 'tag', 'key': 'edition', 'relation': '=', 'value': 'ng'}, {'operator': 'AND'},
                             {'field': 'tag', 'key': 'traffic_' + city.lower(), 'relation': '=', 'value': '1'}],
