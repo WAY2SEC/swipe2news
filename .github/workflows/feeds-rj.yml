@@ -1,0 +1,31 @@
+name: Rajasthan feeds
+
+# Rajasthan edition: reads Hindi + English Rajasthan news sites + Google News (tools/rj/feeds.json) with tools/rj/collect_rj.py
+# and keeps the newest list on the separate branch "feeds-rj" (latest.json + status.json). The Rajasthan newsroom task
+# reads it there. No AI, no secrets; never writes main, news.json, editions/ or the India "feeds" branch or feeds-ng.
+on:
+  schedule:
+    - cron: '20,50 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: feeds-rj, cancel-in-progress: true }
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: python3 tools/rj/collect_rj.py /tmp/feeds-rj
+      - name: Publish to the feeds-rj branch (one commit, replaced each time)
+        run: |
+          cd /tmp/feeds-rj
+          git init -q -b feeds-rj
+          git config user.name "Swipe2News Bot"; git config user.email news-bot@swipe2news.invalid
+          git add latest.json status.json
+          git commit -qm "Rajasthan feeds $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feeds-rj
