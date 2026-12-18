@@ -97,7 +97,7 @@ function now_() { return Utilities.formatDate(new Date(), 'Asia/Kolkata', 'dd.MM
 function notify_(subject, body) { try { MailApp.sendEmail(OWNER_EMAILS[0], subject, body); } catch (x) {} }
 function colsOk_() { const s = sheet_('Submissions'); if (s.getLastColumn() < COLS.length) s.getRange(1, 1, 1, COLS.length).setValues([COLS]); }
 function gdo_(b) {   // returns a response object, or null when the action is not a Google-login action
-  if (!/^g(me|join|submit|mine|list|photo|video|decide|reps|setrep)$/.test(String(b.action || ''))) return null;
+  if (!/^g(me|join|submit|mine|list|photo|video|decide|reps|setrep|app)$/.test(String(b.action || ''))) return null;
   const u = guser_(b.token); if (!u) return { ok: false, error: 'login' };
   const admin = isAdmin_(u.email), me = grows_().find(r => r.email === u.email), dev = clean_(b.dev, 40);
   /* owner 17 Dec 2026: a reporter's Gmail works only on the first phone it signed in on (admins are not limited) */
