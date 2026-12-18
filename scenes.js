@@ -1311,14 +1311,15 @@ if(typeof window!=='undefined'){ window.artDisc=artDisc; window.artAssignDay=art
    [/హైకోర్టు|సుప్రీం|కోర్టు|న్యాయస్థాన|న్యాయమూర్తి|బెయిల్|\b(?:court|judge|bail|verdict)\b|अदालत|न्यायालय|ज़मानत|जमानत/i,'court'],
    [/పోలీస|అరెస్ట|నిందితు|కేసు నమో|దాడి|హత్య|చోరీ|దొంగ|\b(?:police|arrest|accused|murder|theft|robbery)\b|पुलिस|गिरफ्तार|हत्या|चोरी/i,'police'],
    [/ఎన్నిక|ఓటర్|ఓటు|పోలింగ్|నామినేషన్|\b(?:election|voters?|polling|nomination|bypoll)\b|चुनाव|मतदान/i,'election'],
-   [/ధర్నా|నిరసన|ఆందోళన|సమ్మె|బంద్|\b(?:protest|strike|dharna|agitation|bandh)\b|धरना|प्रदर्शन|हड़ताल/i,'protest'],
+   [/ధర్నా|నిరసన|సమ్మె|\b(?:protest|strike|dharna|agitation)\b|धरना|विरोध प्रदर्शन|हड़ताल/i,'protest'],
    [/మెట్రో|\bmetro\b|मेट्रो/i,'metro'],
    [/రైలు|రైల్వే|వందే భారత్|\b(?:train|railway|rail)\b|रेल|ट्रेन/i,'train'],
    [/బస్సు|ఆర్టీసీ|\b(?:bus|RTC|TGSRTC|APSRTC)\b|बस/i,'bus'],
    [/విమాన|ఎయిర్‌పోర్ట్|విమానాశ్రయ|\b(?:flight|airport|airline|aviation)\b|विमान|हवाई/i,'plane'],
    [/రోడ్డు|రహదారి|హైవే|ఫ్లైఓవర్|వంతెన|\b(?:road|highway|flyover|bridge|expressway)\b|सड़क|राजमार्ग/i,'road'],
+   [/పరిశ్రమ|ఫ్యాక్టరీ|కర్మాగార|ప్లాంట్|తయారీ యూనిట్|రీసైక్లింగ్|\b(?:industr\w*|factory|factories|plant|manufactur\w*|recycling)\b|उद्योग|फैक्ट्री|कारखान/i,'factory'],
    [/విద్యుత్|కరెంట్|ట్రాన్స్‌ఫార్మర్|\b(?:power|electricity|transformer|solar)\b|बिजली/i,'power'],
-   [/తాగునీ|నీటి|జలాశయ|ప్రాజెక్టు|మిషన్ భగీరథ|\b(?:water|reservoir|drinking)\b|पानी|जल/i,'water'],
+   [/తాగునీ|నీటి|నీళ్లు|జలాశయ|కాల్వ|షట్టర్|మిషన్ భగీరథ|\b(?:canal|shutters?)\b|\b(?:water|reservoir|drinking)\b|पानी|जल/i,'water'],
    [/వర్ష|వాన|తుపాను|వరద|అల్పపీడన|\b(?:rain|cyclone|flood|monsoon)\b|बारिश|बाढ़|चक्रवात/i,'rain'],
    [/చలి|పొగమంచు|\b(?:cold wave|fog|chill)\b|ठंड|कोहरा/i,'cold'],
    [/ఎండ|వడగాల్పు|ఉష్ణోగ్రత|\b(?:heat ?wave|heatwave|temperature)\b|गर्मी|लू/i,'sun'],
@@ -1332,7 +1333,7 @@ if(typeof window!=='undefined'){ window.artDisc=artDisc; window.artAssignDay=art
    [/క్రికెట్|టీ20|వన్డే|ఐపీఎల్|\b(?:cricket|T20|ODI|IPL|Test match)\b|क्रिकेट/i,'cricket'],
    [/ఆలయ|దేవాలయ|స్వామి|బ్రహ్మోత్సవ|జాతర|పూజ|భక్తు|\b(?:temple|devotees|festival|pilgrim)\w*|मंदिर|श्रद्धालु/i,'temple'],
    [/మహిళ|అమ్మాయి|\b(?:women|woman|girls?)\b|महिला/i,'women'],
-   [/పథకం|పథకాల|పింఛన్|రేషన్|లబ్ధిదారు|\b(?:scheme|pension|ration|beneficiar)\w*|योजना|पेंशन/i,'scheme'],
+   [/పథకం|పథకాల|పింఛన్|రేషన్|లబ్ధిదారు|దరఖాస్తు|సూర్యఘర్|\b(?:scheme|pension|ration|beneficiar)\w*|योजना|पेंशन/i,'scheme'],
    [/బడ్జెట్|నిధులు|కోట్ల|రుణ|బ్యాంక్|పన్ను|జీఎస్టీ|\b(?:budget|crore|loans?|banks?|tax|GST|funds)\b|बजट|करोड़|ऋण|कर/i,'money'],
    [/ఏఐ|కృత్రిమ మేధ|టెక్|సాఫ్ట్‌వేర్|ఐటీ|స్టార్టప్|\b(?:AI|tech|software|IT|startup|app)\b|तकनीक|सॉफ्टवेयर/i,'tech'],
    [/సమావేశ|సమీక్ష|భేటీ|\b(?:meeting|review|talks)\b|बैठक/i,'meeting'],
@@ -1345,14 +1346,16 @@ if(typeof window!=='undefined'){ window.artDisc=artDisc; window.artAssignDay=art
    [/వరంగల్|\bWarangal\b/i,'warangal'],
    [/అమెరికా|చైనా|పాకిస్థాన్|రష్యా|ఇరాన్|ప్రపంచ|అంతర్జాతీయ|\b(?:US|USA|China|Pakistan|Russia|Iran|world|global|international)\b|अमेरिका|चीन|विश्व/i,'world'],
    [/భూకంప|\bearthquake\b|भूकंप/i,'india'],
-   [/కేంద్ర|దేశ|ప్రధాని|మోదీ|పార్లమెంట్|\b(?:India|Centre|national|PM|Modi|Parliament)\b|केंद्र|देश|प्रधानमंत्री/i,'india'],
+   [/కేంద్ర ప్రభుత్వ|ప్రధాని|మోదీ|పార్లమెంట్|లోక్‌సభ|రాజ్యసభ|\b(?:Centre|Modi|Parliament|Lok Sabha|Rajya Sabha)\b|प्रधानमंत्री|संसद/i,'india'],
   ];
   const hs=t=>{ let h=5381; for(let i=0;i<t.length;i++) h=((h<<5)+h+t.charCodeAt(i))|0; return h>>>0; };
   const cl=x=>String(x||'').replace(/‌|‍/g,'');
-  const lineFor=s=>{ for(const t of [[s.h,s.statl,(s.en&&s.en.h)||''].join(' '), s.cat, String(s.p||'').slice(0,160)]) { const u=cl(t); if(u) for(const [rx,k] of L) if(rx.test(u)) return k; } return 'city'; };   // headline first, then section, then summary
+  // owner 18 Dec 2026 ("image is wrong"): match ONLY the headline, then the section – never guess from the summary.
+  // No clear topic → '' → the swipe2news banner (a wrong picture is worse than no picture).
+  const lineFor=s=>{ for(const t of [[s.h,s.statl,(s.en&&s.en.h)||'',(s.hi&&s.hi.h)||''].join(' '), [s.cat,(s.en&&s.en.cat)||''].join(' ')]) { const u=cl(t); if(u) for(const [rx,k] of L) if(rx.test(u)) return k; } return ''; };
   artPlan=function(s){ const a=_ap(s); if(!s||s.noart||!a||a.m!=='logo') return a;
     if(hs((s.url||'')+'|'+(s.h||''))%4===0) return a;   // ~1 in 4: the swipe2news banner
-    return {m:'land',bg:'l/'+lineFor(s),line:1}; };
+    const k=lineFor(s); return k?{m:'land',bg:'l/'+k,line:1}:a; };
   if(typeof window!=='undefined'){ window.artPlan=artPlan; window.artLineFor=lineFor; } })();
 /* our own line drawings are not AI: label them "చిత్రణ / Illustration / चित्रण" */
 (function(){ const _d=artDisc; const LD={te:'చిత్రణ',en:'Illustration',hi:'चित्रण'};

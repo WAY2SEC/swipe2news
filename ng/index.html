@@ -591,6 +591,7 @@ const NG_LINE=[
  [/\b(?:train|railway|rail|NRC)\b/i,'train'],
  [/\b(?:flight|airport|airline|aviation|NCAA|FAAN)\b/i,'plane'],
  [/\b(?:road|highway|bridge|expressway|BRT|bus|transport|okada|keke)\b/i,'road'],
+ [/\b(?:industr\w*|factory|factories|plant|manufactur\w*|recycling)\b/i,'factory'],
  [/\b(?:power|electricity|grid|TCN|DisCo\w*|blackout|tariff band|solar)\b/i,'power'],
  [/\b(?:water|borehole|dam)\b/i,'water'],
  [/\b(?:flood\w*|rain\w*|storm|NiMet|weather)\b/i,'rain'],
@@ -615,7 +616,7 @@ const NG_LINE=[
 ];
 const ngHs=t=>{ let h=5381; for(let i=0;i<t.length;i++) h=((h<<5)+h+t.charCodeAt(i))|0; return h>>>0; };
 function lineNG(s){ if(!s||s.noart) return ''; if(ngHs((s.url||'')+'|'+(s.h||''))%4===0) return '';   // ~1 in 4: the swipe2news banner
-  for(const t of [[s.h,s.statl].join(' '), s.cat, String(s.p||'').slice(0,160)]) { const u=String(t||''); if(u) for(const [rx,k] of NG_LINE) if(rx.test(u)) return k; } return 'city'; }
+  for(const t of [[s.h,s.statl].join(' '), s.cat]) { const u=String(t||''); if(u) for(const [rx,k] of NG_LINE) if(rx.test(u)) return k; } return ''; }   // headline + section only; no clear topic → banner
 window.__lineNG=lineNG;
 function card(s){
   if(s.jobhead){ const g=JOBS.filter(j=>j.gov).length, o=JOBS.length-g;
