@@ -215,34 +215,38 @@
       te: { st: 'దశ', sk: 'దాటవేయి', nx: 'తర్వాత ›', end: 'చదవడం మొదలుపెట్టండి ›', ok: 'బాగుంది! 👍',
         s: [['స్వైప్ చేసి చూడండి', 'ఈ వార్తను ఎడమకు స్వైప్ చేయండి – తర్వాతి వార్త వస్తుంది. కుడికి స్వైప్ చేస్తే మునుపటి వార్త.'],
           ['చదవండి', 'ఒక్కో వార్త సుమారు 60 పదాల్లోనే. పూర్తి వివరాలు కావాలంటే ఈ ‘పూర్తి వార్త’ బటన్ నొక్కండి.'],
-          ['వినండి', 'ఈ ‘▶ వినండి’ నొక్కి చూడండి – వార్తను చదివి వినిపిస్తాం. పనిలో ఉన్నా వార్తలు వినొచ్చు.']] },
+          ['వినండి', 'ఈ ‘▶ వినండి’ నొక్కి చూడండి – వార్తను చదివి వినిపిస్తాం. పనిలో ఉన్నా వార్తలు వినొచ్చు.'],
+          ['సేవ్ చేయండి', 'నచ్చిన వార్తను ఈ 🔖 బటన్‌తో సేవ్ చేయండి. తర్వాత ☰ మెనూ → మీరు → ‘సేవ్ చేసినవి’లో మళ్లీ చదవొచ్చు.']] },
       en: { st: 'STEP', sk: 'Skip', nx: 'Next ›', end: 'Start reading ›', ok: 'Great! 👍',
         s: [['Try a swipe', 'Swipe this story to the left – the next story comes. Swipe right to go back.'],
           ['Read', 'Every story in about 60 words. For all the details, tap this ‘' + (P === 'ng' ? 'Read original source' : 'Full story') + '’ button.'],
-          ['Listen', 'Tap this ‘▶ Listen’ button – we read the story aloud, even when your hands are busy.']] },
+          ['Listen', 'Tap this ‘▶ Listen’ button – we read the story aloud, even when your hands are busy.'],
+          ['Save', 'Keep a story with this 🔖 button. Read it again later from ☰ menu → ' + (P === 'ng' ? 'Saved' : 'You → Saved') + '.']] },
       hi: { st: 'चरण', sk: 'छोड़ें', nx: 'आगे ›', end: 'पढ़ना शुरू करें ›', ok: 'बढ़िया! 👍',
         s: [['स्वाइप करके देखें', 'इस ख़बर को बाएँ स्वाइप करें – अगली ख़बर आएगी। दाएँ स्वाइप करें – पिछली ख़बर।'],
           ['पढ़ें', 'हर ख़बर क़रीब 60 शब्दों में। पूरी जानकारी के लिए यह ‘पूरी ख़बर’ बटन दबाएँ।'],
-          ['सुनें', 'यह ‘▶ सुनें’ बटन दबाकर देखें – हम ख़बर पढ़कर सुनाएँगे।']] }
+          ['सुनें', 'यह ‘▶ सुनें’ बटन दबाकर देखें – हम ख़बर पढ़कर सुनाएँगे।'],
+          ['सेव करें', 'पसंद की ख़बर इस 🔖 बटन से सेव करें। बाद में ☰ मेनू → आप → ‘सेव की गई’ में फिर पढ़ें।']] }
     };
     function vis(sels) { /* first matching element that is on screen */
       for (var i = 0; i < sels.length; i++) { var l = document.querySelectorAll(sels[i]);
         for (var j = 0; j < l.length; j++) { var r = l[j].getBoundingClientRect(); if (r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < innerHeight && r.left < innerWidth && r.right > 0) return l[j]; } }
       return null; }
     var TG = P === 'ng'
-      ? { card: ['#card'], read: ['#card a.orig', '#card .srcbar'], listen: ['#card #say', '#say'] }
-      : { card: ['.story.s2n:not([hidden])'], read: ['.story.s2n:not([hidden]) .srcfull a.fn', '.story.s2n:not([hidden]) .srow'], listen: ['.story.s2n:not([hidden]) .lis', '#listenBtn'] };
+      ? { card: ['#card'], read: ['#card a.orig', '#card .srcbar'], listen: ['#card #say', '#say'], save: ['#card .meta .msv', '.meta .msv'] }
+      : { card: ['.story.s2n:not([hidden])'], read: ['.story.s2n:not([hidden]) .srcfull a.fn', '.story.s2n:not([hidden]) .srow'], listen: ['.story.s2n:not([hidden]) .lis', '#listenBtn'], save: ['.story.s2n:not([hidden]) .sline .slsave', '.story .slsave'] };
     function cardKey() { var c = vis(TG.card); if (!c) return ''; var h = c.querySelector('h1,h2'); return (h && h.textContent || '').slice(0, 60); }
-    function tour() {
-      try { if (ls.getItem('s2n.tourPending') !== '1') return; } catch (x) { return; }
-      var L = prefLang() || (P === 'ng' ? 'en' : 'te'), t = TT[L] || TT.en, k = 0, tries = 0, key0 = '', o, hole, bub, hand, tick = null;
+    /* only: start at this step and show just it (owner 18 Dec 2026: existing readers see the new Save step once) */
+    function tour(only) {
+      if (only === undefined) { try { if (ls.getItem('s2n.tourPending') !== '1') return; } catch (x) { return; } }
+      var L = prefLang() || (P === 'ng' ? 'en' : 'te'), t = TT[L] || TT.en, N = t.s.length, k = only === undefined ? 0 : only, tries = 0, key0 = '', o, hole, bub, hand, tick = null;
       /* wait until the first real card is on screen (and no other window covers it) */
       var wait = setInterval(function () {
         tries++; var cp = document.getElementById('ctyPick'), busy = (cp && !cp.hidden) || document.querySelector('.lgsv:not([hidden])');
         if (!busy && cardKey()) { clearInterval(wait); start(); } else if (tries > 60) clearInterval(wait);
       }, 250);
       function start() {
-        try { ls.removeItem('s2n.tourPending'); } catch (x) {}
+        try { ls.removeItem('s2n.tourPending'); ls.setItem('s2n.tourSave', '1'); } catch (x) {}
         o = document.createElement('div'); o.id = 's2nTour'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-live', 'polite');
         o.innerHTML = '<div class="th"></div><div class="tw">👆</div><div class="tb"></div>'; document.body.appendChild(o);
         hole = o.querySelector('.th'); hand = o.querySelector('.tw'); bub = o.querySelector('.tb');
@@ -250,15 +254,16 @@
         try { window.gtag && gtag('event', 'tour_swipe_show', { lang: L }); } catch (x) {}
       }
       function close() { clearInterval(tick); if (o) o.remove(); try { window.gtag && gtag('event', 'tour_swipe_done', { step: k + 1 }); } catch (x) {} try { window.dispatchEvent(new Event('s2ntourdone')); } catch (x) {} }
-      function next() { if (k < 2) { k++; draw(); } else close(); }
-      function target() { return k === 0 ? vis(TG.card) : vis(k === 1 ? TG.read : TG.listen); }
+      function next() { if (only === undefined && k < N - 1) { k++; draw(); } else close(); }
+      function target() { return k === 0 ? vis(TG.card) : vis(k === 1 ? TG.read : k === 2 ? TG.listen : TG.save); }
       function draw() {
         var s = t.s[k];
-        bub.innerHTML = '<div class="tt"><span>' + esc(t.st) + ' ' + (k + 1) + ' / 3</span><button type="button" class="tsk">' + esc(t.sk) + '</button></div>' +
-          '<b>' + esc(s[0]) + '</b><p>' + esc(s[1]) + '</p><div class="tf"><span class="dts">' + [0, 1, 2].map(function (i) { return '<i' + (i === k ? ' class="on"' : '') + '></i>'; }).join('') + '</span>' +
-          (k === 0 ? '' : '<button type="button" class="nx">' + esc(k < 2 ? t.nx : t.end) + '</button>') + '</div>';
+        var last = only !== undefined || k >= N - 1;
+        bub.innerHTML = '<div class="tt"><span>' + (only !== undefined ? (L === 'te' ? 'కొత్తది ✨' : L === 'hi' ? 'नया ✨' : 'NEW ✨') : esc(t.st) + ' ' + (k + 1) + ' / ' + N) + '</span><button type="button" class="tsk">' + esc(t.sk) + '</button></div>' +
+          '<b>' + esc(s[0]) + '</b><p>' + esc(s[1]) + '</p><div class="tf"><span class="dts">' + (only !== undefined ? [] : t.s).map(function (i) { return '<i' + (i === k ? ' class="on"' : '') + '></i>'; }).join('') + '</span>' +
+          (k === 0 ? '' : '<button type="button" class="nx">' + esc(only !== undefined ? t.ok : last ? t.end : t.nx) + '</button>') + '</div>';
         bub.querySelector('.tsk').onclick = close; var n = bub.querySelector('.nx'); if (n) n.onclick = next;
-        o.className = 'k' + k; update();
+        o.className = 'k' + Math.min(k, 2); update();
       }
       function update() {
         if (!o || !o.parentNode) { clearInterval(tick); return; }
@@ -276,9 +281,9 @@
         var top = k === 0 ? innerHeight - bh - 110 : up ? Math.max(12, r.top - pad - bh - 16) : Math.min(innerHeight - bh - 12, r.bottom + pad + 54);
         bub.style.top = top + 'px';
       }
-      /* tapping the real Listen button finishes the tour; it keeps playing */
-      document.addEventListener('click', function lc(e) { if (!o || !o.parentNode || k !== 2) return; var el = target();
-        if (el && el.contains(e.target)) { document.removeEventListener('click', lc, true); setTimeout(function () { try { window.gtag && gtag('event', 'tour_listen_try', { lang: L }); } catch (x) {} close(); }, 400); } }, true);
+      /* tapping the real Listen / Save button moves on (Listen keeps playing; Save is the last step) */
+      document.addEventListener('click', function lc(e) { if (!o || !o.parentNode || k < 2) return; var el = target();
+        if (el && el.contains(e.target)) { var kk = k; setTimeout(function () { try { window.gtag && gtag('event', kk === 2 ? 'tour_listen_try' : 'tour_save_try', { lang: L }); } catch (x) {} if (k === kk) next(); if (!o || !o.parentNode) document.removeEventListener('click', lc, true); }, 400); } }, true);
     }
 
     /* ☰ menu: "🌍 Country · Language" row (India: Explore sheet; Nigeria: menu panel) */
@@ -307,6 +312,10 @@
       var later = function () { setTimeout(tour, 600); };
       if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', later); else later();
     }
+    else if (chosen === P && q.get('country') !== 'pick') { var sv = null; try { sv = ls.getItem('s2n.tourSave'); } catch (x) {}
+      if (sv !== '1') {
+        var later2 = function () { setTimeout(function () { var w = 0, iv = setInterval(function () { w++; var busy = vis(['.lgsv:not([hidden])', '#s2nTour', '.lgtour:not([hidden])', '#ctySheet:not([hidden])']); if (!busy && vis(TG.save)) { clearInterval(iv); tour(3); } else if (w > 480) clearInterval(iv); }, 250); }, 2500); };
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', later2); else later2(); } }
     if ((chosen !== 'in' && chosen !== 'ng') || q.get('country') === 'pick') {
       var show = function () { open(false); };
       if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show); else show();
