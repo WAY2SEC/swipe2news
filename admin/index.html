@@ -64,7 +64,7 @@ h2{font-size:16px;color:var(--plum);margin:14px 2px 8px}
 <script src="/reporter/glogin.js"></script>
 <script>
 const $=id=>document.getElementById(id), esc=s=>String(s==null?'':s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-let ITEMS=[], REPS=[], TAB='new';
+let APPS=[], ITEMS=[], REPS=[], TAB='new';
 function toast(m,bad){ const t=$('toast'); t.textContent=m; t.style.background=bad?'#B3261E':'#0E7A3E'; t.hidden=false; clearTimeout(toast._t); toast._t=setTimeout(()=>t.hidden=true,3500); }
 async function start(){
   const r=await G.call({action:'gme'});
@@ -75,8 +75,8 @@ async function start(){
 function show(v){ $('vIn').hidden=v!=='in'; $('vApp').hidden=v!=='app'; $('out').hidden=v!=='app'; if(v==='in') G.button($('gBtn')); }
 async function refresh(){ $('list').innerHTML='<div class="empty">లోడ్ అవుతోంది…</div>';
   const [a,b]=await Promise.all([G.call({action:'glist'}),G.call({action:'greps'})]);
-  ITEMS=a.ok?a.items:[]; REPS=b.ok?b.items:[];
-  const nn=ITEMS.filter(x=>x.status==='pending').length, nr=REPS.filter(x=>x.status==='pending').length;
+  ITEMS=a.ok?a.items:[]; REPS=b.ok?b.items:[]; APPS=b.ok&&b.apps?b.apps:[];
+  const nn=ITEMS.filter(x=>x.status==='pending').length, nr=REPS.filter(x=>x.status==='pending').length+APPS.filter(x=>!x.status||x.status==='new').length;
   $('nNew').textContent=nn?nn:''; $('nReps').textContent=nr?nr:''; draw(); }
 function draw(){
   document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===TAB));
@@ -100,12 +100,19 @@ function drawReps(){
   const row=(r,btns)=>{ const ph=String(r.phone||'').replace(/^'/,''), wa=ph.replace(/\D/g,''), wn=wa.length===10?'91'+wa:wa;
     return `<div class="rq" data-e="${esc(r.email)}"><span class="av">${esc((r.name||'?')[0])}</span><span class="ri"><b>${esc(r.name)}</b><small>📧 ${esc(r.email)}<br>📞 ${esc(ph)} · 📍 ${esc([r.village,r.mandal,r.district].filter(Boolean).join(', '))}${r.about?'<br>'+esc(r.about):''}<br>${esc(r.time)}</small></span>
     <span class="bt"><a class="gh" href="tel:${esc(ph)}">📞</a><a class="gh" href="https://wa.me/${esc(wn)}" target="_blank" rel="noopener" style="background:#25D366;color:#fff">WhatsApp</a>${btns}</span></div>`; };
-  $('list').innerHTML=`<h2>కొత్త అభ్యర్థనలు (${P.length})</h2>`+(P.map(r=>row(r,'<button type="button" class="ap" data-s="active">ఆమోదించు</button><button type="button" class="rj" data-s="rejected">వద్దు</button>')).join('')||'<div class="empty">కొత్త అభ్యర్థనలు లేవు</div>')
+  const NA=APPS.filter(x=>!x.status||x.status==='new');
+  const arow=x=>{ const ph=String(x.phone||'').replace(/^'/,'').replace(/\D/g,''), wn=ph.length===10?'91'+ph:ph,
+      msg=encodeURIComponent('నమస్కారం '+(x.name||'')+' గారు 🙏 Swipe2News రిపోర్టర్‌గా చేరాలనుకున్నందుకు ధన్యవాదాలు. ఈ లింక్‌లో మీ Gmail తో లాగిన్ అయి వివరాలు పంపండి: https://swipe2news.com/reporter/login.html');
+    return `<div class="rq" data-row="${esc(x._row)}"><span class="av">${esc((x.name||'?')[0])}</span><span class="ri"><b>${esc(x.name)}</b><small>📞 ${esc(ph)} · ${esc(x.age||'')} ఏళ్లు · 📍 ${esc([x.village,x.mandal,x.district].filter(Boolean).join(', '))}<br>🕒 ${esc(x.time)}${x.about?' · '+esc(x.about):''}</small></span>
+    <span class="bt"><a class="gh" href="tel:${esc(ph)}">📞</a><a class="gh" href="https://wa.me/${esc(wn)}?text=${msg}" target="_blank" rel="noopener" style="background:#25D366;color:#fff">WhatsApp</a><button type="button" class="ap" data-a="invited">✓ పంపాను</button><button type="button" class="rj" data-a="rejected">✕</button></span></div>`; };
+  $('list').innerHTML=(NA.length?`<h2>📝 ఫారం దరఖాస్తులు (${NA.length})</h2><p class="mu" style="margin:-4px 0 10px">వీరు పాత ఫారం ద్వారా అడిగారు. WhatsApp నొక్కితే Gmail లాగిన్ లింక్‌తో మెసేజ్ వెళ్తుంది; వారు లాగిన్ అయ్యాక “కొత్త అభ్యర్థనలు”లో కనిపిస్తారు.</p>`+NA.map(arow).join(''):'')+`<h2>కొత్త అభ్యర్థనలు (${P.length})</h2>`+(P.map(r=>row(r,'<button type="button" class="ap" data-s="active">ఆమోదించు</button><button type="button" class="rj" data-s="rejected">వద్దు</button>')).join('')||'<div class="empty">కొత్త అభ్యర్థనలు లేవు</div>')
     +`<h2>రిపోర్టర్లు (${A.length})</h2>`+(A.map(r=>row(r,(r.device?'<button type="button" class="gh" data-s="resetdevice">📱 ఫోన్ రీసెట్</button>':'')+'<button type="button" class="rj" data-s="stopped">ఆపు</button>')).join('')||'<div class="empty">ఇంకా లేరు</div>')
     +(S.length?`<h2>ఆపివేసినవారు (${S.length})</h2>`+S.map(r=>row(r,'<button type="button" class="ap" data-s="active">మళ్లీ అనుమతించు</button>')).join(''):''); }
 $('tabs').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; TAB=b.dataset.t; draw(); });
 $('list').addEventListener('click',async e=>{
   const q=e.target.closest('.q'), rq=e.target.closest('.rq');
+  if(rq&&rq.dataset.row&&e.target.closest('[data-a]')){ const st=e.target.closest('[data-a]').dataset.a, r=await G.call({action:'gapp',row:rq.dataset.row,status:st});
+    if(r.ok){ const x=APPS.find(a=>String(a._row)===rq.dataset.row); if(x) x.status=st; toast(st==='invited'?'సరే ✓':'తొలగించాం'); draw(); } else toast(r.error==='unknown'||r.error==='action'?'కొత్త స్క్రిప్ట్ పేస్ట్ చేయాలి':'కుదరలేదు',1); return; }
   if(q&&e.target.closest('.more')){ const x=ITEMS.find(i=>i.id===q.dataset.id); q.querySelector('.tx').textContent=x.text; e.target.remove(); return; }
   if(q&&e.target.closest('.vid')){ const r=await G.call({action:'gvideo',id:q.dataset.id}); if(r.ok) window.open(r.url,'_blank','noopener'); else toast('వీడియో తెరవలేకపోయాం',1); return; }
   if(q&&(e.target.closest('.ap')||e.target.closest('.rj')||e.target.closest('.undo'))){

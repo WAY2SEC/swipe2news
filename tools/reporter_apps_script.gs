@@ -152,7 +152,20 @@ function gdo_(b) {   // returns a response object, or null when the action is no
     s.getRange(r._row, COLS.indexOf('status') + 1).setValue(st); s.getRange(r._row, COLS.indexOf('note') + 1).setValue(clean_(b.note, 300) + ' · ' + u.email);
     return { ok: true, status: st };
   }
-  if (b.action === 'greps') return { ok: true, items: grows_().reverse().map(r => { delete r.sub; r.device = r.device ? 1 : 0; return r; }) };
+  if (b.action === 'greps') {   // Google-login reporters + old join-form applications (owner 18 Dec 2026: show both in the admin panel)
+    const ap = sheet_('Applications'), apps = [];
+    if (ap) { const v = ap.getDataRange().getValues(), h = v[0].map(String);
+      for (let i = 1; i < v.length; i++) { const o = { _row: i + 1 }; h.forEach((k, j) => o[k] = String(v[i][j] == null ? '' : v[i][j])); if (o.name) apps.push(o); } }
+    return { ok: true, items: grows_().reverse().map(r => { delete r.sub; r.device = r.device ? 1 : 0; return r; }), apps: apps.reverse() };
+  }
+  if (b.action === 'gapp') {   // mark an old join-form application: invited / rejected
+    const ap = sheet_('Applications'); if (!ap) return { ok: false, error: 'missing' };
+    const row = Number(b.row), st = ['invited', 'rejected', 'new'].indexOf(b.status) >= 0 ? b.status : '';
+    if (!st || row < 2 || row > ap.getLastRow()) return { ok: false, error: 'missing' };
+    const h = ap.getRange(1, 1, 1, ap.getLastColumn()).getValues()[0].map(String), c = h.indexOf('status') + 1;
+    if (!c) return { ok: false, error: 'missing' };
+    ap.getRange(row, c).setValue(st); return { ok: true };
+  }
   if (b.action === 'gsetrep') {
     const r = grows_().find(x => x.email === String(b.email || '').toLowerCase()); if (!r) return { ok: false, error: 'missing' };
     if (b.status === 'resetdevice') { greps_().getRange(r._row, GCOLS.indexOf('device') + 1).setValue('');
