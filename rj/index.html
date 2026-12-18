@@ -286,12 +286,13 @@ html[lang=hi] h1,html[lang=hi] .sum{line-height:1.6}
 #promo .p2{background:transparent;color:#FFFDF5;border:2px solid rgba(255,253,245,.5)!important}
 #promo .pn{color:rgba(255,253,245,.8);font:500 13px var(--ui,system-ui);text-align:center;margin:2px 0 0}
 /* state dropdown in the header (owner 18 Dec 2026) */
-header .brand small.rj{position:relative;font-size:12px;line-height:1.2;padding:4px 8px;gap:5px;border-radius:999px;cursor:pointer}header .brand small.rj::after{content:'';width:6px;height:6px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}header .brand small.rj::before{content:'';position:absolute;inset:-8px -14px -10px}
+.brand small.rj,.lng button{white-space:nowrap}.wtop{flex-wrap:wrap;width:100%}.wtop .brand img{display:none}
+header .brand small.rj,.wtop .brand small.rj{position:relative;font-size:12px;line-height:1.2;padding:4px 8px;gap:5px;border-radius:999px;cursor:pointer}header .brand small.rj::after,.wtop .brand small.rj::after{content:'';width:6px;height:6px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}header .brand small.rj::before,.wtop .brand small.rj::before{content:'';position:absolute;inset:-8px -14px -10px}
 </style>
 </head>
 <body>
 <header>
-  <a class="brand" href="/rj/" aria-label="Swipe2News Rajasthan"><img src="/art/logo.svg" alt=""><span><b>swipe2news<i>.</i></b><small class="rj" data-t="badge">राजस्थान</small></span></a>
+  <a class="brand" href="/rj/" aria-label="Swipe2News Rajasthan"><img src="/art/logo.svg" alt=""><span><b>swipe2news<i>.</i></b><small class="rj" data-t="badge">Rajasthan · राजस्थान</small></span></a>
   <button class="today" id="today" type="button" aria-label="Today"><span data-t="today">✨ आज</span><span class="bub" id="bub"></span></button>
   <button class="menub" id="menuBtn" type="button" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </header>
@@ -310,14 +311,14 @@ header .brand small.rj{position:relative;font-size:12px;line-height:1.2;padding:
 
 <!-- ☰ menu -->
 <div class="full" id="menu" hidden role="dialog" aria-modal="true" aria-label="Menu"><div class="in">
-  <div class="mtop"><a class="brand" href="/rj/"><img src="/art/logo.svg" alt=""><span><b>swipe2news<i>.</i></b><small class="rj" data-t="badge">राजस्थान</small></span></a>
+  <div class="mtop"><a class="brand" href="/rj/"><img src="/art/logo.svg" alt=""><span><b>swipe2news<i>.</i></b><small class="rj" data-t="badge">Rajasthan · राजस्थान</small></span></a>
     <button class="circ" id="profBtn" type="button" aria-label="Settings"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
     <button class="circ" id="menuX" type="button" aria-label="Close">✕</button></div>
   <div class="hello"><span id="hi"></span><button type="button" id="nameBtn"></button></div>
   <div class="big" data-t="find">जो ज़रूरी है, वो पाएं<i>.</i><i>.</i></div>
   <label class="srch"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B6160" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" autocomplete="off"></label>
   <div class="res" id="res"></div>
-  <div class="row"><button class="pick" id="stBtn" type="button">📍 <span id="stName"></span> ⌄</button><div class="lng" id="lngM"><button type="button" data-l="hi">हिन्दी</button><button type="button" data-l="en">English</button></div></div>
+  <div class="row"><button class="pick" id="stBtn" type="button">📍 <span id="stName"></span> ⌄</button><div class="lng" id="lngM"><button type="button" data-l="hi">Hindi · हिन्दी</button><button type="button" data-l="en">English</button></div></div>
   <div class="hero"><h3 data-t="h5">5 ख़बरें.<br>एक मिनट.<br>एक मिनिट.</h3><p data-t="h5s">आपका ज़िला · राजस्थान</p>
     <div class="row"><button class="go" id="go5" type="button" data-t="start">पढ़ना शुरू करें</button><button class="ls" id="ls5" type="button" data-t="listen5">▷ सुनें</button></div></div>
   <div class="sec" data-t="svc">सेवाएं</div>
@@ -341,7 +342,7 @@ header .brand small.rj{position:relative;font-size:12px;line-height:1.2;padding:
 <div class="sheet" id="pSheet" hidden role="dialog" aria-modal="true" aria-labelledby="pT"><div>
   <h2 id="pT" data-t="settings">सेटिंग्स</h2>
   <label class="opt" style="display:grid;gap:6px"><span data-t="yname">आपका नाम</span><input id="nm" maxlength="30" style="height:44px;border:1.5px solid var(--line);border-radius:12px;padding:0 12px;font:600 16px var(--ui)"></label>
-  <div class="opt" style="justify-content:space-between"><span data-t="lang">भाषा</span><div class="lng" id="lngP"><button type="button" data-l="hi">हिन्दी</button><button type="button" data-l="en">English</button></div></div>
+  <div class="opt" style="justify-content:space-between"><span data-t="lang">भाषा</span><div class="lng" id="lngP"><button type="button" data-l="hi">Hindi · हिन्दी</button><button type="button" data-l="en">English</button></div></div>
   <div class="opt" style="justify-content:space-between"><span data-t="tsize">अक्षरों का आकार</span><span class="tabs" style="width:170px" id="fsT"><button type="button" data-fs="15">A</button><button type="button" data-fs="16">A</button><button type="button" data-fs="18" style="font-size:16px">A</button></span></div>
   <label class="opt sw"><span data-t="hideRead">पढ़ी हुई ख़बरें छिपाएं</span><input type="checkbox" id="unreadOnly"></label>
   <button class="opt" type="button" id="alSet">🔔 <span data-t="alerts">ख़बरों के अलर्ट</span><small id="alSt"></small></button>
@@ -377,7 +378,7 @@ header .brand small.rj{position:relative;font-size:12px;line-height:1.2;padding:
 
 <!-- welcome: where are you? (first open, after installing, and when changing district) -->
 <div class="wel mh" id="wel" hidden role="dialog" aria-modal="true" aria-labelledby="welT">
-  <div class="wtop"><span class="brand"><img src="/art/logo.svg" alt=""><span><b>swipe2news<i>.</i></b><small class="rj" data-t="badge">राजस्थान</small></span></span><div class="lng" id="lngW"><button type="button" data-l="hi">हिन्दी</button><button type="button" data-l="en">English</button></div></div>
+  <div class="wtop"><span class="brand"><img src="/art/logo.svg" alt=""><span><b>swipe2news<i>.</i></b><small class="rj" data-t="badge">Rajasthan · राजस्थान</small></span></span><div class="lng" id="lngW"><button type="button" data-l="hi">Hindi · हिन्दी</button><button type="button" data-l="en">English</button></div></div>
   <h2 id="welT"><span data-t="welH">नमस्ते 👋 आप कहां हैं?</span><small data-t="welS">अपना ज़िला चुनें – उस ज़िले की ख़बरें पहले, फिर बाक़ी राजस्थान की. दूसरे राज्यों की ख़बरें नहीं दिखेंगी.</small></h2>
   <button type="button" class="wgps" id="wGps"><span style="font-size:24px">📍</span><span><span id="wGpsT" data-t="gps">मेरी लोकेशन इस्तेमाल करें</span><small data-t="gpsS">हम पास का ज़िला सुझाएंगे – आप पक्का करें</small></span></button>
   <div class="wsug" id="wSug"><b id="wSugT"></b><div class="row"><button type="button" class="yes" id="wYes"></button><button type="button" class="no" id="wNo" data-t="choose">दूसरा चुनें</button></div></div>
@@ -408,10 +409,10 @@ let LANG=q.get('lang')==='en'||q.get('lang')==='hi'?q.get('lang'):LS.get('lang',
 let DIST=LS.get('dist',null); // 'rj-jaipur' or '' (all Rajasthan); null = not chosen yet
 if(q.get('d')&&DK(q.get('d').replace(/^rj-/,''))) DIST='rj-'+q.get('d').replace(/^rj-/,'');
 const T={
- hi:{badge:'राजस्थान',today:'✨ आज',tabYou:'आपके लिए',tabState:'राजस्थान',loading:'ख़बरें आ रही हैं…',find:'जो ज़रूरी है, वो पाएं<i>.</i>',h5:'5 ख़बरें.<br>एक मिनट.',h5s:'आपका ज़िला · राजस्थान',start:'पढ़ना शुरू करें',listen5:'▷ सुनें',svc:'सेवाएं',saved:'सहेजी गई',alerts:'ख़बरों के अलर्ट',wx:'मौसम',other:'दूसरा राज्य',otherS:'तेलंगाना · आंध्र प्रदेश',topics:'विषय के अनुसार ख़बरें',comm:'समुदाय',invite:'Swipe2News दोस्तों को भेजें',tip:'अपने इलाक़े की ख़बर भेजें',policy:'हम ख़बरें कैसे जांचते हैं',
+ hi:{badge:'Rajasthan · राजस्थान',today:'✨ आज',tabYou:'आपके लिए',tabState:'राजस्थान',loading:'ख़बरें आ रही हैं…',find:'जो ज़रूरी है, वो पाएं<i>.</i>',h5:'5 ख़बरें.<br>एक मिनट.',h5s:'आपका ज़िला · राजस्थान',start:'पढ़ना शुरू करें',listen5:'▷ सुनें',svc:'सेवाएं',saved:'सहेजी गई',alerts:'ख़बरों के अलर्ट',wx:'मौसम',other:'Other state · दूसरा राज्य',otherS:'Telangana · Andhra Pradesh',topics:'विषय के अनुसार ख़बरें',comm:'समुदाय',invite:'Swipe2News दोस्तों को भेजें',tip:'अपने इलाक़े की ख़बर भेजें',policy:'हम ख़बरें कैसे जांचते हैं',
   about:'Swipe2News राजस्थान: हमारे अपने शब्दों में छोटे सारांश, मूल स्रोत और पूरी ख़बर के लिंक के साथ. FACT, CLAIM और OPINION लेबल बताते हैं कि क्या पक्का है.',settings:'सेटिंग्स',yname:'आपका नाम',lang:'भाषा',tsize:'अक्षरों का आकार',hideRead:'पढ़ी हुई ख़बरें छिपाएं',clear:'🧹 पढ़ने का इतिहास मिटाएं',save:'सहेजें',close:'बंद करें',todayT:'✨ आज आपके लिए',listenAll:'▷ सब सुनें',onlyUnread:'सिर्फ़ बिना पढ़ी ख़बरें',fromStart:'शुरू से',
   askT:'🔔 अपने ज़िले की ख़बरों के अलर्ट चाहिए?',askP:'सुबह, दोपहर, शाम और रात को एक अहम ख़बर – सिर्फ़ राजस्थान की ख़बरें. कभी भी बंद कर सकते हैं.',askYes:'अलर्ट चालू करें',notNow:'अभी नहीं',
-  welH:'खम्मा घणी सा 👋 आप कहां हैं?',welS:'अपना ज़िला चुनें – उस ज़िले की ख़बरें पहले, फिर बाक़ी राजस्थान की. दूसरे राज्यों की ख़बरें नहीं दिखेंगी.',gps:'मेरी लोकेशन इस्तेमाल करें',gpsS:'हम पास का ज़िला सुझाएंगे – आप पक्का करें',choose:'दूसरा चुनें',pickD:'अपना ज़िला चुनें',notMH:'राजस्थान से बाहर हैं?',toTe:'दूसरे राज्य की ख़बरें →',
+  welH:'खम्मा घणी सा 👋 आप कहां हैं?',welS:'अपना ज़िला चुनें – उस ज़िले की ख़बरें पहले, फिर बाक़ी राजस्थान की. दूसरे राज्यों की ख़बरें नहीं दिखेंगी.',gps:'मेरी लोकेशन इस्तेमाल करें',gpsS:'हम पास का ज़िला सुझाएंगे – आप पक्का करें',choose:'दूसरा चुनें',pickD:'Choose your district · अपना ज़िला चुनें',notMH:'Not in Rajasthan? · राजस्थान से बाहर हैं?',toTe:'Other state news · दूसरे राज्य की ख़बरें →',
   all:'सभी',unread:'बिना पढ़ी',new:'नई',hist:'इतिहास',wholeMH:'पूरा राजस्थान',wholeS:'सभी 41 ज़िले',search:'राजस्थान की ख़बरें खोजें',wsearch:'ज़िला या शहर खोजें (जैसे जयपुर, किशनगढ़)',finding:'लोकेशन ढूंढ रहे हैं…',
   think:n=>`📍 लगता है आप ${n} ज़िले में हैं`,yes:n=>`हां, ${n}`,farMH:'आप राजस्थान से बाहर लगते हैं – नीचे से ज़िला चुनें',noLoc:'लोकेशन नहीं मिली – नीचे से ज़िला चुनें',set:n=>`📍 ${n} चुना गया · इस ज़िले की ख़बरें पहले`,
   next:'आगे ›',again:'फिर से शुरू ↺',min:'मिनट में पढ़ें',listen:'▷ सुनें',stop:'■ रोकें',src:'स्रोत',orig:'मूल ख़बर',sv:'सहेजें',svd:'सहेजी गई',share:'शेयर',first:'यह पहली ख़बर है',allRead:'सब पढ़ लिया 🎉 – फिर से सारी ख़बरें दिखा रहे हैं',
@@ -425,10 +426,10 @@ const T={
   vs:{official:'✔ आधिकारिक स्रोत',confirmed:'✔ 2+ माध्यमों से पुष्टि',editor:'✔ संपादक ने जांचा',owner:'✔ Swipe2News'},also:'साथ ही',corr:'सुधार',wd:'वापस ली गई.',wdP:'यह ख़बर पक्की नहीं हो सकी, इसलिए वापस ली गई.',lbl:{fact:'FACT',claim:'CLAIM',opinion:'OPINION',forecast:'FORECAST'},nw:'नई',
   tsz:['छोटा','सामान्य','बड़ा'],tszT:'अक्षरों का आकार ',inviteT:'राजस्थान की ख़बरें 60 शब्दों में – Swipe2News. कम स्क्रॉल, ज़्यादा जानकारी. https://swipe2news.com/rj/',
   TP:{all:'सारी ख़बरें',politics:'राजनीति',government:'सरकार व योजनाएं',city:'शहर',farm:'खेती',crime:'अपराध व अदालत',business:'कारोबार',health:'स्वास्थ्य',education:'शिक्षा व नौकरी',weather:'मौसम',transport:'परिवहन',sports:'खेल',culture:'संस्कृति',india:'देश'}},
- en:{badge:'RAJASTHAN',today:'✨ Today',tabYou:'For You',tabState:'Rajasthan',loading:'Loading news…',find:'Find what matters<i>.</i>',h5:'5 stories.<br>One minute.',h5s:'Your district · Rajasthan',start:'Start reading',listen5:'▷ Listen instead',svc:'Services',saved:'Saved',alerts:'News alerts',wx:'Weather',other:'Another state',otherS:'Telangana · Andhra Pradesh · Rajasthan',topics:'News by topic',comm:'Community',invite:'Share Swipe2News with friends',tip:'Send news from your area',policy:'How we check news',
+ en:{badge:'Rajasthan · राजस्थान',today:'✨ Today',tabYou:'For You',tabState:'Rajasthan',loading:'Loading news…',find:'Find what matters<i>.</i>',h5:'5 stories.<br>One minute.',h5s:'Your district · Rajasthan',start:'Start reading',listen5:'▷ Listen instead',svc:'Services',saved:'Saved',alerts:'News alerts',wx:'Weather',other:'Other state · दूसरा राज्य',otherS:'Telangana · Andhra Pradesh',topics:'News by topic',comm:'Community',invite:'Share Swipe2News with friends',tip:'Send news from your area',policy:'How we check news',
   about:'Swipe2News Rajasthan: short summaries in our own words, with the source and a link to the full story. FACT, CLAIM and OPINION labels show what is confirmed.',settings:'Settings',yname:'Your name',lang:'Language',tsize:'Text size',hideRead:"Hide stories I've read",clear:'🧹 Clear my reading history',save:'Save',close:'Close',todayT:'✨ Today for you',listenAll:'▷ Listen to all',onlyUnread:'Show only unread stories',fromStart:'From the start',
   askT:'🔔 Get news alerts for your district?',askP:'One top story in the morning, afternoon, evening and night – Rajasthan news only. Turn off any time.',askYes:'Turn on alerts',notNow:'Not now',
-  welH:'Khamma Ghani 👋 Where are you?',welS:'Pick your district – its news comes first, then the rest of Rajasthan. No news from other states.',gps:'Use my location',gpsS:"We'll suggest the nearest district – you confirm",choose:'Pick another',pickD:'Choose your district',notMH:'Not in Rajasthan?',toTe:'News from another state →',
+  welH:'Khamma Ghani 👋 Where are you?',welS:'Pick your district – its news comes first, then the rest of Rajasthan. No news from other states.',gps:'Use my location',gpsS:"We'll suggest the nearest district – you confirm",choose:'Pick another',pickD:'Choose your district',notMH:'Not in Rajasthan? · राजस्थान से बाहर हैं?',toTe:'Other state news · दूसरे राज्य की ख़बरें →',
   all:'All',unread:'Unread',new:'New',hist:'History',wholeMH:'All Rajasthan',wholeS:'All 41 districts',search:'Search Rajasthan news',wsearch:'Search a district or city (e.g. Jaipur, Kishangarh)',finding:'Finding your location…',
   think:n=>`📍 We think you're in ${n}`,yes:n=>`Yes, ${n}`,farMH:'You seem to be outside Rajasthan – pick a district below',noLoc:"Couldn't get your location – pick a district below",set:n=>`📍 ${n} set · its news comes first`,
   next:'Next ›',again:'Start again ↺',min:'min read',listen:'▷ Listen',stop:'■ Stop',src:'Source',orig:'Read original source',sv:'Save',svd:'Saved',share:'Share',first:'This is the first story',allRead:'All read 🎉 – showing every story again',
@@ -714,7 +715,7 @@ function openWel(){ closeAll(); $('wQ').value=''; $('wSug').classList.remove('on
 window.rjOpenWel=openWel; window.rjSetLang=setLang;
 /* state dropdown (country.js): header badge, ☰ menu tile and the welcome's "another state" link all open the same chooser */
 const askState=e=>{ if(!window.s2nCountry) return; e.preventDefault(); e.stopPropagation(); $('menu').hidden=true; window.s2nCountry(); };
-document.querySelector('header .brand small.rj').addEventListener('click',askState);
+document.querySelectorAll('header .brand small.rj,.wtop .brand small.rj').forEach(b=>b.addEventListener('click',askState));
 const APP=q.get('source')==='android', WK=APP?'s2n.rj.welcomed.app':'s2n.rj.welcomed';
 function pickDist(k,how){ DIST=k; LS.set('dist',k); try{ localStorage.setItem(WK,'1'); localStorage.setItem('s2n.rj.welcomed','1'); localStorage.setItem('s2n.region','RJ'); localStorage.setItem('s2n.regionAt',String(Date.now())); }catch(e){}
   try{ window.gtag&&gtag('event','rj_district',{how,d:k||'all'}); }catch(e){}

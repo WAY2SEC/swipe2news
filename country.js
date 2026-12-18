@@ -98,7 +98,7 @@
       /* bottom sheet */
       '#ctySheet{position:fixed;inset:0;z-index:9600;background:rgba(20,4,17,.55);display:flex;align-items:flex-end;justify-content:center;font-family:' + F + ';animation:wFade .2s ease both}#ctySheet[hidden]{display:none}' +
       '#ctySheet .sh{width:100%;max-width:480px;max-height:80vh;overflow-y:auto;background:#fff;color:#222;border-radius:24px 24px 0 0;padding:8px 14px calc(18px + env(safe-area-inset-bottom));animation:wUp .25s ease both}' +
-      '#ctySheet .gr{width:44px;height:5px;border-radius:3px;background:#E2D6DC;margin:6px auto 10px}#ctySheet h2{margin:0 6px 10px;font-size:19px;color:#4A0E3F}' +
+      '#ctySheet .gr{width:44px;height:5px;border-radius:3px;background:#E2D6DC;margin:6px auto 10px}#ctySheet h2{margin:0 6px 10px;font-size:19px;color:#4A0E3F}#ctySheet h2 small{display:block;font-size:14px;font-weight:600;color:#6B5A66;margin-top:2px}' +
       '#ctySheet .op{width:100%;display:flex;align-items:center;gap:14px;min-height:60px;padding:10px 12px;border-radius:16px;border:0;background:none;text-align:left;font:inherit;color:#222;cursor:pointer}' +
       '#ctySheet .op+.op{margin-top:4px}#ctySheet .op[aria-checked=true]{background:#FDF1E2}#ctySheet .op .fl{font-size:28px;line-height:1}#ctySheet .op:focus-visible{outline:3px solid #F5A23A}' +
       '#ctySheet .op b{display:block;font-size:17px}#ctySheet .op small{display:block;font-size:13px;color:#6B5A66}' +
@@ -109,6 +109,7 @@
       '@media (prefers-reduced-motion:reduce){#ctyPick *,#ctySheet *,#s2nTour *{animation:none!important;transition:none!important}}' +
       /* menu row */
       '.ctyRow{display:flex;align-items:center;gap:10px;width:calc(100% - 36px);margin:6px 18px 10px;padding:12px 14px;border-radius:14px;background:#FDEBD2;color:#2A0A24;font:700 15px Outfit,"Noto Sans Telugu",sans-serif;border:0;text-align:left;cursor:pointer}' +
+      '.ctyRow span i{display:block;font-style:normal;font-weight:600;font-size:12.5px;color:#6B5A66;margin-top:2px}' +
       '.ctyRow small{margin-left:auto;font-weight:600;color:#6B5A66}' +
       /* in-app tour (spotlight on real cards) */
       '#s2nTour{position:fixed;inset:0;z-index:9400;pointer-events:none;font-family:' + F + '}' +
@@ -140,18 +141,21 @@
 
     var box = null, sheet = null, sel = null, sst = null, lang = '', ui = '', fromMenu = false, busy = false;
     /* UI language: bilingual (English + Telugu) until the reader picks a language; the Nigeria page starts in English */
-    function T() { return TX[ui === 'bi' ? 'en' : ui] || TX.en; }
-    function cName(c) { var l = ui === 'bi' ? 'en' : ui; return l === 'te' ? c.te : l === 'hi' ? c.hi : c.name; }
-    function lName(k) { var L = CFG.languages[k]; return k === 'en' ? 'English' : (ui === 'bi' || ui === 'en') ? L.name + ' (' + L.native + ')' : L.native; }
+    /* owner 18 Dec 2026: country, state and language words are ALWAYS in English plus the local language, so nobody is stuck in a script they can't read */
+    function T() { return TX.en; }
+    function LO() { return lang !== 'en' ? lang : !sst ? '' : sst.code === 'RJ' ? 'hi' : 'te'; }   /* the second (local) language; none for Nigeria */
+    function native(c) { var l = c.code === 'RJ' ? 'hi' : c.code === 'TG' || c.code === 'AP' ? 'te' : LO(); return l ? c[l] : ''; }   /* a state's own language */
+    function cName(c) { var n = native(c); return c.name + (n ? ' (' + n + ')' : ''); }
+    function lName(k) { var L = CFG.languages[k]; return k === 'en' ? 'English' : L.name + ' (' + L.native + ')'; }
 
     function render() {
-      var t = T(), bi = ui === 'bi', te = TX.te;
+      var t = T(), bi = !!LO(), te = TX[LO()] || {};
       var two = function (a, b) { return '<b>' + esc(a) + '</b>' + (b ? '<small>' + esc(b) + '</small>' : ''); };
-      box.setAttribute('aria-label', t.wel); document.documentElement.lang = bi ? 'en' : ui;
+      box.setAttribute('aria-label', t.wel); document.documentElement.lang = 'en';
       box.innerHTML = '<div class="cw">' + (fromMenu ? '<button type="button" class="cx" aria-label="' + esc(t.close) + '">×</button>' : '') +
         '<div class="bh"><img class="ic" src="/brand/app-icon-glow-192.png" alt="" width="76" height="76"><div><span class="wm"><img src="/brand/swipe2news-wordmark-light.svg" alt="swipe2news"><sup>™</sup></span></div>' +
         '<div class="tg">Know More. Scroll Less.</div><div class="sw" aria-hidden="true"></div></div>' +
-        '<h1>' + esc(t.h1) + '<em>' + esc(t.h1b) + '</em></h1><div class="sb">' + esc(t.sub) + '</div>' +
+        '<h1>' + esc(t.h1) + '<em>' + esc(t.h1b) + '</em></h1><div class="sb">' + esc(bi ? te.h1 + te.h1b : t.sub) + '</div>' +
         '<div class="hero" aria-hidden="true"><picture><source srcset="/art/welcome/hero.webp" type="image/webp"><img src="/art/welcome/hero.jpg" alt="" width="1086" height="210"></picture></div>' +
         '<div class="fm">' +
         '<div class="rw"><span class="ri">' + ICON.pin + '</span><span class="rl">' + two(t.cty, bi ? te.cty : '') + '</span>' +
@@ -161,7 +165,7 @@
         '<div class="rw"><span class="ri">Aఅ</span><span class="rl">' + two(t.lng, bi ? te.lng : '') + '</span>' +
         '<button type="button" class="sel" data-k="l" aria-haspopup="dialog" aria-label="' + esc(t.lng + ': ' + lName(lang)) + '"><span class="nm">' + esc(lName(lang)) + '</span>' + ICON.cv + '</button></div>' +
         '<button type="button" class="go">' + esc(t.go) + ' →' + (bi ? '<small>' + esc(te.go) + '</small>' : '') + '</button>' +
-        '<p class="nt">' + esc(t.note) + '</p></div>' +
+        '<p class="nt">' + esc(t.note) + (bi ? '<br>' + esc(te.note) : '') + '</p></div>' +
         '<div class="ft">' + t.f.map(function (x, i) { return '<div>' + ICON.f[i] + esc(x) + '</div>'; }).join('') + '</div></div>';
       box.querySelectorAll('.sel').forEach(function (b) { b.onclick = function () { openSheet(b.getAttribute('data-k')); }; });
       box.querySelector('.go').onclick = go;
@@ -171,14 +175,14 @@
     function openSheet(k) {
       if (!sheet) { sheet = document.createElement('div'); sheet.id = 'ctySheet'; sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); document.body.appendChild(sheet);
         sheet.addEventListener('click', function (e) { if (e.target === sheet) sheet.hidden = true; }); }
-      var t = T(), sub = function (c) { return ui === 'hi' ? c.hi : ui === 'en' ? '' : c.te; };
+      var t = T(), sub = native, lo = TX[LO()] || {};
       var items = k === 'c'
         ? COUNTRIES.map(function (c) { var s = sub(c); return { v: c.code, on: c.code === sel.code, h: '<span class="fl">' + c.flag + '</span><span><b>' + esc(c.name) + '</b>' + (s ? '<small>' + esc(s) + '</small>' : '') + '</span>' }; })
         : k === 's'
-        ? sel.states.map(function (c) { var s = ui === 'hi' ? c.hi : ui === 'te' || ui === 'bi' ? c.te : c.hi; return { v: c.code, on: c.code === sst.code, h: '<span><b>' + esc(c.name) + '</b><small>' + esc(s) + '</small></span>' }; })
-        : LC().languages.map(function (l) { var L = CFG.languages[l]; return { v: l, on: l === lang, h: '<span><b>' + esc(L.native) + '</b>' + (l !== 'en' ? '<small>' + esc(L.name) + '</small>' : '') + '</span>' }; });
+        ? sel.states.map(function (c) { var s = native(c); return { v: c.code, on: c.code === sst.code, h: '<span><b>' + esc(c.name) + '</b><small>' + esc(s) + '</small></span>' }; })
+        : LC().languages.map(function (l) { var L = CFG.languages[l]; return { v: l, on: l === lang, h: '<span><b>' + esc(L.name) + '</b>' + (l !== 'en' ? '<small>' + esc(L.native) + '</small>' : '') + '</span>' }; });
       var ttl = k === 'c' ? t.cty : k === 's' ? t.sta : t.lng; sheet.setAttribute('aria-label', ttl);
-      sheet.innerHTML = '<div class="sh"><div class="gr" aria-hidden="true"></div><h2>' + esc(ttl) + '</h2><div role="radiogroup">' +
+      sheet.innerHTML = '<div class="sh"><div class="gr" aria-hidden="true"></div><h2>' + esc(ttl) + (lo.cty ? '<small>' + esc(k === 'c' ? lo.cty : k === 's' ? lo.sta : lo.lng) + '</small>' : '') + '</h2><div role="radiogroup">' +
         items.map(function (x) { return '<button type="button" class="op" role="radio" aria-checked="' + x.on + '" data-v="' + x.v + '">' + x.h + '<span class="ck" aria-hidden="true">' + (x.on ? '✓' : '') + '</span></button>'; }).join('') + '</div></div>';
       sheet.querySelectorAll('.op').forEach(function (b) { b.onclick = function () {
         var v = b.getAttribute('data-v');
@@ -318,7 +322,7 @@
       if (!host || host.parentNode.querySelector('.ctyRow')) return;
       var cur = P === 'rj' ? byCode('IN') : byCode(ls.getItem('s2n.country')) || byEd(ls.getItem('s2n.ed')), cs = cur ? curSt(cur) : null, L = prefLang() || (P === 'ng' ? 'en' : 'te');
       var b = document.createElement('button'); b.type = 'button'; b.className = 'ctyRow';
-      b.innerHTML = (L === 'te' ? '🌍 దేశం · రాష్ట్రం · భాష' : L === 'hi' ? '🌍 देश · राज्य · भाषा' : '🌍 Country · State · Language') + '<small>' + (cur ? cur.flag + ' ' + esc(cs ? (L === 'te' ? cs.te : L === 'hi' ? cs.hi : cs.name) : cur.name) : '') + ' ›</small>';
+      b.innerHTML = '<span>🌍 Country' + (cs ? ' · State' : '') + ' · Language' + (cs ? '<i>' + (cs.code === 'RJ' ? 'देश · राज्य · भाषा' : 'దేశం · రాష్ట్రం · భాష') + '</i>' : '') + '</span><small>' + (cur ? cur.flag + ' ' + esc(cs ? cs.name : cur.name) : '') + ' ›</small>';
       b.onclick = function (e) { e.preventDefault(); e.stopPropagation(); open(true); };
       host.parentNode.insertBefore(b, host.nextSibling);
       /* reporter Google login + admin portal (owner 17 Dec 2026). GLOGIN goes true once the new newsroom script is deployed. */
