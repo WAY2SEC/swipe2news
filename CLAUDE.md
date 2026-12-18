@@ -35,3 +35,23 @@ Key points:
 - `tools/check_news.py` blocks and repairs known misspellings from `tools/telugu_spell.py`; add new recurring mistakes there.
 - Summary stays about 40 words (36–44) for the locked card design; do not change UI, fonts or alignment.
 
+
+## After posting a story (mandatory)
+
+Owner standard (18 Dec 2026): whenever a story the owner sends in chat, or a village reporter's story, is published, always send these three back in the chat:
+
+1. **WhatsApp image:** `python3 tools/whatsapp_card.py <sid> --out <folder outside the repo>` (1080×1920, approved share-card design, never changed). Look at it before sending; do not commit it.
+2. **WhatsApp text**, in a code block ready to copy:
+   ```
+   *<headline exactly as on the site>*
+
+   <short Telugu line 1: the main fact>
+   <short Telugu line 2: the next useful detail>
+
+   👉 https://swipe2news.com/s/<sid>.html?v=1
+
+   Swipe2News – Know More. Scroll Less.
+   ```
+3. **Link:** the one in the text, sent once the "Deploy website" run with the story has succeeded.
+
+Only send them to the owner; never post to WhatsApp. Bulk web-news runs (`tools/tasks/news.md`) are not included.
