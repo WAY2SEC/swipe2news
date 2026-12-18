@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-18.json
 
-**172 error(s), 42 warning(s)**
+**172 error(s), 45 warning(s)**
 
 ## Errors
 
@@ -182,6 +182,15 @@ Files: news.json, archive/2026-12-18.json
 ## Warnings
 
 - photo without verification status (imgver): ఆలేరు ఆసుపత్రిలో జేసీ పర్యటన
+- 18.12.2026: e/digital-classroom used 7× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/government-exam-aspirants used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/hitec-city used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/rice-farmers used 4× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/school-classroom used 8× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/vaccination-clinic used 4× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/tractor-ploughing used 3× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/food-manufacturing used 6× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/stock-market-movement used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/amaravati-construction used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/tirupati-pilgrim-queue used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/drinking-water-queue used 3× (no similar picture left in the library – consider adding one)
@@ -190,23 +199,17 @@ Files: news.json, archive/2026-12-18.json
 - 18.12.2026: e/road-widening used 8× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/government-school-classroom used 7× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/scientific-research used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/vaccination-clinic used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/school-classroom used 6× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/community-police-meeting used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/bus-stand-rush used 7× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/tractor-ploughing used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/recruitment-notification used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/coastal-fishing-harbour used 2× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/food-manufacturing used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hospital-ward used 2× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/digital-classroom used 6× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/court-building used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/court-hearing used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/water-tanker-supply used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/paddy-transplanting used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/primary-health-centre used 4× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/rice-farmers used 3× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/paddy-transplanting used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/charminar used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hitec-city-2 used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hyderabad-landmarks used 3× (no similar picture left in the library – consider adding one)
