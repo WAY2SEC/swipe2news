@@ -8,7 +8,7 @@
    - Change any time from ☰ menu → 🌍 Country (same screen, with a close button). */
 (function () {
   try {
-    var P = (location.pathname.indexOf('/ng/') === 0) ? 'ng' : 'in';
+    var P = (location.pathname.indexOf('/ng/') === 0) ? 'ng' : (location.pathname.indexOf('/rj/') === 0) ? 'rj' : 'in';
     var q = new URLSearchParams(location.search), ls = localStorage, ONBV = '2';
     if (/bot|crawl|spider|slurp|facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent)) return;
     if (q.has('build') || q.has('sharecard')) return;
@@ -16,7 +16,13 @@
     /* ---- CountryConfiguration: only editions whose news feeds are live (index.html = India, /ng/ = Nigeria) ---- */
     var CFG = {
       countries: [
-        { code: 'IN', name: 'India', te: 'భారతదేశం', hi: 'भारत', flag: '🇮🇳', ed: 'in', enabled: true, languages: ['te', 'en', 'hi'], def: 'te' },
+        { code: 'IN', name: 'India', te: 'భారతదేశం', hi: 'भारत', flag: '🇮🇳', ed: 'in', enabled: true, languages: ['te', 'en', 'hi'], def: 'te',
+          /* State dropdown after the country (owner 18 Dec 2026): add a state here when its news feed is live. place = the w2s.prefs district key for the whole state; page = its own edition page */
+          states: [
+            { code: 'TG', name: 'Telangana', te: 'తెలంగాణ', hi: 'तेलंगाना', page: '/', place: 'TS' },
+            { code: 'AP', name: 'Andhra Pradesh', te: 'ఆంధ్రప్రదేశ్', hi: 'आंध्र प्रदेश', page: '/', place: 'AP' },
+            { code: 'RJ', name: 'Rajasthan', te: 'రాజస్థాన్', hi: 'राजस्थान', page: '/rj/', languages: ['hi', 'en'], def: 'hi' }
+          ] },
         { code: 'NG', name: 'Nigeria', te: 'నైజీరియా', hi: 'नाइजीरिया', flag: '🇳🇬', ed: 'ng', enabled: true, languages: ['en'], def: 'en' }
         /* later, when their feeds are live: GH, KE, ZA, ET, GB, US, AE, MY, ID */
       ],
@@ -27,13 +33,13 @@
     /* ---- LocalizationProvider ---- */
     var TX = {
       en: { wel: 'Welcome to Swipe2News™', h1: 'Get News from Your Country, ', h1b: 'In Your Language', sub: 'Local to Global · Trending · In Your Language',
-        cty: 'Select Country', lng: 'Select Language', go: 'Continue', note: 'You can change this any time in ☰ Menu → Country.',
+        cty: 'Select Country', sta: 'Select State', lng: 'Select Language', go: 'Continue', note: 'You can change country, state and language any time in the ☰ menu.',
         f: ['All News in One Place', 'Breaking Updates', 'Quick Reads', 'Save & Read Later'], close: 'Close' },
       te: { wel: 'స్వైప్ టూ న్యూస్‌కు స్వాగతం!', h1: 'మీ దేశం వార్తలు, ', h1b: 'మీ భాషలో', sub: 'ఊరి నుంచి ప్రపంచం దాకా · తాజా వార్తలు · మీ భాషలో',
-        cty: 'దేశాన్ని ఎంచుకోండి', lng: 'భాషను ఎంచుకోండి', go: 'కొనసాగించండి', note: '☰ మెనూ → దేశం లో ఎప్పుడైనా మార్చుకోవచ్చు.',
+        cty: 'దేశాన్ని ఎంచుకోండి', sta: 'రాష్ట్రాన్ని ఎంచుకోండి', lng: 'భాషను ఎంచుకోండి', go: 'కొనసాగించండి', note: 'దేశం, రాష్ట్రం, భాషను ☰ మెనూలో ఎప్పుడైనా మార్చుకోవచ్చు.',
         f: ['అన్ని వార్తలు ఒకేచోట', 'తాజా వార్తలు', 'క్లుప్తంగా వార్తలు', 'తర్వాత చదవడానికి సేవ్ చేయండి'], close: 'మూసివేయండి' },
       hi: { wel: 'Swipe2News™ में आपका स्वागत है', h1: 'अपने देश की ख़बरें, ', h1b: 'अपनी भाषा में', sub: 'गाँव से दुनिया तक · ताज़ा · आपकी भाषा में',
-        cty: 'देश चुनें', lng: 'भाषा चुनें', go: 'आगे बढ़ें', note: '☰ मेनू → देश में कभी भी बदल सकते हैं।',
+        cty: 'देश चुनें', sta: 'राज्य चुनें', lng: 'भाषा चुनें', go: 'आगे बढ़ें', note: 'देश, राज्य और भाषा ☰ मेनू में कभी भी बदल सकते हैं।',
         f: ['सारी ख़बरें एक जगह', 'ताज़ा अपडेट', 'छोटी ख़बरें', 'सेव करें, बाद में पढ़ें'], close: 'बंद करें' }
     };
     var esc = function (s) { return String(s).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); };
@@ -41,13 +47,18 @@
     var byEd = function (e) { return COUNTRIES.filter(function (x) { return x.ed === e; })[0]; };
 
     /* ---- UserPreferences ---- */
-    function prefLang() { try { var p = JSON.parse(ls.getItem('w2s.prefs') || 'null'); if (p && p.lang) return p.lang === 'tl' ? 'te' : p.lang; } catch (e) {} return ''; }
+    function prefLang() { if (P === 'rj') { try { return JSON.parse(ls.getItem('s2n.rj.lang') || '"hi"'); } catch (e) { return 'hi'; } } try { var p = JSON.parse(ls.getItem('w2s.prefs') || 'null'); if (p && p.lang) return p.lang === 'tl' ? 'te' : p.lang; } catch (e) {} return ''; }
     function deviceLang(c) {
       var L = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(function (x) { return String(x).toLowerCase(); });
       if (c.languages.indexOf('te') >= 0 && L.some(function (x) { return x.indexOf('te') === 0; })) return 'te';
       if (c.languages.indexOf('hi') >= 0 && (L[0] || '').indexOf('hi') === 0) return 'hi';
       return c.def;
     }
+    /* the reader's state: the one chosen here, else the state of the saved district */
+    function stBy(c, k) { return (c.states || []).filter(function (s) { return s.code === k; })[0]; }
+    function placeSt() { try { var k = (JSON.parse(ls.getItem('w2s.prefs') || 'null') || {}).place || ''; return k === 'AP' || k.indexOf('ap-') === 0 ? 'AP' : k === 'st-RJ' ? 'RJ' : 'TG'; } catch (e) { return 'TG'; } }
+    function curSt(c) { return c.states ? stBy(c, P === 'rj' ? 'RJ' : placeSt()) || c.states[0] : null; }
+    function LC() { return sst && sst.languages ? sst : sel; }   /* languages of the chosen state, else of the country */
     function guess() {   /* time zone only (no GPS); the edition guard may also pass a hint */
       var g = window.__s2nGuess || (ls.getItem('s2n.geo') || '').split('|')[0], tz = '';
       try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
@@ -67,7 +78,7 @@
       '#ctyPick .bh{text-align:center;animation:wFade .6s ease both}#ctyPick .bh .ic{width:76px;height:76px;border-radius:20px;filter:drop-shadow(0 10px 24px rgba(255,140,60,.45))}' +
       '#ctyPick .bh .wm{display:inline-flex;align-items:flex-start;margin-top:4px}#ctyPick .bh .wm img{height:38px}#ctyPick .bh .wm sup{font:700 11px Outfit,sans-serif;margin:2px 0 0 1px}' +
       '#ctyPick .bh .tg{font:600 15px/1.2 Outfit,sans-serif;margin-top:2px;opacity:.95}#ctyPick .bh .sw{width:120px;height:10px;margin:6px auto 0;border-top:3px solid #F5A23A;border-radius:50%}' +
-      '#ctyPick h1{margin:10px 18px 0;text-align:center;font-size:clamp(22px,6.6vw,28px);line-height:1.22;font-weight:800}#ctyPick h1 em{color:#F7B24A;font-style:italic}' +
+      '#ctyPick h1{color:#fff;margin:10px 18px 0;text-align:center;font-size:clamp(22px,6.6vw,28px);line-height:1.22;font-weight:800}#ctyPick h1 em{color:#F7B24A;font-style:italic}' +
       '#ctyPick .sb{text-align:center;font-size:13px;opacity:.88;margin:8px 16px 0;line-height:1.4}' +
       '#ctyPick .hero{position:relative;margin:4px -6% -30px;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 72%,transparent 100%)}' +
       '#ctyPick .hero img{display:block;width:100%;height:auto;animation:wGlow 4s ease-in-out infinite alternate}' +
@@ -118,6 +129,7 @@
     var st = document.createElement('style'); st.id = 'cty-style'; st.textContent = css; document.head.appendChild(st);
 
     var ICON = {
+      map: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6.5v13L9 17l6 3 6-2.5v-13L15 7z"/><path d="M9 4v13M15 7v13"/></svg>',
       pin: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6" fill="#fff"/></svg>',
       cv: '<svg class="cv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
       f: ['<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="15" height="14" rx="2"/><path d="M18 8h3v9a2 2 0 0 1-2 2M6 9h9M6 13h4M12 13h3M6 16h9"/></svg>',
@@ -126,7 +138,7 @@
         '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>']
     };
 
-    var box = null, sheet = null, sel = null, lang = '', ui = '', fromMenu = false, busy = false;
+    var box = null, sheet = null, sel = null, sst = null, lang = '', ui = '', fromMenu = false, busy = false;
     /* UI language: bilingual (English + Telugu) until the reader picks a language; the Nigeria page starts in English */
     function T() { return TX[ui === 'bi' ? 'en' : ui] || TX.en; }
     function cName(c) { var l = ui === 'bi' ? 'en' : ui; return l === 'te' ? c.te : l === 'hi' ? c.hi : c.name; }
@@ -144,6 +156,8 @@
         '<div class="fm">' +
         '<div class="rw"><span class="ri">' + ICON.pin + '</span><span class="rl">' + two(t.cty, bi ? te.cty : '') + '</span>' +
         '<button type="button" class="sel" data-k="c" aria-haspopup="dialog" aria-label="' + esc(t.cty + ': ' + cName(sel)) + '"><span class="fl">' + sel.flag + '</span><span class="nm">' + esc(cName(sel)) + '</span>' + ICON.cv + '</button></div>' +
+        (sst ? '<div class="rw"><span class="ri">' + ICON.map + '</span><span class="rl">' + two(t.sta, bi ? te.sta : '') + '</span>' +
+        '<button type="button" class="sel" data-k="s" aria-haspopup="dialog" aria-label="' + esc(t.sta + ': ' + cName(sst)) + '"><span class="nm">' + esc(cName(sst)) + '</span>' + ICON.cv + '</button></div>' : '') +
         '<div class="rw"><span class="ri">Aఅ</span><span class="rl">' + two(t.lng, bi ? te.lng : '') + '</span>' +
         '<button type="button" class="sel" data-k="l" aria-haspopup="dialog" aria-label="' + esc(t.lng + ': ' + lName(lang)) + '"><span class="nm">' + esc(lName(lang)) + '</span>' + ICON.cv + '</button></div>' +
         '<button type="button" class="go">' + esc(t.go) + ' →' + (bi ? '<small>' + esc(te.go) + '</small>' : '') + '</button>' +
@@ -160,13 +174,17 @@
       var t = T(), sub = function (c) { return ui === 'hi' ? c.hi : ui === 'en' ? '' : c.te; };
       var items = k === 'c'
         ? COUNTRIES.map(function (c) { var s = sub(c); return { v: c.code, on: c.code === sel.code, h: '<span class="fl">' + c.flag + '</span><span><b>' + esc(c.name) + '</b>' + (s ? '<small>' + esc(s) + '</small>' : '') + '</span>' }; })
-        : sel.languages.map(function (l) { var L = CFG.languages[l]; return { v: l, on: l === lang, h: '<span><b>' + esc(L.native) + '</b>' + (l !== 'en' ? '<small>' + esc(L.name) + '</small>' : '') + '</span>' }; });
-      sheet.setAttribute('aria-label', k === 'c' ? t.cty : t.lng);
-      sheet.innerHTML = '<div class="sh"><div class="gr" aria-hidden="true"></div><h2>' + esc(k === 'c' ? t.cty : t.lng) + '</h2><div role="radiogroup">' +
+        : k === 's'
+        ? sel.states.map(function (c) { var s = ui === 'hi' ? c.hi : ui === 'te' || ui === 'bi' ? c.te : c.hi; return { v: c.code, on: c.code === sst.code, h: '<span><b>' + esc(c.name) + '</b><small>' + esc(s) + '</small></span>' }; })
+        : LC().languages.map(function (l) { var L = CFG.languages[l]; return { v: l, on: l === lang, h: '<span><b>' + esc(L.native) + '</b>' + (l !== 'en' ? '<small>' + esc(L.name) + '</small>' : '') + '</span>' }; });
+      var ttl = k === 'c' ? t.cty : k === 's' ? t.sta : t.lng; sheet.setAttribute('aria-label', ttl);
+      sheet.innerHTML = '<div class="sh"><div class="gr" aria-hidden="true"></div><h2>' + esc(ttl) + '</h2><div role="radiogroup">' +
         items.map(function (x) { return '<button type="button" class="op" role="radio" aria-checked="' + x.on + '" data-v="' + x.v + '">' + x.h + '<span class="ck" aria-hidden="true">' + (x.on ? '✓' : '') + '</span></button>'; }).join('') + '</div></div>';
       sheet.querySelectorAll('.op').forEach(function (b) { b.onclick = function () {
         var v = b.getAttribute('data-v');
-        if (k === 'c') { sel = byCode(v); if (sel.languages.indexOf(lang) < 0) lang = deviceLang(sel); if (ui !== 'bi' && sel.languages.indexOf(ui) < 0) ui = lang; }
+        if (k === 'c' || k === 's') {
+          if (k === 'c') { sel = byCode(v); sst = curSt(sel); } else { var was = LC(); sst = stBy(sel, v); if (LC() !== was) { lang = deviceLang(LC()); if (ui !== 'bi') ui = lang; } }
+          if (LC().languages.indexOf(lang) < 0) lang = deviceLang(LC()); if (ui !== 'bi' && LC().languages.indexOf(ui) < 0) ui = lang; }
         else { lang = v; ui = v; }   /* the screen switches to the chosen language at once */
         try { navigator.vibrate && navigator.vibrate(8); } catch (e) {}
         sheet.querySelectorAll('.op').forEach(function (o) { var on = o === b; o.setAttribute('aria-checked', on); o.querySelector('.ck').textContent = on ? '✓' : ''; });
@@ -178,7 +196,7 @@
     function open(menu) {
       fromMenu = !!menu; busy = false;
       if (!box) { box = document.createElement('section'); box.id = 'ctyPick'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); document.body.appendChild(box); }
-      if (fromMenu) { sel = byCode(ls.getItem('s2n.country')) || byEd(ls.getItem('s2n.ed')) || guess(); }
+      if (fromMenu) { sel = P === 'rj' ? byCode('IN') : byCode(ls.getItem('s2n.country')) || byEd(ls.getItem('s2n.ed')) || guess(); }
       else {
         sel = guess();
         /* one welcome only: the old India 5-step welcome and the Nigeria welcome picture are not shown */
@@ -186,7 +204,8 @@
         var hideOld = function () { ['onb', 'wel', 'tut'].forEach(function (id) { var o = document.getElementById(id); if (o) o.hidden = true; }); };
         hideOld(); setTimeout(hideOld, 900); setTimeout(hideOld, 2000);
       }
-      var pl = prefLang(); lang = sel.languages.indexOf(pl) >= 0 ? pl : deviceLang(sel);
+      sst = curSt(sel);
+      var pl = prefLang(); lang = LC().languages.indexOf(pl) >= 0 ? pl : deviceLang(LC());
       ui = fromMenu ? lang : (P === 'ng' ? 'en' : 'bi');
       render(); box.hidden = false; box.scrollTop = 0; document.documentElement.style.overflow = 'hidden';
       try { window.gtag && gtag('event', 'country_pick_show', { guess: sel.code, from: fromMenu ? 'menu' : 'first' }); } catch (e) {}
@@ -196,14 +215,21 @@
     /* NewsEditionResolver: country + language → the live edition page. India: / (te/en/hi), Nigeria: /ng/ (en) */
     function go() {
       if (busy) return; busy = true; var b = box.querySelector('.go'); if (b) b.disabled = true;
-      var c = sel, e = c.ed, L = c.languages.indexOf(lang) >= 0 ? lang : c.def, first = !fromMenu, langChanged = false;
-      try { ls.setItem('s2n.country', c.code); ls.setItem('s2n.ed', e); ls.setItem('s2n.onb', '1'); ls.setItem('s2n.onbV', ONBV); } catch (x) {}
-      try { var pf = JSON.parse(ls.getItem('w2s.prefs') || 'null') || {}; langChanged = (pf.lang || (P === 'ng' ? 'en' : 'te')) !== L; pf.lang = L; ls.setItem('w2s.prefs', JSON.stringify(pf)); } catch (x) {}
-      try { window.gtag && gtag('event', 'country_pick', { country: c.code, edition: e, lang: L, from: first ? 'first' : 'menu' }); } catch (x) {}
-      try { window.OneSignalDeferred && OneSignalDeferred.push(function (OS) { try { OS.User.addTags({ edition: e, country: c.code, lang: L }); } catch (x) {} }); } catch (x) {}
-      if (first) try { ls.setItem('s2n.tourPending', '1'); } catch (x) {}
-      if (e !== P) { var src = q.get('source'); location.replace((e === 'ng' ? '/ng/' : '/') + (src ? '?source=' + encodeURIComponent(src) : '')); return; }
-      if (langChanged && P === 'in') { location.reload(); return; }   /* fresh feed in the new language – no mixed-language cards */
+      var c = sel, e = c.ed, s = c.states ? sst : null, LL = LC(), L = LL.languages.indexOf(lang) >= 0 ? lang : LL.def, first = !fromMenu, langChanged = false, stChanged = false;
+      var rj = !!(s && s.code === 'RJ'), to = rj ? 'rj' : e, keep = s && !rj && P === 'in' && placeSt() === s.code;
+      try { ls.setItem('s2n.country', c.code); ls.setItem('s2n.ed', e); ls.setItem('s2n.onb', '1'); ls.setItem('s2n.onbV', ONBV);
+        if (s) { ls.setItem('s2n.state', s.code); ls.setItem('s2n.region', s.code); ls.setItem('s2n.regionAt', String(Date.now())); } else ls.removeItem('s2n.state'); } catch (x) {}
+      if (rj) { try { ls.setItem('s2n.rj.lang', JSON.stringify(L)); } catch (x) {} }   /* the Telugu app's own language stays as it was */
+      else
+      try { var pf = JSON.parse(ls.getItem('w2s.prefs') || 'null') || {}; langChanged = (pf.lang || (P === 'ng' ? 'en' : 'te')) !== L; pf.lang = L;
+        if (s && !keep && placeSt() !== s.code) { pf.place = s.place; pf.st = s.code; stChanged = true; }   /* same state: the saved district stays */
+        ls.setItem('w2s.prefs', JSON.stringify(pf)); } catch (x) {}
+      try { window.gtag && gtag('event', 'country_pick', { country: c.code, state: s ? s.code : '', edition: to, lang: L, from: first ? 'first' : 'menu' }); } catch (x) {}
+      if (!rj) try { window.OneSignalDeferred && OneSignalDeferred.push(function (OS) { try { OS.User.addTags({ edition: e, country: c.code, lang: L }); } catch (x) {} }); } catch (x) {}
+      if (first && !rj) try { ls.setItem('s2n.tourPending', '1'); } catch (x) {}
+      if (to !== P) { var src = q.get('source'); location.replace((to === 'ng' ? '/ng/' : to === 'rj' ? '/rj/' : '/') + (src ? '?source=' + encodeURIComponent(src) : '')); return; }
+      if (P === 'rj') { closeBox(); try { window.rjSetLang && window.rjSetLang(L); } catch (x) {} return; }
+      if ((langChanged || stChanged) && P === 'in') { location.replace(q.has('cards') ? '/?cards=1' : '/'); return; }   /* fresh feed in the new language – no mixed-language cards */
       closeBox();
       try { window.dispatchEvent(new Event('s2ncountry')); } catch (x) {}
       tour();
@@ -290,9 +316,9 @@
     function addRow() {
       var host = document.querySelector('#exSheet .exmorehd') || document.querySelector('#exSheet .exhead') || document.querySelector('#menu .hello');
       if (!host || host.parentNode.querySelector('.ctyRow')) return;
-      var cur = byCode(ls.getItem('s2n.country')) || byEd(ls.getItem('s2n.ed')), L = prefLang() || (P === 'ng' ? 'en' : 'te');
+      var cur = P === 'rj' ? byCode('IN') : byCode(ls.getItem('s2n.country')) || byEd(ls.getItem('s2n.ed')), cs = cur ? curSt(cur) : null, L = prefLang() || (P === 'ng' ? 'en' : 'te');
       var b = document.createElement('button'); b.type = 'button'; b.className = 'ctyRow';
-      b.innerHTML = (L === 'te' ? '🌍 దేశం · భాష' : L === 'hi' ? '🌍 देश · भाषा' : '🌍 Country · Language') + '<small>' + (cur ? cur.flag + ' ' + esc(cur.name) : '') + ' ›</small>';
+      b.innerHTML = (L === 'te' ? '🌍 దేశం · రాష్ట్రం · భాష' : L === 'hi' ? '🌍 देश · राज्य · भाषा' : '🌍 Country · State · Language') + '<small>' + (cur ? cur.flag + ' ' + esc(cs ? (L === 'te' ? cs.te : L === 'hi' ? cs.hi : cs.name) : cur.name) : '') + ' ›</small>';
       b.onclick = function (e) { e.preventDefault(); e.stopPropagation(); open(true); };
       host.parentNode.insertBefore(b, host.nextSibling);
       /* reporter Google login + admin portal (owner 17 Dec 2026). GLOGIN goes true once the new newsroom script is deployed. */
@@ -307,7 +333,9 @@
     }
     new MutationObserver(addRow).observe(document.body, { childList: true, subtree: true });
 
+    if (P === 'rj') return;   /* Rajasthan page: only the chooser (header badge, ☰ menu); its own welcome asks for the district */
     var chosen = ls.getItem('s2n.ed');
+    if (chosen === 'in' && P === 'in' && q.get('region') === 'ask') { var askS = function () { open(true); }; if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', askS); else askS(); return; }
     if (chosen === P && ls.getItem('s2n.tourPending') === '1' && q.get('country') !== 'pick') {
       var later = function () { setTimeout(tour, 600); };
       if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', later); else later();

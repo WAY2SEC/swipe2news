@@ -285,6 +285,8 @@ html[lang=hi] h1,html[lang=hi] .sum{line-height:1.6}
 #promo .p1{background:linear-gradient(135deg,#FBC77A,#F5A23A);color:#2E0827}
 #promo .p2{background:transparent;color:#FFFDF5;border:2px solid rgba(255,253,245,.5)!important}
 #promo .pn{color:rgba(255,253,245,.8);font:500 13px var(--ui,system-ui);text-align:center;margin:2px 0 0}
+/* state dropdown in the header (owner 18 Dec 2026) */
+header .brand small.rj{position:relative;font-size:12px;line-height:1.2;padding:4px 8px;gap:5px;border-radius:999px;cursor:pointer}header .brand small.rj::after{content:'';width:6px;height:6px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}header .brand small.rj::before{content:'';position:absolute;inset:-8px -14px -10px}
 </style>
 </head>
 <body>
@@ -323,7 +325,7 @@ html[lang=hi] h1,html[lang=hi] .sum{line-height:1.6}
     <button class="tile" type="button" id="tSaved">🔖<span><span data-t="saved">सहेजी गई</span><small id="savedN"></small></span></button>
     <button class="tile" type="button" id="tAlerts">🔔<span><span data-t="alerts">ख़बरों के अलर्ट</span><small id="alN"></small></span></button>
     <button class="tile" type="button" data-svc="wx">⛅<span><span data-t="wx">मौसम</span><small id="wxN"></small></span></button>
-    <a class="tile" href="/?region=ask" id="toTe">🗺️<span><span data-t="other">दूसरा राज्य</span><small data-t="otherS">तेलंगाना · आंध्र प्रदेश · महाराष्ट्र</small></span></a>
+    <a class="tile" href="/?region=ask" id="toTe">🗺️<span><span data-t="other">दूसरा राज्य</span><small data-t="otherS">तेलंगाना · आंध्र प्रदेश</small></span></a>
   </div>
   <div class="sec" data-t="topics">विषय के अनुसार ख़बरें</div>
   <div class="lst" id="topics"></div>
@@ -406,7 +408,7 @@ let LANG=q.get('lang')==='en'||q.get('lang')==='hi'?q.get('lang'):LS.get('lang',
 let DIST=LS.get('dist',null); // 'rj-jaipur' or '' (all Rajasthan); null = not chosen yet
 if(q.get('d')&&DK(q.get('d').replace(/^rj-/,''))) DIST='rj-'+q.get('d').replace(/^rj-/,'');
 const T={
- hi:{badge:'राजस्थान',today:'✨ आज',tabYou:'आपके लिए',tabState:'राजस्थान',loading:'ख़बरें आ रही हैं…',find:'जो ज़रूरी है, वो पाएं<i>.</i>',h5:'5 ख़बरें.<br>एक मिनट.',h5s:'आपका ज़िला · राजस्थान',start:'पढ़ना शुरू करें',listen5:'▷ सुनें',svc:'सेवाएं',saved:'सहेजी गई',alerts:'ख़बरों के अलर्ट',wx:'मौसम',other:'दूसरा राज्य',otherS:'तेलंगाना · आंध्र प्रदेश · महाराष्ट्र',topics:'विषय के अनुसार ख़बरें',comm:'समुदाय',invite:'Swipe2News दोस्तों को भेजें',tip:'अपने इलाक़े की ख़बर भेजें',policy:'हम ख़बरें कैसे जांचते हैं',
+ hi:{badge:'राजस्थान',today:'✨ आज',tabYou:'आपके लिए',tabState:'राजस्थान',loading:'ख़बरें आ रही हैं…',find:'जो ज़रूरी है, वो पाएं<i>.</i>',h5:'5 ख़बरें.<br>एक मिनट.',h5s:'आपका ज़िला · राजस्थान',start:'पढ़ना शुरू करें',listen5:'▷ सुनें',svc:'सेवाएं',saved:'सहेजी गई',alerts:'ख़बरों के अलर्ट',wx:'मौसम',other:'दूसरा राज्य',otherS:'तेलंगाना · आंध्र प्रदेश',topics:'विषय के अनुसार ख़बरें',comm:'समुदाय',invite:'Swipe2News दोस्तों को भेजें',tip:'अपने इलाक़े की ख़बर भेजें',policy:'हम ख़बरें कैसे जांचते हैं',
   about:'Swipe2News राजस्थान: हमारे अपने शब्दों में छोटे सारांश, मूल स्रोत और पूरी ख़बर के लिंक के साथ. FACT, CLAIM और OPINION लेबल बताते हैं कि क्या पक्का है.',settings:'सेटिंग्स',yname:'आपका नाम',lang:'भाषा',tsize:'अक्षरों का आकार',hideRead:'पढ़ी हुई ख़बरें छिपाएं',clear:'🧹 पढ़ने का इतिहास मिटाएं',save:'सहेजें',close:'बंद करें',todayT:'✨ आज आपके लिए',listenAll:'▷ सब सुनें',onlyUnread:'सिर्फ़ बिना पढ़ी ख़बरें',fromStart:'शुरू से',
   askT:'🔔 अपने ज़िले की ख़बरों के अलर्ट चाहिए?',askP:'सुबह, दोपहर, शाम और रात को एक अहम ख़बर – सिर्फ़ राजस्थान की ख़बरें. कभी भी बंद कर सकते हैं.',askYes:'अलर्ट चालू करें',notNow:'अभी नहीं',
   welH:'खम्मा घणी सा 👋 आप कहां हैं?',welS:'अपना ज़िला चुनें – उस ज़िले की ख़बरें पहले, फिर बाक़ी राजस्थान की. दूसरे राज्यों की ख़बरें नहीं दिखेंगी.',gps:'मेरी लोकेशन इस्तेमाल करें',gpsS:'हम पास का ज़िला सुझाएंगे – आप पक्का करें',choose:'दूसरा चुनें',pickD:'अपना ज़िला चुनें',notMH:'राजस्थान से बाहर हैं?',toTe:'दूसरे राज्य की ख़बरें →',
@@ -709,7 +711,10 @@ function wList(){ const w=$('wQ').value.trim().toLowerCase();
     +L_.map(x=>{ const al=w?x[5].find(n=>n.toLowerCase().includes(w)&&!x[1].toLowerCase().includes(w)&&!x[2].toLowerCase().includes(w)):''; return `<button type="button" data-d="rj-${x[0]}" aria-current="${DIST==='rj-'+x[0]}">${esc(LANG==='hi'?x[1]:x[2])}<small>${esc(al?al+' → ':'')}${esc(LANG==='hi'?x[2]:x[1])}</small></button>`; }).join('')
     +(L_.length?'':`<p class="note" style="grid-column:1/-1">${esc(L('noFound'))}</p>`); }
 function openWel(){ closeAll(); $('wQ').value=''; $('wSug').classList.remove('on'); wList(); $('wel').hidden=false; $('wel').scrollTop=0; }
-window.rjOpenWel=openWel;
+window.rjOpenWel=openWel; window.rjSetLang=setLang;
+/* state dropdown (country.js): header badge, ☰ menu tile and the welcome's "another state" link all open the same chooser */
+const askState=e=>{ if(!window.s2nCountry) return; e.preventDefault(); e.stopPropagation(); $('menu').hidden=true; window.s2nCountry(); };
+document.querySelector('header .brand small.rj').addEventListener('click',askState);
 const APP=q.get('source')==='android', WK=APP?'s2n.rj.welcomed.app':'s2n.rj.welcomed';
 function pickDist(k,how){ DIST=k; LS.set('dist',k); try{ localStorage.setItem(WK,'1'); localStorage.setItem('s2n.rj.welcomed','1'); localStorage.setItem('s2n.region','RJ'); localStorage.setItem('s2n.regionAt',String(Date.now())); }catch(e){}
   try{ window.gtag&&gtag('event','rj_district',{how,d:k||'all'}); }catch(e){}
@@ -728,8 +733,7 @@ $('wGps').onclick=()=>{ const b=$('wGps'); if(!navigator.geolocation){ toast(L('
     ()=>{ b.classList.remove('busy'); $('wGpsT').textContent=L('gps'); toast(L('noLoc')); },
     {enableHighAccuracy:false,timeout:12000,maximumAge:600000}); };
 $('wNo').onclick=()=>{ $('wSug').classList.remove('on'); $('wQ').focus(); };
-$('wTe').onclick=()=>{ try{ localStorage.setItem('s2n.region','TG'); localStorage.setItem('s2n.regionAt',String(Date.now())); }catch(e){} };
-$('toTe').onclick=$('wTe').onclick;
+$('wTe').onclick=askState; $('toTe').onclick=askState;
 let first=false; try{ first=(DIST===null&&!q.get('s'))||q.get('welcome')==='1'||(APP&&!localStorage.getItem(WK)); }catch(e){} // a shared story link opens straight away
 
 /* alerts (OneSignal, same app as India): tagged edition=mh, lang, dist – Rajasthan alerts only */
@@ -795,5 +799,6 @@ load();
   try{ window.gtag&&gtag('event','rj_promo_open'); }catch(e){}
 }catch(e){} })();
 </script>
+<script src="/country.js?v=20261218b" defer></script>
 </body>
 </html>
