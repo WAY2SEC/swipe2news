@@ -3,7 +3,7 @@
 Checks each route in tools/ng/traffic_routes.json in both directions and writes editions/ng/traffic.json.
 Delay = live travel time − free-flow travel time. Runs every 15 min, 06:00–23:00 WAT (traffic-ng.yml).
 Needs the secret TOMTOM_KEY; without it, writes an empty file with error "not connected yet". Usage: [--dry]"""
-import concurrent.futures as cf, datetime as dt, json, os, sys, urllib.error, urllib.request
+import datetime as dt, json, os, sys, time, urllib.error, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CFG = json.load(open(os.path.join(ROOT, 'tools', 'ng', 'traffic_routes.json'), encoding='utf-8'))
@@ -43,10 +43,11 @@ def main():
     else:
         jobs = [(r, rev) for r in CFG['routes'] for rev in (False, True)]
         errs = []
-        with cf.ThreadPoolExecutor(4) as ex:
-            for j, res in zip(jobs, ex.map(lambda x: _safe(key, *x), jobs)):
-                if isinstance(res, dict): out['routes'].append(res)
-                else: errs.append(f'{j[0]["id"]}: {res}')
+        for j in jobs:   # one at a time: the free plan allows only a few requests per second (HTTP 429 when faster)
+            res = _safe(key, *j)
+            if isinstance(res, dict): out['routes'].append(res)
+            else: errs.append(f'{j[0]["id"]}: {res}')
+            time.sleep(0.6)
         if errs: out['error'] = '; '.join(errs)[:300]
         out['routes'].sort(key=lambda x: -x['delay_min'])
     print(f'{len(out["routes"])} directions checked; heavy: ' + ', '.join(f'{x["name"]} {x["from"]}→{x["to"]} +{x["delay_min"]}' for x in out['routes'] if x['delay_min'] >= CFG['heavy_min']) + (f' | error: {out["error"]}' if out['error'] else ''))
@@ -55,8 +56,14 @@ def main():
 
 
 def _safe(key, r, rev):
-    try: return one(key, r, rev)
-    except Exception as e: return str(e)[:80].replace(key, '***')
+    for wait in (0, 3, 8):   # retry when TomTom says "too many requests"
+        time.sleep(wait)
+        try: return one(key, r, rev)
+        except urllib.error.HTTPError as e:
+            if e.code != 429: return str(e)[:80].replace(key, '***')
+            err = 'HTTP 429 too many requests'
+        except Exception as e: return str(e)[:80].replace(key, '***')
+    return err
 
 
 if __name__ == '__main__':
