@@ -283,7 +283,7 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 
 /* owner 18 Dec 2026: no bottom bar – only MySwipe (left) and WhatsApp (right); Save sits on the date line */
 .dock{box-shadow:none!important;overflow:visible!important;pointer-events:none}
-.dock>*{pointer-events:auto}
+.dock>*,.dock .mys,.dock .mys *,.dock .dwa,.dock .dwa *,.dock .dicons{pointer-events:auto!important}
 .dock .prev,.dock .next,.dock #sv,.dock #sh{display:none!important}
 .dock .dicons{margin-left:auto;background:none!important}
 .dock{background:#fff!important;margin:0!important;padding:6px 12px max(8px,env(safe-area-inset-bottom))!important;border-radius:0!important}
