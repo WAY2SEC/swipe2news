@@ -1019,11 +1019,14 @@ function trSheet(){ closeAll(); delete $('vT').dataset.fb; $('vT').dataset.tr='1
   const rows=trFresh()?['Lagos','Abuja'].map(c=>{ const R=TR.routes.filter(r=>r.city===c); return R.length?`<div class="fbg">${c}</div>`+R.map(r=>`<div class="trow"><div class="tn"><b>${esc(r.name.split(' (')[0])}</b><span>${esc(r.from)} → ${esc(r.to)} · ${r.now_min} min now (usually ${r.normal_min})</span></div><span class="td ${r.delay_min>=hv?'h':r.delay_min>=5?'s':''}">${r.delay_min>=1?'+'+r.delay_min+' min':'Clear'}</span></div>`).join(''):''; }).join(''):`<p class="note">${TR&&TR.error==='not connected yet'?'🚦 Live traffic is being connected – coming soon.':'Traffic data is not available right now. Please check again later.'}</p>`;
   $('vBody').innerHTML=`<p class="note">Roads 10+ minutes slower than normal show in the bar at the top. Alerts for your city:</p><div class="tal">${['Lagos','Abuja'].map(c=>`<button type="button" data-tra="${c}" class="${A.includes(c)?'on':''}">${A.includes(c)?'🔔 ':''}${c} alerts</button>`).join('')}</div>${rows}<p class="note">Live traffic data: TomTom${TR&&TR.updated?' · checked '+esc(TR.updated.slice(11,16))+' WAT':''}. Times are estimates for a car; checked every 15 minutes, 6 am–11 pm.</p>`;
   $('vBody').querySelectorAll('[data-tra]').forEach(b=>b.onclick=()=>trAlerts(b.dataset.tra)); $('vSheet').hidden=false; }
-function trAlerts(c){ let A=LS.get('tral',[]); const on=!A.includes(c); A=on?A.concat(c):A.filter(x=>x!==c);
+function trAlerts(c){ LS.set('tralSet',true); let A=LS.get('tral',[]); const on=!A.includes(c); A=on?A.concat(c):A.filter(x=>x!==c);
   const apply=OS=>{ try{ OS.User.addTags({traffic_lagos:A.includes('Lagos')?'1':'',traffic_abuja:A.includes('Abuja')?'1':''}); }catch(e){} };
   if(on&&!ALON){ askAlerts(); OneSignalDeferred.push(async OS=>{ if(OS.Notifications.permission){ apply(OS); LS.set('tral',A); trSheet(); toast('🚦 '+c+' traffic alerts on'); } }); return; }
   loadOS(); OneSignalDeferred.push(async OS=>apply(OS)); LS.set('tral',A); trSheet(); toast(on?'🚦 '+c+' traffic alerts on':c+' traffic alerts off'); }
 $('tbar').onclick=()=>trSheet();
+/* owner, 18 Dec 2026: readers who allow alerts and chose Lagos or Abuja get traffic alerts by default (they can turn them off in the traffic sheet) */
+setTimeout(function trAuto(){ try{ if(LS.get('tralSet',false)||!ALON) return; const c=STATE==='Lagos'?'Lagos':/abuja|fct/i.test(STATE||'')?'Abuja':''; if(!c) return;
+  const A=LS.get('tral',[]); if(!A.includes(c)) A.push(c); LS.set('tral',A); LS.set('tralSet',true); loadOS(); OneSignalDeferred.push(async OS=>{ try{ OS.User.addTags({traffic_lagos:A.includes('Lagos')?'1':'',traffic_abuja:A.includes('Abuja')?'1':''}); }catch(e){} }); }catch(e){} },4000);
 loadTR(); setInterval(()=>{ if(!document.hidden) loadTR(); },5*60000);
 if(q.get('fb')) setTimeout(()=>$('fbar').click(),900);
 
