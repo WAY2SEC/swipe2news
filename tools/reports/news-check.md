@@ -1,6 +1,6 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 54 to fix · 2 to look at · 0 fixed automatically
+## news.json: 60 stories · 55 to fix · 2 to look at · 0 fixed automatically
 - ERROR: #1 "సూర్యఘర్ కొత్త దరఖాస్తులు బంద్": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #2 "ఏపీలో 18 పెట్టుబడులపై చర్చ": en headline "AP reviews 18 investment plans" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #4 "కృష్ణాలో బూడిద నీరు: స్థానికులు": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
@@ -16,6 +16,7 @@
 - ERROR: #18 "చిన్నకాపర్తిలో డ్రగ్స్‌పై ర్యాలీ": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #20 "మహిళను కాపాడిన ట్రాన్స్‌జెండర్లు": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #21 "కుత్బుల్లాపూర్ గోదాంలో మంటలు": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #22 "పెద్దపల్లి రోడ్డు పనులు చూసిన విప్": no "pic" – read the story and choose its picture from tools/pictures.md
 - ERROR: #22 "పెద్దపల్లి రోడ్డు పనులు చూసిన విప్": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #22 "పెద్దపల్లి రోడ్డు పనులు చూసిన విప్": en headline "Whip reviews Peddapalli works" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #22 "పెద్దపల్లి రోడ్డు పనులు చూసిన విప్": hi headline "पेद्दपल्ली में व्हिप ने देखे सड़क कार्य" is too long for ONE line (429px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -61,7 +62,7 @@
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 3 story(ies), e.g. "ఏపీలో 18 పెట్టుబడులపై చర్చ". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
 - **Labour Strike / Workers' Protest** – 1 story(ies), e.g. "కామారెడ్డి జర్నలిస్టులకు పదవులు". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Peaceful group of workers in helmets and work clothes gathered outside a factory or mine gate holding blank placards and plain red flags, seen from behind or at a distance. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents. Calm, non-violent. Top 15% plain plum sky. No readable text on placards, no faces in close-up, no logos, no watermark.
-## archive/2026-12-18.json: 293 stories · 291 to fix · 12 to look at · 0 fixed automatically
+## archive/2026-12-18.json: 293 stories · 292 to fix · 12 to look at · 0 fixed automatically
 - ERROR: #1 "సూర్యఘర్ కొత్త దరఖాస్తులు బంద్": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #2 "ఏపీలో 18 పెట్టుబడులపై చర్చ": en headline "AP reviews 18 investment plans" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #4 "కృష్ణాలో బూడిద నీరు: స్థానికులు": headline is too long for ONE line on the card (356px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
@@ -77,6 +78,7 @@
 - ERROR: #18 "చిన్నకాపర్తిలో డ్రగ్స్‌పై ర్యాలీ": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #20 "మహిళను కాపాడిన ట్రాన్స్‌జెండర్లు": headline is too long for ONE line on the card (368px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #21 "కుత్బుల్లాపూర్ గోదాంలో మంటలు": headline is too long for ONE line on the card (322px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
+- ERROR: #22 "పెద్దపల్లి రోడ్డు పనులు చూసిన విప్": no "pic" – read the story and choose its picture from tools/pictures.md
 - ERROR: #22 "పెద్దపల్లి రోడ్డు పనులు చూసిన విప్": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #22 "పెద్దపల్లి రోడ్డు పనులు చూసిన విప్": en headline "Whip reviews Peddapalli works" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #22 "పెద్దపల్లి రోడ్డు పనులు చూసిన విప్": hi headline "पेद्दपल्ली में व्हिप ने देखे सड़क कार्य" is too long for ONE line (429px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
