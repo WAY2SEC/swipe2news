@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-18.json
 
-**172 error(s), 45 warning(s)**
+**172 error(s), 46 warning(s)**
 
 ## Errors
 
@@ -182,11 +182,17 @@ Files: news.json, archive/2026-12-18.json
 ## Warnings
 
 - photo without verification status (imgver): ఆలేరు ఆసుపత్రిలో జేసీ పర్యటన
-- 18.12.2026: e/digital-classroom used 7× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/public-health-coverage-desk used 5× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/hospital-ward used 3× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/protest-dharna-chowk used 7× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/digital-classroom used 8× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/government-school-classroom used 8× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/gulf-city-alert used 4× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/space-rocket-launch used 2× (no similar picture left in the library – consider adding one)
+- 18.12.2026: e/school-classroom used 9× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/government-exam-aspirants used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/hitec-city used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/rice-farmers used 4× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/school-classroom used 8× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/vaccination-clinic used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/tractor-ploughing used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/food-manufacturing used 6× (no similar picture left in the library – consider adding one)
@@ -197,14 +203,11 @@ Files: news.json, archive/2026-12-18.json
 - 18.12.2026: e/legal-aid-consultation used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/municipal-council-meeting used 10× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/road-widening used 8× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/government-school-classroom used 7× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/scientific-research used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/community-police-meeting used 5× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/bus-stand-rush used 7× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/recruitment-notification used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/coastal-fishing-harbour used 2× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/hospital-ward used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/court-building used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/court-hearing used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/water-tanker-supply used 3× (no similar picture left in the library – consider adding one)
@@ -218,8 +221,6 @@ Files: news.json, archive/2026-12-18.json
 - 18.12.2026: e/tirumala-queue used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/veterinary-camp used 2× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/tank-bund used 3× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/protest-dharna-chowk used 6× (no similar picture left in the library – consider adding one)
-- 18.12.2026: e/public-health-coverage-desk used 4× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/justice-scales used 3× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/drinking-water-scheme used 8× (no similar picture left in the library – consider adding one)
 - 18.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
