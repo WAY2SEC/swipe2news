@@ -3,7 +3,7 @@
 Checks each route in tools/ng/traffic_routes.json in both directions and writes editions/ng/traffic.json.
 Delay = live travel time − free-flow travel time. Runs every 15 min, 06:00–23:00 WAT (traffic-ng.yml).
 Needs the secret TOMTOM_KEY; without it, writes an empty file with error "not connected yet". Usage: [--dry]"""
-import concurrent.futures as cf, datetime as dt, json, os, sys, urllib.request
+import concurrent.futures as cf, datetime as dt, json, os, sys, urllib.error, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CFG = json.load(open(os.path.join(ROOT, 'tools', 'ng', 'traffic_routes.json'), encoding='utf-8'))
@@ -15,11 +15,20 @@ def one(key, r, rev):
     pts = [r['a']] + r.get('via', []) + [r['b']]
     if rev: pts = pts[::-1]
     locs = ':'.join(f'{p[0]},{p[1]}' for p in pts)
-    url = (f'https://api.tomtom.com/routing/1/calculateRoute/{locs}/json?key={key}&traffic=true&travelMode=car'
-           '&routeType=fastest&computeTravelTimeFor=all&departAt=now')
-    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Swipe2News/1.0'}), timeout=25) as f:
-        s = json.load(f)['routes'][0]['summary']
-    now, free = s['travelTimeInSeconds'], s.get('noTrafficTravelTimeInSeconds') or s['travelTimeInSeconds']
+    try:   # classic Routing API (gives the free-flow time directly)
+        url = (f'https://api.tomtom.com/routing/1/calculateRoute/{locs}/json?key={key}&traffic=true&travelMode=car'
+               '&routeType=fastest&computeTravelTimeFor=all&departAt=now')
+        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Swipe2News/1.0'}), timeout=25) as f:
+            s = json.load(f)['routes'][0]['summary']
+        now = s['travelTimeInSeconds']; free = s.get('noTrafficTravelTimeInSeconds') or (now - s.get('trafficDelayInSeconds', 0))
+    except urllib.error.HTTPError as e:
+        if e.code not in (400, 401, 403, 404): raise
+        # new MyTomTom keys: Orbis Routing API v2 (no free-flow field; delay = trafficDelayInSeconds)
+        url = (f'https://api.tomtom.com/maps/orbis/routing/calculateRoute/{locs}/json?key={key}&apiVersion=2'
+               '&traffic=live&travelMode=car&routeType=fast&departAt=now')
+        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Swipe2News/1.0'}), timeout=25) as f:
+            s = json.load(f)['routes'][0]['summary']
+        now = s.get('travelTimeInSeconds') or s.get('travelDurationInSeconds'); free = now - (s.get('trafficDelayInSeconds') or s.get('trafficDelayDurationInSeconds') or 0)
     return {'id': r['id'] + ('-r' if rev else ''), 'route': r['id'], 'city': r['city'], 'name': r['name'],
             'from': r['bn'] if rev else r['an'], 'to': r['an'] if rev else r['bn'],
             'km': round(s['lengthInMeters'] / 1000, 1), 'now_min': round(now / 60), 'normal_min': round(free / 60),
