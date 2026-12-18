@@ -283,7 +283,7 @@
 
     /* ☰ menu: "🌍 Country · Language" row (India: Explore sheet; Nigeria: menu panel) */
     function addRow() {
-      var host = document.querySelector('#exSheet .exhead') || document.querySelector('#menu .hello');
+      var host = document.querySelector('#exSheet .exmorehd') || document.querySelector('#exSheet .exhead') || document.querySelector('#menu .hello');
       if (!host || host.parentNode.querySelector('.ctyRow')) return;
       var cur = byCode(ls.getItem('s2n.country')) || byEd(ls.getItem('s2n.ed')), L = prefLang() || (P === 'ng' ? 'en' : 'te');
       var b = document.createElement('button'); b.type = 'button'; b.className = 'ctyRow';

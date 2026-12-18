@@ -280,6 +280,16 @@ p.wdn{font:600 14px/1.5 var(--ui);color:#B3261E;background:#FDECEA;border-radius
 .wel .go{background:var(--apricot);color:var(--deep)}.wel .al{background:#fff;color:var(--plum)}
 .toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--deep);color:#fff;font:600 14px var(--ui);padding:10px 16px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30;max-width:90vw;text-align:center}
 .toast.on{opacity:1}
+
+/* owner 18 Dec 2026: no bottom bar – only MySwipe (left) and WhatsApp (right); Save sits on the date line */
+.dock{background:none!important;box-shadow:none!important;overflow:visible!important;padding:0!important;pointer-events:none}
+.dock>*{pointer-events:auto}
+.dock .prev,.dock .next,.dock #sv,.dock #sh{display:none!important}
+.dock .dicons{margin-left:auto;background:none!important}
+.dock .mys{background:var(--deep)!important;border-radius:999px;padding:0 14px;box-shadow:0 4px 14px rgba(46,8,39,.25)}
+.dock .dwa{width:52px!important;height:52px!important;box-shadow:0 6px 18px rgba(37,211,102,.45)}
+.meta .msv{margin-left:auto;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--deep);background:#fff;color:var(--deep);display:grid;place-items:center;padding:0;cursor:pointer}
+.meta .msv.on{background:var(--deep);color:#F5A23A}.meta .msv.on svg{fill:#F5A23A}
 </style>
 </head>
 <body>
@@ -660,7 +670,7 @@ function card(s){
     <div class="body">
       <div class="ctl"><span>🕒 ${mins} min read</span><span class="sp"></span><button type="button" id="aa" aria-label="Text size">aA</button><button type="button" id="say" aria-pressed="false">▷ Listen</button><a class="rep" href="mailto:swipe2news@gmail.com?subject=${encodeURIComponent('Report – Nigeria story '+id)}&body=${encodeURIComponent('Story: '+s.h+'\n'+share+'\n\nWhat is wrong:\n')}" data-act aria-label="Report a problem with this story" title="Report a problem">⚑</a></div>
       <h1>${esc(s.h)}</h1>
-      <div class="meta"><span>${esc(when(s))}</span>${s.cat?`<span class="mcat">${esc(String(s.cat).replace(/^Nigeria\s*·\s*/,"")||s.cat)}</span>`:""}${s.lbl?`<span class="lbl ${esc(s.lbl)}">${LBL[s.lbl]||esc(s.lbl)}</span>`:''}${isNew?'<span class="new">NEW</span>':''}</div>
+      <div class="meta"><span>${esc(when(s))}</span>${s.cat?`<span class="mcat">${esc(String(s.cat).replace(/^Nigeria\s*·\s*/,"")||s.cat)}</span>`:""}${s.lbl?`<span class="lbl ${esc(s.lbl)}">${LBL[s.lbl]||esc(s.lbl)}</span>`:''}${isNew?'<span class="new">NEW</span>':''}${isNews(s)?`<button type="button" class="msv${SAVED.includes(sid(s))?' on':''}" aria-label="Save"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></button>`:''}</div>
       ${s.wd?`<p class="wdn">⚠️ <b>Withdrawn.</b> ${esc((s.corr&&s.corr.en)||'This story was withdrawn because it could not be confirmed.')}</p>`:`<p class="sum">${esc(s.p)}</p>`}
       ${!s.wd&&s.corr&&s.corr.en?`<p class="corr">✏️ <b>Corrected ${esc(s.corr.at||'')}:</b> ${esc(s.corr.en)}</p>`:''}
 </div>
@@ -1038,6 +1048,7 @@ async function load(){
 }
 addEventListener('online',()=>{ if(!ALL.length) load(); });
 $('prev').onclick=()=>deck(-1); $('next').onclick=()=>deck(1);
+document.addEventListener('click',e=>{ if(e.target.closest('.meta .msv')){ e.preventDefault(); $('sv').click(); } });
 addEventListener('keydown',e=>{ if(e.key==='ArrowRight') go(1); if(e.key==='ArrowLeft') go(-1); if(e.key==='Escape'){ closeAll(); } });
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible'&&ALL.length){ build(true); show(0); } });
 

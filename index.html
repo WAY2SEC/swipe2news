@@ -1552,6 +1552,92 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .story.nc>.text.ncmore>.srow::before{content:"";position:absolute;left:calc(-1 * var(--nc-pad));right:calc(-1 * var(--nc-pad));bottom:100%;height:30px;background:linear-gradient(rgba(255,253,245,0),var(--nc-paper));pointer-events:none}
 :root[data-theme="dark"] .story.nc>.text.ncmore>.srow::before{background:linear-gradient(rgba(28,18,25,0),var(--nc-paper))}
 </style>
+<style id="explore-v2">
+/* owner 17 Dec 2026: Explore menu v2 */
+#exSheet.ex2{background:#FFFBF6!important;padding-bottom:96px!important}
+#exSheet.ex2 .exhead{background:rgba(255,251,246,.97)!important;padding:12px 16px}
+#exSheet.ex2 .ex2brand{display:flex;align-items:center;gap:10px;margin-right:auto}#exSheet.ex2 .ex2brand img{width:40px;height:40px;border-radius:11px}
+#exSheet.ex2 .ex2brand b{font:800 22px/1 'Outfit',sans-serif;color:#4A0E3F;letter-spacing:-.02em}#exSheet.ex2 .ex2brand b i{color:#F5A23A;font-style:normal}#exSheet.ex2 .ex2brand sup{font-size:9px;margin-left:1px}
+#exSheet.ex2 .exu{width:48px;height:48px;border-radius:50%;border:2px solid #4A0E3F!important;color:#4A0E3F;display:grid;place-items:center;background:none}
+#exSheet.ex2 .exx{width:40px;height:40px;border-radius:50%;background:#F3EAEE!important;color:#4A0E3F;display:grid;place-items:center}
+#exSheet.ex2 .ex2loc{display:flex;align-items:center;gap:8px;margin:4px 0 14px}#exSheet.ex2 .ex2loc button{display:flex;align-items:center;gap:8px;border:0;background:none;color:#2B1A24;font:600 16px var(--body);padding:6px 0;min-height:44px;cursor:pointer}
+#exSheet.ex2 .ex2loc button:first-child{flex:1;min-width:0}#exSheet.ex2 .ex2loc button:first-child span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#exSheet.ex2 .ex2loc svg{color:#4A0E3F;flex:none}#exSheet.ex2 .ex2loc em{font-style:normal;color:#4A0E3F}
+#exSheet.ex2 .ex2loc i{width:1px;height:24px;background:#DDD0D6}
+#exSheet.ex2 .ex2t{font:800 clamp(26px,7.6vw,32px)/1.25 var(--body);color:#1E1219;margin:0}#exSheet.ex2 .ex2t i{display:none}
+#exSheet.ex2 .ex2s{margin:6px 0 16px;font:500 14.5px/1.5 var(--body);color:#5B4A55}
+#exSheet.ex2 .exsearch{display:flex;align-items:center;gap:12px;width:100%;min-height:54px;padding:0 18px;border-radius:999px;border:1px solid #EADDE3!important;background:#F6F0F2!important;color:#5B4A55;font:500 15.5px var(--body);text-align:left;margin-bottom:16px}
+#exSheet.ex2 .ex2vil{position:relative;display:flex;align-items:stretch;min-height:150px;border-radius:24px;overflow:hidden;background:linear-gradient(120deg,#FFF2E2 0%,#FCE7D0 55%,#EFF3DF 100%);text-decoration:none;color:#2B1A24;margin-bottom:14px}
+#exSheet.ex2 .ex2vil .vt{position:relative;z-index:1;flex:1;padding:18px 0 18px 18px;display:flex;flex-direction:column;gap:6px;max-width:64%}
+#exSheet.ex2 .ex2vil small{font:800 11.5px/1 'Outfit',sans-serif;letter-spacing:.2em;color:#C27A1E}#exSheet.ex2 .ex2vil b{font:800 21px/1.3 var(--body);color:#2B0C24}
+#exSheet.ex2 .ex2vil .vt>span{font:500 13px/1.45 var(--body);color:#5B4A55}
+#exSheet.ex2 .ex2vil em{align-self:flex-start;margin-top:6px;font:800 14px var(--body);font-style:normal;color:#fff;background:#4A0E3F;border-radius:999px;padding:10px 16px}
+#exSheet.ex2 .ex2vil img{position:absolute;right:0;top:0;height:100%;width:52%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%);mask-image:linear-gradient(90deg,transparent,#000 40%)}
+#exSheet.ex2 .ex2hl{display:flex;align-items:center;gap:12px;background:#F6F0F2;border-radius:20px;padding:12px 14px;margin-bottom:8px}
+#exSheet.ex2 .ex2hl .hi{flex:none;width:52px;height:52px;border-radius:50%;background:#4A0E3F!important;color:#fff;display:grid;place-items:center;border:0}
+#exSheet.ex2 .ex2hl .ht{flex:1;text-align:left;border:0;background:none;min-height:48px}#exSheet.ex2 .ex2hl .ht b{display:block;font:800 17px var(--body);color:#2B0C24}#exSheet.ex2 .ex2hl .ht small{font:500 13px var(--body);color:#5B4A55}
+#exSheet.ex2 .ex2hl .ha{flex:none;width:40px;height:40px;border-radius:50%;background:#4A0E3F!important;color:#fff;border:0;font:800 18px 'Outfit'}
+#exSheet.ex2 h3{font:800 19px var(--body);color:#4A0E3F;margin:18px 0 10px}
+#exSheet.ex2 .ex2use{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#exSheet.ex2 .ex2use button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:8px;min-height:96px;cursor:pointer}
+#exSheet.ex2 .ex2use span{width:64px;height:58px;border-radius:16px;background:#FDEBDB;color:#4A0E3F;display:grid;place-items:center}#exSheet.ex2 .ex2use b{font:600 14px var(--body);color:#2B1A24}
+#exSheet.ex2 .ex2h{display:flex;align-items:center;justify-content:space-between}#exSheet.ex2 .ex2all{border:0;background:none;color:#D9822B;font:700 15px var(--body);min-height:44px}
+#exSheet.ex2 .ex2int{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#exSheet.ex2 .ex2rest{margin-top:8px}
+#exSheet.ex2 .ex2int button{display:flex;align-items:center;gap:8px;min-height:50px;padding:0 12px;border-radius:999px;border:1px solid #E5D8DE!important;background:#fff!important;color:#2B1A24;font:600 14px var(--body);text-align:left;overflow:hidden}
+#exSheet.ex2 .ex2int button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#exSheet.ex2 .ex2int button svg{flex:none;color:#4A0E3F}
+#exSheet.ex2 .ex2int button.on{background:#F0E0F4!important;border-color:#E3C9EA!important}
+#exSheet.ex2 .ex2share{display:flex;align-items:center;gap:14px;width:100%;margin-top:18px;padding:16px;border-radius:20px;border:0;background:#EEF2E2!important;text-align:left;cursor:pointer}
+#exSheet.ex2 .ex2share .si{flex:none;color:#4A0E3F;padding-right:14px;border-right:1px solid #CFD8B6}#exSheet.ex2 .ex2share .st{flex:1}#exSheet.ex2 .ex2share b{display:block;font:800 17px var(--body);color:#2B0C24}#exSheet.ex2 .ex2share small{font:500 13px var(--body);color:#5B4A55}
+#exSheet.ex2 .ex2share .sa{font:800 22px 'Outfit';color:#2B0C24}
+#exSheet.ex2 .ex2more{display:grid;grid-template-columns:1fr 1fr;gap:8px}#exSheet.ex2 .ex2more button{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 12px;border-radius:14px;border:1px solid #EFE4E9!important;background:#fff!important;color:#2B1A24;font:600 13.5px var(--body);text-align:left}
+#exSheet.ex2 .ex2nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-around;align-items:center;margin:0 auto;max-width:520px;padding:8px 10px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #EFE4E9;z-index:60;box-shadow:0 -6px 18px rgba(74,14,63,.06)}
+#exSheet.ex2[hidden] .ex2nav{display:none}
+#exSheet.ex2 .ex2nav button{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:72px;min-height:56px;justify-content:center;border:0;background:none;color:#4A0E3F;font:600 12.5px var(--body);border-radius:16px}
+#exSheet.ex2 .ex2nav button.on{background:#F0E0F4;color:#4A0E3F;font-weight:800}
+#exSheet.ex2 .ctyRow{width:100%;margin:0 0 8px}
+
+/* owner 17 Dec 2026: Explore v2 on ONE screen – no up/down scroll; "More" lives under the You tab */
+#exSheet.ex2:not([hidden]){display:flex!important;flex-direction:column;overflow:hidden!important;padding:0!important;height:100%;height:100dvh}
+#exSheet.ex2 .exhead{flex:none;padding:8px 16px 4px;position:static}
+#exSheet.ex2 .ex2brand img{width:34px;height:34px;border-radius:10px}#exSheet.ex2 .ex2brand b{font-size:20px}
+#exSheet.ex2 .exu{width:40px;height:40px}#exSheet.ex2 .exx{width:36px;height:36px}
+#exSheet.ex2 .exbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:6px;padding:0 16px 6px;overflow-y:auto;overscroll-behavior:contain}
+#exSheet.ex2 .exbody>*{flex:none;margin-top:0!important;margin-bottom:0!important}
+#exSheet.ex2 .ex2loc button{min-height:34px;padding:2px 0;font-size:14.5px}#exSheet.ex2 .ex2loc i{height:20px}
+#exSheet.ex2 .ex2t{font-size:clamp(20px,6vw,24px);line-height:1.25}
+#exSheet.ex2 .ex2s{font-size:13px;line-height:1.35;margin-top:-4px!important}
+#exSheet.ex2 .exsearch{min-height:44px;font-size:14.5px}
+#exSheet.ex2 .ex2vil{min-height:0;height:clamp(104px,15.5vh,132px);border-radius:20px}
+#exSheet.ex2 .ex2vil .vt{padding:12px 0 12px 16px;gap:3px;justify-content:center}#exSheet.ex2 .ex2vil small{font-size:10.5px}#exSheet.ex2 .ex2vil b{font-size:17px;line-height:1.25}
+#exSheet.ex2 .ex2vil .vt>span{font-size:12px;line-height:1.3}#exSheet.ex2 .ex2vil em{margin-top:4px;font-size:13px;padding:7px 13px}
+#exSheet.ex2 .ex2hl{padding:7px 10px;border-radius:18px}#exSheet.ex2 .ex2hl .hi{width:42px;height:42px}#exSheet.ex2 .ex2hl .ht{min-height:40px}#exSheet.ex2 .ex2hl .ht b{font-size:15.5px}#exSheet.ex2 .ex2hl .ht small{font-size:12px}#exSheet.ex2 .ex2hl .ha{width:36px;height:36px}
+#exSheet.ex2 .exbody h3,#exSheet.ex2 .ex2h h3{font-size:16px;margin:0!important}
+#exSheet.ex2 .exbody>h3{margin-bottom:-2px!important}#exSheet.ex2 .ex2h .ex2all{min-height:30px;font-size:14px}
+#exSheet.ex2 .ex2use button{min-height:0;gap:4px}#exSheet.ex2 .ex2use span{width:54px;height:46px;border-radius:14px}#exSheet.ex2 .ex2use span svg{width:26px;height:26px}#exSheet.ex2 .ex2use b{font-size:12.5px}
+#exSheet.ex2 .ex2int{gap:6px}#exSheet.ex2 .ex2int button{min-height:38px;padding:0 10px;font-size:13px;gap:6px}#exSheet.ex2 .ex2int button svg{width:17px;height:17px}
+#exSheet.ex2 .ex2rest:not([hidden]){max-height:30vh;overflow-y:auto}
+#exSheet.ex2 .ex2share{margin-top:0;padding:10px 14px;border-radius:18px}#exSheet.ex2 .ex2share .si svg{width:24px;height:24px}#exSheet.ex2 .ex2share b{font-size:15px}#exSheet.ex2 .ex2share small{font-size:12px}
+#exSheet.ex2 .ex2nav{position:static!important;flex:none;max-width:none;width:100%;margin:0!important;padding:6px 10px calc(6px + env(safe-area-inset-bottom));box-shadow:none}
+#exSheet.ex2 .ex2me{position:absolute;left:0;right:0;top:0;bottom:calc(62px + env(safe-area-inset-bottom));z-index:8;background:#FFFBF6;overflow-y:auto;padding:0 16px 20px;overscroll-behavior:contain}
+#exSheet.ex2 .ex2me[hidden]{display:none}
+#exSheet.ex2 .ex2me .mehd{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:14px 0 10px;background:#FFFBF6;z-index:2}#exSheet.ex2 .ex2me .mehd b{font:800 20px var(--body);color:#4A0E3F}
+#exSheet.ex2 .ex2me .mex{width:36px;height:36px;border-radius:50%;border:0;background:#F3EAEE;color:#4A0E3F;display:grid;place-items:center}
+#exSheet.ex2 .ex2me .exprof{margin:0 0 6px}#exSheet.ex2 .ex2me h3{margin:16px 0 10px}
+@media (max-height:760px){#exSheet.ex2 .ex2s{display:none}#exSheet.ex2 .exsearch{min-height:40px}#exSheet.ex2 .ex2vil{height:100px}#exSheet.ex2 .ex2hl .hi{width:38px;height:38px}#exSheet.ex2 .ex2share{padding:8px 12px}}
+@media (max-height:700px){#exSheet.ex2 .ex2vil .vt>span{display:none}#exSheet.ex2 .ex2use span{height:40px}#exSheet.ex2 .ex2int button{min-height:34px}}
+</style>
+<style id="dock-v3">
+/* owner 18 Dec 2026: no bottom bar – only MySwipe (left chip) and WhatsApp (right, shares image + text + link); Save sits on the date line */
+.s2n .cfoot.dock.dock2,:root[data-theme] .s2n .cfoot.dock.dock2{background:none!important;box-shadow:none!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;min-height:52px!important;margin:2px 12px 8px!important;padding:0!important;pointer-events:none}
+.s2n .cfoot.dock.dock2::before,.s2n .cfoot.dock.dock2::after{display:none!important}
+.s2n .cfoot.dock.dock2>*{pointer-events:auto}
+.s2n .cfoot.dock.dock2 .dprev,.s2n .cfoot.dock.dock2 .dnext,.s2n .cfoot.dock.dock2 .ca.sv,.s2n .cfoot.dock.dock2 .ca.dl,.s2n .cfoot.dock.dock2 .ca.sh,.s2n .cfoot.dock.dock2 .dsep,.s2n .cfoot.dock.dock2 .dprog{display:none!important}
+.s2n .cfoot.dock.dock2 .dcw{background:#4A0E3F!important;border-radius:999px!important;padding:6px 14px!important;box-shadow:0 4px 14px rgba(46,8,39,.25)}
+.s2n .cfoot.dock.dock2 .ca.dwa{margin-left:auto!important;width:52px!important;height:52px!important;box-shadow:0 6px 18px rgba(37,211,102,.45)!important}
+.story.nc .sline{display:flex!important;align-items:center}
+.story.nc .sline .slsave{margin:-6px 0 -6px auto;flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid #4A0E3F;background:#fff;color:#4A0E3F;display:grid;place-items:center;padding:0;cursor:pointer}
+.story.nc .sline .slsave.on{background:#4A0E3F;color:#F5A23A}.story.nc .sline .slsave.on svg{fill:#F5A23A}
+:root[data-theme="dark"] .story.nc .sline .slsave{background:transparent;border-color:#F5A23A;color:#F5A23A}
+</style>
 <style id="card-white-v2">
 /* owner 17 Dec 2026 ("go live"): India uses the Nigeria look – header with edition badge, white card, Nigeria-style source bar, no AI chip, campaign strip in free space */
 #homeLogo .edbr b{display:block;font:800 21px/1 'Outfit',sans-serif;letter-spacing:-.02em;color:#4A0E3F}
@@ -2637,7 +2723,7 @@ function cardHTML(s,i){
   <div class="text"${s._lang?` lang="${s._lang}"`:''}>
     <div class="meta"><span><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>${readMins(s)} ${U('min')}</span>${where?`<span class="mloc"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>${esc(where)}</span>`:''}<button class="tsz" type="button" aria-label="అక్షరాల సైజు · Text size">aA</button><button class="lis" type="button"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>${U('listen')} ${listenSecs(s)}</button></div>
     <h2 class="${(s.h||'').length<=45?'hs':(s.h||'').length<=75?'hm':'hl'}">${esc(ncTx(s.h))}</h2>
-    <div class="sline">${(s.d||s.t)?`<span class="stime"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>${whenTxt(s)}</span>`:''}</div>${ctxLabel(s)?`<div class="ctxrow">${ctxLabel(s)}</div>`:''}
+    <div class="sline">${(s.d||s.t)?`<span class="stime"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>${whenTxt(s)}</span>`:''}<button class="slsave" type="button" aria-label="${U('save')}"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></button></div>${ctxLabel(s)?`<div class="ctxrow">${ctxLabel(s)}</div>`:''}
     ${(s.why||s.next)?`<div class="w3l">${esc(W3('wh'))}</div>`:''}<p class="sum">${esc(ncTx(s.p))}</p>${s.doc?`<a class="docbtn" href="${esc(s.doc)}" download target="_blank" rel="noopener">📋 ${esc(((LG()!=='te'&&(s._orig||s)[LG()]&&(s._orig||s)[LG()].docl)||(s._orig||s).docl)||({te:'పూర్తి టైమ్ టేబుల్ · డౌన్‌లోడ్',en:'Full timetable · Download',hi:'पूरी समय-सारणी · डाउनलोड'})[LG()]||'Full timetable · Download')}</a>`:''}${s.why?`<div class="w3 why"><b>${esc(W3('why'))}</b><span>${esc(s.why)}</span></div>`:''}${s.next?`<div class="w3 nx"><b>${esc(W3('nx'))}</b><span>${esc(s.next)}</span></div>`:''}<a class="more" hidden href="/s/${sid(s)}">${esc({te:'పూర్తిగా చదవండి ›',en:'Read more ›',hi:'पूरा पढ़ें ›'}[LG()]||'')}</a>${Array.isArray(s.pts)&&s.pts.length?`<ul class="kpts">${s.pts.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${corrNote(s)}
     <div class="srow">${aiChip()}<span class="srcb"><small>${esc({te:'మూలం:',en:'Source:',hi:'स्रोत:'}[LG()]||'Source:')}</small><span class="srcfull">${/^https?:\/\//.test(s.url||'')?`<a class="sn" href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.src)}</a>`:`<span class="sn">${esc(s.src)}</span>`}<a class="fn" href="/s/${sid(s)}.html">${esc({te:'పూర్తి వార్త',en:'Full story',hi:'पूरी खबर'}[LG()]||'Full story')} <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></span></span></div>
     <a class="rpt" href="/trust.html?ref=S2N-${esc(sid(s))}&h=${encodeURIComponent(s.h||'')}&u=${encodeURIComponent(storyLink(s))}#grievance">⚠️ ${esc({te:'తప్పు ఉందా? తెలియజేయండి',en:'Spotted a mistake? Tell us',hi:'गलती दिखी? बताएँ'}[LG()]||'తప్పు ఉందా? తెలియజేయండి')}</a>
@@ -4285,40 +4371,46 @@ function exG(){ const hr=new Date().getHours(); return hr>=5&&hr<12?0:hr<17&&hr>
 function exPlace(){ const k=prefs.place||'TS', l=TLG()?'en':LG(); if(l==='te') return placeName(k); if(k==='TS') return l==='hi'?'पूरा तेलंगाना':'All Telangana'; if(k==='AP') return l==='hi'?'पूरा आंध्र प्रदेश':'All Andhra Pradesh';
   const t=PLACES.concat(typeof AP_DISTRICTS!=='undefined'?AP_DISTRICTS:[]).find(p=>p[0]===k); return t?t[2]:placeName(k); }
 function exJump(kind){ goHome(); setTimeout(()=>{ const i=LIST.findIndex(x=>x&&x.kind===kind); if(i>=0) go(i,'left'); else toast('…'); },380); }
+const EX2T={te:{t:'మీ ప్రపంచాన్ని అన్వేషించండి',s:'స్థానిక కథల నుంచి ప్రపంచ విశేషాల వరకు',q:'ఏం తెలుసుకోవాలనుకుంటున్నారు?',vt:'మన ఊరు. మన కథలు.',vs:'మీ ప్రాంతం గురించి మరింత తెలుసుకోండి',vb:'నా ప్రాంతం చూడండి',hd:'ఈ రోజు ముఖ్యాంశాలు',hs:'చదవండి లేదా వినండి',use:'ఉపయోగకరమైనవి',jobs:'జాబ్స్',sch:'పథకాలు',wx:'వాతావరణం',mk:'మార్కెట్',int:'మీ ఆసక్తులు',all:'అన్నీ',less:'తక్కువ',sh:'మీ ఊరి కథను పంచుకోండి',shs:'వార్త పంపండి లేదా రిపోర్టర్‌గా చేరండి',more:'మరిన్ని',nav:['వార్తలు','అన్వేషణ','మై ఫ్యూచర్','మీరు']},
+ en:{t:'Explore your world',s:'From local stories to world highlights',q:'What do you want to know?',vt:'Our village. Our stories.',vs:'Learn more about your area',vb:'See my area',hd:"Today's highlights",hs:'Read or listen',use:'Useful',jobs:'Jobs',sch:'Schemes',wx:'Weather',mk:'Market',int:'Your interests',all:'All',less:'Less',sh:'Share your village story',shs:'Send news or become a reporter',more:'More',nav:['News','Explore','MyFuture','You']},
+ hi:{t:'अपनी दुनिया खोजें',s:'स्थानीय कहानियों से दुनिया की ख़बरों तक',q:'क्या जानना चाहते हैं?',vt:'हमारा गाँव. हमारी कहानियाँ.',vs:'अपने इलाक़े के बारे में और जानें',vb:'मेरा इलाक़ा देखें',hd:'आज की मुख्य ख़बरें',hs:'पढ़ें या सुनें',use:'काम की चीज़ें',jobs:'नौकरियाँ',sch:'योजनाएँ',wx:'मौसम',mk:'बाज़ार',int:'आपकी रुचियाँ',all:'सभी',less:'कम',sh:'अपने गाँव की ख़बर भेजें',shs:'ख़बर भेजें या रिपोर्टर बनें',more:'और',nav:['ख़बरें','खोजें','माय फ़्यूचर','आप']}};
 function openExplore(){ const T=EXTX[TLG()?'en':LG()]||EXTX.te, l=LG(); let h=$('exSheet');
   if(!h){ h=document.createElement('section'); h.className='sheet'; h.id='exSheet'; h.setAttribute('aria-label','Explore'); document.querySelector('.shell').appendChild(h); }
-  const top4=[['jobs','jobs'],['sch','sch'],['wx','wx'],['mandi','mandi']], more=[['gold','gold'],['saved','saved'],['dates','dates']];
-  const main=['district','telangana','india','business','education','sports'], rest=SECTIONS.filter(x=>x[0]!=='all'&&!main.includes(x[0]));
-  const nm=k=>{ const x=SECTIONS.find(y=>y[0]===k); return x?(l==='te'?x[1]:x[2]):k; };
-  const n=(LIST||[]).filter(x=>x&&!x.kind&&x.h).slice(0,5).length||5;
-  const row=(k)=>`<button type="button" data-t="${k}">${exi(k==='jobs'?'jobsnews':k,22)}<span>${esc(nm(k))}</span>${jsvg('chev',18)}</button>`;
-  h.innerHTML=`<div class="exhead"><img class="exi" src="art/logo.svg" alt=""><img class="exl" src="logo.png" alt="Swipe2News"><button class="exu" type="button" aria-label="${esc(T.set)}">${exi('user',24)}</button><button class="exx" type="button" aria-label="close">${jsvg('x',22)}</button></div>
+  /* owner 17 Dec 2026: Explore menu v2 (owner's design) – location + language, search, Village to World, today's highlights, useful, interests, share your story */
+  const X=(EX2T[TLG()?'en':l]||EX2T.te), nm=k=>{ const x=SECTIONS.find(y=>y[0]===k); return x?(l==='te'?x[1]:x[2]):k; };
+  const ints=[['district','pin'],['telangana','map'],['india','globe'],['world','globe'],['sports','trophy'],['ai','laptop']], rest=SECTIONS.filter(x=>x[0]!=='all'&&!ints.some(i=>i[0]===x[0]));
+  const ic2=k=>({pin:'<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',map:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/>',laptop:'<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/>',bag:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/>',bank:'<path d="M3 10h18L12 4 3 10zM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>',cloud:'<path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z"/>',chart:'<path d="M4 20V4M4 20h16M8 16v-5M12 16V8M16 16v-3"/>',news:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',search:'<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',chat:'<path d="M4 12a8 7 0 1 1 3.5 5.8L4 19l1.2-3.4A6.8 6.8 0 0 1 4 12z"/>',head:'<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>'}[k]||'');
+  const sv=(k,w)=>`<svg viewBox="0 0 24 24" width="${w||22}" height="${w||22}" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic2(k)}</svg>`;
+  const chip=([k,ic])=>`<button type="button" data-t="${k}"${k==='district'?' class="on"':''}>${sv(ic,20)}<span>${esc(nm(k))}</span></button>`;
+  h.classList.add('ex2');
+  h.innerHTML=`<div class="exhead"><span class="ex2brand"><img src="art/logo.svg" alt=""><b>swipe2news<i>.</i><sup>™</sup></b></span><button class="exu" type="button" aria-label="${esc(T.set)}">${sv('user',24)}</button><button class="exx" type="button" aria-label="close">${jsvg('x',22)}</button></div>
    <div class="exbody">
-    <div class="exhi"><span>${esc(T.g[exG()])}${prefs.name?', <b>'+esc(prefs.name)+'</b>':''} 👋</span>${prefs.name?'':`<button type="button" class="exname">${esc(T.askN)}</button>`}</div>
-    <h2>${esc(T.t)}<i>.</i></h2>
-    <button type="button" class="extop-ct" data-c="contact">📞 <b>${esc((CTX[l]||CTX.te).sub)}</b> <span>swipe2news@gmail.com · +91 70326 56422</span></button>
-    <div class="exprof" hidden><b>${esc(T.prof)}</b><label>${esc(T.nameL)}<input type="text" maxlength="30" autocomplete="given-name" placeholder="${esc(T.nameP)}" value="${esc(prefs.name||'')}"></label><small>${esc(T.nameNote)}</small><div><button type="button" class="exsave">${esc(T.save)}</button><button type="button" class="exset">${exi('set',17)}${esc(T.set)}</button></div></div>
-    <button class="exsearch" type="button">${exi('search',22)}<span>${esc(T.ph)}</span></button>
-    <div class="exchips"><button type="button" data-a="lang">${exi('lang',18)}<span>${esc(U('lname'))}</span><em>⌄</em></button><button type="button" data-a="place">${exi('pin',18)}<span>${esc((prefs.village?prefs.village+', ':'')+exPlace())}</span><em>⌄</em></button></div>
-    <div class="exbrief"><div class="bt"><b>${esc(T.bn(n))}</b><b>${esc(T.bm)}</b><small>${esc(T.bs)}</small></div>
-      <div class="bart"><i class="sun"></i><i class="ray"></i><span class="paper"><em></em><em></em><em></em></span></div>
-      <div class="bb"><button type="button" class="go" data-b="read">${esc(T.read)}</button><button type="button" class="ls" data-b="listen">${exi('play',18)}${esc(T.lis2)}</button></div></div>
-    <h3>${esc(T.svc)}</h3>
-    <div class="exgrid">${top4.map(([k,ic,soon])=>`<button type="button" data-s="${k}"${soon?' class="soon"':''}>${exi(ic,30)}<span>${esc(T[k])}</span>${soon?`<i>${esc(T.soon)}</i>`:''}</button>`).join('')}</div>
-    <div class="exmini">${more.map(([k,ic])=>`<button type="button" data-s="${k}">${exi(ic,18)}<span>${esc(T[k])}</span></button>`).join('')}</div>
-    <h3>${esc(T.top)}</h3>
-    <div class="exlist">${main.map(row).join('')}<details><summary>${esc(T.moreT)} <em>⌄</em></summary>${rest.map(x=>row(x[0])).join('')}</details></div>
-    <h3>${esc(T.com)}</h3>
-    <button class="excom" type="button" data-c="tip">${exi('tip',22)}<span>${esc(T.tip)}</span><b>→</b></button>
-    <button class="excom" type="button" data-c="rep">${exi('rep',22)}<span>${esc(T.rep)}</span><b>→</b></button>
-    <button class="excom" type="button" data-c="ch">${exi('ch',22)}<span>${esc(T.ch)}</span><b>→</b></button>
-    <h3>${esc(CTX[l==='tl'?'en':l]?CTX[l].t:CTX.te.t)}</h3>
-    <button class="excom excontact" type="button" data-c="contact"><span class="cic">📞</span><span>${esc((CTX[l]||CTX.te).sub)}<small>swipe2news@gmail.com · +91 70326 56422</small></span><b>→</b></button>
-    <div class="exfoot"><button type="button" data-f="set">${exi('set',18)}<u>${esc(T.set)}</u></button><button type="button" data-f="trust">${exi('trust',18)}<u>${esc(T.trust)}</u></button><button type="button" data-f="contact"><u>${esc((CTX[l]||CTX.te).t)}</u></button><button type="button" data-f="about"><u>${esc(T.about)}</u></button></div>
-   </div>`;
+    <div class="ex2loc"><button type="button" data-a="place">${sv('pin',20)}<span>${esc((prefs.village?prefs.village+', ':'')+exPlace())}</span><em>⌄</em></button><i></i><button type="button" data-a="lang">${sv('globe',20)}<span>${esc(U('lname'))}</span></button></div>
+    <h2 class="ex2t">${esc(X.t)}</h2><p class="ex2s">${esc(X.s)}</p>
+    <button class="exsearch" type="button">${sv('search',22)}<span>${esc(X.q)}</span></button>
+    <a class="ex2vil" href="/villages/?ed=in"><span class="vt"><small>VILLAGE TO WORLD</small><b>${esc(X.vt)}</b><span>${esc(X.vs)}</span><em>${esc(X.vb)} →</em></span><img src="art/welcome/village-hero.webp" alt="" loading="lazy"></a>
+    <div class="ex2hl"><button type="button" class="hi" data-b="listen" aria-label="${esc(X.hs)}">${sv('head',26)}</button><button type="button" class="ht" data-b="read"><b>${esc(X.hd)}</b><small>${esc(X.hs)}</small></button><button type="button" class="ha" data-b="read" aria-label="${esc(X.hd)}">→</button></div>
+    <h3>${esc(X.use)}</h3>
+    <div class="ex2use">${[['jobs','bag',X.jobs],['sch','bank',X.sch],['wx','cloud',X.wx],['mandi','chart',X.mk]].map(([k,ic,t])=>`<button type="button" data-s="${k}"><span>${sv(ic,32)}</span><b>${esc(t)}</b></button>`).join('')}</div>
+    <div class="ex2h"><h3>${esc(X.int)}</h3><button type="button" class="ex2all">${esc(X.all)} →</button></div>
+    <div class="ex2int">${ints.map(chip).join('')}</div>
+    <div class="ex2int ex2rest" hidden>${rest.map(x=>chip([x[0],'news'])).join('')}</div>
+    <button class="ex2share" type="button" data-c="rep2"><span class="si">${sv('chat',28)}</span><span class="st"><b>${esc(X.sh)}</b><small>${esc(X.shs)}</small></span><span class="sa">→</span></button>
+   </div>
+   <div class="ex2me" hidden><div class="mehd"><b>${esc(X.nav[3])}</b><button type="button" class="mex" aria-label="close">${jsvg('x',20)}</button></div>
+    <div class="exprof"><b>${esc(T.prof)}</b><label>${esc(T.nameL)}<input type="text" maxlength="30" autocomplete="given-name" placeholder="${esc(T.nameP)}" value="${esc(prefs.name||'')}"></label><small>${esc(T.nameNote)}</small><div><button type="button" class="exsave">${esc(T.save)}</button><button type="button" class="exset">${exi('set',17)}${esc(T.set)}</button></div></div>
+    <h3 class="exmorehd">${esc(X.more)}</h3>
+    <div class="ex2more">
+     <button type="button" data-s="gold">${exi('gold',18)}<span>${esc(T.gold)}</span></button><button type="button" data-s="saved">${exi('saved',18)}<span>${esc(T.saved)}</span></button><button type="button" data-s="dates">${exi('dates',18)}<span>${esc(T.dates)}</span></button>
+     <button type="button" data-c="tip">${exi('tip',18)}<span>${esc(T.tip)}</span></button><button type="button" data-c="ch">${exi('ch',18)}<span>${esc(T.ch)}</span></button><button type="button" data-c="contact"><span>📞</span><span>${esc((CTX[l]||CTX.te).t)}</span></button>
+    </div>
+    <div class="exfoot"><button type="button" data-f="set">${exi('set',18)}<u>${esc(T.set)}</u></button><button type="button" data-f="trust">${exi('trust',18)}<u>${esc(T.trust)}</u></button><button type="button" data-f="about"><u>${esc(T.about)}</u></button></div>
+   </div>
+   <nav class="ex2nav"><button type="button" data-n="news">${sv('news',24)}<span>${esc(X.nav[0])}</span></button><button type="button" data-n="ex" class="on">${sv('search',24)}<span>${esc(X.nav[1])}</span></button><button type="button" data-n="fut">${sv('bag',24)}<span>${esc(X.nav[2])}</span></button><button type="button" data-n="me">${sv('user',24)}<span>${esc(X.nav[3])}</span></button></nav>`;
   h.hidden=false; h.scrollTop=0; const close=()=>{ h.hidden=true; };
   h.querySelector('.exx').onclick=close;
-  const pf=h.querySelector('.exprof'), showP=()=>{ pf.hidden=false; pf.scrollIntoView({block:'center',behavior:'smooth'}); setTimeout(()=>pf.querySelector('input').focus(),250); };
+  const pf=h.querySelector('.exprof'), me=h.querySelector('.ex2me'), meNav=h.querySelectorAll('.ex2nav button'), openMe=on=>{ me.hidden=!on; meNav.forEach(x=>x.classList.toggle('on',x.dataset.n===(on?'me':'ex'))); if(on) me.scrollTop=0; }, showP=()=>{ openMe(true); setTimeout(()=>pf.querySelector('input').focus(),250); };
+  h.querySelector('.mex').onclick=()=>openMe(false);
   h.querySelector('.exu').onclick=showP; const en=h.querySelector('.exname'); if(en) en.onclick=showP;
   pf.querySelector('.exset').onclick=()=>{ close(); openSheet(); };
   pf.querySelector('.exsave').onclick=()=>{ const v=pf.querySelector('input').value.replace(/[<>"]/g,'').trim().slice(0,30); prefs.name=v; store.set('prefs',prefs); openExplore(); };
@@ -4328,8 +4420,12 @@ function openExplore(){ const T=EXTX[TLG()?'en':LG()]||EXTX.te, l=LG(); let h=$(
   h.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{ const k=b.dataset.s; close(); if(k==='sch'){ openSchemes(); return; }
     if(k==='jobs') setView('jobs'); else if(k==='saved') setView('saved'); else if(k==='dates') openDates(); else exJump({wx:'wx',mandi:'mandi',gold:'metals'}[k]); });
   h.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{ close(); DAY=null; section=b.dataset.t; setView('home'); setTimeout(()=>go(0,'right'),60); });
-  h.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{ const c=b.dataset.c; close(); if(c==='contact') openContact(); else if(c==='tip') openTip(); else if(c==='rep') location.href='/reporter/join.html'; else window.open(CONFIG.CHANNEL,'_blank','noopener'); });
+  h.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{ const c=b.dataset.c; close(); if(c==='contact') openContact(); else if(c==='tip') openTip(); else if(c==='rep') location.href='/reporter/join.html'; else if(c==='rep2') location.href='/reporter/login.html'; else window.open(CONFIG.CHANNEL,'_blank','noopener'); });
   h.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{ const f=b.dataset.f; close(); if(f==='contact') openContact(); else if(f==='set') openSheet(); else location.href=f==='trust'?'/trust.html':'/about.html'; });
+  const all=h.querySelector('.ex2all'); if(all) all.onclick=()=>{ const r=h.querySelector('.ex2rest'); r.hidden=!r.hidden; all.textContent=(r.hidden?X.all+' →':X.less+' ↑'); };
+  h.querySelectorAll('.ex2loc [data-a]').forEach(b=>b.onclick=()=>{ close(); (b.dataset.a==='lang'?$('lngBtn'):$('placeBtn')).click(); });
+  h.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{ const n=b.dataset.n; if(n==='ex'){ openMe(false); return; } if(n==='me'){ openMe(true); return; } close();
+    if(n==='news'){ DAY=null; section='all'; setView('home'); } else if(n==='fut') setView('jobs'); else openSheet(); });
 }
 
 /* ---------- Schemes (user, 16 Nov 2026): verified welfare schemes for TG, AP and India from schemes.json ---------- */
@@ -4898,12 +4994,12 @@ setTimeout(alertInvite, 60000);
   document.addEventListener('click',e=>{ const t=e.target;
     if(t.closest('.story .lis')){ e.preventDefault(); $('listenBtn').click(); }
     else if(t.closest('.story .pnext')){ e.preventDefault(); $('next').click(); }
-    else if(t.closest('.story .ca.sv')){ e.preventDefault(); $('saveBtn').click(); setTimeout(markSaved,50); }
+    else if(t.closest('.story .ca.sv')||t.closest('.story .slsave')){ e.preventDefault(); $('saveBtn').click(); setTimeout(markSaved,50); }
     else if(t.closest('.story .ca.dl')){ e.preventDefault(); $('dlBtn').click(); }
     else if(t.closest('.story .ca.sh')){ e.preventDefault(); $('shareBtn').click(); }
     else if(t.closest('.story .ca.wa')){ e.preventDefault(); $('waBtn').click(); }
   });
-  function markSaved(){ const on=$('saveBtn').getAttribute('aria-pressed')==='true'; document.querySelectorAll('.story .ca.sv').forEach(b=>b.classList.toggle('on',on)); }
+  function markSaved(){ const on=$('saveBtn').getAttribute('aria-pressed')==='true'; document.querySelectorAll('.story .ca.sv,.story .slsave').forEach(b=>b.classList.toggle('on',on)); }
   setInterval(markSaved,600);
   setInterval(()=>{ try{ const s=LIST[cur]; if(!s||s.kind==='promo') return; const id=sid(s); const a=store.get('seenIds',[])||[]; if(!a.includes(id)){ a.push(id); store.set('seenIds',a.slice(-300)); } }catch(e){} },1500);
   // first open: language screen, then the swipe tutorial
