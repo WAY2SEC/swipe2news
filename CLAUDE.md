@@ -11,6 +11,7 @@ Key points:
 - Label AI images “AI Illustration” / “AI చిత్రణ”; unrelated stock photos “Representative image” / “ప్రతీకాత్మక చిత్రం”.
 - Never present AI accident/crime/political/disaster scenes as real event photos.
 - Keep 3:2 images and the approved card design unchanged.
+- **Owner rule (18 Dec 2026): NEVER a wrong photo for any news.** Use a real photo only when it is the exact person/place/event of that story. Any doubt → no photo: use our own topic line-art drawing (`art/l/`, label "చిత్రణ") or the swipe2news logo banner (about 1 in 4 no-photo cards). A wrong picture is worse than no picture.
 - No paid APIs, backends or recurring costs without owner approval; stay GitHub Pages compatible.
 
 ## News Card Design System (LOCKED)
