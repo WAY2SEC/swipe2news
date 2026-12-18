@@ -272,6 +272,19 @@ html[lang=hi] h1,html[lang=hi] .sum{line-height:1.6}
 .wfoot a{color:var(--plum);font-weight:800}
 .wsec{font:800 12px var(--ui);letter-spacing:.08em;color:var(--plum);text-transform:uppercase;margin-top:4px}
 .cdist{display:flex;align-items:center;gap:8px;justify-content:center;flex-wrap:wrap}
+
+/* Rajasthan launch poster (owner 18 Dec 2026): shown when the announcement alert is tapped (?promo=rj) */
+#promo{position:fixed;inset:0;z-index:90;background:#2E0827;overflow-y:auto;display:flex;flex-direction:column;align-items:center;padding:max(12px,env(safe-area-inset-top)) 12px max(16px,env(safe-area-inset-bottom))}
+#promo[hidden]{display:none}
+#promo .pw{position:relative;width:100%;max-width:440px}
+#promo img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,.45)}
+#promo .ai{position:absolute;left:10px;top:10px;font:600 11px var(--ui,system-ui);color:#fff;background:rgba(0,0,0,.55);padding:3px 8px;border-radius:6px}
+#promo .px{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:22px;line-height:40px;cursor:pointer}
+#promo .pb{width:100%;max-width:440px;display:grid;gap:10px;margin-top:12px}
+#promo .pb button{min-height:54px;border:0;border-radius:16px;font:800 17px var(--ui,system-ui);cursor:pointer}
+#promo .p1{background:linear-gradient(135deg,#FBC77A,#F5A23A);color:#2E0827}
+#promo .p2{background:transparent;color:#FFFDF5;border:2px solid rgba(255,253,245,.5)!important}
+#promo .pn{color:rgba(255,253,245,.8);font:500 13px var(--ui,system-ui);text-align:center;margin:2px 0 0}
 </style>
 </head>
 <body>
@@ -696,11 +709,12 @@ function wList(){ const w=$('wQ').value.trim().toLowerCase();
     +L_.map(x=>{ const al=w?x[5].find(n=>n.toLowerCase().includes(w)&&!x[1].toLowerCase().includes(w)&&!x[2].toLowerCase().includes(w)):''; return `<button type="button" data-d="rj-${x[0]}" aria-current="${DIST==='rj-'+x[0]}">${esc(LANG==='hi'?x[1]:x[2])}<small>${esc(al?al+' → ':'')}${esc(LANG==='hi'?x[2]:x[1])}</small></button>`; }).join('')
     +(L_.length?'':`<p class="note" style="grid-column:1/-1">${esc(L('noFound'))}</p>`); }
 function openWel(){ closeAll(); $('wQ').value=''; $('wSug').classList.remove('on'); wList(); $('wel').hidden=false; $('wel').scrollTop=0; }
+window.rjOpenWel=openWel;
 const APP=q.get('source')==='android', WK=APP?'s2n.rj.welcomed.app':'s2n.rj.welcomed';
 function pickDist(k,how){ DIST=k; LS.set('dist',k); try{ localStorage.setItem(WK,'1'); localStorage.setItem('s2n.rj.welcomed','1'); localStorage.setItem('s2n.region','RJ'); localStorage.setItem('s2n.regionAt',String(Date.now())); }catch(e){}
   try{ window.gtag&&gtag('event','rj_district',{how,d:k||'all'}); }catch(e){}
   $('wel').hidden=true; TAB='you'; sec='all'; tabUI(); build(false); show(0); toast(L('set')(dn(k)));
-  try{ OneSignalDeferred.push(OS=>{ if(ALON) tag(OS); }); }catch(e){}
+  try{ OneSignalDeferred.push(OS=>{ if(ALON){ tag(OS); setTimeout(()=>toast(L('alDone')),2600); } }); }catch(e){}
   if(pushOK&&Notification.permission==='default'&&Date.now()-LS.get('asked',0)>3*864e5) setTimeout(()=>{ if($('wel').hidden) $('ask').hidden=false; },1200); }
 $('wList').onclick=e=>{ const b=e.target.closest('[data-d]'); if(b) pickDist(b.dataset.d,'list'); };
 $('wQ').oninput=wList;
@@ -724,7 +738,9 @@ const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='M
 const STANDALONE=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 const pushOK=onSite&&'serviceWorker' in navigator&&'Notification' in window;
 window.OneSignalDeferred=window.OneSignalDeferred||[];
-const tag=OS=>{ try{ OS.User.addTags({edition:'rj',lang:LANG,dist:DIST||''}); }catch(e){} };
+/* owner 18 Dec 2026: an India reader who only looks at this page (e.g. from the announcement alert) keeps India alerts – the edition=rj tag is set only after the reader picks a Rajasthan district here */
+const chose=()=>{ try{ return localStorage.getItem('s2n.rj.welcomed')==='1'; }catch(e){ return false; } };
+const tag=OS=>{ try{ if(chose()) OS.User.addTags({edition:'rj',lang:LANG,dist:DIST||''}); }catch(e){} };
 let ALON=pushOK&&Notification.permission==='granted';
 function alUI(){ $('alN').textContent=ALON?L('alOn'):L('alOff'); $('alSt').textContent=ALON?L('alOnL'):(IOS&&!STANDALONE?L('alIos'):L('alOff')); }
 let osLoaded=false;
@@ -759,6 +775,25 @@ if(first&&!PEEK) openWel(); else if(DIST!==null&&!PEEK){ try{ localStorage.setIt
 if(DIST===null) DIST='';
 load();
 })();
+</script>
+<section id="promo" hidden role="dialog" aria-label="Rajasthan on Swipe2News">
+ <div class="pw"><picture><source srcset="/promo/rajasthan-live.webp" type="image/webp"><img src="/promo/rajasthan-live.jpg" alt="Rajasthan, your stories are here – पधारो सा! Swipe2News"></picture><span class="ai">AI चित्रण · AI Illustration</span><button class="px" id="promoX" type="button" aria-label="Close">×</button></div>
+ <div class="pb"><button class="p1" id="promoMe" type="button"></button><button class="p2" id="promoLook" type="button"></button><p class="pn" id="promoN"></p></div>
+</section>
+<script>
+/* owner 18 Dec 2026: announcement alert → poster → "I'm from Rajasthan: choose my district" (then Rajasthan alerts) or just look around (nothing saved) */
+(function(){ try{
+  if(new URLSearchParams(location.search).get('promo')!=='rj') return;
+  var hi=(document.documentElement.lang==='hi'), $=function(i){return document.getElementById(i);};
+  $('promoMe').textContent=hi?'📍 मैं राजस्थान से हूं – ज़िला चुनें':'📍 I\'m from Rajasthan – choose my district';
+  $('promoLook').textContent=hi?'बस ख़बरें देखें ›':'Just explore the news ›';
+  $('promoN').textContent=hi?'ज़िला चुनने पर आपको राजस्थान की ख़बरों के अलर्ट मिलेंगे.':'Choose your district to get Rajasthan news alerts.';
+  var close=function(){ $('promo').hidden=true; };
+  $('promoX').onclick=close; $('promoLook').onclick=close;
+  $('promoMe').onclick=function(){ close(); try{ window.rjOpenWel&&window.rjOpenWel(); }catch(e){} };
+  $('promo').hidden=false;
+  try{ window.gtag&&gtag('event','rj_promo_open'); }catch(e){}
+}catch(e){} })();
 </script>
 </body>
 </html>
