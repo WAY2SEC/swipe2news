@@ -129,3 +129,5 @@ If a rights holder objects, or an image is found to break this policy, remove it
 - `ng/index.html` — Nigeria picture labels (`LIB_CR`, `LIB_AI`, `LIB_LOGO`)
 - `tools/reporter_apps_script.gs` — reporter photo rights checkbox and official “Photos” sheet
 - `editorial-policy.html` — public editorial policy page
+
+**Update 18 Dec 2026 (owner):** when no exact picture exists, use our own line-art drawing for the topic (`art/l/`, labelled "చిత్రణ / Illustration"); about 1 in 4 such cards shows the swipe2news logo banner. See tools/pictures.md.

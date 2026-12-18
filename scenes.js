@@ -759,7 +759,7 @@ const ART_GOV=new Set(['e/cbi-investigation','e/acb-raid','e/fssai-inspection','
 const ART_DISC_GOV={te:'* AI చిత్రం – ప్రతీకాత్మకం, అధికారిక చిహ్నం/ఫోటో కాదు',en:'* AI illustration – symbolic, not an official emblem or photo',hi:'* AI चित्र – प्रतीकात्मक, आधिकारिक चिह्न/फ़ोटो नहीं'};
 function artDisc(s){ const L=(typeof LG==='function'?LG():'te'); let bg=''; try{ bg=(artPlan(s)||{}).bg||''; }catch(e){} return ((ART_GOV.has(bg)?ART_DISC_GOV:ART_DISC)[L])||ART_DISC.te; }
 if(typeof window!=='undefined'){ window.artDisc=artDisc; }
-function artBg(k,big){ const e=big?'.jpg':'.webp'; return /^(?:w|n|i|cv|s|e)\//.test(k)?'/art/'+k+e:'/art/d/'+k+e; } // cards: light 960px WebP; shared 4K photo: full-size original
+function artBg(k,big){ const e=big?'.jpg':'.webp'; return /^(?:w|n|i|cv|s|e|l)\//.test(k)?'/art/'+k+e:'/art/d/'+k+e; } // cards: light 960px WebP; shared 4K photo: full-size original
 /* photo credits the licence asks for (owner's portrait list, 27 Nov 2026) */
 const ART_CREDIT={'e/photo-chiranjeevi':'Rudhra Varma · CC BY-SA 4.0','e/photo-indira-gandhi':'PMO · GODL-India','e/photo-nehru':'Harry Pot · CC0','e/photo-tagore':'Library of Congress'};
 function artHTML(a){
@@ -1296,3 +1296,65 @@ if(typeof window!=='undefined'){ window.artDisc=artDisc; window.artAssignDay=art
   artPlan=function(s){ if(s&&s.noart) return {m:'logo'}; const a=_ap(s);
     if(s&&String(s.pic||'')==='logo'&&a&&a.m!=='logo'&&a.m!=='wx'&&!(a.bg&&EXACT.test(a.bg))) return {m:'logo'};
     return a; }; if(typeof window!=='undefined') window.artPlan=artPlan; })();
+
+/* owner 18 Dec 2026: "if there is no actual images ... create the image as per news matter or topic ... brand logo every 3-4".
+   No exact picture → our own line-art drawing for the topic (art/l/, drawn by us – clearly a drawing, never a fake event photo).
+   About 1 in 4 of these cards keeps the swipe2news banner, so readers don't see the logo on every card. noart stays the banner. */
+(function(){ const _ap=artPlan;
+  const L=[
+   [/అగ్ని ప్రమాద|మంటలు|అగ్నికి|పేలి|పేలుడు|\bfire\b|blaze|explo\w*|आग|विस्फोट/i,'fire'],
+   [/ప్రమాద|ఢీకొ|బోల్తా|\baccident|crash|collision|हादसा|दुर्घटना/i,'ambulance'],
+   [/సంతాప|నివాళి|కన్నుమూ|మృతి|మరణ|అంత్యక్రియ|\b(?:passes away|passed away|died|dies|death|tribute|condolence|funeral)\b|निधन|श्रद्धांजलि|मौत/i,'candle'],
+   [/సైబర్|ఆన్‌లైన్ మోస|ఓటీపీ|డిజిటల్ అరెస్ట్|\bcyber|online fraud|\bOTP\b|scam|साइबर|ठगी/i,'cyber'],
+   [/గంజాయి|డ్రగ్స్|మాదక|ఎస్పీ|\b(?:ganja|drugs?|narcotic\w*|SP)\b|नशा|ड्रग्स/i,'police'],
+   [/హోటల్|రెస్టారెంట్|పర్యాటక|\b(?:hotel|restaurant|tourism)\b|होटल|पर्यटन/i,'city'],
+   [/హైకోర్టు|సుప్రీం|కోర్టు|న్యాయస్థాన|న్యాయమూర్తి|బెయిల్|\b(?:court|judge|bail|verdict)\b|अदालत|न्यायालय|ज़मानत|जमानत/i,'court'],
+   [/పోలీస|అరెస్ట|నిందితు|కేసు నమో|దాడి|హత్య|చోరీ|దొంగ|\b(?:police|arrest|accused|murder|theft|robbery)\b|पुलिस|गिरफ्तार|हत्या|चोरी/i,'police'],
+   [/ఎన్నిక|ఓటర్|ఓటు|పోలింగ్|నామినేషన్|\b(?:election|voters?|polling|nomination|bypoll)\b|चुनाव|मतदान/i,'election'],
+   [/ధర్నా|నిరసన|ఆందోళన|సమ్మె|బంద్|\b(?:protest|strike|dharna|agitation|bandh)\b|धरना|प्रदर्शन|हड़ताल/i,'protest'],
+   [/మెట్రో|\bmetro\b|मेट्रो/i,'metro'],
+   [/రైలు|రైల్వే|వందే భారత్|\b(?:train|railway|rail)\b|रेल|ट्रेन/i,'train'],
+   [/బస్సు|ఆర్టీసీ|\b(?:bus|RTC|TGSRTC|APSRTC)\b|बस/i,'bus'],
+   [/విమాన|ఎయిర్‌పోర్ట్|విమానాశ్రయ|\b(?:flight|airport|airline|aviation)\b|विमान|हवाई/i,'plane'],
+   [/రోడ్డు|రహదారి|హైవే|ఫ్లైఓవర్|వంతెన|\b(?:road|highway|flyover|bridge|expressway)\b|सड़क|राजमार्ग/i,'road'],
+   [/విద్యుత్|కరెంట్|ట్రాన్స్‌ఫార్మర్|\b(?:power|electricity|transformer|solar)\b|बिजली/i,'power'],
+   [/తాగునీ|నీటి|జలాశయ|ప్రాజెక్టు|మిషన్ భగీరథ|\b(?:water|reservoir|drinking)\b|पानी|जल/i,'water'],
+   [/వర్ష|వాన|తుపాను|వరద|అల్పపీడన|\b(?:rain|cyclone|flood|monsoon)\b|बारिश|बाढ़|चक्रवात/i,'rain'],
+   [/చలి|పొగమంచు|\b(?:cold wave|fog|chill)\b|ठंड|कोहरा/i,'cold'],
+   [/ఎండ|వడగాల్పు|ఉష్ణోగ్రత|\b(?:heat ?wave|heatwave|temperature)\b|गर्मी|लू/i,'sun'],
+   [/రైతు|పంట|వరి|పత్తి|ధాన్యం|వ్యవసాయ|ఎరువు|\b(?:farmers?|crops?|paddy|cotton|agricultur)\w*|किसान|फसल|खेती/i,'farm'],
+   [/ఆసుపత్రి|వైద్య|మందుల|ఆరోగ్య|డాక్టర్|వ్యాధి|జ్వర|\b(?:hospital|health|doctors?|disease|fever|medical)\b|अस्पताल|स्वास्थ्य|डॉक्टर/i,'hospital'],
+   [/పాఠశాల|బడి|విద్యార్థ|పరీక్ష|కళాశాల|కాలేజ|యూనివర్సిటీ|విద్యా|టీచర్|ఉపాధ్యాయ|\b(?:school|students?|exams?|college|university|teachers?|education)\b|स्कूल|परीक्षा|छात्र|शिक्षा/i,'school'],
+   [/ఉద్యోగ|నోటిఫికేషన్|నియామక|పోస్టుల|\b(?:jobs?|recruitment|vacanc)\w*|नौकरी|भर्ती/i,'jobs'],
+   [/స్వర్ణ|పతక|ఛాంపియన్|టోర్నీ|ఒలింపిక్|కబడ్డీ|ఫుట్‌బాల్|హాకీ|బ్యాడ్మింటన్|షూటింగ్‌లో|\b(?:medal|champion\w*|tournament|olympic\w*|football|hockey|kabaddi|badminton|athlet\w*)\b|पदक|खेल/i,'sports'],
+   [/బంగారం|వెండి|\b(?:gold|silver)\b|सोना|चांदी/i,'gold'],
+   [/సినిమా|చిత్రం విడుదల|హీరో|హీరోయిన్|నటుడు|నటి|దర్శకు|\b(?:movie|film|actor|actress|box office|trailer)\b|फिल्म|अभिनेता/i,'cinema'],
+   [/క్రికెట్|టీ20|వన్డే|ఐపీఎల్|\b(?:cricket|T20|ODI|IPL|Test match)\b|क्रिकेट/i,'cricket'],
+   [/ఆలయ|దేవాలయ|స్వామి|బ్రహ్మోత్సవ|జాతర|పూజ|భక్తు|\b(?:temple|devotees|festival|pilgrim)\w*|मंदिर|श्रद्धालु/i,'temple'],
+   [/మహిళ|అమ్మాయి|\b(?:women|woman|girls?)\b|महिला/i,'women'],
+   [/పథకం|పథకాల|పింఛన్|రేషన్|లబ్ధిదారు|\b(?:scheme|pension|ration|beneficiar)\w*|योजना|पेंशन/i,'scheme'],
+   [/బడ్జెట్|నిధులు|కోట్ల|రుణ|బ్యాంక్|పన్ను|జీఎస్టీ|\b(?:budget|crore|loans?|banks?|tax|GST|funds)\b|बजट|करोड़|ऋण|कर/i,'money'],
+   [/ఏఐ|కృత్రిమ మేధ|టెక్|సాఫ్ట్‌వేర్|ఐటీ|స్టార్టప్|\b(?:AI|tech|software|IT|startup|app)\b|तकनीक|सॉफ्टवेयर/i,'tech'],
+   [/సమావేశ|సమీక్ష|భేటీ|\b(?:meeting|review|talks)\b|बैठक/i,'meeting'],
+   [/అసెంబ్లీ|శాసనసభ|మంత్రివర్గ|కేబినెట్|ప్రభుత్వ|ముఖ్యమంత్రి|మంత్రి|\b(?:assembly|cabinet|government|minister|CM)\b|सरकार|मंत्री|विधानसभा/i,'govt'],
+   [/పార్టీ|నేత|నాయకు|ప్రసంగ|విమర్శ|ఆరోపణ|\b(?:party|leader|rally|speech|alleg)\w*|पार्टी|नेता/i,'speech'],
+   [/సింగరేణి|బొగ్గు|గని|\b(?:coal|mine|mining)\b|कोयला/i,'mine'],
+   [/అటవీ|అడవి|పులి|చిరుత|\b(?:forest|tiger|leopard|wildlife)\b|जंगल|बाघ/i,'forest'],
+   [/గ్రామ|పల్లె|సర్పంచ్|\b(?:village|panchayat|sarpanch)\b|गाँव|गांव|पंचायत/i,'village'],
+   [/హైదరాబాద్|\bHyderabad\b|हैदराबाद/i,'hyderabad'],
+   [/వరంగల్|\bWarangal\b/i,'warangal'],
+   [/అమెరికా|చైనా|పాకిస్థాన్|రష్యా|ఇరాన్|ప్రపంచ|అంతర్జాతీయ|\b(?:US|USA|China|Pakistan|Russia|Iran|world|global|international)\b|अमेरिका|चीन|विश्व/i,'world'],
+   [/భూకంప|\bearthquake\b|भूकंप/i,'india'],
+   [/కేంద్ర|దేశ|ప్రధాని|మోదీ|పార్లమెంట్|\b(?:India|Centre|national|PM|Modi|Parliament)\b|केंद्र|देश|प्रधानमंत्री/i,'india'],
+  ];
+  const hs=t=>{ let h=5381; for(let i=0;i<t.length;i++) h=((h<<5)+h+t.charCodeAt(i))|0; return h>>>0; };
+  const cl=x=>String(x||'').replace(/‌|‍/g,'');
+  const lineFor=s=>{ for(const t of [[s.h,s.statl,(s.en&&s.en.h)||''].join(' '), s.cat, String(s.p||'').slice(0,160)]) { const u=cl(t); if(u) for(const [rx,k] of L) if(rx.test(u)) return k; } return 'city'; };   // headline first, then section, then summary
+  artPlan=function(s){ const a=_ap(s); if(!s||s.noart||!a||a.m!=='logo') return a;
+    if(hs((s.url||'')+'|'+(s.h||''))%4===0) return a;   // ~1 in 4: the swipe2news banner
+    return {m:'land',bg:'l/'+lineFor(s),line:1}; };
+  if(typeof window!=='undefined'){ window.artPlan=artPlan; window.artLineFor=lineFor; } })();
+/* our own line drawings are not AI: label them "చిత్రణ / Illustration / चित्रण" */
+(function(){ const _d=artDisc; const LD={te:'చిత్రణ',en:'Illustration',hi:'चित्रण'};
+  artDisc=function(s){ let a=null; try{ a=artPlan(s); }catch(e){} if(a&&/^l\//.test(a.bg||'')){ const L=(typeof LG==='function'?LG():'te'); return LD[L]||LD.te; } return _d(s); };
+  if(typeof window!=='undefined') window.artDisc=artDisc; })();
