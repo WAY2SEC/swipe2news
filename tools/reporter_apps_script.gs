@@ -95,6 +95,9 @@ function greps_() { let r = sheet_('GReporters'); if (!r) { r = book_().insertSh
 function grows_() { const g = greps_(); if (g.getLastColumn() < GCOLS.length) g.getRange(1, 1, 1, GCOLS.length).setValues([GCOLS]); const v = g.getDataRange().getValues(); return v.slice(1).map((r, i) => { const o = { _row: i + 2 }; GCOLS.forEach((c, j) => o[c] = String(r[j])); return o; }); }
 function now_() { return Utilities.formatDate(new Date(), 'Asia/Kolkata', 'dd.MM.yyyy HH:mm'); }
 function notify_(subject, body) { try { MailApp.sendEmail(OWNER_EMAILS[0], subject, body); } catch (x) {} }
+/* owner 18 Dec 2026: tell the reporter by email when they are approved and when their story is approved / live / not taken (free – MailApp) */
+function tellRep_(email, subject, body) { email = String(email || '').trim(); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return;
+  try { MailApp.sendEmail({ to: email, subject: subject, body: body + '\n\n— Swipe2News టీమ్\nhttps://swipe2news.com/reporter/login.html', name: 'Swipe2News', replyTo: OWNER_EMAILS[0] }); } catch (x) {} }
 function colsOk_() { const s = sheet_('Submissions'); if (s.getLastColumn() < COLS.length) s.getRange(1, 1, 1, COLS.length).setValues([COLS]); }
 function gdo_(b) {   // returns a response object, or null when the action is not a Google-login action
   if (!/^g(me|join|submit|mine|list|photo|video|decide|reps|setrep|app)$/.test(String(b.action || ''))) return null;
@@ -150,6 +153,9 @@ function gdo_(b) {   // returns a response object, or null when the action is no
     const r = rows_().find(x => x.id === b.id); if (!r) return { ok: false, error: 'missing' };
     const st = b.decision === 'approve' ? 'approved' : 'rejected', s = sheet_('Submissions');
     s.getRange(r._row, COLS.indexOf('status') + 1).setValue(st); s.getRange(r._row, COLS.indexOf('note') + 1).setValue(clean_(b.note, 300) + ' · ' + u.email);
+    const hd = String(r.headline || String(r.text || '').slice(0, 60));
+    if (st === 'approved') tellRep_(r.email, '✅ మీ వార్త ఆమోదించబడింది – Swipe2News', 'నమస్కారం ' + (r.reporter || '') + ' గారు,\n\nమీరు పంపిన వార్త "' + hd + '" ఆమోదించబడింది. ఇది త్వరలో (గంటలోపు) Swipe2News యాప్‌లో వస్తుంది. వచ్చాక లింక్ పంపుతాం.\n\nధన్యవాదాలు 🙏');
+    else tellRep_(r.email, 'ℹ️ మీ వార్త గురించి – Swipe2News', 'నమస్కారం ' + (r.reporter || '') + ' గారు,\n\nమీరు పంపిన వార్త "' + hd + '" ఈసారి ప్రచురించలేకపోయాం.' + (clean_(b.note, 300) ? '\nకారణం: ' + clean_(b.note, 300) : '') + '\n\nదయచేసి వివరాలు సరిచూసి మళ్లీ పంపండి. ధన్యవాదాలు 🙏');
     return { ok: true, status: st };
   }
   if (b.action === 'greps') {   // Google-login reporters + old join-form applications (owner 18 Dec 2026: show both in the admin panel)
@@ -172,6 +178,8 @@ function gdo_(b) {   // returns a response object, or null when the action is no
       greps_().getRange(r._row, GCOLS.indexOf('note') + 1).setValue(now_() + ' · phone reset · ' + u.email); return { ok: true, status: r.status, reset: true }; }
     const st = ['active', 'stopped', 'rejected'].indexOf(b.status) >= 0 ? b.status : 'pending';
     greps_().getRange(r._row, GCOLS.indexOf('status') + 1).setValue(st); greps_().getRange(r._row, GCOLS.indexOf('note') + 1).setValue(now_() + ' · ' + u.email);
+    if (st === 'active' && r.status !== 'active') tellRep_(r.email, '🎉 మీరు Swipe2News రిపోర్టర్‌గా ఆమోదించబడ్డారు', 'నమస్కారం ' + (r.name || '') + ' గారు,\n\nమీ రిపోర్టర్ అభ్యర్థన ఆమోదించబడింది. ఇప్పుడు యాప్‌లో ☰ → మీరు → 🎙️ రిపోర్టర్ లాగిన్ ద్వారా మీ ఊరి వార్తలు, ఫోటోలు, వీడియోలు పంపవచ్చు.\n\nనియమాలు: నిజమైన వార్తలు మాత్రమే, మీరే తీసిన ఫోటోలు, ఎవరిపైనా ఆధారం లేని ఆరోపణలు వద్దు.\n\nస్వాగతం 🙏');
+    if ((st === 'rejected' || st === 'stopped') && r.status !== st) tellRep_(r.email, 'ℹ️ మీ రిపోర్టర్ ఖాతా – Swipe2News', 'నమస్కారం ' + (r.name || '') + ' గారు,\n\n' + (st === 'rejected' ? 'ప్రస్తుతం మీ రిపోర్టర్ అభ్యర్థనను ఆమోదించలేకపోయాం.' : 'మీ రిపోర్టర్ ఖాతా ప్రస్తుతం నిలిపివేయబడింది.') + ' సందేహాలుంటే ఈ మెయిల్‌కు రిప్లై ఇవ్వండి.');
     return { ok: true, status: st };
   }
   return { ok: false, error: 'not allowed' };
@@ -233,6 +241,7 @@ function doPost(e) {
     if (b.action === 'published' && b.key === BOT_KEY) {
       const r = rows_().find(x => x.id === b.id); if (!r) return out_({ ok: false });
       const s = sheet_('Submissions'); s.getRange(r._row, COLS.indexOf('status') + 1).setValue('published'); s.getRange(r._row, COLS.indexOf('link') + 1).setValue(clean_(b.link, 200));
+      if (r.status !== 'published') tellRep_(r.email, '📰 మీ వార్త Swipe2News లో వచ్చింది!', 'నమస్కారం ' + (r.reporter || '') + ' గారు,\n\nమీ వార్త "' + String(r.headline || String(r.text || '').slice(0, 60)) + '" ఇప్పుడు Swipe2News యాప్‌లో ఉంది 🎉\n\n👉 ' + (clean_(b.link, 200) || 'https://swipe2news.com') + '\n\nఈ లింక్‌ను మీ WhatsApp గ్రూపుల్లో షేర్ చేయండి. ధన్యవాదాలు 🙏');
       return out_({ ok: true });
     }
     if (b.action === 'needseditor' && b.key === BOT_KEY) {   // auto-approve screen said "editor must check" – keep pending, stop re-sending it
