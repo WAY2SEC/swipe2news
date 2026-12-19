@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-19.json
 
-**172 error(s), 12 warning(s)**
+**172 error(s), 16 warning(s)**
 
 ## Errors
 
@@ -181,13 +181,17 @@ Files: news.json, archive/2026-12-19.json
 
 ## Warnings
 
+- 19.12.2026: e/hyderabad-landmarks used 2× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/tractor-ploughing used 2× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/rice-farmers used 3× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/paddy-transplanting used 3× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/municipal-council-meeting used 6× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/government-school-classroom used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/protest-dharna-chowk used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/senior-citizen-care used 2× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/municipal-council-meeting used 5× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/government-school-classroom used 3× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/digital-classroom used 2× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/school-classroom used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/community-police-meeting used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/prajavani-grievance used 2× (no similar picture left in the library – consider adding one)
