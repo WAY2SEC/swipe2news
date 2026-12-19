@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-19T15:05:00+05:30",
+ "cutoff": "2026-12-19T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-16T13:05:00+05:30/2026-12-16T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 3,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Window 13:05-13:35. Lookback from 05:05 IST 16 Dec. Feeds 13:34 IST, 76/77 ok (Deccan Chronicle failing). add_repo tool not available; used existing clone. Published 3: TG SAFE acts on 140 medical shops over illegal abortion kits (The Hindu 12:51 via KhanList + Siasat 15 Dec), AP e-file ranking Atchannaidu first again (HMTV 12:53), Pathirana Rs 28 cr record IPL buy by MI (MyKhel 12:50 + CricTracker 13:08). Duplicates: Chintoor IAS officer sent to GAD (IANS/NationPress 12:56, DC, AP7AM 'veto') = 09:35 card already says GAD; Hyderabad Metro L&T exit/Ajith Reddy MD = 09:35 card; Census BC column = 09:35 card. Skipped: Kavitha shadow cabinet/'second wicket KTR' remarks (political, only Telugu web outlets, no openable article), Jubilee Hills stabbing over Rs350 (HMTV single, crime), man and girlfriend found dead (Siasat only, sensitive). Not opened: AP SIR final voter list 38 lakh fewer (NTV 13:27 via Google News; search found only Nov draft-roll items - election, needs cross-check), Makthal Rs25 cr mini stadium (HMTV, Google News only), Crompton AP rooftop solar order. District searches not done. index/lang/sitemap from build_previews reverted. imagecheck reports 168 pre-existing errors (credits.json), none on new stories."
-  },
   {
    "window": "2026-12-16T13:35:00+05:30/2026-12-16T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 8,
    "review": 0,
    "gaps": "Lookback from 06:35 IST 19 Dec. Feeds 14:46 IST, 75/77 ok. add_repo not available; existing clone used. 3 of the 19 update older cards with same _sid (Tirupati theatre, Bengal mine, Mohali leader). Single source, not published: Anantapur electrocution (HMTV), Palwancha knife attack (Disha), Wajedu fake notes (HMTV). Not found by search: Hyderabad 40 MGD, Nipah notices to hospitals, Srikakulam fish-scale plastic, TSPCB-UNEP. Khairatabad verdict not yet found. Uncovered TG/AP events remain."
+  },
+  {
+   "window": "2026-12-19T15:05:00+05:30/2026-12-19T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 19,
+   "published": 14,
+   "late": 10,
+   "sensitive": 6,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST 19 Dec. Feeds 15:16 IST, 74/75 ok. add_repo not available; existing clone used. 1 of the 14 updates an older card with same _sid (Khairatabad by-election). ED raids: The Times of India read only as an aggregator excerpt. Single source, not published: Owaisi on Rahul Gandhi (Disha). Not opened: Eenadu (23.41 lakh acres crop loss, Adilabad TB, Pedabondapalli elephants). Not found by search: TSPCB-UNEP, fish-scale plastic, Ippalapally wells, Moula Ali MMTS, KIYG archery day 2, Nipah sixth day. Uncovered TG/AP events remain."
   }
  ],
  "seen": [
@@ -12073,6 +12073,141 @@
    "url": "https://www.dishadaily.com/telangana/karimnagar/social-and-economic-inequalities-can-be-eliminated-only-through-education-mla-609730",
    "d": "2026-12-19",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-hc-gives-green-signal-for-khairatabad-assembly-by-election-3604259/",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-high-court-clears-way-for-khairatabad-by-election-directs-election-commission-to-conduct-polls",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/india/delhi-court-orders-fir-against-sonia-gandhi-in-voter-list-case/",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/delhi-court-orders-fir-against-sonia-gandhi-over-voter-list-entry-3604251/",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/hyderabad/ed-raids-adulterated-ghee-spices-telugu-states-413-crore-probe-781598",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/ed-raids-12-locations-in-telangana-and-andhra-pradesh-over-ghee-and-spice-adulteration-finds-rs-413-crore-in-dairy-firms-bank-account-rs-82-9-crore-in-unidentified-cash-deposits/articleshow/136869303.cms",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tenali-man-sells-kidney-to-clear-partners-debts-police-probe-organ-trade-racket-2015501",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://hyderabadmail.com/hyderabad-hospitals-get-notices-over-suspected-nipah-deaths",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/nalgonda-youth-dies-in-road-accident-in-australia-family-seeks-help-to-bring-back-body-1983655.html",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/nalgonda/nalgonda-youth-jaswanth-reddy-dies-in-a-road-accident-in-australia-609662",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.telugupost.com/video/--1628092",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/ktr-to-visit-palamuru-on-january-24-2588031",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/mahabubnagar/palamuru-leaders-meet-ktr-date-finalized-for-a-massive-public-meeting-609736",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/set-up-welfare-board-for-hamalis-citu-demands-227511",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/indiramma-house-pattas-given-to-24-poor-families-227527",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kadapa/swachha-andhra-swarnandhra-plastic-ban-rally-held-in-duvvur-227524",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.v6velugu.com/gvenkataswamy-kaka-memorial-telangana-inter-district-t-20-cricket-tournament-team-selection-on-20th-at-siddepata-jayasankar-cricket-stadium",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/india-rides-out-historic-hormuz-oil-shock-through-deft-diplomacy-but-pays-41-billion-price-4260409",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.daily-sun.com/world/915553",
+   "d": "2026-12-19",
+   "w": "pub"
+  },
+  {
+   "url": "https://tass.com/world/2238217",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-invites-investments-in-food-processing-sector-at-hyderabad-food-economy-summit-",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890811/chandrababu-naidu-inspects-jangareddygudem-waste-to-wealth-model",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/speaker-council-chairman-review-security-arrangements-ahead-of-assembly-session-2015495",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://theindianeye.com/2026/12/19/canadian-pm-carney-highlights-benefits-of-cepa-with-india/",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://businessupturn.com/business/capacite-infraprojects-secures-rs981-crore-contract-from-cpwd-for-amaravati-project/",
+   "d": "2026-12-19",
+   "w": "skip"
+  },
+  {
+   "url": "https://dishadaily.com/telangana/asaduddin-owaisi-levels-sharp-criticism-at-rahul-gandhi-609740",
+   "d": "2026-12-19",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kurnool/mla-gowru-charitha-distributes-bedsheets-to-sanitation-staff-226565",
+   "d": "2026-12-19",
+   "w": "skip"
   }
  ]
 }
