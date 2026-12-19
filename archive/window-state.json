@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-19T08:05:00+05:30",
+ "cutoff": "2026-12-19T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-15T23:05:00+05:30/2026-12-16T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 4,
-   "late": 3,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Window 23:05-05:05 (overnight). Lookback from 15:05 IST 15 Dec. Feeds stale (last 23:15 IST, 72/75 ok) – used feed list plus search fallback. add_repo tool not available; used existing clone. Published 4: EAGLE Force drug ring 22 held (DC 23:12 + Hans 01:05 + ETV; sensitive-crime, accused not named), Bengal Chinakuri mine blast toll 5, 53 trapped (Siasat/PTI 22:57 + DH + Onmanorama; sensitive-deaths, update of 14 Dec card), WOFA Vizag Dec 16-18 (DC 20:46 + DC/PTI), Tesla EU assisted-driving approval (Electrek 18:12 + Euronews/Yahoo). Skipped: Mukka Sravani GVMC mayor oath (TNM 10 Dec, old; Hindu 22:58 not opened), Nipah 41 negative (ETV live blog only, no article opened), Devadula review (ETV live blog only). Not opened: Siasat TG SAFE 51 licences, Siasat Trump-Modi deal, Hindu Vizag foot overbridge. District searches (Karimnagar/Peddapalli, Nizamabad/Kamareddy, Tirupati/Chittoor, Guntur/Nellore/Kurnool, Khammam/Bhadradri, Srikakulam/Vizianagaram/Kakinada) returned only tag/old pages. index/lang/sitemap.xml from build_previews reverted."
-  },
   {
    "window": "2026-12-16T05:05:00+05:30/2026-12-16T06:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 23:05 IST 18 Dec. Feeds 08:01 IST, 76/77 ok. add_repo not available; existing clone used. Read but held for next run (25 limit), NOT in seen: Devarakonda Pensioners Day (HMTV), Akividu vehicle rent (Andhra Jyothy), Anantapur sarpanch training (Hans India), Garugubilli Operation Trishul (Andhra Jyothy). Not opened: India-Nepal security talks, Bengal baby swap (Siasat). Mangione: only Al Jazeera page opened; BBC/France 24 matched by feed headline. The Hindu links not tried. Uncovered TG/AP events remain."
+  },
+  {
+   "window": "2026-12-19T08:05:00+05:30/2026-12-19T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 33,
+   "published": 23,
+   "late": 22,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 10,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 00:05 IST 19 Dec. Feeds 08:22 IST, 75/75 ok. add_repo not available; existing clone used. Garugubilli Operation Trishul (18 Dec 23:18) fell outside the lookback. Not opened/found: TOI High Court on Telangana govt, Kurnool hospital notices (Andhra Jyothy), India-Nepal talks. The Hindu links not tried. Eenadu refuses fetching. Uncovered TG/AP events remain."
   }
  ],
  "seen": [
@@ -10293,6 +10293,171 @@
    "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/persistent-intensity-of-the-cold-1587012.html",
    "d": "2026-12-19",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-demands-811-tmc-krishna-water-328-tmc-surplus-krishna-tribunal-1587176.html",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/vaikunta-ekadashi-celebrations-at-yadagirigutta-temple-on-december-20-2587686",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tirupati-nanded-get-special-trains-2015426",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.ntnews.com/hyderabad/vahan-and-sarathi-portal-issues-leave-vehicle-owners-struggling-with-registration-and-licence-services-2587629",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/cyberabad-municipal-corporation-plans-100-tpd-poultry-waste-recycling-plant-2587776",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/khammam/anganwadi-teachers-stage-dharna-over-new-mobile-app-1153176",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/pensioners-day-2026-celebrated-20-seniors-felicitated-227381",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-govt-plans-teacher-transfers-and-district-division-from-march-1587096.html",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-government-to-implement-livelihood-schemes-worth-2000-crore-1587132.html",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-ngo-president-urges-finance-minister-payyavula-keshav-to-clear-employee-dues-1587143.html",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/palnadu-collector-reviews-land-pooling-1153147",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/anantapur/make-best-use-of-foundational-training-1153225",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/anantapur/anantapur-mayor-participates-in-all-india-mayors-meeting-1153222",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/sc-commission-inspects-disputed-land-1153218",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/nearly-14-leading-companies-to-fill-600-vacancies-through-job-mela-1153209",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/rajahmundry/fresh-lease-of-life-to-six-persons-1153181",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/mla-visits-h-kottala-village-following-pollution-complaints-1153217",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/west-godavari/rent-vehicles-in-akividu-nagara-panchayat-1587028.html",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/guntur/police-focus-on-traffic-thefts-signals-soon-says-ci-227374",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://ntvtelugu.com/national-news/indian-navy-360-kg-drugs-seizure-mauritius-1046616.html",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.business-standard.com/companies/news/us-sanctions-two-indian-companies-three-executives-over-iran-oil-trade-126121900060_1.html",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/east-godavari/organ-donation-brain-dead-ramesh-gives-new-life-to-six-people-1046612.html",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/national/indias-big-role-in-rs-1050-crore-drug-seizure-4-pakistanis-were-on-boat-1587204.html",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://theprint.in/india/nearly-360-kg-of-drugs-seized-by-indian-navy-mauritius-coast-guard-rajnath-praises-joint-operation/3130917/",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thestatesman.com/world/us-sanctions-two-indian-firms-three-executives-over-iranian-petrochemical-trade-1503676203.html",
+   "d": "2026-12-19",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/special-train-between-charlapalli-tirupati-2015408",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/andhra-pradesh-rtc-plans-to-introduce-3000-electric-and-cng-buses-by-december-2027-1587171.html",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/republic-day-2027-telangana-government-school-students-special-guests-1587161.html",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.manatelangana.news/telangana-breaking-news/el-nino-puts-telangana-on-alert-1662184",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.manatelangana.news/telangana-breaking-news/hyderabad-water-crisis-1662185",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/395-killed-in-road-accidents-in-chittoor-district-this-year-2015391",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/ongole/budget-support-for-prakasam-markapur-sought-1153182",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/vizianagaram/awareness-must-be-created-about-operation-trishul-1586959.html",
+   "d": "2026-12-19",
+   "w": "skipped"
   }
  ]
 }
