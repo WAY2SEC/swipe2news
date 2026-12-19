@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-19T10:35:00+05:30",
+ "cutoff": "2026-12-19T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-16T08:35:00+05:30/2026-12-16T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 6,
-   "late": 4,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Window 08:35-09:05. Lookback from 00:35 IST 16 Dec. Feeds fresh (08:41 IST, 77/77 ok, 708 uncovered in lookback). add_repo tool not available; used existing clone. Published 5 new: India-US deal legal scrubbing (Statesman 08:09 + Tribune/ANI + IANS), Hyderabad LPG connections without subsidy (Siasat 08:13), Tirumala 16-hour wait (DC 08:26 + TTD bulletin), Nizamabad turmeric price fall (Disha 08:11), Singur 10 days water (Namasthe 03:24 + Vaartha). Updated Bengal mine card to 8 dead (_sid kept; Siasat/IANS + Hans + Deccan Herald; sensitive-deaths). Skipped: RWA GST appeal (Hyderabad Mail, March 2026), crop-loan deadline extension (Samayam/Eenadu not opened; NT item 9 Dec). Duplicate: toddy relaxation Karimnagar. Not opened: Eenadu (robots), Kurnool flights (Eenadu only, no other outlet found). District searches not done this run. index/lang/sitemap from build_previews reverted."
-  },
   {
    "window": "2026-12-16T09:05:00+05:30/2026-12-16T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 1,
    "gaps": "Lookback from 02:05 IST 19 Dec. Feeds 10:24 IST, 74/75 ok (UN News failed). add_repo not available; existing clone used. Single source, not published: Narayanpet teacher case (Eenadu), attack on ABN office (Andhra Jyothy). Not opened: CBC and US News (Polymarket soldier), Local 10 (Cuba), Eenadu pages. Uncovered TG/AP events remain."
+  },
+  {
+   "window": "2026-12-19T10:35:00+05:30/2026-12-19T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 18,
+   "published": 10,
+   "late": 9,
+   "sensitive": 3,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 02:35 IST 19 Dec. Feeds 10:48 IST, 76/77 ok. add_repo not available; existing clone used. Single source, not published: Tirupati theatre employee's death (Andhra Jyothy), attack on ABN office (Andhra Jyothy). Not opened: ANI pages, NBC News, Eenadu pages, Moula Ali MMTS (The Hindu). Uncovered TG/AP events remain."
   }
  ],
  "seen": [
@@ -10998,6 +10998,96 @@
    "url": "https://cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud",
    "d": "2026-12-19",
    "w": "review"
+  },
+  {
+   "url": "https://www.siasat.com/manjeera-water-supply-to-hyderabad-suspended-3604103/",
+   "d": "2026-12-19",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/fertility-racket-accused-identifies-two-city-hotels-police-warn-against-fake-remand-reports-2015402",
+   "d": "2026-12-19",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890765/errupalem-amaravati-namburu-railway-line-green-signal-for-56-acres-land-acquisition-in-guntur",
+   "d": "2026-12-19",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/medak/telangana-civil-supplies-officials-protest-rice-mill-cmr-dues-medak-1587172.html",
+   "d": "2026-12-19",
+   "w": "published"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/ysrcps-sajjala-highlights-tdp-failures-amid-drought-crisis/",
+   "d": "2026-12-19",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/rbi-allows-kotak-mahindra-bank-to-acquire-up-to-9-99-pc-stake-in-indusind-bank",
+   "d": "2026-12-19",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890751/mohan-bhagwat-says-marry-at-right-age-and-have-at-least-three-children",
+   "d": "2026-12-19",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/indian-google-engineer-neel-nanda-resigns-publicly-amid-ai-concerns-3604075/",
+   "d": "2026-12-19",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/nvidia-faces-more-questions-on-jensen-huangs-reinstatement-3604069/",
+   "d": "2026-12-19",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/iran-says-tankers-hit-naval-mines-2",
+   "d": "2026-12-19",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-to-launch-16-week-el-nino-awareness-campaign-in-jan-3604084/",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/bengal-mine-blast-11-more-bodies-retrieved-total-at-34-3604066/",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/dsc-a22-and-revived-ins-amini-accommissioned-into-indian-navy-1153142",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/trump-warns-seoul-of-us-troop-pullout-over-trade-military-costs-3604079/",
+   "d": "2026-12-19",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/five-youth-booked-in-tirupati-theatre-employee-attack-case-1587085.html",
+   "d": "2026-12-19",
+   "w": "single"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/brs-attack-abn-andhra-jyothy-office-suchi-1587221.html",
+   "d": "2026-12-19",
+   "w": "single"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/karimnagar/ivf-posters-targeting-ktr-spark-row-police-remove-them-227404",
+   "d": "2026-12-19",
+   "w": "skipped"
   }
  ]
 }
