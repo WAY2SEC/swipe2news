@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-19.json
 
-**172 error(s), 38 warning(s)**
+**172 error(s), 40 warning(s)**
 
 ## Errors
 
@@ -181,21 +181,26 @@ Files: news.json, archive/2026-12-19.json
 
 ## Warnings
 
+- 19.12.2026: e/office-hiring-interview used 2× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/road-widening used 4× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/rice-farmers used 5× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/school-classroom used 7× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/digital-classroom used 7× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/rural-sports-ground used 5× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/primary-health-centre used 3× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/paddy-transplanting used 5× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/government-school-classroom used 7× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/municipal-council-meeting used 13× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/drinking-water-queue used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/water-tanker-village used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/hyderabad-landmarks used 3× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/paddy-transplanting used 4× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/digital-classroom used 6× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/tractor-ploughing used 4× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/tank-bund used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/protest-dharna-chowk used 8× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/cricket-match used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/community-police-meeting used 9× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/hitec-city used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/recruitment-notification used 2× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/rural-sports-ground used 4× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/school-classroom used 6× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/government-exam-aspirants used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/drinking-water-scheme used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/food-manufacturing used 3× (no similar picture left in the library – consider adding one)
@@ -207,14 +212,11 @@ Files: news.json, archive/2026-12-19.json
 - 19.12.2026: e/hospital-bed-shortage used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/vaccination-clinic used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/tractor-ploughing used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/job-fair-interviews used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/hospital-outpatient-queue used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/water-tanker-supply used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/tirumala-queue used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/court-building used 3× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/rice-farmers used 4× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/primary-health-centre used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/legal-aid-consultation used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/senior-citizen-care used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/prajavani-grievance used 2× (no similar picture left in the library – consider adding one)
