@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-19T09:05:00+05:30",
+ "cutoff": "2026-12-19T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-16T06:05:00+05:30/2026-12-16T07:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 7,
-   "late": 7,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Window 06:05-07:05 (06:35 run left no state; cutoff was 06:05). Lookback from 22:05 IST 15 Dec. Feeds fresh (06:21 IST, 74/75 ok, 766 uncovered in lookback). add_repo tool not available; used existing clone. Published 7: Devadula review (Hans 04:54 + TMV), HC lakes prohibited list (DC 00:05), Gurukul CET Feb 21 (DC 01:52), Hyderabad 70% tax (DC 23:34), SC turns away AP judicial officers (LawChakra 22:20 + LiveLaw), US agent murder charge (PBS/AP 01:15 + ABC; sensitive, names withheld), Jack Clark AI claim (Telegraph/AOL 03:35, lbl claim). Duplicates: AP Jal Sanchay (published 14 Dec), Jagtial toddy relaxation. Skipped old (feed times wrong): Anakapalli car-bus crash (13 Dec), Cyclone Murasu NDRF (Nov), SC AP SEC candidate list (Oct), Murmu Dec 18 visit (11 Dec), MONIN plant (9 Dec); GVMC mayor oath skipped (conflicting reports on date). 8 district searches (Adilabad, Warangal, Nellore, Anantapur, Mahabubnagar, Nizamabad, Srikakulam, Mancherial/Peddapalli) returned only tag/old pages. index/lang/sitemap from build_previews reverted."
-  },
   {
    "window": "2026-12-16T07:05:00+05:30/2026-12-16T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 1,
    "gaps": "Lookback from 00:35 IST 19 Dec. Feeds 08:51 IST, 77/77 ok. add_repo not available; existing clone used. Single source, not published: Nipah notices to two hospitals, Vizag port thefts (Andhra Jyothy). Not opened: 4 The Hindu pages, Siasat Bengal mine toll and Neel Nanda (fetch permission not granted), Prajasakti Naidupeta (robots), New Indian Express items not found by search. Uncovered TG/AP events remain."
+  },
+  {
+   "window": "2026-12-19T09:05:00+05:30/2026-12-19T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 19,
+   "published": 15,
+   "late": 13,
+   "sensitive": 3,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 01:05 IST 19 Dec. Feeds 09:21 IST, 75/75 ok. add_repo not available; existing clone used. Single source, not published: Nipah isolation count (V6), Proddatur transformer death (Andhra Jyothy), JC family party rumour (Hans India). V6 High Court page body did not load; Siasat used. Not opened: Nirmal infant sale (V6), New Indian Express items. Uncovered TG/AP events remain."
   }
  ],
  "seen": [
@@ -10633,6 +10633,141 @@
    "url": "https://prabhanews.com/a-crucial-decision-regarding-the-lanka-river-island-alluvial-lands-in-amaravati/",
    "d": "2026-12-19",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/hc-summons-top-ias-officers-over-repeated-defiance-of-court-orders-3604085/",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-high-court-slams-officials-over-delays-summons-chief-secretary-in-contempt-case",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/adilabad-whatsapp-group-argument-turns-violent-minor-injured-in-knife-attack-2015428",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/adilabad/minor-stabs-another-minor-over-whatsapp-group-fight-227376",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.v6velugu.com/theft-at-durga-devi-temple-at-narayanaguda-at-hyderabad",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.v6velugu.com/patriji-dhyana-mahayagam-at-kadthal-from-december-21",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.v6velugu.com/minister-vivek-venkataswamy-lays-foundation-stone-for-atc-in-gadwal-targets-20-lakh-jobs",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.v6velugu.com/energy-storage-is-the-future-of-the-power-sector-%C2%A0tgspdcl-cmd-jitesh-v-patil-",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-interstate-irrigation-technical-advisory-committee-reconstituted-1587189.html",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/karimnagar/the-goal-is-to-provide-better-medical-services-to-the-poor-1587022.html",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://vaartha.com/andhra-pradesh/godavari-pushkaralu-900-new-ac-buses-transport-minister-ramprasad-reddy/822354/",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-to-deploy-900-modern-ac-buses-for-godavari-pushkaralu-3000-green-buses-by-2027-2015296",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/officials-hold-review-meeting-on-iws-at-vpa-1153207",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/quality-teachers-top-priority-for-govt-nara-lokesh-1153196",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kadapa/municipal-chairman-turns-sanitation-worker-for-swachhandhra-227390",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.v6velugu.com/sc-frees-ten-convicted-in-chhattisgarh-double-demise-case-over-paddy-harvest-29-years-ago",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/national/supreme-court-acquits-10-farmers-in-murder-case-recognizes-right-to-protect-crops-and-property-1587111.html",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.verdictum.in/supreme-court/shyam-lal-v-state-of-madhya-pradesh-now-state-of-chhattisgarh-026-insc-1382-1628030",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.v6velugu.com/india-vs-sri-lanka-3rd-odi-sri-lanka-seek-a-slice-of-history-in-ahmedabad-decider",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/business/gold-prices-in-india-latest-22k-24k-rates-on-december-19th-2026-sgr-1587201.html",
+   "d": "2026-12-19",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.v6velugu.com/karimnagar-nifa-isolation-home-food-permit-morning-tiffen-and-lunch-with-chcken",
+   "d": "2026-12-19",
+   "w": "single source"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/proddatur-incident-man-dies-after-climbing-electric-transformer-1587123.html",
+   "d": "2026-12-19",
+   "w": "single source"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/jc-prabhakar-reddy-quashes-ysrcp-switch-rumours-1153223",
+   "d": "2026-12-19",
+   "w": "single source"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/justice-nv-ramana-to-inaugurate-4th-world-telugu-conferences-in-ongole-1587120.html",
+   "d": "2026-12-19",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/karimnagar/dmho-inspects-fertility-center-1587016.html",
+   "d": "2026-12-19",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest",
+   "d": "2026-12-19",
+   "w": "skipped"
+  },
+  {
+   "url": "https://whtc.com/2026/12/18/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist/",
+   "d": "2026-12-19",
+   "w": "skipped"
   }
  ]
 }
