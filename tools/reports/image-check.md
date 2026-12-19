@@ -181,6 +181,10 @@ Files: news.json, archive/2026-12-19.json
 
 ## Warnings
 
+- 19.12.2026: e/hitec-city-2 used 4× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/digital-classroom used 12× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/road-widening used 6× (no similar picture left in the library – consider adding one)
+- 19.12.2026: e/drinking-water-scheme used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/paddy-transplanting used 7× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/recruitment-notification used 4× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/primary-health-centre used 5× (no similar picture left in the library – consider adding one)
@@ -195,7 +199,6 @@ Files: news.json, archive/2026-12-19.json
 - 19.12.2026: e/legal-aid-consultation used 4× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/government-school-classroom used 12× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/digital-classroom used 11× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/transformer-repair used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/government-exam-aspirants used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/municipal-council-meeting used 22× (no similar picture left in the library – consider adding one)
@@ -218,11 +221,8 @@ Files: news.json, archive/2026-12-19.json
 - 19.12.2026: e/court-building used 4× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/coastal-fishing-harbour used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/charminar used 4× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/road-widening used 5× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/drinking-water-queue used 3× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/hitec-city-2 used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/hitec-city used 3× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/drinking-water-scheme used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/food-manufacturing used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/gulf-city-alert used 4× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/tirumala-queue used 2× (no similar picture left in the library – consider adding one)
