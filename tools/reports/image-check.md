@@ -181,6 +181,7 @@ Files: news.json, archive/2026-12-19.json
 
 ## Warnings
 
+- 19.12.2026: e/food-manufacturing used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/public-health-coverage-desk used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/digital-classroom used 4× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/gulf-city-alert used 4× (no similar picture left in the library – consider adding one)
@@ -204,7 +205,6 @@ Files: news.json, archive/2026-12-19.json
 - 19.12.2026: e/court-building used 3× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/drinking-water-queue used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/rice-farmers used 4× (no similar picture left in the library – consider adding one)
-- 19.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/primary-health-centre used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/water-tanker-village used 2× (no similar picture left in the library – consider adding one)
 - 19.12.2026: e/legal-aid-consultation used 2× (no similar picture left in the library – consider adding one)
