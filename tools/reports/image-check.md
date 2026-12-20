@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-20.json
 
-**172 error(s), 48 warning(s)**
+**172 error(s), 50 warning(s)**
 
 ## Errors
 
@@ -183,7 +183,11 @@ Files: news.json, archive/2026-12-20.json
 
 - photo without verification status (imgver): గుట్టలో బీర్ల అయిలయ్య పూజలు
 - photo without verification status (imgver): సత్యనారాయణకు బూడిద నివాళి
-- 20.12.2026: e/road-widening used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/municipal-council-meeting used 5× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/financial-scam-awareness used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/water-tanker-village used 3× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/road-widening used 3× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/hospital-ward used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/drinking-water-scheme used 8× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/job-fair-interviews used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/paddy-transplanting used 3× (no similar picture left in the library – consider adding one)
@@ -220,8 +224,6 @@ Files: news.json, archive/2026-12-20.json
 - 20.12.2026: e/cycling-group used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/scientific-research used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/tractor-ploughing used 2× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/water-tanker-village used 2× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/municipal-council-meeting used 4× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/cyber-fraud-complaint used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/tank-bund used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/substation-repair used 3× (no similar picture left in the library – consider adding one)
