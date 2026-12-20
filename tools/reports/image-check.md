@@ -181,13 +181,13 @@ Files: news.json, archive/2026-12-20.json
 
 ## Warnings
 
+- 20.12.2026: e/drinking-water-scheme used 5× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/school-classroom used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/bus-stand-rush used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/community-police-meeting used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/substation-repair used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/protest-dharna-chowk used 3× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/school-classroom used 3× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/drinking-water-scheme used 3× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/government-school-classroom used 3× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/government-school-classroom used 4× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/digital-classroom used 3× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
