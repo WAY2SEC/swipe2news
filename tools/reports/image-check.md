@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-20.json
 
-**172 error(s), 40 warning(s)**
+**172 error(s), 41 warning(s)**
 
 ## Errors
 
@@ -181,9 +181,11 @@ Files: news.json, archive/2026-12-20.json
 
 ## Warnings
 
-- photo without verification status (imgver): బునాదిగాని కాలువ పనుల పరిశీలన
 - photo without verification status (imgver): గుట్టలో బీర్ల అయిలయ్య పూజలు
 - photo without verification status (imgver): సత్యనారాయణకు బూడిద నివాళి
+- 20.12.2026: e/hyderabad-landmarks used 3× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/tirumala-queue used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/telangana-assembly used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/government-exam-aspirants used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/charminar used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/community-police-meeting used 4× (no similar picture left in the library – consider adding one)
@@ -210,7 +212,6 @@ Files: news.json, archive/2026-12-20.json
 - 20.12.2026: e/cyber-fraud-complaint used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/tank-bund used 3× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/hyderabad-landmarks used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/digital-classroom used 4× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/drinking-water-scheme used 7× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/substation-repair used 3× (no similar picture left in the library – consider adding one)
