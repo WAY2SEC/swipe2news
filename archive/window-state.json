@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-20T08:05:00+05:30",
+ "cutoff": "2026-12-20T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-16T23:05:00+05:30/2026-12-17T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 15,
-   "published": 11,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Window 23:05-05:05 (overnight). Lookback from 15:05 IST 16 Dec. Feeds 00:27 IST (stale >1h at run time; 75/75 ok), supplemented with searches. add_repo not available; used existing clone. Published 11: TG World Bank Rs4,150 cr health plan (DC+Disha+Prabha), Pushkaralu Rs3,000 cr permanent works (DC), 23 critical care blocks in-charge supts (DC), HYDRAA illegal water trade (Siasat), Orvakal Rs80,000 cr (DC+Hindu), AP Mega PTM Dec 22 (Hindu), APSRTC strike notice Jan 11 (Hindu), AP 3.78 cr voters (DC), AP ITI-to-degree pathway (Hindu), Pulicat fishermen row (DC+PTI; sensitive, accounts differ), Nvidia chip theft 2 arrested in California (American Bazaar+IndiaBlooms; sensitive, nationality attributed to Fox News). Skipped: Amaravati FSI (only headline via aggregator), Vizag kidney transplant inquiry (single source, sensitive). Duplicates: T-Hub Texas, TGSCW egg racket. Typed feed URLs refused by fetch. index/lang/sitemap edits reverted."
-  },
   {
    "window": "2026-12-17T05:05:00+05:30/2026-12-17T06:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 1,
    "gaps": "Lookback from 23:05 IST 19 Dec. Feeds 07:14 IST, 77/77 ok. add_repo not available; existing clone used. One of the 17 is an update of an existing card (Bank of Maharashtra, Rs 92 crore). Skipped: police memo to add two accused in egg case (only V6 opened; names a suspect), Anantapur GST (promotional tone, totals do not agree). Review: Vizag West Zone water cut Dec 21-22 (The Hindu not opened, only AI briefs). Not opened: Nalgonda missing baby, 101 AI junctions Vizag, DJ drug tests, EAGLE to Thailand (TOI), Eenadu district stories. Jordan: not confirmed by 2 outlets that the executions have taken place. U-19 women Asia Cup final result still to come. Uncovered TG/AP events remain."
+  },
+  {
+   "window": "2026-12-20T08:05:00+05:30/2026-12-20T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 19,
+   "published": 11,
+   "late": 11,
+   "sensitive": 3,
+   "corrected": 0,
+   "duplicates": 7,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 00:05 IST. Feeds 08:18 IST, 74/75 ok (UN News failed). add_repo not available; existing clone used. Two of the 11 are updates of existing cards (Sabarimala, BSF). Single source/held: Guntur KIMS laser angioplasty (private hospital promotion). Not opened: Tuni solar farm machine (News18), Kesamudram halts (HT Telugu), DJ drug tests and EAGLE to Thailand (TOI), Eenadu-only district stories, Sakshi Mahabubabad items. Skipped: Inter online classes (before lookback, dates disagree), WHO chief in Congo (before lookback). Uncovered TG/AP events remain."
   }
  ],
  "seen": [
@@ -12733,6 +12733,111 @@
    "url": "https://indianopinion.org/vizag-west-zone-water-supply-to-stop-on-december-22",
    "d": "2026-12-20",
    "w": "review"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890868/ivf-scam-posters-targeting-ktr-spark-high-tension-in-sircilla",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/karimnagar/8669-percent-insurance-1587398.html",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/visakhapatnam/to-visit-uden-bridge-you-must-book-a-slot-1587366.html",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/mangalagiri-aiims-launches-advanced-deep-tms-and-endoscopy-centres-1587386.html",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/state-plans-isb-style-energy-school-in-amaravati-1153536",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/visakhapatnam/a-colony-for-pumped-storage-residents-1587373.html",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/kurnool/malaria-with-ant-bite-1587377.html",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890866/sabarimala-chaos-pilgrims-returning-without-darshan-due-to-heavy-rush",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.theweek.in/news/india/2026/12/20/bsf-rejects-pakistan-claim-border-killing.html",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.yahoo.com/news/articles/australia-home-affairs-hit-cyber-013856681.html",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://ntnews.com/telangana/clash-erupts-between-brs-and-congress-activists-in-sircilla-ktr-portrait-milk-bathed-after-effigy-burning-2588653",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/india/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/3131532/",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.odt.co.nz/news/world/australias-home-affairs-department-hit-by-cyber-attack-i5fvhfhl",
+   "d": "2026-12-20",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/visakhapatnam/a-hundred-homestays-in-the-district-1587370.html",
+   "d": "2026-12-20",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/visakhapatnam/a-blanket-of-mist-over-the-forest-region-1587368.html",
+   "d": "2026-12-20",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/guntur-kims-shikhar-introduces-laser-angioplasty-for-first-time-in-ap-1587388.html",
+   "d": "2026-12-20",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-agrigold-bond-verification-begins-at-police-stations-from-dec-21-1587390.html",
+   "d": "2026-12-20",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/el-nio-threat-govt-gears-up-to-protect-rabi-crops-1153523",
+   "d": "2026-12-20",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/ongole/4th-childrens-world-telugu-conference-begins-in-ongole-1153539",
+   "d": "2026-12-20",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/eluru/amaravati-growth-unstoppable-cm-naidu-1153511",
+   "d": "2026-12-20",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/890870/revanth-reddy-says-117-seats-certain-in-telangana-and-war-with-bjp-in-delhi",
+   "d": "2026-12-20",
+   "w": "duplicate"
   }
  ]
 }
