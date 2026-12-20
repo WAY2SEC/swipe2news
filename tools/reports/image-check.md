@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-20.json
 
-**172 error(s), 25 warning(s)**
+**172 error(s), 27 warning(s)**
 
 ## Errors
 
@@ -181,12 +181,15 @@ Files: news.json, archive/2026-12-20.json
 
 ## Warnings
 
+- 20.12.2026: e/paddy-transplanting used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/bus-stand-rush used 3× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/water-tanker-village used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/municipal-council-meeting used 4× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/cyber-fraud-complaint used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/tank-bund used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/tank-bund used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/hyderabad-landmarks used 2× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/municipal-council-meeting used 3× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/digital-classroom used 4× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/rice-farmers used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/drinking-water-scheme used 7× (no similar picture left in the library – consider adding one)
@@ -200,7 +203,6 @@ Files: news.json, archive/2026-12-20.json
 - 20.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/cyber-fraud-phone used 2× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/bus-stand-rush used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/power-cut-at-home used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/community-police-meeting used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/protest-dharna-chowk used 3× (no similar picture left in the library – consider adding one)
