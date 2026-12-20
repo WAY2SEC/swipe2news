@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-20.json
 
-**172 error(s), 9 warning(s)**
+**172 error(s), 12 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,9 @@ Files: news.json, archive/2026-12-20.json
 
 ## Warnings
 
+- 20.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/transformer-repair used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/cyber-fraud-phone used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/drinking-water-scheme used 5× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/school-classroom used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/bus-stand-rush used 2× (no similar picture left in the library – consider adding one)
