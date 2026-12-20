@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-20.json
 
-**172 error(s), 20 warning(s)**
+**172 error(s), 23 warning(s)**
 
 ## Errors
 
@@ -182,14 +182,17 @@ Files: news.json, archive/2026-12-20.json
 ## Warnings
 
 - 20.12.2026: e/tank-bund used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/hyderabad-landmarks used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/municipal-council-meeting used 3× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/digital-classroom used 4× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/rice-farmers used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/drinking-water-scheme used 7× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/substation-repair used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/school-classroom used 4× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/charminar used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/transformer-repair used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
