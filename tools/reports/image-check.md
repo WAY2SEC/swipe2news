@@ -183,6 +183,10 @@ Files: news.json, archive/2026-12-20.json
 
 - photo without verification status (imgver): గుట్టలో బీర్ల అయిలయ్య పూజలు
 - photo without verification status (imgver): సత్యనారాయణకు బూడిద నివాళి
+- 20.12.2026: e/government-exam-aspirants used 3× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/scientific-research used 4× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/school-classroom used 6× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/cycling-group used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/hitec-city-2 used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/community-police-meeting used 6× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/drinking-water-scheme used 9× (no similar picture left in the library – consider adding one)
@@ -210,9 +214,7 @@ Files: news.json, archive/2026-12-20.json
 - 20.12.2026: e/hyderabad-landmarks used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/tirumala-queue used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/telangana-assembly used 2× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/government-exam-aspirants used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/charminar used 4× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/school-classroom used 5× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/public-health-coverage-desk used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/bus-stand-rush used 4× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/rice-farmers used 3× (no similar picture left in the library – consider adding one)
@@ -222,8 +224,6 @@ Files: news.json, archive/2026-12-20.json
 - 20.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/hospital-outpatient-queue used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/cycling-group used 2× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/scientific-research used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/tractor-ploughing used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/cyber-fraud-complaint used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/substation-repair used 3× (no similar picture left in the library – consider adding one)
