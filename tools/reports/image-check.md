@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-20.json
 
-**172 error(s), 16 warning(s)**
+**172 error(s), 17 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,9 @@ Files: news.json, archive/2026-12-20.json
 
 ## Warnings
 
+- 20.12.2026: e/substation-repair used 3× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/school-classroom used 4× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/drinking-water-scheme used 6× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
@@ -188,12 +191,10 @@ Files: news.json, archive/2026-12-20.json
 - 20.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/cyber-fraud-phone used 2× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/school-classroom used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/bus-stand-rush used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/power-cut-at-home used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/community-police-meeting used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/protest-dharna-chowk used 3× (no similar picture left in the library – consider adding one)
-- 20.12.2026: e/substation-repair used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/government-school-classroom used 4× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/digital-classroom used 3× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
