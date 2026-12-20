@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-20.json
 
-**172 error(s), 34 warning(s)**
+**172 error(s), 36 warning(s)**
 
 ## Errors
 
@@ -184,8 +184,10 @@ Files: news.json, archive/2026-12-20.json
 - photo without verification status (imgver): బునాదిగాని కాలువ పనుల పరిశీలన
 - photo without verification status (imgver): గుట్టలో బీర్ల అయిలయ్య పూజలు
 - photo without verification status (imgver): సత్యనారాయణకు బూడిద నివాళి
-- 20.12.2026: e/hospital-outpatient-queue used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/hospital-bed-shortage used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/hospital-outpatient-queue used 2× (no similar picture left in the library – consider adding one)
+- 20.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/cycling-group used 2× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/scientific-research used 3× (no similar picture left in the library – consider adding one)
 - 20.12.2026: e/tractor-ploughing used 2× (no similar picture left in the library – consider adding one)
