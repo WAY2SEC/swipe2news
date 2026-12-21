@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-21T05:05:00+05:30",
+ "cutoff": "2026-12-21T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-17T20:35:00+05:30/2026-12-17T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 12:35 IST. Feeds 21:04 IST, 77/77 ok. add_repo not available; used existing clone. Published 2 (both late-found): Revanth invites Maryland delegation to invest (The Hawk/IANS 20:14 + NewsMeter 20:56), India to import 2-3 mn t sugar (Deccan Herald 19:42 + ThePrint/PTI). Single source sensitive (not published): YSRCP disputes AP 15.7% growth projection (The News Mill/ANI inputs only). Duplicates: Revanth IAS valedictory remarks (same event as 20:35 global varsities card), Cyberabad annual crime/cybercrime report (13:35 card), T-Hub innovators (16 Dec), Zelenskyy-Modi invite (20:05 card). Old: Polavaram tunnel lining wall (event 15-16 Dec; ThePrint/NT). Not opened (direct Hindu links refused, no search hit): HC sets aside Jangaon Collector AI orders (Hindu 20:24; only aggregator copy found), Kakinada green molecules to Japan 2029, Vizag kho-kho Dec 20-21, Governor Sandralabodu lift irrigation. Not found: TG nursing posts for men, Lokesh VER 20 lakh jobs, Solara Rs 225 cr. District searches Nalgonda, Srikakulam, Nellore, Medak/Sangareddy: tag/old pages only."
-  },
   {
    "window": "2026-12-17T21:05:00+05:30/2026-12-17T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 15:05 IST 20 Dec. Feeds branch last built 01:39 IST (older than 1 h), so search fallback used; web search returned mostly stale results. Many fetches refused in this run (PROVENANCE_REQUIRED) for URLs not returned by search: DC AIIMS Mangalagiri 204 graduates, AP early-bird deadline 92 projects, job aspirants edit option, India Post digital, Naidu MPs 12 proposals (dup anyway); The Standard world items (Iran vehicle blast, Paris airport tax, Arsenal win); Hans Nipah 78 negative. Old (outside lookback): DC Sridhar Babu temples (14 Dec), Nipah toddy season (15 Dec), TTD 61 temples (17 Dec), TTD 92% (18 Dec), Hans Rythu Sangham dharnas (16 Dec). Duplicates: quantum chip unveiling, Naidu-MPs 12 issues, President-visit traffic diversions, Joshitha Khelo India medal, drunk-driving weekend. Skipped: Bigg Boss finale (entertainment). add_repo not available; existing clone used. Uncovered TG/AP events remain."
+  },
+  {
+   "window": "2026-12-21T05:05:00+05:30/2026-12-21T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 3,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 21:05 IST 20 Dec. No 05:35 run found, so START = 05:05. Feeds 05:17 IST, 75/75 ok. add_repo not available; existing clone used. Duplicates: Cherlapally ghee units, Telangana Assembly agenda, constable test turnout. Skipped (published before lookback): AgriGold bond verification at 700 AP police stations from 21 Dec (Hans/DC 18-19 Dec; Sakshi Bapatla item not opened), INS Amini, Russia-Ukraine holiday ceasefires. Not opened: ANI ART control room (fetch error), PJTSAU VC letter (no search hit). Search returned mostly older items; no new India/world story confirmed in window. Uncovered TG/AP events remain."
   }
  ],
  "seen": [
@@ -14122,6 +14122,46 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-asks-mps-to-secure-centres-support-for-12-major-ap-proposals-2015905",
    "d": "2026-12-21",
    "w": "2026-12-21T05:05"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/health-department-sets-up-art-control-room-on-8179888558-for-fertility-center-complaints-2589420",
+   "d": "2026-12-21",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/power-tariff-hike-looms-over-telangana-consumers-2015888",
+   "d": "2026-12-21",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/nalgonda-suryapet/uttam-examines-model-colony-in-huzurnagar-1153971",
+   "d": "2026-12-21",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/visakhapatnam/three-more-arrested-in-kidney-racket-case-1587642.html",
+   "d": "2026-12-21",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/agrigold-bond-verification-at-700-police-stations-from-monday-1153199",
+   "d": "2026-12-21",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/agri-gold-bond-verification-at-ap-police-stations-from-dec-21-2015331",
+   "d": "2026-12-21",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/police-seek-to-name-ktrs-wife-shailima-as-accused-in-oocyte-racket-case-2015746",
+   "d": "2026-12-21",
+   "w": "dup"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/andhra-pradesh/visakhapatnam-kidney-transplant-probe-flags-registration-lapse-as-three-held-781592",
+   "d": "2026-12-21",
+   "w": "dup"
   }
  ]
 }
