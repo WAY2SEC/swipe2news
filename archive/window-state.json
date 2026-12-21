@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-21T19:35:00+05:30",
+ "cutoff": "2026-12-21T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-18T17:35:00+05:30/2026-12-18T18:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 20,
-   "published": 17,
-   "late": 13,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 09:35 IST 18 Dec. Feeds 18:01 IST, 72/77 ok. add_repo not available; existing clone used. The Hindu links (Almatti, Vizianagaram SP) not opened directly: facts read from UNI and KhanList copies. Single source, not published: Vijayawada treasury ACB trap, Kuppam elephant death/CF visit, Nellore DWCRA funds. Eenadu only: Chandragiri theft. Not found: EV tax waiver (NewsMeter), APSRTC apprentices. No world story. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-18T18:05:00+05:30/2026-12-18T18:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 11:05 IST 21 Dec. Feeds 19:19 IST, 73/75 ok. add_repo not available; existing clone used. Published: Hyderabad 10-hour water cut Dec 23 (Telangana Today + Hyderabad Mail), IRCTC air tours from Hyderabad (Telangana Today + Siasat), Talamadugu ghat tiger sighting (Telangana Today, claim), Vizianagaram-Palakonda six-lane road gets no private takers (The Hindu via KhanList copy; Hindu page itself not fetched), TTD water-saving steps in Tirumala (Oneindia Telugu; late-found 11:40). Skipped: Nagole minor car crash third death - Dec 21 pages report it as new but Andhra Jyothy reported the third death on Dec 13 (conflicting dates). Duplicates: TG 3-day Christmas school holidays (15:28 card), TG crop diversification (13:05 card), AP rural development staff (07:48 card). District searches (Nalgonda, Khammam, Kurnool, Visakhapatnam, Karimnagar, Guntur/Vijayawada, Nizamabad, Nellore/Tirupati, Warangal) returned only index/old pages. SSR index pages not committed."
+  },
+  {
+   "window": "2026-12-21T19:35:00+05:30/2026-12-21T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 1,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 11:35 IST 21 Dec. Feeds 19:46 IST, 75/77 ok. add_repo not available; existing clone used. Published: CM orders EAGLE Force re-probe of 2017 Tollywood drugs case (NTV + Telugu Post + 10TV), Gachibowli son held for mother's murder (Telangana Today + Siasat + V6, no names), Allapalli son kills father (TV9 + HMTV + V6, late-found 11:44, no names; accused may be a minor). Duplicates: Medchal man in Russia (08:05 card), Chennur insurance murder (13:05 card). Skipped: Adilabad airport stream diversion (Siasat page dated 16 Nov), Prakasam Rs 763 cr highway (no article found). Drugs card artv set to logo (rotation gave missing-person scene). SSR index pages not committed."
   }
  ],
  "seen": [
@@ -15087,6 +15087,41 @@
    "url": "https://www.hmtvlive.com/telugu-news/hyderabad/nagole-minor-car-accident-third-victim-dies-during-treatment-228318",
    "d": "2026-12-21",
    "w": "skipped"
+  },
+  {
+   "url": "https://ntvtelugu.com/movie-news/cinema-news/tollywood-drugs-case-reopened-revanth-reddy-fresh-investigation-1047267.html",
+   "d": "21.12.2026",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/man-held-after-mother-s-death",
+   "d": "21.12.2026",
+   "w": "pub"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/son-kills-father-in-telangana-daughter-carries-his-body-5-km-through-forest-for-funeral-1984919.html",
+   "d": "21.12.2026",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-to-divert-streams-at-rs-324-cr-for-adilabad-airport-3578522/",
+   "d": "21.12.2026",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.telugupost.com/telangana/revanth-reddy-stated-handing-over-2017-drugs-case-1628215",
+   "d": "21.12.2026",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-engineer-kills-mother-at-gachibowli-3605591/",
+   "d": "21.12.2026",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/khammam/man-murdered-by-son-over-daily-harassment-in-family-228241",
+   "d": "21.12.2026",
+   "w": "dup"
   }
  ]
 }
