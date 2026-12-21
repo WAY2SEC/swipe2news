@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-21T11:35:00+05:30",
+ "cutoff": "2026-12-21T12:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-18T09:35:00+05:30/2026-12-18T10:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 13,
-   "published": 11,
-   "late": 11,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 6,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 01:35 IST 18 Dec. Feeds 09:53 IST, 77/77 ok. add_repo not available; existing clone used. Not opened: APSRTC senior fare order (TOI), SIPB meeting today (only one line in Andhra Jyothy live page), Business Upturn. Older than lookback: Ongole Telugu children's conference (Telugu Times 17 Dec 17:00), EV cable theft arrests, Narayanpet horticulture, Nagarkurnool candle rally. Single-source sensitive: none published."
-  },
   {
    "window": "2026-12-18T10:05:00+05:30/2026-12-18T10:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 03:05 IST 21 Dec. Feeds 11:17 IST, 74/75 ok. add_repo not available; existing clone used. Published: Modi Winter Session remarks (Revoi/AIR 11:23), DRC Ebola 6,800 deaths (UN News + FMT + Telangana Today; was single-source last run). Duplicates: AgriGold bond check (18 Dec), APSRTC 2,386 Sankranti buses (20 Dec), Quantum Leap Day (preview 20 Dec; only same-day previews found, no report of unveiling yet), Vijayawada station water test (20 Dec), Hyderabad traffic curbs (20 Dec). Skipped: oocyte accused re-arrest (DC 23:44 / Hans 02:06, before lookback), TT strangers advisory (2022 article), Chinakuri count 36 (conflicts with earlier 50 toll card), BJP executive (only old pages), gold price (metals task), Telangana Today Ebola alone earlier. District searches (Nalgonda, Khammam, Vizag, Kurnool, Warangal, Nellore, Nizamabad) returned only old tag pages. Generated index.html/en/te/hi/sitemap.xml SSR changes not committed (outside allowed files)."
+  },
+  {
+   "window": "2026-12-21T11:35:00+05:30/2026-12-21T12:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 03:35 IST 21 Dec. Feeds 11:42 IST, 75/77 ok. add_repo not available; existing clone used. Published: Prashanti Express 3 coaches detach near Nidadavolu (NTV + Andhra Jyothy + Disha; sources differ on district), AP rural jobs-scheme staff pay/retirement proposals backed in principle by Pawan Kalyan (NewsMeter, single, routine). Duplicates: TG crop diversification 10 lakh acres (20 Dec), Tirumala water curbs (same content as 3 Dec), Praneeth Varma Russia (card 'missing' already; V6 headline says died but body says unconfirmed - not updated). Not opened/unverified: IIT Madras Rs 2.25 cr AP student (no outlet page found). District/general searches returned old pages only. build_previews: no Chrome for new cards in second pass; SSR index/sitemap changes not committed."
   }
  ],
  "seen": [
@@ -14460,6 +14460,41 @@
   },
   {
    "url": "https://www.newsbytesapp.com/news/science/india-s-first-10-qubit-quantum-chip-to-be-unveiled-in-vijayawada/story",
+   "d": "2026-12-21",
+   "w": "dup"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/west-godavari/prashanti-express-three-general-coaches-detach-near-nidadavolu-1047045.html",
+   "d": "2026-12-21",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/prashanti-express-train-split-nidadavolu-erk-1587795.html",
+   "d": "2026-12-21",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/three-coaches-detach-from-prashanthi-express-610083",
+   "d": "2026-12-21",
+   "w": "pub"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/andhra-pradesh/andhra-pradesh-rural-development-staff-set-for-25-pay-hike-and-62-retirement-age-as-pawan-kalyan-gives-nod-781687",
+   "d": "2026-12-21",
+   "w": "pub"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/andhra-pradesh/ttd-implements-water-conservation-measures-in-tirumala-reduces-water-supply-timings-520131.html",
+   "d": "2026-12-21",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-youth-praneeth-varma-missing-in-russia-family-seeks-government-help",
+   "d": "2026-12-21",
+   "w": "dup"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/andhra-pradesh/prashanti-express-narrowly-avoids-disaster-three-coaches-separate-due-to-coupling-failure-in-ap-520129.html",
    "d": "2026-12-21",
    "w": "dup"
   }
