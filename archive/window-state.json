@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-21T14:35:00+05:30",
+ "cutoff": "2026-12-21T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-18T12:35:00+05:30/2026-12-18T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 19,
-   "published": 16,
-   "late": 12,
-   "sensitive": 4,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 04:35 IST 18 Dec. Feeds 13:01 IST, 72/77 ok. add_repo not available; existing clone used. Single-source sensitive: arrest of ex-minister Kakani at Nellore (Disha opened; Sakshi listed but not openable) - NOT in seen, retry next run as an update of the 05:05 card. Duplicates: Raymond/Lokesh, Sara Duterte reaction. Skipped: NMDC 408 jobs (readable page before lookback), private weather forecast. Not opened/found: Guntur adulterated chilli powder, prisons staffing, onion prices, YTPS ash slurry. About 72 web calls; uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-18T13:05:00+05:30/2026-12-18T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 06:05 IST 21 Dec. Feeds 14:16 IST, 71/75 ok. add_repo not available; existing clone used. Published: TG weighs moving 10 lakh acres from paddy (Siasat + Rural Voice, claim/proposal), oocyte racket 48 victims rescued (Siasat + DC + IANS), Bhongir MP denies Goa casino firm link (Siasat + UNI, claim), Makthal crocodile kills herder (TV9 + HMTV + NT; victim not named, ages differ so left out). Duplicates: Avanigadda tipper (card already 4 dead), AI hall ticket (Kukatpally card). Skipped: Chinakuri mine families clash (other state; toll figures conflict 36/42 vs our 50 card). Not tried this run: Nagarjuna Sagar low, Srisailam highway Rs 763 cr (only older pages found), Sircilla Guinness keyboard (no page found). archive/2026-12-20.json change by check_news reverted; SSR index changes not committed."
+  },
+  {
+   "window": "2026-12-21T14:35:00+05:30/2026-12-21T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 06:35 IST 21 Dec. Feeds 14:42 IST, 77/77 ok. add_repo not available; existing clone used. Published: TG Labour Minister Vivek Venkatswamy Japan jobs talks with Okayama Gakuin University (DC 14:24, single, routine), IRCTC hotels case money-laundering charges framed against Rabri Devi and Tejashwi (The Federal + Daily Excelsior + Daijiworld; court proceeding). Duplicates: Prasanthi Express coaches (12:05 card), China MERS (20 Dec card). Skipped: BJP Ramchander Rao agitation plan (DC/PTI single source, party politics), Explorer tiger 800 km to Amrabad (BBC page not opened; latest other pages 7 and 15 Dec, no new development), AP El Nino Rayalaseema review (Andhra Jyothy 20 Dec 04:34, before lookback). Not opened: Vizianagaram-Palakonda road (The Hindu, no page found), Kukunoorpally MGNREGA worker death (HMTV single, only old pages found), Konaseema community hall, Delhi DTC bus (only old pages). imagecheck: pre-existing credits.json errors only. SSR index/sitemap changes not committed."
   }
  ],
  "seen": [
@@ -14667,6 +14667,41 @@
    "url": "https://www.siasat.com/fingerprint-check-exposes-ai-edited-hall-ticket-at-hyderabad-police-exam-centre",
    "d": "2026-12-21",
    "w": "2026-12-21T14:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-to-explore-job-opportunities-in-japan-for-youth-vivek-venkatswamy-2016029",
+   "d": "2026-12-21",
+   "w": "published"
+  },
+  {
+   "url": "https://thefederal.com/category/news/irctc-hotel-scam-money-laundering-charges-rabri-tejashwi-266904",
+   "d": "2026-12-21",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dailyexcelsior.com/irctc-hotels-case-delhi-court-frames-charges-against-rabri-tejashwi/",
+   "d": "2026-12-21",
+   "w": "published"
+  },
+  {
+   "url": "https://daijiworld.com/news/newsDisplay?newsID=1338556",
+   "d": "2026-12-21",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/bjp-to-launch-agitations-against-telangana-govt-ramchander-rao-2016035",
+   "d": "2026-12-21",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-ministers-plan-el-nino-protection-measures-for-rayalaseema-farmers-1587426.html",
+   "d": "2026-12-21",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/explorer-tiger",
+   "d": "2026-12-21",
+   "w": "skipped"
   }
  ]
 }
