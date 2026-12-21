@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-21.json
 
-**172 error(s), 8 warning(s)**
+**172 error(s), 9 warning(s)**
 
 ## Errors
 
@@ -183,6 +183,7 @@ Files: news.json, archive/2026-12-21.json
 
 - photo without verification status (imgver): ఫోన్‌పే, జీపేకు 30% గడువు
 - photo without verification status (imgver): ఆలేరులో రూ.15 కోట్ల పనులు
+- 21.12.2026: e/tank-bund used 2× (no similar picture left in the library – consider adding one)
 - 21.12.2026: e/charminar used 2× (no similar picture left in the library – consider adding one)
 - 21.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 21.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
