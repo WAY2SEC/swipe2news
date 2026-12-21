@@ -5067,6 +5067,6 @@ setTimeout(alertInvite, 60000);
   document.addEventListener('click',e=>{ const g=e.target.closest('.gal'); if(!g) return; e.stopPropagation(); e.preventDefault(); const r=g.getBoundingClientRect(); step(g,(e.clientX-r.left)<r.width/3?-1:1); g._t=Date.now(); },true);
   setInterval(()=>{ document.querySelectorAll('.gal').forEach(g=>{ const r=g.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight||r.right<0||r.left>innerWidth) return; if(Date.now()-(g._t||0)<6000) return; step(g,1); }); },3000);
 })();
-</script><script src="/country.js?v=20261218b" defer></script>
+</script><script src="/country.js?v=20261221" defer></script><script src="/delta.js?v=20261221" defer></script>
 </body>
 </html>

@@ -65,6 +65,20 @@ duplicates, Mixed approval for sensitive news, neutrality, pictures, corrections
   `corr` {"at":"dd.mm.yyyy HH:MM","en":"what was corrected"}; retracted/false → also `"wd": true`.
 - Add the same at the top of `editions/ng/corrections.json` "items": {"at","h","kind":"corrected"|"withdrawn","url","en"}.
 
+## 3e. Record what changed – SwipeDelta "What changed?" (owner, 21 Dec 2026)
+Whenever you UPDATE an existing card with a real new development or a correction (3d), record it. NOT for wording, spelling or style fixes.
+A real change = a number, name, date, place, status, casualty figure, amount, official decision or court outcome changes or is newly confirmed.
+- "id": if the card has none, set it once (its "_sid" if present, else "ng-" + the first 10 letters/digits of its headline in lower case + "-" + its pub date yyyymmdd). Never change an id. Keep "url", "_sid", "pub".
+- "v": (old "v" or 1) + 1. "up": now, ISO "+01:00".
+- "chg": ONE new entry at the START (newest first; never edit or delete older entries; at most 5):
+  {"at": same as "up", "type": "new"|"correction"|"clarification"|"confirmed"|"removed", "en": "<one short sentence: what changed>",
+   "prev": {"en": "<the old fact exactly as the card said it>"}, "now": {"en": "<the new verified fact>"},
+   "src": ["https://… page(s) read in THIS run that confirm it"], "st": "verified"}
+  Correction = we had it wrong (also keep "corr" + corrections.json); confirmed = a claim is now officially confirmed; removed = a detail is no longer in the story (say why).
+- Only from pages read in this run. A claim stays a claim (name who says it, "lbl" "claim"). Unsure → no "chg", list it in the report.
+- The app shows "What changed?" only for "st": "verified". The robot (tools/delta.py) keeps the earlier published text – never write old versions yourself.
+- Report line: "🔄 Updates recorded: N" with the headlines.
+
 ## 4. Publish
 - Owner stories (`"by":"owner"`, added by hand) are never edited or dropped except by the 2-day rule; they may carry a
   photo `pic` from `art/ng/` with a `cr` credit. Your own cards still use `pic` "logo".

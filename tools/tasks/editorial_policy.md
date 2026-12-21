@@ -37,7 +37,9 @@ this file. If a task file says something stricter, the stricter rule wins.
   most complete established outlet) in `src`/`url` and the others in `srcs`. Combine only facts that agree; where
   outlets differ (casualty figures, amounts), say so and name who said what.
 - A new development of an event already published updates that card's text (keep its `_sid` so shared links work)
-  instead of adding a second card.
+  instead of adding a second card. A real change (number, name, date, place, status, casualty figure, official decision)
+  is recorded for readers in "chg" with its source – see news.md §3c / news-ng.md §3e ("What changed?", owner 21 Dec 2026).
+  Wording-only edits are never recorded as changes.
 
 ## 5. Sensitive news – cross-check, then publish automatically (owner 27 Nov 2026: no editor approval)
 Sensitive = elections and party politics (allegations, campaign claims, polls, results, defections), security

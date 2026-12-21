@@ -89,6 +89,24 @@ Fields: {cat,col,art,pic,stat,statl,h,p,src,url,sec,st,place,loc,pts,why,d,t,pub
 If a page retrieved in this run shows a Swipe2News story of the last 3 days has a wrong fact, or its source corrected/retracted it: fix h/p/pts/why (+ en/hi); if "h" changes and no "_sid" yet, first set "_sid" to the current page id so shared links keep working; add "corr": {"at","te","en","hi"}; if retracted/false set "wd": true with a corr line. Same change in news.json and the archive file. Never change "local": true stories here — report instead.
 Also add the correction at the TOP of corrections.json "items": {"at","h","en_h","kind":"corrected"|"withdrawn","url","te","en","hi"} (same texts as corr; keep every older item). Spelling/typo fixes need no entry.
 
+## 3c. Record what changed – SwipeDelta "ఏం మారింది?" (owner, 21 Dec 2026)
+Whenever you UPDATE an existing card with a real new development (§0 "Update:"/same event) or a correction (§3b), record it so readers can see what changed. NOT for wording, spelling, style or translation fixes – those get no record.
+A real change = a number, name, date, place, status, casualty figure, amount, official decision or court outcome changes or is newly confirmed.
+- If "h" changes and the card has no "_sid", first set "_sid" to its current page id (as in §3b), so shared links keep working.
+- "id": if the card has none, set it once to its "_sid" if present, else to its current page id (the id the app uses for /s/<id>.html). Never change an id. Keep "url", "_sid", "pub".
+- "v": (old "v" or 1) + 1. "up": now, ISO "+05:30".
+- "chg": add ONE entry at the START of the list (newest first; never edit or delete older entries; at most 5):
+  {"at": same as "up", "type": "new"|"correction"|"clarification"|"confirmed"|"removed",
+   "te": "<one short Telugu sentence: what changed>", "en": "<same in English>", "hi": "<same in Hindi>",
+   "prev": {"te","en","hi"} – the old fact exactly as the card said it (short),
+   "now": {"te","en","hi"} – the new verified fact (short),
+   "src": ["https://… page(s) retrieved in THIS run that confirm the change"], "st": "verified"}
+  Types: new = new development; correction = we had it wrong (also keep "corr" + corrections.json as in §3b); clarification = same facts, made clearer; confirmed = a claim is now officially confirmed; removed = a detail is no longer in the story (say why).
+- Only from pages retrieved in this run. A claim stays a claim: name who says it, keep "lbl" "claim". Unsure whether it is a real change → no "chg" (update the text only if needed) and list it in the report.
+- The same facts in te, en and hi (TELUGU_EDITORIAL_STANDARD.md applies to "te").
+- The app shows "ఏం మారింది? / What changed?" on the card only for "st": "verified" entries; the robot (tools/delta.py) keeps the earlier published text automatically – never write old versions yourself.
+- Report line: "🔄 Updates recorded: N" with the headlines.
+
 ## 4. Update the app (GitHub) in /home/claude/swipe2news
 a. news.json: new stories at the TOP (a "brk" story first), keep existing ones (always keep "local": true and "wd" stories), at most 60 stories and nothing older than 2 days (the story check trims the rest automatically – a big news.json makes phones show old news); set "date", "updated" (ISO +05:30), "version": 2.
 b. archive/YYYY-MM-DD.json for today ({"date","iso","count","stories"}): new stories at the top (skip duplicates), update "count"; update archive/index.json ({"dates":[{"iso","date","count"}]}, newest first).

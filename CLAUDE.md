@@ -23,6 +23,26 @@ The Swipe2News News Card Design System is locked. No future feature, bug fix, la
 - Before committing any change to `index.html`, run `python3 tools/check_card_style.py`. It must print OK. Never run `--relock` without the owner's approval.
 - Never deploy card-layout changes to production before the owner approves the previews.
 
+## Tours (mandatory – owner, 21 Dec 2026)
+
+Owner rule: **whenever anyone newly installs the app, they see a tour of all options, one by one. Every new feature gets a tour step, and readers who already have the app are shown the new feature's step once.**
+
+- The tour is in `country.js` (`STEPS`, `TX`, `NEW_STEPS`), for India (`/`) and Nigeria (`/ng/`), in Telugu, English and Hindi.
+- New installs (after the welcome) see every step of their edition, in order: swipe · read · listen · save · text size · (Nigeria: sections) · WhatsApp · My Swipe · Today · menu · What changed?
+- **Every new reader-facing feature:**
+  1. Add a step to `STEPS` (id + on-screen selector) and to `TX` (te/en/hi; simple Telugu per TELUGU_EDITORIAL_STANDARD.md).
+  2. Add its id to `NEW_STEPS`, so existing readers see that one step once (`s2n.tourSeen` remembers what each phone has seen).
+- A step whose part is not on screen is skipped, or (`centre`) shows an example inside the bubble. Never invent news for a tour.
+- To check: `?tour=all` shows the full tour again, `?tour=<id>` one step.
+- The older tours in `index.html` (`TOURS_OFF`, owner 3 Dec) stay off; the logo-stories tour waits until this tour has finished.
+
+## SwipeDelta – "What changed? / ఏం మారింది?" (live, owner 21 Dec 2026)
+
+- Newsrooms record a real change in the story's `chg` (news.md §3c, news-ng.md §3e). Wording fixes never.
+- `tools/delta.py` (workflow "SwipeDelta history") keeps the real earlier text in `delta/<ed>/`. Never reconstruct history.
+- `delta.js` shows the label on the card's picture only for `"st": "verified"` entries. It never changes the locked card text design.
+- Off switches: `delta/config.json` `{"on": false}` (everyone) or `?delta=0` (one phone).
+
 ## Telugu language (mandatory)
 
 Every Telugu headline, summary or caption — news, reporter stories, daily cards, pushes — must follow **[TELUGU_EDITORIAL_STANDARD.md](TELUGU_EDITORIAL_STANDARD.md)** (owner, 3 Dec 2026).

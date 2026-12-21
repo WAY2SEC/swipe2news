@@ -4,7 +4,7 @@
    - Countries and languages come from CFG below: add a country or a language there when its news feed is live.
    - Saves: s2n.country (selectedCountry), s2n.ed (edition), w2s.prefs.lang (selectedLanguage),
      s2n.onb = '1' (onboardingCompleted), s2n.onbV (onboardingVersion).
-   - After the welcome: a 3-step tour (swipe · read · listen), once.
+   - After the welcome: a tour of every option, one step at a time, once (owner 21 Dec 2026). Readers who already had the app see new features once (NEW_STEPS).
    - Change any time from ☰ menu → 🌍 Country (same screen, with a close button). */
 (function () {
   try {
@@ -241,81 +241,129 @@
     }
     window.s2nCountry = function () { open(true); };
 
-    /* ---- in-app tour on the real cards: swipe · read · listen (once, after the first welcome) ---- */
-    var TT = {
-      te: { st: 'దశ', sk: 'దాటవేయి', nx: 'తర్వాత ›', end: 'చదవడం మొదలుపెట్టండి ›', ok: 'బాగుంది! 👍',
-        s: [['స్వైప్ చేసి చూడండి', 'ఈ వార్తను ఎడమకు స్వైప్ చేయండి – తర్వాతి వార్త వస్తుంది. కుడికి స్వైప్ చేస్తే మునుపటి వార్త.'],
-          ['చదవండి', 'ఒక్కో వార్త సుమారు 60 పదాల్లోనే. పూర్తి వివరాలు కావాలంటే ఈ ‘పూర్తి వార్త’ బటన్ నొక్కండి.'],
-          ['వినండి', 'ఈ ‘▶ వినండి’ నొక్కి చూడండి – వార్తను చదివి వినిపిస్తాం. పనిలో ఉన్నా వార్తలు వినొచ్చు.'],
-          ['సేవ్ చేయండి', 'నచ్చిన వార్తను ఈ 🔖 బటన్‌తో సేవ్ చేయండి. తర్వాత ☰ మెనూ → మీరు → ‘సేవ్ చేసినవి’లో మళ్లీ చదవొచ్చు.']] },
-      en: { st: 'STEP', sk: 'Skip', nx: 'Next ›', end: 'Start reading ›', ok: 'Great! 👍',
-        s: [['Try a swipe', 'Swipe this story to the left – the next story comes. Swipe right to go back.'],
-          ['Read', 'Every story in about 60 words. For all the details, tap this ‘' + (P === 'ng' ? 'Read original source' : 'Full story') + '’ button.'],
-          ['Listen', 'Tap this ‘▶ Listen’ button – we read the story aloud, even when your hands are busy.'],
-          ['Save', 'Keep a story with this 🔖 button. Read it again later from ☰ menu → ' + (P === 'ng' ? 'Saved' : 'You → Saved') + '.']] },
-      hi: { st: 'चरण', sk: 'छोड़ें', nx: 'आगे ›', end: 'पढ़ना शुरू करें ›', ok: 'बढ़िया! 👍',
-        s: [['स्वाइप करके देखें', 'इस ख़बर को बाएँ स्वाइप करें – अगली ख़बर आएगी। दाएँ स्वाइप करें – पिछली ख़बर।'],
-          ['पढ़ें', 'हर ख़बर क़रीब 60 शब्दों में। पूरी जानकारी के लिए यह ‘पूरी ख़बर’ बटन दबाएँ।'],
-          ['सुनें', 'यह ‘▶ सुनें’ बटन दबाकर देखें – हम ख़बर पढ़कर सुनाएँगे।'],
-          ['सेव करें', 'पसंद की ख़बर इस 🔖 बटन से सेव करें। बाद में ☰ मेनू → आप → ‘सेव की गई’ में फिर पढ़ें।']] }
+    /* ---- in-app tour on the real cards, ONE step per option (owner 21 Dec 2026: "whenever anyone newly installs the app they see all
+       options' tours one by one"). Every step has an id. New installs see every step of their edition, in order. Readers who already had
+       the app see, once, only the steps in NEW_STEPS they have not seen yet (s2n.tourSeen). RULE for every new feature: add its step here
+       and put its id in NEW_STEPS – see CLAUDE.md "Tours". ?tour=all shows the full tour again, ?tour=<id> one step (for checking). ---- */
+    var NEW_STEPS = ['save', 'delta'];          /* newest features for readers who already had the app (save: 18 Dec, delta: 21 Dec 2026) */
+    var TX = {
+      swipe: { te: ['స్వైప్ చేసి చూడండి', 'ఈ వార్తను ఎడమకు స్వైప్ చేయండి – తర్వాతి వార్త వస్తుంది. కుడికి స్వైప్ చేస్తే మునుపటి వార్త.'],
+        en: ['Try a swipe', 'Swipe this story to the left – the next story comes. Swipe right to go back.'],
+        hi: ['स्वाइप करके देखें', 'इस ख़बर को बाएँ स्वाइप करें – अगली ख़बर आएगी। दाएँ स्वाइप करें – पिछली ख़बर।'] },
+      read: { te: ['చదవండి', 'ఒక్కో వార్త సుమారు 60 పదాల్లోనే. పూర్తి వివరాలు కావాలంటే ఈ ‘పూర్తి వార్త’ బటన్ నొక్కండి.'],
+        en: ['Read', 'Every story in about 60 words. For all the details, tap this ‘' + (P === 'ng' ? 'Read original source' : 'Full story') + '’ button.'],
+        hi: ['पढ़ें', 'हर ख़बर क़रीब 60 शब्दों में। पूरी जानकारी के लिए यह ‘पूरी ख़बर’ बटन दबाएँ।'] },
+      listen: { te: ['వినండి', 'ఈ ‘▶ వినండి’ నొక్కి చూడండి – వార్తను చదివి వినిపిస్తాం. పనిలో ఉన్నా వార్తలు వినొచ్చు.'],
+        en: ['Listen', 'Tap this ‘▶ Listen’ button – we read the story aloud, even when your hands are busy.'],
+        hi: ['सुनें', 'यह ‘▶ सुनें’ बटन दबाकर देखें – हम ख़बर पढ़कर सुनाएँगे।'] },
+      save: { te: ['సేవ్ చేయండి', 'నచ్చిన వార్తను ఈ 🔖 బటన్‌తో సేవ్ చేయండి. తర్వాత ☰ మెనూ → మీరు → ‘సేవ్ చేసినవి’లో మళ్లీ చదవొచ్చు.'],
+        en: ['Save', 'Keep a story with this 🔖 button. Read it again later from ☰ menu → ' + (P === 'ng' ? 'Saved' : 'You → Saved') + '.'],
+        hi: ['सेव करें', 'पसंद की ख़बर इस 🔖 बटन से सेव करें। बाद में ☰ मेनू → आप → ‘सेव की गई’ में फिर पढ़ें।'] },
+      size: { te: ['అక్షరాల సైజు', 'ఈ aA బటన్‌తో వార్త అక్షరాలను చిన్నగా లేదా పెద్దగా చేసుకోండి.'],
+        en: ['Text size', 'Make the story text smaller or bigger with this aA button.'],
+        hi: ['अक्षरों का आकार', 'इस aA बटन से ख़बर के अक्षर छोटे या बड़े करें।'] },
+      tabs: { en: ['Sections', 'For You, Election ’27, Business, Local news for your state and Jobs – tap a tab to switch.'] },
+      wa: { te: ['WhatsAppలో పంపండి', 'ఈ ఆకుపచ్చ బటన్‌తో వార్తను నేరుగా WhatsAppలో మీ వాళ్లకు పంపండి.'],
+        en: ['Share on WhatsApp', 'Send this story straight to family and friends on WhatsApp with this green button.'],
+        hi: ['WhatsApp पर भेजें', 'इस हरे बटन से ख़बर सीधे WhatsApp पर अपनों को भेजें।'] },
+      mys: { te: ['My Swipe', 'ఎన్ని వార్తలు చదివారో ఇక్కడ కనిపిస్తుంది. నొక్కితే మీరు ఆపిన చోటుకు లేదా చదవని తర్వాతి వార్తకు వెళ్లొచ్చు.'],
+        en: ['My Swipe', 'Shows how far you have read. Tap it to go back to where you stopped or to your next unread story.'],
+        hi: ['My Swipe', 'यहाँ दिखता है आपने कितनी ख़बरें पढ़ीं। दबाकर वहीं लौटें जहाँ रुके थे या अगली अनपढ़ी ख़बर पर जाएँ।'] },
+      today: { te: ['ఈరోజు మీ కోసం', 'ఈరోజు ముఖ్యమైన వార్తలు ఒకేచోట – ఈ బటన్ నొక్కండి.'],
+        en: ['Today for you', 'Today’s most important stories in one place – tap this button.'],
+        hi: ['आज आपके लिए', 'आज की ज़रूरी ख़बरें एक जगह – यह बटन दबाएँ।'] },
+      menu: { te: ['మెనూ', 'భాష, దేశం, సేవ్ చేసినవి ఇంకా మరిన్ని సేవలు – అన్నీ ఈ ☰ మెనూలో.'],
+        en: ['Menu', 'Language, country, saved stories and more – all in this ☰ menu.'],
+        hi: ['मेनू', 'भाषा, देश, सेव की गई ख़बरें और बहुत कुछ – सब इस ☰ मेनू में।'] },
+      delta: { te: ['ఏం మారింది?', 'వార్తలో కొత్త సమాచారం వస్తే దాని ఫోటోపై ఈ గుర్తు కనిపిస్తుంది. నొక్కితే ముందు ఏం ఉంది, ఇప్పుడు ఏం మారింది, మూలం ఏది – అన్నీ చూపిస్తాం. ఆ వార్తను ఫాలో కూడా అవ్వొచ్చు.'],
+        en: ['What changed?', 'When a story gets new verified information, this label appears on its picture. Tap it to see what it said before, what is new now and the source. You can follow the story too.'],
+        hi: ['क्या बदला?', 'ख़बर में नई पुष्ट जानकारी आने पर उसकी तस्वीर पर यह निशान दिखेगा। दबाकर देखें पहले क्या था, अब क्या नया है और स्रोत क्या है। ख़बर को फ़ॉलो भी कर सकते हैं।'] }
     };
+    var UI = { te: { st: 'దశ', sk: 'దాటవేయి', nx: 'తర్వాత ›', end: 'చదవడం మొదలుపెట్టండి ›', ok: 'బాగుంది! 👍', nw: 'కొత్తది ✨', ex: 'ఇలా కనిపిస్తుంది:', pill: 'ఏం మారింది?' },
+      en: { st: 'STEP', sk: 'Skip', nx: 'Next ›', end: 'Start reading ›', ok: 'Great! 👍', nw: 'NEW ✨', ex: 'It looks like this:', pill: 'What changed?' },
+      hi: { st: 'चरण', sk: 'छोड़ें', nx: 'आगे ›', end: 'पढ़ना शुरू करें ›', ok: 'बढ़िया! 👍', nw: 'नया ✨', ex: 'ऐसा दिखेगा:', pill: 'क्या बदला?' } };
     function vis(sels) { /* first matching element that is on screen */
       for (var i = 0; i < sels.length; i++) { var l = document.querySelectorAll(sels[i]);
         for (var j = 0; j < l.length; j++) { var r = l[j].getBoundingClientRect(); if (r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < innerHeight && r.left < innerWidth && r.right > 0) return l[j]; } }
       return null; }
-    var TG = P === 'ng'
-      ? { card: ['#card'], read: ['#card a.orig', '#card .srcbar'], listen: ['#card #say', '#say'], save: ['#card .meta .msv', '.meta .msv'] }
-      : { card: ['.story.s2n:not([hidden])'], read: ['.story.s2n:not([hidden]) .srcfull a.fn', '.story.s2n:not([hidden]) .srow'], listen: ['.story.s2n:not([hidden]) .lis', '#listenBtn'], save: ['.story.s2n:not([hidden]) .sline .slsave', '.story .slsave'] };
+    /* tap: the reader can press the real button and the tour moves on. centre: no real part on screen → the bubble shows an example instead. */
+    var STEPS = P === 'ng'
+      ? [{ id: 'swipe', sel: ['#card'] }, { id: 'read', sel: ['#card a.orig', '#card .srcbar'] }, { id: 'listen', sel: ['#card #say', '#say'], tap: 1 },
+         { id: 'save', sel: ['#card .meta .msv', '.meta .msv'], tap: 1 }, { id: 'size', sel: ['#card #aa', '#aa'] }, { id: 'tabs', sel: ['#tabs'] },
+         { id: 'wa', sel: ['#dWa', '.dwa'] }, { id: 'mys', sel: ['#mysBtn'] }, { id: 'today', sel: ['#today'] }, { id: 'menu', sel: ['#menuBtn'] },
+         { id: 'delta', sel: ['#card .s2nDP'], centre: 1 }]
+      : [{ id: 'swipe', sel: ['.story.s2n:not([hidden])'] }, { id: 'read', sel: ['.story.s2n:not([hidden]) .srcfull a.fn', '.story.s2n:not([hidden]) .srow'] },
+         { id: 'listen', sel: ['.story.s2n:not([hidden]) .lis', '#listenBtn'], tap: 1 }, { id: 'save', sel: ['.story.s2n:not([hidden]) .sline .slsave', '.story .slsave'], tap: 1 },
+         { id: 'size', sel: ['.story.s2n:not([hidden]) .tsz'] }, { id: 'wa', sel: ['.story.s2n:not([hidden]) .ca.wa', '.ca.wa.dact'] },
+         { id: 'mys', sel: ['.story.s2n:not([hidden]) .dcw', '.dcw'] }, { id: 'today', sel: ['#homeBtn'] }, { id: 'menu', sel: ['#menuBtn'] },
+         { id: 'delta', sel: ['.story.s2n:not([hidden]) .s2nDP'], centre: 1 }];
+    var TG = { card: STEPS[0].sel, save: STEPS[3].sel };
+    function seenList() { try { var s = JSON.parse(ls.getItem('s2n.tourSeen') || '[]'); if (ls.getItem('s2n.tourSave') === '1' && s.indexOf('save') < 0) s.push('save'); return s; } catch (x) { return []; } }
+    function markSeen(ids) { try { var s = seenList(); ids.forEach(function (i) { if (s.indexOf(i) < 0) s.push(i); }); ls.setItem('s2n.tourSeen', JSON.stringify(s)); if (ids.indexOf('save') >= 0) ls.setItem('s2n.tourSave', '1'); } catch (x) {} }
     function cardKey() { var c = vis(TG.card); if (!c) return ''; var h = c.querySelector('h1,h2'); return (h && h.textContent || '').slice(0, 60); }
-    /* only: start at this step and show just it (owner 18 Dec 2026: existing readers see the new Save step once) */
-    function tour(only) {
-      if (only === undefined) { try { if (ls.getItem('s2n.tourPending') !== '1') return; } catch (x) { return; } }
-      var L = prefLang() || (P === 'ng' ? 'en' : 'te'), t = TT[L] || TT.en, N = t.s.length, k = only === undefined ? 0 : only, tries = 0, key0 = '', o, hole, bub, hand, tick = null;
-      /* wait until the first real card is on screen (and no other window covers it) */
-      var wait = setInterval(function () {
-        tries++; var cp = document.getElementById('ctyPick'), busy = (cp && !cp.hidden) || document.querySelector('.lgsv:not([hidden])');
+    /* ids: the steps to show (default: every step, for a new install). fresh: the "NEW" badge instead of step numbers. */
+    function tour(ids, fresh) {
+      if (ids === undefined) { try { if (ls.getItem('s2n.tourPending') !== '1') return; } catch (x) { return; } }
+      var L = prefLang() || (P === 'ng' ? 'en' : 'te'), u = UI[L] || UI.en;
+      var list = STEPS.filter(function (s) { return (!ids || ids.indexOf(s.id) >= 0) && TX[s.id] && (TX[s.id][L] || TX[s.id].en); });
+      if (!list.length) return;
+      var N = list.length, k = 0, tries = 0, key0 = '', o, hole, bub, hand, tick = null, missSince = 0, done = false;
+      var wait = setInterval(function () {   /* wait until the first real card is on screen (and no other window covers it) */
+        tries++; var cp = document.getElementById('ctyPick'), busy = (cp && !cp.hidden) || document.querySelector('.lgsv:not([hidden])') || document.getElementById('s2nDS');
         if (!busy && cardKey()) { clearInterval(wait); start(); } else if (tries > 60) clearInterval(wait);
       }, 250);
+      function st() { return list[k]; }
       function start() {
-        try { ls.removeItem('s2n.tourPending'); ls.setItem('s2n.tourSave', '1'); } catch (x) {}
+        try { ls.removeItem('s2n.tourPending'); } catch (x) {}
+        markSeen(list.map(function (s) { return s.id; }));   /* seen as soon as it shows, even if skipped */
         o = document.createElement('div'); o.id = 's2nTour'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-live', 'polite');
         o.innerHTML = '<div class="th"></div><div class="tw">👆</div><div class="tb"></div>'; document.body.appendChild(o);
         hole = o.querySelector('.th'); hand = o.querySelector('.tw'); bub = o.querySelector('.tb');
         key0 = cardKey(); draw(); tick = setInterval(update, 300);
-        try { window.gtag && gtag('event', 'tour_swipe_show', { lang: L }); } catch (x) {}
+        try { window.gtag && gtag('event', 'tour_show', { lang: L, steps: N, kind: fresh ? 'new_features' : 'full' }); } catch (x) {}
       }
-      function close() { clearInterval(tick); if (o) o.remove(); try { window.gtag && gtag('event', 'tour_swipe_done', { step: k + 1 }); } catch (x) {} try { window.dispatchEvent(new Event('s2ntourdone')); } catch (x) {} }
-      function next() { if (only === undefined && k < N - 1) { k++; draw(); } else close(); }
-      function target() { return k === 0 ? vis(TG.card) : vis(k === 1 ? TG.read : k === 2 ? TG.listen : TG.save); }
+      function close(how) { if (done) return; done = true; clearInterval(tick); if (o) o.remove();
+        try { window.gtag && gtag('event', 'tour_end', { step: k + 1, of: N, id: st() ? st().id : '', how: how || 'done' }); } catch (x) {} try { window.dispatchEvent(new Event('s2ntourdone')); } catch (x) {} }
+      function next() { if (k < N - 1) { k++; missSince = 0; draw(); } else close('done'); }
+      function target() { return vis(st().sel); }
       function draw() {
-        var s = t.s[k];
-        var last = only !== undefined || k >= N - 1;
-        bub.innerHTML = '<div class="tt"><span>' + (only !== undefined ? (L === 'te' ? 'కొత్తది ✨' : L === 'hi' ? 'नया ✨' : 'NEW ✨') : esc(t.st) + ' ' + (k + 1) + ' / ' + N) + '</span><button type="button" class="tsk">' + esc(t.sk) + '</button></div>' +
-          '<b>' + esc(s[0]) + '</b><p>' + esc(s[1]) + '</p><div class="tf"><span class="dts">' + (only !== undefined ? [] : t.s).map(function (i) { return '<i' + (i === k ? ' class="on"' : '') + '></i>'; }).join('') + '</span>' +
-          (k === 0 ? '' : '<button type="button" class="nx">' + esc(only !== undefined ? t.ok : last ? t.end : t.nx) + '</button>') + '</div>';
-        bub.querySelector('.tsk').onclick = close; var n = bub.querySelector('.nx'); if (n) n.onclick = next;
-        o.className = 'k' + Math.min(k, 2); update();
+        var s = st(), t = TX[s.id][L] || TX[s.id].en, last = k >= N - 1, swipe = s.id === 'swipe' && !fresh;
+        var ex = s.id === 'delta' && !target() ? '<div style="margin:10px 0 2px;font-size:13px;opacity:.85">' + esc(u.ex) + '</div><span style="display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px 0 10px;border-radius:999px;border:1.5px solid #F5A23A;background:#4A0E3F;color:#FFFDF5;font-weight:800;font-size:13px">🔄 ' + esc(u.pill) + ' <i style="font-style:normal;background:#F5A23A;color:#4A0E3F;border-radius:999px;padding:2px 7px;font-size:11.5px">1</i></span>' : '';
+        bub.innerHTML = '<div class="tt"><span>' + (fresh ? esc(u.nw) + (N > 1 ? ' · ' + (k + 1) + ' / ' + N : '') : esc(u.st) + ' ' + (k + 1) + ' / ' + N) + '</span><button type="button" class="tsk">' + esc(u.sk) + '</button></div>' +
+          '<b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p>' + ex + '<div class="tf"><span class="dts">' + (N > 1 ? list.map(function (_, i) { return '<i' + (i === k ? ' class="on"' : '') + '></i>'; }).join('') : '') + '</span>' +
+          (swipe ? '' : '<button type="button" class="nx">' + esc(last ? (fresh ? u.ok : u.end) : u.nx) + '</button>') + '</div>';
+        bub.querySelector('.tsk').onclick = function () { close('skip'); }; var n = bub.querySelector('.nx'); if (n) n.onclick = next;
+        o.className = 'k' + (s.id === 'swipe' ? 0 : s.tap ? 2 : 1);
+        o.style.pointerEvents = s.id === 'swipe' || s.tap ? 'none' : 'auto';   /* other steps: the page waits, so a tap cannot open WhatsApp or a menu mid-tour */
+        update();
       }
       function update() {
         if (!o || !o.parentNode) { clearInterval(tick); return; }
-        if (k === 0 && key0 && cardKey() && cardKey() !== key0) {   /* the reader swiped a real card */
-          bub.innerHTML = '<b class="ok">' + esc(t.ok) + '</b>'; k = 1; setTimeout(draw, 900); key0 = ''; return; }
+        var s = st();
+        if (s.id === 'swipe' && !fresh && key0 && cardKey() && cardKey() !== key0) {   /* the reader swiped a real card */
+          bub.innerHTML = '<b class="ok">' + esc(u.ok) + '</b>'; key0 = ''; setTimeout(next, 900); return; }
         var el = target(), r = el ? el.getBoundingClientRect() : null;
-        if (!r) { hole.style.display = 'none'; return; }
-        var pad = k === 0 ? 0 : 8;
-        hole.style.display = k === 0 ? 'none' : 'block';
+        if (!r) {
+          hole.style.display = 'none'; hand.style.display = 'none';
+          if (s.centre) { var bh0 = bub.offsetHeight || 200; bub.style.top = Math.max(12, (innerHeight - bh0) / 2) + 'px'; o.style.background = 'rgba(20,4,17,.66)'; return; }
+          if (!missSince) missSince = Date.now(); else if (Date.now() - missSince > 1500) next();   /* this part is not on screen: skip the step */
+          return; }
+        missSince = 0; o.style.background = '';
+        var pad = s.id === 'swipe' ? 0 : 8;
+        hole.style.display = s.id === 'swipe' ? 'none' : 'block';
         hole.style.left = (r.left - pad) + 'px'; hole.style.top = (r.top - pad) + 'px'; hole.style.width = (r.width + pad * 2) + 'px'; hole.style.height = (r.height + pad * 2) + 'px';
         hand.style.display = 'block';
-        if (k === 0) { hand.style.left = (r.left + r.width * .62) + 'px'; hand.style.top = (r.top + r.height * .45) + 'px'; }
+        if (s.id === 'swipe') { hand.style.left = (r.left + r.width * .62) + 'px'; hand.style.top = (r.top + r.height * .45) + 'px'; }
         else { hand.style.left = (r.left + Math.min(r.width * .5, 60)) + 'px'; hand.style.top = (r.bottom + 2) + 'px'; }
-        var bh = bub.offsetHeight || 160, up = k === 0 ? false : (r.top + r.height / 2 > innerHeight / 2);
-        var top = k === 0 ? innerHeight - bh - 110 : up ? Math.max(12, r.top - pad - bh - 16) : Math.min(innerHeight - bh - 12, r.bottom + pad + 54);
+        var bh = bub.offsetHeight || 160, up = s.id === 'swipe' ? false : (r.top + r.height / 2 > innerHeight / 2);
+        var top = s.id === 'swipe' ? innerHeight - bh - 110 : up ? Math.max(12, r.top - pad - bh - 16) : Math.min(innerHeight - bh - 12, r.bottom + pad + 54);
         bub.style.top = top + 'px';
       }
-      /* tapping the real Listen / Save button moves on (Listen keeps playing; Save is the last step) */
-      document.addEventListener('click', function lc(e) { if (!o || !o.parentNode || k < 2) return; var el = target();
-        if (el && el.contains(e.target)) { var kk = k; setTimeout(function () { try { window.gtag && gtag('event', kk === 2 ? 'tour_listen_try' : 'tour_save_try', { lang: L }); } catch (x) {} if (k === kk) next(); if (!o || !o.parentNode) document.removeEventListener('click', lc, true); }, 400); } }, true);
+      /* tapping the real Listen / Save button moves on (Listen keeps playing) */
+      document.addEventListener('click', function lc(e) { if (!o || !o.parentNode) { document.removeEventListener('click', lc, true); return; } if (!st().tap) return; var el = target();
+        if (el && el.contains(e.target)) { var kk = k; setTimeout(function () { try { window.gtag && gtag('event', 'tour_try', { id: list[kk].id, lang: L }); } catch (x) {} if (k === kk) next(); }, 400); } }, true);
     }
+    window.s2nTourShow = function (ids, fresh) { tour(ids || STEPS.map(function (s) { return s.id; }), !!fresh); };
 
     /* ☰ menu: "🌍 Country · Language" row (India: Explore sheet; Nigeria: menu panel) */
     function addRow() {
@@ -345,9 +393,11 @@
       var later = function () { setTimeout(tour, 600); };
       if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', later); else later();
     }
-    else if (chosen === P && q.get('country') !== 'pick') { var sv = null; try { sv = ls.getItem('s2n.tourSave'); } catch (x) {}
-      if (sv !== '1') {
-        var later2 = function () { setTimeout(function () { var w = 0, iv = setInterval(function () { w++; var busy = vis(['.lgsv:not([hidden])', '#s2nTour', '.lgtour:not([hidden])', '#ctySheet:not([hidden])']); if (!busy && vis(TG.save)) { clearInterval(iv); tour(3); } else if (w > 480) clearInterval(iv); }, 250); }, 2500); };
+    else if (chosen === P && q.get('country') !== 'pick') {
+      /* readers who already had the app: once, only the new features they have not seen (NEW_STEPS); ?tour=all / ?tour=<id> for checking */
+      var tq = q.get('tour'), seen = seenList(), want = tq === 'all' ? STEPS.map(function (s) { return s.id; }) : tq && TX[tq] ? [tq] : NEW_STEPS.filter(function (id) { return seen.indexOf(id) < 0; });
+      if (want.length) {
+        var later2 = function () { setTimeout(function () { var w = 0, iv = setInterval(function () { w++; var busy = vis(['.lgsv:not([hidden])', '#s2nTour', '.lgtour:not([hidden])', '#ctySheet:not([hidden])', '#s2nDS', '#mysTour']); if (!busy && cardKey()) { clearInterval(iv); tour(want, tq !== 'all'); } else if (w > 480) clearInterval(iv); }, 250); }, 2500); };
         if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', later2); else later2(); } }
     if ((chosen !== 'in' && chosen !== 'ng') || q.get('country') === 'pick') {
       var show = function () { open(false); };

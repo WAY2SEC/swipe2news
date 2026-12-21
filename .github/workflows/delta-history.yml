@@ -1,0 +1,30 @@
+name: SwipeDelta history
+# Owner 21 Dec 2026: "What changed? / ఏం మారింది?". After every newsroom publish, keep the real published versions of
+# stories that carry a verified change record ("chg") in delta/<edition>/ (tools/delta.py). No AI, no paid service.
+on:
+  push:
+    branches: [main]
+    paths: ['news.json', 'editions/ng/news.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: delta-history, cancel-in-progress: false }
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 50 }
+      - name: Tests
+        run: python3 tools/test_delta.py
+      - name: Record versions (India + Nigeria)
+        run: |
+          python3 tools/delta.py news.json in
+          python3 tools/delta.py editions/ng/news.json ng
+      - name: Save
+        run: |
+          git config user.name "Swipe2News Bot"; git config user.email news-bot@swipe2news.invalid
+          git add delta
+          git diff --cached --quiet && exit 0
+          git commit -m "SwipeDelta history $(TZ=Asia/Kolkata date '+%F %H:%M') IST"
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0; sleep $((i*7)); done; exit 1
