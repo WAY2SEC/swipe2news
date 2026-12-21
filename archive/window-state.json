@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-21T11:05:00+05:30",
+ "cutoff": "2026-12-21T11:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-18T09:05:00+05:30/2026-12-18T09:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 20,
-   "published": 17,
-   "late": 15,
-   "sensitive": 4,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 01:05 IST 18 Dec. Feeds 09:22 IST, 72/75 ok. add_repo not available; existing clone used. Single-source sensitive: Mannanur bike accident (Disha). Not opened: Deputy Lokayukta ruling (Eenadu/Prajasakti), Pollard retirement (ANI), UP Form 6 (Siasat), Lutnick-Nvidia (Al Jazeera). Not found in search: robotic elephants (TOI), Kuppam elephant drones (NIE). Older than lookback: Hyderabad Rs 1 lakh crore plan, Metro loss, Bank of Maharashtra jobs, VFSTR missions, Gundlapochampally drive."
-  },
   {
    "window": "2026-12-18T09:35:00+05:30/2026-12-18T10:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 02:35 IST 21 Dec. Feeds 10:41 IST, 73/77 ok. add_repo not available; existing clone used. Published: TG Assembly adjourned (TT+NTNews+Disha), Kukatpally AI hall ticket (DC/ANI), TG vegetable pandals (V6), Tirumala Chakra Snanam (Disha), AP doorstep yoga pilot (Hans), 40 Indian seafarers safe (Tribune/DC), Tehran blast (TT/ABC). Single source not published: Ebola 6,800 deaths (Telangana Today only; Peninsula not opened), IMD Hyderabad site hack (Siasat only). Duplicates: Vikarabad Speaker camp office RRR protest (20 Dec), DYFI job calendar (20 Dec), Kamlesh Jain (20 Dec origin), Hormuz mine tankers (19 Dec), AP Rs 250 ration kit. Not opened: APTDC taxis (Eenadu only). build_previews made 0 new share pictures (no Chrome)."
+  },
+  {
+   "window": "2026-12-21T11:05:00+05:30/2026-12-21T11:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 03:05 IST 21 Dec. Feeds 11:17 IST, 74/75 ok. add_repo not available; existing clone used. Published: Modi Winter Session remarks (Revoi/AIR 11:23), DRC Ebola 6,800 deaths (UN News + FMT + Telangana Today; was single-source last run). Duplicates: AgriGold bond check (18 Dec), APSRTC 2,386 Sankranti buses (20 Dec), Quantum Leap Day (preview 20 Dec; only same-day previews found, no report of unveiling yet), Vijayawada station water test (20 Dec), Hyderabad traffic curbs (20 Dec). Skipped: oocyte accused re-arrest (DC 23:44 / Hans 02:06, before lookback), TT strangers advisory (2022 article), Chinakuri count 36 (conflicts with earlier 50 toll card), BJP executive (only old pages), gold price (metals task), Telangana Today Ebola alone earlier. District searches (Nalgonda, Khammam, Vizag, Kurnool, Warangal, Nellore, Nizamabad) returned only old tag pages. Generated index.html/en/te/hi/sitemap.xml SSR changes not committed (outside allowed files)."
   }
  ],
  "seen": [
@@ -14427,6 +14427,41 @@
    "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/aptdc-taxis-to-be-introduced-soon-in-srisailam/1799/126232183",
    "d": "2026-12-21",
    "w": "2026-12-21T11:05"
+  },
+  {
+   "url": "https://english.revoi.in/pm-calls-upon-all-mps-to-conduct-meaningful-discussions-during-winter-session-of-parliament/",
+   "d": "2026-12-21",
+   "w": "p"
+  },
+  {
+   "url": "https://news.un.org/en/story/2026/12/1169037",
+   "d": "2026-12-21",
+   "w": "p"
+  },
+  {
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/21/who-warns-violence-hampers-drc-ebola-fight-as-deaths-hit-6-800",
+   "d": "2026-12-21",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/out-on-bail-sridhar-rearrested-shailima-gopi-to-likely-in-fir-2015904",
+   "d": "2026-12-21",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/oocyte-racket-sridhar-re-arrested-hours-after-securing-bail-1153875",
+   "d": "2026-12-21",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/attention-be-wary-of-strangers",
+   "d": "2026-12-21",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/science/india-s-first-10-qubit-quantum-chip-to-be-unveiled-in-vijayawada/story",
+   "d": "2026-12-21",
+   "w": "dup"
   }
  ]
 }
