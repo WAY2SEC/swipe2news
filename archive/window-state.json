@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-21T13:05:00+05:30",
+ "cutoff": "2026-12-21T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-18T11:05:00+05:30/2026-12-18T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 13,
-   "published": 12,
-   "late": 11,
-   "sensitive": 3,
-   "corrected": 0,
-   "duplicates": 7,
-   "skipped": 4,
-   "review": 1,
-   "gaps": "Lookback from 03:05 IST 18 Dec. Feeds 11:22 IST, 72/75 ok. add_repo not available; existing clone used. Published includes 1 update (Bengal mine toll 42, keeps its _sid). Single-source sensitive: Badvel school bus crash, 2 dead (Disha). Not opened/found: Deputy Lokayukta ruling, prisons staffing, RERA tribunal, Madakasira bears, The Hindu AP farmers, South Korea hacking, Tenkasi bird flu, Al Jazeera, Eenadu. Skipped: Nipah-toddy claim by MLAs (health claim), Gundlapochampally drive, Narayanpet horticulture and Coast Guard vessel (before lookback). Web-call limit of 100 reached; uncovered TG/AP events remain for the next run."
-  },
   {
    "window": "2026-12-18T11:35:00+05:30/2026-12-18T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 1,
    "gaps": "Lookback from 04:35 IST 21 Dec. Feeds 12:48 IST, 73/77 ok. add_repo not available; existing clone used. Published: Chennur (Mancherial) insurance murder, 2 arrested (AIR 10:15 + Telangana Today/TV9/HMTV 20 Dec). Duplicates: China MERS (20 Dec), ED ghee searches (19 Dec), Ecuador floods (card 12 deaths; new 19 figure conflicts with other tolls, not updated), Crimea bridge (20 Dec), egg racket 25 arrests (19 Dec). Skipped: Jagan birthday wishes (only 2025 pages found), APPSC Group 2 deadline tonight (only 12 Dec page found), TN-AP Krishna water (Oct page), Shyam Metalics (no page). Review: Sitharaman gold-loan auctions in Lok Sabha (Oneindia Telugu 12:37 single; similar 5 Dec statement). Not opened: Hindupur wife kills husband (HMTV single), AP Rs 17 lakh robbery (NDTV), AP HC Rs 2 lakh fine, Srisailam e-taxis. District searches (Nalgonda, Kakinada, Siddipet, Medak, Ongole, Prakasam, Nellore, Mancherial) returned tag/old pages. SSR index/sitemap changes not committed."
+  },
+  {
+   "window": "2026-12-21T13:05:00+05:30/2026-12-21T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 05:05 IST 21 Dec. Feeds 13:17 IST, 74/75 ok. add_repo not available; existing clone used. Published: Musk plans to hide engagement counts on X main feed (Tribune/ANI + IANS). Updated (chg, v2): TG Assembly card 1szmbfm -> BAC sets session till Dec 30, six sitting days (Andhra Jyothy, Oneindia Telugu, V6). Duplicates: Quantum Leap Day chip (still only previews; unveiling in 4:50 pm session), Avanigadda tipper crash (09:05 card). Skipped: AP fuel shortage Naidu directive (AIR page is from Apr 2026), Telangana police strangers' party warning (only a 2022 page found). Not opened: buffalo meat sold as mutton (only old H-FAST pages found), Payal Shankar women's quota (only older pages), AP 3-vehicle crash with 7-year-old (no page found). imagecheck: 172 pre-existing credits.json errors, none on new stories. SSR index/sitemap changes not committed."
   }
  ],
  "seen": [
@@ -14562,6 +14562,46 @@
    "url": "https://www.ap7am.com/en/116694/chandrababu-naidu-pawan-kalyan-greet-jagan-on-birthday",
    "d": "2026-12-21",
    "w": "p"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/business/no-more-engagement-metrics-on-x-musk-to-remove-likes-replies-quotes-reposts-from-main-feed",
+   "d": "2026-12-21",
+   "w": "2026-12-21T13:35"
+  },
+  {
+   "url": "https://ianslive.in/elon-musk-plans-to-remove-likes-replies-and-repost-counts-from-xs-main-feed--20261221114732",
+   "d": "2026-12-21",
+   "w": "2026-12-21T13:35"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/tg-assembly-sessions-december-30-suchi-1587823.html",
+   "d": "2026-12-21",
+   "w": "2026-12-21T13:35"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-assembly-until-december-30",
+   "d": "2026-12-21",
+   "w": "2026-12-21T13:35"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/telangana-assembly-sessions-to-continue-until-december-30-as-decision-in-bac-meeting-here-the-sched-520149.html",
+   "d": "2026-12-21",
+   "w": "2026-12-21T13:35"
+  },
+  {
+   "url": "https://www.businesstoday.in/india/story/indias-first-homegrown-quantum-chip-debuts-in-andhra-today-why-its-a-big-deal-574595-2026-12-21",
+   "d": "2026-12-21",
+   "w": "2026-12-21T13:35"
+  },
+  {
+   "url": "https://newsonair.gov.in/andhra-pradesh-to-showcase-indigenously-designed-quantum-chip-at-quantum-leap-day-event/",
+   "d": "2026-12-21",
+   "w": "2026-12-21T13:35"
+  },
+  {
+   "url": "https://newsonair.gov.in/andhra-pradesh-cm-n-chandrababu-naidu-directs-officials-and-oil-marketing-companies-to-restore-normalcy-in-state/",
+   "d": "2026-12-21",
+   "w": "2026-12-21T13:35"
   }
  ]
 }
