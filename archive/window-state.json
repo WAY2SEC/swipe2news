@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-21T20:05:00+05:30",
+ "cutoff": "2026-12-21T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-18T18:05:00+05:30/2026-12-18T18:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 19,
-   "published": 17,
-   "late": 13,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 10:05 IST 18 Dec. Feeds 18:27 IST, 73/75 ok. add_repo not available; existing clone used. The Hindu links (Jhanjavati, hazardous waste, Sribharat) not opened directly: facts read from KhanList and Matrix News copies. Keesara crash: HMTV read, Eenadu refused (robots) and confirmed by its headline only. Single source, not published: Campa Cola protest Kurnool, missing infant Mellacheruvu. Not found: EV tax waiver (NewsMeter), kidney sale (NDTV), Vande Bharat liquor, Hyderabad office market, Kurnool overseas jobs. No India or world story. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-18T18:35:00+05:30/2026-12-18T19:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 11:35 IST 21 Dec. Feeds 19:46 IST, 75/77 ok. add_repo not available; existing clone used. Published: CM orders EAGLE Force re-probe of 2017 Tollywood drugs case (NTV + Telugu Post + 10TV), Gachibowli son held for mother's murder (Telangana Today + Siasat + V6, no names), Allapalli son kills father (TV9 + HMTV + V6, late-found 11:44, no names; accused may be a minor). Duplicates: Medchal man in Russia (08:05 card), Chennur insurance murder (13:05 card). Skipped: Adilabad airport stream diversion (Siasat page dated 16 Nov), Prakasam Rs 763 cr highway (no article found). Drugs card artv set to logo (rotation gave missing-person scene). SSR index pages not committed."
+  },
+  {
+   "window": "2026-12-21T20:05:00+05:30/2026-12-21T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 3,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 12:05 IST 21 Dec. Feeds 20:12 IST, 76/77 ok. add_repo not available; existing clone used. Published: NCW 4-member panel on oocyte racket (South First + NewsMeter), Rajendranagar court life term for 3 murders (Siasat + Telangana Today, convict not named), Ben Stokes KKR captain (Telangana Today/IANS). Single source/not published: Kavitha Jala Rakshana campaign (UNI only read, ANI failed; party politics). Skipped: Kailasagiri luge (only Hans India 06:29 page read, before lookback; Hindu not fetched), Hanuman idol removal row (single source, religion), Lokesh TDP MPs (Hindu not fetched). Duplicates: Hyderabad Dec 23 water cut (19:35 card), egg racket 48 rescued (14:35 card). Not opened (fetch permission): The Hindu NCW + Lokesh, Siasat NCW. Picture artv set by hand: NCW card logo (rotation gave vaccination clinic), court card justice-scales. SSR index pages not committed."
   }
  ],
  "seen": [
@@ -15122,6 +15122,56 @@
    "url": "https://www.hmtvlive.com/telugu-news/khammam/man-murdered-by-son-over-daily-harassment-in-family-228241",
    "d": "21.12.2026",
    "w": "dup"
+  },
+  {
+   "url": "https://thesouthfirst.com/telangana/telangana-oocyte-racket-national-commission-for-women-steps-in-sets-up-inquiry-panel/",
+   "d": "2026-12-21",
+   "w": "2026-12-21T20:35:00+05:30"
+  },
+  {
+   "url": "https://newsmeter.in/nation/illegal-egg-donation-case-ncw-sets-up-4-member-panel-to-probe-racket-in-telangana-781742",
+   "d": "2026-12-21",
+   "w": "2026-12-21T20:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-egg-donation-racket-ncw-forms-inquiry-committee-3605610/",
+   "d": "2026-12-21",
+   "w": "2026-12-21T20:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/ncw-forms-inquiry-panel-to-probe-telangana-oocyte-racket/article71841072.ece",
+   "d": "2026-12-21",
+   "w": "2026-12-21T20:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-serial-killer-sentenced-to-life-for-three-murders-3605626/",
+   "d": "2026-12-21",
+   "w": "2026-12-21T20:35:00+05:30"
+  },
+  {
+   "url": "https://telanganatoday.com/man-convicted-in-murder-cases",
+   "d": "2026-12-21",
+   "w": "2026-12-21T20:35:00+05:30"
+  },
+  {
+   "url": "https://telanganatoday.com/kolkata-knight-riders-name-england-all-rounder-ben-stokes-their-new-captain",
+   "d": "2026-12-21",
+   "w": "2026-12-21T20:35:00+05:30"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/politics-telangana-kavitha-21ms13/284281",
+   "d": "2026-12-21",
+   "w": "2026-12-21T20:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/kailasagiri-set-for-major-makeover-with-new-features-1154017",
+   "d": "2026-12-21",
+   "w": "2026-12-21T20:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/lokesh-urges-tdp-mps-to-secure-maximum-central-assistance-for-andhra-pradesh/article71841629.ece",
+   "d": "2026-12-21",
+   "w": "2026-12-21T20:35:00+05:30"
   }
  ]
 }
