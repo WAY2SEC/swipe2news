@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-21.json
 
-**172 error(s), 4 warning(s)**
+**172 error(s), 5 warning(s)**
 
 ## Errors
 
@@ -183,6 +183,7 @@ Files: news.json, archive/2026-12-21.json
 
 - photo without verification status (imgver): ఫోన్‌పే, జీపేకు 30% గడువు
 - photo without verification status (imgver): ఆలేరులో రూ.15 కోట్ల పనులు
+- 21.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
 - 21.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
