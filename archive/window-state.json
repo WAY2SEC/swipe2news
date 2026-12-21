@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-21T10:05:00+05:30",
+ "cutoff": "2026-12-21T10:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-18T08:05:00+05:30/2026-12-18T08:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 26,
-   "published": 18,
-   "late": 18,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 2,
-   "gaps": "Lookback from 00:05 IST 18 Dec. Feeds 08:17 IST, 74/75 ok. Existing clone used. Not opened: The Hindu (5 pages), Siasat Leh quake, Guardian, US News, The Hill; not found in search: NIE Kuppam drones, Deputy Lokayukta, VFSTR missions. Single-source sensitive: Siddipet POCSO verdict, toddy/Nipah MLA (Hans). Review: US Chinese-car ban (CBS shows update time only), Simhachalam Pagal Pattu (HMTV event day unclear). Older than lookback: Krishna GVK hotel, Medchal villa theft, Kakinada-Japan, Lokesh meeting. build_previews also touched 17 Dec archive and index pages; reverted."
-  },
   {
    "window": "2026-12-18T08:35:00+05:30/2026-12-18T09:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 01:35 IST 21 Dec. Feeds 09:17 IST, 75/75 ok. add_repo not available; existing clone used (git fetch of main hung; ls-remote confirmed clone at origin HEAD). Duplicates: Medchal man in Russia drone strike (08:05 card), ASI Tirumala inscriptions (1 Dec), buffalo meat as mutton (Nizampet 20 Dec), Kazipet rail lines, AP ration kit. Skipped: TG Christmas school holidays (only 2024 pages), NCPCR social media draft (18 Dec), Hans Assembly/Nipah items (before lookback), Hormuz mines (Oct), Naidu fuel order (Apr), ILT20 final (minor world sports). Not opened: Kukatpally AI hall-ticket impersonation (Dailyhunt only), Hans ASHA welfare, APJAC CCS poll. Searches returned mostly old pages. Nothing published."
+  },
+  {
+   "window": "2026-12-21T10:05:00+05:30/2026-12-21T10:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 02:05 IST 21 Dec. Feeds 09:17 IST (over 1 h old), 75/75 ok; search fallback used. add_repo not available; existing clone used. Published from Siasat: Hyderabad 9.7 C (new readings, 09:54) and TTD Hyderabad temples Vaikuntha Ekadasi crowds (10:26). Duplicates: Quantum Leap Day preview (20 Dec), Nikhat gold (20 Dec), AP ration Rs 250 kit (19 Dec), Hormuz tankers (19 Dec), IVF/egg control room. Skipped: TG Christmas school holidays (only 2024 pages), Bigg Boss (entertainment), KCR statement (same as 20 Dec). District searches returned old pages only."
   }
  ],
  "seen": [
@@ -14355,6 +14355,21 @@
   },
   {
    "url": "https://www.thehansindia.com/news/cities/new-delhi/who-reports-7-nipah-cases-1153864",
+   "d": "2026-12-21",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/winter-grips-hyderabad-as-temperatures-dip-to-single-digits-3605145/",
+   "d": "2026-12-21",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/over-1-25-lakh-throng-hyderabads-ttd-temples-on-vaikuntha-ekadasi-3605170/",
+   "d": "2026-12-21",
+   "w": "published"
+  },
+  {
+   "url": "https://oneindia.com/hyderabad/christmas-holiday-alert-telangana-schools-to-stay-shut-for-three-days-4011709.html",
    "d": "2026-12-21",
    "w": "skipped"
   }
