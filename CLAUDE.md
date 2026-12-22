@@ -27,10 +27,10 @@ The Swipe2News News Card Design System is locked. No future feature, bug fix, la
 
 Owner rule: **whenever anyone newly installs the app, they see a tour of all options, one by one. Every new feature gets a tour step, and readers who already have the app are shown the new feature's step once.**
 
-- The tour is in `country.js` (`STEPS`, `TX`, `NEW_STEPS`), for India (`/`) and Nigeria (`/ng/`), in Telugu, English and Hindi.
+- The tour is in `country.js` (`STEPS`, `TTX`, `NEW_STEPS`), for India (`/`) and Nigeria (`/ng/`), in Telugu, English and Hindi.
 - New installs (after the welcome) see every step of their edition, in order: swipe · read · listen · save · text size · (Nigeria: sections) · WhatsApp · My Swipe · Today · menu · What changed?
 - **Every new reader-facing feature:**
-  1. Add a step to `STEPS` (id + on-screen selector) and to `TX` (te/en/hi; simple Telugu per TELUGU_EDITORIAL_STANDARD.md).
+  1. Add a step to `STEPS` (id + on-screen selector) and to `TTX` (te/en/hi; simple Telugu per TELUGU_EDITORIAL_STANDARD.md).
   2. Add its id to `NEW_STEPS`, so existing readers see that one step once (`s2n.tourSeen` remembers what each phone has seen).
 - A step whose part is not on screen is skipped, or (`centre`) shows an example inside the bubble. Never invent news for a tour.
 - To check: `?tour=all` shows the full tour again, `?tour=<id>` one step.

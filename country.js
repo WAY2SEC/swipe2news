@@ -117,6 +117,7 @@
       '#s2nTour.k0{background:linear-gradient(180deg,transparent 0,transparent 45%,rgba(20,4,17,.55) 100%)}' +
       '#s2nTour .th{position:fixed;border-radius:16px;box-shadow:0 0 0 9999px rgba(20,4,17,.72),0 0 0 3px #F5A23A,0 0 26px 6px rgba(245,162,58,.6);transition:all .3s ease}' +
       '#s2nTour .tw{position:fixed;font-size:44px;line-height:1;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5));transform:translate(-50%,0)}' +
+      '#s2nTour.k0.kv .tw{animation:tHv 2.2s ease-in-out infinite}@keyframes tHv{0%,15%{transform:translate(-50%,0);opacity:1}65%{transform:translate(-50%,-170px);opacity:1}66%,100%{transform:translate(-50%,0);opacity:0}}' +
       '#s2nTour.k0 .tw{animation:tHd 2.2s ease-in-out infinite}#s2nTour.k1 .tw,#s2nTour.k2 .tw{animation:tTap 1.3s ease-in-out infinite}' +
       '@keyframes tHd{0%,15%{transform:translate(-50%,0);opacity:1}65%{transform:translate(-190px,0);opacity:1}66%,100%{transform:translate(-50%,0);opacity:0}}' +
       '@keyframes tTap{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-10px)}}' +
@@ -245,11 +246,14 @@
        options' tours one by one"). Every step has an id. New installs see every step of their edition, in order. Readers who already had
        the app see, once, only the steps in NEW_STEPS they have not seen yet (s2n.tourSeen). RULE for every new feature: add its step here
        and put its id in NEW_STEPS – see CLAUDE.md "Tours". ?tour=all shows the full tour again, ?tour=<id> one step (for checking). ---- */
-    var NEW_STEPS = ['save', 'delta'];          /* newest features for readers who already had the app (save: 18 Dec, delta: 21 Dec 2026) */
-    var TX = {
+    var NEW_STEPS = ['save', 'delta', 'vswipe'];   /* vswipe: owner 22 Dec 2026 – swipe up = next, down = previous */          /* newest features for readers who already had the app (save: 18 Dec, delta: 21 Dec 2026) */
+    var TTX = {   /* tour texts – NOT "TX" (that name is the welcome texts above; reusing it emptied the welcome screen, 21–22 Dec 2026) */
       swipe: { te: ['స్వైప్ చేసి చూడండి', 'ఈ వార్తను ఎడమకు స్వైప్ చేయండి – తర్వాతి వార్త వస్తుంది. కుడికి స్వైప్ చేస్తే మునుపటి వార్త.'],
         en: ['Try a swipe', 'Swipe this story to the left – the next story comes. Swipe right to go back.'],
         hi: ['स्वाइप करके देखें', 'इस ख़बर को बाएँ स्वाइप करें – अगली ख़बर आएगी। दाएँ स्वाइप करें – पिछली ख़बर।'] },
+      vswipe: { te: ['పైకి స్వైప్ కూడా చేయొచ్చు', 'వార్తను కింది నుంచి పైకి స్వైప్ చేసినా తర్వాతి వార్త వస్తుంది. పై నుంచి కిందికి స్వైప్ చేస్తే మునుపటి వార్త.'],
+        en: ['Swipe up too', 'You can also swipe a story up (bottom to top) for the next one, and down (top to bottom) to go back.'],
+        hi: ['ऊपर भी स्वाइप करें', 'ख़बर को नीचे से ऊपर स्वाइप करें – अगली ख़बर आएगी। ऊपर से नीचे स्वाइप करें – पिछली ख़बर।'] },
       read: { te: ['చదవండి', 'ఒక్కో వార్త సుమారు 60 పదాల్లోనే. పూర్తి వివరాలు కావాలంటే ఈ ‘పూర్తి వార్త’ బటన్ నొక్కండి.'],
         en: ['Read', 'Every story in about 60 words. For all the details, tap this ‘' + (P === 'ng' ? 'Read original source' : 'Full story') + '’ button.'],
         hi: ['पढ़ें', 'हर ख़बर क़रीब 60 शब्दों में। पूरी जानकारी के लिए यह ‘पूरी ख़बर’ बटन दबाएँ।'] },
@@ -288,16 +292,16 @@
       return null; }
     /* tap: the reader can press the real button and the tour moves on. centre: no real part on screen → the bubble shows an example instead. */
     var STEPS = P === 'ng'
-      ? [{ id: 'swipe', sel: ['#card'] }, { id: 'read', sel: ['#card a.orig', '#card .srcbar'] }, { id: 'listen', sel: ['#card #say', '#say'], tap: 1 },
+      ? [{ id: 'swipe', sel: ['#card'] }, { id: 'vswipe', sel: ['#card'] }, { id: 'read', sel: ['#card a.orig', '#card .srcbar'] }, { id: 'listen', sel: ['#card #say', '#say'], tap: 1 },
          { id: 'save', sel: ['#card .meta .msv', '.meta .msv'], tap: 1 }, { id: 'size', sel: ['#card #aa', '#aa'] }, { id: 'tabs', sel: ['#tabs'] },
          { id: 'wa', sel: ['#dWa', '.dwa'] }, { id: 'mys', sel: ['#mysBtn'] }, { id: 'today', sel: ['#today'] }, { id: 'menu', sel: ['#menuBtn'] },
          { id: 'delta', sel: ['#card .s2nDP'], centre: 1 }]
-      : [{ id: 'swipe', sel: ['.story.s2n:not([hidden])'] }, { id: 'read', sel: ['.story.s2n:not([hidden]) .srcfull a.fn', '.story.s2n:not([hidden]) .srow'] },
+      : [{ id: 'swipe', sel: ['.story.s2n:not([hidden])'] }, { id: 'vswipe', sel: ['.story.s2n:not([hidden])'] }, { id: 'read', sel: ['.story.s2n:not([hidden]) .srcfull a.fn', '.story.s2n:not([hidden]) .srow'] },
          { id: 'listen', sel: ['.story.s2n:not([hidden]) .lis', '#listenBtn'], tap: 1 }, { id: 'save', sel: ['.story.s2n:not([hidden]) .sline .slsave', '.story .slsave'], tap: 1 },
          { id: 'size', sel: ['.story.s2n:not([hidden]) .tsz'] }, { id: 'wa', sel: ['.story.s2n:not([hidden]) .ca.wa', '.ca.wa.dact'] },
          { id: 'mys', sel: ['.story.s2n:not([hidden]) .dcw', '.dcw'] }, { id: 'today', sel: ['#homeBtn'] }, { id: 'menu', sel: ['#menuBtn'] },
          { id: 'delta', sel: ['.story.s2n:not([hidden]) .s2nDP'], centre: 1 }];
-    var TG = { card: STEPS[0].sel, save: STEPS[3].sel };
+    var TG = { card: STEPS[0].sel, save: STEPS.filter(function (x) { return x.id === 'save'; })[0].sel };
     function seenList() { try { var s = JSON.parse(ls.getItem('s2n.tourSeen') || '[]'); if (ls.getItem('s2n.tourSave') === '1' && s.indexOf('save') < 0) s.push('save'); return s; } catch (x) { return []; } }
     function markSeen(ids) { try { var s = seenList(); ids.forEach(function (i) { if (s.indexOf(i) < 0) s.push(i); }); ls.setItem('s2n.tourSeen', JSON.stringify(s)); if (ids.indexOf('save') >= 0) ls.setItem('s2n.tourSave', '1'); } catch (x) {} }
     function cardKey() { var c = vis(TG.card); if (!c) return ''; var h = c.querySelector('h1,h2'); return (h && h.textContent || '').slice(0, 60); }
@@ -305,7 +309,7 @@
     function tour(ids, fresh) {
       if (ids === undefined) { try { if (ls.getItem('s2n.tourPending') !== '1') return; } catch (x) { return; } }
       var L = prefLang() || (P === 'ng' ? 'en' : 'te'), u = UI[L] || UI.en;
-      var list = STEPS.filter(function (s) { return (!ids || ids.indexOf(s.id) >= 0) && TX[s.id] && (TX[s.id][L] || TX[s.id].en); });
+      var list = STEPS.filter(function (s) { return (!ids || ids.indexOf(s.id) >= 0) && TTX[s.id] && (TTX[s.id][L] || TTX[s.id].en); });
       if (!list.length) return;
       var N = list.length, k = 0, tries = 0, key0 = '', o, hole, bub, hand, tick = null, missSince = 0, done = false;
       var wait = setInterval(function () {   /* wait until the first real card is on screen (and no other window covers it) */
@@ -327,21 +331,21 @@
       function next() { if (k < N - 1) { k++; missSince = 0; draw(); } else close('done'); }
       function target() { return vis(st().sel); }
       function draw() {
-        var s = st(), t = TX[s.id][L] || TX[s.id].en, last = k >= N - 1, swipe = s.id === 'swipe' && !fresh;
+        var s = st(), t = TTX[s.id][L] || TTX[s.id].en, last = k >= N - 1, swipe = (s.id === 'swipe' || s.id === 'vswipe') && !fresh;
         var ex = s.id === 'delta' && !target() ? '<div style="margin:10px 0 2px;font-size:13px;opacity:.85">' + esc(u.ex) + '</div><span style="display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px 0 10px;border-radius:999px;border:1.5px solid #F5A23A;background:#4A0E3F;color:#FFFDF5;font-weight:800;font-size:13px">🔄 ' + esc(u.pill) + ' <i style="font-style:normal;background:#F5A23A;color:#4A0E3F;border-radius:999px;padding:2px 7px;font-size:11.5px">1</i></span>' : '';
         bub.innerHTML = '<div class="tt"><span>' + (fresh ? esc(u.nw) + (N > 1 ? ' · ' + (k + 1) + ' / ' + N : '') : esc(u.st) + ' ' + (k + 1) + ' / ' + N) + '</span><button type="button" class="tsk">' + esc(u.sk) + '</button></div>' +
           '<b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p>' + ex + '<div class="tf"><span class="dts">' + (N > 1 ? list.map(function (_, i) { return '<i' + (i === k ? ' class="on"' : '') + '></i>'; }).join('') : '') + '</span>' +
           (swipe ? '' : '<button type="button" class="nx">' + esc(last ? (fresh ? u.ok : u.end) : u.nx) + '</button>') + '</div>';
         bub.querySelector('.tsk').onclick = function () { close('skip'); }; var n = bub.querySelector('.nx'); if (n) n.onclick = next;
-        o.className = 'k' + (s.id === 'swipe' ? 0 : s.tap ? 2 : 1);
-        o.style.pointerEvents = s.id === 'swipe' || s.tap ? 'none' : 'auto';   /* other steps: the page waits, so a tap cannot open WhatsApp or a menu mid-tour */
+        o.className = 'k' + (s.id === 'swipe' || s.id === 'vswipe' ? (s.id === 'vswipe' ? '0 kv' : 0) : s.tap ? 2 : 1);
+        o.style.pointerEvents = s.id === 'swipe' || s.id === 'vswipe' || s.tap ? 'none' : 'auto';   /* other steps: the page waits, so a tap cannot open WhatsApp or a menu mid-tour */
         update();
       }
       function update() {
         if (!o || !o.parentNode) { clearInterval(tick); return; }
         var s = st();
-        if (s.id === 'swipe' && !fresh && key0 && cardKey() && cardKey() !== key0) {   /* the reader swiped a real card */
-          bub.innerHTML = '<b class="ok">' + esc(u.ok) + '</b>'; key0 = ''; setTimeout(next, 900); return; }
+        if ((s.id === 'swipe' || s.id === 'vswipe') && !fresh && key0 && cardKey() && cardKey() !== key0) {   /* the reader swiped a real card */
+          bub.innerHTML = '<b class="ok">' + esc(u.ok) + '</b>'; key0 = ''; setTimeout(function () { next(); key0 = cardKey(); }, 900); return; }
         var el = target(), r = el ? el.getBoundingClientRect() : null;
         if (!r) {
           hole.style.display = 'none'; hand.style.display = 'none';
@@ -349,13 +353,14 @@
           if (!missSince) missSince = Date.now(); else if (Date.now() - missSince > 1500) next();   /* this part is not on screen: skip the step */
           return; }
         missSince = 0; o.style.background = '';
-        var pad = s.id === 'swipe' ? 0 : 8;
-        hole.style.display = s.id === 'swipe' ? 'none' : 'block';
+        var pad = s.id === 'swipe' || s.id === 'vswipe' ? 0 : 8;
+        hole.style.display = s.id === 'swipe' || s.id === 'vswipe' ? 'none' : 'block';
         hole.style.left = (r.left - pad) + 'px'; hole.style.top = (r.top - pad) + 'px'; hole.style.width = (r.width + pad * 2) + 'px'; hole.style.height = (r.height + pad * 2) + 'px';
         hand.style.display = 'block';
         if (s.id === 'swipe') { hand.style.left = (r.left + r.width * .62) + 'px'; hand.style.top = (r.top + r.height * .45) + 'px'; }
+        if (s.id === 'vswipe') { hand.style.left = (r.left + r.width * .5) + 'px'; hand.style.top = (r.top + r.height * .62) + 'px'; }
         else { hand.style.left = (r.left + Math.min(r.width * .5, 60)) + 'px'; hand.style.top = (r.bottom + 2) + 'px'; }
-        var bh = bub.offsetHeight || 160, up = s.id === 'swipe' ? false : (r.top + r.height / 2 > innerHeight / 2);
+        var bh = bub.offsetHeight || 160, up = s.id === 'swipe' || s.id === 'vswipe' ? false : (r.top + r.height / 2 > innerHeight / 2);
         var top = s.id === 'swipe' ? innerHeight - bh - 110 : up ? Math.max(12, r.top - pad - bh - 16) : Math.min(innerHeight - bh - 12, r.bottom + pad + 54);
         bub.style.top = top + 'px';
       }
@@ -395,7 +400,7 @@
     }
     else if (chosen === P && q.get('country') !== 'pick') {
       /* readers who already had the app: once, only the new features they have not seen (NEW_STEPS); ?tour=all / ?tour=<id> for checking */
-      var tq = q.get('tour'), seen = seenList(), want = tq === 'all' ? STEPS.map(function (s) { return s.id; }) : tq && TX[tq] ? [tq] : NEW_STEPS.filter(function (id) { return seen.indexOf(id) < 0; });
+      var tq = q.get('tour'), seen = seenList(), want = tq === 'all' ? STEPS.map(function (s) { return s.id; }) : tq && TTX[tq] ? [tq] : NEW_STEPS.filter(function (id) { return seen.indexOf(id) < 0; });
       if (want.length) {
         var later2 = function () { setTimeout(function () { var w = 0, iv = setInterval(function () { w++; var busy = vis(['.lgsv:not([hidden])', '#s2nTour', '.lgtour:not([hidden])', '#ctySheet:not([hidden])', '#s2nDS', '#mysTour']); if (!busy && cardKey()) { clearInterval(iv); tour(want, tq !== 'all'); } else if (w > 480) clearInterval(iv); }, 250); }, 2500); };
         if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', later2); else later2(); } }

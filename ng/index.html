@@ -800,11 +800,11 @@ function swipe(c){ c.classList.add('top'); setTimeout(under,350);
   const move=(x,y,ev)=>{ if(!s0) return; const dx=x-s0.x, dy=y-s0.y, now=performance.now(); s0.hist.push([now,x,y]); while(s0.hist.length>2&&now-s0.hist[0][0]>120) s0.hist.shift();
     if(!s0.axis){ if(Math.hypot(dx,dy)<8) return; s0.axis=Math.abs(dx)>=Math.abs(dy)*0.9?'x':'y';
       if(s0.axis==='y'&&scroller(s0.el,dy)){ s0=null; return; }        // let the text scroll
-      s0.fwd=s0.axis==='x'?dx<0:dy>0;
+      s0.fwd=s0.axis==='x'?dx<0:dy<0;   // owner 22 Dec 2026: swipe UP = next, DOWN = previous
       if(s0.fwd) under(); else if(i>0){ st.insertAdjacentHTML('beforeend',ghostHTML(list[i-1])); s0.ghost=st.lastElementChild; fitCard(s0.ghost); throwT(s0.ghost,1,s0.axis); } }
     if(ev&&ev.cancelable) ev.preventDefault();
     const size=s0.axis==='x'?c.clientWidth:c.clientHeight, dist=s0.axis==='x'?dx:dy;
-    const f=Math.max(0,Math.min(1,(s0.fwd?(s0.axis==='x'?-dist:dist):(s0.axis==='x'?dist:-dist))/size));
+    const f=Math.max(0,Math.min(1,(s0.fwd?-dist:dist)/size));
     s0.p=s0.fwd?f:1-f; if(s0.fwd) throwT(c,s0.p,s0.axis); else if(s0.ghost) throwT(s0.ghost,s0.p,s0.axis); };
   const end=(x,y)=>{ if(!s0) return; const d=s0; s0=null; if(!d.axis) return;
     const dist=d.axis==='x'?x-d.x:y-d.y, h=d.hist[0], vel=(d.axis==='x'?x-h[1]:y-h[2])/Math.max(1,performance.now()-h[0]);
@@ -1110,6 +1110,6 @@ load(); loadJobs();
 (function(){ function fitH(){ try{ var h=(window.visualViewport&&visualViewport.height)||innerHeight; document.documentElement.style.setProperty('--appH',Math.round(h)+'px'); window.scrollTo(0,0); }catch(e){} }
   fitH(); addEventListener('resize',fitH); addEventListener('orientationchange',function(){setTimeout(fitH,300)}); addEventListener('pageshow',fitH);
   if(window.visualViewport) visualViewport.addEventListener('resize',fitH); setTimeout(fitH,500); setTimeout(fitH,1500); })();</script>
-<script src="/country.js?v=20261221" defer></script><script src="/delta.js?v=20261221" defer></script>
+<script src="/country.js?v=20261222" defer></script><script src="/delta.js?v=20261221" defer></script>
 </body>
 </html>

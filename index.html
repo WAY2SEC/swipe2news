@@ -3072,13 +3072,13 @@ feedEl.addEventListener('pointermove',e=>{
   if(!drag.axis){ if(Math.hypot(dx,dy)<7) return; drag.axis=Math.abs(dx)>=Math.abs(dy)*0.9?'x':'y'; try{feedEl.setPointerCapture(e.pointerId)}catch(_){}
     /* V1.0: a vertical drag on a long story scrolls its text first; at the top or bottom edge it turns the card as before */
     const sc=drag.sc; if(drag.axis==='y' && sc && sc.scrollHeight>sc.clientHeight+1 && (dy<0 ? sc.scrollTop+sc.clientHeight<sc.scrollHeight-1 : sc.scrollTop>0)){ drag.scroll=true; drag.st0=sc.scrollTop+dy; sc.scrollTop=drag.st0-dy; return; }
-    const fwd = drag.axis==='x' ? dx<0 : dy>0;
+    const fwd = drag.axis==='x' ? dx<0 : dy<0;   // owner 22 Dec 2026: swipe UP (bottom → top) = next, DOWN = previous
     const el = fwd ? cards[cur] : cards[cur-1];
     DR = el ? {el, fwd, axis:drag.axis, p: fwd?0:1} : null;
     if(DR && !fwd){ el.hidden=false; fitOnce(el); el.style.zIndex='3'; bend(el,1,drag.axis); } else if(DR){ el.style.zIndex='2'; const nx=cards[cur+1]; if(nx){ nx.hidden=false; fitOnce(nx); unbend(nx); nx.style.zIndex='1'; } } }
   if(!DR) return;
   const size=drag.axis==='x'?feedEl.clientWidth:feedEl.clientHeight, dist=drag.axis==='x'?dx:dy;
-  const frac=Math.max(0,Math.min(1,(DR.fwd?(drag.axis==='x'?-dist:dist):(drag.axis==='x'?dist:-dist))/size));
+  const frac=Math.max(0,Math.min(1,(DR.fwd?-dist:dist)/size));
   DR.p = DR.fwd ? frac : 1-frac;
   if(!dragRaf) dragRaf=requestAnimationFrame(()=>{ dragRaf=0; if(DR) bend(DR.el,DR.p,DR.axis); });
 });
@@ -3093,7 +3093,7 @@ function endDrag(e){
   const from=DR?DR.p:undefined;
   // the next page under the bent one was shown for the drag; go() takes over from here
   if(d.axis==='x') dx<0 ? go(cur+1,'left',from) : go(cur-1,'right',from);
-  else dy>0 ? go(cur+1,'down',from) : go(cur-1,'up',from);
+  else dy<0 ? go(cur+1,'up',from) : go(cur-1,'down',from);
   if(!busy && DR) snapBack(); // go() refused (first/last card)
 }
 feedEl.addEventListener('pointerup',endDrag);
@@ -5067,6 +5067,6 @@ setTimeout(alertInvite, 60000);
   document.addEventListener('click',e=>{ const g=e.target.closest('.gal'); if(!g) return; e.stopPropagation(); e.preventDefault(); const r=g.getBoundingClientRect(); step(g,(e.clientX-r.left)<r.width/3?-1:1); g._t=Date.now(); },true);
   setInterval(()=>{ document.querySelectorAll('.gal').forEach(g=>{ const r=g.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight||r.right<0||r.left>innerWidth) return; if(Date.now()-(g._t||0)<6000) return; step(g,1); }); },3000);
 })();
-</script><script src="/country.js?v=20261221" defer></script><script src="/delta.js?v=20261221" defer></script>
+</script><script src="/country.js?v=20261222" defer></script><script src="/delta.js?v=20261221" defer></script>
 </body>
 </html>
