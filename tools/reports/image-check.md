@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-22.json
 
-**172 error(s), 4 warning(s)**
+**172 error(s), 5 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,7 @@ Files: news.json, archive/2026-12-22.json
 
 ## Warnings
 
+- 22.12.2026: e/election-office used 2× (no similar picture left in the library – consider adding one)
 - 22.12.2026: e/school-classroom used 2× (no similar picture left in the library – consider adding one)
 - 22.12.2026: e/aircraft-at-gate used 2× (no similar picture left in the library – consider adding one)
 - 22.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
