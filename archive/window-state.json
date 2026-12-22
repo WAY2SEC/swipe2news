@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-22T17:05:00+05:30",
+ "cutoff": "2026-12-22T17:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-19T15:05:00+05:30/2026-12-19T15:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 19,
-   "published": 14,
-   "late": 10,
-   "sensitive": 6,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 07:05 IST 19 Dec. Feeds 15:16 IST, 74/75 ok. add_repo not available; existing clone used. 1 of the 14 updates an older card with same _sid (Khairatabad by-election). ED raids: The Times of India read only as an aggregator excerpt. Single source, not published: Owaisi on Rahul Gandhi (Disha). Not opened: Eenadu (23.41 lakh acres crop loss, Adilabad TB, Pedabondapalli elephants). Not found by search: TSPCB-UNEP, fish-scale plastic, Ippalapally wells, Moula Ali MMTS, KIYG archery day 2, Nipah sixth day. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-19T15:35:00+05:30/2026-12-19T16:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 08:35 IST. Feeds 16:44 IST, 75/77 ok. add_repo not loaded; existing clone used. Published: Telangana final SIR voter roll 2,70,18,911 general electors (Hans India 16:34 + NewsMeter Telugu 16:47 + Siasat 16:50; CEO C Sudharsan Reddy), AP free medicines list 708->757 (Hans India 16:11 + Deccan Chronicle 16:38, PTI; minister Satya Kumar Yadav). Skipped: AP final roll 3.78 cr (figures published 16-17 Dec, before lookback), DC TG SIR forecast (15 Dec). Not opened (Siasat fetch refused): railing collapse at shirt sale, 30+ injured (place unknown); Revanth 'no need to bring delimitation Bill again'. Left for next run (Google News only, not opened): Amrabad tiger in snare (HMTV/Disha), Vikarabad Ananthasagar leopard kills calf (HMTV), AP power demand 300 MU (Andhra Jyothy), Kodangal community kitchen (HMTV), Naidu 3,000 teachers (DC). District searches Khammam, Siddipet, Nizamabad, Nellore, Tirupati, Kakinada gave tag pages only. build_previews ok; SSR index/sitemap changes not committed."
+  },
+  {
+   "window": "2026-12-22T17:05:00+05:30/2026-12-22T17:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 11,
+   "published": 4,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 09:05 IST. Feeds 17:20 IST, 70/75 ok. add_repo not loaded; existing clone used. Published: IB special director Vinayak Apte (TG cadre IPS) dies, CM condoles (Siasat/PTI + DC); CM Revanth ₹6 cr for Olympic gold (DC + UNI + NTV); Naidu AI tutors from June 2027 + 3,000 teachers at Yemmiganur PTM (DC/PTI + Hans + AJ; preview card 13:05 was the schedule only); Iran blames US for Dhi Qar drone strike, 4 killed (AP/KSAT + Al Jazeera). Not opened (WebFetch refused typed URLs / Google News only): Lambasingi 15 dome retreats (The Hindu), APSRTC Bhogapuram airport buses (The Hindu), Jagan forest-recruitment allegation (Oneindia/Disha), Amaravati iconic buildings 2028 Rajya Sabha (AJ), Suryapet hospital cradles after baby sale (HMTV), Telangana REAT pre-launch sales (LiveLaw), Jaggampeta road accident (Sakshi, single). Left for next run. build_previews ok; SSR index/sitemap changes not committed."
   }
  ],
  "seen": [
@@ -11087,6 +11087,56 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/sir-about-27-cr-voters-to-find-their-names-in-final-list-2014210",
    "d": "2026-12-22",
    "w": "skip"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-ips-officer-vinayak-apte-passes-away-cm-mourns-loss-3606130/",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/revanth-reddy-expresses-grief-over-ips-officers-demise-2016383",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/revanth-reddy-announces-rs6-cr-reward-for-olympic-gold-medalists-2016423",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/sports/assembly-telangana-sports-cm/285896",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://ntvtelugu.com/telangana-news/revanth-reddy-olympic-gold-rs-6-crore-reward-sports-university-1047596.html",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-announces-recruitment-of-3000-teachers-ai-tutors-in-schools-2016416",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/education-goes-beyond-marks-ranks-and-certificates-cm-chandrababu-naidu-1154441",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/kurnool/ap-ai-tutor-2027-cm-chandrababu-naidu-mega-ptm-suchi-1588159.html",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ksat.com/news/world/2026/12/22/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
+   "d": "2026-12-22",
+   "w": "published"
   }
  ]
 }
