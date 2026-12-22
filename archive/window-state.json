@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-22T15:35:00+05:30",
+ "cutoff": "2026-12-22T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-19T13:35:00+05:30/2026-12-19T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 16,
-   "published": 14,
-   "late": 12,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 12,
-   "skipped": 4,
-   "review": 2,
-   "gaps": "Lookback from 05:35 IST 19 Dec. Feeds 13:54 IST, 77/77 ok. add_repo not available; existing clone used. 3 of the 14 are updates of older cards with same _sid (Naidu Jangareddygudem, Ongole, 3rd ODI). Single source: Konda Surekha meets CM (Disha), Seethampet gun (Andhra Jyothy). Review: ED ghee raids (TOI page not opened, time unknown), VIT-AP maths conference (no time on page). Not opened: The Hindu (Nipah sixth day, Chittoor farm year, Khammam archery), Telangana Today Bhadragiri Mart, Hyderabad Mail Uppal skywalk, France24. After window, for next run: BRICS Sherpas Jaipur (14:07, Tribune), Sircilla AIFTU, Razole ghat works, Makthal bridge, Streamax unit, Narsapur BJP. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-19T14:05:00+05:30/2026-12-19T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 07:05 IST. Feeds 15:24 IST, 74/75 ok. add_repo not loaded; existing clone used. Published: Kamareddy station ganja 3 youths held (ntnews 14:46 + Prabha + Disha + HMTV; HMTV says 3 kg vs 2.26 kg, noted), Narsipatnam 4 women 20 kg ganja (AajTak 12:16 + The Hindu 15:10), Gandepalli NH crash father dies (DC 13:55 + Sunday Guardian 13:49; victim not named), Nalgonda Rs 20 cr skill centre 1,071 trained (HMTV 09:22, single routine). Duplicates: AP final electoral roll 3.78 cr (cards 16/17/19 Dec, no new figures), AP pension centre share to bank (card 19 Dec), AP quantum chip (21 Dec). Skipped: China vs US chip curbs (only 10 Dec statement found), Musi canal leak fixed (Hans 04:00, before lookback). Not opened: Badvel commissioner suspension, Hyderabad Metro Phase-2 CS review, constable syllabus complaint, Kendriya Vidyalaya Bhadradri, TG assembly transgender bill (msn robots). District searches Nalgonda/Suryapet, Khammam/Bhadradri, Tirupati/Nellore/Chittoor, Visakhapatnam gave mostly tag pages. build_previews ok; generated index/sitemap SSR changes not committed."
+  },
+  {
+   "window": "2026-12-22T15:35:00+05:30/2026-12-22T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 07:35 IST. Feeds 15:45 IST, 77/77 ok. add_repo not loaded; existing clone used. Published: AP DSC-2 2,721 teacher posts (Andhra Jyothy 15:29, minister Narayana at Nellore PTM; single routine), Kadapa student IIT Madras Rs 2.25 cr IMC Quant offer (Mint 13:35 + CSR Journal + ITDC). Duplicates: KCR farmhouse survey (Siasat 12:53, card 21 Dec already has the 2-acre claim and minister denial; no confirmed change), sports minister Rs 224 cr (Olympics 2036 card), media office attack 2 more arrests (DC 21 Dec 22:55, card already says 6 held). Skipped: ED ghee search (Dec 19 event). Not opened: INCOIS ocean models (The Hindu original not reached; aggregator only). Before lookback: Kurnool CPI drought protest (00:13), APSRTC CCS polls (01:00), CM Vadlamudi visit (02:31), Revanth Events Now remarks (07:27). Zaheerabad corridor = old 2024 approval. build_previews ok; generated index/sitemap SSR changes not committed."
   }
  ],
  "seen": [
@@ -11002,6 +11002,36 @@
    "url": "https://www.thehansindia.com/news/cities/nalgonda-suryapet/musi-project-officials-plug-right-main-canal-leakage-1154405",
    "d": "2026-12-22",
    "w": "skip"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/nellore/ap-dsc-2721-teacher-posts-vvnp-1588181.html",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.livemint.com/news/india/iit-madras-placement-andhra-village-student-vedmanvit-reddy-lands-2-25-crore-job-offer-from-imc-quant-11797925458439.html",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/kcr-farmhouse-not-encroaching-govt-land-say-officials-govt-disputes-3605840/",
+   "d": "2026-12-22",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-focuses-on-sports-to-keep-youth-away-from-drugs-srihari-2016371",
+   "d": "2026-12-22",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/police-arrest-2-more-for-attack-on-telugu-news-channel-2016210",
+   "d": "2026-12-22",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/ed-probes-alleged-ghee-spice-adulteration-searches-12-locations-across-telugu-states",
+   "d": "2026-12-22",
+   "w": "skipped"
   }
  ]
 }
