@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-22T20:35:00+05:30",
+ "cutoff": "2026-12-22T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-19T18:35:00+05:30/2026-12-19T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 18,
-   "published": 14,
-   "late": 10,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 3,
-   "review": 1,
-   "gaps": "Lookback from 10:35 IST 19 Dec. Feeds 18:54 IST, 72/77 ok. add_repo not available; existing clone used. Single source, not published: Asifabad chairman v commissioner. Duplicates: NTR Mega PTM, Indian School of Energy, Lagisapalli clothes (merged). Skipped: Vijayawada Dalit roundtable (outside window), NH-65 sugarcane lorry (no details), Bengaluru-Mumbai sleeper (1 Nov). Not opened: The Hindu. Not found by search: Chittoor SSC plan, Sircilla RTC tour, Warehousing Corp ransomware. India-Sri Lanka 3rd ODI and India women-SA 2nd ODI still on; next run to carry results. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-19T19:05:00+05:30/2026-12-19T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 12:05 IST. Feeds 20:31 IST, 67/77 ok. add_repo not loaded; existing clone used. Published: Balapur ganja network 6 held (NewsMeter+Siasat+TT), CCMB African catfish genome (Deccan Herald+UNI). Skipped as old (2025 or before lookback): NewsMeter H-NEW hash oil (Dec 2025), HMWSSB 0.95% percolation (Dec 2025), TT drug transit hub (Aug 2025), Hans Nizamabad panchayat buildings (Dec 8), Sakshipost Jagan Pulivendula tour (Dec 2025), Hans CPI crop loss (Dec 21). Not opened (searches returned no article link): Hindu Anantapur gold recovery, AP tourism festivals Jan 2027, Handloom Expo Hyderabad, Amaravati ORR farmers, Lokesh school safety, Tiger Explorer (Pioneer), Biodiversity Board revenue. Feed items Maharashtra shirt-sale railing collapse (other state) skipped. 8 district searches returned only tag pages. build_previews ok; SSR index/sitemap changes not committed."
+  },
+  {
+   "window": "2026-12-22T20:35:00+05:30/2026-12-22T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 3,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 12:35 IST. Feeds 20:49 IST, 76/77 ok. add_repo not loaded; existing clone used. Published: Asifabad RTC bus hits bike, 1 dead (TT+INDToday, earlier single-source skip now cross-checked), KIYG closes – Telangana 52 medals 10th (TT+RevSportz), tiger Explorer in Amrabad (Pioneer), India urges Bangladesh calm (Dhaka Tribune+Pioneer+NationPress). Skipped: Naidu SAIL L.Kota Dec 23 (DC article 17 Dec, old), Kollam bird flu (other state). Not opened: Anantapur ₹35 lakh gold recovery, Jagan Pulivendula tour, Kurnool B-Camp mid-day meal, Amrabad tiger snare (Hyd Mail), Jimmy Lai – searches gave no matching article. ANI KIYG page refused. build_previews ok; SSR index/sitemap changes not committed."
   }
  ],
  "seen": [
@@ -11400,6 +11400,51 @@
   },
   {
    "url": "https://www.siasat.com/14-shirts-sales-ends-in-railing-collapse-over-30-injured-3606081/",
+   "d": "2026-12-22",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/one-killed-wife-injured-in-bus-bike-crash",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://indtoday.com/asifabad-rtc-bus-accident-kills-man-injures-wife/",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-bag-52-medals-at-khelo-india-youth-games-finish-10th-in-standings",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://revsportz.in/maharashtra-crowned-champions-as-kiyg-2026-comes-to-a-close-in-telangana/",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://dailypioneer.com/telangana/tiger-explorer-travels-over-2000-km-across-four-states-reaches-telangana-forests",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/428283/india-calls-for-calm-says-hasina-travel-papers-up",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://dailypioneer.com/world/india-urges-bangladesh-to-avoid-violence-as-unrest-escalates-over-hasinas-return",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nationpress.com/national/india-urges-calm-as-bangladesh-unrest-turns-deadly",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/naidu-to-lay-foundation-stone-for-sail-expansion-in-l-kota-on-dec-23-2014950",
    "d": "2026-12-22",
    "w": "skipped"
   }
