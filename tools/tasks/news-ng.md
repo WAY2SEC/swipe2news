@@ -99,3 +99,6 @@ worked (from status.json).
 
 ## Never a wrong photo (owner, 18 Dec 2026 – top rule)
 Use a photo only when it is the exact person, place or event of this story. If there is any doubt, set pic "logo": the app then shows our topic line-art drawing (or the logo banner). Never use a photo of a different person, a different place, a different incident or an old event. A wrong picture is worse than no picture.
+
+## Official press photos (owner, 22 Dec 2026)
+For official stories, a photo from the official press-release page itself may be used: statehouse.gov.ng, nigeria.gov.ng, fmino.gov.ng, lagosstate.gov.ng, inecnigeria.org (list: ALLOW in tools/press_photos.py). Add "pressimg" (direct image link on that site), "pressurl" (the release page) and "pressby" (e.g. "State House"). Only a photo of THIS event. The "Official press photos" workflow attaches it (pic "press-…", credit "<pressby> (press photo)"). Never photos from news sites or social media.

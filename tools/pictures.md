@@ -344,3 +344,6 @@ Use ONLY when the story is about that one party's own action (joins, quits, wins
 - These are our own vector drawings (not AI, not photos), labelled "చిత్రణ / Illustration / चित्रण". Never use them to suggest a real event photo.
 
 - Nigeria (18 Dec 2026): same rule in ng/index.html (`lineNG`, English topic list incl. oil, naira, football, security shield); label "Illustration"; about 1 in 4 no-photo cards keep the banner.
+
+## Official press photos (owner, 22 Dec 2026)
+Policy level 2. Newsrooms add "pressimg"/"pressurl"/"pressby" from an official government press-release page; tools/press_photos.py (workflow "Official press photos") downloads only from the ALLOW list, crops 3:2 and sets the credit "<pressby> (press photo)". News websites and social reposts are never used, credit or no credit.

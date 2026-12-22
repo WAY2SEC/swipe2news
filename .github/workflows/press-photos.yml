@@ -1,0 +1,38 @@
+name: Official press photos
+# Owner 22 Dec 2026: stories may carry "pressimg"/"pressurl"/"pressby" – a photo from an OFFICIAL government press-release page.
+# tools/press_photos.py downloads it (official sites only), crops 3:2 and attaches it with the credit "<pressby> (press photo)",
+# then the link-preview cards are rebuilt. Never takes photos from news outlets or social media.
+on:
+  push:
+    branches: [main]
+    paths: ['news.json', 'editions/ng/news.json']
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: press-photos, cancel-in-progress: false }
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - name: Fetch official press photos
+        id: f
+        run: |
+          python3 tools/press_photos.py | tee /tmp/p.log
+          if grep -q "^attached in" /tmp/p.log; then echo "in=1" >> $GITHUB_OUTPUT; fi
+          if grep -q "^attached ng" /tmp/p.log; then echo "ng=1" >> $GITHUB_OUTPUT; fi
+      - name: Rebuild India preview cards
+        if: steps.f.outputs.in == '1'
+        run: |
+          pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+          timeout 900 python3 tools/build_previews.py || true
+      - name: Rebuild Nigeria preview cards
+        if: steps.f.outputs.ng == '1'
+        run: python3 tools/ng/build_previews_ng.py || true
+      - name: Save
+        run: |
+          git config user.name "Swipe2News Bot"; git config user.email news-bot@swipe2news.invalid
+          git add -A news.json archive editions/ng/news.json photos/press art/ng cards s ng/s ng/cards sitemap.xml web 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Official press photos $(TZ=Asia/Kolkata date '+%F %H:%M') IST"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*7)); done; exit 1

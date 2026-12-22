@@ -11,7 +11,8 @@ on:
     paths-ignore: ['push/**', 'tools/reports/**', '.github/workflows/**', 'android/**']
   workflow_run:
     workflows: ['Check news before readers see it', 'Daily Morning Briefing card', 'Nigeria football', 'Nigeria jobs',
-                'Newsreader voice', 'Nigeria link previews', 'Correct or withdraw a story', 'SwipeDelta history']
+                'Newsreader voice', 'Nigeria link previews', 'Correct or withdraw a story', 'SwipeDelta history',
+                'Official press photos']
     types: [completed]
   workflow_dispatch:
 permissions:
