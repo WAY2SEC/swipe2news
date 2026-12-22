@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-22T11:35:00+05:30",
+ "cutoff": "2026-12-22T12:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-19T09:35:00+05:30/2026-12-19T10:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 27,
-   "published": 16,
-   "late": 12,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 8,
-   "skipped": 1,
-   "review": 2,
-   "gaps": "Lookback from 01:35 IST 19 Dec. Feeds 09:46 IST, 75/77 ok. add_repo not available; existing clone used. Single source, not published: Yellareddy MLA on Indiramma collections (Disha), Gudur station robbery (second outlet New Indian Express not linkable). Review: Nvidia/Huang (Reuters copy without time zone). Not opened: Moula Ali MMTS (The Hindu), BBC and Al Jazeera Chile pages, ANI Sajjala, Eenadu pages. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-19T10:05:00+05:30/2026-12-19T10:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 11:05-11:35, lookback from 03:05 IST 22 Dec. Feeds 11:12 IST, 77/77 ok. add_repo not available; existing clone used. Published: Rajendranagar 9.5C IMD (NewsMeter), Gouravelli SEIAA clearance (NewsBytes Telugu), Asifabad 17 drunk drivers jailed (HMTV). Skipped: Streamax/Resolute Fab City unit (UNI 18 Dec, pre-lookback), warmer Dec nights (DC 18 Dec), TTD March quota schedule (official release 12 Dec; News18 11:05 follow-up not opened), Siasat 16 areas cold (unofficial readings, same event as IMD card). Not opened (fetch permission refused): Siasat villa developer bar, Siasat HC Bangladeshi deportation, Telangana Today Yusufpet leopard attack. Not found in search: 6-lane flyover works (TV9), Hyderabad cable project +Rs 1,705 cr (NewsBytes), TTD Vaikuntha CCTV clarification, AP Jerusalem aid, Adilabad warm winter (NIE)."
+  },
+  {
+   "window": "2026-12-22T11:35:00+05:30/2026-12-22T12:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Window 11:35-12:05, lookback from 03:35 IST 22 Dec. Feeds 11:48 IST, 75/77 ok. add_repo not loaded; existing clone used. Published: Yusufpet (Medak) leopard attack, 2 injured (Telangana Today 10:53 + Deccan Chronicle + IND Today, victims not named). Duplicates: TG Assembly till Dec 30 (V6, Dec 21 card), Hans cold spell/fog 09:28 (same cold-wave event as Rajendranagar IMD card). Skipped as pre-lookback: HMWSSB 200-day El Nino plan (Siasat/DC/Hans 15-16 Dec), Srihari Olympics goal (DC/Hans 18-19 Dec), DC KIYG football quarterfinal (18 Dec), AP tur dal Rs 100 (Nov). Not found in search: Mee Bhoomi portal restore order (Eenadu only), AP Jaladhara phase 2, Akshaya KIYG bronze (Sakshi), TG boys football bronze (DC), Tirumala Dec hundi record, Kim nuclear 2027 (Siasat), Nellore lorry fishermen injured (DC)."
   }
  ],
  "seen": [
@@ -10697,6 +10697,41 @@
    "url": "https://www.siasat.com/hyderabad-winter-16-areas-shiver-this-morning-as-temperatures-drop-3605787/",
    "d": "2026-12-22",
    "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/leopard-attacks-two-in-yusufpet",
+   "d": "2026-12-22",
+   "w": "eligible"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/two-injured-in-leopard-attack-in-medak-district-2016355",
+   "d": "2026-12-22",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://indtoday.com/leopard-attacks-two-villagers-in-medaks-yusufpet/",
+   "d": "2026-12-22",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-assembly-sessions-scheduled-until-december-30",
+   "d": "2026-12-22",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/cold-spell-brings-fog-to-ap-telangana-states-1154365",
+   "d": "2026-12-22",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/next-200-days-crucial-for-hyderabad-drinking-water-supply-3602037/",
+   "d": "2026-12-22",
+   "w": "skipped"
+  },
+  {
+   "url": "https://deccanchronicle.com/southern-states/telangana/sports-minister-says-holding-olympics-in-telangana-state-governments-goal-2015317",
+   "d": "2026-12-22",
+   "w": "skipped"
   }
  ]
 }
