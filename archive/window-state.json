@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-22T18:05:00+05:30",
+ "cutoff": "2026-12-22T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-19T16:05:00+05:30/2026-12-19T16:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 17,
-   "published": 14,
-   "late": 11,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 6,
-   "review": 1,
-   "gaps": "Lookback from 08:05 IST 19 Dec. Feeds 16:17 IST, 75/75 ok. add_repo not available; existing clone used. Not opened: The Hindu (Chittoor crops, KITS Warangal), Sakshi Education (police age limit), Eenadu, ANI. Single source, not published: Sircilla BRS-Congress clash, Tadwai MLA on Indiramma collections. Not found by search: Gudur station theft, Hyderabad lakes tourism, RDO elderly couple. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-19T16:35:00+05:30/2026-12-19T17:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 09:35 IST. Feeds 17:48 IST. add_repo not loaded; existing clone used. Published: SCR cancels 14 daily trains Dec 26-28 (Pioneer, SCR PR 664); Kodangal HKMCF kitchen 72,056 students (Telangana Today + DC); Lambasingi 15 dome rooms opened by Durgesh (The Hindu via aggregator + Andhra Prabha, cost differs 6.30 vs 7.5 cr); APSRTC Bhogapuram airport buses (The Hindu); German ~EUR30m grant for Pudimadaka green hydrogen (SolarQuarter). Duplicates: US Congress AI chip bill (House card 21 Dec), Naidu Quantum Valley logo (21 Dec quantum chip card). Skipped: Asifabad bus crash (single source opened none), Sadasivapet ACB, Anantapur chain-snatching gang, Centre-Meta summons (search gave only older July items). Left for next run: BJP MLA ACDP funds, Harish Rao vs Rahul, JNTU-TriQuanta, Hindupur murder, Chevella phones recovered. build_previews ok; SSR index/sitemap changes not committed."
+  },
+  {
+   "window": "2026-12-22T18:05:00+05:30/2026-12-22T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 10:05 IST. Feeds 18:19 IST, 74/75 ok. add_repo not loaded; existing clone used. Published: TG panchayats Rs 576.58 cr unspent 15th FC funds, Nizamabad top (NewsMeter 17:50 + Hindudayashankar 16:23, Lok Sabha written reply). Skipped: Sadasivpet sub-registrar ACB arrest (single source NewsMeter, sensitive), Kavya Maran sports board (CricTracker article is Aug 2025), gold worst year (Nation 10 Dec, old). Searches for wheat acreage, Hormuz ships, Australia cyber attack, graduate enrolment, KIYG closing, Chevella phones, NTR baby kits, AP power demand, SEBI FPI rules gave only older items. build_previews ok; SSR index/sitemap changes not committed."
   }
  ],
  "seen": [
@@ -11177,6 +11177,26 @@
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "d": "2026-12-22",
    "w": "duplicate"
+  },
+  {
+   "url": "https://newsmeter.in/data-stories/rs-576-crore-in-village-funds-remains-unused-across-telangana-nizamabad-tops-the-list-781822",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/crime/rs-10-lakh-bribe-to-register-10-plots-telangana-acb-arrests-sadasivpet-sub-registrar-781827",
+   "d": "2026-12-22",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.crictracker.com/cricket-news/srh-ceo-kavya-maran-appointed-as-member-of-telangana-sports-governance-body/",
+   "d": "2026-12-22",
+   "w": "skipped"
+  },
+  {
+   "url": "https://nationthailand.com/business/economy/40074491",
+   "d": "2026-12-22",
+   "w": "skipped"
   }
  ]
 }
