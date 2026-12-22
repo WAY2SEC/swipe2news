@@ -12,6 +12,10 @@ on:
       en:    { description: "English line", required: true }
       url:   { description: "Link to open", required: true, default: "https://swipe2news.com/?stories=1" }
       image: { description: "Picture (optional): full https link to a JPG/PNG on swipe2news.com, about 2:1 (e.g. 1440x720)", required: false, default: "" }
+      hi:    { description: "Hindi line (optional). If given, each reader gets ONE alert in their own language (te / en / hi)", required: false, default: "" }
+      title_en: { description: "English title (optional, with per-language alerts)", required: false, default: "" }
+      title_hi: { description: "Hindi title (optional, with per-language alerts)", required: false, default: "" }
+      send_after: { description: "Send later (optional), e.g. 2026-12-23 09:00:00 GMT+0530", required: false, default: "" }
 
 jobs:
   send:
@@ -25,30 +29,38 @@ jobs:
           EN: ${{ inputs.en }}
           URL: ${{ inputs.url }}
           IMG: ${{ inputs.image }}
+          HI: ${{ inputs.hi }}
+          TEN: ${{ inputs.title_en }}
+          THI: ${{ inputs.title_hi }}
+          LATER: ${{ inputs.send_after }}
         shell: python
         run: |
           import json, os, sys, urllib.request, urllib.error
-          body = {
-              "app_id": "4f354e28-c33a-4836-8a3a-f25d58b2ba49",
-              "filters": [
-                  {"field": "tag", "key": "edition", "relation": "not_exists"},
-                  {"operator": "OR"},
-                  {"field": "tag", "key": "edition", "relation": "=", "value": "in"},
-              ],
-              "headings": {"en": os.environ["T"]},
-              "contents": {"en": os.environ["TE"] + "\n" + os.environ["EN"]},
-              "url": os.environ["URL"],
-              "ttl": 43200,
-          }
-          img = os.environ.get("IMG", "").strip()
-          if img:  # big picture in the alert: Chrome/web, Android app and iPhone
-              body.update({"chrome_web_image": img, "big_picture": img, "ios_attachments": {"pic": img}})
-          req = urllib.request.Request("https://api.onesignal.com/notifications",
-              data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
-              headers={"Authorization": "Key " + os.environ["ONESIGNAL_REST_KEY"], "Content-Type": "application/json; charset=utf-8"},
-              method="POST")
-          try:
-              with urllib.request.urlopen(req) as r:
-                  print(r.status, r.read().decode())
-          except urllib.error.HTTPError as e:
-              print("OneSignal returned", e.code, e.read().decode()); sys.exit(1)
+          E = os.environ
+          IND = lambda extra: extra + [{"field": "tag", "key": "edition", "relation": "not_exists"}, {"operator": "OR"}] + extra + [{"field": "tag", "key": "edition", "relation": "=", "value": "in"}]
+          if E.get("HI", "").strip():   # one alert per reader, in the language they chose (tag "lang"; no tag = Telugu)
+              jobs = [
+                  (E["T"], E["TE"], [{"field": "tag", "key": "lang", "relation": "!=", "value": "en"}, {"field": "tag", "key": "lang", "relation": "!=", "value": "hi"}]),
+                  (E.get("TEN") or E["T"], E["EN"], [{"field": "tag", "key": "lang", "relation": "=", "value": "en"}]),
+                  (E.get("THI") or E["T"], E["HI"], [{"field": "tag", "key": "lang", "relation": "=", "value": "hi"}]),
+              ]
+          else:
+              jobs = [(E["T"], E["TE"] + "\n" + E["EN"], [])]
+          bad = 0
+          for title, text, lf in jobs:
+              body = {"app_id": "4f354e28-c33a-4836-8a3a-f25d58b2ba49", "filters": IND(lf),
+                      "headings": {"en": title}, "contents": {"en": text}, "url": E["URL"], "ttl": 43200}
+              img = E.get("IMG", "").strip()
+              if img:  # big picture in the alert: Chrome/web, Android app and iPhone
+                  body.update({"chrome_web_image": img, "big_picture": img, "ios_attachments": {"pic": img}})
+              if E.get("LATER", "").strip(): body["send_after"] = E["LATER"].strip()
+              req = urllib.request.Request("https://api.onesignal.com/notifications",
+                  data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+                  headers={"Authorization": "Key " + E["ONESIGNAL_REST_KEY"], "Content-Type": "application/json; charset=utf-8"},
+                  method="POST")
+              try:
+                  with urllib.request.urlopen(req) as r:
+                      print(r.status, r.read().decode())
+              except urllib.error.HTTPError as e:
+                  print("OneSignal returned", e.code, e.read().decode()); bad = 1
+          sys.exit(bad)
