@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-22T07:05:00+05:30",
+ "cutoff": "2026-12-22T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-18T22:05:00+05:30/2026-12-18T23:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 16,
-   "published": 8,
-   "late": 6,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 4,
-   "review": 1,
-   "gaps": "Lookback from 14:05 IST 18 Dec. Feeds 22:17 IST, 74/75 ok. add_repo not available; existing clone used. The Hindu links refused (permission unanswered), NOT in seen: HC on Chief Secretary, Annamayya 564 phones, low pressure area, Tirupati wildlife vets training, Yendada Rythu Bazaar, Jiyaguda abattoir, Polavaram-Banakacherla budget plea, Horsley Hills. Single source, not published: MGNREGA workdays claim (Razole), YSRCP visit on school bus crash. Review: Assembly security from Dec 21 (no established outlet opened). No India or world story. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-18T23:05:00+05:30/2026-12-19T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 06:05-07:05, lookback from 22:05 IST 21 Dec. Feeds branch last built 05:16 IST (older than 1 h; feeds workflow runs fine, last success 23:46 UTC) - used list plus search fallback. add_repo not available; existing clone used. Search index returned no in-window article pages (TG/AP/India/world + district searches). Duplicates: Sirpur(U) 8.7C (20 Dec), Khelo India TG medals (19 Dec), Mega PTM (20 Dec), UN caretaker Pollard (19 Dec card; Outlook 'appointed' page dated 19 Dec, no verified formal decision). Skipped as old: ChatGPT India users (Feb/Nov pages), AC/TV price rise (2025 pages), Singareni Day Dec 23 (17 Dec). Not opened (no search hit): Chandanavally 9.1C, 631 AEE letters, Vizag water cut, AP teen pregnancies, TG team Maharashtra egg model, Raah-e-Rahmat, APSPDCL SC/ST solar, Kurnool drought, Ramchander Rao BJP solo (political, single source)."
+  },
+  {
+   "window": "2026-12-22T07:05:00+05:30/2026-12-22T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Window 07:05-08:05, lookback from 23:05 IST 21 Dec. Feeds 07:24 IST but only 11/75 ok (Google News outlet/district feeds HTTP 503). add_repo not available; existing clone used. Feed URLs not from a search are refused by fetch. Published: Vizag 2-day water cut (Hans India). Updated with chg: US House passes AI chip bills 331-0 (AJ+Axios) on China chip card 1qvvmlx. Duplicates: AP SI/constable dates, Oasis ART, gaming zone fire, CLAT, UN caretaker Pollard. Skipped: Hyderabad water cut 'Dec 22' (Jagran, conflicts with TT Dec 23 card), Hello Vizag Mindi cut (no pub time), world single-source items (max 2 world). Not opened: Raah-e-Rahmat (Hindu), GMRIT-BSNL (Hindu), KTR music festival (Hindu, political single source), Saddam Haftar (AJ/F24), North Korea nuclear (AJ). 8 district searches yielded nothing new."
   }
  ],
  "seen": [
@@ -10455,6 +10455,31 @@
   },
   {
    "url": "https://www.lokmattimes.com/national/andhra-fishermen-compete-in-boat-race-for-fishing-limits-in-konaseema/amp",
+   "d": "2026-12-22",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/visakhapatnam-temporary-water-supply-disruption-due-to-repair-works-1154256",
+   "d": "2026-12-22",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+   "d": "2026-12-22",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+   "d": "2026-12-22",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.hellovizag.in/water-supply-alert-in-vizag-several-west-zone-areas-to-face-disruption-on-december-21-and-22",
+   "d": "2026-12-22",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thedailyjagran.com/india/news/hyderabad-water-supply-cut-on-dec-22-hmwssb-announces-10-hour-disruption-on-tuesday-check-affected-areas-10340804",
    "d": "2026-12-22",
    "w": "skipped"
   }
