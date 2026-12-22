@@ -43,7 +43,7 @@ main{flex:1;position:relative;overflow:hidden;padding:4px 10px 0}
 .card{position:absolute;inset:4px 10px 0;display:flex;flex-direction:column;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 6px 24px rgba(46,8,39,.12);touch-action:pan-y;transition:transform .28s ease,opacity .28s ease}
 .pic{position:relative;flex:0 0 37%;min-height:150px;background:var(--plum);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .pic .mark{width:78px;height:78px;border-radius:20px;box-shadow:0 0 0 2px rgba(255,253,245,.55)}
-.pic .dot{position:absolute;right:14px;bottom:14px;width:22px;height:22px;border-radius:6px;background:url(/art/logo.svg) center/cover;opacity:.9}
+.pic .dot{position:absolute;z-index:3;right:12px;bottom:12px;display:flex;align-items:center;gap:6px;padding:3px 11px 3px 3px;background:rgba(46,8,39,.88);border:1.5px solid #F5A23A;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.35);font:800 13px/1 Outfit,sans-serif;color:#FFFDF5;white-space:nowrap;pointer-events:none}/* owner 22 Dec 2026 (Option A): name + logo on the picture, so every screenshot carries Swipe2News */.pic .dot img{width:22px;height:22px;border-radius:6px}.pic .dot i{font-style:normal;color:#F5A23A;margin-left:-6px}
 .pic .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
 .pic.lg{background:#FFFDF5}.pic.lg .ph{object-fit:contain;padding:10px 0 34px}.pic.lg .num b{color:var(--plum)}.pic.lg .num span{color:var(--ink)}
 .pic .shade{position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(transparent,rgba(46,8,39,.85))}
@@ -667,7 +667,7 @@ function card(s){
   const own=s.pic&&s.pic!=='logo', LK=own?'':artNG(s), LN=(own||LK)?'':lineNG(s), PIC=own?'/art/ng/'+esc(s.pic):(LK?'/art/ng/lib/'+LK:(LN?'/art/l/'+LN:'')), CR=LN?'Illustration':own?s.cr:(LK?(LIB_AI.has(LK)?'AI Illustration':LIB_LOGO.has(LK)?'':(LIB_REP.has(LK)?'Representative image':'File photo')+(LIB_CR[LK]?' · '+LIB_CR[LK]:'')):''); // EDITORIAL_IMAGE_POLICY: generic scenes say Representative image
   return `<article class="card" id="card">
     <div class="pic has${PIC&&LIB_LOGO.has(LK)?' lg':''}">${PIC?`<picture><source srcset="${PIC}.webp" type="image/webp"><img class="ph" src="${PIC}.jpg" alt=""></picture>${LIB_LOGO.has(LK)?'':'<i class="shade"></i>'}${CR?`<span class="cr">${esc(CR)}</span>`:''}`:'<picture><source srcset="/art/logo-card.webp" type="image/webp"><img class="ph" src="/art/logo-card.jpg" alt="Swipe2News"></picture>'}
-      <i class="dot"></i></div>
+      <span class="dot"><img src="/art/logo.svg" alt="">swipe2news<i>.</i></span></div>
     <div class="body">
       <div class="ctl"><span>🕒 ${mins} min read</span><span class="sp"></span><button type="button" id="aa" aria-label="Text size">aA</button><button type="button" id="say" aria-pressed="false">▷ Listen</button><a class="rep" href="mailto:swipe2news@gmail.com?subject=${encodeURIComponent('Report – Nigeria story '+id)}&body=${encodeURIComponent('Story: '+s.h+'\n'+share+'\n\nWhat is wrong:\n')}" data-act aria-label="Report a problem with this story" title="Report a problem">⚑</a></div>
       <h1>${esc(s.h)}</h1>

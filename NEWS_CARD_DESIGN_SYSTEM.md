@@ -77,7 +77,7 @@ The top row, headline, body and source line share the same left edge. No extra e
   - no politician photos or party logos
   - logo card when there is no picture
   - the "AI-made picture" label wherever an AI picture is shown
-  - small app mark bottom-right
+  - app name + logo bottom-right on the picture: a small plum pill with the logo and "swipe2news." (owner approved Option A, 22 Dec 2026, so every screenshot carries Swipe2News). The picture label wraps before the pill, never under it. Same pill in the Nigeria app.
 
 ## 6. Screens
 

@@ -842,7 +842,7 @@ html.rdr #feed:has(>.ssr)::after{content:'Know More. Scroll Less.';position:abso
 .s2n .bmark img{width:22px;height:22px;border-radius:6px;box-shadow:none}
 .s2n .bmark i{margin-left:-5px}
 /* 14 Nov 2026: one big logo in the header only; on the story picture just a small corner watermark */
-.s2n .bmark{top:auto!important;bottom:8px!important;right:8px;padding:0!important;gap:0;background:none!important;box-shadow:none!important;border:0!important;opacity:.85;font-size:0!important}
+.s2n .bmark{top:auto!important;bottom:8px!important;right:8px;display:flex;align-items:center;gap:6px!important;padding:3px 11px 3px 3px!important;background:rgba(46,8,39,.88)!important;border:1.5px solid #F5A23A!important;border-radius:999px!important;box-shadow:0 2px 10px rgba(0,0,0,.35)!important;opacity:1;font:800 13px/1 Outfit,sans-serif!important;color:#FFFDF5!important;white-space:nowrap}/* owner 22 Dec 2026 (Option A): name + logo on the picture, so every screenshot carries Swipe2News */.s2n .bmark img{width:22px!important;height:22px!important;border-radius:6px!important;box-shadow:none!important}.s2n .bmark i{display:inline!important;font-style:normal;color:#F5A23A!important;margin-left:-6px!important}.s2n .bmark sup{display:none}
 .s2n .bmark img{width:20px!important;height:20px!important;border-radius:5px!important;box-shadow:0 1px 4px rgba(0,0,0,.35)!important}
 .s2n .bmark i{display:none}
 i.kd{font-style:normal;color:#F5A23A}
@@ -937,7 +937,7 @@ body.np .feed .story{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .s2n .bkw{display:flex!important;flex-wrap:wrap;align-items:baseline;column-gap:9px;row-gap:2px}
 .s2n .bkw .stat{flex:none}
 .s2n .bkw .statl{flex:1 1 auto;min-width:0;margin-top:0!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.s2n .bkw .adisc{flex-basis:100%}
+.s2n .bkw .adisc{flex-basis:100%}/* owner 22 Dec 2026: the picture label wraps before the Swipe2News name pill (bottom-right), never under it */.s2n .bkw .adisc{max-width:calc(100% - 150px)}
 /* headline: always one line (standard) — shrinks to fit, "…" only if a headline is still too long */
 .s2n .text h2.one{white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
 .s2n .text .gapad{position:relative;flex:none;margin:auto 0 0;--gx:0px;--gr:0px}.s2n .text .gapad .spb{color:#fff;background:var(--spg);text-decoration:none}
