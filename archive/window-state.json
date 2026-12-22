@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-22T21:05:00+05:30",
+ "cutoff": "2026-12-22T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-19T19:05:00+05:30/2026-12-19T19:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 14,
-   "published": 11,
-   "late": 8,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 1,
-   "gaps": "Lookback from 11:05 IST 19 Dec. Feeds 19:19 IST, 74/75 ok. Existing clone used. Not opened (page reader refused without approval): The Hindu on Polavaram hydro milestone, JNTU-GV volleyball, Natems sugar dues, Sri Sathya Sai Rs 22,529 cr, physics workshops, Chittoor SSC plan, book fair; Telangana Today on Lodenga Ramu 400m gold, Amazon Girls Tech Day, EAGLE ganja; Siasat Madhapur eviction; UN vote on UNIFIL (card of 18 Dec needs update). Duplicates: Narayanpet innovation prize, Cheerlavancha NSS camp. Skipped: ITC Hotels press release, FMG stipend (18 Dec noon). Review: Chalapathi Innoverse (no time on page opened). India-Sri Lanka 3rd ODI and India women-SA 2nd ODI still on; next run to carry results. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-19T19:35:00+05:30/2026-12-19T20:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 12:35 IST. Feeds 20:49 IST, 76/77 ok. add_repo not loaded; existing clone used. Published: Asifabad RTC bus hits bike, 1 dead (TT+INDToday, earlier single-source skip now cross-checked), KIYG closes – Telangana 52 medals 10th (TT+RevSportz), tiger Explorer in Amrabad (Pioneer), India urges Bangladesh calm (Dhaka Tribune+Pioneer+NationPress). Skipped: Naidu SAIL L.Kota Dec 23 (DC article 17 Dec, old), Kollam bird flu (other state). Not opened: Anantapur ₹35 lakh gold recovery, Jagan Pulivendula tour, Kurnool B-Camp mid-day meal, Amrabad tiger snare (Hyd Mail), Jimmy Lai – searches gave no matching article. ANI KIYG page refused. build_previews ok; SSR index/sitemap changes not committed."
+  },
+  {
+   "window": "2026-12-22T21:05:00+05:30/2026-12-22T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 1,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window started at 21:05 (21:35 run left no state). Lookback from 13:05 IST. Feeds 21:43 IST, 76/77 ok. Published: Hyderabad 30-area water cut Dec 23 (NewsMeter+TT+Telangana Tribune), Old City Metro CS review (Hans+Metro Rail News), Telangana cold/fog forecast (Pioneer), Maradona medical team convicted (BBC+ABC). Feed URLs not found via search were refused by the fetcher: all thehindu.com items (Handloom Expo, Old City metro March deadline, Muslim higher-ed share, SCR water checks, Anantapur gold, Kurnool B-Camp meals, Mega PTM 64 lakh, Jagan Pulivendula, SHRC observation home), Al Jazeera coal mine, AIR SC/AP SEC – not opened. Skipped: APSRTC CCS polls and Alluru works (published before lookback), IND v SL T20 (report 22:10, after window). build_previews ok; SSR index/sitemap changes not committed."
   }
  ],
  "seen": [
@@ -11447,6 +11447,61 @@
    "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/naidu-to-lay-foundation-stone-for-sail-expansion-in-l-kota-on-dec-23-2014950",
    "d": "2026-12-22",
    "w": "skipped"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/moula-ali-to-gachibowli-30-hyderabad-areas-to-face-10-hour-water-cut-on-wednesday-781837",
+   "d": "2026-12-22",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/water-supply-disruption-on-wednesday",
+   "d": "2026-12-22",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.telanganatribune.com/drinking-water-supply-to-be-disrupted-for-10-hours-in-several-areas-on-the-23rd/",
+   "d": "2026-12-22",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/hyderabad-old-city-metro-works-gather-pace-chief-secretary-reviews-agbschandrayangutta-corridor-1154435",
+   "d": "2026-12-22",
+   "w": "p"
+  },
+  {
+   "url": "https://metrorailnews.in/hyderabad-old-city-metro-works/",
+   "d": "2026-12-22",
+   "w": "dup"
+  },
+  {
+   "url": "https://dailypioneer.com/telangana/cold-weather-conditions-to-continue-dense-fog-mornings-to-return-from-december-24-or-25",
+   "d": "2026-12-22",
+   "w": "p"
+  },
+  {
+   "url": "https://www.bbc.com/news/articles/cq9vvpgzyl84o",
+   "d": "2026-12-22",
+   "w": "p"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082",
+   "d": "2026-12-22",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/40500-rtc-staff-to-elect-169-delegates-1154266",
+   "d": "2026-12-22",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/nellore/alluru-will-be-developed-across-fronts-narayana-1154241",
+   "d": "2026-12-22",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/education-employment-and-irrigation-top-agenda-for-western-kurnool-minister-nimmala-1154442",
+   "d": "2026-12-22",
+   "w": "skip"
   }
  ]
 }
