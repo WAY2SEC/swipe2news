@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-23T15:35:00+05:30",
+ "cutoff": "2026-12-23T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-20T13:35:00+05:30/2026-12-20T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 18,
-   "published": 13,
-   "late": 7,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 05:35 IST. Feeds 13:52 IST, 76/77 ok (UN News failing). add_repo not available; existing clone used. Single source, held: party donations (NewsMeter, figures do not reconcile), California flu deaths (Andhra Prabha). Skipped: Veldanda leaders meet minister, Chennur temple, Vizag collector loader (thin). Before lookback: AP land records reforms (Hans India 01:10). Not opened: The Hindu Vizianagaram temples, Telangana Today Kashmir, New Indian Express items, Eenadu-only and most Sakshi district items. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-20T14:05:00+05:30/2026-12-20T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 07:05 IST. Feeds 15:28 IST, 72/75 ok. add_repo not loaded; existing clone used. Published: Anganwadi pay ₹18,000 promise (NewsMeter Telugu + Disha), paddy 10 LMT / ₹2,002 cr (NTV + V6), TTD slot darshan plan (TV9 + Andhra Jyothy), Sircilla police CEIR top in South (HMTV + Disha). Duplicates: Hyderabad tanker QR registration (covered Dec 19), Tirumala 20-hour wait / Vaikunta Dwara till Dec 29 (daily bulletin, covered Dec 19–20), IAF Ankur (covered Dec 20). Skipped: Odisha generator deaths and Durgapur gas deaths (other state, no TG/AP link), Nayara price cut (Jul 2026 story resurfacing). Not opened: ManaSakshi Kakarlapadu school breakfast worms (robots), Guardian Serbia PM (provenance). SSR index/sitemap not committed."
+  },
+  {
+   "window": "2026-12-23T15:35:00+05:30/2026-12-23T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 07:35 IST. Feeds 15:48 IST, 76/77 ok. add_repo not loaded; existing clone used. Search engine returned mostly older pages for feed items, so few eligible articles could be confirmed. Published: Shailima HC petition in oocyte case (Deccan Chronicle + Andhra Jyothy). Skipped as old/resurfaced: PVR ₹75,000 fine (Oct), onion 41% fall (Dec 4), SEIL ₹5,194 cr (Dec 9), IHCL Vivanta Bhogapuram (Apr), Houthi drone Riyadh (Dec 13), CREDAI Vizag expo (Oct preview), Singareni Day preview (Dec 17), Nipah bulletin (Dec 20). AP police exam dates (Dec 21, before lookback). SSR index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7757,6 +7757,21 @@
    "url": "https://telanganatoday.com/four-die-in-durgapur-gas-leak",
    "d": "2026-12-23",
    "w": "seen"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/ktrs-wife-shalima-moves-telangana-high-court-over-removal-as-a-21-in-oocyte-case-2016730",
+   "d": "2026-12-23",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/shailima-high-court-petition-oocyte-case-suchi-1588504.html",
+   "d": "2026-12-23",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891056/ap-police-recruitment-exam-dates-changed-here-are-the-new-dates",
+   "d": "2026-12-23",
+   "w": "skip"
   }
  ]
 }
