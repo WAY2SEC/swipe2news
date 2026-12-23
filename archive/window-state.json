@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-23T16:05:00+05:30",
+ "cutoff": "2026-12-23T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-20T14:05:00+05:30/2026-12-20T14:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 16,
-   "published": 10,
-   "late": 9,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 06:05 IST. Feeds 14:21 IST, 74/75 ok. add_repo not available; existing clone used. Duplicates: Naidupeta PCB plant, Simhachalam Ekadashi. Single source, held: Karimnagar quarantine review (HMTV). Skipped: Chandrampet house bhoomi puja (party event), Husnabad temple (thin), Pithoragarh crash (other state). Before lookback: Osman Sagar clearance (19 Dec). Not opened: New Indian Express items, HT Telugu homestays, Tuni solar machine, Eenadu-only and most Sakshi and Prajasakti district items. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-20T14:35:00+05:30/2026-12-20T15:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 07:35 IST. Feeds 15:48 IST, 76/77 ok. add_repo not loaded; existing clone used. Search engine returned mostly older pages for feed items, so few eligible articles could be confirmed. Published: Shailima HC petition in oocyte case (Deccan Chronicle + Andhra Jyothy). Skipped as old/resurfaced: PVR ₹75,000 fine (Oct), onion 41% fall (Dec 4), SEIL ₹5,194 cr (Dec 9), IHCL Vivanta Bhogapuram (Apr), Houthi drone Riyadh (Dec 13), CREDAI Vizag expo (Oct preview), Singareni Day preview (Dec 17), Nipah bulletin (Dec 20). AP police exam dates (Dec 21, before lookback). SSR index/sitemap not committed."
+  },
+  {
+   "window": "2026-12-23T16:05:00+05:30/2026-12-23T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 0,
+   "published": 0,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 08:05 IST. Feeds 16:13 IST, 76/77 ok. add_repo not loaded; existing clone used. Search engine again returned mostly older pages, so no in-window article could be opened and confirmed. Skipped as old/resurfaced: TG 365 drought mandals ₹30,000 cr (Oct–Nov), AP pastors honorarium (older items only), Sabarimala special trains (older lists). Action TESA Rambilli MDF plant: only pre-lookback previews opened (Hans India 03:08, Deccan Chronicle Dec 22 23:53); figures differ (₹1,175–1,236 cr, 1,000–1,500 jobs) – not published. Single source: artists detained near TG Assembly (IndToday/Maxim News). Not opened: NHRC complaint by Congress MPs (AndhraJyothy/NewsMeter), Telangana pilgrim drowned at Pamba (Onmanorama), Bandla Krishnamohan Reddy remarks, gram panchayat ₹576 cr unspent (Munsif)."
   }
  ],
  "seen": [
@@ -7772,6 +7772,31 @@
    "url": "https://www.ap7am.com/tn/891056/ap-police-recruitment-exam-dates-changed-here-are-the-new-dates",
    "d": "2026-12-23",
    "w": "skip"
+  },
+  {
+   "url": "https://indtoday.com/protesting-artists-detained-near-telangana-assembly/",
+   "d": "2026-12-23",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cm-chandrababu-naidu-to-launch-rs-6427-crore-industrial-projects-in-n-andhra-1154693",
+   "d": "2026-12-23",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-launching-two-major-industrial-projects-in-north-andhra-today-2016573",
+   "d": "2026-12-23",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.vizagforever.com/post/cm-naidu-to-open-new-mdf-plant-at-rambilli-on-dec-23",
+   "d": "2026-12-23",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.telugupeople.com/news/news.asp?newsId=110072",
+   "d": "2026-12-23",
+   "w": "skipped"
   }
  ]
 }
