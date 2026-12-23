@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-23T10:35:00+05:30",
+ "cutoff": "2026-12-23T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-20T08:35:00+05:30/2026-12-20T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 28,
-   "published": 13,
-   "late": 12,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 10,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 00:35 IST. Feeds 08:44 IST, 76/77 ok (UN News failed). add_repo not available; existing clone used. Skipped: Thai flight at Chennai (sources differ on the day), Florida shooting, Bengal draft roll (other state), Vijayawada school sports day, Vizag BJP drug talk. Before lookback: Mulugu SHG loans, Midthur tahsildar, Sikkim rescue, Aruna Miller village. Not opened: Hyderabad fog flights (Sakshi), DJ drug tests and EAGLE to Thailand (TOI), Marikal theft (Eenadu only), Palnadu koneru and road death (Sakshi), Sakshi district items. U-19 women Asia Cup final result still to come. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-20T09:05:00+05:30/2026-12-20T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 10:05–10:35, lookback from 02:05 IST Dec 23. Feeds 10:12 IST, 77/77 ok. add_repo not loaded; existing clone used. Published: Alampur NH-44 bike crash (ntnews+Disha, sensitive, confirmed), Dowleswaram barrage curbs (AP7AM+NewsBytes), Naidu Amaravati review (10TV+NewsBytes), AP film panel (AP7AM+NTV), Erragadda bus-lorry crash no injuries (NewsMeter Telugu), KWDT-II AP rebuttal condition (V6). Not new: No IIM for Telangana (Telangana Today Dec 18), SC two judges oath (Dec 22). Not opened: Siasat Sharjah envoy visit (fetch refused), Vaartha Erragadda (error). build_previews ok; SSR index/sitemap not committed."
+  },
+  {
+   "window": "2026-12-23T10:35:00+05:30/2026-12-23T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 10:35–11:05, lookback from 02:35 IST Dec 23. Feeds 10:50 IST, 74/77 ok. add_repo not loaded; existing clone used. Published: Rangampeta Hanuman idol case (NTV+NewsMeter+DC, sensitive, confirmed), AAI 3 greenfield airport sites feasible (DC 10:50 + Hans), Hyderabad night cab bandh Dec 24–31 (ntnews+10TV), Assembly day 3 Fire Service bill (UNI, single). Duplicates: AP 3,000 teachers/AI tutor (covered Dec 22), Sharjah crash (published Dec 22, outside lookback). Not opened: Siasat envoy Sharjah, Siasat NGRI groundwater (fetch refused). Skipped: TG HC noise-norms (TOI not reachable), Hasina border claim (no source page found). build_previews ok; SSR index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7332,6 +7332,41 @@
    "url": "https://www.vaartha.com/a-private-travel-bus-crashed-in-erragadda/",
    "d": "2026-12-23",
    "w": "skipped"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/east-godavari/chandrababu-orders-strict-action-over-hanuman-idol-removal-in-rangampeta-1047738.html",
+   "d": "2026-12-23",
+   "w": "10:35-11:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/aai-finds-3-telangana-greenfield-airport-sites-feasible-2016636",
+   "d": "2026-12-23",
+   "w": "10:35-11:05"
+  },
+  {
+   "url": "https://www.ntnews.com/hyderabad/gig-workers-and-cab-auto-drivers-to-halt-night-services-from-dec-24-to-31-over-unmet-demands-2591203",
+   "d": "2026-12-23",
+   "w": "10:35-11:05"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/assembly-telangana-winter-session-23ms1/286554",
+   "d": "2026-12-23",
+   "w": "10:35-11:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/govt-will-recruit-3000-more-teachers-cm-chandrababu-naidu-1154744",
+   "d": "2026-12-23",
+   "w": "10:35-11:05"
+  },
+  {
+   "url": "https://www.siasat.com/indian-envoy-visits-sharjah-crash-survivors-assures-support-3606363/",
+   "d": "2026-12-23",
+   "w": "10:35-11:05"
+  },
+  {
+   "url": "https://www.siasat.com/ngri-finds-way-to-trace-hidden-groundwater-in-hyderabad-3606368/",
+   "d": "2026-12-23",
+   "w": "10:35-11:05"
   }
  ]
 }
