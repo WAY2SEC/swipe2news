@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-23T10:05:00+05:30",
+ "cutoff": "2026-12-23T10:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-20T08:05:00+05:30/2026-12-20T08:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 19,
-   "published": 11,
-   "late": 11,
-   "sensitive": 3,
-   "corrected": 0,
-   "duplicates": 7,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 00:05 IST. Feeds 08:18 IST, 74/75 ok (UN News failed). add_repo not available; existing clone used. Two of the 11 are updates of existing cards (Sabarimala, BSF). Single source/held: Guntur KIMS laser angioplasty (private hospital promotion). Not opened: Tuni solar farm machine (News18), Kesamudram halts (HT Telugu), DJ drug tests and EAGLE to Thailand (TOI), Eenadu-only district stories, Sakshi Mahabubabad items. Skipped: Inter online classes (before lookback, dates disagree), WHO chief in Congo (before lookback). Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-20T08:35:00+05:30/2026-12-20T09:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 09:35–10:05, lookback from 01:35 IST Dec 23. Feeds 09:47 IST, 75/77 ok. add_repo not loaded; existing clone used. Published: AP tigresses+gaurs for Nallamala (NewsMeter 09:07), Amazon ₹5,000 consumer order Ranga Reddy (NewsMeter 09:34), Iyer captain Zimbabwe ODIs (NewsBytes 09:55; India TV refused). Not found by search / not new: TG Assembly minority funds Dec 28 meet (V6), Hydraa chief HC (V6), Nipah vaccine platforms (TNIE), Nayara price cut (search shows July 2026 – old). build_previews ok; SSR index/sitemap not committed."
+  },
+  {
+   "window": "2026-12-23T10:05:00+05:30/2026-12-23T10:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 6,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Window 10:05–10:35, lookback from 02:05 IST Dec 23. Feeds 10:12 IST, 77/77 ok. add_repo not loaded; existing clone used. Published: Alampur NH-44 bike crash (ntnews+Disha, sensitive, confirmed), Dowleswaram barrage curbs (AP7AM+NewsBytes), Naidu Amaravati review (10TV+NewsBytes), AP film panel (AP7AM+NTV), Erragadda bus-lorry crash no injuries (NewsMeter Telugu), KWDT-II AP rebuttal condition (V6). Not new: No IIM for Telangana (Telangana Today Dec 18), SC two judges oath (Dec 22). Not opened: Siasat Sharjah envoy visit (fetch refused), Vaartha Erragadda (error). build_previews ok; SSR index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7272,6 +7272,66 @@
    "url": "https://www.indiatvnews.com/sports/cricket/shreyas-iyer-named-captain-for-india-s-odi-series-with-zimbabwe-kuldeep-yadav-and-siraj-included-in-squad-2026-12-23-1062602",
    "d": "2026-12-23",
    "w": "dup"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/one-dead-and-five-injured-in-road-accident-near-alampur-chowrastha-gadwal-district-2591305",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/mahabubnagar/one-person-died-after-two-motorcycles-collided-head-on-610429",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891178/traffic-restrictions-on-dhawaleswaram-barrage-from-today-no-entry-for-heavy-vehicles",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.newsbytesapp.com/news/india/traffic-restrictions-on-dhawaleswaram-barrage-until-march-31/story",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/cm-chandrababu-review-amaravati-works-contractors-warning-waste-to-energy-deadline-sn-1173300.html",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.newsbytesapp.com/news/india/chandrababu-reviews-amaravati-construction-works-issues-key-directives/story",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891197/ap-government-key-decision-for-film-industry-development-special-committee-with-seven-members",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://ntvtelugu.com/movie-news/cinema-news/ap-government-forms-state-level-committee-for-film-industry-development-1047755.html",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/hyderabad/hyderabad-travels-bus-rams-chicken-lorry-in-erragadda-passengers-safe-781853",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/krishna-water-disputes-tribunal-allows-ap-to-present-rebuttal-arguments-with-conditions",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/indian-envoy-visits-sharjah-crash-survivors-assures-support-3606363/",
+   "d": "2026-12-23",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.vaartha.com/a-private-travel-bus-crashed-in-erragadda/",
+   "d": "2026-12-23",
+   "w": "skipped"
   }
  ]
 }
