@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-23T08:05:00+05:30",
+ "cutoff": "2026-12-23T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-19T23:05:00+05:30/2026-12-20T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 26,
-   "published": 22,
-   "late": 6,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Covers the night since the 23:05 run (no 23:35 state). Lookback from 15:05 IST 19 Dec. Feeds 03:26 IST, 75/75 ok. add_repo not available; existing clone used. Typed feed URLs (The Hindu, Siasat, Telangana Today, Guardian, Al Jazeera) refused, so only search results were opened. Not opened, next run to try another source: Vizag West Zone water cut Dec 21-22 (The Hindu; only AI briefs opened), AI tiger image arrest Nellore, Manyam Utsavalu Jan 8-10, JNTU-GV volleyball, Siddhartha skater, BRS on Almatti, Ecuador floods 12 dead. Duplicates: Kuppam MoUs (12 Dec, old), Narayanpet safety ride, ASR homestays, TG rural internet, Vignan aerostat. Skipped: Rayanapadu clean-up (similar cards). Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-20T05:05:00+05:30/2026-12-20T06:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 07:05–08:05, lookback from 23:05 IST Dec 22. Feeds 07:21 IST, 71/75 ok. add_repo not loaded; existing clone used. Published: erstwhile Warangal final rolls – women outnumber men by 52,364 (DC 23:32 + Hans 02:01). Duplicate: DC 'two industrial projects in North Andhra' (already in Dec 22 L.Kota steel card srcs). Skipped: Rangampeta Hanuman idol removal / Naidu orders case (religious, single outlet DC); Kondagattu CM visit Dec 26 (first reports Disha 18:09, HMTV 22:35 – before lookback; Sakshi 23:48 not opened). Not new: Quthbullapur largest electorate (TT 22:43, before lookback). Search returned few fresh TG/AP originals; feed-only Sakshi/Eenadu items not opened. build_previews ok; SSR index/sitemap not committed."
+  },
+  {
+   "window": "2026-12-23T08:05:00+05:30/2026-12-23T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 1,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 08:05–08:35, lookback from 00:05 IST Dec 23. Feeds 08:16 IST, only 10/75 feeds ok. add_repo not loaded; existing clone used. Published: Jagan 3-day Pulivendula tour (NTV 08:27 + Hindu), Peru landslide 23 dead (Al Jazeera + Euronews/AFP), Clint Eastwood dies at 96 (CBS + Guardian + France24/AP). Skipped single source (political, sensitive): Hans 'Not in a hurry to arrest KTR – CM' (04:49), Hans 'Only KCR can put TG on track – KTR' (05:31). Duplicate: Hindu AP final roll 3.78 crore (covered Dec 22). NPR robots-refused. Web search returned few fresh TG/AP originals. build_previews ok; SSR index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7172,6 +7172,36 @@
    "url": "https://telanganatoday.com/quthbullapur-constituency-tops-telangana-with-4-94-lakh-electors",
    "d": "2026-12-23",
    "w": "skipped"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/ysr-kadapa/ys-jagan-pulivendula-tour-to-inspect-damaged-chickpea-crops-1047772.html",
+   "d": "23.12.2026",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+   "d": "23.12.2026",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+   "d": "23.12.2026",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/not-in-a-hurry-to-arrest-ktr-says-cm-revanth-1154700",
+   "d": "23.12.2026",
+   "w": "single"
+  },
+  {
+   "url": "https://thehansindia.com/news/cities/hyderabad/only-kcr-can-put-telangana-back-on-right-track-says-ktr-1154724",
+   "d": "23.12.2026",
+   "w": "single"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/",
+   "d": "23.12.2026",
+   "w": "dup"
   }
  ]
 }
