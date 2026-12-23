@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-23T08:35:00+05:30",
+ "cutoff": "2026-12-23T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-20T05:05:00+05:30/2026-12-20T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 20,
-   "published": 13,
-   "late": 12,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 7,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 21:05 IST 19 Dec. Feeds 05:22 IST, 75/75 ok. add_repo not available; existing clone used. One of the 13 is an update of an existing card (France protests, 662 arrests). Not opened: Vizag West Zone water cut Dec 21-22 (The Hindu refused, only AI briefs open), EAGLE team to Thailand (TOI). ABN office arrests: number not confirmed by 2 outlets, not added to the card. Result of U-19 women's Asia Cup final still to come (2 pm IST Sunday). Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-20T06:05:00+05:30/2026-12-20T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 08:05–08:35, lookback from 00:05 IST Dec 23. Feeds 08:16 IST, only 10/75 feeds ok. add_repo not loaded; existing clone used. Published: Jagan 3-day Pulivendula tour (NTV 08:27 + Hindu), Peru landslide 23 dead (Al Jazeera + Euronews/AFP), Clint Eastwood dies at 96 (CBS + Guardian + France24/AP). Skipped single source (political, sensitive): Hans 'Not in a hurry to arrest KTR – CM' (04:49), Hans 'Only KCR can put TG on track – KTR' (05:31). Duplicate: Hindu AP final roll 3.78 crore (covered Dec 22). NPR robots-refused. Web search returned few fresh TG/AP originals. build_previews ok; SSR index/sitemap not committed."
+  },
+  {
+   "window": "2026-12-23T08:35:00+05:30/2026-12-23T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Window 08:35–09:05, lookback from 00:35 IST Dec 23. Feeds 08:44 IST, 73/77 ok. add_repo not loaded; existing clone used. Published: ED appeal in Telangana HC vs PMLA tribunal order on ₹50 lakh cash-for-vote attachment (Vaartha 08:52 + Hyderabad Mail 08:06 + Telangana Today). Not new (before lookback): Telugu youth missing off San Diego (DC/Gulte Dec 22), Hyderabad SIR final roll 17.39 lakh drop (Siasat Dec 22 20:39), Gachibowli job mela (Dec 19), schools Christmas holidays (Dec 22). Chinakuri rescue progress – no new fact vs card. ANI Lok Sabha bills page refused. Feed-only Sakshi/Eenadu/Samayam items (Hyd–Warangal corridor, gold rates) not found by search. build_previews ok; SSR index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7202,6 +7202,36 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/",
    "d": "23.12.2026",
    "w": "dup"
+  },
+  {
+   "url": "https://vaartha.com/telangana/ed-appeal-high-court-cash-for-vote-case/824475",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://hyderabadmail.com/ed-challenges-50-lakh-attachment-cash-for-vote-case/",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/ed-challenges-tribunal-order-setting-aside-rs-50-lakh-attachment-in-cash-for-vote-case",
+   "d": "2026-12-23",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/sir-final-list-hyderabad-voters-down-17-39-lakh-jubilee-hills-worst-hit-3606253/",
+   "d": "2026-12-23",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.gulte.com/overseas/449467/telugu-youth-goes-missing-just-before-joining-new-job-in-usa",
+   "d": "2026-12-23",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telugu-man-missing-off-california-coast-2016274",
+   "d": "2026-12-23",
+   "w": "skipped"
   }
  ]
 }
