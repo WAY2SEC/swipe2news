@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-23T15:05:00+05:30",
+ "cutoff": "2026-12-23T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-20T13:05:00+05:30/2026-12-20T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 13,
-   "published": 7,
-   "late": 5,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST. Feeds 13:18 IST, only 11/75 ok (Google News feeds HTTP 503). add_repo not available; existing clone used. Piribanda read through an aggregator copy of The Hindu; BBC Serbia story read through Yahoo syndication. Duplicates: Miryalaguda temples, Hyderabad temples. Single source, held: Edlapadu school complaint (HMTV). Skipped: Ameerpet hotel deaths (suspected suicide), Korukanti Chander protest (single source, political), Ghantasala temple (already up). Not opened: 10 Prajasakti district stories and Guntur retaining wall (fetch permission not answered), The Hindu Vizianagaram temples, Siasat Owaisi, Eenadu-only items. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-20T13:35:00+05:30/2026-12-20T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 06:35 IST. Feeds 14:52 IST, 76/77 ok. add_repo not loaded; existing clone used. Published: SEIL ₹5,194 cr green steel plant foundation, Vizianagaram (NTV + Disha), Numaish 2027 Jan 1–Feb 15 (Siasat). Skipped: sewer deaths 1,429 since 1993 (PTI via Siasat only – sensitive single source), KTR's wife HC plea in IVF case (would identify an accused), PVR ₹75,000 fine (Oct 2026 case resurfacing), Gauhati HC detention compensation (other state, minor). Duplicate: AP police exam dates (Dec 21). First WebFetch batch of typed feed URLs refused (provenance)."
+  },
+  {
+   "window": "2026-12-23T15:05:00+05:30/2026-12-23T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST. Feeds 15:28 IST, 72/75 ok. add_repo not loaded; existing clone used. Published: Anganwadi pay ₹18,000 promise (NewsMeter Telugu + Disha), paddy 10 LMT / ₹2,002 cr (NTV + V6), TTD slot darshan plan (TV9 + Andhra Jyothy), Sircilla police CEIR top in South (HMTV + Disha). Duplicates: Hyderabad tanker QR registration (covered Dec 19), Tirumala 20-hour wait / Vaikunta Dwara till Dec 29 (daily bulletin, covered Dec 19–20), IAF Ankur (covered Dec 20). Skipped: Odisha generator deaths and Durgapur gas deaths (other state, no TG/AP link), Nayara price cut (Jul 2026 story resurfacing). Not opened: ManaSakshi Kakarlapadu school breakfast worms (robots), Guardian Serbia PM (provenance). SSR index/sitemap not committed."
   }
  ],
  "seen": [
@@ -7682,6 +7682,81 @@
    "url": "https://www.ap7am.com/tn/891056/ap-police-recruitment-exam-dates-changed-here-are-the-new-dates",
    "d": "2026-12-23",
    "w": "duplicate"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/telangana/minister-seethakka-announces-rs-18000-salary-for-anganwadi-staff-new-centres-in-assembly-781875",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/bumper-news-for-anganwadi-teachers-minister-seethakka-makes-a-sensational-announcement-regarding-salary-hikes-610480",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/seethakka-shares-a-major-update-in-the-assembly-regarding-a-salary-hike-for-anganwadi-staff-610451",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://ntvtelugu.com/telangana-news/telangana-paddy-procurement-10-lakh-tonnes-rs-2002-crore-payments-1047971.html",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://www.v6velugu.com/good-news-for-telangana-farmers-rs-2002-crore-msp-funds-released-for-kharif-",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/tirupati/ttd-plans-slotted-darshan-system-at-major-temples-to-manage-devotee-rush-1986254.html",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ttd-plans-slotted-darshan-system-at-major-temples-to-manage-rising-devotee-crowds-1588388.html",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/karimnagar/police-rank-1st-in-south-india-in-ceir-mobile-recovery-229377",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/karimnagar/sircilla-police-excel-on-the-ceir-portalranking-top-in-south-india-for-mobile-phone-recovery-610481",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://vaartha.com/telangana/hyderabad/hyderabad-private-water-tanker-online-registration-qr-code-rule/824607/",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tirumala-darshan-wait-hits-20-hours-2016693",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/vaikunta-dwara-darshan-continues-at-tirumala-until-december-29-2016610",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://manasakshi.in/uproar-as-worms-are-found-in-breakfast-at-kakarlapadu-school",
+   "d": "2026-12-23",
+   "w": "not-opened"
+  },
+  {
+   "url": "https://www.siasat.com/nine-workers-die-of-suffocation-in-odisha-cm-announces-ex-gratia-3606649/",
+   "d": "2026-12-23",
+   "w": "seen"
+  },
+  {
+   "url": "https://telanganatoday.com/four-die-in-durgapur-gas-leak",
+   "d": "2026-12-23",
+   "w": "seen"
   }
  ]
 }
