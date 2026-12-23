@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-23T18:05:00+05:30",
+ "cutoff": "2026-12-23T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-20T16:05:00+05:30/2026-12-20T16:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 8,
-   "late": 5,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 08:05 IST. Feeds 16:28 IST, 74/75 ok (UN News failing). add_repo not available; existing clone used. Duplicates: AP Quantum Leap Day (new: 17 launches, 24 MoUs, 10-qubit chip), Serbia blast/US intelligence report. Skipped: Shadnagar Indiramma house (conflicting time stamps on page, minor). Not opened (direct feed links refused): Telangana Today 1,969 schools, Pragathi Nagar chess, Rahul Williams snooker; Siasat CPI(M) toddy, Dubai couple, Owaisi women; The Hindu Vizianagaram temples; France 24 and Al Jazeera items. Uncovered TG/AP events remain; no AP story this run."
-  },
   {
    "window": "2026-12-20T16:35:00+05:30/2026-12-20T17:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 09:35 IST. Feeds 17:45 IST, 69/77 ok. add_repo not loaded; existing clone used. Published: Hyderabad IT staff 93% own vehicles survey (Vaartha 16:37), Bhuvanagiri inter-state burglary gang 5 held (IND Today 17:39 + Disha; no official police statement, lbl claim). Skipped old: TGPSC 235 posts (Dec 22), ISB@25 (Oct release), Tirupati-Katpadi doubling (2025), Cyberabad 82% survey (Nov). Not opened / no page found: GHMC 90% property tax waiver (only older years found), Bharat Biotech CEO, ISB stamp, HSL SDP-1 pontoon, Secunderabad GRP 329 kg ganja, Sankranti specials (ap7am failed), Niva Bupa Vizag order, Bodhan scan centre seized, Sabarimala TG pilgrim drowning."
+  },
+  {
+   "window": "2026-12-23T18:05:00+05:30/2026-12-23T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 10:05 IST. Feeds 18:12 IST, 72/77 ok. add_repo not loaded; existing clone used. Published: GHMC/Cyberabad/Malkajgiri 90% property-tax interest waiver (Siasat 17:35, govt order Dec 23), Nayara ₹5 petrol/₹3 diesel cut (News24 10:31 + Sarkaritel). Duplicates: SEIL green steel plant (15:05 card), cab night strike (11:05 card), Olympic ₹6 cr, NTR baby kits (Dec 22). Skipped: Malla Reddy Jawaharnagar remarks (single source, political claim), TDP/YSRCP/BRS donations (single, political), Hasina travel document (Nov 11), Ramu KIYG record (Dec 19-21), Eurovision/Fidelity (no in-window page), TTD tokens (no page found). Not opened: ANI, Statesman (refused). build_previews also changed index.html/en/hi (not committed)."
   }
  ],
  "seen": [
@@ -7917,6 +7917,36 @@
    "url": "https://www.siasat.com/cyberabad-it-hubs-choke-as-82-pc-commuters-drive-own-vehicles-3575117/",
    "d": "2026-12-23",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-property-tax-90-pc-interest-waiver-till-march-31-3606795/",
+   "d": "2026-12-23",
+   "w": "p"
+  },
+  {
+   "url": "https://news24online.com/business/petrol-diesel-price-cut-today-petrol-gets-cheaper-by-rs-5-diesel-by-rs-3-across-7200-pumps-check-latest-prices-here/965389",
+   "d": "2026-12-23",
+   "w": "p"
+  },
+  {
+   "url": "https://www.sarkaritel.com/nayara-energy-cuts-petrol-diesel-prices-december-2026/",
+   "d": "2026-12-23",
+   "w": "p"
+  },
+  {
+   "url": "https://newsmeter.in/one-death-every-day-malla-reddy-raises-alarm-over-jawaharnagar-dumping-yard-pollution",
+   "d": "2026-12-23",
+   "w": "s"
+  },
+  {
+   "url": "https://www.thenewsminute.com/andhra-pradesh/tdp-ysrcp-see-drop-in-donations-after-2024-poll-year-brs-donations-rise",
+   "d": "2026-12-23",
+   "w": "s"
+  },
+  {
+   "url": "https://www.outlookindia.com/international/sheikh-hasina-extradition-update-bangladesh-india-relation",
+   "d": "2026-12-23",
+   "w": "s"
   }
  ]
 }
