@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T14:05:00+05:30",
+ "cutoff": "2026-12-24T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T12:05:00+05:30/2026-12-21T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 4,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 04:05 IST 21 Dec. Feeds 12:17 IST, 75/75 ok. add_repo not available; existing clone used. Published: Hyderabad retiree loses Rs 10.71 lakh in UPI fraud (Siasat citing TOI), IMD Hyderabad site shows slots page (Siasat; hack unconfirmed, claim), CENTCOM 174 ships turned back (Tribune+DC/ANI), OpenAI halts EIM1 agent experiment (The National + Quartz). Duplicates: Reddy Palle cold (Hyderabad 9.7 card), BRS drought motion (Assembly adjourned card), Quantum Leap Day (preview card 20 Dec; no report of unveiling yet). Skipped: TG Christmas 3-day school holiday (only 2024 pages found), AP Rs 250 ration kit (only older Nov pages found). Not opened: Armoor RTC bus accident (Eenadu/Sakshi/Disha via Google News only), TG TET Jan 2027 schedule, APTDC taxis Srisailam, insurance murder (NDTV). Feed-link URLs not from a search are refused by WebFetch. District searches (Nizamabad, Srikakulam, Adilabad, Anantapur) returned only tag pages. imagecheck: 172 pre-existing credits.json errors, none on new stories. SSR index/sitemap changes not committed."
-  },
   {
    "window": "2026-12-21T12:35:00+05:30/2026-12-21T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 05:35 IST. Feeds 13:45 IST. add_repo not available; existing clone used. District searches (Karimnagar/Peddapalli, Guntur/Prakasam/Nellore, Mahabubnagar/Wanaparthy, Kakinada/Eluru, Warangal/Khammam, Kadapa/Anantapur/Kurnool) returned only tag/old pages. Published: SC clarifies CJI Tirupati visit (LiveLaw+Bar and Bench), TG HC on RTE Act (Mana Telangana, late). Duplicates: TG Rs 2,002 cr paddy (23 Dec), Revanth/ED HC (23 Dec), AP NQAS/healthcare quality (23 Dec). Skipped old pages: Yokohama Vizag tyre expansion (22 Dec), PAAP on Bodhan AI tutor (23 Dec/24 Dec 05:00), Naidu aerospace balloons at Vignan's (23 Dec), AP pension early payment. Not opened: Sankranti SCR special trains (railjournal robots), IRGC Hormuz tankers (Siasat only, single source)."
+  },
+  {
+   "window": "2026-12-24T14:05:00+05:30/2026-12-24T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 06:05 IST. Feeds 14:16 IST, 74/75 ok. add_repo not available; existing clone used. District searches (Nizamabad, Visakhapatnam, Siddipet/Medak/Sangareddy, Tirupati/Nellore) returned old/tag pages. Published: AP HC stays Vijaya Dairy vigilance probe (DC), Malkajgiri annual report crimes on women -8% (DC), Banking reforms bill to Standing Committee (MVD/DT Next PTI). Skipped old: AP film committee GO (23 Dec), President Hyderabad sojourn (2023 page), Cape Town fire (eNCA 6 Dec; US News refused). Not opened: India Today AP 28 AI Data Labs (permission refused; aggregator only). Single source sensitive skipped: Siddipet couple suicide over lenders (Eenadu only)."
   }
  ],
  "seen": [
@@ -5718,6 +5718,41 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-tops-big-states-in-quality-of-government-healthcare-2016838",
    "d": "2026-12-24",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-high-court-stays-vigilance-probe-into-vijaya-dairy-alleged-irregularities-2017035",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/43-women-rescued-8-held-in-egg-extraction-racket-malkajgiri-police-2017034",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://english.metrovaartha.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-ls-referred-to-standing-comm",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.telugutimes.net/en/politics/navyandhra/andhra-govt-forms-state-level-committee-369772.html",
+   "d": "2026-12-24",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.siasat.com/presidents-winter-sojourn-at-rashtrapati-nilayam-in-hyderabad-concludes-2-2939963/amp",
+   "d": "2026-12-24",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.enca.com/news-top-stories/fire-ravages-informal-settlement-near-cape-town",
+   "d": "2026-12-24",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.indiatoday.in/education-today/news/story/andhra-pradesh-ai-data-labs-28-institutes-rs-6-72-crore-3068061-2026-12-24",
+   "d": "2026-12-24",
+   "w": "skip"
   }
  ]
 }
