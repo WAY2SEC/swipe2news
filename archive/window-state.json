@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T20:35:00+05:30",
+ "cutoff": "2026-12-24T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T18:35:00+05:30/2026-12-21T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST 21 Dec. Feeds 18:51 IST, 60/77 ok. add_repo not available; existing clone used. Published: Centre identifies 7 coal blocks in TG, none extra for Singareni (Hans India 18:20). Single source (party politics, not published): BJP MLC candidates Ramchander Rao/Bhiksham Goud (Telugu360, party sources), TG BJP protest plan (Siasat). Duplicates: Serbia blast (20 Dec card), East Godavari coach detach (Prashanti card), Kurnool mega PTM (20 Dec card). Not opened (fetch permission/robots): Talasani on Assembly protests (The Hindu, Telangana Today), AP HC Google PIL Jan 21 (The Hindu), AIIMS Mangalagiri sickle cell centre (The Hindu), French FM Gaza (Al Jazeera), Trump Taiwan chips (NPR/US News robots). SSR index pages not committed."
-  },
   {
    "window": "2026-12-21T19:05:00+05:30/2026-12-21T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 12:05 IST. Feeds 20:13 IST, 77/77 ok. add_repo not available; existing clone used. Typed feed URLs refused by WebFetch (PROVENANCE_REQUIRED); search-result URLs used. Published: MEA on Oman tanker MT AL TARF, 2 Indians missing (Siasat+Nation Press+Ommcom/IANS), Singareni safety review (Hindu Dayashankar+UNI), CM-Goyal Manoharabad logistics park (Hans+Siasat+UNI), AP Rare Earth Development Corporation (The Hindu via KhanList+UNI), Nandyal MP Dupadu-Bethamcherla line (The Hindu via KhanList, single). Old/outside lookback: TG Congress SIR foreign-nationals letter (TNM 23 Dec 12:53). Not opened: Karimnagar women farmers award (The Hindu; search found no page), Medak brother killing (only old search results), Nipah AP teenager (sensitive; not opened), ANI/India TV Oman pages (fetch error)."
+  },
+  {
+   "window": "2026-12-24T20:35:00+05:30/2026-12-24T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 11,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 12:35 IST. Feeds 21:03 IST, 76/77 ok. add_repo not available; existing clone used. Published: Nalgonda annual crime report (DC + HMTV), Gandhinagar chain snatcher held in 3 hrs (Siasat, single), US Christmas winter storm (The Weather Channel, single). Single source sensitive not published: Karimnagar 17 Nipah contacts discharged (DC only), Bhadradri 31 Maoist surrenders (DC only). Duplicates: AP 100-bed hospitals (in 19:05 NTR card), AP Sankranti buses, Shailima HC pleas, AP Cabinet DISCOM guarantee (same cabinet as 11:05 card). Skipped: President Christmas message (page dated 2025), Kamareddy lawyers boycott (TOI page not found), US News/NBC (robots). Searches mostly returned old results."
   }
  ],
  "seen": [
@@ -6243,6 +6243,46 @@
    "url": "https://www.thehindu.com/news/national/telangana/singareni-management-to-strengthen-safety-measures-in-mines/article71853077.ece",
    "d": "2026-12-24",
    "w": "2026-12-24T20:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/major-crimes-rise-in-nalgonda-cases-against-women-dip-marginally-2017124",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/nalgonda-crime-rate-drops-822-in-2026-sp-pawar-229989",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/man-held-within-3-hrs-of-snatching-chain-in-hyderabad-gold-recovered-3607487/",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://weather.com/2026/12/24/travel/christmas-travel-forecast-storm",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/17-nipah-contacts-discharged-after-21-day-hospital-quarantine-in-karimnagar-2017132",
+   "d": "2026-12-24",
+   "w": "single"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/31-maoist-cadres-surrender-before-bhadradri-kothagudem-police-in-2026-2017118",
+   "d": "2026-12-24",
+   "w": "single"
+  },
+  {
+   "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-plans-100-bed-multi-specialty-hospitals-in-every-assembly-constituency/",
+   "d": "2026-12-24",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.presidentofindia.gov.in/press_releases/president-indias-greetings-eve-christmas-1",
+   "d": "2026-12-24",
+   "w": "skip"
   }
  ]
 }
