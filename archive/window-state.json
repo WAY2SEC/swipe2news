@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T09:05:00+05:30",
+ "cutoff": "2026-12-24T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T06:05:00+05:30/2026-12-21T07:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 1,
-   "gaps": "Lookback from 22:05 IST 20 Dec. No 06:35 run found, so START = 06:05. Feeds 06:13 IST, 77/77 ok. add_repo not available; existing clone used. Duplicates: Parliament winter session opening (all-party meet already covered 20 Dec, same facts), ASHA welfare measures (covered 15 Dec). Single source, not published: CPI AP statewide farmer protests (Hans India). Skipped (published before lookback): Re Sustainability ₹1,100 cr park MoU (15 Dec), Air India SAF flight (18 Dec), SC order on AP civic polls (Oct), Christmas feast traffic curbs (Siasat 13:35 20 Dec). Review (no verifiable time): The Standard world morning recap. Not opened: Eenadu Kazipet 3rd/4th lines, constable AI hall ticket. Search returned mostly older items. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-21T07:05:00+05:30/2026-12-21T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 8,
    "review": 0,
    "gaps": "Lookback from 00:35 IST. Feeds 08:44 IST, 76/77 ok. add_repo not loaded; existing clone used. 8 district searches (Nalgonda, Kurnool, Khammam, Srikakulam, Nizamabad, Nellore, Karimnagar, Guntur) returned only tag pages. Published: Kalaripayattu gold winner house (Hans+NTV+UNI), TG police duty meet 4th title (NT+DC+UNI), US-China truce to Jul 10 2027 (PBS/AP+France24). Skipped: Starlink Ukraine (Via Satellite only; speed-limit detail unclear), Bhatti El Nino (Hans/Siasat 19 Dec, old), US-China truce SCMP/AlJazeera/Bloomberg (old), KIYG CM speech (11-12 Dec, old). Not opened: Mulugu missing boy, Secunderabad 14 trains cancelled, TG semiconductor 25% subsidy, HC RTE order, Seethakka-President egg racket."
+  },
+  {
+   "window": "2026-12-24T09:05:00+05:30/2026-12-24T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 01:05 IST. Feeds 09:16 IST, 74/75 ok. add_repo not loaded; existing clone used. District searches not run (time). Published: Vizag PM Palem car-bike crash 2 dead (NTV+Disha), ABVP national conference (Siasat/PTI+Pioneer), HITEC City traffic plan (NewsMeter). Updated (chg): cash-for-vote ED appeal adjourned to Jan 6 2027 (TT+NewsMeter); HC notices to CM only in NewsMeter, not used. Skipped as old: Amaravati Punggol township (AJ May 2026), SC on AP ULB candidate list (Oct 2026), 74 AP stations (old), TG HC RTE (old results only), AP medical quality 2nd (no current page found), Amrabad tigress (aggregator only). Not opened: AP semiconductor/TG 25% subsidy, AP waste-to-energy, Nipah victim aid."
   }
  ],
  "seen": [
@@ -5188,6 +5188,96 @@
    "url": "https://news.bgov.com/daily-tax-report-international/china-pledges-to-implement-further-trade-truce-extension-with-us",
    "d": "2026-12-24",
    "w": "old"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/visakhapatnam-car-accident-two-killed-as-speeding-car-hits-bike-and-overturns-1048180.html",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/fatal-road-accident-in-pm-palem-claims-two-lives-610652",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://www.siasat.com/abvp-to-hold-national-conference-in-hyderabad-on-dec-24-3606987/",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/jntu-to-raidurgam-cyberabad-police-plan-7-km-counterflow-bus-lane-to-ease-it-corridor-traffic-781937",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://newsmeter.in/regional/telangana/telangana-hc-issues-notices-to-cm-revanth-3-others-in-2015-cash-for-vote-case-781934",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-hc-adjourns-ed-appeal-in-cash-for-vote-case-to-january-6",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/amaravati-to-get-singapore-style-punggol-township-as-ap-plans-global-investment-and-mice-hub-development-1522392.html",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://newsonair.gov.in/sc-directs-andhra-pradesh-state-ec-to-withhold-final-candidate-list-for-urban-local-body-polls-until-oct-26/",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14VV9OTFk1Vk5GeWtsTFNtanZzZzlON1RFSHdfc2liZzJLZkpyYzV6UElZNVRob3JmOWtzRWlEMVctQS1hMzJyb3h1Qlc5aUhqbXRLY196eWxtdHBlaVZXcDdNNjM3Yk9NNjhtTVZ4VWtQQ1RhWmxxSi0zbVTSAXxBVV95cUxNeFVfTkxZNVZORnlrbExTbWp2c2c5TjdURUh3X3NpYmcyS2ZKcmM1elBJWTVUaG9yZjlrc0VpRDFXLUEtYTMycm94dUJXOWlIam10S2NfenlsbXRwZWlWV3A3TTYzN2JPTTY4bU1WeFVrUENUYVpscUotM21U?oc=5",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMFp4SU1OYmdFVzlrazh0Q19BZTZ2eDc3bFNZMnpnQ2hiMkdtMkVoVmwyNDR1TGlpRWFSamtScmZVcVJqcEdnWEhtYVh1ZUphV0pYUEpyYkxXVmZSa094Sl9CQnNGb2xjSUlpYjU0ei1TUzRSdzhfVmlpVFR1TmdDLWg3czBSeXB4Wm94Z0xhWnQxd2tZdXRydDFFVExVT0NXQUNmXzhlUnBxdmZZUEJqSGIyNjljRkVUUWQ1OERfTDBraUUwRVhManRkNVPSAdIBQVVfeXFMT3kzV1RxNV9DZjkwb3VNcGVlSUtQUEVHbVYtUEdnZFRmN2EtMVVpbWVCYXgxNVE4Y2tNbEZLRGJyelJxWXNCMjZ3NVdTeGNTaS03a1AwLWpVRkF5ZWlKX0dWcWdfSExGbk1taDVLRDBpMktUUi1iTHJYb2NEWU5HWjF4S1dDT0JDWVVfbjB1czRHYm90aThlRmdiTnZtbG1XUWVPRUdUdUdZQ2o2NmhEajNYMkRWM2ZIUGtWLU9aaDdYWjdtV0RYUUNDQkVncVJSVmNn?oc=5",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://www.siasat.com/abvp-to-hold-national-conference-in-hyderabad-on-dec-24-3606987/",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb2ZsRVRiZEtvM0ZyTWtTaG1aUnV3NjRtdXc2RUF2TmVlYmtqWW5mV1Y0bklMMGU2Q0tCMDg0VzRrQl93Y294NDE3WGNrNFVyRVZ4ZzdrazdRUjFpTW9yM3FOb3R4anRncVU2WXRUbEIyMnVkZjBaSl9FRjFIbkljY0taTExvdXA0SDFqZnFsSHVVSXdPZGltRHZUZ3A2U2FITTJsUWRzeGNNdWNJQ0lJWlFCeU9NMHfSAbwBQVVfeXFMTVYxZ3V0eHlpa2UzYjR5eUVHanlDSlRiOU1CZHRjQTQ1YVhBd3ctVl83bmtScEtEdGxJRnVUTEd5UjRua29QbUc5ZDdmVUt6U0U1N0czTjJZcEl5X1lQTWd5YjVySnpVeXBBd0VCV0QtQUVJaW80QTZtNzZIMFlNT1pCMmlwRUs4dmN2ZjQ5Q2lVY3Rqd0FBNWJLM3N1dl9IRmdReVA5VjNLeG9DR2RISV9xeEVnM2dRUjMwTHg?oc=5",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVN5TzFFVnhlQUdTVXFhX1hFRUJ4TkJFTENDWHBoTXJoNEhSZFVzTGZPZmh2akFsaG1jaUtjTmJWSVhHQ0NPQXdsall3c3pTQWFOejVOZ1JNRjRLMlk4ME9aMl9VUFBBc0J6V0M1STlqalpma2c5ZVVvUGExOEZ0endwY1I0Z1lSMFFfR0VNbmRPN195LWxsWXBDeVRJTEVoMzRYWkhQSWk1REFRZnRCQUFiNnZ4cmdVVUM3aGVCUVIya21XbWcxbS1WU1ZjQQ?oc=5",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNTJocUFmMTRzc2YtVmRmMU1pMGlRWVU0TlY3a0lOSE84VnFWVjdoU0VlZ09YcWN3Y0d0TmtLcWljNzhwWWstb2htQ3F5UU9VMnZNbTd2LUxYWmF5RTV1cWtOZWYyVGxObnpnUGdJZVJydUt0ZHlXek9EcDJjOFh3c1l6cDFtNXRyVzZuQlZQa3dkSVdhTzB0TXlPakxNSXRsNHdwM0xKM05lSzFDYi1OWXEzazBlTzZhWmtnQ1JqVWo3WjJSZmt5bFlIeDkxUk1aOUdJeEpLZ1dWMnRFaFNGc3QxZDI4bU9MWlpTTjZJd0VNc1ktbEp3dnlzONIBgAJBVV95cUxPMUxzR0tmQ3Z4RlZIazBYazJHSEpSbGkzYTctZlRsNnZ1MXJOZmh4RXFpSFpqNG9IY0hjQlR2d3R2VUw5STJFT0tzdW5ZclVET3luZTRTc1BaY2NrSUE3RDcxcDNUa0tEalFyMzd4a0lTNnZkVC1HOS1OMFMzTkJjVFp5cUQ3cFE4QUs3bzNrbHdQNjFJZXNZX2UxZmhoSmlqQ0ItbGdGb2ZtdXpCYzdWWlh0LXRSNy1wcjkxdlI4YzdDSDUyLXJfd2ZOTzlWOWo5cVoweHRrVmNISnkxaGtWTm9HTVZPRjRIZmZ5M0lOX3dzaXJoMUtUSS05NktQTlFt?oc=5",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc3oxLW5DOG5OOGswZ1g3d0t1SE9qajdJblpzYnVNYV9CWlZTQlYtT3BkLWVzN3lneVZRVEZOM3lJc2NLU0JJQ09zemlYbGx1bjhYbjByajBlSE16dzgtRU5KY2dyZ1JpUWU1VE13bkp3c20zNG5MdllhY3hvVDg5bkwzQjQzWWZvOUN5MUVOWWFsbUZEWG5fWm53cFVGeFpkR2VaMHlCQlF5V2JVNkxxRXM2akhwMld6N2VheXFwdnRwUQ?oc=5",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbEdLNC12a0VpVW9VVUxNaDJ5SjlNWkZodEsxa0hrT244SUpPdmg0akxrNll3Y0tfZzRaMWd5NWhfOEpRTmVsZlNLRzQ2b19GcmR2RllSTDJUM08xQVF4QVVYTkstYXdCVmJBNmlUOEFJT2xqV3JpYmpWdXN1ZFdmZy1HTGNqaFJuV216SE5OYnFNeFhpTzhtY1hPVHhlTk1Oek8zel9UMThTVDdac1NrUkJ5WC1jMV9iR1pQSGxWZGQwZFotWmYwUDFySlI0LTktdU93RDlCUVZtZnJxRVHSAeMBQVVfeXFMTnJJMVd6U0pqYl9QY3dIcVFXVkZCWXJBb1ZjMXNQZ25kM296N09YRDZOOWwtVVlraHFrdERGUXplSDBmV0xIME9HamV6a2c0U1JFWGVaTHNMWG1Zb2FJX3pPVW0xaGtkZGEwWm1lX1lBTEJ2T0Y5S0FCUUJNa0lGRGwwSHF6NEtEcEVxdmVuaUJURlpEc3BWeWFjdWJzZzZDRzlSRHo4QkxfXzM4aGxjb0tvMVZnUHVJQWtpbmlCbmVKbU03dldrV2tXYnkzb2dmS196eE02NEFIU3pxM1NGWEFHNGc?oc=5",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWVN4RU8tRG5kR1lKUjRJcVQxVEtxUTI5Y3dPR2xfR2pCQ0Qwb2Q2R2tDZXJ1bHd0WVFEUXJQbWJBSFNWNF9NSWlCTkY0WDlfekQ0ZGhDZU9wVGpPNDBuOXJsZzZ2TmZ4VGRQRDhBLVpyWnZ5RWVPTUxSQ3N0TVN4Umg0Nk1YazA0dmFoVXd5MTBTWnVaNm1QNTd6VE9nZG1CaURLWDZhMWZOWU5QYTBEU2w2d0RHZ3NnWVc5UHBSNXBKcm5zblAydEIzUQ?oc=5",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRWtMS0dnbE1rell3NnZWSVBPMWZwc1lqdm1WQ2Y2b1RmbVZOVkItNHRZbm9MN2E1RnJheVVsX2l5ejMzSEFKZ1M4MV9HMmYwalIxcTVUQ0d0SXk0OUs5Z1BpRjk5aGlFN3Q5MS1LQ2dzZmRuLXJmdUk2ZG1VbXlIZnVMQ0VUUFhSczljbW1EQzRfemdSZVd2RnU4VXI2eWd6U3djUVZIeVkzVGt5ei1vSy1XTktxMi1WZlNjTmVocVdpMm9iaFZHQWx3WdIB0AFBVV95cUxNQ05fa0MwZVU4TDZOUEdUMlJWZzVhTEFQVVVwSUU5NmRoZVRwZHUxMDUzU3RJbU4xeWR5XzFPOUwyWkQ5c0hjNGRvSk1NcEpGSlBTVS1WVlNNYk5PQkFvdXpNSzBIRlFzOHRWdFVDS25PNnB4RGxjS05SNkV5c2pUYW1yRWFlM1ZVT05Md0JEcFNweEhjTDN1OEFiUDZac0JvMmZ3dENkeUlUTE9DcUJLN2FwdDI0S3BnQkx6SEkzUFlISVdSS1JCVXBnRHotdEow?oc=5",
+   "d": "2026-12-24",
+   "w": "2026-12-24T09:35"
   }
  ]
 }
