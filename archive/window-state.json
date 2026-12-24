@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T11:35:00+05:30",
+ "cutoff": "2026-12-24T12:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T09:35:00+05:30/2026-12-21T10:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 0,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 01:35 IST 21 Dec. Feeds 09:17 IST, 75/75 ok. add_repo not available; existing clone used (git fetch of main hung; ls-remote confirmed clone at origin HEAD). Duplicates: Medchal man in Russia drone strike (08:05 card), ASI Tirumala inscriptions (1 Dec), buffalo meat as mutton (Nizampet 20 Dec), Kazipet rail lines, AP ration kit. Skipped: TG Christmas school holidays (only 2024 pages), NCPCR social media draft (18 Dec), Hans Assembly/Nipah items (before lookback), Hormuz mines (Oct), Naidu fuel order (Apr), ILT20 final (minor world sports). Not opened: Kukatpally AI hall-ticket impersonation (Dailyhunt only), Hans ASHA welfare, APJAC CCS poll. Searches returned mostly old pages. Nothing published."
-  },
   {
    "window": "2026-12-21T10:05:00+05:30/2026-12-21T10:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 7,
    "review": 0,
    "gaps": "Lookback from 03:05 IST. Feeds 11:17 IST, 72/75 ok. add_repo not loaded; existing clone used. District searches not run (time); searches mostly returned old pages. Published: Singapore police shoot bus driver after expressway rampage, 21 injured (Stomp+Mothership+The Online Citizen; driver not named). Duplicates: CM Kondagattu visit Dec 26 (published 23 Dec 20:05). Skipped as old: ADR AP richest MLAs (19 Dec, already published), TDP donations ADR (June), Chittoor sugarcane fall (Aug), AP El Nino plan (only older pages), TG pump-set disconnection (only older pages), Rahul Gandhi Hyderabad (March page), AP cabinet decisions (Mahaa page undated/old). Not opened: TG forest land 2,245 ha (Hyderabad Mail), AP police Rolling Awards (The Hindu), Nalgonda yasangi area fall (HMTV)."
+  },
+  {
+   "window": "2026-12-24T11:35:00+05:30/2026-12-24T12:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 3,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 03:35 IST. Feeds 11:47 IST, 76/77 ok. add_repo not available; existing clone used. Only 3 district searches (Nalgonda, Karimnagar/Peddapalli, Guntur/Nellore/Kurnool). Published: Nalgonda One Town SI attached to HQ over Rs 70,000 bribe allegation (HMTV+V6, claim, SI not named), Warangal constable dies falling from train on Sabarimala trip (TV9+HMTV), Rafale 114-jet deal may bring final assembly to Hyderabad (V6+Vaartha+Andhra Jyothy, claim). Duplicates: Visakha Utsav Jan 1-3 (published 22 Dec), Pamba drowning (23 Dec), property tax OTS 90% waiver (23 Dec). Skipped old: Odisha Kandhamal 9 workers generator fumes (23 Dec pages), CAT 2026 results (23 Dec 17:19), Jagan local polls (Nov pages), TG HC RTI portal (22 Dec). Single source (sensitive): Karimnagar 17 Nipah quarantine discharged (HMTV only), Uppal home guard found dead (Siasat only). Not opened: AP NQAS 2nd rank (Eenadu; possibly same as 23 Dec AP care story)."
   }
  ],
  "seen": [
@@ -5548,6 +5548,61 @@
    "url": "https://mahaanews.co.in/ap-cabinet-meeting-concluded/",
    "d": "2026-12-24",
    "w": "2026-12-24T11:35"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nalgonda-suryapet/nalgonda-1-town-si-ramulu-attached-to-hq-over-bribery-allegation-229758",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/nalgonda-one-town-si-attached-to-headquarters-over-alleged-extortion-of-rs-70000-from-government-employee",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://tv9telugu.com/national/two-telangana-devotees-die-in-separate-accidents-on-sabarimala-journey-1986802.html",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/warangal/tragedy-strikes-sabarimala-pilgrims-two-telangana-youths-die-in-separate-accidents-229720",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/rafale-fighter-jets-manufacturing-in-hyderabad",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://vaartha.com/telangana/hyderabad/rafale-deal-hyderabad-assembly-plant-114-jets/825192/",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/visakhapatnam/visakha-utsav-2027-beach-road-to-become-festival-street-says-collector-229713",
+   "d": "2026-12-24",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://ntvtelugu.com/national-news/odisha-kandhamal-9-workers-die-generator-smoke-1047876.html",
+   "d": "2026-12-24",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.oneindia.com/education-jobs/cat-2026-result-declared-12-candidates-score-100-percentile-3-women-among-toppers-8298071.html",
+   "d": "2026-12-24",
+   "w": "skipped"
+  },
+  {
+   "url": "https://hmtvlive.com/telugu-news/karimnagar/karimnagar-collector-reviews-quarantine-17-cleared-for-discharge-229750",
+   "d": "2026-12-24",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/telangana-waives-90-interest-on-property-tax-arrears-under-ots-issues-latest-guidelines-520575.html",
+   "d": "2026-12-24",
+   "w": "duplicate"
   }
  ]
 }
