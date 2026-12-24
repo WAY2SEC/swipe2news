@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T16:35:00+05:30",
+ "cutoff": "2026-12-24T17:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T14:35:00+05:30/2026-12-21T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 06:35 IST 21 Dec. Feeds 14:42 IST, 77/77 ok. add_repo not available; existing clone used. Published: TG Labour Minister Vivek Venkatswamy Japan jobs talks with Okayama Gakuin University (DC 14:24, single, routine), IRCTC hotels case money-laundering charges framed against Rabri Devi and Tejashwi (The Federal + Daily Excelsior + Daijiworld; court proceeding). Duplicates: Prasanthi Express coaches (12:05 card), China MERS (20 Dec card). Skipped: BJP Ramchander Rao agitation plan (DC/PTI single source, party politics), Explorer tiger 800 km to Amrabad (BBC page not opened; latest other pages 7 and 15 Dec, no new development), AP El Nino Rayalaseema review (Andhra Jyothy 20 Dec 04:34, before lookback). Not opened: Vizianagaram-Palakonda road (The Hindu, no page found), Kukunoorpally MGNREGA worker death (HMTV single, only old pages found), Konaseema community hall, Delhi DTC bus (only old pages). imagecheck: pre-existing credits.json errors only. SSR index/sitemap changes not committed."
-  },
   {
    "window": "2026-12-21T15:05:00+05:30/2026-12-21T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 08:05 IST. Feeds 16:14 IST, 76/77 ok. add_repo not available; existing clone used. Standard searches returned mostly old pages (RTI portal PIL = 22 Dec, Palnadu Gamalapadu crash = 19 Nov, Agni-Prime rail test = 2025, Yokohama = Nov, Naidu revenue = 2025, Olympics/oocyte = 18-21 Dec); district searches (Nizamabad, Khammam, Tirupati, Nellore, Kakinada, Sangareddy, Anantapur, Mahabubnagar) returned only tag pages. Published: Pakistan Khyber funeral suicide blast (AP+Arab News+The National; tolls differ 13/14/18), CM seeks Davos pavilion from Piyush Goyal, Vikarabad HAM roads Rs 30.24 cr, President Murmu ends Hyderabad stay (ETV live blog). Skipped: Nipah daily bulletin with no new numbers, Shailima HC hearing (single source, accused named), Nagole missing children SIT (minors)."
+  },
+  {
+   "window": "2026-12-24T16:35:00+05:30/2026-12-24T17:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 08:35 IST. Feeds 16:49 IST, 77/77 ok. add_repo not available; existing clone used. Search results mostly old/tag pages (district searches Warangal, Srikakulam, Khammam, Guntur, Karimnagar, Siddipet, Adilabad returned nothing current). The Hindu pages refused by fetcher; their text read via khanlist mirror. Published: CM to move resolution against Delimitation Bill on last Assembly day (Oneindia Telugu + The Hindu), PMAY-U 2.43 lakh houses completed in TG (The Hindu, Lok Sabha data). Duplicates: Rs 401 cr PMGSY roads (15:05), Malkajgiri crime report, Gulf of Oman crew rescue (old Siasat page). Skipped single source/ETV live-blog URL already used: Siddipet first in state Swachh survey, Adilabad Jendaguda tiger pugmarks, Medak Kaudipally fratricide (sensitive, single). Old: Naidu Vadlamudi visit (22 Dec), Action TESA Rambilli."
   }
  ],
  "seen": [
@@ -5908,6 +5908,26 @@
    "url": "https://www.ap7am.com/en/115912/andhra-pradesh-cm-orders-complete-overhaul-of-revenue-system",
    "d": "2026-12-24",
    "w": "old"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/cm-revanth-reddy-to-move-resolution-against-delimitation-bill-on-last-day-of-assembly-sessions-520615.html",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-to-pass-resolution-against-delimitation-cm-revanth-reddy/article71852251.ece",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/243-lakh-houses-completed-under-pmay-u-scheme-in-telangana/article71852412.ece",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/guntur/cm-chandrababu-naidu-to-visit-vadlamudi-on-dec-25-1154282",
+   "d": "2026-12-24",
+   "w": "skipped"
   }
  ]
 }
