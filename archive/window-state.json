@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T07:05:00+05:30",
+ "cutoff": "2026-12-24T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-20T22:05:00+05:30/2026-12-20T23:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 22,
-   "published": 12,
-   "late": 12,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 14:05 IST. No 22:35 run found, so START = 22:05. Feeds 22:20 IST, 72/75 ok (PIB, district Jagtial, Parvathipuram Manyam:en failed, HTTP 429). add_repo not available; existing clone used. Duplicates: Jagan on Rangampeta idol, Alaganoor breach, Narayanpet Anganwadi, Agraharam women's hall, Shah at BJP meet. Single source, not published: Jawaharnagar temple theft (Disha), Vegayammapeta house attack (HMTV), Nandipet dog attack (Disha), South Sudan famine (Reuters). Skipped: Makthal Praja Garjana poster. Not opened: Eenadu Gudivada Kuchipudi and Koppavaram theft, The Hindu (SLBC, rural roads, APSEB fitment, APSRTC strike, JSW iron ore, organic mela), France 24 plot. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-20T23:05:00+05:30/2026-12-21T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 8,
    "review": 0,
    "gaps": "06:35 run left no state; window from 06:05 cutoff, lookback from 22:05 IST 23 Dec. Feeds 05:18 IST (older than 1 h), 74/75 ok; search fallback used (16 searches incl. 8 district). add_repo not loaded; existing clone used. Search index stale: no in-window article page found. Skipped as old (pages opened): Seethakka anganwadi facilities (DC, 30 Jul), anganwadi 90% electrified (Siasat, 16 Jul), eco-tourism near tiger reserves (Siasat, 21 Jul), Jampanna Vagu search (DC, 1 Aug), missionary school Christmas holidays (Hans, 23 Dec 15:23), bank holiday Dec 24 (Hans, 21 Dec), Azharuddin Christmas review (IndToday, 11 Dec), Malaysia BN pull-out (21 Dec). Not opened (no in-window result): Mulugu Karregutta missing boy, Hyundai 408 acres, Telangana TD membership, Rajya Sabha anti-doping bill, IIT-M Rs 2.25 cr package, Revanth-KCR farmhouse challenge."
+  },
+  {
+   "window": "2026-12-24T07:05:00+05:30/2026-12-24T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 6,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 6,
+   "review": 1,
+   "gaps": "07:35 run left no state; window from 07:05 cutoff, lookback from 23:05 IST 23 Dec. Feeds 07:14 IST, 77/77 ok. add_repo not loaded; existing clone updated. District searches returned only tag pages. Published: Kavya Warangal IT (Hans), AP Teacher MLC enrolment (Hans), Amaravati plot loans SLBC (AP7AM+TV9), Madikonda tank fencing (Hans), Asifabad Khelo India bronzes (Hans), Vardhannapet MLA merged villages (Hans). Skipped as old: Quthbullapur biggest seat (TT 22 Dec), Medicover ABO kidney (TT 23 Dec 17:25), CAT 2026 results (AJ 23 Dec 18:43), Pollard interim UN chief (19 Dec), Tirumala record darshan (TTD page 2025), Rafale Aug article. Review: Rafale Hyderabad assembly line (Eenadu/Samayam; only blog page opened, no time). AP Cabinet preview not published (decisions pending)."
   }
  ],
  "seen": [
@@ -4996,6 +4996,66 @@
   },
   {
    "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
+   "d": "2026-12-24",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/kadiyam-kavya-seeks-central-support-for-warangals-it-growth-1155152",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/teacher-mlc-rolls-opened-for-fresh-enrolment-1155096",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891285/chandrababu-directs-banks-to-grant-loans-immediately-on-amaravati-farmers-returnable-plots",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/amaravati-farmers-cm-chandrababu-orders-banks-to-provide-loans-without-30-year-link-documents-1986792.html",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/collector-directs-officials-to-fence-madikonda-challa-cheruvu-1155158",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/district-athletes-shine-at-khelo-india-games-win-bronze-medals-1155156",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/mla-nagaraju-seeks-special-powers-for-gram-panchayats-in-merged-villages-1155159",
+   "d": "2026-12-24",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/wife-donates-kidney-despite-blood-group-mismatch",
+   "d": "2026-12-24",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/education/cat-2026-results-declared-12-candidates-score-100-percentile-3-women-among-sj-1588530.html",
+   "d": "2026-12-24",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.outlookindia.com/international/un-catherine-pollard-interim-chief-guterres-successor-deadlock",
+   "d": "2026-12-24",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.indiandefensenews.in/2026/12/indias-325-lakh-crore-rafale-deal-nears.html",
+   "d": "2026-12-24",
+   "w": "review"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/amaravathi/ap-cabinet-meeting-today-amaravati-naidupeta-food-parks-on-agenda-229688",
    "d": "2026-12-24",
    "w": "skipped"
   }
