@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T13:05:00+05:30",
+ "cutoff": "2026-12-24T13:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T11:05:00+05:30/2026-12-21T11:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 03:05 IST 21 Dec. Feeds 11:17 IST, 74/75 ok. add_repo not available; existing clone used. Published: Modi Winter Session remarks (Revoi/AIR 11:23), DRC Ebola 6,800 deaths (UN News + FMT + Telangana Today; was single-source last run). Duplicates: AgriGold bond check (18 Dec), APSRTC 2,386 Sankranti buses (20 Dec), Quantum Leap Day (preview 20 Dec; only same-day previews found, no report of unveiling yet), Vijayawada station water test (20 Dec), Hyderabad traffic curbs (20 Dec). Skipped: oocyte accused re-arrest (DC 23:44 / Hans 02:06, before lookback), TT strangers advisory (2022 article), Chinakuri count 36 (conflicts with earlier 50 toll card), BJP executive (only old pages), gold price (metals task), Telangana Today Ebola alone earlier. District searches (Nalgonda, Khammam, Vizag, Kurnool, Warangal, Nellore, Nizamabad) returned only old tag pages. Generated index.html/en/te/hi/sitemap.xml SSR changes not committed (outside allowed files)."
-  },
   {
    "window": "2026-12-21T11:35:00+05:30/2026-12-21T12:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 04:35 IST. Feeds 12:44 IST, 70/77 ok. add_repo not available; existing clone used. Searches (incl. 8 district searches) returned mostly old/tag pages; most TG/AP feed items (DK Aruna rail line, Keesaragutta EO suspension, Mustabad KTR posters, para throwball, AP Rolling awards, NQAS) could not be opened at any outlet. Published: Russia-Ukraine 48-hour Christmas ceasefire (Al Jazeera+ITV). Single source (political claim): Revanth dares KCR on Erravelli 44 acres (Siasat full text; TOI only via aggregator headline)."
+  },
+  {
+   "window": "2026-12-24T13:05:00+05:30/2026-12-24T13:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 05:05 IST. Feeds 13:25 IST, 75/75 ok. add_repo not available; existing clone used. District searches (Khammam, Srikakulam/Vizianagaram, Nizamabad/Adilabad, Tirupati/Chittoor) returned only tag/old pages. Published: Banjara Hills Indiramma towers + 1 lakh more Hyderabad homes (TV9, single), DK Aruna seeks Krishna-Vikarabad line in Lok Sabha (Vaartha, single, late), Air India to double Mumbai intl flights from Apr 2027 (Business Standard; ANI refused). Duplicate: Telangana Rs 30,000 cr summer aid (Bhatti, 23 Dec). Skipped old: AP pension DBT change from 1 Jan (pages 12/19 Dec), Secunderabad GRP 2026 stats (23 Dec pages). Not opened: TG HC RTE 25% quota (Prime9/NIE), Byreddy Shabari Dupadu-Bethamcherla line (Hindu), AP cocoa cluster (Andhra Jyothy), Pakistan funeral bombing (single HT), Ayodhya crash (other state, skipped)."
   }
  ],
  "seen": [
@@ -5638,6 +5638,41 @@
    "url": "https://www.siasat.com/revanth-dares-kcr-to-prove-erravelli-farmhouse-is-only-44-acres-3607003/",
    "d": "2026-12-24",
    "w": "single"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/hyderabad-indiramma-housing-scheme-telangana-plans-one-lakh-houses-for-urban-poor-1986961.html",
+   "d": "2026-12-24",
+   "w": "2026-12-24T13:35:00+05:30"
+  },
+  {
+   "url": "https://vaartha.com/telangana/telangana-mps-raise-railway-reorganisation-promises-in-parliament/825276/",
+   "d": "2026-12-24",
+   "w": "2026-12-24T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.business-standard.com/companies/news/air-india-double-international-flights-mumbai-april-2027-chandrasekaran-126122400456_1.html",
+   "d": "2026-12-24",
+   "w": "2026-12-24T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/ap-pension-update-2027-new-pension-distribution-rules-from-january-sh-1169153.html",
+   "d": "2026-12-24",
+   "w": "2026-12-24T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/andhrapradesh/ap-ntr-bharosa-pension-update-centres-share-to-be-credited-directly-to-bank-accounts-227368",
+   "d": "2026-12-24",
+   "w": "2026-12-24T13:35:00+05:30"
+  },
+  {
+   "url": "https://telanganatoday.com/theft-drug-cases-dip-in-secunderabad",
+   "d": "2026-12-24",
+   "w": "2026-12-24T13:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/secunderabad-grp-logs-drop-in-thefts-railway-deaths-in-2026-2016786",
+   "d": "2026-12-24",
+   "w": "2026-12-24T13:35:00+05:30"
   }
  ]
 }
