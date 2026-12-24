@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T15:35:00+05:30",
+ "cutoff": "2026-12-24T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T13:35:00+05:30/2026-12-21T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 05:35 IST 21 Dec. Feeds 13:42 IST, 76/77 ok. add_repo not available; existing clone used. Published: Warangal ex-minister's brother murder case - wife taken into custody (Deccan Chronicle 13:24 + V6 + Oneindia Telugu; accused not named; supari figures conflict, left out). New card, not an update of the 18 Dec card (that card is archive-only). Duplicates: Visakhapatnam kidney racket 3 more arrests (card 1szm 'Tenali kidney case: 3 more held'), V Hanumantha Rao Delhi fast (20 Dec card). Skipped: Kavitha 10,371 tanks claim (only a Sep DC page with the same figure found). Not opened: KCR Erravalli resurvey (Siasat refused; DC page is from 16 Dec notice), Tirupati six country bombs (DC single, no page), AP 88,955 acres (ETV/NewsBytes via Google News only), Thapar Vizag campus, Nagarjuna Sagar low. Not published by rule: Hyderabad nitrogen-gas suicides (method), Hanuman idol bulldozer row (single, communal). District searches (Warangal, Khammam, Guntur, Kadapa) returned tag pages. imagecheck: pre-existing credits.json errors only. SSR index/sitemap changes not committed."
-  },
   {
    "window": "2026-12-21T14:05:00+05:30/2026-12-21T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 07:05 IST. Feeds 15:12 IST. add_repo not available; existing clone used. District searches (Karimnagar, Khammam, Guntur/Vijayawada, Visakhapatnam, Gadwal, Mahabubabad, Peddapalli, Medak) mostly tag/old pages. Published: TG-ElevenLabs voice AI pact (Siasat+Telangana Today), MP Vamsi seeks Rs 2,000 cr for Godavari Pushkaralu (Vaartha+V6+Andhra Jyothy, late), Gadwal annual crime report (HMTV). Duplicates: ED palm-oil ghee (23 Dec), TG Rs 30,000 cr drought aid (23 Dec), EV tax waiver (23 Dec), AP steel/Naidu Vizianagaram (23 Dec), AP Christmas Rs 5,000 (23 Dec). Skipped: Gulf of Oman MV KEN G rescue (first reported 23 Dec), FDI 49% PSB bill (same as banking bill card). Single source sensitive skipped: TPCC seeks ECI data on SIR foreign nationals (only NDTV text opened; DC only via aggregator)."
+  },
+  {
+   "window": "2026-12-24T15:35:00+05:30/2026-12-24T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 07:35 IST. Feeds 15:45 IST, 76/77 ok. add_repo not available; existing clone used. District searches limited (Nalgonda, Nizamabad/Pocharam returned only tag/old pages). Published: NH-65 Hyderabad-Vijayawada six-laning approved by CCEA (DC+IANS+Telugu360), Kukatpally 3-day traffic diversions for CMC encroachment drive (Siasat), 21st Grand Nursery Mela at HMDA Grounds (DC). Duplicates: Malkajgiri annual crime report (The Hindu/Siasat; covered 14:35), Steel Exchange Vizianagaram plant (23 Dec), AP Cabinet (11:05 card). Single source sensitive skipped: CM to move resolution against Delimitation Bill on last Assembly day (only Oneindia Telugu opened; The Hindu not found). Skipped: Pakistan KP blast (no page opened), Fitch inflation (no current page found), Hyundai R&D (22 Dec land story). Not opened: PIB NH-65 release (search returned only June PIB pages)."
   }
  ],
  "seen": [
@@ -5843,6 +5843,36 @@
    "url": "https://www.millenniumpost.in/nation/ed-busts-fake-ghee-racket-in-tgana-andhra-687847",
    "d": "2026-12-24T15:35",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/centre-approves-rs10287-cr-six-laning-of-hyderabadvijayawada-highway-2017066",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://www.siasat.com/three-day-demolition-drive-in-kukatpally-traffic-advisory-issued-3607243/",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/lifestyle/culture-and-society/21st-all-india-grand-nursery-mela-inaugurated-in-hyderabad-2017060",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/cm-revanth-reddy-to-move-resolution-against-delimitation-bill-on-last-day-of-assembly-sessions-520615.html",
+   "d": "2026-12-24",
+   "w": "single"
+  },
+  {
+   "url": "https://www.thehawk.in/news/india/cabinet-greenlights-6-laning-of-nh-65s-hyderabad-vijayawada-section-for-rs-10287-crore",
+   "d": "2026-12-24",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.telugu360.com/centre-approves-%E2%82%B910287-crore-hyderabad-vijayawada-highway-expansion-travel-time-to-drop-to-3-hours/",
+   "d": "2026-12-24",
+   "w": "dup"
   }
  ]
 }
