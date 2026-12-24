@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-24.json
 
-**172 error(s), 2 warning(s)**
+**172 error(s), 5 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,9 @@ Files: news.json, archive/2026-12-24.json
 
 ## Warnings
 
+- 24.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
+- 24.12.2026: e/road-widening used 2× (no similar picture left in the library – consider adding one)
+- 24.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/bus-stand-rush used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
