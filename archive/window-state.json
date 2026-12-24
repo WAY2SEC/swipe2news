@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T10:05:00+05:30",
+ "cutoff": "2026-12-24T10:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T08:05:00+05:30/2026-12-21T08:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 2,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 6,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 00:05 IST 21 Dec. Feeds 08:17 IST, 73/75 ok. add_repo not available; existing clone used. Duplicates: AP Quantum Leap Day (covered 18/20 Dec), TG TET schedule (19 Dec), AP ration ₹250 kit (19 Dec), Kadapa orchard tanker subsidy (18-19 Dec), 10 lakh acres crop shift (20 Dec), Telugu-states cold (20 Dec; NTV 21 Dec has no new recorded figures). Skipped (old): Hormuz tanker mines (Oct 2026). Not opened / no dated 2026 page: TG Christmas holidays (Sakshi Education), AP Christmas holidays (Lokal), Vijayawada rail water test (NIE), Tirumala chakrasnanam (Disha), AP Aadhaar gaps (Samayam), Vijayawada bike-taxi chain snatching (TOI). Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-21T08:35:00+05:30/2026-12-21T09:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 01:35 IST. Feeds 09:47 IST, 76/77 ok. add_repo not loaded; existing clone used. Feed URLs (Siasat, Al Jazeera, France24) refused by fetch (not from search); search mostly returned old pages. District searches: Nalgonda (tag pages only). Published: Chinakuri mine all 10 arrested (Business Today+Federal/PTI+DC), Gwalior telecom zone bhoomi puja today (KNN+Communications Today; found via ETV live blog 06:52). Duplicates: Visakha Utsav (22 Dec), Madanapalle bus. Skipped: Seethakka-President egg racket (UNI 23 Dec, old), India-SL 2nd T20 preview (only source link already used), Vijaya Dairy vigilance, Korisapadu bus-lorry 6 injured, Wanaparthy Chityala murder, Peddapalli TBGKS yatra (single-source sensitive). Not opened: Pollard interim UN chief, Russian strikes before Christmas truce, Uppal home guard death, Rafale fuselage Hyderabad, CAT 2026 results, TG ElevenLabs helplines."
+  },
+  {
+   "window": "2026-12-24T10:05:00+05:30/2026-12-24T10:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 02:05 IST. Feeds 10:19 IST, 74/75 ok. add_repo not loaded; existing clone used. District searches not run (time); searches mostly returned old pages. Published: Vijayawada SIB inspector held in Rs 17 lakh robbery (ap7am+iDreamPost+ETV live blog; accused not named), Sandhya Theatre case Nampally court CDR order, next hearing Jan 8 (Siasat+Pioneer). Duplicates: Metro-2 Khattar, Ola/Uber night halt, Army irrigation expert. Skipped: Uppal home guard death (single source opened, suspected suicide), TG HC RTI portal (TT 22 Dec, old), Jagan local polls (Hans 22 Nov, old), AP 789 LI schemes (12 Nov, old), Rayalaseema rice prices (Oct), Finland drone (Nov). Not opened: SIR Serilingampally deletions, Aarogyasri 63% private, AP shrimp prices, China MERS (22 Dec older reports)."
   }
  ],
  "seen": [
@@ -5428,6 +5428,36 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRa0NsNVhtSktDN2o1TTYwUDljUlFHWkFnSTFXZWxYTV9oazdvZ0E4NjM2ZTRXd3VjalJVVWUySUNnMXZ4cHV2Y29hWThrUzdyVGwxbXp1c3JsWi0yZEU3U1ZJTmplTGRuQ3hJcHluaTlpRG90dnVEN2F2UUI?oc=5",
    "d": "2026-12-24",
    "w": "2026-12-24T10:05"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891289/big-twist-in-vijayawada-robbery-case-as-sib-inspector-turns-out-to-be-mastermind",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/police-questioned-over-missing-records-in-allu-arjun-case-3607006/",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/missing-hyderabad-home-guard-found-dead-in-uppal-after-nine-days-3607001/",
+   "d": "2026-12-24",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-high-court-directs-government-to-make-rti-portal-fully-functional",
+   "d": "2026-12-24",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/jagan-calls-local-polls-a-democracy-under-siege-1144577",
+   "d": "2026-12-24",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/naidu-sets-june-deadline-for-restoration-of-789-li-schemes-1141144",
+   "d": "2026-12-24",
+   "w": "skip"
   }
  ]
 }
