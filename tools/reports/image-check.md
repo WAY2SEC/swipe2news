@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-24.json
 
-**172 error(s), 5 warning(s)**
+**172 error(s), 6 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,7 @@ Files: news.json, archive/2026-12-24.json
 
 ## Warnings
 
+- 24.12.2026: e/telangana-assembly used 2× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/road-widening used 2× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
