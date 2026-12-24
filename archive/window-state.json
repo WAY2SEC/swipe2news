@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T15:05:00+05:30",
+ "cutoff": "2026-12-24T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T13:05:00+05:30/2026-12-21T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST 21 Dec. Feeds 13:17 IST, 74/75 ok. add_repo not available; existing clone used. Published: Musk plans to hide engagement counts on X main feed (Tribune/ANI + IANS). Updated (chg, v2): TG Assembly card 1szmbfm -> BAC sets session till Dec 30, six sitting days (Andhra Jyothy, Oneindia Telugu, V6). Duplicates: Quantum Leap Day chip (still only previews; unveiling in 4:50 pm session), Avanigadda tipper crash (09:05 card). Skipped: AP fuel shortage Naidu directive (AIR page is from Apr 2026), Telangana police strangers' party warning (only a 2022 page found). Not opened: buffalo meat sold as mutton (only old H-FAST pages found), Payal Shankar women's quota (only older pages), AP 3-vehicle crash with 7-year-old (no page found). imagecheck: 172 pre-existing credits.json errors, none on new stories. SSR index/sitemap changes not committed."
-  },
   {
    "window": "2026-12-21T13:35:00+05:30/2026-12-21T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 06:35 IST. Feeds 14:48 IST, 76/77 ok. add_repo not available; existing clone used. District searches (Nalgonda, Srikakulam, Warangal, Eluru/West Godavari, Jagtial/Karimnagar, Adilabad, Siddipet) returned only tag/old pages. Published: HYDRAA fences Bairamalguda Middela Cheruvu (Siasat+DC), Kurnool DSC exams from Dec 26 (The Hindu via KhanList copy), Rs 401.15 cr PMGSY TG rural roads (ETV Bharat live blog), CM seeks Metro Phase-II nod (Siasat PTI, late). Skipped thin: Utnoor/Jendagudem tiger, Kamareddy Kondapur leopard, Siddipet Swachh first (ETV blog, too few facts). Single source sensitive skipped: Medak Kaudipally fratricide (ETV only), Nagole missing children SIT (minors). Not opened: ThePrint metro (bot check), AP ETV live blog (no entries after 08:30)."
+  },
+  {
+   "window": "2026-12-24T15:05:00+05:30/2026-12-24T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST. Feeds 15:12 IST. add_repo not available; existing clone used. District searches (Karimnagar, Khammam, Guntur/Vijayawada, Visakhapatnam, Gadwal, Mahabubabad, Peddapalli, Medak) mostly tag/old pages. Published: TG-ElevenLabs voice AI pact (Siasat+Telangana Today), MP Vamsi seeks Rs 2,000 cr for Godavari Pushkaralu (Vaartha+V6+Andhra Jyothy, late), Gadwal annual crime report (HMTV). Duplicates: ED palm-oil ghee (23 Dec), TG Rs 30,000 cr drought aid (23 Dec), EV tax waiver (23 Dec), AP steel/Naidu Vizianagaram (23 Dec), AP Christmas Rs 5,000 (23 Dec). Skipped: Gulf of Oman MV KEN G rescue (first reported 23 Dec), FDI 49% PSB bill (same as banking bill card). Single source sensitive skipped: TPCC seeks ECI data on SIR foreign nationals (only NDTV text opened; DC only via aggregator)."
   }
  ],
  "seen": [
@@ -5783,6 +5783,66 @@
    "url": "https://www.thehansindia.com/andhra-pradesh/ap-dsc-2026-hall-tickets-released-exams-from-26-dec-1153346",
    "d": "2026-12-24",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-elevenlabs-tie-up-to-boost-startups-public-services-3607210/",
+   "d": "2026-12-24T15:35",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/t-hub-facilitates-elevenlabs-partnership",
+   "d": "2026-12-24T15:35",
+   "w": "published"
+  },
+  {
+   "url": "https://vaartha.com/telangana/mp-gaddam-vamsi-krishna-demands-rs-2000-crore-godavari-pushkaralu-lok-sabha/825124/",
+   "d": "2026-12-24T15:35",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/mp-gaddam-vamsi-krishna-demands-rs-2000-crore-for-godavari-pushkaralu",
+   "d": "2026-12-24T15:35",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/godavari-pushkaralu-2000-crore-funds-mp-vamsi-krishna-telangana-1588729.html",
+   "d": "2026-12-24T15:35",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/mahaboobnagar/gadwal-crime-report-2026-crimes-against-women-up-property-offences-down-229895",
+   "d": "2026-12-24T15:35",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ndtv.com/india-news/congress-seeks-data-on-foreign-nationals-identified-during-sir-in-telangana-12506940",
+   "d": "2026-12-24T15:35",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/six-indians-among-13-rescued-after-gulf-of-oman-ship-attack-3607221/",
+   "d": "2026-12-24T15:35",
+   "w": "skipped"
+  },
+  {
+   "url": "https://gulfnews.com/world/mena/six-indians-among-13-rescued-from-ship-hit-in-gulf-of-oman-1.500794426",
+   "d": "2026-12-24T15:35",
+   "w": "skipped"
+  },
+  {
+   "url": "https://vaartha.com/telangana/telangana-summer-water-power-crisis-30000-crore-aid/825359/",
+   "d": "2026-12-24T15:35",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/ap-cm-chandrababu-announces-206-crore-for-christian-welfare-in-ap-vk-1588213.html",
+   "d": "2026-12-24T15:35",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.millenniumpost.in/nation/ed-busts-fake-ghee-racket-in-tgana-andhra-687847",
+   "d": "2026-12-24T15:35",
+   "w": "duplicate"
   }
  ]
 }
