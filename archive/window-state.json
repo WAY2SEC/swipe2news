@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T08:35:00+05:30",
+ "cutoff": "2026-12-24T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T05:05:00+05:30/2026-12-21T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 21:05 IST 20 Dec. No 05:35 run found, so START = 05:05. Feeds 05:17 IST, 75/75 ok. add_repo not available; existing clone used. Duplicates: Cherlapally ghee units, Telangana Assembly agenda, constable test turnout. Skipped (published before lookback): AgriGold bond verification at 700 AP police stations from 21 Dec (Hans/DC 18-19 Dec; Sakshi Bapatla item not opened), INS Amini, Russia-Ukraine holiday ceasefires. Not opened: ANI ART control room (fetch error), PJTSAU VC letter (no search hit). Search returned mostly older items; no new India/world story confirmed in window. Uncovered TG/AP events remain."
-  },
   {
    "window": "2026-12-21T06:05:00+05:30/2026-12-21T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 00:05 IST. Feeds 08:13 IST, 76/77 ok. add_repo not loaded; existing clone used. District searches not run (time). Published: Madanapalle school bus overturn (NewsMeter+Disha+ETV), 20 paddy silos (Hans), Amaravati economic region (Hans), Palnadu tiger (ETV live), TG RERA fines (ETV live). Duplicates: Army engineer tunnel post, Sircilla phone recovery, Revanth-Khattar Metro-2. Skipped as old: Ramu KIYG (IANS 23 Dec), TG 52 KIYG medals (TT 22 Dec), HC RTI portal (TT 22 Dec), Cyclone Murasu NDRF (Nov), AP quantum chip (21 Dec), Odisha generator deaths (23 Dec, other state). Single source sensitive not published: Madhurawada crash 2 dead, Krishnalanka robbery inspector arrest, Vijaya Dairy vigilance checks. AP Cabinet preview not published."
+  },
+  {
+   "window": "2026-12-24T08:35:00+05:30/2026-12-24T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 3,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 8,
+   "review": 0,
+   "gaps": "Lookback from 00:35 IST. Feeds 08:44 IST, 76/77 ok. add_repo not loaded; existing clone used. 8 district searches (Nalgonda, Kurnool, Khammam, Srikakulam, Nizamabad, Nellore, Karimnagar, Guntur) returned only tag pages. Published: Kalaripayattu gold winner house (Hans+NTV+UNI), TG police duty meet 4th title (NT+DC+UNI), US-China truce to Jul 10 2027 (PBS/AP+France24). Skipped: Starlink Ukraine (Via Satellite only; speed-limit detail unclear), Bhatti El Nino (Hans/Siasat 19 Dec, old), US-China truce SCMP/AlJazeera/Bloomberg (old), KIYG CM speech (11-12 Dec, old). Not opened: Mulugu missing boy, Secunderabad 14 trains cancelled, TG semiconductor 25% subsidy, HC RTE order, Seethakka-President egg racket."
   }
  ],
  "seen": [
@@ -5108,6 +5108,86 @@
    "url": "https://telanganatoday.com/telangana-posts-best-kiyg-medal-haul",
    "d": "2026-12-24",
    "w": "2026-12-24T08:35"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/cm-revanth-reddy-sanctions-indiramma-house-for-gold-medallist-1154991",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://ntvtelugu.com/telangana-news/khelo-india-gold-medalist-venkatalakshmi-indiramma-house-1048022.html",
+   "d": "2026-12-24",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/admin-kiyg-medalist-telangana-cm-gesture/287008",
+   "d": "2026-12-24",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/telangana-police-win-overall-championship-for-fourth-consecutive-year-2591971",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-cops-clinch-overall-title-at-70th-all-india-police-duty-meet-2016859",
+   "d": "2026-12-24",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.uniindia.com/sports/sports-telangana-all-india-police-duty-meet/287404",
+   "d": "2026-12-24",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+   "d": "2026-12-24",
+   "w": "pub"
+  },
+  {
+   "url": "https://uk.news.yahoo.com/us-china-extend-trade-truce-005409869.html",
+   "d": "2026-12-24",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
+   "d": "2026-12-24",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/no-fund-crunch-to-tackle-el-nio-challenges-bhatti-1153125",
+   "d": "2026-12-24",
+   "w": "old"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-to-launch-16-week-el-nino-awareness-campaign-in-jan-3604084/amp/",
+   "d": "2026-12-24",
+   "w": "old"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-working-to-help-athletes-win-olympic-medals-cm-reddy-3598689/amp/",
+   "d": "2026-12-24",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/will-hone-talent-to-bag-olympic-medals-cm-revanth-1150682",
+   "d": "2026-12-24",
+   "w": "old"
+  },
+  {
+   "url": "https://scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
+   "d": "2026-12-24",
+   "w": "old"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+   "d": "2026-12-24",
+   "w": "old"
+  },
+  {
+   "url": "https://news.bgov.com/daily-tax-report-international/china-pledges-to-implement-further-trade-truce-extension-with-us",
+   "d": "2026-12-24",
+   "w": "old"
   }
  ]
 }
