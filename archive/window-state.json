@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-24T17:05:00+05:30",
+ "cutoff": "2026-12-24T17:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-21T15:05:00+05:30/2026-12-21T15:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 07:05 IST 21 Dec. Feeds 15:18 IST, 74/75 ok. add_repo not available; existing clone used. Published: Delhi Sangam Vihar DTC bus 6 dead 30 hurt (ETV Bharat + Deccan Herald + DC/PTI; toll per officials, not final), Bhavani Deeksha special trains Vijayawada–Palasa/Tirupati (Oneindia Telugu, single, routine), Jiyaguda gaushala hay godown fire Rs 20 lakh loss (Siasat + Mana Telangana). Skipped: BRS complaint to Speaker on Gun Park protest (TT single, party allegation), Nagole accident third death (TT single, death), Visakhapatnam Cooperative Bank 9 directors resign (only Chenab Times aggregator; The Hindu not opened), HYDRAA Osman Sagar demolitions (Hans 02:12, before lookback). Duplicates: TG Assembly session (cards exist). Not opened: Munsif Jiyaguda page (fetch error). District searches (Nalgonda, Khammam, Nizamabad, Adilabad, Srikakulam, Nellore, Anantapur, Kakinada) returned only tag/old pages. SSR index/sitemap changes not committed."
-  },
   {
    "window": "2026-12-21T15:35:00+05:30/2026-12-21T16:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 08:35 IST. Feeds 16:49 IST, 77/77 ok. add_repo not available; existing clone used. Search results mostly old/tag pages (district searches Warangal, Srikakulam, Khammam, Guntur, Karimnagar, Siddipet, Adilabad returned nothing current). The Hindu pages refused by fetcher; their text read via khanlist mirror. Published: CM to move resolution against Delimitation Bill on last Assembly day (Oneindia Telugu + The Hindu), PMAY-U 2.43 lakh houses completed in TG (The Hindu, Lok Sabha data). Duplicates: Rs 401 cr PMGSY roads (15:05), Malkajgiri crime report, Gulf of Oman crew rescue (old Siasat page). Skipped single source/ETV live-blog URL already used: Siddipet first in state Swachh survey, Adilabad Jendaguda tiger pugmarks, Medak Kaudipally fratricide (sensitive, single). Old: Naidu Vadlamudi visit (22 Dec), Action TESA Rambilli."
+  },
+  {
+   "window": "2026-12-24T17:05:00+05:30/2026-12-24T17:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 6,
+   "late": 3,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 09:05 IST. Feeds 17:21 IST, 75/75 ok. add_repo not available; existing clone used. Published: Shailima HC pleas dismissed (sensitive; Telugu360 + Disha + NewsMeter), Annamayya footpath ban extended (DC), Lu-177 isotope / Vizag reactor (IANS), Khammam MP heritage PPP plea (Hans), Kamareddy leopards (Andhra Jyothy), SC judge at Yadagirigutta (NT News). Duplicates: army engineers for irrigation (23 Dec), Goyal meeting (16:35), Hyd–Vijayawada highway. Skipped: Jaishankar India–Japan skilled workers (ThePrint blocked by browser check), Madakasira farmers day (published 05:34, before lookback). District searches: Nalgonda, Nizamabad/Kamareddy, Srikakulam/Vizianagaram, Nellore/Prakasam, Mahabubnagar/Wanaparthy/Nagarkurnool, Anantapur/Kurnool/Chittoor - mostly old results."
   }
  ],
  "seen": [
@@ -5928,6 +5928,61 @@
    "url": "https://www.thehansindia.com/news/cities/guntur/cm-chandrababu-naidu-to-visit-vadlamudi-on-dec-25-1154282",
    "d": "2026-12-24",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.telugu360.com/egg-extraction-case-no-relief-for-ktrs-wife-shailima-in-telangana-high-court/",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/setback-for-kalvakuntla-shailima-in-high-court-court-dismisses-quash-petitions-610739",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/telangana/ktrs-wife-shailima-faces-setback-in-high-court-over-sadguru-health-care-petitions-781973",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tirumala-ban-on-annamayya-footpath-extended-to-one-year-over-wildlife-threat-2017081",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://ianslive.in/india-meets-over-90-pc-of-domestic-requirement-of-key-medical-isotope-for-cancer-treatment--20261224171803",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/khammam/raghuram-reddy-seeks-priority-for-telangana-heritage-sites-under-heritage-ppp-policy-1155291",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/nizamabad/kamareddy-leopard-movement-two-locations-suchi-1588810.html",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://www.ntnews.com/nalgonda/supreme-court-judge-visits-yadadri-2592356",
+   "d": "2026-12-24",
+   "w": "p"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/services-of-army-experts-for-irrigation-projects-minister-uttam-meets-general-dheeraj-seth-583170",
+   "d": "2026-12-24",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/adopt-micro-irrigation-biochar-amid-el-nio-collector-1155075",
+   "d": "2026-12-24",
+   "w": "old"
+  },
+  {
+   "url": "https://theprint.in/india/india-japan-working-to-improve-mobility-of-skilled-indian-workers-jaishankar/3135422/",
+   "d": "2026-12-24",
+   "w": "skip"
   }
  ]
 }
