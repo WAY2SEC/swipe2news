@@ -181,14 +181,14 @@ Files: news.json, archive/2026-12-24.json
 
 ## Warnings
 
+- 24.12.2026: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
+- 24.12.2026: e/municipal-council-meeting used 3× (no similar picture left in the library – consider adding one)
+- 24.12.2026: e/food-manufacturing used 3× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/justice-scales used 2× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/legal-aid-consultation used 2× (no similar picture left in the library – consider adding one)
-- 24.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
-- 24.12.2026: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/road-widening used 3× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/court-hearing used 2× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/telangana-assembly used 2× (no similar picture left in the library – consider adding one)
-- 24.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/court-building used 2× (no similar picture left in the library – consider adding one)
 - 24.12.2026: e/bus-stand-rush used 2× (no similar picture left in the library – consider adding one)
