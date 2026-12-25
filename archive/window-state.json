@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-25T09:35:00+05:30",
+ "cutoff": "2026-12-25T10:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-22T07:05:00+05:30/2026-12-22T08:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Window 07:05-08:05, lookback from 23:05 IST 21 Dec. Feeds 07:24 IST but only 11/75 ok (Google News outlet/district feeds HTTP 503). add_repo not available; existing clone used. Feed URLs not from a search are refused by fetch. Published: Vizag 2-day water cut (Hans India). Updated with chg: US House passes AI chip bills 331-0 (AJ+Axios) on China chip card 1qvvmlx. Duplicates: AP SI/constable dates, Oasis ART, gaming zone fire, CLAT, UN caretaker Pollard. Skipped: Hyderabad water cut 'Dec 22' (Jagran, conflicts with TT Dec 23 card), Hello Vizag Mindi cut (no pub time), world single-source items (max 2 world). Not opened: Raah-e-Rahmat (Hindu), GMRIT-BSNL (Hindu), KTR music festival (Hindu, political single source), Saddam Haftar (AJ/F24), North Korea nuclear (AJ). 8 district searches yielded nothing new."
-  },
   {
    "window": "2026-12-22T08:05:00+05:30/2026-12-22T08:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 01:05 IST. Feeds 09:10 IST, 72/77 ok. add_repo not available; existing clone used. Published 1: Trump to sign China chip-curb bill (AP via ABC News, 02:42 IST). Old pages (before lookback): TG-Rajasthan SCCL power JV (IANS/NationPress 24 Dec 22:48), Khairatabad by-poll appeal adjourned to Dec 28 (Telangana Today 24 Dec 22:38). Duplicate: Naidu Skyroot/EtherealX stones (22 Dec preview card; event later today). Skipped: Dal Lake houseboat fire (other state, no casualties). Not opened (fetch refused): Siasat power JV/chips/Dal Lake, Guardian chips, US News, UPI, The Hill. No current page found: Congo floods 115 dead, NIE Doppler radars, NIE AP QR codes, Canada OCI advisory, JEE withdrawal. District searches limited (Hyderabad, AP general) - returned old pages."
+  },
+  {
+   "window": "2026-12-25T09:35:00+05:30/2026-12-25T10:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 01:35 IST. Feeds 09:51 IST, 77/77 ok. add_repo not available; existing clone used. Published 3: Sabarimala Hyderabad pilgrims mini-bus gorge, 19 injured (PTI via DC/DH + Onmanorama), Tirumala 36-hr darshan wait (DC + NTV), SCR 10 Sankranti specials (10TV + V6). Duplicates: Polavaram Rs 8,323 cr (same Lok Sabha reply as 60% card), SC bishop order (24 Dec card), Narlapur Krishna water (24 Dec card). Old: Prof Santhamma death (16 Dec). No current page found: AP AI policy cabinet, NEET-PG local status HC, Komatireddy Rs 30,000 cr roads, Telangana Davos 13 policies, graveyard HC extension. No district searches this run."
   }
  ],
  "seen": [
@@ -5528,6 +5528,31 @@
    "url": "https://www.siasat.com/trump-to-sign-bill-curbing-chinas-access-to-us-computing-chips-3607594/",
    "d": "2026-12-25",
    "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/kerala/hyderabad-sabarimala-pilgrims-19-injured-as-mini-bus-falls-into-gorge-in-keralas-peruvanthanam-2017269",
+   "d": "2026-12-25",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tirumala-darshan-waiting-time-reaches-36-hours-2017270",
+   "d": "2026-12-25",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/telangana/south-central-railway-key-decision-10-special-trains-arranged-on-various-routes-for-the-sankranti-festival-hn-1174456.html",
+   "d": "2026-12-25",
+   "w": "pub"
+  },
+  {
+   "url": "https://tmv.in/article/government-advances-polavaram-irrigation-project-with-key-milestone-and-funding-boost",
+   "d": "2026-12-25",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/prof-chilukuri-santhamma-us-2nd-lady-usha-vances-grandmother-dies-at-98-in-visakhapatnam-2014434",
+   "d": "2026-12-25",
+   "w": "old"
   }
  ]
 }
