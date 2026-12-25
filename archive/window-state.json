@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-25T12:35:00+05:30",
+ "cutoff": "2026-12-25T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-22T10:35:00+05:30/2026-12-22T11:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 3,
-   "review": 1,
-   "gaps": "Window 10:35-11:05, lookback from 02:35 IST 22 Dec. Feeds 10:43 IST, 76/77 ok. add_repo not available; existing clone used. Published: Hasina Dec 25-27 return (Siasat/IANS + Deccan Chronicle, claim), AP census officer transfer freeze till 31 Mar 2027 (HMTV), Kia Carens consumer order Rs 1.10 lakh (NewsMeter). Duplicates: AP final roll 3.78 cr (Dec 19 card), TG SIR final roll (Dec 20 card; no final numbers yet), UN caretaker Pollard (Dec 19), Mega PTM (Kakinada Dec 20; Hans Anantapur 20 Dec pre-lookback), Dada tickets. Skipped: Lodenga Ramu double gold (DC/IANS 21 Dec 20:27-21:02, pre-lookback), Christmas school holidays (dup Dec 21), Telugupost transfer ban (Aug 2026). Review: Kailasagiri Rs 50 cr ropeway (HelloVizag, no publication time; NIE not found). Not opened: Warangal airport A-320 AAI (Eenadu only, old results), Shamshabad Rs 30 lakh drugs chase, sarpanch pre-arrests, 47 Manyam temples (NIE not found)."
-  },
   {
    "window": "2026-12-22T11:05:00+05:30/2026-12-22T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 04:05 IST. Feeds 12:23 IST, 74/75 ok. add_repo not available; existing clone used. Published 4: Nirmal census phase-2 plan (Hans), Mahabubnagar CPS DA arrears petition (Hans, claim), Wanaparthy MLA Christmas gifts (Hans), Kinshasa floods 115 dead (AP/CP24 + Xinhua, sensitive, confirmed). Skipped as before lookback: AP HC FMG NEET-PG local status (Medical Dialogues 23 Dec), Jagtial bus rush (Hans 02:08), Anantapur fodder (03:57), Puttaparthi PUDA office (03:55), Shivani archery gold (02:42). Not opened: Al Jazeera Congo (permission timeout), US News (robots), ThePrint Srinagar snow (bot check). Search returned mostly old items; fake-job couple Rs 4 cr (NDTV/NewsBytes), Polluru hydro, Doppler radars, AP 59 highway projects not found in search. No district searches."
+  },
+  {
+   "window": "2026-12-25T12:35:00+05:30/2026-12-25T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 04:35 IST. Feeds 12:50 IST, 74/77 ok. add_repo not available; existing clone used. Published 2: CM Revanth meets rail minister Vaishnaw (Telugu Post 12:27, single; Kishan Reddy call context from DC/Hans), Japan cabinet approves record FY2027 budget (FMT/AFP 08:25). Duplicates: statehood activists portal (card 24 Dec), EV tax waiver (card 23 Dec). Skipped: TG HC RTI portal order (TT 22 Dec 23:27, before lookback), Skyroot Tirupati factory (NewsBytes Sep 2025, old), Naidu Mission RISE aerostat (only previews, no report of event yet). Not opened: Japan Times (client error), Lokal (JS only). Search returned mostly old results; 4 district searches, nothing new."
   }
  ],
  "seen": [
@@ -5843,6 +5843,31 @@
    "url": "https://www.thehansindia.com/news/cities/vijayawada/p4-support-propels-shivani-to-win-asian-gold-1155532",
    "d": "2026-12-25",
    "w": "old"
+  },
+  {
+   "url": "https://www.telugupost.com/telangana/chief-minister-revanth-reddys-visit-delhi-continues-1628440",
+   "d": "2026-12-25",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/japan-govt-approves-record-budget-request-for-fiscal-2027",
+   "d": "2026-12-25",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/business/skyroot-to-build-indias-1st-private-rocket-factory-in-tirupati/tldr",
+   "d": "2026-12-25",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-to-inaugurate-missions-showcasing-indigenous-aerospace-technology-2014988",
+   "d": "2026-12-25",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/revanth-seeks-kishan-reddys-help-for-rrr-metro-phase-ii-approvals-2017138",
+   "d": "2026-12-25",
+   "w": "dup"
   }
  ]
 }
