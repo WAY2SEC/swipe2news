@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-25T19:35:00+05:30",
+ "cutoff": "2026-12-25T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-22T17:35:00+05:30/2026-12-22T18:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 5,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 09:35 IST. Feeds 17:48 IST. add_repo not loaded; existing clone used. Published: SCR cancels 14 daily trains Dec 26-28 (Pioneer, SCR PR 664); Kodangal HKMCF kitchen 72,056 students (Telangana Today + DC); Lambasingi 15 dome rooms opened by Durgesh (The Hindu via aggregator + Andhra Prabha, cost differs 6.30 vs 7.5 cr); APSRTC Bhogapuram airport buses (The Hindu); German ~EUR30m grant for Pudimadaka green hydrogen (SolarQuarter). Duplicates: US Congress AI chip bill (House card 21 Dec), Naidu Quantum Valley logo (21 Dec quantum chip card). Skipped: Asifabad bus crash (single source opened none), Sadasivapet ACB, Anantapur chain-snatching gang, Centre-Meta summons (search gave only older July items). Left for next run: BJP MLA ACDP funds, Harish Rao vs Rahul, JNTU-TriQuanta, Hindupur murder, Chevella phones recovered. build_previews ok; SSR index/sitemap changes not committed."
-  },
   {
    "window": "2026-12-22T18:05:00+05:30/2026-12-22T18:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 11:05 IST. Feeds 19:20 IST, 71/75 ok. add_repo not available; existing clone used (reset to origin/main). Published 1: Vizag Regional Saras exhibition Jan 6–17 (HMTV 18:47). Update recorded: Guntur near-space card h19kdilp – Hyderabad students' ANANTHA COM-SAT also launched (NewsBytes 19:09 + The Hindu via KhanList 18:48). Old/out of lookback: Hyundai NIMZ land (Dec 22 pages), Hasina return (Dec 22–23 pages), Telangana cold-ease (only 2021 page found). Skipped (page not found by search): Ponguleti 9.42 lakh PMAY houses, NH-216 Narsapuram, Jawahar LIS Khammam, Galla award, Andhra-EESL battery, Motor Vehicles amendment (only older pages)."
+  },
+  {
+   "window": "2026-12-25T19:35:00+05:30/2026-12-25T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 11:35 IST. Feeds 19:42 IST, 74/77 ok. add_repo not available; existing clone used (reset to origin/main). Published 3: Malakpet fake LG/Samsung service-centre racket, 2 brothers held (NewsMeter 19:24 + The Hindu feed 19:22; Hindu page not opened), KTR questions Revanth on Sunburn permission (Siasat 16:05 + Telangana Today 16:06; lbl claim), Meghalaya illegal coal mine blast (The News Mill 18:37 + Millennium Post 18:00 + NE News 19:52; deaths unconfirmed, figures differ). Duplicates/old: AP rare earth corporation (card 24 Dec), PMAY 2 lakh TG houses (only Sept 2026 pages), Rajnath Telangana (card 16:05). Skipped/not found: China-US chip law (only older pages), Zojila airlift (only older pages), Bharat Taxi 15,000 drivers, Hyderabad printing press fire, Cabinet model BIT (only older pages); ANI KTR page refused. 8 district searches: landing/old pages only."
   }
  ],
  "seen": [
@@ -6233,6 +6233,56 @@
    "url": "https://indtoday.com/cold-wave-conditions-in-hyderabad-from-dec-27/",
    "d": "2026-12-25",
    "w": "old"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/searching-for-lg-samsung-service-centres-on-google-hyderabad-police-expose-scam-by-brothers-782047",
+   "d": "2026-12-25",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/fake-appliance-service-centre-racket-busted-two-brothers-held-in-hyderabad/article71856552.ece",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/selective-outrage-ktr-questions-revanth-over-sunburn-nod-3607826/",
+   "d": "2026-12-25",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/if-sunburn-is-a-drug-party-cancel-hyderabad-event-ktr-dares-revanth-reddy",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.aninews.in/news/national/politics/selective-outrage-ktr-corners-revanth-reddy-over-permissions-for-sunburn-show-in-hyderabad20261225185826/",
+   "d": "2026-12-25",
+   "w": "skipped"
+  },
+  {
+   "url": "https://thenewsmill.com/2026/12/meghalaya-illegal-coal-mine-explosion-traps-multiple-workers/",
+   "d": "2026-12-25",
+   "w": "published"
+  },
+  {
+   "url": "https://www.millenniumpost.in/big-stories/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalayas-thangsko-village-688315",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://nenews.in/assam/assam-cm-office-steps-in-after-meghalaya-coal-mine-blast-5-darrang-workers-feared-dead/75637",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://indianpsu.com/meghalaya-coal-mine-explosion-thangsko-workers-trapped/",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://dailypioneer.com/india/telangana-2-lakh-pm-awas-houses-shivraj-chouhan",
+   "d": "2026-12-25",
+   "w": "skipped"
   }
  ]
 }
