@@ -1,8 +1,8 @@
 # Image policy check
 
-Files: news.json, archive/2026-12-25.json
+Files: news.json, archive/2026-12-26.json
 
-**172 error(s), 5 warning(s)**
+**172 error(s), 3 warning(s)**
 
 ## Errors
 
@@ -182,8 +182,6 @@ Files: news.json, archive/2026-12-25.json
 ## Warnings
 
 - 25.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
-- 25.12.2026: e/public-health-coverage-desk used 2× (no similar picture left in the library – consider adding one)
 - 25.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
-- 25.12.2026: e/protest-dharna-chowk used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
