@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-25T11:35:00+05:30",
+ "cutoff": "2026-12-25T12:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-22T09:35:00+05:30/2026-12-22T10:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Window 09:35-10:05, lookback from 01:35 IST 22 Dec. Feeds 09:46 IST, 76/77 ok. add_repo not available; existing clone used. Published: Hyundai unit NIMZ land Rs 61.16 cr (Business Upturn + HDFC Sky). Duplicates: Hyderabad traffic curbs for President visit (Dec 20 card), Medchal/TG youth in Russia (Dec 21 card; Deccan Herald pages found are Mar 2024, no new confirmation), Quantum chip (Dec 21). Skipped: Hindupur wife-husband killing (first reported HMTV 21 Dec 11:18, before lookback; outlets differ on details), TGRERA villa bar (NewsMeter Apr 2026 / Siasat 3 Dec), Ramchander Rao solo polls (TT 15 Dec), KTR vs CM and Nimmala vs Ambati (no 22 Dec article opened). Not opened: Dammapeta copper wire gang (HMTV Google link only), Congress women MLAs oocyte memorandum (TOI not found), Jaggareddy Sangareddy remarks. District searches (Nalgonda, Guntur, Karimnagar) returned only tag pages."
-  },
   {
    "window": "2026-12-22T10:05:00+05:30/2026-12-22T10:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 03:05 IST. Feeds 11:16 IST, 73/75 ok. add_repo not available; existing clone used. Published 4: Sircilla youth 10 govt jobs (TV9+HMTV+AP7AM), TG Rs 2,227.51 cr health grants RS reply (Medical Dialogues), Moosapet CMC footpath demolition + traders protest (Telangana Today), CBI brings Mahadev accused from Dubai (DC+Hans/PTI, sensitive, accused not named). Updated 1 with chg: Tirumala Alipiri gates closed, only RTC buses (V6; V6 says ~24h wait vs card 36h – number kept). Duplicates: logistics park, onion procurement, Future City crime, H-V highway, Shailima HC, AP Sankranti buses, Kondagattu CM visit. Not opened: Vajpayee tributes (Telangana Today fetch refused), ANI Mahadev. One district search (Nalgonda) only."
+  },
+  {
+   "window": "2026-12-25T11:35:00+05:30/2026-12-25T12:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 1,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 7,
+   "review": 0,
+   "gaps": "Lookback from 03:35 IST. Feeds 11:51 IST, 76/77 ok. add_repo not available; existing clone used (first worked on a stale local main by mistake; reset to origin/main before publishing, nothing wrong was pushed). Published 1: APTDC boating expansion (The Hindu via KhanList, single). Duplicates of earlier cards today: Tirumala Alipiri gates (V6), tri-commissionerate cybercrime fall (Siasat), Sabarimala bus (Siasat/Federal), Mahadev accused (Business Today/Hans), Trump GCC review (Business Standard/DT Next). Old/outside lookback: APMDC IPO March 2027 (Hans 01:33), Nizamabad toddy chemicals (DC/Siasat 24 Dec 21:14), Karimnagar 17 Nipah contacts discharged (DC/Siasat 24 Dec), Maddimadugu FRO attack (TT/DC 24 Dec), Rajasthan-Singareni power JV (NationPress 24 Dec 22:48), Kondagattu darshan halt Dec 26 (V6 24 Dec 22:03; CM visit card exists), Tirupati Space City stones (DC/Hans 22 Dec). Searches mostly returned old results (Tilak Varma, Vande Bharat, AP liquor bail)."
   }
  ],
  "seen": [
@@ -5723,6 +5723,71 @@
    "url": "https://telanganatoday.com/modi-shah-pay-tributes-to-vajpayee",
    "d": "2026-12-25",
    "w": "not-opened"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/aptdc-plans-to-expand-boating-activities-across-andhra-pradesh/article71855535.ece",
+   "d": "2026-12-25",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/tirumala-crowds-surge-alipiri-gates-closed-only-rtc-buses-allowed-uphill",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/cybercrime-cases-fall-across-three-commissionerates-in-2026-3607620/",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/bus-falls-into-gorge-19-sabarimala-pilgrims-from-hyderabad-hurt-3607623/",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.businesstoday.in/india/story/rs92000-crore-mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai-575656-2026-12-25",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.business-standard.com/world-news/trump-orders-assessment-of-offshoring-of-american-jobs-through-gccs-126122500052_1.html",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cm-naidu-sets-march-deadline-for-apmdc-ipo-1155482",
+   "d": "2026-12-25",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/excise-officials-seize-adulterated-toddy-chemicals-worth-1280-lakh-one-held-2017141",
+   "d": "2026-12-25",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/17-nipah-contacts-discharged-after-21-day-hospital-quarantine-in-karimnagar-2017132",
+   "d": "2026-12-25",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/forest-range-officer-allegedly-attacked-on-duty",
+   "d": "2026-12-25",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.nationpress.com/national/rajasthan-seeks-fast-track-of-telangana-power-jv",
+   "d": "2026-12-25",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.v6velugu.com/temporary-suspension-of-darshan-at-kondagattu-temple-on-december-26",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-to-lay-stones-for-space-city-projects-at-routhusuramala-2016273",
+   "d": "2026-12-25",
+   "w": "skipped"
   }
  ]
 }
