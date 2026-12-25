@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-25T17:05:00+05:30",
+ "cutoff": "2026-12-25T17:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-22T15:05:00+05:30/2026-12-22T15:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 2,
-   "sensitive": 3,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 07:05 IST. Feeds 15:24 IST, 74/75 ok. add_repo not loaded; existing clone used. Published: Kamareddy station ganja 3 youths held (ntnews 14:46 + Prabha + Disha + HMTV; HMTV says 3 kg vs 2.26 kg, noted), Narsipatnam 4 women 20 kg ganja (AajTak 12:16 + The Hindu 15:10), Gandepalli NH crash father dies (DC 13:55 + Sunday Guardian 13:49; victim not named), Nalgonda Rs 20 cr skill centre 1,071 trained (HMTV 09:22, single routine). Duplicates: AP final electoral roll 3.78 cr (cards 16/17/19 Dec, no new figures), AP pension centre share to bank (card 19 Dec), AP quantum chip (21 Dec). Skipped: China vs US chip curbs (only 10 Dec statement found), Musi canal leak fixed (Hans 04:00, before lookback). Not opened: Badvel commissioner suspension, Hyderabad Metro Phase-2 CS review, constable syllabus complaint, Kendriya Vidyalaya Bhadradri, TG assembly transgender bill (msn robots). District searches Nalgonda/Suryapet, Khammam/Bhadradri, Tirupati/Nellore/Chittoor, Visakhapatnam gave mostly tag pages. build_previews ok; generated index/sitemap SSR changes not committed."
-  },
   {
    "window": "2026-12-22T15:35:00+05:30/2026-12-22T16:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 7,
    "review": 0,
    "gaps": "Lookback from 08:35 IST. Feeds 16:48 IST, 75/77 ok. add_repo not available; existing clone used. Published 2: TTD Annaprasadam Rs 4 cr (DH/PTI 16:14 + DC), Koti mosque intact per Waqf Board (IND Today 15:03 + Siasat; sensitive, official statement). Duplicates: Tirumala rush/Alipiri (already updated card 1h7ycv1), Revanth high-speed rail, Kondagattu. Skipped as old events: TG HC RTI portal (order 22 Dec), AP green hydrogen German grant (21-23 Dec), Jagtial CLAT rank (20 Dec), archery medals (22 Dec). Other state not major: Karnataka Dy CM microfinance. Search engine returned mostly old results; district searches gave nothing new."
+  },
+  {
+   "window": "2026-12-25T17:05:00+05:30/2026-12-25T17:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 3,
+   "late": 3,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 09:05 IST. Feeds 17:11 IST, 76/77 ok. add_repo not available; existing clone used. Published 3: Indrakeeladri VIP darshans cancelled (10TV 16:41), Warangal CP New Year event permission by Dec 28 (HMTV 16:32 + Disha), Finland says downed object likely Russian cruise missile (AP 16:27 + Reuters; sensitive, lbl claim). Duplicates/old: TG panchayat unspent Rs 576 cr (event 22 Dec, already covered), EV tax waiver (covered), Medak boy killed (covered). Skipped: Etihad Riyadh/Dammam (page dated 27 Nov), Royalty Inspector posts (no official page found), HMWSSB record (not found), AP DA schedule (only old results), Kurnool abortion death (sensitive, not cross-checked). Search engine mostly returned old results."
   }
  ],
  "seen": [
@@ -6073,6 +6073,41 @@
    "url": "https://telanganatoday.com/telangana-high-court-directs-government-to-make-rti-portal-fully-functional",
    "d": "2026-12-25",
    "w": "skip"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/indrakeeladri-devotee-rush-vip-darshan-cancelled-sn-1174726.html",
+   "d": "2026-12-25",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/warangal/warangal-cp-makes-prior-permission-must-for-new-year-2027-events-230369",
+   "d": "2026-12-25",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/warangal/prior-police-permission-is-mandatory-for-new-year-celebrations-610938",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.wsls.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+   "d": "2026-12-25",
+   "w": "published"
+  },
+  {
+   "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newsmeter.in/data-stories/rs-576-crore-in-village-funds-remains-unused-across-telangana-nizamabad-tops-the-list-781822",
+   "d": "2026-12-25",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://gulfnews.com/business/aviation/etihad-cancels-abu-dhabi-flights-to-dammam-and-riyadh-until-december-31-1.500762958",
+   "d": "2026-12-25",
+   "w": "skipped"
   }
  ]
 }
