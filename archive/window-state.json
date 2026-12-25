@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-25T18:35:00+05:30",
+ "cutoff": "2026-12-25T19:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-22T16:35:00+05:30/2026-12-22T17:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 08:35 IST. Feeds 16:44 IST, 75/77 ok. add_repo not loaded; existing clone used. Published: Telangana final SIR voter roll 2,70,18,911 general electors (Hans India 16:34 + NewsMeter Telugu 16:47 + Siasat 16:50; CEO C Sudharsan Reddy), AP free medicines list 708->757 (Hans India 16:11 + Deccan Chronicle 16:38, PTI; minister Satya Kumar Yadav). Skipped: AP final roll 3.78 cr (figures published 16-17 Dec, before lookback), DC TG SIR forecast (15 Dec). Not opened (Siasat fetch refused): railing collapse at shirt sale, 30+ injured (place unknown); Revanth 'no need to bring delimitation Bill again'. Left for next run (Google News only, not opened): Amrabad tiger in snare (HMTV/Disha), Vikarabad Ananthasagar leopard kills calf (HMTV), AP power demand 300 MU (Andhra Jyothy), Kodangal community kitchen (HMTV), Naidu 3,000 teachers (DC). District searches Khammam, Siddipet, Nizamabad, Nellore, Tirupati, Kakinada gave tag pages only. build_previews ok; SSR index/sitemap changes not committed."
-  },
   {
    "window": "2026-12-22T17:05:00+05:30/2026-12-22T17:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 10:05 IST. Feeds 18:11 IST, 75/77 ok. add_repo not available; existing clone used. Published 3: Skyroot Rs 400 cr rocket campus groundbreaking, Tirupati (Business Standard 18:06), Jagan alleges Juvvaladinne harbour land leased to Sagar Defence (DC/PTI 17:39 + Asianet/ANI 17:00; sensitive, lbl claim), Dr Reddy's CEO Erez Israeli resigns (Elets 16:13 + AIR News + NewsBytes). Duplicates/old: PMAY 2 lakh TG houses (only Sept 2026 pages found), Revanth high-speed rail, Tirumala rush, Kondagattu. Skipped: Srisailam jam (only old results), TG fund shortage (Hindu page not found), forex reserves (only old results), Lalaguda suicide (private family, not opened), Kavali harassment and Rangampeta idol row (single source), ANI Jagan page refused. District searches returned old results."
+  },
+  {
+   "window": "2026-12-25T18:35:00+05:30/2026-12-25T19:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 10:35 IST. Feeds 18:49 IST, 76/77 ok. add_repo not available; existing clone used. Published 3: AP Sanjeevani monthly village health camps from Dec 26 (South First 18:27), Mangalhat 9.6 kg ganja arrest (Andhrajyothy 18:36 + The Hindu feed 18:37; Hindu page not opened), Sathupalli Godavari tunnel trial run (Disha 18:34; visible byline 13:04 conflicts with meta). Update recorded: Tirumala card 1h7ycv1 – protocol VIP break darshan cancelled Dec 27–29 (Deccan Herald 18:58 + Hindudayashankar 18:43). Duplicates: Naidu NH-65 thanks (card 24 Dec), Revanth high-speed rail, EV tax waiver, statehood portal. Skipped: Mulugu missing boy (no new development), Pope/Trump-Cuba/Russia truce (only old search results), KTR Sunburn (only old results). 8 district searches: old/landing pages only."
   }
  ],
  "seen": [
@@ -6173,6 +6173,36 @@
    "url": "https://www.siasat.com/centre-to-approve-2l-houses-for-telangana-under-pm-awas-yojana-3544008/",
    "d": "2026-12-25",
    "w": "2026-12-25T18:35"
+  },
+  {
+   "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-launches-sanjeevani-app-for-digital-health-records-monthly-village-camps-from-26-december/",
+   "d": "2026-12-25",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/hyderabad-9-6-kg-ganja-seizure-vvnp-1589190.html",
+   "d": "2026-12-25",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/interstate-marijuana-transporter-held-with-96-kg-consignment-in-mangalhat/article71856403.ece",
+   "d": "2026-12-25",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/khammam/godavari-waters-reach-sathupalli-a-four-decade-old-dream-comes-true-610964",
+   "d": "2026-12-25",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/andhra-pradesh/heavy-rush-at-tirumala-pushes-darshan-waiting-time-to-48-hours-ttd-urges-devotees-to-delay-temple-visits-4267559",
+   "d": "2026-12-25",
+   "w": "update"
+  },
+  {
+   "url": "https://hindudayashankar.com/devotional/ttd-cancels-vip-break-darshan-including-for-protocol-dignitaries-from-december-27-to-29/",
+   "d": "2026-12-25",
+   "w": "update"
   }
  ]
 }
