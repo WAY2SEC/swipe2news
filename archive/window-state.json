@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-25T20:05:00+05:30",
+ "cutoff": "2026-12-25T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-22T18:05:00+05:30/2026-12-22T18:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 10:05 IST. Feeds 18:19 IST, 74/75 ok. add_repo not loaded; existing clone used. Published: TG panchayats Rs 576.58 cr unspent 15th FC funds, Nizamabad top (NewsMeter 17:50 + Hindudayashankar 16:23, Lok Sabha written reply). Skipped: Sadasivpet sub-registrar ACB arrest (single source NewsMeter, sensitive), Kavya Maran sports board (CricTracker article is Aug 2025), gold worst year (Nation 10 Dec, old). Searches for wheat acreage, Hormuz ships, Australia cyber attack, graduate enrolment, KIYG closing, Chevella phones, NTR baby kits, AP power demand, SEBI FPI rules gave only older items. build_previews ok; SSR index/sitemap changes not committed."
-  },
   {
    "window": "2026-12-22T18:35:00+05:30/2026-12-22T19:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 11:35 IST. Feeds 19:42 IST, 74/77 ok. add_repo not available; existing clone used (reset to origin/main). Published 3: Malakpet fake LG/Samsung service-centre racket, 2 brothers held (NewsMeter 19:24 + The Hindu feed 19:22; Hindu page not opened), KTR questions Revanth on Sunburn permission (Siasat 16:05 + Telangana Today 16:06; lbl claim), Meghalaya illegal coal mine blast (The News Mill 18:37 + Millennium Post 18:00 + NE News 19:52; deaths unconfirmed, figures differ). Duplicates/old: AP rare earth corporation (card 24 Dec), PMAY 2 lakh TG houses (only Sept 2026 pages), Rajnath Telangana (card 16:05). Skipped/not found: China-US chip law (only older pages), Zojila airlift (only older pages), Bharat Taxi 15,000 drivers, Hyderabad printing press fire, Cabinet model BIT (only older pages); ANI KTR page refused. 8 district searches: landing/old pages only."
+  },
+  {
+   "window": "2026-12-25T20:05:00+05:30/2026-12-25T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 1,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 8,
+   "review": 0,
+   "gaps": "Lookback from 12:05 IST. Feeds 20:13 IST, 11/77 feeds ok (feeds_ok low). add_repo not available; existing clone used (reset to origin/main). Published 1: Sridhar Babu asks Centre to support Telangana like other states at Raikal (Rangareddy) PMGSY/PMAY-G event (Deccan Chronicle 15:21 + Siasat 20:02 + NewsMeter 16:40). Duplicates: Naidu near-space/quantum upskilling (UNI; card 15:35), Medak/Adilabad Christmas (TT page is 2025), ₹401 cr PMGSY (card 24 Dec). Skipped/old: Naidu agri university (Lokmat page is Dec 2025), NMC NEET-SS deadline (Dec 22), ThePrint Naidu Christians (Cloudflare), Kakinada 112 villages water, TG fund shortage, KCR poems, Haragopal, Finland envoy summons, Pope Urbi et Orbi, Peru toll, Sudan RSF (search returned only older pages). YSRCP panchayat claim and SABAR SIR analysis: single source, sensitive – not published. District searches: landing/old pages only."
   }
  ],
  "seen": [
@@ -6283,6 +6283,36 @@
    "url": "https://dailypioneer.com/india/telangana-2-lakh-pm-awas-houses-shivraj-chouhan",
    "d": "2026-12-25",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/treat-all-states-equally-support-telangana-sridhar-babu-to-centre-2017327",
+   "d": "2026-12-25",
+   "w": "2026-12-25T20:35"
+  },
+  {
+   "url": "https://www.siasat.com/support-telangana-like-other-states-sridhar-babu-tells-centre-3608102/",
+   "d": "2026-12-25",
+   "w": "2026-12-25T20:35"
+  },
+  {
+   "url": "https://newsmeter.in/politics/treat-all-states-equally-sridhar-babus-message-to-centre-on-telanganas-development-782038",
+   "d": "2026-12-25",
+   "w": "2026-12-25T20:35"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/event-ap-cm-25ms33/289518",
+   "d": "2026-12-25",
+   "w": "2026-12-25T20:35"
+  },
+  {
+   "url": "https://www.lokmattimes.com/national/chandrababu-naidu-seeks-establishment-of-central-agri-university-in-andhra/",
+   "d": "2026-12-25",
+   "w": "2026-12-25T20:35"
+  },
+  {
+   "url": "https://theprint.in/india/andhra-govt-committed-to-christians-welfare-cm-naidu/3133972/",
+   "d": "2026-12-25",
+   "w": "2026-12-25T20:35"
   }
  ]
 }
