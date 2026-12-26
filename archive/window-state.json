@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T21:05:00+05:30",
+ "cutoff": "2026-12-26T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T19:05:00+05:30/2026-12-23T19:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 1,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 11:05 IST. Feeds 19:18 IST, 74/75 ok. add_repo not loaded; existing clone used. Published: Sangareddy Sabarimala pilgrim drowns in Pamba at Ranni (Onmanorama 15:53 + DC, South First, NewsMeter Telugu; police case; no name). Skipped: Nirmal man dies in Dubai (single source, death), APSRTC 2,386 Sankranti buses (Hans 20 Dec, old). Duplicates: TG ₹30,000 cr El Nino aid (17:05 card), SLBC army engineers/mid-2028 (17:35 card). Not opened (fetch refused, no in-window search result): Kondagattu CM visit Dec 26, HAM roads Komatireddy, Chittoor sugarcane, Golconda amphetamine peddler, ₹1.5 cr gold cheating six held, RTC bus-truck collision, oocyte NHRC/President pleas, Guardian mistletoe genome (Guinness record dated Sep 2025)."
-  },
   {
    "window": "2026-12-23T19:35:00+05:30/2026-12-23T20:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 12:35 IST. Feeds 20:50 IST, 72/77 ok. add_repo not available; existing clone fetched to origin/main. Published 2: four Telangana youths (Ramayampet/Hyderabad) die in fog crash near Jaipur (10TV 19:59 + Vaartha + Mana Telangana, confirmed, no names); HMWSSB summer water alert as Singur/Manjeera supplies dip (NewsMeter 18:40, single). Duplicates: Skyroot/EtherealX rocket facilities (carded 25 Dec); NTR baby kits at B.Kodur (same CM visit as Sanjeevani card 14:35; only 22-23 Dec announcement pages found). Skipped: Southern Railway speed-up (search found only old pages). Not searched this run: The Hindu items (fetcher refuses), Jagan-TDP Tirumala row, KTR SLBC, BRS Medicover probe demand. District searches not done this run (time)."
+  },
+  {
+   "window": "2026-12-26T21:05:00+05:30/2026-12-26T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Window 21:05-22:05 (21:35 run did not save state). Lookback from 13:05. Feeds 21:11 IST. Direct feed URLs refused by fetcher (provenance) - KTR SLBC, Quantum Valley, ex-DGP fake-news case, Oman sailor, Rangareddy leopard, Prakash Raj not opened. Published 3: Hyderabad daytime drunk-driving 62 cases (IND Today+Siasat, confirmed), Nehru Zoo 25,000 visitors (TT 19:37, single, late-found), HCA pre-election panel (TT 21:59, single). Skipped: Madhapur woman electrocuted (death; only Siasat opened, ANI failed -> single source). DC Naidu Rs5 lakh cr year-ender pub 00:03, outside lookback. District searches not done."
   }
  ],
  "seen": [
@@ -6238,6 +6238,36 @@
    "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-to-restart-ntr-baby-kit-scheme-on-26-december-with-expanded-14-item-package/",
    "d": "2026-12-26",
    "w": "dup"
+  },
+  {
+   "url": "https://indtoday.com/hyderabad-traffic-police-register-62-drunk-driving-cases/",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/62-booked-for-daytime-drunk-driving-in-hyderabad-3608625/",
+   "d": "2026-12-26",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/over-25-000-people-throng-hyderabad-zoo-on-saturday",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/panel-formed-to-oversee-hca-pre-election-process",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/21-year-old-bengali-woman-electrocuted-in-hyderabads-madhapur-3608639/",
+   "d": "2026-12-26",
+   "w": "single source"
+  },
+  {
+   "url": "https://www.aninews.in/news/national/general-news/21-year-old-woman-dies-of-electrocution-at-construction-site-in-hyderabad20261226202348/",
+   "d": "2026-12-26",
+   "w": "not opened"
   }
  ]
 }
