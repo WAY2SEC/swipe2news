@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T22:05:00+05:30",
+ "cutoff": "2026-12-26T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T19:35:00+05:30/2026-12-23T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 11:35 IST. Feeds 19:54 IST, 75/77 ok. add_repo not loaded; existing clone used. Search index stale (district searches returned only old pages). Published: CM Revanth Kondagattu visit Dec 26 (Andhra Prabha 13:53). Duplicates: Ukraine pre-ceasefire strikes (07:05 card), Visakha Utsav (Dec 22 card). Skipped: Chennur/Mancherial woman death after engagement (private death, possible suicide - not newsworthy, held). Sankranti 2027 school holidays pages dated Dec 8 (old). Not opened (no in-window page found): TG 20 silos, Harish ₹10,000/acre, Golconda amphetamine peddler, ₹1.5 cr gold cheating six held, Horsley Hills festival, TG 4th in AI gram sabha tool, Penukonda ITI, Mandamarri cable theft, Franklin Templeton ruling, Punjab ED raid, Nellore Amrit Bharat, Secunderabad GRP drugs."
-  },
   {
    "window": "2026-12-23T20:05:00+05:30/2026-12-23T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 21:05-22:05 (21:35 run did not save state). Lookback from 13:05. Feeds 21:11 IST. Direct feed URLs refused by fetcher (provenance) - KTR SLBC, Quantum Valley, ex-DGP fake-news case, Oman sailor, Rangareddy leopard, Prakash Raj not opened. Published 3: Hyderabad daytime drunk-driving 62 cases (IND Today+Siasat, confirmed), Nehru Zoo 25,000 visitors (TT 19:37, single, late-found), HCA pre-election panel (TT 21:59, single). Skipped: Madhapur woman electrocuted (death; only Siasat opened, ANI failed -> single source). DC Naidu Rs5 lakh cr year-ender pub 00:03, outside lookback. District searches not done."
+  },
+  {
+   "window": "2026-12-26T22:05:00+05:30/2026-12-26T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 14:05 IST. Feeds 22:22 IST, 75/75 ok. add_repo not available; existing clone fetched to origin/main. Published 2: Hyderabad 22,869 wrong-side driving cases Dec 20-26 (Siasat 21:44 + IND Today, confirmed); Telangana market borrowings Rs 50,900 cr Apr-Oct per RBI bulletin (Deccan Chronicle 21:20, single). Duplicates: Rushikonda opening (carded 23 Dec), Sankranti special buses (24 Dec), Metro Phase II (24 Dec). Not found by search: Tirumala forest warning (Vaartha), Sabarimala spot-booking letter to AP (NTV), Yousufguda cat rescue (The Hindu), APTF PRC demand, Amaravati Quantum Valley, newspaper archives online, Srikakulam phones, VRO 7-yr jail. District searches not done. build_previews also touched index.html/en/hi/te/sitemap.xml - reverted, not committed."
   }
  ],
  "seen": [
@@ -6268,6 +6268,21 @@
    "url": "https://www.aninews.in/news/national/general-news/21-year-old-woman-dies-of-electrocution-at-construction-site-in-hyderabad20261226202348/",
    "d": "2026-12-26",
    "w": "not opened"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-22869-cases-of-wrong-side-driving-in-six-days-3608606/",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://indtoday.com/hyderabad-traffic-police-book-22869-cases-in-one-week/",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-borrows-50900-crore-in-seven-months-2017654",
+   "d": "2026-12-26",
+   "w": "pub"
   }
  ]
 }
