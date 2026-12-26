@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T10:05:00+05:30",
+ "cutoff": "2026-12-26T10:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T08:05:00+05:30/2026-12-23T08:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 1,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Window 08:05–08:35, lookback from 00:05 IST Dec 23. Feeds 08:16 IST, only 10/75 feeds ok. add_repo not loaded; existing clone used. Published: Jagan 3-day Pulivendula tour (NTV 08:27 + Hindu), Peru landslide 23 dead (Al Jazeera + Euronews/AFP), Clint Eastwood dies at 96 (CBS + Guardian + France24/AP). Skipped single source (political, sensitive): Hans 'Not in a hurry to arrest KTR – CM' (04:49), Hans 'Only KCR can put TG on track – KTR' (05:31). Duplicate: Hindu AP final roll 3.78 crore (covered Dec 22). NPR robots-refused. Web search returned few fresh TG/AP originals. build_previews ok; SSR index/sitemap not committed."
-  },
   {
    "window": "2026-12-23T08:35:00+05:30/2026-12-23T09:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 01:35 IST 26 Dec. Feeds 09:43 IST, 76/77 ok. add_repo not available; existing clone fetched to origin/main. Published 3: Adilabad ganja drive 65 positive (V6 08:53 + HMTV + Disha, confirmed, police-reported), Hyderabad most two-wheeler-dependent metro NHTS survey (Siasat 09:24 + AP7AM, confirmed), Kata'ib Hezbollah claims Kuwait base attack (Telangana Today/Hans IANS 08:15-08:31 + Middle East Eye, claim, sensitive). Duplicates: Ethereal Rs 578 cr rocket test facility (same 25 Dec Tirupati space event as Skyroot card), Kondagattu rush (card 25 Dec), Congo floods (card 25 Dec), near-space, Rs 401 cr roads, Tirumala rush, Sanjeevani, KTR Sunburn. Skipped: TG-TMARS 40% challan share (bureau GO from Sep 2026; AP7AM 26 Dec calls it preliminary - conflicting, not new), Mulugu missing boy (TOI/TNIE 26 Dec not found by search; minor, sensitive). Not opened: Eenadu items (robots)."
+  },
+  {
+   "window": "2026-12-26T10:05:00+05:30/2026-12-26T10:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 02:05 IST 26 Dec. Feeds 10:11 IST, 77/77 ok. add_repo not available; existing clone fetched to origin/main. Published 3: Malakpet onion price down Rs 500/quintal (Andhra Jyothy 09:52, single, routine), NZ West Melton wildfire 16 homes (1News 04:52 + FENZ + Goa Chronicle, confirmed), Finland suspects Russian aircraft airspace violation (Sweden Herald/TT 02:13 + Anadolu + Turkiye Today, claim, sensitive). Duplicates: IIFA 2027 Telangana state partner (announced 9 Dec, old), Manmohan Singh anniversary (card 25 Dec), India RE capacity (card 25 Dec). Skipped: Chodavaram/Pulaparthi road accident (HMTV only - single source, sensitive), Saudi strikes on Ras Issa (figures only from Houthi media via IANS copies), Medak plots refund (Siasat page not found by search). Not opened: Eenadu items (robots)."
   }
  ],
  "seen": [
@@ -5488,6 +5488,36 @@
    "url": "https://www.newsbytesapp.com/news/business/andhra-pradesh-opens-rs578-crore-rocket-test-facility-in-tirupati/tldr",
    "d": "2026-12-26",
    "w": "2026-12-26T10:05"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/malakpet-onion-price-drop-1589424.html",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://www.1news.co.nz/2026/12/26/canterbury-fire-16-properties-destroyed-as-crews-halt-spread-of-blaze/",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://swedenherald.com/article/russian-military-aircraft-suspected-of-violating-finnish-airspace-on-christmas-eve",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://hmtvlive.com/telugu-news/visakhapatnam/fatal-highway-crash-at-pulaparthi-in-elamanchili-mandal-230596",
+   "d": "2026-12-26",
+   "w": "single"
+  },
+  {
+   "url": "https://telanganatoday.com/one-killed-10-wounded-in-saudi-airstrikes-on-yemen-s-ras-issa-port",
+   "d": "2026-12-26",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-iifa-2027-join-hands-hyderabad-set-for-big-announcement-3596837/",
+   "d": "2026-12-26",
+   "w": "dup"
   }
  ]
 }
