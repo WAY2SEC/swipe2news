@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T15:35:00+05:30",
+ "cutoff": "2026-12-26T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T13:35:00+05:30/2026-12-23T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Window 13:35–14:05, lookback from 05:35 IST Dec 23. Feeds 14:00 IST, 60/77 ok. add_repo not loaded; existing clone used. Published: NIMS 201 kidney transplants (TV9 + NTV; NTV says 200, breakdown 93+108=201), HMWSSB fake water-bill SMS warning (TV9 + Vaartha + Telugu Post). Old (before lookback): SEIL Vizianagaram Rs 5,194 cr (DC Dec 10, Hans Oct 31), Juno Joule German grant (UNI Dec 21), Nayara price cut (TT Jul 1), PVR Rs 75,000 fine (Oct 2026), Nalgonda organ donation (Mar 2026). Not opened (WebFetch refuses non-search URLs): Siasat El Nino Assembly, Tharoor MPLADS, HC Rs 2 lakh compensation, Bengal mine, Al Jazeera El Nino. build_previews ok; SSR index/sitemap not committed."
-  },
   {
    "window": "2026-12-23T14:05:00+05:30/2026-12-23T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 07:05 IST. Feeds 15:11 IST, 75/77 ok. add_repo not available; existing clone fetched to origin/main. Published 3: AP ration tur dal Rs100/kg from Dec 30 (10TV + Telugu360; Vaartha says Jan 1, noted), Telangana MeeSeva 2.69 cr transactions in 2026 (DC + Siasat + NewsMeter), CM Revanth at Kondagattu nijaroopa darshan (HMTV single, routine; Rs 200 cr road foundation not confirmed as laid, written as planned). Duplicates: near-space projects Guntur (25 Dec), Rs401 cr TG rural roads (24 Dec). Skipped: Saroornagar wife murder and Nalgonda woman kidnap (no today page found by search), Eagle Force award (older event), 7 data centres clearance (not found), KGBV last date extended (no page found), Kondagattu tension (social media only). Pictures: e/ration-shop-distribution, e/digital-citizen-service-centre, logo."
+  },
+  {
+   "window": "2026-12-26T15:35:00+05:30/2026-12-26T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 07:35 IST. Feeds 15:41 IST, 76/77 ok. add_repo not available; existing clone fetched to origin/main. Published 4: Karepalli (Khammam) Sammakka-Saralamma gaddelu flagpole fire, police case (Siasat + NT News + HMTV, confirmed, sensitive), AP PM Parivar Labh Yojana Rs20,000 aid for 10,906 families (Andhra Jyothy + HMTV + NewsMeter), AP Endowments SOP on temple removal/idol relocation (Andhra Jyothy + AP7AM + HMTV), Nallajerla private bus rams tipper, 45 passengers safe (Deccan Chronicle/PTI, single routine). Duplicates: SIB inspector Rs17L robbery (24 Dec), Rangareddy Ayyappa devotee Pamba (similar 24 Dec card), postpartum woman ASR (13:35). Skipped: Mulugu missing boy (no today page opened; only 24 Dec pages), Meghalaya mine/Rahul remarks (political, other state), Polavaram fund deadline, NDPS 2026 stats (page not found by search), BJP leader reservation remark (UP, political). Pictures: logo x3, e/bus-accident-2."
   }
  ],
  "seen": [
@@ -5901,6 +5901,46 @@
   },
   {
    "url": "https://www.v6velugu.com/cm-revanth-reddy-to-visit-kondagattu-anjaneya-swamy-temple-for-nijaroopa-darshan",
+   "d": "2026-12-26",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/unknown-persons-set-fire-to-sammakka-saralamma-shrine-in-khammam-3608349/",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/pm-parivar-labh-yojana-20000-financial-assistance-kondapalli-srinivas-suchi-1589469.html",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/ap-temple-sop-demolition-idol-relocation-endowments-department-suchi-1589436.html",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/private-bus-rams-lorry-in-ap-passengers-escape-with-injuries-2017570",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://theprint.in/india/private-bus-rams-lorry-in-andhra-passengers-escape-with-minor-injuries/3136841/",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/search-intensified-for-missing-eight-year-old-boy-in-mulugu-forests-2017205",
+   "d": "2026-12-26",
+   "w": "skipped"
+  },
+  {
+   "url": "https://tv9telugu.com/telangana/mulugu-missing-boy-case-250-cops-6-dog-squads-and-drones-deployed-to-trace-nehanth-in-forest-1987083.html",
+   "d": "2026-12-26",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891289/big-twist-in-vijayawada-robbery-case-as-sib-inspector-turns-out-to-be-mastermind",
    "d": "2026-12-26",
    "w": "duplicate"
   }
