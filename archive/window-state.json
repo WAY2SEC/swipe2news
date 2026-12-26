@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T18:35:00+05:30",
+ "cutoff": "2026-12-26T19:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T16:35:00+05:30/2026-12-23T17:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 08:35 IST. Feeds 16:13 IST, 76/77 ok. add_repo not loaded; existing clone used. Published: Bhatti ₹30,000 cr drought aid (HMTV 16:57), Raghav Chadha on food-app fees (Business Today + Telangana Today/IANS), Miryalaguda 108 ambulance delivery (HMTV). Already covered: KTR posts takedown, CCMB catfish, AP final roll, Iyer captain, Ankur trainer (Dec 20 preview). Skipped as before lookback: AP SIR roll (Dec 16), GP ₹576 cr unspent (Dec 22), Christmas school holidays (Dec 22), TGPSC 235 posts (Dec 22), Ankur induction (Dec 22). Not opened: Eenadu Bhatti (robots), Munsif GP funds."
-  },
   {
    "window": "2026-12-23T17:05:00+05:30/2026-12-23T17:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 1,
    "gaps": "Lookback from 10:05 IST. Feeds 18:18 IST, 74/75 ok. add_repo not available; existing clone fetched to origin/main. Published 1: Utnoor Giri Gaurava Utsavalu-2026 postponed by ITDA PO (Telangana Today + Andhra Prabha + HMTV, confirmed; original dates differ Dec 29-31 vs Jan 5-7, omitted). Duplicate: Adilabad 2026 annual crime report (same SP Akhil Mahajan report already carded as child-marriage story 16:35). Skipped as old: Polavaram funds-deadline extension request (first pub AP7AM 09:06). Review: Tuni (Kakinada) missing child case moved to AHTU - Disha only opened, publication time ambiguous (09:32 visible vs 15:02 meta), Eenadu not fetchable; not published (sensitive, minor). Not opened: 3 TG youths die in Rajasthan (V6/Disha, search found no page), Kesamudram hospital building workers fall (Disha/Andhra Prabha, not found by search). District searches limited (Adilabad, Kakinada)."
+  },
+  {
+   "window": "2026-12-26T18:35:00+05:30/2026-12-26T19:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 10:35 IST. Feeds 18:40 IST, 73/77 ok. add_repo not available; existing clone fetched to origin/main. Published 3: Hyderabad cybercrime cases down 62% (Telangana Today, single), EFLU offline classes from Jan 4 despite water shortage (Telangana Today, single), Congo Ebola deaths 7,021 (AP via ABC News + Irish Times/Reuters, confirmed, sensitive). Skipped as old: AP critical-minerals panels with TEXMiN (first pub DC 25 Dec 23:31). Duplicate/held: Peru mudslide toll 72-73 (carded 23 Dec; only TASS and AFP reposts, one AI-labelled; update not recorded). Not attempted this run: Rangareddy Ayyappa devotee death at Pamba (search found only 23-24 Dec Sangareddy case), Dhoolpet defence liquor seizure (search found no today page)."
   }
  ],
  "seen": [
@@ -6103,6 +6103,46 @@
    "url": "https://www.dishadaily.com/andhrapradesh/girl-gnaneshwari-missing-case-update-611115",
    "d": "2026-12-26",
    "w": "review"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-cybercrime",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/eflu-to-resume-offline-classes-from-january-4",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.irishtimes.com/world/africa/2026/12/26/ebola-outbreak-death-toll-tops-7000-in-congo/",
+   "d": "2026-12-26",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/admin-ap-minerals-research/289420",
+   "d": "2026-12-26",
+   "w": "skip"
+  },
+  {
+   "url": "https://indianmasterminds.com/news/andhra-pradesh-critical-minerals-research-iit-dhanbad-261543/",
+   "d": "2026-12-26",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-constitutes-panels-to-strengthen-critical-minerals-research-and-technology/article71858942.ece",
+   "d": "2026-12-26",
+   "w": "skip"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkd1QXJETjFhZE04Z2t6UHVka3N4eFBSVlIzd3hjOHZPVlRSTmJhMWFUSUFmWGtBekpKbjFIbldld0dUSDRsajhLSXJSbEd1dmh2NFZZQ1NDYjRlWnE2MUFHV0NoUU5yZWF4YzN1bXJVMjVIZFROMFFoWXNIUVQxNDdRWS1HMlBLS19sTjVEbFlrbTlsM0dQaXZuYmg?oc=5",
+   "d": "2026-12-26",
+   "w": "skip"
   }
  ]
 }
