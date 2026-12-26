@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T06:05:00+05:30",
+ "cutoff": "2026-12-26T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-22T21:05:00+05:30/2026-12-22T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Window started at 21:05 (21:35 run left no state). Lookback from 13:05 IST. Feeds 21:43 IST, 76/77 ok. Published: Hyderabad 30-area water cut Dec 23 (NewsMeter+TT+Telangana Tribune), Old City Metro CS review (Hans+Metro Rail News), Telangana cold/fog forecast (Pioneer), Maradona medical team convicted (BBC+ABC). Feed URLs not found via search were refused by the fetcher: all thehindu.com items (Handloom Expo, Old City metro March deadline, Muslim higher-ed share, SCR water checks, Anantapur gold, Kurnool B-Camp meals, Mega PTM 64 lakh, Jagan Pulivendula, SHRC observation home), Al Jazeera coal mine, AIR SC/AP SEC – not opened. Skipped: APSRTC CCS polls and Alluru works (published before lookback), IND v SL T20 (report 22:10, after window). build_previews ok; SSR index/sitemap changes not committed."
-  },
   {
    "window": "2026-12-22T22:05:00+05:30/2026-12-22T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 21:05 IST 25 Dec. Feeds 05:14 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 1: LB Nagar medical college women students' photos case (Telangana Today 23:13 + NewsBytes 22:14; sensitive, names withheld; The Hindu page refused). Duplicates: TG SAFE biryani closure, Shivraj Chouhan houses, Sridhar Babu, TTD Rs 4 cr donor. Skipped: DRDO HEAUV (PIB 12:22, before lookback), Russia-Ukraine truce end (first report 17:28, before lookback), Ramayampet infant sale (Andhra Jyothy only, sensitive single), AMNS rail corridor / Rythu Bharosa landowners / Etikoppaka solar / KFC fine (Google News links only, original pages not found by search). District searches (Hyderabad, Visakhapatnam) returned only landing pages."
+  },
+  {
+   "window": "2026-12-26T06:05:00+05:30/2026-12-26T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 6,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 22:05 IST 25 Dec. Feeds 06:16 IST, 74/75 ok. add_repo not available; existing clone reset to origin/main. Published 4: Tirumala VIP break darshan off Dec 27-29 (Hans 02:39 + UNI + Metro India), Yellareddypet Urban Bank ₹3.05 cr fake gold loans, 4 arrested (Namasthe Telangana 00:11 + HMTV + Vaartha; sensitive, no names), 6 AP agri labs NABL (Hans 02:34, single), AMNS Nakkapalli 335-acre rail corridor (Hans 02:36, single). Duplicates: ₹401 cr TG rural roads (card 24 Dec), Sanjeevani camps, Skyroot/Tirupati Space City, Sunburn, Hasina, NH-65. Skipped: IIT Madras Kadapa student ₹2.25 cr (DC 23 Dec, before lookback), TN cultural festival invite (Siasat says Shivakumar, unclear). Not opened: France24 King Charles message, Al Jazeera Yemen port strike (fetch not permitted). Sircilla rail arrival (Eenadu/NT, no openable page found). District searches (Khammam, Nellore) returned only tag pages."
   }
  ],
  "seen": [
@@ -5278,6 +5278,36 @@
    "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
    "d": "2026-12-26",
    "w": "2026-12-26T06:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/vip-protocol-darshan-cancelled-for-3-days-1155854",
+   "d": "26.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/telangana-bank-manager-cheats-own-bank-of-%E2%82%B93-05-crore-through-fake-gold-loans-2593584",
+   "d": "26.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/six-state-agriculture-laboratories-secure-nabl-accreditation-1155849",
+   "d": "26.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/andhra-pradesh-government-clears-335-acre-rail-corridor-for-amns-steel-plant-1155851",
+   "d": "26.12.2026",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/iit-madras-student-from-kadapa-secures-rs-225-crore-annual-package-2016854",
+   "d": "26.12.2026",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/shivakumar-accepts-invitation-to-attend-tamil-nadu-cultural-festival-3607885/",
+   "d": "26.12.2026",
+   "w": "skipped"
   }
  ]
 }
