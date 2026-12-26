@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T11:35:00+05:30",
+ "cutoff": "2026-12-26T12:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T09:35:00+05:30/2026-12-23T10:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Window 09:35–10:05, lookback from 01:35 IST Dec 23. Feeds 09:47 IST, 75/77 ok. add_repo not loaded; existing clone used. Published: AP tigresses+gaurs for Nallamala (NewsMeter 09:07), Amazon ₹5,000 consumer order Ranga Reddy (NewsMeter 09:34), Iyer captain Zimbabwe ODIs (NewsBytes 09:55; India TV refused). Not found by search / not new: TG Assembly minority funds Dec 28 meet (V6), Hydraa chief HC (V6), Nipah vaccine platforms (TNIE), Nayara price cut (search shows July 2026 – old). build_previews ok; SSR index/sitemap not committed."
-  },
   {
    "window": "2026-12-23T10:05:00+05:30/2026-12-23T10:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 03:05 IST 26 Dec. Feeds 11:16 IST, 70/75 ok. add_repo not available; existing clone fetched to origin/main. Published 2: Amaravati Assembly raft pour in Golden Book of World Records (AP7AM 09:48 + Andhra Jyothy + Oneindia + Andhra Prabha, confirmed; volume differs 21,000 vs 20,350 m3, stated), Telangana plans 40% of traffic challan money for TG-TMARS road safety bureau (AP7AM 09:51, single, routine). Duplicates: AP DSC exams (Kurnool DSC card 24 Dec), Tirumala rush, Kondagattu crowds/CM visit, Nigeria stampede, Sanjeevani, Indrakeeladri VIP darshan, near-space, Rs 401 cr roads. Skipped: AP Endowments temple-demolition/idol SOP (Andhra Jyothy only, few details, religion-related), Sircilla train trial (Eenadu only; HMTV/TV9 pages older). Not opened: Eenadu items (robots); Excise 400 posts, AP Sankranti ration, Kadapa fodder, Hyderabad SIR electorate (search found no page). District searches: Nalgonda, Khammam, Nizamabad, Visakhapatnam, Guntur, Anantapur, Sangareddy/Medak, Kadapa - nothing new."
+  },
+  {
+   "window": "2026-12-26T11:35:00+05:30/2026-12-26T12:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 12,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 03:35 IST 26 Dec. Feeds 11:48 IST, 76/77 ok. add_repo not available; existing clone fetched to origin/main. Published 3: Mangalam (Tirupati) Telugu Ganga pipeline burst (V6 10:33, single, routine), TG RERA orders Rs 65 lakh refund to Medak plot buyers (Siasat 09:55, single, routine), Gundlapochampally bar fined over service charge (NewsMeter 11:45, single, routine). Skipped as old: IIFA 2027 Telangana partner (announced 9 Dec), AP/TG Sankranti holidays (announced 8 Dec), TTD 'defer visit' search hit was a 2022 page. Skipped: Tolichowki flyover accident, 1 dead (single source, casualty), Saroornagar murder (crime, not cross-checked), Maldives Christmas ban (religion-sensitive, world, not cross-checked). Duplicates: near-space projects, Rs 401 cr roads, Tirumala rush/VIP darshan, Nigeria stampede, Sathupalli water, Sanjeevani, NH-65, Chennur hospital, TG-TMARS 40%, IVF/fertility raids (23 Dec card), Indrakeeladri VIP darshan, 175 workdays. Not opened / no page found: Kawal tribal library, olive ridley (The Hindu), AP Sankranti kandipappu, Vizag pillion helmet (only old pages), Eenadu items (robots). District searches: Adilabad/Nirmal, Srikakulam/Vizianagaram, Hyderabad, AP general - nothing new."
   }
  ],
  "seen": [
@@ -5551,6 +5551,36 @@
   },
   {
    "url": "https://www.eenadu.net/telugu-news/districts/karimnagar-train-reaches-sircilla-as-part-of-a-trial-run/530/126235980",
+   "d": "2026-12-26",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.v6velugu.com/tirupati-telugu-ganga-pipeline-bursts-water-shoots-25-feet-high-in-mangalam",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-firm-to-refund-rs-65l-over-unregistered-medak-plots-3608270/",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/hyderabad-malibu-bar-fined-rs-20-876-for-illegally-levying-service-charge-782074",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/accident",
+   "d": "2026-12-26",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/hyderabad-set-to-join-iifa-2027-celebrations-as-telangana-government-partners-with-organisers-2012099",
+   "d": "2026-12-26",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.sakshipost.com/news/andhrapradesh/huge-rushttd-cancels-vip-break-darshan-asks-devotees-defer-visit-159484",
    "d": "2026-12-26",
    "w": "skipped"
   }
