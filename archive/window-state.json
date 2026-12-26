@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T17:05:00+05:30",
+ "cutoff": "2026-12-26T17:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T15:05:00+05:30/2026-12-23T15:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 07:05 IST. Feeds 15:28 IST, 72/75 ok. add_repo not loaded; existing clone used. Published: Anganwadi pay ₹18,000 promise (NewsMeter Telugu + Disha), paddy 10 LMT / ₹2,002 cr (NTV + V6), TTD slot darshan plan (TV9 + Andhra Jyothy), Sircilla police CEIR top in South (HMTV + Disha). Duplicates: Hyderabad tanker QR registration (covered Dec 19), Tirumala 20-hour wait / Vaikunta Dwara till Dec 29 (daily bulletin, covered Dec 19–20), IAF Ankur (covered Dec 20). Skipped: Odisha generator deaths and Durgapur gas deaths (other state, no TG/AP link), Nayara price cut (Jul 2026 story resurfacing). Not opened: ManaSakshi Kakarlapadu school breakfast worms (robots), Guardian Serbia PM (provenance). SSR index/sitemap not committed."
-  },
   {
    "window": "2026-12-23T15:35:00+05:30/2026-12-23T16:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 08:35 IST. Feeds 16:42 IST, 76/77 ok. add_repo not available; existing clone fetched to origin/main. Published 3: Telangana EAGLE Force 2026 NDPS figures 3,524 cases/7,577 arrests (Telangana Today single, routine official stats), AP/TG reservoir deficits ~63% vs 10-yr average per Jal Shakti Lok Sabha reply (Telugu360 single, routine), Gurez (J&K) avalanche 3 dead, girl missing (Siasat/PTI + National Herald, confirmed, sensitive, victims not named; girl's age differs 5/7 so omitted). Duplicates: Hasina return (25 Dec), AP Sankranti holidays (24 Dec), Ukraine truce end (08:05). Skipped: Mulugu crime down 12% and Miyapur job fraud (no today page found by search). District searches: Nalgonda (only tag pages). Pictures: e/drug-seizure, logo x2."
+  },
+  {
+   "window": "2026-12-26T17:05:00+05:30/2026-12-26T17:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 4,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 09:05 IST. Feeds 17:15 IST, 71/75 ok. add_repo not available; existing clone fetched to origin/main. Published 4: TG students in NDPS cases 211->617 (Telangana Today single, official data), Kurnool Chennamma Circle wine shop employee killed (Andhra Jyothy + AP7AM, confirmed, sensitive, victim not named), TG SAFE widens MTP kit watch to wholesalers/C&F agents (Telangana Today single), LB Nagar KAMSRC MBBS student booked over non-consensual photos (Siasat + NewsMeter, confirmed, sensitive, claim, accused not named). Single source (not published): 3 Ramayampet (Medak) youths killed near Jaipur (V6 only). Skipped as old (pub before lookback): Sircilla/Baswapur train trial (HMTV 24 Dec, NT 07:09), Durga temple VIP darshan (Hans 04:01, DC 25 Dec), Saudi strikes Ras Issa (first pub 25 Dec/03:51). District searches: Nizamabad, Warangal, Visakhapatnam, Guntur, Nellore, Sangareddy, Srikakulam, Mahabubnagar (only tag pages). Pictures: e/pharmacy-medicine-supply, logo x3."
   }
  ],
  "seen": [
@@ -5988,6 +5988,61 @@
    "url": "https://www.nationalheraldindia.com/national/bandipora-avalanche-three-dead-seven-year-old-girl-missing-gurez",
    "d": "2026-12-26",
    "w": "duplicate"
+  },
+  {
+   "url": "https://telanganatoday.com/students-turn-consumers-and-drug-peddlers",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/kurnool-wine-shop-employee-insident-erk-1589451.html",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891565/brutal-crime-in-kurnool-as-assailants-chase-and-murder-wine-shop-employee",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-steps-up-mtp-kit-crackdown",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-medical-student-booked-for-taking-female-students-photos-3608276/",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/hyderabad-kamsrc-mbbs-student-clicks-morphs-pictures-of-female-colleagues-using-ai-booked-782060",
+   "d": "2026-12-26",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.v6velugu.com/three-telangana-youths-died-in-horrific-car-accident-near-jaipur-one-critically-injured",
+   "d": "2026-12-26",
+   "w": "single"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/karimnagar/railway-trial-run-begins-up-to-baswapur-230147",
+   "d": "2026-12-26",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/train-reaches-baswapur-as-manoharabad-kothapalli-railway-project-progresses-2593744",
+   "d": "2026-12-26",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/over-1-lakh-worship-at-durga-temple-1155894",
+   "d": "2026-12-26",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.siasat.com/saudi-airstrikes-on-yemens-ras-issa-port-kill-one-wound-10-3608436/",
+   "d": "2026-12-26",
+   "w": "skip"
   }
  ]
 }
