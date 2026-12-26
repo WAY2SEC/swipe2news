@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T11:05:00+05:30",
+ "cutoff": "2026-12-26T11:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T09:05:00+05:30/2026-12-23T09:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Window 09:05–09:35, lookback from 01:05 IST Dec 23. Feeds 09:14 IST, 76/77 ok. add_repo not loaded; existing clone used. Published: Hyderabad–Warangal industrial corridor dropped (Lok Sabha reply, AP7AM 09:08 + NewsBytes Telugu 08:08). Not new (first reports before lookback): Kumaraswamy murder case arrests (Dec 22), Harish Rao apology demand (TT Dec 22), Handloom Expo (Hindu Dec 22), Sagarmala 2.0 AP ports (PIB Dec 22 21:44), Miryalaguda Ayyappa train. Not opened / not found by search: Sakshi 'Ola, Uber, Rapido bandh from tomorrow' (07:29), NDTV Warangal 238 kg ganja burnt, TG World Bank ₹4,150 cr hospitals, NewsMeter AP tigresses/gaurs, Singareni 138 years. Single source (sensitive): V6 KPHB lathi-charge at Jagan birthday event. Cold-wave items: no new fact vs existing cards. build_previews ok; SSR index/sitemap not committed."
-  },
   {
    "window": "2026-12-23T09:35:00+05:30/2026-12-23T10:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 02:35 IST 26 Dec. Feeds 10:46 IST, 76/77 ok. add_repo not available; existing clone fetched to origin/main. Published 3: Chennur 100-bed hospital opens in January (V6 07:21 + Disha + Andhra Prabha, confirmed), AP plans 6 more waste-to-energy plants (Oneindia Telugu 10:39 + NewsBytes + Andhra Pravasi, confirmed), Tiruchanur events godown fire, no injuries (HMTV 09:59, single, routine). Duplicates: near-space projects, Rs 401 cr roads, Sathupalli Godavari water, Sanjeevani camps, Skyroot Tirupati, Manmohan anniversaries, KTR Sunburn, EESL-APEPDCL battery (AP battery storage card), Kerala Ayyappa tempo (Sabarimala bus card 25 Dec). Skipped: Siasat Telangana fires 2026 data, 62 dead (single source, casualty figures), Lingampally gurukul hookah (minors). Not opened: SpiceJet/EaseMyTrip Rs 50K (Siasat fetch refused), TTD-IISER MoU (search found no page), Tirumala RTC bus suspension (Eenadu only), Eenadu items (robots). District searches: Nalgonda, Karimnagar, Warangal, Kurnool, Nellore, Srikakulam, Mahabubnagar, Kakinada - nothing new."
+  },
+  {
+   "window": "2026-12-26T11:05:00+05:30/2026-12-26T11:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 8,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 03:05 IST 26 Dec. Feeds 11:16 IST, 70/75 ok. add_repo not available; existing clone fetched to origin/main. Published 2: Amaravati Assembly raft pour in Golden Book of World Records (AP7AM 09:48 + Andhra Jyothy + Oneindia + Andhra Prabha, confirmed; volume differs 21,000 vs 20,350 m3, stated), Telangana plans 40% of traffic challan money for TG-TMARS road safety bureau (AP7AM 09:51, single, routine). Duplicates: AP DSC exams (Kurnool DSC card 24 Dec), Tirumala rush, Kondagattu crowds/CM visit, Nigeria stampede, Sanjeevani, Indrakeeladri VIP darshan, near-space, Rs 401 cr roads. Skipped: AP Endowments temple-demolition/idol SOP (Andhra Jyothy only, few details, religion-related), Sircilla train trial (Eenadu only; HMTV/TV9 pages older). Not opened: Eenadu items (robots); Excise 400 posts, AP Sankranti ration, Kadapa fodder, Hyderabad SIR electorate (search found no page). District searches: Nalgonda, Khammam, Nizamabad, Visakhapatnam, Guntur, Anantapur, Sangareddy/Medak, Kadapa - nothing new."
   }
  ],
  "seen": [
@@ -5538,6 +5538,21 @@
    "url": "https://www.siasat.com/spicejet-easemytrip-to-pay-rs-50k-over-unannounced-cancellation-3608275/",
    "d": "2026-12-26",
    "w": "11:05"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891537/amaravati-assembly-receives-rare-honor-with-golden-book-of-world-records-entry",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/ap-temple-sop-demolition-idol-relocation-endowments-department-suchi-1589436.html",
+   "d": "2026-12-26",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.eenadu.net/telugu-news/districts/karimnagar-train-reaches-sircilla-as-part-of-a-trial-run/530/126235980",
+   "d": "2026-12-26",
+   "w": "skipped"
   }
  ]
 }
