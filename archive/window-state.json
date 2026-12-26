@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T14:35:00+05:30",
+ "cutoff": "2026-12-26T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T12:35:00+05:30/2026-12-23T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Window 12:35–13:05, lookback from 04:35 IST Dec 23. Feeds 12:47 IST, 77/77 ok. add_repo not loaded; existing clone used. Published: TG EV tax waiver decision soon (NewsMeter + NTV), Lothukunta HC no relief for HYDRAA chief (Siasat + TT), Raja Singh seeks Goshamahal funds (DC). Duplicates: ED ghee adulteration (covered Dec 19), AP ration Rs 250 kit (covered Dec 19), Naidu Vizianagaram steel plant (preview covered Dec 22, no report of event yet), AP SIR final roll (Dec 22). Single source sensitive: Amangal crash 3 dead (Prabha News only). EV card set to logo: e/electric-vehicle-charging is swapped to rooftop-solar by ART_NOFLAG; Hindi 'जल्द' matches the water line-art regex. build_previews ok; SSR index/sitemap not committed."
-  },
   {
    "window": "2026-12-23T13:05:00+05:30/2026-12-23T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 12,
    "review": 0,
    "gaps": "Lookback from 06:05 IST. Feeds 14:17 IST, 74/75 ok. add_repo not available; existing clone fetched to origin/main. Search index lagging again: most feed items gave only old pages. Published 1: CM Naidu at Sanjeevani programme in B.Kodur, Kadapa – 41 tests at home (Andhra Jyothy 14:03, single, routine). Duplicates/old: AP ration tur dal Rs100 (only 25 Nov DC page found), Jagan temple demolition (24 Nov page), Vijayawada SIB inspector Rs17 lakh robbery (24 Dec pages, before lookback), Kondagattu crowds (25 Dec card). Not opened/skipped: CM Revanth at Kondagattu (Eenadu only, robots), Kondagattu Congress protest (no page found), PMPLY Rs20,000 aid (not found), Kurnool Pakistani family passports (only old pages), Tolichowki/Shaikpet flyover death (not found), 23 juveniles escape (not found), excise constable 400 posts (not found), TG SSC 5 lakh fee payers (old pages only), Sabarimala devotee heart attack (not searched, single-person death), AP temple relocation decision (no today page), Praja Bhavan PCC meeting (not found), MeeSeva 2026 stats (not found). Picture: logo."
+  },
+  {
+   "window": "2026-12-26T14:35:00+05:30/2026-12-26T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 06:35 IST. Feeds 14:41 IST, 75/77 ok. add_repo not available; existing clone fetched to origin/main. Search index still lagging. Published 2 TG: Tolichowki flyover scooter crash, youth dies, 2 minors hurt (Telangana Today 11:32 + Siasat + IND Today, confirmed; age 18 vs 19 noted), Ichoda TGSRTC conductor dies on duty (Telangana Today 13:05 + V6 + IND Today, confirmed). Skipped: CM Revanth Kondagattu Rs 200 cr foundation (only 25 Dec preview pages, event not confirmed), Vangaveeti Ranga anniversary / district-name demand (Oneindia only, political single source), Korba 23 juveniles escape (Chhattisgarh, not TG/AP), Hanuman statue/temple relocation (24 Dec pages), Charlapalli-Tiruchanur superfast (11 Nov page), Umar Khalid back in Tihar (no today page opened). Pictures: both logo."
   }
  ],
  "seen": [
@@ -5818,6 +5818,51 @@
    "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/chandrababu-visit-to-bkoduru-in-kadapa-district/1701/126236099",
    "d": "2026-12-26",
    "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/accident",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://www.siasat.com/triple-riding-on-tolichowki-flyover-ends-in-death-of-18-year-old-3608327/",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://indtoday.com/watch-19-year-old-killed-in-tolichowki-flyover-accident/",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/tgsrtc-conductor-dies-on-duty",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://www.v6velugu.com/%C2%A0rtc-bus-conductor-dies-of-heart-attack-in-ichoda-adilabad-district",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://indtoday.com/tgsrtc-conductor-dies-of-cardiac-arrest-on-duty/",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/andhra-pradesh/ys-jagan-pays-tributes-to-vangaveeti-ranga-on-his-death-anniversary-and-ysrcp-hold-bike-rally-520891.html",
+   "d": "2026-12-26",
+   "w": "single"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/karimnagar/cm-revanth-reddy-to-lay-foundation-stone-for-kondagattu-ghat-road-works-1155752",
+   "d": "2026-12-26",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/cm-to-lay-foundation-for-rs-200-crore-kondagattu-temple-works-on-dec-26-2017219",
+   "d": "2026-12-26",
+   "w": "skip"
   }
  ]
 }
