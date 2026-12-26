@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T17:35:00+05:30",
+ "cutoff": "2026-12-26T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T15:35:00+05:30/2026-12-23T16:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 07:35 IST. Feeds 15:48 IST, 76/77 ok. add_repo not loaded; existing clone used. Search engine returned mostly older pages for feed items, so few eligible articles could be confirmed. Published: Shailima HC petition in oocyte case (Deccan Chronicle + Andhra Jyothy). Skipped as old/resurfaced: PVR ₹75,000 fine (Oct), onion 41% fall (Dec 4), SEIL ₹5,194 cr (Dec 9), IHCL Vivanta Bhogapuram (Apr), Houthi drone Riyadh (Dec 13), CREDAI Vizag expo (Oct preview), Singareni Day preview (Dec 17), Nipah bulletin (Dec 20). AP police exam dates (Dec 21, before lookback). SSR index/sitemap not committed."
-  },
   {
    "window": "2026-12-23T16:05:00+05:30/2026-12-23T16:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 09:05 IST. Feeds 17:15 IST, 71/75 ok. add_repo not available; existing clone fetched to origin/main. Published 4: TG students in NDPS cases 211->617 (Telangana Today single, official data), Kurnool Chennamma Circle wine shop employee killed (Andhra Jyothy + AP7AM, confirmed, sensitive, victim not named), TG SAFE widens MTP kit watch to wholesalers/C&F agents (Telangana Today single), LB Nagar KAMSRC MBBS student booked over non-consensual photos (Siasat + NewsMeter, confirmed, sensitive, claim, accused not named). Single source (not published): 3 Ramayampet (Medak) youths killed near Jaipur (V6 only). Skipped as old (pub before lookback): Sircilla/Baswapur train trial (HMTV 24 Dec, NT 07:09), Durga temple VIP darshan (Hans 04:01, DC 25 Dec), Saudi strikes Ras Issa (first pub 25 Dec/03:51). District searches: Nizamabad, Warangal, Visakhapatnam, Guntur, Nellore, Sangareddy, Srikakulam, Mahabubnagar (only tag pages). Pictures: e/pharmacy-medicine-supply, logo x3."
+  },
+  {
+   "window": "2026-12-26T17:35:00+05:30/2026-12-26T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 09:35 IST. Feeds 17:46 IST, 74/77 ok. add_repo not available; existing clone fetched to origin/main. Published 1: IRGC warns it will destroy US AI centres in Middle East if strikes resume (Siasat/IANS + Hans India + Fox News, confirmed, claim). Feed article links (news.google / direct) refused by WebFetch without a search result; most TG/AP events could not be opened. Duplicates: NH-65 six-laning cabinet approval (24 Dec), Hasina return. Skipped as old: Nadda Nipah review (7-8 Dec), Maldives Israeli entry ban (signed 21 Dec), TEXMiN panels (25 Dec), Ethereal rocket facility (opened 25 Dec), MEMU Tiruchanur (only Feb 2026 page found). Single/not opened: Miyapur job-fraud arrest (The Hindu, only aggregator copies), Nalgonda abduction (Siasat), Prakash Raj Kothagudem visit (no today page found by search), 3 TG youths die in Rajasthan (V6/Disha, not opened). District searches: Khammam, Kakinada (tag pages only)."
   }
  ],
  "seen": [
@@ -6043,6 +6043,36 @@
    "url": "https://www.siasat.com/saudi-airstrikes-on-yemens-ras-issa-port-kill-one-wound-10-3608436/",
    "d": "2026-12-26",
    "w": "skip"
+  },
+  {
+   "url": "https://www.siasat.com/iran-warns-us-of-attacks-on-ai-infrastructure-across-middle-east-3608396/",
+   "d": "2026-12-26",
+   "w": "2026-12-26T18:05"
+  },
+  {
+   "url": "https://thehansindia.com/news/international/iran-threatens-to-attack-us-ai-sites-in-middle-east-if-war-resumes-1155956",
+   "d": "2026-12-26",
+   "w": "2026-12-26T18:05"
+  },
+  {
+   "url": "https://www.siasat.com/maldives-makes-israeli-entry-ban-permanent-under-new-law-3608489/",
+   "d": "2026-12-26",
+   "w": "2026-12-26T18:05"
+  },
+  {
+   "url": "https://ddnews.gov.in/en/nadda-reviews-nipah-situation-in-telangana-directs-officials-to-ensure-all-necessary-central-support/",
+   "d": "2026-12-26",
+   "w": "2026-12-26T18:05"
+  },
+  {
+   "url": "https://www.dtnext.in/news/chennai/unreserved-memu-trains-to-tirupati-will-terminate-at-tiruchanur",
+   "d": "2026-12-26",
+   "w": "2026-12-26T18:05"
+  },
+  {
+   "url": "https://ddindia.co.in/2026/12/pm-modi-hails-cabinets-approval-of-railway-projects-in-odisha-highways-expansion-in-andhra-pradesh-telangana/",
+   "d": "2026-12-26",
+   "w": "2026-12-26T18:05"
   }
  ]
 }
