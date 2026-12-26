@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T20:35:00+05:30",
+ "cutoff": "2026-12-26T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T18:35:00+05:30/2026-12-23T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 4,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST. Feeds 18:47 IST. add_repo not loaded; existing clone used. Feed/direct URLs refused by fetcher unless returned by a search; many searches returned only old pages. Published: Bharat Biotech new CEO (Siasat/PTI 17:25), Rainbow 37 premature babies PDA (TT 17:17, lbl claim), NIT Warangal ₹1 cr pledge (TT 18:26), MMC AoC road DPR tenders (TT 17:38). Skipped: Hyderabad gold-cheating gang kingpin (single source, crime naming accused), Durgapur gas leak (TT/IANS pub 00:43, before lookback). Not opened: SRM-AP/C-DOT quantum, APPCB-Genco, CREDAI Vizag expo (The Hindu refused), SDP-1 pontoon, Vivanta Vizag airport, Vizag-Bengaluru Sankranti trains, TG 20 silos, Mandamarri KK-5 cable theft arrests, TG MLAs criminal cases (no in-window page found)."
-  },
   {
    "window": "2026-12-23T19:05:00+05:30/2026-12-23T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 12:05 IST. Feeds 20:16 IST, 73/75 ok. add_repo not available; existing clone fetched to origin/main. Published 2: Naidu says AP coal mines to yield Rs 5,000 cr/yr, Rs 2 lakh cr total (Deccan Chronicle 20:13, single, claim); Bauchi Nigeria Christmas crush at least 20 dead (Reuters via Yahoo 18:52, governor quoted; AP via WTOP/US News, confirmed). Skipped: Rushikonda palace opens Dec 27 (V6 19:29 not opened; only Hans India 23 Dec found - old). Not opened (fetcher permission/robots): Siasat Riyadh-attack family returns, The Hindu Bhupalpally rock paintings, Amaravati Quantum Valley 100 startups, Miyapur job-fraud arrest, Sri City/Kanchi; Vijaya Dairy MD resigns (Disha) and Khammam acid-lorry traffic (V6) - search found no page. District searches: Nalgonda, Karimnagar, Visakhapatnam, Kadapa (tag pages only). build_previews also touched index.html/en/hi/te/sitemap.xml - reverted, not committed."
+  },
+  {
+   "window": "2026-12-26T20:35:00+05:30/2026-12-26T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 12:35 IST. Feeds 20:50 IST, 72/77 ok. add_repo not available; existing clone fetched to origin/main. Published 2: four Telangana youths (Ramayampet/Hyderabad) die in fog crash near Jaipur (10TV 19:59 + Vaartha + Mana Telangana, confirmed, no names); HMWSSB summer water alert as Singur/Manjeera supplies dip (NewsMeter 18:40, single). Duplicates: Skyroot/EtherealX rocket facilities (carded 25 Dec); NTR baby kits at B.Kodur (same CM visit as Sanjeevani card 14:35; only 22-23 Dec announcement pages found). Skipped: Southern Railway speed-up (search found only old pages). Not searched this run: The Hindu items (fetcher refuses), Jagan-TDP Tirumala row, KTR SLBC, BRS Medicover probe demand. District searches not done this run (time)."
   }
  ],
  "seen": [
@@ -6208,6 +6208,36 @@
    "url": "https://www.thehansindia.com/news/cities/amaravati/cm-naidu-sets-march-deadline-for-apmdc-ipo-1155482",
    "d": "2026-12-26",
    "w": "20:35"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/telangana/jaipur-road-accident-fog-car-tanker-collision-ramayampet-hyderabad-youths-dead-sn-1175300.html",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://vaartha.com/crime/jaipur-road-accident-4-telangana-youths-died-fog/826319/",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://www.manatelangana.news/telangana-breaking-news/four-youth-passed-away-in-accident-in-rajasthan-1664714",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/hyderabad-water-crisis-singur-manjeera-supplies-dip-hmwssb-sounds-summer-alert-782100",
+   "d": "2026-12-26",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-cm-chandrababu-naidu-inaugurates-two-aerospace-facilities-in-tirupati-district",
+   "d": "2026-12-26",
+   "w": "dup"
+  },
+  {
+   "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-to-restart-ntr-baby-kit-scheme-on-26-december-with-expanded-14-item-package/",
+   "d": "2026-12-26",
+   "w": "dup"
   }
  ]
 }
