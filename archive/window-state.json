@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-26T15:05:00+05:30",
+ "cutoff": "2026-12-26T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T13:05:00+05:30/2026-12-23T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 5,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Window 13:05–13:35, lookback from 05:05 IST Dec 23. Feeds 13:16 IST, 73/75 ok. add_repo not loaded; existing clone used. Published: Amangal car-bike crash 3 dead (Andhra Prabha + Disha; noart – rotation gave auto-bike picture), Indiramma Atmiya Bharosa to Cabinet (The Hindu), Tarun Chhabra BSNL CMD (DH/PTI + Business Today), Delhi fog flight delays (IANS + IBTimes), Delhi Declaration on religious harmony (Siasat + IANS; h avoids 'డిక్లరేషన్' which triggers ration picture regex). Duplicate: egg racket 25 arrests (covered Dec 21). Single source: TG constable dies falling from train near Ambur (ETV Bharat). Old (before lookback): TG HC RTI portal (TT Dec 22 23:27), Vajpayee statue Khammam (Hans 05:00), NHRC fluoride (Hyderabad Mail copy not found). Naidu Vizianagaram green steel stone: no event report found yet. District searches returned only tag pages. build_previews ok; SSR index/sitemap not committed."
-  },
   {
    "window": "2026-12-23T13:35:00+05:30/2026-12-23T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 06:35 IST. Feeds 14:41 IST, 75/77 ok. add_repo not available; existing clone fetched to origin/main. Search index still lagging. Published 2 TG: Tolichowki flyover scooter crash, youth dies, 2 minors hurt (Telangana Today 11:32 + Siasat + IND Today, confirmed; age 18 vs 19 noted), Ichoda TGSRTC conductor dies on duty (Telangana Today 13:05 + V6 + IND Today, confirmed). Skipped: CM Revanth Kondagattu Rs 200 cr foundation (only 25 Dec preview pages, event not confirmed), Vangaveeti Ranga anniversary / district-name demand (Oneindia only, political single source), Korba 23 juveniles escape (Chhattisgarh, not TG/AP), Hanuman statue/temple relocation (24 Dec pages), Charlapalli-Tiruchanur superfast (11 Nov page), Umar Khalid back in Tihar (no today page opened). Pictures: both logo."
+  },
+  {
+   "window": "2026-12-26T15:05:00+05:30/2026-12-26T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST. Feeds 15:11 IST, 75/77 ok. add_repo not available; existing clone fetched to origin/main. Published 3: AP ration tur dal Rs100/kg from Dec 30 (10TV + Telugu360; Vaartha says Jan 1, noted), Telangana MeeSeva 2.69 cr transactions in 2026 (DC + Siasat + NewsMeter), CM Revanth at Kondagattu nijaroopa darshan (HMTV single, routine; Rs 200 cr road foundation not confirmed as laid, written as planned). Duplicates: near-space projects Guntur (25 Dec), Rs401 cr TG rural roads (24 Dec). Skipped: Saroornagar wife murder and Nalgonda woman kidnap (no today page found by search), Eagle Force award (older event), 7 data centres clearance (not found), KGBV last date extended (no page found), Kondagattu tension (social media only). Pictures: e/ration-shop-distribution, e/digital-citizen-service-centre, logo."
   }
  ],
  "seen": [
@@ -5863,6 +5863,46 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/cm-to-lay-foundation-for-rs-200-crore-kondagattu-temple-works-on-dec-26-2017219",
    "d": "2026-12-26",
    "w": "skip"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/trending/distribution-of-kandi-pappu-through-ration-shops-in-ap-to-begin-from-december-30-hn-1175087.html",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.telugu360.com/ap-to-supply-toor-dal-at-%e2%82%b9100-per-kg-through-ration-shops-from-december-30/",
+   "d": "2026-12-26",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://vaartha.com/andhra-pradesh/ap-ration-shops-red-gram-at-rs-100-from-jan-1-2027-palm-oil-prices/826175/",
+   "d": "2026-12-26",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/meeseva-records-remarkable-growth-in-digital-public-service-delivery-in-2026-2017562",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/meeseva-handles-2-69-cr-transactions-in-telangana-this-year-3608345/",
+   "d": "2026-12-26",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newsmeter.in/nation/telangana-meeseva-processes-269-crore-transactions-in-2026-170-services-now-available-on-whatsapp-782087",
+   "d": "2026-12-26",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/telangana/revanth-reddy-visits-kondagattu-temple-rs-200-cr-road-works-ahead-230747",
+   "d": "2026-12-26",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/cm-revanth-reddy-to-visit-kondagattu-anjaneya-swamy-temple-for-nijaroopa-darshan",
+   "d": "2026-12-26",
+   "w": "duplicate"
   }
  ]
 }
