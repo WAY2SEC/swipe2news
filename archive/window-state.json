@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-27T09:05:00+05:30",
+ "cutoff": "2026-12-27T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-24T06:05:00+05:30/2026-12-24T07:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 0,
-   "published": 0,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 8,
-   "review": 0,
-   "gaps": "06:35 run left no state; window from 06:05 cutoff, lookback from 22:05 IST 23 Dec. Feeds 05:18 IST (older than 1 h), 74/75 ok; search fallback used (16 searches incl. 8 district). add_repo not loaded; existing clone used. Search index stale: no in-window article page found. Skipped as old (pages opened): Seethakka anganwadi facilities (DC, 30 Jul), anganwadi 90% electrified (Siasat, 16 Jul), eco-tourism near tiger reserves (Siasat, 21 Jul), Jampanna Vagu search (DC, 1 Aug), missionary school Christmas holidays (Hans, 23 Dec 15:23), bank holiday Dec 24 (Hans, 21 Dec), Azharuddin Christmas review (IndToday, 11 Dec), Malaysia BN pull-out (21 Dec). Not opened (no in-window result): Mulugu Karregutta missing boy, Hyundai 408 acres, Telangana TD membership, Rajya Sabha anti-doping bill, IIT-M Rs 2.25 cr package, Revanth-KCR farmhouse challenge."
-  },
   {
    "window": "2026-12-24T07:05:00+05:30/2026-12-24T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 00:35 IST 27 Dec. Feeds 08:43 IST: only 11/77 feeds ok (all Google News outlet/district feeds HTTP 503), so TG/AP district coverage missing. add_repo not available; existing clone reset to origin/main. Feed URLs refused by fetcher (provenance) - reopened via search results. Published 2 world: Tel Aviv Netanyahu rally clashes (Al Jazeera + Al-Monitor/AFP; police 31 hurt/29 arrested, AFP early count 5), Beirut airport flights halted 6h (Al Jazeera + SCMP + NationPress). Duplicates: Kyiv strike (carded 26 Dec), Sanjeevani (26 Dec), Bauchi crush (26 Dec), Hasina return (25 Dec), Israel strike near Beirut (06:05 today). Skipped: Delhi law (other state). Single source not published: Eluru student bus (Hindu only). Searches (Telangana, AP, Hyderabad, Adilabad, Guntur, Medak/Sangareddy) returned only old pages. Tel Aviv card auto-picture is a police-car line drawing. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-27T09:05:00+05:30/2026-12-27T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 01:05 IST 27 Dec. Feeds 09:19 IST, 75/75 ok. add_repo not available; existing clone pulled. Published 1 (other state, Telugu-pilgrim link): 9 Tirupati pilgrims killed in car crash near Bidadi, Bengaluru-Mysuru highway (Siasat/PTI 08:46 + Deccan Herald 08:08 + NationPress 08:41, police DIG/IGP quoted). Duplicates: Kondagattu master plan (Revanth visit carded 26 Dec), AP temple rush 8.71 lakh devotees (CM temple review carded 05:05). Skipped as old (pub before lookback): Telangana firm 12-day paid break (Moneycontrol 26 Dec 18:54), Amaravati quantum-AI university (Aug 2026), US visa bulletin (23 Dec), AP HC Google GST (9 Dec), Mahabubabad crime report (HMTV 26 Dec 17:32). Not found by search: TOI helmetless deaths study (aggregator only), Bandlaguda godown fire (ANI), Dhyuveeksha-1 satellite, Tirumala 15-hr wait, AP Tirupati chip hub, 102 cities flights from Hyderabad. Search engine returns mostly old pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5433,6 +5433,41 @@
    "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
    "d": "2026-12-27",
    "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/9-tirupati-pilgrims-killed-in-suv-crash-on-bengaluru-mysuru-highway-3608795/",
+   "d": "2026-12-27",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/karnataka/nine-pilgrims-returning-from-tirupati-killed-in-road-accident-on-bengaluru-mysuru-highway-4268793",
+   "d": "2026-12-27",
+   "w": "p"
+  },
+  {
+   "url": "https://www.nationpress.com/national/9-tirupati-pilgrims-killed-on-mysuru-expressway",
+   "d": "2026-12-27",
+   "w": "p"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/warangal/crime-rises-in-mahabubabad-815-more-cases-in-2026-230864",
+   "d": "2026-12-27",
+   "w": "skip"
+  },
+  {
+   "url": "https://ddnews.gov.in/en/andhra-cm-approves-indias-first-dedicated-quantum-ai-university-campus-in-amaravati/",
+   "d": "2026-12-27",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/8-lakh-71-thousand-devotees-visited-8-major-temples-in-2-days/1799/126236307",
+   "d": "2026-12-27",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.telugu360.com/devotee-footfall-rises-by-30-at-major-ap-temples-two-lakh-reach-tirumala/",
+   "d": "2026-12-27",
+   "w": "dup"
   }
  ]
 }
