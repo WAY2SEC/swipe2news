@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-27.json
 
-**172 error(s), 5 warning(s)**
+**172 error(s), 6 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,7 @@ Files: news.json, archive/2026-12-27.json
 
 ## Warnings
 
+- 27.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - 27.12.2026: e/cricket-match used 2× (no similar picture left in the library – consider adding one)
 - 27.12.2026: e/rice-farmers used 2× (no similar picture left in the library – consider adding one)
 - 27.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
