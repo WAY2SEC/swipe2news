@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-27T22:05:00+05:30",
+ "cutoff": "2026-12-27T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-24T19:35:00+05:30/2026-12-24T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 4,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 11:35 IST. Feeds 19:42 IST, 77/77 ok. add_repo not available; existing clone used. Published: SC restores Bishop Simeon (LiveLaw + Siasat/PTI + Meghalayan Express), Narlapur reservoir filled with Krishna water (Disha Daily), RBI net sold $23.8 bn in Oct (Investing.com), Dutch court bans Meta glasses (BNO News). Old/outside lookback: Osman Sagar 21 MGD pipelines (Siasat 28 Nov), Kacheguda 110 years (Construction World Jul), US farm bill signed (White House 23 Dec 22:04 UTC, before lookback). Not opened: Karimnagar women farmers award, Singareni safety (The Hindu - searches returned only old pages), US News AP copy (robots). Duplicate: Tiger Explorer TG-AP (already 08:35). Searches mostly returned old results."
-  },
   {
    "window": "2026-12-24T20:05:00+05:30/2026-12-24T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 13:05 IST 27 Dec. START 21:05 (previous cutoff), END 22:05 (one-hour window, no 21:35 run seen). Feeds 21:06 IST, 76/77 ok. add_repo not loaded; existing clone reset to origin/main. Published 2: Naravaripalle 1 MW solar plant work begins, site moved (Deccan Chronicle 20:26), Vodafone UK cyberattack confirmed (LBC). Single source (sensitive): Kamineni medico arrest update (Telangana Today only opened; The Hindu refused) - Dec 26 card not updated; Nalgonda Dindi moneylender wife kidnap rescue (ap7am only). Not opened: AP Stone Policy (The Hindu refused; khanlist copy only). Duplicates: Cyberabad 224 drunk drivers, Hyderabad crime report. Old: TG 10.7% growth, TTD Feb Srivari Seva quota (2025 pages). India vs SL 3rd T20I: India 259/6, chase in progress - result for later run. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-27T22:05:00+05:30/2026-12-27T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 14:05 IST 27 Dec. START 22:05 (previous cutoff; no 22:35 run seen), END 23:05. Feeds 22:22 IST, 74/75 ok. add_repo not loaded; existing clone used, rebuilt on origin/main (shallow rebase failed). Published 3: India beat SL by 17 runs, 3-0 sweep (Tribune/ANI + FPJ + The Hawk), Godavari 1,000+ prize roosters dead of viral infections (Deccan Chronicle, claim), GHMC head office 2 AEDs (Deccan Chronicle). 1 update recorded: Cameroon Tiakola concert crush toll 9 -> at least 21 dead, 31 injured per presidency (Al Jazeera; Euronews). Single source (sensitive): Erstwhile Nalgonda road deaths rise (DC only). Not opened: Tummala 7 paddy varieties Rs 3,183 cr (The Hindu refused; Matrix News copy only). Skipped: Karimnagar cybercrime losses -11.4% (Hindu page not found), Chill/fog Hyderabad (DC page not found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -4988,6 +4988,36 @@
    "url": "https://www.thehansindia.com/news/cities/tirupathi/rs-45-cr-solar-plant-planned-at-naravaripalle-1153588",
    "d": "2026-12-27",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/sports/3rd-t20i-india-beat-sri-lanka-by-17-runs-to-complete-3-0-series-sweep-in-record-breaking-contest",
+   "d": "2026-12-27",
+   "w": "2026-12-27T23:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/viral-infections-kill-over-1000-prize-roosters-in-godavari-districts-2017878",
+   "d": "2026-12-27",
+   "w": "2026-12-27T23:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/ghmc-head-office-installs-two-defibrillators-on-pilot-basis-2017881",
+   "d": "2026-12-27",
+   "w": "2026-12-27T23:05"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon",
+   "d": "2026-12-27",
+   "w": "2026-12-27T23:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/road-fatalities-rise-despite-fewer-black-spots-in-erstwhile-nalgonda-2017860",
+   "d": "2026-12-27",
+   "w": "2026-12-27T23:05"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/7-preferred-paddy-varieties-fetch-farmers-3183-crore-additional-income-tummala/article71862721.ece",
+   "d": "2026-12-27",
+   "w": "2026-12-27T23:05"
   }
  ]
 }
