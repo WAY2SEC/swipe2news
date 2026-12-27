@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-27T12:35:00+05:30",
+ "cutoff": "2026-12-27T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-24T10:35:00+05:30/2026-12-24T11:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 3,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 02:35 IST. Feeds 10:43 IST, 77/77 ok. add_repo not loaded; existing clone used. District searches not run (time); searches mostly returned old pages. Published: AP Sankranti school holidays Jan 11-17 (HMTV+Hans), TG Assembly resolution to repeal 1993 manual scavenging act (V6+Disha), AP Cabinet agenda Rs 1.20 lakh crore investments (NTV+HMTV+Disha, preview, lbl forecast). Skipped: TG HC vs Chief Secretary (no current page found), SIR voter deletions BJP (only old pages found), Rahul Gandhi Hyderabad visit (no current page), Nalgonda SI action (single source sensitive). Not opened: Karimnagar farmer couple death (sensitive), Jagan panchayat polls."
-  },
   {
    "window": "2026-12-24T11:05:00+05:30/2026-12-24T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 04:05 IST 27 Dec. Feeds 12:13 IST, 77/77 ok. add_repo not available; existing clone reset to origin/main. Published 4: Eluru bus overturn with Nalgonda Nereda ZPHS students, all safe (HMTV+AP7AM+NewsBytes), Warangal Rangashaipet midnight car race hits shops/house, no casualties (NT News+Mana Telangana), Cyberabad 224 drunk-drive cases (Deccan Chronicle+Andhra Jyothy), Governor at KU economics conference (Andhra Jyothy live, single routine). Duplicates: Tirumala pilgrims' crash (09:35 card), tribal woman/ambulance (26 Dec card), Hyd-Vijayawada six-lane (25 Dec), Hezbollah commander. Old: AP SIPB 19 projects (18 Dec), Naidu third-child incentive (May 2026), cabinet-expansion speculation (21 Dec, unconfirmed). Not done: Saroornagar wife murder arrest, Karimnagar newborn, Kamareddy woman murder (sensitive, second source not opened), Yadadri Bibinagar cotton unit fire (single, details thin). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-27T12:35:00+05:30/2026-12-27T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 04:35 IST 27 Dec. Feeds 12:49 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 1: Hyderabad City Police 2026 annual report, cybercrime +47% (Telangana Today 12:15 + NewsMeter + V6). Note: 26 Dec card 'Hyderabad cyber cases fall' (cybercrime officials, 62% fall to Dec 10) differs from today's CP report (+47%) - different data scope, not corrected. Duplicates: Gurazala Nipah negative (carded), Skyroot/EtherealX Tirupati space facilities (25 Dec), AP temple-relocation SOP (26 Dec). Old: TTD jeeyangar honorarium GO 770 (25 Dec 22:45), HYDRAA lake CCTV (May 2026), AP chip park policy (18 Nov), Cheriyal award (9 Dec), Congress SIR foreigners data (24-25 Dec). Not opened/not found: TOI startup paid leave, Amaravati parks (Narayana), NIE GP funds unspent, NIE HC property-tax ruling. Not done: Kamareddy police vs advocates, Bhadradri witchcraft deaths (sensitive single). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5718,6 +5718,41 @@
    "url": "https://telanganatoday.com/chandrababu-naidu-pawan-kalyan-hail-centre-s-approval-for-upgrading-hyderabad-vijayawada-highway",
    "d": "2026-12-27",
    "w": "2026-12-27T12:35"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-records-40885-criminal-cases-in-2026-cybercrime-rises-47-per-cent",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/hyderabad-records-47-rise-in-cybercrime-and-19-increase-in-crimes-against-women-in-2026-782128",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/hyderabad-police-annual-crime-report-2026-released-by-cp-mahesh-bhagwat",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/ttd-jeeyangars-to-receive-enhanced-honorarium-from-april-2027-1155864",
+   "d": "2026-12-27",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-raises-annual-honorarium-of-tirumala-jeeyangars-2017461",
+   "d": "2026-12-27",
+   "w": "old"
+  },
+  {
+   "url": "https://www.dailyexcelsior.com/ethereal-exploration-develops-150-acre-rocket-test-site-in-andhra-pradesh",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/india/chief-minister-naidu-opens-new-rocket-facility-in-andhra-pradesh/tldr",
+   "d": "2026-12-27",
+   "w": "duplicate"
   }
  ]
 }
