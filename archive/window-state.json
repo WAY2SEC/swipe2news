@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-27T06:05:00+05:30",
+ "cutoff": "2026-12-27T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T21:05:00+05:30/2026-12-23T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Window from 21:05 cutoff (21:35 run left no state). Lookback from 13:05 IST. Feeds 21:30 IST, 68/77 ok. add_repo not loaded; existing clone used. Search index stale. Published: Ponguleti 6-month drought plan (DC 21:30), AP NQAS health quality 81.27% (DC 21:00), AP KHOJ pilot (DC 20:09, late), AP child panchayats proposal (DC 21:04). Duplicate: Shailima HC petition (16:05 card already has Dec 24 hearing). Skipped as old: Vizag water disruption (Hans Dec 22), Nimmala western Kurnool (Hans Dec 22). Not opened: CJI Tirupati visit (TOI), bank holidays 2027, CURE civic polls SIR, APSCHE seminar aid, Nellore ₹450 cr water project, Hanuman statue demolition (single, sensitive), Khairatabad Indiramma towers, OU women's cricket captain."
-  },
   {
    "window": "2026-12-23T22:05:00+05:30/2026-12-23T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 21:05 IST 26 Dec. Feeds 05:14 IST, 74/77 ok. add_repo not available; existing clone fetched to origin/main. Published 1: Israel strike near Beirut targeting Hezbollah military chief (The National 01:46 IST + CBS News, confirmed, death unconfirmed). Duplicates: Sanjeevani rollout (same B Kodur event carded 26 Dec; Jan 23 date unverified - ThePrint bot check), Kondagattu Rs200 cr ghat road (carded 26 Dec). Skipped as before lookback: RGIA 102 destinations (DC 13:36, TT 16:35, PTI 16:24 on 26 Dec). WebFetch refused feed URLs not first returned by WebSearch (PROVENANCE): The Hindu Polavaram 400 kg ganja, Ranga Reddy baseball, Siasat Borabanda water cut, BBC Beirut items, France24 - not opened. Searches did not find: PRAGATI cybercrime (DC 22:02; may be old 19 Dec news), SCCL critical minerals, Warangal 15,553 cases, aerostat, helmet deaths, CCPA fine, rooster disease, Vijaya Dairy MD. District searches not done. build_previews touched index.html/en/hi/te/sitemap.xml and deleted 163 old cards - reverted, not committed."
+  },
+  {
+   "window": "2026-12-27T06:05:00+05:30/2026-12-27T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 22:05 IST 26 Dec. Feeds 06:16 IST, 75/75 ok, 679 uncovered events in lookback (mostly single-source district items). add_repo not available; existing clone reset to origin/main. Published 4: Singareni critical minerals (Hans+DC confirmed), Praja Balam Rs30k cr (Hans), Vizag TIDCO 1,872 homes by Sankranti (Hans), Kurnool stray dog ABC drive (Hans). Duplicates: Dhyuveeksha-1 (same Guntur near-space launch carded 25 Dec), Naidu rivers/2027 calendar (carded 26 Dec), Vaikunta Dwara 5.05 lakh (already in srcs of temple-rush card), Ayyappa devotees shifted (Kerala bus accident carded 25 Dec). Skipped: Telugu newspaper archives by Ugadi (old, 15 Dec). Not found by search: TOI helmet deaths study (only a copy site), TOI seasonal fever, MEMU cancellation, Dhulikatta conservation, Borabanda water cut. District searches not done. build_previews first run timed out and removed 163 old cards + touched index.html/en/hi/te/sitemap.xml - reverted, not committed."
   }
  ],
  "seen": [
@@ -5268,6 +5268,51 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/rgia-connects-102-destinations-transfer-traffic-soars-to-26-in-2026-2017579",
    "d": "2026-12-27",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/explore-bidding-opportunities-globally-bhatti-directs-singareni-1156265",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/singaram-must-tap-critical-minerals-says-bhatti-2017706",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-charts-rs-30k-cr-push-for-praja-balam-1156162",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/tidco-houses-in-visakhapatnam-to-be-completed-by-sankranti-1156248",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/paw-sitive-control-kurnool-steps-up-abc-drive-with-20-surgeries-a-day-1156281",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/cm-naidu-launches-student-built-dhyuveeksha-1-satellite-1156285",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://thehansindia.com/news/cities/amaravati/interlinking-of-rivers-key-to-make-ap-drought-free-cm-naidu-1156222",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/505-lakh-devotees-have-vaikunta-dwara-darshan-in-six-days-2017711",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/injured-ayyappa-devotees-shifted-to-hyderabad-for-treatment-1156286",
+   "d": "2026-12-27",
+   "w": "duplicate"
   }
  ]
 }
