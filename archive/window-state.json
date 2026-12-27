@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-27T08:05:00+05:30",
+ "cutoff": "2026-12-27T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-23T23:05:00+05:30/2026-12-24T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 20,
-   "published": 8,
-   "late": 4,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 10,
-   "review": 1,
-   "gaps": "Overnight 05:05 run; lookback from 15:05 IST 23 Dec. Feeds 02:50 IST, 74/77 ok. add_repo not loaded; existing clone used. Search index stale for many items. Published: AP 5,402-habitation water plan, AP AI college inspection, Singareni new blocks (3 srcs), TGPSC Deputy EO list, Wanaparthy crime report, AP 74/17 Amrit Bharat stations, Gaganyaan 2028, France election dates. Single source (sensitive) not published: Harish ₹10,000/acre demand (TT), Nipah joint response teams (DC), Revanth no Cabinet talks (Hans), Nizamabad police firing/burglary gang (DC, unconfirmed by police). Skipped: Basra tanker attack (conflicting reports), AP 2,700 acres (published before lookback), 631 AEEs (21 Dec), silos (Nov), El Nino debate/Bhatti water (covered by existing drought cards). Duplicate: cab/auto night strike (card 11:05). Review: ElevenLabs-Telangana pact (no publication time; The Hindu original not found in search). France24 robots-blocked."
-  },
   {
    "window": "2026-12-24T05:05:00+05:30/2026-12-24T06:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 23:05 IST 26 Dec. Feeds 07:21 IST, 75/75 ok. add_repo not available; existing clone reset to origin/main. Published 1: Puttaparthi single-use plastic ban (Hans 05:42). Duplicates: AP temple/idol relocation SOP (Hans 05:00; carded 26 Dec from Andhra Jyothy), Rushikonda palace opens Dec 27 (carded 21 and 23 Dec). Single source not published: Eluru bus with 51 Nalgonda students overturns near Bhimadole, minor injuries (The Hindu 06:49 only, sensitive; Hindu URL not returned by search, read via aggregator), BRTU anganwadi maha dharna at Indira Park (NT News 01:07, BRS-linked). Skipped: Tel Aviv protest (Dec 20, old). 8 district searches (Nalgonda, Warangal, Karimnagar, Khammam, Nizamabad, Tirupati, Vijayawada, Srikakulam) found nothing new. build_previews touched index.html/en/hi/te/sitemap.xml and removed 163 old cards - reverted."
+  },
+  {
+   "window": "2026-12-27T08:05:00+05:30/2026-12-27T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 00:05 IST 27 Dec. Feeds 08:12 IST, 77/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Kazipet rail unit first coach by Apr-May 2027 (Hans 00:57 + DC + UNI, confirmed), PM-KISAN ration-card checks (NewsMeter Telugu 06:46 + TV9 Telugu 08:13, lbl claim - no official order found). Duplicates: Naidu/ambulance driver ASR (carded 26 Dec), Zimbabwe guard death Madapur (carded 26 Dec). Skipped: Hyderabad 36-hr water cut results were Dec 2025 articles. Not found by search: Reliance-Rolls-Royce 450 acres AP (only defence.in/V6), AP low-pressure rain Dec 29-30, Srisailam Jan tickets, APSRTC 301 apprentices (aggregators only), TOI helmet deaths, TTD laddu shortage. Search engine returned mostly old pages; district searches (Nalgonda, Visakhapatnam) found nothing new. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5338,6 +5338,26 @@
    "url": "https://www.khaleejtimes.com/mena/officers-injured-tel-aviv-protest-netanyahu-topple-eisenkot-govt",
    "d": "2026-12-27",
    "w": "08:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/kazipet-rly-manufacturings-first-coach-by-may-2027-1156176",
+   "d": "2026-12-27",
+   "w": "pub"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/nation/pm-kisan-rules-tightened-ration-card-data-mandatory-family-income-tax-bar-enforced-782106",
+   "d": "2026-12-27",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cm-naidu-fumes-over-ambulance-drivers-gross-negligence-1156223",
+   "d": "2026-12-27",
+   "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/water-supply-to-be-disrupted-for-36-hours-from-december-27-in-parts-of-hyderabad",
+   "d": "2026-12-27",
+   "w": "skip"
   }
  ]
 }
