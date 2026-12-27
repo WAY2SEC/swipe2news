@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-27T20:05:00+05:30",
+ "cutoff": "2026-12-27T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-24T18:05:00+05:30/2026-12-24T18:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 2,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 10:05 IST. Feeds 18:16 IST, 72/75 ok. add_repo not available; existing clone used. Published: AP pensions on Dec 31 (Oneindia Telugu), Keesaragutta temple EO suspended (NT News + V6 + Aadab). Updated with chg: AP Cabinet card (cvt4c5) - meeting ended, 47 items, Rs 1.20 lakh cr approved (AP7AM + NewsMeter Telugu). Not opened (direct Siasat links refused, searches returned only old pages): TG Congress SIR foreigners data, IndiGo Riyadh/Dammam, 13 Indians Oman vessel, CM logistics park. Single source/sensitive not published: Nipah Palnadu (Telugu Times only), bird flu shops shut (V6, place unclear), DRDO/BEL job fraud couple. Duplicates: Malkajgiri crime/drug figures, Revanth-Goyal meeting, Hyd-Vijayawada NH65. Searches mostly returned old results."
-  },
   {
    "window": "2026-12-24T18:35:00+05:30/2026-12-24T19:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 11:35 IST 27 Dec. Feeds 19:42 IST, 77/77 ok. add_repo not loaded; existing clone used. Published 2: Saroornagar wife murder, husband arrested within 24h (HMTV+NT News, sensitive confirmed, no names); Karimnagar newborn dumped in drain dies (TV9+HMTV+V6, sensitive confirmed, place of death differs - stated). Skipped/old: TG HAM roads HUDCO Rs 9,161 cr loan (OneIndia 10:15, before lookback; Samayam/Vaartha pages not found by search), TG 10.7% growth (Dec 10), AP third-child incentive (May), Hyderabad NY rules (Dec 17-18), Bharath MSME rebuttal (Hans 25 Dec), BESCOM LockBit (not found). India vs SL 3rd T20I in progress - result for later run. 8 district searches returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-27T20:05:00+05:30/2026-12-27T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 12:05 IST 27 Dec. Feeds 20:17 IST, 75/75 ok. add_repo not loaded; existing clone reset to origin/main. Published 4: Boduppal tops Hyderabad tanker demand (Telangana Today; article's % figures inconsistent so only trip counts used), Chegunta 140 g ganja 2 held (HMTV+Disha, sensitive confirmed, no names), Bichkunda shed fire 8 goats dead (HMTV+Disha), Medipally anti-drug pledge (Telangana Today). Duplicates: Governor IEA speech (Warangal KU card 12:35), Alluri ambulance mother (26 Dec card). Old: Anitha Tirumala security (AJ 11:21, before lookback). Single source (sensitive): Hyderabad man and daughter hurt by missile debris in Riyadh (Siasat only). Not opened: The Hindu AP power employees panel, Hindu/NewsMeter traffic report (similar to Hyderabad road deaths card), DC Srisailam 65,000 (rush covered 25 Dec). India vs SL 3rd T20I in progress. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -4873,6 +4873,56 @@
    "url": "https://www.thehansindia.com/news/cities/guntur/bharath-dismisses-claims-on-industries-leaving-ap-1155510",
    "d": "2026-12-27",
    "w": "2026-12-27T20:05"
+  },
+  {
+   "url": "https://telanganatoday.com/boduppal-tanker-demand-surges-in-winter",
+   "d": "2026-12-27",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/medak-sangareddy/illegal-ganja-seized-in-chegunta-two-arrested-231303",
+   "d": "2026-12-27",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/medak/stir-over-ganja-in-chegunta-611327",
+   "d": "2026-12-27",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nizamabad/short-circuit-kills-8-goats-in-kamareddy-rs-3-lakh-loss-231181",
+   "d": "2026-12-27",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/nizamabad/fire-breaks-out-in-a-goat-shed-due-to-an-electrical-short-circuit-611344",
+   "d": "2026-12-27",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/nizamabad/help-affected-goat-shepherd-trp-leaders-demand-231202",
+   "d": "2026-12-27",
+   "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/drug-free-medipally",
+   "d": "2026-12-27",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-governor-calls-for-structural-reforms-to-ensure-inclusive-economic-growth-2017833",
+   "d": "2026-12-27",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/tirumala-devotees-security-police-arrangements-erk-1589760.html",
+   "d": "2026-12-27",
+   "w": "old"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-man-toddler-daughter-injured-by-falling-debris-in-riyadh-3609127/",
+   "d": "2026-12-27",
+   "w": "single"
   }
  ]
 }
