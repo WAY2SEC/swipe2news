@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-27T11:05:00+05:30",
+ "cutoff": "2026-12-27T11:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-24T09:05:00+05:30/2026-12-24T09:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 3,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 01:05 IST. Feeds 09:16 IST, 74/75 ok. add_repo not loaded; existing clone used. District searches not run (time). Published: Vizag PM Palem car-bike crash 2 dead (NTV+Disha), ABVP national conference (Siasat/PTI+Pioneer), HITEC City traffic plan (NewsMeter). Updated (chg): cash-for-vote ED appeal adjourned to Jan 6 2027 (TT+NewsMeter); HC notices to CM only in NewsMeter, not used. Skipped as old: Amaravati Punggol township (AJ May 2026), SC on AP ULB candidate list (Oct 2026), 74 AP stations (old), TG HC RTE (old results only), AP medical quality 2nd (no current page found), Amrabad tigress (aggregator only). Not opened: AP semiconductor/TG 25% subsidy, AP waste-to-energy, Nipah victim aid."
-  },
   {
    "window": "2026-12-24T09:35:00+05:30/2026-12-24T10:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 02:35 IST 27 Dec. Feeds 10:48 IST, 77/77 ok. add_repo not available; existing clone reset to origin/main. Published 4 (TG 1, AP 2, World 1): Amaravati phase-2 land pooling 10-year lease order (Andhra Jyothy 10:43 + HMTV 10:21; lease-hike figures differ between outlets, left out), Bandlaguda furniture godown fire, no casualties (DC 09:32 + Siasat 10:18), Lokesh Amaravati quantum Rs 5,000 cr export target (Hans 04:38 + TeluguBulletin), Bangladesh border security before Hasina's Dec 28 return (The Week 08:58 + Siasat/PTI + Hans). Updated 1 with SwipeDelta 'confirmed': Hezbollah confirmed chief of staff Bilal Abu Issa killed (MEE + i24NEWS). Duplicates/old: TTD Jeeyangar honorarium (GO 25 Dec, DC 25 Dec 22:45; TV9 10:25 is a late repeat), Naidu rocket facility (Skyroot carded 25 Dec), Karuna Kumari Bal Puraskar (carded 26 Dec), PM Kisan rules (carded 08:35), AP temple SOP/RDO (earlier dup). Not opened: ANI Hasina extradition and ANI Bandlaguda (client error). Not done this run: organ-gap (Siasat), TG cyber crime trends, Mohammed Shami RLD, IT AI disruption, Telangana cold/fog (V6 10:48), Karimnagar newborn (single source, sensitive). District searches (Nalgonda, Warangal) gave only old pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-27T11:05:00+05:30/2026-12-27T11:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 03:05 IST 27 Dec. Feeds 11:17 IST, 75/75 ok. add_repo not available; existing clone reset to origin/main. Published 2: Jagan-vs-minister Tirumala Vaikunta Ekadasi arrangements row (Hans 04:41 + Andhra Jyothy 09:09 + UNI + AP7AM; claim), Telangana white-plate cab special drive (Oneindia 09:52 + NewsBytes). Duplicates: Rushikonda opening (carded 23 Dec), EAGLE Rs 139 cr freezes (in 26 Dec drug-cases card), Prakash Raj Kothagudem FIR remarks (same speech as 00:07 card), HAM roads HUDCO loan (carded 24 Dec), Tirupati pilgrims' crash. Old: Awami League trio arrested Dhaka (26 Dec 17:40 IST), AP HC Google GST (9 Dec). Skipped: Telangana cold/fog (V6 single, vague; cold card 26 Dec). Not opened: ANI Jagan/TTD pages (client error), ThePrint (bot check). Not done: Karimnagar newborn (sensitive), Israel protest injuries update, Hyderabad LKG fees, NITI research report. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5598,6 +5598,56 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-raises-annual-honorarium-of-tirumala-jeeyangars-2017461",
    "d": "2026-12-27",
    "w": "2026-12-27T11:05:00+05:30"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/tirumala-rush-jagan-accuses-naidu-of-humiliating-devotees-1156225",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/anagani-satya-prasad-tirumala-ttd-security-counter-jagan-mohan-reddy-1589743.html",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/cab-drivers-alert-telangana-transport-dept-launches-special-drive-against-white-number-plate-cabs-520965.html",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.telugupost.com/andhra-pradesh/rushikonda-palace-open-public-ticket-price-timings-1628506",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/eagle-force-freezes-rs-139-crore-assets-of-drug-accused-in-telangana-3608802/",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/prakash-raj-questions-telangana-cm-over-fir-against-him-3608860/",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/telangana/telangana-ham-roads-rs-9-161-crore-hudco-loan-via-tgrdc-to-build-441-ham-roads-by-june-2029-520971.html",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.dhakatribune.com/bangladesh/428652/three-awami-league-suspect-arrested-on-arrival",
+   "d": "2026-12-27",
+   "w": "old"
+  },
+  {
+   "url": "https://www.livelawbiz.com/gst/high-court/andhra-pradesh-high-court-sets-aside-six-gst-assessment-orders-against-google-communications-over-100-penalty-imposed-without-show-cause-notice-561771",
+   "d": "2026-12-27",
+   "w": "old"
+  },
+  {
+   "url": "https://www.v6velugu.com/cold-wave-continues-across-telangana",
+   "d": "2026-12-27",
+   "w": "skipped"
   }
  ]
 }
