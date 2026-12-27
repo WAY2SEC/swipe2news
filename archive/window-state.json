@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-27T18:05:00+05:30",
+ "cutoff": "2026-12-27T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-24T16:05:00+05:30/2026-12-24T16:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 08:05 IST. Feeds 16:14 IST, 76/77 ok. add_repo not available; existing clone used. Standard searches returned mostly old pages (RTI portal PIL = 22 Dec, Palnadu Gamalapadu crash = 19 Nov, Agni-Prime rail test = 2025, Yokohama = Nov, Naidu revenue = 2025, Olympics/oocyte = 18-21 Dec); district searches (Nizamabad, Khammam, Tirupati, Nellore, Kakinada, Sangareddy, Anantapur, Mahabubnagar) returned only tag pages. Published: Pakistan Khyber funeral suicide blast (AP+Arab News+The National; tolls differ 13/14/18), CM seeks Davos pavilion from Piyush Goyal, Vikarabad HAM roads Rs 30.24 cr, President Murmu ends Hyderabad stay (ETV live blog). Skipped: Nipah daily bulletin with no new numbers, Shailima HC hearing (single source, accused named), Nagole missing children SIT (minors)."
-  },
   {
    "window": "2026-12-24T16:35:00+05:30/2026-12-24T17:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 8,
    "review": 1,
    "gaps": "Lookback from 09:35 IST 27 Dec. Feeds 17:47 IST, 75/77 ok. add_repo not loaded; existing clone reset to origin/main. Published 1: Kattaleru stream polluted after chemical tanker overturned at Muthagudem, Tiruvuru police alert (HMTV 15:07, V6 for accident; cargo toluene vs acid differs). Review: Kamineni MBBS student arrest/remand - only an AI summary of The Hindu found; South First/Hyderabad Mail (26 Dec) say booked only - existing card not updated. Old (before lookback): Shivraj Rs 401 cr PMGSY TG (25 Dec), NH-65 six-laning Rs 10,287 cr (24 Dec), TTD jeeyangar honorarium (25-26 Dec), Meghalaya mine blast (25 Dec), Hasina Dec 28 return (25-26 Dec), AP Rs 30,000 third-child (May), Cheriyal artist award. Not found: Rs 576 cr GP funds unspent (NIE). Eenadu tanker page refused. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-27T18:05:00+05:30/2026-12-27T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 10:05 IST 27 Dec. Feeds 18:23 IST, 73/75 ok. add_repo not loaded; existing clone reset to origin/main. Published 2: Amalapuram school-trip drowning, 2 Class 10 students, Y.Ramavaram mandal (10TV+TV9+UNI, sensitive confirmed; spot reservoir vs waterfall and trip size 250 vs 40 differ, stated); SMBC plans Yes Bank stake >51% with up to Rs 40,000 cr (NewsBytes + Tilt citing ET, claim; Nikkei robots-blocked). Duplicate/old: Hasina Benapole Dec 28 plan (11:05 card; pages Dec 26), TG cold easing (Hans 26 Dec). Single source/not found: Hyderabad egg-donation probe 9 cases (NewsMeter), AP cabinet Jan 7 (NTV), Karivena reservoir Krishna water (Disha), Kondagattu car fire (V6), WeWork-Amgen Rs 464 cr (Amgen lease already 26 Dec). Old: Ethereal Exploration Guild rocket test site (Oct 2026). check_news trim moved one story to archive 26 Dec. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -4743,6 +4743,51 @@
    "url": "https://www.siasat.com/centre-clears-rs-10k-cr-hyderabad-vijayawada-highway-expansion-3607334/",
    "d": "2026-12-27",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/amalapuram-students-drown-puthigunta-reservoir-y-ramavaram-school-picnic-tragedy-sn-1175631.html",
+   "d": "2026-12-27",
+   "w": "p"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/tragedy-at-puthugunta-waterfalls-two-class-10-students-from-amalapuram-drown-during-school-trip-in-polavaram-district-1989226.html",
+   "d": "2026-12-27",
+   "w": "p"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/accident-ap-drowned-27ms16/291166",
+   "d": "2026-12-27",
+   "w": "p"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/business/sumitomo-mitsui-banking-corporation-to-become-yes-bank-majority-owner/tldr",
+   "d": "2026-12-27",
+   "w": "p"
+  },
+  {
+   "url": "https://tilt.now/news/story/2026-12-25-smfg-seeks-majority-stake-in-yes-bank-with-up-to-inr-400b-7ts6qug5yciojidxjzt32zfsl",
+   "d": "2026-12-27",
+   "w": "p"
+  },
+  {
+   "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
+   "d": "2026-12-27",
+   "w": "dup"
+  },
+  {
+   "url": "https://particle.news/story/hasina-says-she-will-cross-land-border-on-dec-28-as-dhaka-vows-immediate-arrest",
+   "d": "2026-12-27",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.intellinews.com/bangladesh-fortifies-benapole-land-port-as-awami-league-names-hasina-return-date/",
+   "d": "2026-12-27",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/telangana-cold-set-to-ease-1155990",
+   "d": "2026-12-27",
+   "w": "old"
   }
  ]
 }
