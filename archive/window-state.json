@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-27T14:35:00+05:30",
+ "cutoff": "2026-12-27T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-24T12:35:00+05:30/2026-12-24T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 04:35 IST. Feeds 12:44 IST, 70/77 ok. add_repo not available; existing clone used. Searches (incl. 8 district searches) returned mostly old/tag pages; most TG/AP feed items (DK Aruna rail line, Keesaragutta EO suspension, Mustabad KTR posters, para throwball, AP Rolling awards, NQAS) could not be opened at any outlet. Published: Russia-Ukraine 48-hour Christmas ceasefire (Al Jazeera+ITV). Single source (political claim): Revanth dares KCR on Erravelli 44 acres (Siasat full text; TOI only via aggregator headline)."
-  },
   {
    "window": "2026-12-24T13:05:00+05:30/2026-12-24T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 06:05 IST 27 Dec. Feeds 14:11 IST, 75/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Hyderabad Police 2026 traffic report, fatal crashes 458->385, 87 lakh cases, wrong-side +129% (Siasat 13:57 + The Hindu), Mann Ki Baat Guntur Sannam chilli / 44% dried chilli export share (Hans India IANS 12:00 + NationPress). Duplicates: Hasina Kolkata arrival (11:05 card, no new fact), Hyderabad property crimes Rs 42.89 cr (13:05 CP report card). Skipped: Khelo India thanks (games held earlier in Dec), WeWork-Amgen Hyderabad lease (no publication time verified). Not opened: pmindia Mann Ki Baat transcript (client error). Serbia presidential vote: results not yet. District searches (Khammam, Nellore, Siddipet/Medak, Visakhapatnam, Nizamabad/Adilabad, Kakinada/Rajahmundry, Karimnagar/Peddapalli, Kurnool/Anantapur) gave only old pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-27T14:35:00+05:30/2026-12-27T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 06:35 IST 27 Dec. Feeds 14:41 IST, 77/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Sankranti 115 special trains Jan 5-22, Kishan Reddy (NewsMeter Telugu 14:55 + Vaartha 12:57); J&K/Ladakh snow and rain 10 dead, 9 missing (sensitive, Telangana Today/IANS 10:39 + Oneindia 12:59 [toll 9] + AIR News; figures differ, said so). Old: Chouhan Rs 401 cr TG rural roads (25 Dec), Kondagattu Rs 200 cr works (25 Dec, CM visit card 26 Dec), Hyderabad-Vijayawada six-laning cabinet (24 Dec), AP SIPB 19 projects (earlier). Duplicate: Hyderabad mutton adulteration (20 Dec Nizampet raid; 27 Dec Vaartha single source). Not opened: Adilabad-Armoor rail (Telangana Today robots), Sakshi AIF 214% (not found), Andhra Jyothy US citizen escape (not found). Searches for TG/AP/district news returned only old pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5828,6 +5828,41 @@
    "url": "https://theprint.in/economy/wework-leases-3-14-lakh-sq-ft-office-space-in-hyderabad-to-amgen-technology-eyes-rs-464-cr-rent-for-31-months/3136622/",
    "d": "2026-12-27",
    "w": "2026-12-27T14:35"
+  },
+  {
+   "url": "https://telugu.newsmeter.in/hyderabad/sankranti-special-trains-115-services-announced-from-jan-5-shares-kishan-reddy-782138",
+   "d": "2026-12-27",
+   "w": "2026-12-27T15:05"
+  },
+  {
+   "url": "https://vaartha.com/telangana/good-news-from-union-minister-kishan-reddy-for-passengers-traveling-to-their-hometowns-for-sankranti/826519/",
+   "d": "2026-12-27",
+   "w": "2026-12-27T15:05"
+  },
+  {
+   "url": "https://telanganatoday.com/j-k-weather-fury-death-toll-reaches-10-nine-missing-red-alert-issued-as-air-surface-transport-remain-disrupted",
+   "d": "2026-12-27",
+   "w": "2026-12-27T15:05"
+  },
+  {
+   "url": "https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html",
+   "d": "2026-12-27",
+   "w": "2026-12-27T15:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/kondagattu-temple-to-get-major-facelift-with-rs-200-crore-works-1155609",
+   "d": "2026-12-27",
+   "w": "2026-12-27T15:05"
+  },
+  {
+   "url": "https://ddindia.co.in/2026/12/shivraj-singh-chouhan-announces-rs-401-crore-for-77-rural-roads-and-43-bridges-in-telangana/",
+   "d": "2026-12-27",
+   "w": "2026-12-27T15:05"
+  },
+  {
+   "url": "https://telanganatoday.com/adilabad-armoor-rail-project-moves-closer",
+   "d": "2026-12-27",
+   "w": "2026-12-27T15:05"
   }
  ]
 }
