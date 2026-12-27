@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-27T08:35:00+05:30",
+ "cutoff": "2026-12-27T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-24T05:05:00+05:30/2026-12-24T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 0,
-   "published": 0,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 8,
-   "gaps": "05:35 run left no state; window from 05:05 cutoff, lookback from 21:05 IST 23 Dec. Feeds 05:18 IST, 74/75 ok. add_repo not loaded; existing clone used. Search index stale: no in-window article page found for any candidate. Skipped as old: Surat 9 workers suffocation (Dec 20), US-China truce extension (Dec 17), Zelensky ceasefire extension (Dec 18), AP quantum chip (already carded). Duplicates: AP govt health quality 2nd (card 21:00), 17/74 Amrit Bharat stations. Review (no openable in-window page): Samagra Shiksha Rs 3,880 cr AP (Eenadu), AP rare-earth corporation (Eenadu), Union Bank Rs 3 lakh cr AP (DC), TG police All India Duty Meet (AJ), Vijayawada pothole-free (Hans), Naidu backward regions (Hans), Jagtial pilot Pavani (Andhraprabha), TG HC noise rules for religious events."
-  },
   {
    "window": "2026-12-24T06:05:00+05:30/2026-12-24T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 00:05 IST 27 Dec. Feeds 08:12 IST, 77/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Kazipet rail unit first coach by Apr-May 2027 (Hans 00:57 + DC + UNI, confirmed), PM-KISAN ration-card checks (NewsMeter Telugu 06:46 + TV9 Telugu 08:13, lbl claim - no official order found). Duplicates: Naidu/ambulance driver ASR (carded 26 Dec), Zimbabwe guard death Madapur (carded 26 Dec). Skipped: Hyderabad 36-hr water cut results were Dec 2025 articles. Not found by search: Reliance-Rolls-Royce 450 acres AP (only defence.in/V6), AP low-pressure rain Dec 29-30, Srisailam Jan tickets, APSRTC 301 apprentices (aggregators only), TOI helmet deaths, TTD laddu shortage. Search engine returned mostly old pages; district searches (Nalgonda, Visakhapatnam) found nothing new. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-27T08:35:00+05:30/2026-12-27T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 2,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 00:35 IST 27 Dec. Feeds 08:43 IST: only 11/77 feeds ok (all Google News outlet/district feeds HTTP 503), so TG/AP district coverage missing. add_repo not available; existing clone reset to origin/main. Feed URLs refused by fetcher (provenance) - reopened via search results. Published 2 world: Tel Aviv Netanyahu rally clashes (Al Jazeera + Al-Monitor/AFP; police 31 hurt/29 arrested, AFP early count 5), Beirut airport flights halted 6h (Al Jazeera + SCMP + NationPress). Duplicates: Kyiv strike (carded 26 Dec), Sanjeevani (26 Dec), Bauchi crush (26 Dec), Hasina return (25 Dec), Israel strike near Beirut (06:05 today). Skipped: Delhi law (other state). Single source not published: Eluru student bus (Hindu only). Searches (Telangana, AP, Hyderabad, Adilabad, Guntur, Medak/Sangareddy) returned only old pages. Tel Aviv card auto-picture is a police-car line drawing. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5358,6 +5358,81 @@
    "url": "https://telanganatoday.com/water-supply-to-be-disrupted-for-36-hours-from-december-27-in-parts-of-hyderabad",
    "d": "2026-12-27",
    "w": "skip"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.al-monitor.com/originals/2026/12/thousands-rally-tel-aviv-against-israels-new-govt",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nationpress.com/international/hezbollah-protests-halt-beirut-airport-flights",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/president-okays-delhi-law-shielding-illegal-structures-till-2030-3608780/",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-3608779/",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/bangladesh-tightens-border-security-ahead-of-hasina-return-3608777/",
+   "d": "2026-12-27",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "d": "2026-12-27",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+   "d": "2026-12-27",
+   "w": "published"
   }
  ]
 }
