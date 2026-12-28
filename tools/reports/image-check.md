@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-28.json
 
-**172 error(s), 9 warning(s)**
+**172 error(s), 10 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,7 @@ Files: news.json, archive/2026-12-28.json
 
 ## Warnings
 
+- 28.12.2026: e/bus-stand-rush used 2× (no similar picture left in the library – consider adding one)
 - 28.12.2026: e/cyber-fraud-complaint used 2× (no similar picture left in the library – consider adding one)
 - 28.12.2026: e/state-assembly-session used 2× (no similar picture left in the library – consider adding one)
 - 28.12.2026: e/drinking-water-scheme used 2× (no similar picture left in the library – consider adding one)
