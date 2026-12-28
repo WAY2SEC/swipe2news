@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T07:05:00+05:30",
+ "cutoff": "2026-12-28T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-24T22:05:00+05:30/2026-12-24T23:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 13,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "22:35 run did not save state; window 22:05-23:05. Lookback from 14:05 IST. Feeds 22:13 IST, 76/77 ok (not refreshed after 22:14). add_repo not available; existing clone used. Published: India beat Sri Lanka by 30 runs, 2nd T20I Cuttack (Free Press Journal + DT Next). Duplicates: Steel Exchange Vizianagaram foundation (in 23.12 15:05 card; drafted then removed), Metro Phase-II in 3 months (15:05 card), Russia-Ukraine Christmas truce/Zelenskyy 2-week call (13:05 card; Al Jazeera page same; not updated), Future City NDPS (19:35 card). Old/outside lookback: cheap-gold gang Rs1.16cr (AP7AM 09:40), Kuppam elephant Rs40cr (Andhraprabha 12:38), Mangalagiri head constable insurance (Prajasakti 09:07). Not opened (typed URLs refused PROVENANCE_REQUIRED, searches returned only old pages): HMWSSB Osman Sagar 21 MGD deadline (TT), Malkajgiri annual report 10.8% rise (Hindu/Siasat), Jaiswal ton Mumbai beat Hyderabad VHT (TT), TG property tax OTS Rs5,864cr (TT), Medak 12-year-old boy killing (sensitive; no current page found). Single source not published: Bank of India digital services suspended (Siasat only), excise toddy chemical arrest (Siasat only). District searches returned old pages."
-  },
   {
    "window": "2026-12-24T23:05:00+05:30/2026-12-25T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 22:05 IST 27 Dec. Feeds 06:21 IST, 74/75 ok. add_repo not loaded; existing clone used (fetched origin/main). Published 1 (BREAKING): Kurnool-Ballari road crash kills 6 young cricketers (Hans India + Andhra Jyothy, HMTV, TV9; injured count differs 3-7, mandal differs; pic logo). Duplicate: Eluru/Bhimadole Telangana students bus overturn (card 27 Dec). Old: SC order on AP urban body candidate list (Oct 2026 feed item). Not opened/not found by search: HUDCO Rs 9,161 cr HAM roads (TOI), Guntur Sannam chilli Mann Ki Baat (DC), Kishan Reddy letter to Kerala CM, rice millers undeclared paddy (TOI), Vizag-Kurnool ganja network (Hans), Kurnool infant dragged by dogs (Eenadu only). Searches returned mostly old pages; district searches not run. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-28T07:05:00+05:30/2026-12-28T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 7,
+   "review": 0,
+   "gaps": "Lookback from 23:05 IST 27 Dec. Feeds 07:18 IST, 75/75 ok. add_repo not loaded; existing clone reset to origin/main. Published 2: Sheikh Hasina plans return to Bangladesh via Petrapole (Business Standard/ANI + NewsDive/Indian Express-PTI + Nation Press; lbl claim - her presence in Kolkata unconfirmed by India); Cyberabad Municipal Corporation ward inspections Dec 28-31 (Hans India). Old (searched, published before lookback): ex-DGP Mahender Reddy cybercrime complaint (24 Dec), NEET-PG 10,105 blocked seats (Nov), Telangana Nipah tally (24 Dec), Kurnool sheep theft (25 Dec), Skyroot Tirupati campus (25 Dec), Newsmeter rain forecast (2021). Duplicates: Telangana Nipah no-new-case bulletin, Eluru students bus. Not found by search: HUDCO Rs 9,161 cr HAM roads (TOI), Telangana warmer/dry weather (Hans, TOI), Tirumala biscuit case (TOI), Vizag-Kurnool ganja (Hans), TDP Telangana 60,000 members (Hans), Hyd drug cases profile (TOI), Gottipati power workers (Hans). IMD PDFs stale. District searches returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5133,6 +5133,41 @@
    "url": "https://newsonair.gov.in/sc-directs-andhra-pradesh-state-ec-to-withhold-final-candidate-list-for-urban-local-body-polls-until-oct-26/",
    "d": "2026-12-28",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.business-standard.com/world-news/hasina-in-kolkata-to-join-awami-league-march-midway-former-bangladesh-fm-126122800055_1.html",
+   "d": "2026-12-28",
+   "w": "2026-12-28T08:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/cyberabad-commissioner-steps-up-field-inspections-1156559",
+   "d": "2026-12-28",
+   "w": "2026-12-28T08:05"
+  },
+  {
+   "url": "https://www.siasat.com/ex-dgp-lodges-complaint-over-social-media-propaganda-on-health-3607461/",
+   "d": "2026-12-28",
+   "w": "2026-12-28T08:05"
+  },
+  {
+   "url": "https://dailypioneer.com/india/neet-pg-blocked-seats-centre-review-float-system",
+   "d": "2026-12-28",
+   "w": "2026-12-28T08:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/sheep-theft-racket-busted-in-kurnool-five-arrested-1155576",
+   "d": "2026-12-28",
+   "w": "2026-12-28T08:05"
+  },
+  {
+   "url": "https://newsmeter.in/regional/telangana/imd-predicts-rain-for-telangana-on-28-29-dec-688545",
+   "d": "2026-12-28",
+   "w": "2026-12-28T08:05"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-reports-no-fresh-nipah-cases-tally-remains-at-seven-3606992/",
+   "d": "2026-12-28",
+   "w": "2026-12-28T08:05"
   }
  ]
 }
