@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T19:35:00+05:30",
+ "cutoff": "2026-12-28T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T17:35:00+05:30/2026-12-25T18:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 6,
-   "review": 1,
-   "gaps": "Lookback from 09:35 IST. Feeds 17:44 IST, 75/77 ok. add_repo not available; existing clone used. Published 2: AP rooftop solar 6.34 lakh (Telugu360 17:25, Lok Sabha reply), AP 6,084 PM-WANI Wi-Fi points (Telugu360 17:22, Lok Sabha reply). Duplicates: Chouhan Rs 401 cr TG rural roads (card 24 Dec), Tirumala rush (India Today). Review: Srisailam 10-km jam (Munsif, no date). Skipped: Sabarimala TG pilgrims stranded (Hans 02:56, before lookback; deaths single source), Jagan Juvvaladinne (search gave only April 2026 pages), Sanjeevani app (only older results), KV admissions (no official notice found), CEA/VP speeches (not found), Adilabad dog attack (single outlet, not found). 8 district searches, old results only."
-  },
   {
    "window": "2026-12-25T18:05:00+05:30/2026-12-25T18:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 11:05 IST. Feeds 19:16 IST, 71/75 ok. add_repo not available; existing clone used. Nothing published: eligible feed items (The Hindu 249 extra TGSRTC buses, Kurnool 21 kg ganja, railway staff protest week Jan 4, Guardian Iran-US talks; TT Zaheerabad co-option polls, Harikatha Mahotsavam, Moinabad traffic PS; Siasat Congress working presidents; Hindu CURE loans) could not be opened – feed links refused by fetch (not from a search) and searches returned only older pages; left uncovered for the next run. Skipped as old: Skyroot Xpanse (25 Dec), Kadapa IIT-M Rs 2.25 cr package (23 Dec), TGSRTC rural services (Mar 2026), organ-donation report (2024), Saudi overstay fine (Jul 2026). Duplicates: gig workers welfare board (11:35 card), Krishna water Assembly row (17:35 card), Udyan Utsav (opened 21 Dec)."
+  },
+  {
+   "window": "2026-12-28T19:35:00+05:30/2026-12-28T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 3,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 11:35 IST. Feeds 19:16 IST, 71/75 ok. add_repo not available; existing clone reset to origin/main. Published 3: Vizianagaram Rs 200 cr irrigation (The Hindu), railway staff protest week Jan 4-8 (The Hindu via TheReader summary), Iran claims 3 tankers on fire in Hormuz (Siasat + Press TV, lbl claim). Duplicates: 10 Sankranti special trains (25 Dec card), Reliance-Rolls-Royce engine plant (10:40 card), water awards (Nellore/Nalgonda cards). Skipped as old: AP 2,000 tribal schools (24 Dec), Ethereal rocket facility (Oct), TGSRTC busy routes (16 Dec). Not opened: The Hindu 249 extra TGSRTC buses, Kurnool 21 kg ganja, Telangana phone-unlock tools (ThePrint), yasangi Rs 1,346 cr package - searches returned only older pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -4951,6 +4951,46 @@
   },
   {
    "url": "https://telanganatoday.com/udyan-utsav-floral-festival-to-be-held-at-rashtrapati-nilayam-from-january-2",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/vizianagaram-to-spend-200-crore-on-irrigation-works-under-jala-dhara-jala-harathi/article71863803.ece",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/railway-employees-to-observe-nationwide-protest-week-from-january-4/article71864801.ece",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/three-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz-3609512/",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.metroindia.net/news/articlenews/sc-railway-announces-ten-spl-trains-for-sankranti-48326",
+   "d": "2026-12-28",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newskarnataka.com/business/reliance-rolls-royce-plan-fighter-jet-engine-complex-in-andhra-pradesh/27122026/",
+   "d": "2026-12-28",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.newsminimalist.com/articles/tdp-seeks-200percent-tax-deduction-for-donors-to-tribal-schools-in-andhra-pradesh-015bd9b4",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.businessworld.in/article/ethereal-exploration-guild-to-open-150-acre-rocket-testing-facility-near-sriharikota-628909",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/tgsrtc-to-add-buses-on-busy-routes-boost-rural-student-services-2014350",
    "d": "2026-12-28",
    "w": "skipped"
   }
