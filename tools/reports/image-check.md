@@ -1,8 +1,8 @@
 # Image policy check
 
-Files: news.json, archive/2026-12-28.json
+Files: news.json, archive/2026-12-29.json
 
-**172 error(s), 10 warning(s)**
+**172 error(s), 3 warning(s)**
 
 ## Errors
 
@@ -181,14 +181,7 @@ Files: news.json, archive/2026-12-28.json
 
 ## Warnings
 
-- 28.12.2026: e/bus-stand-rush used 2× (no similar picture left in the library – consider adding one)
-- 28.12.2026: e/cyber-fraud-complaint used 2× (no similar picture left in the library – consider adding one)
-- 28.12.2026: e/state-assembly-session used 2× (no similar picture left in the library – consider adding one)
-- 28.12.2026: e/drinking-water-scheme used 2× (no similar picture left in the library – consider adding one)
-- 28.12.2026: e/protest-dharna-chowk used 2× (no similar picture left in the library – consider adding one)
-- 28.12.2026: e/traffic-congestion used 2× (no similar picture left in the library – consider adding one)
 - 28.12.2026: e/telangana-assembly used 2× (no similar picture left in the library – consider adding one)
-- 28.12.2026: e/road-widening used 2× (no similar picture left in the library – consider adding one)
-- 28.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
+- 28.12.2026: e/traffic-congestion used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
