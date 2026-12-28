@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T18:05:00+05:30",
+ "cutoff": "2026-12-28T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T16:05:00+05:30/2026-12-25T16:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 08:05 IST. Feeds 16:12 IST, 77/77 ok. add_repo not available; existing clone used. Published 3: Kondagattu rush (V6 15:13 + Andhra Jyothy + SouthFirst), Anakapalli VRO ACB trap (DC 11:02 + Hans; sensitive, accused not named), Modi shares digital-governance study (IANS 14:18). Not found/skipped: TG fund shortage (The Hindu 16:00, search gave only old articles), KTR-Sunburn (not found), Sridhar Babu equal treatment (only old results), Old Malakpet newborn (single outlet), Chittoor tea-spill dragging (not searched; crime, BigTV+AJ only via Google links). 8 district searches, old results only."
-  },
   {
    "window": "2026-12-25T16:35:00+05:30/2026-12-25T17:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 09:35 IST. Feeds 17:43 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 4: AP crop-loss aid review 15.29 lakh farmers (NTV + HMTV), Sri Sathya Sai cybercrime +70% (The Hindu), Hyderabad road deaths fall in 4 commissionerates (Telangana Today), Tadvai forest newborn rescued (NTV; village names left out). Duplicates: TG MPs meet Modi, water awards. Skipped: constable suicide case follow-up (suicide-sensitive, no dated page opened), 674 loan apps (figures from 23 Dec report), Nipah bulletin (published 27 Dec 22:31, before lookback), Mylardevpally fire (no page found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted; check_news trim touched archive 27 - reverted."
+  },
+  {
+   "window": "2026-12-28T18:05:00+05:30/2026-12-28T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 10:05 IST. Feeds 18:13 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 3: TG TET hall tickets (Adda247 + Schools360), Seethakka on Cheyutha pensions (Deccan Chronicle), Shaik Roshan 110m hurdles gold (Telangana Today). Duplicates: water awards (Annamayya/HMWS&SB/Gadwal), reservoir storage (Uttam drought card). Skipped: Guild rocket test facility (Oct 2026 news), Trump chip-bill (Dec 24, page blocked), Hyderabad polytechnic physics paper leak (sensitive, single source). Search engines returned few dated pages for other events. build_previews touched index.html/en/hi/te - reverted."
   }
  ],
  "seen": [
@@ -4841,6 +4841,36 @@
   },
   {
    "url": "https://the420.in/illegal-loan-app-fraud-india-184-lakh-complaints-674-apps-blocked/",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.adda247.com/teaching-jobs-exam/ts-tet-hall-ticket-2027-out/",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-council-seethakka-says-new-cheyutha-pensions-for-toddy-tappers-weavers-under-consideration-2018046",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-trained-shaik-roshan-clinches-110m-hurdles-gold-at-inter-university-championship",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/physics-paper-allegedly-appears-on-whatsapp-before-supplementary-exam-at-hyderabad-college",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/trump-refuses-to-sign-china-chip-curbs-bill",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.wionews.com/india-news/andhra-s-space-city-project-pvt-firm-sets-up-rocket-engine-test-facility-1792410822367",
    "d": "2026-12-28",
    "w": "skipped"
   }
