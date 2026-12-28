@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-28.json
 
-**172 error(s), 7 warning(s)**
+**172 error(s), 8 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,7 @@ Files: news.json, archive/2026-12-28.json
 
 ## Warnings
 
+- 28.12.2026: e/state-assembly-session used 2× (no similar picture left in the library – consider adding one)
 - 28.12.2026: e/drinking-water-scheme used 2× (no similar picture left in the library – consider adding one)
 - 28.12.2026: e/protest-dharna-chowk used 2× (no similar picture left in the library – consider adding one)
 - 28.12.2026: e/traffic-congestion used 2× (no similar picture left in the library – consider adding one)
