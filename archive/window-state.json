@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T17:35:00+05:30",
+ "cutoff": "2026-12-28T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T15:35:00+05:30/2026-12-25T16:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 7,
-   "review": 0,
-   "gaps": "Lookback from 07:35 IST. Feeds 15:43 IST, 77/77 ok. add_repo not available; existing clone used. Published 1: Rajnath opens ABVP 72nd conference, 'read Indian works' (Siasat/PTI 15:23; ANI pages refused). Duplicates: Revanth-Vaishnaw rail meeting, Tirumala rush, Naidu near-space, Sankranti special trains (all carded). Skipped as old: TG 10-lakh-acre crop shift (Siasat 21 Dec, same as drought-plan card), ISRO Sentinel Asia awards (22 Dec), China-Cuba warning (21 Dec / Jul), CLAT Jagtial topper (20 Dec), Koti Masjid waqf clarification (single, religious - not found elsewhere), Golnaka fire (single outlet, not found), Anakapalli data centre (only older approvals found). 2 district searches, old results only."
-  },
   {
    "window": "2026-12-25T16:05:00+05:30/2026-12-25T16:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 09:05 IST. Feeds 17:14 IST, 74/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Janwada bus-stop crash, 3 dead (HMTV + Telugu Post; outlets differ lorry vs water tanker), CM Revanth blames BRS on Krishna 512/299 TMC share (Disha + UNI, claim). Duplicates: national water awards (Nellore/Nalgonda cards; Gadwal/Hyderabad articles dated 14-18 Dec), Hyderabad 110 MGD water shortage. Skipped: Zaheerabad co-option ruckus (no article opened), Kaleshwaram IIT-B ₹4,606 cr, Aarogyasri 606 hospitals, Almatti, Yasangi ₹1,346 cr package (no dated pages found in search), woman constable car attack (single V6, sensitive). build_previews touched index.html/en/hi/te/sitemap.xml and moved 2 cards into archive 27 – reverted."
+  },
+  {
+   "window": "2026-12-28T17:35:00+05:30/2026-12-28T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 09:35 IST. Feeds 17:43 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 4: AP crop-loss aid review 15.29 lakh farmers (NTV + HMTV), Sri Sathya Sai cybercrime +70% (The Hindu), Hyderabad road deaths fall in 4 commissionerates (Telangana Today), Tadvai forest newborn rescued (NTV; village names left out). Duplicates: TG MPs meet Modi, water awards. Skipped: constable suicide case follow-up (suicide-sensitive, no dated page opened), 674 loan apps (figures from 23 Dec report), Nipah bulletin (published 27 Dec 22:31, before lookback), Mylardevpally fire (no page found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted; check_news trim touched archive 27 - reverted."
   }
  ],
  "seen": [
@@ -4806,6 +4806,41 @@
   },
   {
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzck1SS181U2o4V1d6aEFoVHJ1NnJuekZKS2dzQVVxU0h2bHRwMy1rQU41cEIyay1NVVduQnZjVFFZN3BrSDI2bFo5MHZQS0tvc294Z2pleWxEbDI5LUh0bEhRTFlUaEo0TDZWRnNFUWRKX1d4VElFeVd5T2JnNzA?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/amaravathi/ap-farmers-good-news-input-subsidy-crop-insurance-compensation-for-kharif-2026-1049598.html",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/andhrapradesh/relief-for-1529-lakh-ap-farmers-hit-by-drought-and-cyclones-231742",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/cybercrime-cases-rise-nearly-70-in-sri-sathya-sai-district-overall-crime-falls-35/article71864817.ece",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/road-accident-fatalities-decline-across-four-hyderabad-commissionerates-in-2026",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://ntvtelugu.com/telangana-news/mulugu-newborn-baby-abandoned-in-forest-1049596.html",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-reports-no-new-nipah-cases-as-eight-suspected-samples-test-negative",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://the420.in/illegal-loan-app-fraud-india-184-lakh-complaints-674-apps-blocked/",
    "d": "2026-12-28",
    "w": "skipped"
   }
