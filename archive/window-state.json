@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T06:05:00+05:30",
+ "cutoff": "2026-12-28T07:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-24T21:05:00+05:30/2026-12-24T22:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 3,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "21:35 run did not save state; window 21:05-22:05. Lookback from 13:05 IST. Feeds 21:19 IST, 73/75 ok. add_repo not available; existing clone used. Published: Siddipet annual report road deaths 298 (Telangana Today, single), east Telangana fog forecast (Pioneer/Telangana Weatherman, single), Rajampeta furniture godown fire (The Hindu via KhanList, single), Telangana activists portal in January (UNI, single). Old/outside lookback: Bodhan AI tutor PAAP (DC 23 Dec), TG Nipah bulletin (Siasat 08:44, TT page not found), RRR Sabitha (Samayam 07:44), 631 AEEs letters (previews 21-23 Dec), Medak cathedral (2025 page), e-commerce rules (notified Sep). Duplicate: Naidu Tirupati space stones (22.12 card), RTI portal HC (TT 22 Dec). Not opened: Hyderabad churches Christmas (The Hindu), TG NRIs, property tax OTS, Aamuktha WGM (searches returned old pages)."
-  },
   {
    "window": "2026-12-24T22:05:00+05:30/2026-12-24T23:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 21:05 IST 27 Dec. Feeds 05:27 IST, 75/75 ok. add_repo not loaded; existing clone reset to origin/main. Published 1: Modi praises Telangana for Khelo India Youth Games in Mann Ki Baat (Deccan Chronicle + Siasat, confirmed). Single source (sensitive): 40 Hyderabad Ayyappa devotees abandoned at Nilakkal by travel agent (Hans India only); Revanth may delay Cabinet reshuffle till Khairatabad bypoll (DC, unnamed party sources). Old: TTD Jeeyangar honorarium Rs 4 cr (GO 25-26 Dec), Explorer tiger re-entry (24 Dec), Russia strikes cargo ship near Odesa (19:33 IST, before lookback). Duplicates: Telangana Nipah daily bulletin (no new numbers), Karimnagar newborn. Not opened: AP Stone Policy (The Hindu), Naidu Legislature calendars (ThePrint Cloudflare), Nalgonda abduction (Siasat) - feed URLs refused without search provenance. District searches returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-28T06:05:00+05:30/2026-12-28T07:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 22:05 IST 27 Dec. Feeds 06:21 IST, 74/75 ok. add_repo not loaded; existing clone used (fetched origin/main). Published 1 (BREAKING): Kurnool-Ballari road crash kills 6 young cricketers (Hans India + Andhra Jyothy, HMTV, TV9; injured count differs 3-7, mandal differs; pic logo). Duplicate: Eluru/Bhimadole Telangana students bus overturn (card 27 Dec). Old: SC order on AP urban body candidate list (Oct 2026 feed item). Not opened/not found by search: HUDCO Rs 9,161 cr HAM roads (TOI), Guntur Sannam chilli Mann Ki Baat (DC), Kishan Reddy letter to Kerala CM, rice millers undeclared paddy (TOI), Vizag-Kurnool ganja network (Hans), Kurnool infant dragged by dogs (Eenadu only). Searches returned mostly old pages; district searches not run. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5118,6 +5118,21 @@
    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/27/russia-says-it-struck-cargo-vessel-near-ukraine-s-odesa",
    "d": "2026-12-28",
    "w": "2026-12-28T06:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/kurnool-six-young-cricketers-killed-in-ghastly-road-accident-1156743",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://khanlist.com/story/bus-carrying-51-students-from-telangana-overturns-in-aps-892e3002",
+   "d": "2026-12-28",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newsonair.gov.in/sc-directs-andhra-pradesh-state-ec-to-withhold-final-candidate-list-for-urban-local-body-polls-until-oct-26/",
+   "d": "2026-12-28",
+   "w": "skipped"
   }
  ]
 }
