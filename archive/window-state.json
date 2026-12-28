@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T21:05:00+05:30",
+ "cutoff": "2026-12-28T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T19:05:00+05:30/2026-12-25T19:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 11:05 IST. Feeds 19:20 IST, 71/75 ok. add_repo not available; existing clone used (reset to origin/main). Published 1: Vizag Regional Saras exhibition Jan 6–17 (HMTV 18:47). Update recorded: Guntur near-space card h19kdilp – Hyderabad students' ANANTHA COM-SAT also launched (NewsBytes 19:09 + The Hindu via KhanList 18:48). Old/out of lookback: Hyundai NIMZ land (Dec 22 pages), Hasina return (Dec 22–23 pages), Telangana cold-ease (only 2021 page found). Skipped (page not found by search): Ponguleti 9.42 lakh PMAY houses, NH-216 Narsapuram, Jawahar LIS Khammam, Galla award, Andhra-EESL battery, Motor Vehicles amendment (only older pages)."
-  },
   {
    "window": "2026-12-25T19:35:00+05:30/2026-12-25T20:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 12:35 IST. Feeds 20:49 IST, 75/77 ok. add_repo not available; existing clone used, rebuilt on origin/main (shallow history). Published 2: Naidu Rs 10,000/month for 2,017 TTD temples (The Hindu via KhanList), Cuba cuts diplomatic ties with US (AP/NBC 6 + Reuters/JPost). Skipped as old: Lambasingi domes (22 Dec), Operation Octopus Rs 127 cr (Feb), APEPDCL 135 AEEs (19 Dec). Not opened (searches returned only older pages): AP power utilities deny Vidyut recruitment scam (The Hindu), Rajamahendravaram MP Yerrakaluva Rs 295 cr (The Hindu), AP AI Living Labs (The Hindu), 49 daytime drunk-driving cases (Siasat), Khammam Chintagudem tanker (Dailyhunt). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-28T21:05:00+05:30/2026-12-28T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 15,
+   "published": 9,
+   "late": 6,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 4,
+   "review": 1,
+   "gaps": "Lookback from 13:05 IST. Feeds 21:45 IST, 75/77 ok. add_repo not available; existing clone reset to origin/main. 21:35 run left no state, so window is 1 h. Published 9: Khammam chemical-oil pond (TT), Zaheerabad co-option poll postponed (TT+HMTV, claim), Numaish Jan 1 (TT+Siasat), TGCSB alerts 23 banks (NewsMeter+UNI), 49 daytime drunk-driving cases (Siasat), 249 more RTC buses (The Hindu), AP fish-meal export curbs (The Hindu), AP AI Living Labs (The Hindu+UNI), Parliament passes 3 GST bills (DH/PTI+UNI). Duplicates: reservoir 163 TMC (=365 mandals story), Fire Services bill, Kaleshwaram CM remarks (=Mallannasagar). Skipped old: Basar fog crash (articles 09:45/11:35, before lookback; The Hindu version not found), EtherealX rocket facility (26-27 Dec). Review: AP Vidyut recruitment scam denial (The Hindu; publication time not shown on reachable page). Not opened: ThePrint monazite centre (bot check). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5063,6 +5063,66 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/apepdcl-gets-135-new-assistant-executive-engineers-2015566",
    "d": "2026-12-28",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/chemical-oil-leak-contaminates-water-body-in-khammam-district",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/co-opted-members-polls-postponed-after-ruckus-in-zaheerabad",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/numaish-to-open-on-january-1",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/cyberattacks-on-banks-telangana-cyber-wing-alerts-23-lenders-warns-customers-against-sharing-otps-782228",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://www.siasat.com/49-booked-for-daytime-drunk-driving-in-hyderabad-3609870/",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-proposes-249-additional-buses-128-for-rural-remote-areas/article71865231.ece",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-seeks-curbs-on-fish-meal-exports-to-ease-aqua-sector-woes/article71866037.ece",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-chief-minister-unveils-ai-living-labs-at-secretariat/article71865638.ece",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/parliament-approves-3-gst-amendment-bills-prosecution-threshold-raised-to-rs-5-crore-arrest-powers-removed-4270149",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://newsmeter.in/water-matters/535-tmc-to-163-tmc-telangana-puts-drinking-water-first-amid-70-drop-in-reservoir-storage-782234",
+   "d": "2026-12-28",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.ntnews.com/adilabad/nirmal/two-young-men-die-after-tippler-truck-hits-bike-on-basara-bhainsa-highway-2595376",
+   "d": "2026-12-28",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-power-utilities-deny-vidyut-recruitment-2026-scam-allegations-say-process-transparent/article71865572.ece",
+   "d": "2026-12-28",
+   "w": "review"
   }
  ]
 }
