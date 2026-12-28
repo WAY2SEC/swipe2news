@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T16:35:00+05:30",
+ "cutoff": "2026-12-28T17:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T14:35:00+05:30/2026-12-25T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 06:35 IST. Feeds 14:42 IST, 77/77 ok. add_repo not available; existing clone used. Published 1: Srinagar flights cancelled by snow (Rising Kashmir 09:53 + Deccan Herald + Free Press Kashmir). Skipped as old (articles not from window): NH-167 widening (PIB 14 Feb 2026), AP green hydrogen German grant (21-23 Dec), AP HC FMG NEET-PG local status (23 Dec), Rekurthi padayatra (Jan 2026), EV tax waiver (older Siasat), Mulugu missing boy (only 22-23 Dec reports found). Search results mostly old; many feed events already carded (covered flag unreliable)."
-  },
   {
    "window": "2026-12-25T15:05:00+05:30/2026-12-25T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 10,
    "review": 0,
    "gaps": "Lookback from 08:05 IST. Feeds 16:17 IST, 74/75 ok. add_repo not available; existing clone reset to origin/main. Published 4: Uttam 365 drought mandals/₹30,000 cr package (HMTV + V6 + Disha), Komatireddy ₹80,000 cr road plan + NH-65 tenders Dec 30 (The Hindu via KhanList copy; Hindu page fetch not permitted), IIP Nov 2.8% (Business Standard/Reuters + Punjab Kesari/IANS), Naidu six-month fodder plan (DC/PTI single). Skipped: Tadvai tractor death (HMTV single, sensitive), Eluru upa-sarpanch tension (ETV single, election-sensitive), MP seeks ED probe into KTR and BRS-ED Medicover (Siasat single, allegations), Ali bail/Bajrang Dal (communal-sensitive, single), Hasina burial warning (sensitive), Vijayasai padayatra (minor; party launched Nov), Trump 32 bombs Cuba (Cuba strike card exists 13:35), Mahesh Goud working presidents (same press meet as Khairatabad card), Kamareddy soil mining (HMTV single, no article found), entertainment/astrology/stock tips. rotate_pics set IIP artv e/food-manufacturing; e/road-widening repeats today. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-28T16:35:00+05:30/2026-12-28T17:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 08:35 IST. Feeds 16:47 IST, 74/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: BRS ED complaint over Medicover sale (Siasat + Asianet/ANI + Namasthe Telangana, claim), Adilabad fertiliser model (The Hindu single). Duplicates of earlier cards: Rushikonda palace (27 Dec), EESL-APEPDCL battery MoU (25 Dec), Trump chip bill (25 Dec), Kuchipudi record (09:35). Skipped: KWDT 71% Krishna share (only a Feb 2025 article found), TG TET hall tickets (no dated 2026 page found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -4678,6 +4678,26 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-cm-asks-officials-to-prepare-six-month-plan-to-prevent-fodder-shortage-2018080",
    "d": "2026-12-28",
    "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/brs-approaches-ed-over-medicover-sale-questions-source-of-funds-3609647/",
+   "d": "2026-12-28",
+   "w": "2026-12-28T17:05"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/jal-shakti-ministry-identifies-adilabads-264-fall-in-fertilizer-sales-as-a-replicable-model/article71864508.ece",
+   "d": "2026-12-28",
+   "w": "2026-12-28T17:05"
+  },
+  {
+   "url": "https://www.devdiscourse.com/article/politics/4026182-brs-delegation-reaches-delhi-files-complaint-with-ed-alleging-money-laundering-by-telangana-cms-associates",
+   "d": "2026-12-28",
+   "w": "2026-12-28T17:05"
+  },
+  {
+   "url": "https://telanganatoday.com/kwdt-ii-final-arguments-telangana-seeks-71-per-cent-of-811-tmc",
+   "d": "2026-12-28",
+   "w": "2026-12-28T17:05"
   }
  ]
 }
