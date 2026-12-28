@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T17:05:00+05:30",
+ "cutoff": "2026-12-28T17:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T15:05:00+05:30/2026-12-25T15:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 07:05 IST. Feeds 15:13 IST, 75/77 ok. add_repo not available; existing clone used. Published 2: Yadadri Bhuvanagiri crime down 14% (The Hindu 14:54, via KhanList copy), Naidu near-space projects Guntur (DC/PTI 14:55). Updated 1 (chg recorded): Tirumala darshan wait 36->48 h, TTD asks to come after two days (TTD official + DC 15:12). Duplicates: Revanth bullet-train request (same Vaishnaw meeting card), AP Sankranti 7,500 buses (24 Dec card). Skipped: Karimnagar Nipah discharge, GP unspent funds (search found only old articles). Not opened: Doppler radars, INCOIS Vizag, elderly vision study (search gave only old results)."
-  },
   {
    "window": "2026-12-25T15:35:00+05:30/2026-12-25T16:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 08:35 IST. Feeds 16:47 IST, 74/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: BRS ED complaint over Medicover sale (Siasat + Asianet/ANI + Namasthe Telangana, claim), Adilabad fertiliser model (The Hindu single). Duplicates of earlier cards: Rushikonda palace (27 Dec), EESL-APEPDCL battery MoU (25 Dec), Trump chip bill (25 Dec), Kuchipudi record (09:35). Skipped: KWDT 71% Krishna share (only a Feb 2025 article found), TG TET hall tickets (no dated 2026 page found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-28T17:05:00+05:30/2026-12-28T17:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 2,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 09:05 IST. Feeds 17:14 IST, 74/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Janwada bus-stop crash, 3 dead (HMTV + Telugu Post; outlets differ lorry vs water tanker), CM Revanth blames BRS on Krishna 512/299 TMC share (Disha + UNI, claim). Duplicates: national water awards (Nellore/Nalgonda cards; Gadwal/Hyderabad articles dated 14-18 Dec), Hyderabad 110 MGD water shortage. Skipped: Zaheerabad co-option ruckus (no article opened), Kaleshwaram IIT-B ₹4,606 cr, Aarogyasri 606 hospitals, Almatti, Yasangi ₹1,346 cr package (no dated pages found in search), woman constable car attack (single V6, sensitive). build_previews touched index.html/en/hi/te/sitemap.xml and moved 2 cards into archive 27 – reverted."
   }
  ],
  "seen": [
@@ -4698,6 +4698,116 @@
    "url": "https://telanganatoday.com/kwdt-ii-final-arguments-telangana-seeks-71-per-cent-of-811-tmc",
    "d": "2026-12-28",
    "w": "2026-12-28T17:05"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/three-killed-as-lorry-rams-into-bus-stop-in-janwada-near-hyderabad-231693",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.telugupost.com/crime/-road-accident-occurred-in-hyderabad-1628603",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://dishadaily.com/telangana/why-wasnt-a-5050-share-fought-for-cm-lashes-out-in-the-assembly-over-krishna-water-allocation-611567",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/assembly-krishna-water-telangana-cm/292066",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/khammam/gadwal-bags-second-place-in-7th-national-water-awards-1152792",
+   "d": "2026-12-28",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/hyderabad-tops-south-zone-in-national-water-awards-2013931",
+   "d": "2026-12-28",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vd0JiaGlWd3IwS1J0UHEzVGdteTM1MjJoTmJVVnRodXVUUVZraVBaWmd2SGpXTGVfNDZzNVFDTnJVcWx3TnBLNFBLVlNQT2J2Rm1mbDlHc0NhalR2RXY3VmYwajhoUmpkb2FYVkpB?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU3ZHOFMyV1RnYVFKRkJhTTFBVThqcW01dWx5QmNGM2djcDlHTWlvWlZRc3NtaS1jS2FhRUtTdjJkeUoyS2Z3SmlpZzRfWkNacWlaaVRkelpFb1MyR042dUFmeXhqSFp3cmhycC1LcnVUa3hsN3FyckhVLWI3a1NWVVppeERMQmJzdHc0VDZLOGVUb2dMdzJKNDZwWjV0Wkc1dmRsc1NZdXFxNEtlMVHSAbMBQVVfeXFMTnpvNmU5eTEtYXgtS3hCTFI0TzMzaTFXSGZqUlFtaW5xSVNjSEdwZDctMUkzcnpkS2JIS2lOSnd0OE9YMmh4c05hWUl3QjZ3VE5KUFo4TVVrSUh4S0VOblEwQlA0cFFuQi1YQUZOMTh0VV9MTDNfWlJKNmhVeGkxcm4tYUwtVkQxa1VCRWMwR0R4R0x5bG1mREQwVGZmbTdsZVNFQTVVLUJnYm44ODJINW5Nazg?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQemFuaTctY2ZscVhJT3lHem02dEpzdHA0VW1VdVh2VWFwTEhicmxZWGF5NUJxTUtMaElubEIxNXZjVHU1TmlxR2ZhUnVHZHJIVU5GRE5TQmVfelQzNXVjdEZmSkRLQWlaWjdrUUlMMWFTLWxwU1FFQmI5NlI2bjdYbWpybkMzZDRBZ1lfTl9rQjdDSktPNVduV3plSWIzbzlzQlpEXzhuNXpzZmM2bFNub1hlWVVGTDFVZElzMNIBwwFBVV95cUxNcFczcF85b0JsUHY5VFl0SjJ3UWdKNmM1UldBM0g4X1ZyTnlYSWJTTktwdEhqaWlRY0pMNVlTSDEyZnBwbFZLVXhYaW5MaW52REt2WGxKQ05SNV8xVEwxdU9fWXoweE1XeGlqVE1BUXM4ejdvN3VYOVVJaTR0UWNhRERaQ1FGUmV6WmVPQzU1XzFXNnJIaWs3azYzSE9qTHpxRmk4OUNEMGdfek1zUVpYelByTjExZ0htaF9GT2JjSkZNb0U?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGYzd041NHFSTFk3YVZWLThLX0ZIUUJvVm51MTQzbVBMakxiNlhhUHFpMjVHeDRlczNrRjBfVGs3MDFzWkVGakd2TVc0N29CMDhjNnQwUHZkeDFOS3JEdEk4b3N1dEItSlltS1l2cGZQbU1tUkxSM2xGTmw0TjU0VVpRUjJUbjVDNjFwTHZSdDg5eWhQTE9pVUM2cXY4WUI0b0M3OW1VbXBzWUNf?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbngxSDRBUkY4RlluQUVvVVNGNzNaaVdKT3RNajB2TVZXQ1Bia0NMN0tHbGprM285eUJ4ZEF4eDRDNWtweTV5bm12bVVSY1J1WlRnMmxLMF9RekRvdGl6VlNscWw3c2dCU1RMVWJLRHFKYTVEYVZoUTVnMFV5UlhKNk90a0I5VzJ0aENNckVIY3hfNGhXeHp0eF9ONE5XUmJ6NGhJaUZ5V0JsOUVsU2dha1F4THhPQ3FTLUFMVlRDU0wzb2c?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcWU3TF83anlJMjZJRFNxalJFX1REQTZJdUFoR0VhRjZWTVEwOHBySjgzd2Q1WWsyY2MtQkJORUpDTEUxRHNtUlZibDhOWnozWDhKdzZHVmxnMDNjTFJHZ21TeThaMmRjbW9oSDFPVjl5MU53eXV4cTFZQ1Q1TXZ1dmNrSdIBiAFBVV95cUxQNG5NUlR6TWVoMVhwZUZUZzJfbWxIVXNTa3FRd2t6LWh5UGZ0aGN3Z2ZYZUZnRFNnMUJGM2dIeThwYVQ3LWlRUWRvOXh6ZUxFUDZKc1EwUGNQNGlpaTVZQk41RndWVVJqZ1piTGthbEhIcFFJZk5PYXdRY1A3RXltMVE5TkpTX01K?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXpVV1BqRm9jY3RXa2NLMmpBZndlbWZFUldFaF9uaXdQQXdXcDF5bkx2c2lmbS1xSTBSREVmRDFzTEI5UjJ4elpKel80d0FTT0VmcG9wQVNaRU9KaGlLUW5ER1lCa1N4UFZXczJVeTN1RnpOVVhWcWs1MGZhZTdSLW55cy0ydDJvVDREVWhWUlc5cm8?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdTBQY0ZTZzVxNGdCYVpWb2NmSXpjbGE4NFpwNlc2WV9Na3BYSTFidWpuUWZpSUQ2MUFkUkF3ZHN2dXdXb2k2bHNGYS15OWw3X2JxZ2JYWWlCcjJkUFM1VzBudElSbWJ4aWtjbE9CZzVkX0d4UjlUNWdPbmV5enZYc2piNlNLZXRhNVBMWnNqcVVoSloxUWZ0Zk15Tm1CQmxxbE9tbXhqN01iaEk?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRF9sZVFrY2FNaVR5NV9pRkRpWHZjYkZFUmtYcDlybUVEdFBlUEFWRHU1ZUZybHZqXzZfeFFhcHlGUEczeXRrVFgwTzNDZjIzdnRiQWFSY0RnMk5kRzIzNllDU3dFU0FlaFdoaVRtRlU2WDl5ajVmSllkeG5sSWZUSFVldXZPcjVFLXc?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkFlVW1pdF9aR1Z2WjVzRTZQS25QN0E0YkZUVUg3TThjVS1LYnA3eFdMNmRQNS1TNkRLOU9qcTh5UlZ3OXR2NDdFbmxMTnFrYWVFY1pVenAxdTdUeXZzWE5teVF1UDd4VWw3ay1WdDBsVGxxMUJuc3FFbmlNY1cwUU80WFZqakRzVGs5cXNwU3p6X2x4X25zZDBQeTAtQ3oxODFnVzRZcEdIUFVDNGhXMTFBclROYlczVmZJ?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTGdzYmJxQU1VNEdWelJVc0NuZnFETVdfWTlfVGFNZEV2RmZYUUZ0YVpCWTFsRDZseWh6TjA2aTh0em9hLVRNZlRtc1lRZG5Pb0hqN0pIU0RJbG5QdkN3LU04WUlITXQ3eDM2RDBlQTY5RkZ1UXpoSDZLS1JlMHExRE05ZGxUVXpjOFRKQWtPZjlkaWM?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVHNoTlhWXzNET044YjdpOGI0eDBpWU94V1o0LUFkWGkwUWg3VUtOQ0hsUzZ1STNyRkRRTTktZTY5djN0bTNXRlo4UnhIUHJsZHJjS3RWN3RoSy1TNjFvb1hqamlsbDNfYkp2akZCSkJBRVFwcUlj?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV0Q4TlZaNW9vemhJbmVBZDZ1T0FPQTlDalNwdk5nUWw2eGFDYkFOMnRnNzV6SXhlR1lNel9JYldjZXdlMlJaOERPM3pod0tlQXQtNVdoa2Y0djdLWjloZmNfbTRFcXdrRTM3WXItT0pfY0FBQ3J3T2ppMDNwWUhYVUVmMVFSdW9lQXpDbHlJT2JQZ2lGQk83MW1WZ2RkR3lnQlo4cEp4aXlJcGZkN0ExUWF6eWdPT2M?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlZMakNLdFpGMzdmTndyNWFMX3lvdUlJRUlIbFlvTHhmcmxaSjFjSndJOTBRS1VnWTdqUTV1dXhIa3doMUlpczB3VzhvbUNRdFRvT09nWE93V2RLQlJralpwcEJpaTYtYVNFWXhJRGFzdHYzdVYwalFnTjdVblBrUFpqTVpOWU5lWGlZQWtGd1lfWDZIU3JQaFRDZmFNSGp0Z0I3MVhKTTBxOWtHZG0tbW9wMUl4cFlNMWFnbmVtNmVKV3PSAcgBQVVfeXFMTkdnMC1BVGFoWnJ3TFFjeno1NDEzRHpja0tvUEJHc0N1ZVN3UU4zVDZIVFVCWms2alZTQUQ3WHN3WEVmWWlCRGtnbHpnQVBRUHVrdGQ2c29MbFg5eGhMVjUyMW1LN3JZbnRPaldmdXBsRW5ibkM2eUlZTFBMUlREb25Qbm5uNTRoRGtuNm1VSGptUFpjRFZxTVN3dThJSW9oUm4zUGlIdVVYWXA2VEJBQzJyakw4cU80NGJFdzJfYlhDd0VvbnBOSDg?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSkFRazBXTWRCcFFZaDVyd1ZxSFZyVE5HaVhxRldDT3Fpa1UzSjZjTWNLOUVNUGNqb0ZOOHdRRG5BNi1CMnk1QTJHdHZxcy1sM05IZGhnVHNWX2hBTmZHUWdGTS11LTB2d3VWV19LRDhmd1g2NmNZVENMWkRwcnJCcGgxWmN1U3ZldE5MUg?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzck1SS181U2o4V1d6aEFoVHJ1NnJuekZKS2dzQVVxU0h2bHRwMy1rQU41cEIyay1NVVduQnZjVFFZN3BrSDI2bFo5MHZQS0tvc294Z2pleWxEbDI5LUh0bEhRTFlUaEo0TDZWRnNFUWRKX1d4VElFeVd5T2JnNzA?oc=5",
+   "d": "2026-12-28",
+   "w": "skipped"
   }
  ]
 }
