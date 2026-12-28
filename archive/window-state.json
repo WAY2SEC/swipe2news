@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T20:35:00+05:30",
+ "cutoff": "2026-12-28T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T18:35:00+05:30/2026-12-25T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST. Feeds 18:49 IST, 76/77 ok. add_repo not available; existing clone used. Published 3: AP Sanjeevani monthly village health camps from Dec 26 (South First 18:27), Mangalhat 9.6 kg ganja arrest (Andhrajyothy 18:36 + The Hindu feed 18:37; Hindu page not opened), Sathupalli Godavari tunnel trial run (Disha 18:34; visible byline 13:04 conflicts with meta). Update recorded: Tirumala card 1h7ycv1 – protocol VIP break darshan cancelled Dec 27–29 (Deccan Herald 18:58 + Hindudayashankar 18:43). Duplicates: Naidu NH-65 thanks (card 24 Dec), Revanth high-speed rail, EV tax waiver, statehood portal. Skipped: Mulugu missing boy (no new development), Pope/Trump-Cuba/Russia truce (only old search results), KTR Sunburn (only old results). 8 district searches: old/landing pages only."
-  },
   {
    "window": "2026-12-25T19:05:00+05:30/2026-12-25T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 12:05 IST. Feeds 20:19 IST, 72/75 ok. add_repo not available; existing clone reset to origin/main. Published 4: TGSRTC 7,308 Sankranti buses (Telangana Today+NewsMeter+NTV), Aarogyasri private hospitals 344->606 (NewsMeter+Andhra Prabha), CM says Mallannasagar/Kondapochammasagar at risk (Deccan Chronicle+NewsMeter, lbl claim), India MEA concern on US strike on Cuba (Tribune+India TV+Statesman). Skipped as old: TGCET-2027 notice (16 Dec), Cyclone Arnab DD News (Oct), Harish Rao Mallanna Sagar rebuttal (Sep 2025). Not opened: AP AI Living Labs (UNI paywall lede only). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-28T20:35:00+05:30/2026-12-28T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 12:35 IST. Feeds 20:49 IST, 75/77 ok. add_repo not available; existing clone used, rebuilt on origin/main (shallow history). Published 2: Naidu Rs 10,000/month for 2,017 TTD temples (The Hindu via KhanList), Cuba cuts diplomatic ties with US (AP/NBC 6 + Reuters/JPost). Skipped as old: Lambasingi domes (22 Dec), Operation Octopus Rs 127 cr (Feb), APEPDCL 135 AEEs (19 Dec). Not opened (searches returned only older pages): AP power utilities deny Vidyut recruitment scam (The Hindu), Rajamahendravaram MP Yerrakaluva Rs 295 cr (The Hindu), AP AI Living Labs (The Hindu), 49 daytime drunk-driving cases (Siasat), Khammam Chintagudem tanker (Dailyhunt). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5028,6 +5028,41 @@
    "url": "https://telanganatoday.com/harish-rao-tears-into-revanth-reddys-claims-on-kaleshwaram-mallanna-sagar",
    "d": "2026-12-28",
    "w": "old"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-increases-monthly-aid-to-2017-ttd-built-temples-to-10000/article71865740.ece",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.jpost.com/international/article-919589",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/rajahmundry/lambasingi-gets-15-new-geodesic-glamping-domes-1154800",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/15-luxury-dome-retreats-inaugurated-at-lambasingi-2016577",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/operation-octopus-hyderabad-police-bust-rs-127-crore-cybercrime-network-across-india",
+   "d": "2026-12-28",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/apepdcl-gets-135-new-assistant-executive-engineers-2015566",
+   "d": "2026-12-28",
+   "w": "skipped"
   }
  ]
 }
