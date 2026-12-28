@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T23:05:00+05:30",
+ "cutoff": "2026-12-29T05:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T20:05:00+05:30/2026-12-25T20:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 8,
-   "review": 0,
-   "gaps": "Lookback from 12:05 IST. Feeds 20:13 IST, 11/77 feeds ok (feeds_ok low). add_repo not available; existing clone used (reset to origin/main). Published 1: Sridhar Babu asks Centre to support Telangana like other states at Raikal (Rangareddy) PMGSY/PMAY-G event (Deccan Chronicle 15:21 + Siasat 20:02 + NewsMeter 16:40). Duplicates: Naidu near-space/quantum upskilling (UNI; card 15:35), Medak/Adilabad Christmas (TT page is 2025), ₹401 cr PMGSY (card 24 Dec). Skipped/old: Naidu agri university (Lokmat page is Dec 2025), NMC NEET-SS deadline (Dec 22), ThePrint Naidu Christians (Cloudflare), Kakinada 112 villages water, TG fund shortage, KCR poems, Haragopal, Finland envoy summons, Pope Urbi et Orbi, Peru toll, Sudan RSF (search returned only older pages). YSRCP panchayat claim and SABAR SIR analysis: single source, sensitive – not published. District searches: landing/old pages only."
-  },
   {
    "window": "2026-12-25T20:35:00+05:30/2026-12-25T21:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Lookback from 14:05 IST. Feeds 22:21 IST, 75/75 ok. add_repo not available; existing clone reset to origin/main. 22:35 run left no state, so window is 1 h. Published 2: Telangana App-Based Drivers Forum boycott call on Ola/Uber/Rapido (Telangana Today), Rajya Sabha passes Railways (Amendment) Bill 2026 (Siasat/PTI + Tribune). Skipped old: Basar fog crash (09:05-11:35, before lookback), Udyan Utsav (22 Dec), Telangana four National Water Awards (14-15 Dec announcement; Nalgonda/Nellore ceremony cards already out), Adilabad water award (16 Dec), Vijayasai Reddy party (Nov). Single source (sensitive): Kurnool 21.29 kg ganja, 5 held (The Hindu via KhanList). Duplicate: Naidu crop-loss report (=18:05 card). Not opened: ANI railways bill (fetch error), TG economy 10.7% ThePrint (not found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-28T23:05:00+05:30/2026-12-29T05:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 15:05 IST 28 Dec. Feeds branch last built 23:17 IST (older than 1 h), so feed list plus search fallback used; overnight district searches returned little. add_repo not available; existing clone reset to origin/main. Published 3: Pranav Venkatesh World Rapid chess title (FIDE official + IANS, DH), Secunderabad station revamp target June 2027 (DC), 12 committees for 35 govt medical colleges (DC). Duplicates: Maheshwaram forest land HC (Pioneer = HC 383 acres card), Medak newborn sale (= Ramayampet card). Skipped: NCW oocyte panel (NCW committee dates from 21 Dec; The Hindu new article not opened), Kurnool infant dog attack (first reports 05:12 28 Dec, before lookback), Meghalaya mine (older event, other state). Not opened: The Hindu NCW wider probe, PM-USHA AP Rs 114 cr (DC, not found in search), ABVP fee dues (Pioneer, not found), AP MSME ordinance (NTV, not found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5163,6 +5163,31 @@
    "url": "https://khanlist.com/story/five-held-21290-kg-of-ganja-seized-in-kurnool-raid-ccc1805e",
    "d": "2026-12-28",
    "w": "single"
+  },
+  {
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/secunderabad-station-revamp-target-set-for-june-2027-2018220",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/12-committees-to-inspect-35-government-medical-colleges-in-telangana-2018221",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/ncw-seeks-wider-probe-into-oocyte-racket-in-telangana/article71866362.ece",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/meghalaya-hc-panel-seeks-search-for-workers-trapped-in-mine-blast-3609899/",
+   "d": "2026-12-29",
+   "w": "skipped"
   }
  ]
 }
