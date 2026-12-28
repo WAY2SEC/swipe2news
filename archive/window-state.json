@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T16:05:00+05:30",
+ "cutoff": "2026-12-28T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T14:05:00+05:30/2026-12-25T14:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 06:05 IST. Feeds 14:21 IST, 75/75 ok. add_repo not available; existing clone used. Published 4: Kawal tiger (V6 09:51 + Telangana Today), Araku 6 deg cold (Disha 09:38 + Andhra Jyothy), Uyyuru fake-job couple arrest (NewsBytes 11:32 + Andhra Prabha; sensitive, accused not named), Yokohama Atchutapuram expansion GO 303 (South First 12:38, single). Duplicates: KTR wife HC plea (card 24 Dec), Tirumala rush/Alipiri (card today). Skipped: Cyclone Arnab shelters (DD News article is from Oct 2026), Polluru/Lower Sileru 690 MW (only Apr 2026 articles found), Srisailam dead storage (TNIE article not found). Not opened: Mallannasagar seepage (Eenadu only result), Doppler radars, TG oil palm institute (not found in search). 4 district searches, mostly old results."
-  },
   {
    "window": "2026-12-25T14:35:00+05:30/2026-12-25T15:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 07:35 IST. Feeds 15:46 IST, 75/77 ok. add_repo not available; existing clone reset to origin/main. Published 6: Kishan Reddy Singareni dues (DC/PTI + Namasthe, claim), Sajjanar New Year influencer warning (Siasat + V6), Gajwel manja injury (DC + Siasat), Khairatabad candidate by Sankranti (AJ + NTV + Oneindia; outlets differ on chair-post dates), CERT-In Apple alert (IANS single), Saicic wins Serbia (Euronews + AP). Skipped as old: Medak police 2026 report (26 Dec), Singur water (23 Dec), Bhavani deeksha VMC (27 Dec); village-for-sale is Maharashtra repeat. Not done: Hasina card update with 7 killed (Reuters via TimesLive, no tz) and Nalgonda Mala roster rally (single, caste-sensitive). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-28T16:05:00+05:30/2026-12-28T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 14,
+   "published": 4,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 10,
+   "review": 0,
+   "gaps": "Lookback from 08:05 IST. Feeds 16:17 IST, 74/75 ok. add_repo not available; existing clone reset to origin/main. Published 4: Uttam 365 drought mandals/₹30,000 cr package (HMTV + V6 + Disha), Komatireddy ₹80,000 cr road plan + NH-65 tenders Dec 30 (The Hindu via KhanList copy; Hindu page fetch not permitted), IIP Nov 2.8% (Business Standard/Reuters + Punjab Kesari/IANS), Naidu six-month fodder plan (DC/PTI single). Skipped: Tadvai tractor death (HMTV single, sensitive), Eluru upa-sarpanch tension (ETV single, election-sensitive), MP seeks ED probe into KTR and BRS-ED Medicover (Siasat single, allegations), Ali bail/Bajrang Dal (communal-sensitive, single), Hasina burial warning (sensitive), Vijayasai padayatra (minor; party launched Nov), Trump 32 bombs Cuba (Cuba strike card exists 13:35), Mahesh Goud working presidents (same press meet as Khairatabad card), Kamareddy soil mining (HMTV single, no article found), entertainment/astrology/stock tips. rotate_pics set IIP artv e/food-manufacturing; e/road-widening repeats today. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -4643,6 +4643,41 @@
    "url": "https://www.v6velugu.com/nalgonda-mala-associations-demand-roster-revision-demand-plan-massive-rally-in-february",
    "d": "2026-12-28",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/telangana/uttam-kumar-reddy-365-drought-mandals-rs-30000-cr-relief-package-231602",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/uttam-kumar-reddy-announces-rs-30000-crore-package-to-tackle-el-nino-impact-in-telangana",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/rs-30000-crore-package-to-address-el-nio-threat-announced-by-minister-uttam-in-the-legislative-assembly-611550",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/80000-crore-road-development-plan-for-telangana-komatireddy/article71864659.ece",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://english.punjabkesari.com/india/industrial-production-grows-28-pc-in-november-2026-govt",
+   "d": "2026-12-28",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-cm-asks-officials-to-prepare-six-month-plan-to-prevent-fodder-shortage-2018080",
+   "d": "2026-12-28",
+   "w": "published"
   }
  ]
 }
