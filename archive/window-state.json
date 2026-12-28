@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-28T20:05:00+05:30",
+ "cutoff": "2026-12-28T20:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T18:05:00+05:30/2026-12-25T18:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 3,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 10:05 IST. Feeds 18:11 IST, 75/77 ok. add_repo not available; existing clone used. Published 3: Skyroot Rs 400 cr rocket campus groundbreaking, Tirupati (Business Standard 18:06), Jagan alleges Juvvaladinne harbour land leased to Sagar Defence (DC/PTI 17:39 + Asianet/ANI 17:00; sensitive, lbl claim), Dr Reddy's CEO Erez Israeli resigns (Elets 16:13 + AIR News + NewsBytes). Duplicates/old: PMAY 2 lakh TG houses (only Sept 2026 pages found), Revanth high-speed rail, Tirumala rush, Kondagattu. Skipped: Srisailam jam (only old results), TG fund shortage (Hindu page not found), forex reserves (only old results), Lalaguda suicide (private family, not opened), Kavali harassment and Rangampeta idol row (single source), ANI Jagan page refused. District searches returned old results."
-  },
   {
    "window": "2026-12-25T18:35:00+05:30/2026-12-25T19:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 11:35 IST. Feeds 19:16 IST, 71/75 ok. add_repo not available; existing clone reset to origin/main. Published 3: Vizianagaram Rs 200 cr irrigation (The Hindu), railway staff protest week Jan 4-8 (The Hindu via TheReader summary), Iran claims 3 tankers on fire in Hormuz (Siasat + Press TV, lbl claim). Duplicates: 10 Sankranti special trains (25 Dec card), Reliance-Rolls-Royce engine plant (10:40 card), water awards (Nellore/Nalgonda cards). Skipped as old: AP 2,000 tribal schools (24 Dec), Ethereal rocket facility (Oct), TGSRTC busy routes (16 Dec). Not opened: The Hindu 249 extra TGSRTC buses, Kurnool 21 kg ganja, Telangana phone-unlock tools (ThePrint), yasangi Rs 1,346 cr package - searches returned only older pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-28T20:05:00+05:30/2026-12-28T20:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 4,
+   "late": 4,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 12:05 IST. Feeds 20:19 IST, 72/75 ok. add_repo not available; existing clone reset to origin/main. Published 4: TGSRTC 7,308 Sankranti buses (Telangana Today+NewsMeter+NTV), Aarogyasri private hospitals 344->606 (NewsMeter+Andhra Prabha), CM says Mallannasagar/Kondapochammasagar at risk (Deccan Chronicle+NewsMeter, lbl claim), India MEA concern on US strike on Cuba (Tribune+India TV+Statesman). Skipped as old: TGCET-2027 notice (16 Dec), Cyclone Arnab DD News (Oct), Harish Rao Mallanna Sagar rebuttal (Sep 2025). Not opened: AP AI Living Labs (UNI paywall lede only). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -4993,6 +4993,41 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/tgsrtc-to-add-buses-on-busy-routes-boost-rural-student-services-2014350",
    "d": "2026-12-28",
    "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/tgsrtc-to-operate-7-308-special-buses-for-sankranti-2027",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://newsmeter.in/from-344-to-606-private-hospital-network-under-aarogyasri-and-ehs-expands-in-telangana",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/mallannasagar-kondapochammasagar-near-collapse-warns-revanth-2018132",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/india/india-expresses-deep-concern-over-us-strike-on-havana-port-in-cuba",
+   "d": "2026-12-28",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-gurukul-entrance-test-on-feb-21-apply-by-jan-21-2014342",
+   "d": "2026-12-28",
+   "w": "old"
+  },
+  {
+   "url": "https://ddindia.co.in/2026/10/cyclone-arnab-intensifies-16-andhra-pradesh-districts-on-high-alert-ahead-of-landfall/",
+   "d": "2026-12-28",
+   "w": "old"
+  },
+  {
+   "url": "https://telanganatoday.com/harish-rao-tears-into-revanth-reddys-claims-on-kaleshwaram-mallanna-sagar",
+   "d": "2026-12-28",
+   "w": "old"
   }
  ]
 }
