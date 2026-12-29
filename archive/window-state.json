@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T09:05:00+05:30",
+ "cutoff": "2026-12-29T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-26T06:05:00+05:30/2026-12-26T07:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 4,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 6,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 22:05 IST 25 Dec. Feeds 06:16 IST, 74/75 ok. add_repo not available; existing clone reset to origin/main. Published 4: Tirumala VIP break darshan off Dec 27-29 (Hans 02:39 + UNI + Metro India), Yellareddypet Urban Bank ₹3.05 cr fake gold loans, 4 arrested (Namasthe Telangana 00:11 + HMTV + Vaartha; sensitive, no names), 6 AP agri labs NABL (Hans 02:34, single), AMNS Nakkapalli 335-acre rail corridor (Hans 02:36, single). Duplicates: ₹401 cr TG rural roads (card 24 Dec), Sanjeevani camps, Skyroot/Tirupati Space City, Sunburn, Hasina, NH-65. Skipped: IIT Madras Kadapa student ₹2.25 cr (DC 23 Dec, before lookback), TN cultural festival invite (Siasat says Shivakumar, unclear). Not opened: France24 King Charles message, Al Jazeera Yemen port strike (fetch not permitted). Sircilla rail arrival (Eenadu/NT, no openable page found). District searches (Khammam, Nellore) returned only tag pages."
-  },
   {
    "window": "2026-12-26T07:05:00+05:30/2026-12-26T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 00:35 IST 29 Dec. Feeds 08:43 IST, 75/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: TG Assembly 5 bills today (Andhra Jyothy 04:55, single, routine), Machil avalanche 4 soldiers (Kashmir Images + Goa Chronicle + India Blooms; toll 16 vs 18 noted). Skipped old: AP disabled 100% subsidy vehicles (10TV 24 Dec, Prabha 22 Dec), Siasat SIR speaking orders (3 Nov). Not opened: The Hindu Telangana SIR speaking orders (fetch permission not granted). Not reached for time: many single-source district items (Sakshi/Eenadu/Disha) stay uncovered for next run. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-29T09:05:00+05:30/2026-12-29T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 01:05 IST 29 Dec. Feeds 09:16 IST, 74/75 ok. add_repo not available; existing clone reset to origin/main. Published 1: Trump says US may go all the way on Cuba (Center Square/Citizen Tribune 01:10 IST + Middle East Eye). Duplicates: census self-enumeration, Modi-BJP MPs, crop-loss aid 15.29 lakh, fodder (earlier cards). Skipped old: PM Surya Ghar AP 4th (17 Nov), Nipah no-new-cases (24-26 Dec pages only), Mulapeta port May 2027 (11-12 Dec), Vivanta Vizag (23 Dec), Shabbir Ali suspension (PTI 28 Dec 23:47, before lookback). Not opened/found: most single-source Sakshi/Eenadu/TOI district items (search returned no fetchable fresh copies); Semafor/ThePrint refused. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5418,6 +5418,36 @@
    "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-speaking-orders-not-handed-deleted-voters-deprived-of-their-right-to-appeal/article71861972.ece",
    "d": "2026-12-29",
    "w": "not-opened"
+  },
+  {
+   "url": "https://www.citizentribune.com/news/national-news/2026/12/28/trump-warns-u-s-could-go-all-the-way-with-cuba-following-strikes/",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-ranks-fourth-in-pm-surya-ghar-scheme-2005339",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/amp/news/cities/hyderabad/no-fresh-nipah-cases-in-telangana-1155353",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/commissioning-of-mulapeta-port-deferred-to-may-2027-2013071",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.asianhospitality.com/ihcl-opens-vivanta-in-andhra-pradesh/",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.millenniumpost.in/sports/shabbir-ali-questions-one-year-suspension-688663",
+   "d": "2026-12-29",
+   "w": "skipped"
   }
  ]
 }
