@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T20:35:00+05:30",
+ "cutoff": "2026-12-29T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-26T18:35:00+05:30/2026-12-26T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST. Feeds 18:40 IST, 73/77 ok. add_repo not available; existing clone fetched to origin/main. Published 3: Hyderabad cybercrime cases down 62% (Telangana Today, single), EFLU offline classes from Jan 4 despite water shortage (Telangana Today, single), Congo Ebola deaths 7,021 (AP via ABC News + Irish Times/Reuters, confirmed, sensitive). Skipped as old: AP critical-minerals panels with TEXMiN (first pub DC 25 Dec 23:31). Duplicate/held: Peru mudslide toll 72-73 (carded 23 Dec; only TASS and AFP reposts, one AI-labelled; update not recorded). Not attempted this run: Rangareddy Ayyappa devotee death at Pamba (search found only 23-24 Dec Sangareddy case), Dhoolpet defence liquor seizure (search found no today page)."
-  },
   {
    "window": "2026-12-26T19:05:00+05:30/2026-12-26T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 12:05 IST. Feeds 20:20 IST, 72/75 ok. add_repo not available; existing clone pulled. Published 6: Polavaram/Chinturu Maoist arms dump (NTV 19:00 + Andhra Jyothy, SP), Vani Devi breaks down in Council over PV statue move (IANS/The Hawk 20:02 + Great Andhra, claim), Bhatti first 2027-28 pre-budget review (Andhra Jyothy 19:52), 17 of 26 AP Collectors miss field-visit target (DC 19:51), Nalgonda NYE vehicle checks (Siasat 20:04), Google Gemini 4 code theft (Reuters/Business Recorder 20:17 + Yahoo Finance + BleepingComputer). Duplicates: AP red gram Rs100 PDS (covered 26-28 Dec; today's outlets differ on start date Dec 30 vs Jan 1), KTR new charge vs CM's daughter (same-day follow-up of KTR oocyte story, names a private person - held), AP DGP ISIS/espionage (AP crime report covered). Skipped: train-birth (only April 2026 page found), TG NYE liquor till midnight (Statesman not opened, Hindudayashankar only). Not found/opened: El Nino hydropower (NIE), AP RTGS quantum-safe (The Hindu), Tellapur hoardings (The Hindu), Zaporizhzhia strikes (only older pages). build_previews run."
+  },
+  {
+   "window": "2026-12-29T20:35:00+05:30/2026-12-29T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 12:35 IST. Feeds 20:54 IST, 76/77 ok. add_repo not available; existing clone used. Published 3: Cyberabad CP warns NYE party organisers (NewsMeter 20:28), Jerdon's courser possible call near Yerpedu (Andhra Prabha 14:25, late), Parliament finance panel against crypto legalisation (DC/PTI 17:45 + Hans/IANS). Duplicates: TG land resurvey (covered 14:50), Rushikonda day-1 visitors (opening covered 27 Dec; not updated). Skipped/old: Yokohama Vizag Rs1,000 cr (announced 22-24 Dec), AP pension central share to bank (reported 12-19 Dec). Not opened: Atchannaidu El Nino and AP RTGS quantum-safe (The Hindu, no openable copy), ANI crypto page. Picture note: scenes.js matches 'Cyberabad' as cyber crime (l/cyber) - Cyberabad avoided in headlines. District searches (Karimnagar, Warangal/Hanumakonda, Srikakulam/Vizianagaram, Guntur/Prakasam) gave only tag pages. build_previews run; index/en/hi/te/sitemap reverted."
   }
  ],
  "seen": [
@@ -5323,6 +5323,41 @@
    "url": "https://www.deccanherald.com/india/andhra-pradesh/railway-staff-help-woman-deliver-baby-girl-aboard-train-in-andhra-pradesh-3957875",
    "d": "2026-12-29",
    "w": "2026-12-29T20:35"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/guest-safety-is-your-responsibility-cyberabad-police-warn-new-year-party-organisers-782316",
+   "d": "2026-12-29",
+   "w": "21:05"
+  },
+  {
+   "url": "https://prabhanews.com/jerdons-courser-rare-bird-call-recorded-iiser-tirupati-forest-department/",
+   "d": "2026-12-29",
+   "w": "21:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/nation/india-not-ready-for-comprehensive-crypto-regulation-parliamentary-panel-2018397",
+   "d": "2026-12-29",
+   "w": "21:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/business/parliamentary-panel-against-legalising-cryptocurrency-concurs-with-rbi-1157297",
+   "d": "2026-12-29",
+   "w": "21:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/rushikonda-buildings-draw-1200-visitors-earn-112-lakh-on-opening-day-2017897",
+   "d": "2026-12-29",
+   "w": "21:05"
+  },
+  {
+   "url": "https://swarajyamag.com/news-brief/vizag-to-make-twice-as-many-yokohama-car-tyres-as-japanese-firm-commits-rs-1000-crore",
+   "d": "2026-12-29",
+   "w": "21:05"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ntr-pension-centres-share-to-go-directly-to-beneficiary-bank-accounts-2015486",
+   "d": "2026-12-29",
+   "w": "21:05"
   }
  ]
 }
