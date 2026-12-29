@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T05:05:00+05:30",
+ "cutoff": "2026-12-29T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T20:35:00+05:30/2026-12-25T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 12:35 IST. Feeds 20:45 IST, 76/77 ok. add_repo not available; existing clone used (up to date with origin/main). Published 2: Hasina Dec 28 return via Benapole (DC/AFP 20:20 + Siasat/PTI 20:44 + DC 20:16; lbl claim), Revanth Italy–Davos–UAE tour Jan 17–24 (DC 20:43, single, routine). Update recorded: Meghalaya mine blast card – 5 Assam workers dead per Assam Police (The Federal/PTI 20:17 + Deccan Herald 18:12); Meghalaya DC says toll not confirmed. Duplicates: Moosapet razing (card 11:03), NH-65 six-laning (card 24 Dec), Pope Christmas (card 09:01), Kanaka Durga rush (card 16:41). Skipped/not found: TTD–IISER MoU, Singareni hospital upgrade, Kakinada 112 villages water (search returned only older pages); Shadnagar Eidgah tension (communal, not cross-checked); India TV, ANI, Scroll pages refused. District searches not done this run."
-  },
   {
    "window": "2026-12-25T21:05:00+05:30/2026-12-25T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 15:05 IST 28 Dec. Feeds branch last built 23:17 IST (older than 1 h), so feed list plus search fallback used; overnight district searches returned little. add_repo not available; existing clone reset to origin/main. Published 3: Pranav Venkatesh World Rapid chess title (FIDE official + IANS, DH), Secunderabad station revamp target June 2027 (DC), 12 committees for 35 govt medical colleges (DC). Duplicates: Maheshwaram forest land HC (Pioneer = HC 383 acres card), Medak newborn sale (= Ramayampet card). Skipped: NCW oocyte panel (NCW committee dates from 21 Dec; The Hindu new article not opened), Kurnool infant dog attack (first reports 05:12 28 Dec, before lookback), Meghalaya mine (older event, other state). Not opened: The Hindu NCW wider probe, PM-USHA AP Rs 114 cr (DC, not found in search), ABVP fee dues (Pioneer, not found), AP MSME ordinance (NTV, not found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-29T05:05:00+05:30/2026-12-29T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 4,
+   "late": 3,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 21:05 IST 28 Dec. Feeds 05:18 IST, 74/75 ok. add_repo not available; existing clone reset to origin/main. Feed-list URLs (The Hindu, France24, Al Jazeera) refused by fetcher (permission not answered); only search-result URLs opened. Published 4: Guntur Anganwadi milk 8 kids ill (Hans+Disha), AP CID deepfake videos case (DC+Hans, claim), Naidu RTC cargo to villages (The Hindu via KhanList copy), Putin admits Finland missile (AP/ABC+France24). Skipped: Nehru Zoo tiger Prabhas (first report 00:02 28 Dec, before lookback), Krishna water Uttam/Harish (party claims, single outlet), NCW oocyte probe (single source), Press Club land (Hindu not opened, no other match). Not opened: Hindu welfare 2026 review, Tirupati MP govt-school quota, Quantum Valley testbed meet. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5188,6 +5188,41 @@
    "url": "https://www.siasat.com/meghalaya-hc-panel-seeks-search-for-workers-trapped-in-mine-blast-3609899/",
    "d": "2026-12-29",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/guntur/eight-kids-fall-sick-at-guntur-anganwadi-1157049",
+   "d": "2026-12-29",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cid-registers-case-against-circulation-of-objectionable-videos-against-cm-others-2018210",
+   "d": "2026-12-29",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
+   "d": "2026-12-29",
+   "w": "p"
+  },
+  {
+   "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+   "d": "2026-12-29",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/17-year-old-royal-bengal-tiger-prabhas-dies-at-hyderabads-nehru-zoo-2018228",
+   "d": "2026-12-29",
+   "w": "s"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/brs-conceded-63-of-krishna-water-to-ap-leaving-37-to-telangana-says-uttam/article71866258.ece",
+   "d": "2026-12-29",
+   "w": "s"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/ncw-seeks-wider-probe-into-oocyte-racket-in-telangana/article71866362.ece",
+   "d": "2026-12-29",
+   "w": "s"
   }
  ]
 }
