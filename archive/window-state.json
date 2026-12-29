@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T14:05:00+05:30",
+ "cutoff": "2026-12-29T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-26T12:05:00+05:30/2026-12-26T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 04:05 IST 26 Dec. Feeds 12:14 IST, 72/77 ok. add_repo not available; existing clone fetched to origin/main. Published 2: Telangana cold to ease from Dec 27 (Hans India 11:37, forecast, single, routine), Vaishno Devi yatra suspended by rain, 20,000+ pilgrims in Katra (Tribune 11:07 + Daily Jagran 10:07, confirmed). Skipped: Hyderabad bullet-train alignments (CM-Vaishnaw meeting published 25 Dec 14:49, before lookback; ThePrint blocked), Ranga Reddy Ayyappa devotee death in Pamba (Eenadu only, death), Srinivasa Mangapuram thefts (single, crime), Indian driver shot in Singapore (single, world, sensitive). Duplicates: Skyroot Tirupati hub, AP 100-bed hospitals/digital health cards (24 Dec), Sabarimala/Kerala devotees vehicle, VB-G RAM G workdays, Tirumala rush. Not found: MeeSeva 2026 review, Nellore 105-ft flag (search found no page). District searches: Karimnagar, Mahabubnagar, Prakasam - nothing new."
-  },
   {
    "window": "2026-12-26T12:35:00+05:30/2026-12-26T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 05:35 IST. Feeds 13:44 IST, 74/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Rajiv Yuva Vikasam selection in 30 days (Disha 11:15 + UNI), Telangana crime stats 2026 (Telangana Today 13:41). Skipped as single source (sensitive): Karimnagar Congress leaders arrested at BJP office march (HMTV only), suspended IPS N Sanjay charge memo (HMTV + Gulistan, HT not opened). Skipped old: Kurnool CubeSat launch (event 25 Dec), AP 5,000 temples (review of 28 Dec already covered). Search returned mostly tag/old pages for district queries. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-29T14:05:00+05:30/2026-12-29T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 11,
+   "published": 7,
+   "late": 4,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 06:05 IST. Feeds 14:27 IST, 75/75 ok. add_repo not available; existing clone reset to origin/main. Published 7: Telangana 14 days no Nipah (NewsBytes+The Hindu), HC notice on Secunderabad corridor land (Siasat+NIE), Lova Talupulamma temple escalator (HMTV+AP7AM), HMWSSB Rs 13,255 cr works (Siasat), Alternicq Rs 500 cr MoU (UNI+PR), Southern Railway 74 trains faster (TV9+AP7AM), Bangladesh violence 17 killed (Telangana Today/IANS+India TV/AP). Duplicates: Bapatla/Chimakurthi quarry deaths, Revanth water-rights speech (28 Dec 17:00, before lookback). Skipped: Rapthadu girl (minor attack victim), Talliki Vandanam quarterly (TV9 only, unclear if decision), Sonamarg rescue (other state), IIT Madras Kadapa student (single). No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml - reverted; no new share pictures (Chrome unavailable)."
   }
  ],
  "seen": [
@@ -4783,6 +4783,41 @@
    "url": "https://khanlist.com/story/kurnool-school-students-build-cubesat-dyuviksha-1-launched-4547b93b",
    "d": "2026-12-29",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/india/telangana-reports-no-new-nipah-cases-for-2-weeks/tldr",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/secunderabad-corridor-hc-notice-to-defence-ministry-over-land-acquisition-3610038/",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/andhrapradesh/first-temple-escalator-in-telugu-states-talupulamma-lova-ready-231924",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-water-sewerage-projects-worth-rs-13k-cr-sanctioned-since-2023-3610108/",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/business-economy/industry-telangana-alternicq/292866",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://tv9telugu.com/business/southern-railway-new-timetable-2027-74-trains-to-run-faster-from-january-1-travel-time-reduced-by-up-to-95-minutes-1990455.html",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hasina-s-failed-return-sparks-violence-across-bangladesh-17-killed-over-100-injured",
+   "d": "2026-12-29",
+   "w": "published"
   }
  ]
 }
