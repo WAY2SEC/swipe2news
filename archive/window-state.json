@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T08:35:00+05:30",
+ "cutoff": "2026-12-29T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-26T05:05:00+05:30/2026-12-26T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 21:05 IST 25 Dec. Feeds 05:14 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 1: LB Nagar medical college women students' photos case (Telangana Today 23:13 + NewsBytes 22:14; sensitive, names withheld; The Hindu page refused). Duplicates: TG SAFE biryani closure, Shivraj Chouhan houses, Sridhar Babu, TTD Rs 4 cr donor. Skipped: DRDO HEAUV (PIB 12:22, before lookback), Russia-Ukraine truce end (first report 17:28, before lookback), Ramayampet infant sale (Andhra Jyothy only, sensitive single), AMNS rail corridor / Rythu Bharosa landowners / Etikoppaka solar / KFC fine (Google News links only, original pages not found by search). District searches (Hyderabad, Visakhapatnam) returned only landing pages."
-  },
   {
    "window": "2026-12-26T06:05:00+05:30/2026-12-26T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 00:05 IST 29 Dec. Feeds 08:13 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 4: Brazil/Canada/Mexico Cuba restraint call (Tribune ANI + France24/AFP), Ponnam Book Fair permanent building (Hans + HMTV), Hyderabad 110 MGD water gap plan in Council (DC + Pioneer, late-found via V6 08:05), Gaganyaan G1 orbital module tests (ISRO official, late-found via Indian Express 05:20). Duplicates: Kurnool cricketers crash, water awards, fire safety bill (all 28 Dec cards). Skipped old: TG 10 lakh acres paddy shift (21-25 Dec), SC AP civic polls list (News On AIR, Oct 2026). Not opened/found: Komuravelli Mallanna ticket cancel (Eenadu/Telugu Post), UNSC Cuba meeting (single source). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-29T08:35:00+05:30/2026-12-29T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 00:35 IST 29 Dec. Feeds 08:43 IST, 75/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: TG Assembly 5 bills today (Andhra Jyothy 04:55, single, routine), Machil avalanche 4 soldiers (Kashmir Images + Goa Chronicle + India Blooms; toll 16 vs 18 noted). Skipped old: AP disabled 100% subsidy vehicles (10TV 24 Dec, Prabha 22 Dec), Siasat SIR speaking orders (3 Nov). Not opened: The Hindu Telangana SIR speaking orders (fetch permission not granted). Not reached for time: many single-source district items (Sakshi/Eenadu/Disha) stay uncovered for next run. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5378,6 +5378,46 @@
    "url": "https://newsonair.gov.in/sc-directs-andhra-pradesh-state-ec-to-withhold-final-candidate-list-for-urban-local-body-polls-until-oct-26/",
    "d": "2026-12-29",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-assembly-winter-session-2026-five-key-bills-el-nino-debate-water-pollution-resolution-1590317.html",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://thekashmirimages.com/2026/12/29/bodies-of-4-soldiers-2-civilians-killed-in-avalanches-retrieved/",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://goachronicle.com/army-identifies-four-soldiers-killed-in-machil-avalanche-as-kashmir-snow-toll-rises-to-16/",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.indiablooms.com/health/4-army-soldiers-killed-as-massive-avalanche-hits-forward-post-in-kashmirs-kupwara/details",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.nationalheraldindia.com/national/6-more-bodies-recovered-as-avalanches-ravage-jk-death-toll-16",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/ap-government-schemes-motorized-vehicles-for-persons-with-disabilities-with-100-percent-subsidy-hn-1174062.html",
+   "d": "2026-12-29",
+   "w": "old"
+  },
+  {
+   "url": "https://prabhanews.com/ap-100-percent-subsidy-motorized-vehicles-for-disabled-last-date/",
+   "d": "2026-12-29",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-speaking-orders-not-handed-deleted-voters-deprived-of-their-right-to-appeal/article71861972.ece",
+   "d": "2026-12-29",
+   "w": "not-opened"
   }
  ]
 }
