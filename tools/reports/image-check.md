@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-29.json
 
-**172 error(s), 5 warning(s)**
+**172 error(s), 6 warning(s)**
 
 ## Errors
 
@@ -183,6 +183,7 @@ Files: news.json, archive/2026-12-29.json
 
 - photo without verification status (imgver): రేష్మకు జనని ప్రతిభా పురస్కారం
 - photo without verification status (imgver): ఆలేరు 5వ వార్డులో డ్రైనేజీ పనులు
+- 29.12.2026: e/rural-sports-ground used 2× (no similar picture left in the library – consider adding one)
 - 29.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
 - 29.12.2026: e/traffic-congestion used 3× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
