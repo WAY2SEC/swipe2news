@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-29.json
 
-**172 error(s), 7 warning(s)**
+**172 error(s), 8 warning(s)**
 
 ## Errors
 
@@ -183,6 +183,7 @@ Files: news.json, archive/2026-12-29.json
 
 - photo without verification status (imgver): రేష్మకు జనని ప్రతిభా పురస్కారం
 - photo without verification status (imgver): ఆలేరు 5వ వార్డులో డ్రైనేజీ పనులు
+- 29.12.2026: e/state-assembly-session used 2× (no similar picture left in the library – consider adding one)
 - 29.12.2026: e/telangana-assembly used 2× (no similar picture left in the library – consider adding one)
 - 29.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
 - 29.12.2026: e/railway-station-departures used 2× (no similar picture left in the library – consider adding one)
