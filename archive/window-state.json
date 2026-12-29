@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T21:05:00+05:30",
+ "cutoff": "2026-12-29T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-26T19:05:00+05:30/2026-12-26T19:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 11:05 IST. Feeds 19:18 IST, 75/75 ok. add_repo not available; existing clone fetched to origin/main. Published 1: Hyderabad housing sales down 3% in Oct-Dec (PropEquity data, PTI via Business Standard + Siasat, single agency). Skipped as old: ex-DGP Mahender Reddy complaint over health rumours (DC/Siasat 24 Dec), Ethereal/The Guild rocket test facility (16 Oct). Not opened: The Hindu Singareni critical minerals (Bhatti) - fetch refused; Jagtial juvenile home 23 boys escape, Narayanpet boulder-on-car 4 dead, Kazipet RMU SCR GM, Hyderabad zoo visitors, HMWSSB summer alert - search found no today page. Search index lagging for today's items."
-  },
   {
    "window": "2026-12-26T19:35:00+05:30/2026-12-26T20:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 12:35 IST. Feeds 20:54 IST, 76/77 ok. add_repo not available; existing clone used. Published 3: Cyberabad CP warns NYE party organisers (NewsMeter 20:28), Jerdon's courser possible call near Yerpedu (Andhra Prabha 14:25, late), Parliament finance panel against crypto legalisation (DC/PTI 17:45 + Hans/IANS). Duplicates: TG land resurvey (covered 14:50), Rushikonda day-1 visitors (opening covered 27 Dec; not updated). Skipped/old: Yokohama Vizag Rs1,000 cr (announced 22-24 Dec), AP pension central share to bank (reported 12-19 Dec). Not opened: Atchannaidu El Nino and AP RTGS quantum-safe (The Hindu, no openable copy), ANI crypto page. Picture note: scenes.js matches 'Cyberabad' as cyber crime (l/cyber) - Cyberabad avoided in headlines. District searches (Karimnagar, Warangal/Hanumakonda, Srikakulam/Vizianagaram, Guntur/Prakasam) gave only tag pages. build_previews run; index/en/hi/te/sitemap reverted."
+  },
+  {
+   "window": "2026-12-29T21:05:00+05:30/2026-12-29T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 13:05 IST. Cutoff was 21:05 (21:35 run left no state), so window is 1 h. Feeds 21:29 IST, 75/75 ok. add_repo not available; existing clone refreshed. Published 3: TG Congress coordination committee (DH 21:40 + IANS/Punjab Kesari), Ramagundam auto bandh Jan 5 (ManaSakshi 21:07), Polavaram R&R colonies Feb deadline (HMTV 21:10). Duplicates: Kurnool cricketers crash (covered 28 Dec; Vaartha 29 Dec is a Yuvraj reaction piece), Meghalaya mine blast (event 25 Dec). Skipped: Kamareddy SP HC CCTV order (Federal 28 Dec 20:23, before lookback; The Hindu follow-up not openable). Not opened/found: Singur till Jan 15 (The Hindu), TG energy snapshot (The Hindu), Eluru drone policing (The Hindu), North TG fine rice prices (DC), Jagga Reddy MLC (TOI), Tirupati POCSO verdict (Andhra Jyothy only - single source, sensitive). build_previews run; index/en/hi/te reverted."
   }
  ],
  "seen": [
@@ -5358,6 +5358,46 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ntr-pension-centres-share-to-go-directly-to-beneficiary-bank-accounts-2015486",
    "d": "2026-12-29",
    "w": "21:05"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/congress-ruled-states-including-karnataka-get-coordination-committees-for-easier-sync-between-govts-and-party-4271626",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://english.punjabkesari.com/india/congress-moves-to-bridge-party-government-gap-announces-panels-in-four-states/",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://manasakshi.in/telangana-ramagundam-auto-band/",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/eluru/eluru-collector-orders-polavaram-rr-colony-works-by-feb-2027-232333",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://vaartha.com/andhra-pradesh/yuvraj-singh-grief-kurnool-road-accident-six-young-cricketers-die/827707/",
+   "d": "2026-12-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/meghalaya-mine-blast-toll-hits-10-cm-wants-culprits-booked-3609158/",
+   "d": "2026-12-29",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://thefederal.com/category/states/south/telangana/telangana-hc-notice-kamareddy-sp-alleged-intimidation-advocate-267761",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/chittoor/tirupati-pocso-case-verdict-10-years-jail-compensation-1590479.html",
+   "d": "2026-12-29",
+   "w": "skipped"
   }
  ]
 }
