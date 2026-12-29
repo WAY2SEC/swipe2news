@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T15:05:00+05:30",
+ "cutoff": "2026-12-29T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-26T13:05:00+05:30/2026-12-26T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 4,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST 26 Dec. Feeds 13:12 IST, 76/77 ok. add_repo not available; existing clone fetched to origin/main. Published 4: ASR Ananthagiri ambulance driver left new mother midway, CM Naidu angry, show-cause notice (Deccan Chronicle 13:19 + Andhra Jyothy + HMTV, confirmed), AP legislature 2027 'Nadi.. Pennidhi' calendar on 12 rivers (NTV 13:00, single, routine), Boko Haram attack kills 56 Chadian soldiers (IOL/AFP 12:42 + Defense Post, confirmed, army figures attributed), Ecuador landslides kill 17, Peru toll 73 (Al Arabiya/Reuters 12:07 + Guardian via Finwire, confirmed). Duplicates: Hyderabad Rs 464 cr office lease = Amgen/WeWork card (08:35), Kyiv water after truce (08:05 card). Skipped: Gaganyaan G1 delay (PIB reply 23 Dec, before lookback; 24 Dec card exists), Dilsukhnagar wife murder (crime, no openable page found), AP ration tur dal from Dec 30, KGBV 501 posts deadline Jan 5, Gandikota 2,670 villages water, Chennai-Tirupati train timings (search found only old pages). Pictures: all 4 logo."
-  },
   {
    "window": "2026-12-26T13:35:00+05:30/2026-12-26T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 06:35 IST. Feeds 14:45 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 1: AP crime down 11.2% (DGP annual report; ETV Bharat 13:32 + NTV 13:20). Not opened (search returned only older pages): AP tur dal Rs 100 (ABP Desam 11:12; original DC 26 Dec), Talliki Vandanam Rs 6,000 quarterly (TV9), Khammam 1,136 kg ganja burnt (HMTV), Hyderabad tahsildar shuffle (Siasat), AP kharif foodgrain fall (ChiniMandi). First push conflicted with a concurrent owner story; re-applied on origin/main. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-29T15:05:00+05:30/2026-12-29T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 4,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST. Feeds 15:15 IST, 70/75 ok. add_repo not available; existing clone used. Published 4: Ponguleti 4-phase land survey (Disha+Andhra Jyothy), Medak 1.5 kg alprazolam (Deccan Chronicle), Dabilpur stray dog attacks (Suryaa+BigTV, claim), India embassy advisory for Cuba (Siasat/PTI). Duplicates: Numaish Jan 1 (28 Dec), Kurnool CubeSat (27 Dec). Skipped: Manipur Kamjong ambush 7 killed (only AFP copies readable - single source; Al Jazeera fetch refused), AP MSME ordinance (only Cabinet approval of 10-11 Dec found, issuance not verified). No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml - reverted; archive/2026-12-28.json change by tools reverted."
   }
  ],
  "seen": [
@@ -4833,6 +4833,56 @@
    "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-police-report-118-percent-drop-in-crime-cases-with-technology-1589061.html",
    "d": "2026-12-29",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/news-611735",
+   "d": "2026-12-29",
+   "w": "2026-12-29T15:35"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-minister-ponguleti-srinivas-reddy-explains-telangana-comprehensive-land-survey-vk-1590427.html",
+   "d": "2026-12-29",
+   "w": "2026-12-29T15:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/medak-15-kg-alprazolam-seized-4-including-toddy-society-head-arrested-2018354",
+   "d": "2026-12-29",
+   "w": "2026-12-29T15:35"
+  },
+  {
+   "url": "https://www.suryaa.com/telugu-news/telangana/dabilpoorlo-pichchikukka-svairavihaarm-padi-mmdiki-gaayaalu-2",
+   "d": "2026-12-29",
+   "w": "2026-12-29T15:35"
+  },
+  {
+   "url": "https://www.bigtvlive.com/telangana/stray-dog-attacks-yellampet-dabilpur-village-more-than-10-injured.html",
+   "d": "2026-12-29",
+   "w": "2026-12-29T15:35"
+  },
+  {
+   "url": "https://www.siasat.com/india-urges-citizens-in-cuba-to-be-cautious-after-us-strikes-3610165/",
+   "d": "2026-12-29",
+   "w": "2026-12-29T15:35"
+  },
+  {
+   "url": "https://www.arabnews.com/world/seven-killed-as-ethnic-violence-flares-in-indias-manipur-3018117",
+   "d": "2026-12-29",
+   "w": "2026-12-29T15:35"
+  },
+  {
+   "url": "https://gulfnews.com/world/asia/india/seven-killed-as-ethnic-violence-flares-in-indias-manipur-1.500799088",
+   "d": "2026-12-29",
+   "w": "2026-12-29T15:35"
+  },
+  {
+   "url": "https://www.telugupeople.com/news/news.asp?newsId=109886",
+   "d": "2026-12-29",
+   "w": "2026-12-29T15:35"
+  },
+  {
+   "url": "https://tmv.in/article/andhra-pradesh-moves-to-fast-track-msme-licences-and-development-projects",
+   "d": "2026-12-29",
+   "w": "2026-12-29T15:35"
   }
  ]
 }
