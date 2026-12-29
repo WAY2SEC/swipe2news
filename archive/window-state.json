@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T12:35:00+05:30",
+ "cutoff": "2026-12-29T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-26T10:35:00+05:30/2026-12-26T11:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 9,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 02:35 IST 26 Dec. Feeds 10:46 IST, 76/77 ok. add_repo not available; existing clone fetched to origin/main. Published 3: Chennur 100-bed hospital opens in January (V6 07:21 + Disha + Andhra Prabha, confirmed), AP plans 6 more waste-to-energy plants (Oneindia Telugu 10:39 + NewsBytes + Andhra Pravasi, confirmed), Tiruchanur events godown fire, no injuries (HMTV 09:59, single, routine). Duplicates: near-space projects, Rs 401 cr roads, Sathupalli Godavari water, Sanjeevani camps, Skyroot Tirupati, Manmohan anniversaries, KTR Sunburn, EESL-APEPDCL battery (AP battery storage card), Kerala Ayyappa tempo (Sabarimala bus card 25 Dec). Skipped: Siasat Telangana fires 2026 data, 62 dead (single source, casualty figures), Lingampally gurukul hookah (minors). Not opened: SpiceJet/EaseMyTrip Rs 50K (Siasat fetch refused), TTD-IISER MoU (search found no page), Tirumala RTC bus suspension (Eenadu only), Eenadu items (robots). District searches: Nalgonda, Karimnagar, Warangal, Kurnool, Nellore, Srikakulam, Mahabubnagar, Kakinada - nothing new."
-  },
   {
    "window": "2026-12-26T11:05:00+05:30/2026-12-26T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 04:05 IST 29 Dec. Feeds 12:14 IST, 74/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Hyderabad SIR roll lists 10 voters over 120 (Andhra Jyothy 04:13 + Vaartha + Siasat), Koti B.Ed principal assault allegation, inquiry sought (Siasat 11:38 + Deccan Chronicle; claim, nobody named). Duplicates: Hyderabad Book Fair permanent venue (28 Dec card), Putin/Finland missile (06:05 card). Skipped: Krishna 3 barrages (only Sept 2026 Andhra Prabha page found). Single source opened only: Bangladesh 17 killed after Hasina bid (Dhaka Tribune; India TV fetch error, ThePrint bot-check) - not published/updated. Feed-only URLs refused by WebFetch (Siasat direct links until found via search). Not found: Hyd-Warangal RTC buses collision, Medak bear attack (DC), Madakasira school donation, RRR Jan 14 tender, AP ICMR-NIE tie-up. District searches (Nalgonda, Adilabad, Srikakulam, Anantapur, Siddipet, Guntur, Mahabubnagar, Kadapa) returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-29T12:35:00+05:30/2026-12-29T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 11,
+   "published": 6,
+   "late": 4,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 6,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Lookback from 04:35 IST. Feeds 12:50 IST. add_repo not available; existing clone reset to origin/main. Published 6: Tirumala Vaikunta darshan ends (HMTV+NewsMeter+AJ), TTD January festivals (Vaartha+TTD), Bandhan Bank cyber incident (Telangana Today+Business Standard), TG ST free civils coaching (NewsMeter), AP AEE hiring govt rebuttal (Oneindia, claim), KCR outreach paused (Telangana Today). Duplicates: TG water awards, census self-enumeration, Medak newborn sale, Modi-TG BJP MPs, Bangladesh advisory, Prakasam quarry. Skipped: Mashrafe Mortaza arrest (event 28 Dec evening; named accused, no case details), AP transport allowance (explainer, no new announcement), Cuba flight disruptions (published before lookback), Bhavani Deeksha (02:17, before lookback), Hyd housing (only 14 Dec page found). Not opened: Munsif, Cricinfo, ANI (fetch errors). District searches (Nizamabad, Karimnagar, Kurnool, Warangal, Kakinada, Vijayawada, Khammam, Nellore) returned only tag/epaper pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -4638,6 +4638,61 @@
    "url": "https://www.dhakatribune.com/bangladesh/428929/hasina%E2%80%99s-failed-return-bid-17-killed-in",
    "d": "2026-12-29",
    "w": "single"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/tirupati/vaikuntha-dwara-darshan-ends-tonight-in-tirumala-rs-3711cr-hundi-232002",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://vaartha.com/andhra-pradesh/tirumala-vaikunta-dwara-darshanam-ends-january-festivals-schedule-ttd-telugu/827300/",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/bandhan-bank-flags-cybersecurity-incident-assures-uninterrupted-services",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/education/telangana-invites-applications-for-free-upsc-coaching-for-st-candidates-here-is-how-to-apply-782258",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.oneindia.com/news/andhra-pradesh/ap-govt-rejects-irregularity-claims-in-631-aee-appointments-defends-exam-normalisation-521195.html",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/kcr-outreach-paused-for-a-day",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.onmanorama.com/sports/cricket/2026/12/29/mashrafe-mortaza-arrested-dhaka.html",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://vaartha.com/andhra-pradesh/school-transport-allowance-p-to-rs-6000-to-be-deposited-into-the-mothers-bank-account/827259/",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/vijayawada-all-set-for-bhavani-deeksha-relinquishment-1156998",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-real-estate-market-gathers-pace-as-sales-rise-3600747/",
+   "d": "2026-12-29",
+   "w": "skipped"
   }
  ]
 }
