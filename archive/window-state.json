@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T22:05:00+05:30",
+ "cutoff": "2026-12-29T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-26T19:35:00+05:30/2026-12-26T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 11:35 IST. Feeds 19:47 IST, 74/77 ok. add_repo not available; existing clone fetched to origin/main. Published 2: Yadagirigutta temple rush, darshan up to 4 h (Telangana Today 17:47, single); blind cricketer P. Karuna Kumari gets PM Rashtriya Bal Puraskar (IANS via Hans India + ap7am, single agency). Skipped as old: AP DSC-2026 exams from Dec 26 (DC pub 24 Dec 23:04; Kurnool DSC carded 24 Dec). Duplicate: Hyderabad-Vijayawada NH-65 six-laning Rs 10,287 cr (Cabinet nod 24 Dec; NH-65 card 08:35 today). Not opened: The Hindu items (DSC exams begin, AP EAGLE 2026 crackdown, ORPRI student Srujan R-Day camp, Guntur brain-tumour blood test, road-safety campaign Vijayawada) - feed URLs refused by fetcher and searches did not return them; NDTV H-1B registrations dip, Moopuram Mesolithic rock paintings (Disha), Vaikuntha dwara darshan 5.05 lakh (HMTV), AP AI education policy - search found no today page. District searches: Nalgonda, Karimnagar, Guntur/Vijayawada, Warangal (only tag pages)."
-  },
   {
    "window": "2026-12-26T20:05:00+05:30/2026-12-26T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 13:05 IST. Cutoff was 21:05 (21:35 run left no state), so window is 1 h. Feeds 21:29 IST, 75/75 ok. add_repo not available; existing clone refreshed. Published 3: TG Congress coordination committee (DH 21:40 + IANS/Punjab Kesari), Ramagundam auto bandh Jan 5 (ManaSakshi 21:07), Polavaram R&R colonies Feb deadline (HMTV 21:10). Duplicates: Kurnool cricketers crash (covered 28 Dec; Vaartha 29 Dec is a Yuvraj reaction piece), Meghalaya mine blast (event 25 Dec). Skipped: Kamareddy SP HC CCTV order (Federal 28 Dec 20:23, before lookback; The Hindu follow-up not openable). Not opened/found: Singur till Jan 15 (The Hindu), TG energy snapshot (The Hindu), Eluru drone policing (The Hindu), North TG fine rice prices (DC), Jagga Reddy MLC (TOI), Tirupati POCSO verdict (Andhra Jyothy only - single source, sensitive). build_previews run; index/en/hi/te reverted."
+  },
+  {
+   "window": "2026-12-29T22:05:00+05:30/2026-12-29T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 14:05 IST. Cutoff was 22:05 (22:35 run left no state), so window is 1 h. Feeds 22:12 IST, 77/77 ok. add_repo not available; existing clone refreshed. Published 3: TG Assembly passes separate SC/ST commission Bills (Telangana Today 21:55 + NewsBytes + UNI), NHRC quits GANHRI (Deccan Chronicle 22:03, single, routine), Guterres condemns US strikes on Cuba at UNSC (Cyprus Mail 21:43 + India TV; sensitive, 2 outlets). Duplicates: AP pensions a day early (Guntur pensions Dec 31 covered 10:05). Skipped: Almatti resolution demand (only 19 Dec pages found - old). Not opened/found: Singur till Jan 15 (The Hindu), Karreguttalu arms seizure (Disha only, single source, sensitive), Bapatla NYE DJ ban (DC), HNSS canal Rs283 cr (DC), Bhairavakunta sculptures (DC), Gadwal emerald lingam (TV9). build_previews run; index/en/hi/te/sitemap reverted."
   }
  ],
  "seen": [
@@ -5396,6 +5396,26 @@
   },
   {
    "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/chittoor/tirupati-pocso-case-verdict-10-years-jail-compensation-1590479.html",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-assembly-passes-bills-to-establish-separate-sc-st-commissions",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/nation/current-affairs/indias-nhrc-withdraws-from-global-human-rights-body-ahead-of-review-over-independence-concerns-2018487",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://cyprus-mail.com/2026/12/29/guterres-condemns-us-strikes-on-cuba-as-violation-of-international-law",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/brs-wants-assembly-resolution-against-almatti-dam-height-hike-3604633/",
    "d": "2026-12-29",
    "w": "skipped"
   }
