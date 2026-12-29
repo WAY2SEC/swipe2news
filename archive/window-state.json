@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T08:05:00+05:30",
+ "cutoff": "2026-12-29T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-25T23:05:00+05:30/2026-12-26T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 9,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 15:05 IST 25 Dec. Feeds 02:09 IST (3 h old, 77/77 ok) so search fallback also used. add_repo not available; existing clone reset to origin/main. Published 2: APSRTC contract staff ₹30 lakh accident cover (DC 23:32, single, routine), EESL–APEPDCL battery storage MoU (DC 20:08 + The Hindu 00:52). Duplicates: AP Sankranti holidays (card 24 Dec), tiger Explorer Palnadu (24 Dec), Vijayawada CI dacoity (24 Dec), DSC exams from Dec 26 (Kurnool card 24 Dec), Araku cold (card 14:35), Tirumala 48 h wait (card 10:05), Hasina return, Al Jazeera Pakistan, NH-65 tendering. Skipped: NTR baby kits relaunch Dec 26 (pages opened dated 22-23 Dec, before lookback; Andhra Jyothy 23:22 not opened), Telangana NDPS 29% rise (TOI not found; NewsMeter page 16 Dec), Gulf migrant death in Dubai (death, single), KCR BRS remark (political, single), South Korea customs AI hack (only a Taipei Times roundup; first report date unclear). Not found: AP reservoirs 26% (TOI), TEXMiN critical-minerals panels (DC), Tirumala jeeyangar honorarium (DC). District searches (Nalgonda, Adilabad, Guntur, Tirupati, Warangal, Nizamabad, Kakinada, Anantapur) returned only tag/landing pages."
-  },
   {
    "window": "2026-12-26T05:05:00+05:30/2026-12-26T06:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 23:05 IST 28 Dec. 07:35 run left no state, so window is 1 h. Feeds 07:14 IST, 76/77 ok. add_repo not available; existing clone pulled. Published 3: Prakasam Chimakurthi granite quarry 3 dead (NTV+TV9+Andhra Jyothy), VMRDA tourist spots open 7:30 am (Hans), Bhupalpally vehicle LED light checks (Hans). Duplicates: Janwada tanker (=HMTV card), Vizag superfast renumbering (=06:05 card), fodder/Hasina/cricketers covered 28 Dec. Skipped: Rushikonda palace HC claim (Jana Sena, single source, political), MP Sribharat Lok Sabha speech (low priority), Vaikunta Dwara darshan end (DC 23 Dec old; Eenadu not fetchable), India TTDI 31st (23 Dec, old). Not opened: TV9 AP DSC Chittoor server delay (fetch refused, single source). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
+  {
+   "window": "2026-12-29T08:05:00+05:30/2026-12-29T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 00:05 IST 29 Dec. Feeds 08:13 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 4: Brazil/Canada/Mexico Cuba restraint call (Tribune ANI + France24/AFP), Ponnam Book Fair permanent building (Hans + HMTV), Hyderabad 110 MGD water gap plan in Council (DC + Pioneer, late-found via V6 08:05), Gaganyaan G1 orbital module tests (ISRO official, late-found via Indian Express 05:20). Duplicates: Kurnool cricketers crash, water awards, fire safety bill (all 28 Dec cards). Skipped old: TG 10 lakh acres paddy shift (21-25 Dec), SC AP civic polls list (News On AIR, Oct 2026). Not opened/found: Komuravelli Mallanna ticket cancel (Eenadu/Telugu Post), UNSC Cuba meeting (single source). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
   }
  ],
  "seen": [
@@ -5333,6 +5333,51 @@
    "url": "https://tv9telugu.com/career-jobs/ap-dsc-2026-exam-delayed-by-over-two-hours-due-to-server-issue-in-chittoor-1990314.html",
    "d": "2026-12-29",
    "w": "notopened"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/caribbean-conflict/global-alarm-over-us-strikes-on-cuba-canada-brazil-mexico-eu-au-step-up-calls-for-restraint-diplomacy",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://uk.news.yahoo.com/brazil-canada-mexico-urge-us-022503685.html",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/ponnam-promises-permanent-venue-for-hyderabad-book-fair-1156960",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/permanent-site-for-hyderabad-book-fair-ponnam-231883",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hmwssb-plans-special-measures-for-uninterrupted-summer-water-supply-2018056",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://dailypioneer.com/india/hyderabad-summer-water-supply-godavari-project",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.isro.gov.in/OrbitalModuleforG1.html",
+   "d": "2026-12-29",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/drought-hit-telangana-weighs-shifting-10-lakh-acres-away-from-paddy-3605189/",
+   "d": "2026-12-29",
+   "w": "skipped"
+  },
+  {
+   "url": "https://newsonair.gov.in/sc-directs-andhra-pradesh-state-ec-to-withhold-final-candidate-list-for-urban-local-body-polls-until-oct-26/",
+   "d": "2026-12-29",
+   "w": "skipped"
   }
  ]
 }
