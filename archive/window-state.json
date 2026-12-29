@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-29T23:05:00+05:30",
+ "cutoff": "2026-12-30T05:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-26T20:05:00+05:30/2026-12-26T20:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 12:05 IST. Feeds 20:16 IST, 73/75 ok. add_repo not available; existing clone fetched to origin/main. Published 2: Naidu says AP coal mines to yield Rs 5,000 cr/yr, Rs 2 lakh cr total (Deccan Chronicle 20:13, single, claim); Bauchi Nigeria Christmas crush at least 20 dead (Reuters via Yahoo 18:52, governor quoted; AP via WTOP/US News, confirmed). Skipped: Rushikonda palace opens Dec 27 (V6 19:29 not opened; only Hans India 23 Dec found - old). Not opened (fetcher permission/robots): Siasat Riyadh-attack family returns, The Hindu Bhupalpally rock paintings, Amaravati Quantum Valley 100 startups, Miyapur job-fraud arrest, Sri City/Kanchi; Vijaya Dairy MD resigns (Disha) and Khammam acid-lorry traffic (V6) - search found no page. District searches: Nalgonda, Karimnagar, Visakhapatnam, Kadapa (tag pages only). build_previews also touched index.html/en/hi/te/sitemap.xml - reverted, not committed."
-  },
   {
    "window": "2026-12-26T20:35:00+05:30/2026-12-26T21:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 14:05 IST. Cutoff was 22:05 (22:35 run left no state), so window is 1 h. Feeds 22:12 IST, 77/77 ok. add_repo not available; existing clone refreshed. Published 3: TG Assembly passes separate SC/ST commission Bills (Telangana Today 21:55 + NewsBytes + UNI), NHRC quits GANHRI (Deccan Chronicle 22:03, single, routine), Guterres condemns US strikes on Cuba at UNSC (Cyprus Mail 21:43 + India TV; sensitive, 2 outlets). Duplicates: AP pensions a day early (Guntur pensions Dec 31 covered 10:05). Skipped: Almatti resolution demand (only 19 Dec pages found - old). Not opened/found: Singur till Jan 15 (The Hindu), Karreguttalu arms seizure (Disha only, single source, sensitive), Bapatla NYE DJ ban (DC), HNSS canal Rs283 cr (DC), Bhairavakunta sculptures (DC), Gadwal emerald lingam (TV9). build_previews run; index/en/hi/te/sitemap reverted."
+  },
+  {
+   "window": "2026-12-29T23:05:00+05:30/2026-12-30T05:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 7,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 6,
+   "review": 1,
+   "gaps": "Lookback from 15:05 IST 29 Dec. Cutoff was 23:05 (night runs 23:35 left no state), window 6 h. Feeds 03:38 IST, 77/77 ok. add_repo not available; existing clone refreshed. Published 7: TG Assembly delimitation resolution today (DC 23:24 + Telangana Today/IANS), IAF survey Adilabad airfield (DC 23:09), TG domestic tourists -3.8% (DC 23:52), Mulugu police return lost gold (HMTV 23:29 + Suryaa), AP seeks El Nino aid - Atchannaidu (Hans 02:27 + DC 23:14), Srisailam hundi record Rs 8.44 cr (DC 23:47), Maldives aide denied entry (Millennium Post/PTI 01:27). Duplicates: TG EV tax exemption, Rajiv Yuva Vikasam (13:32, covered 29 Dec), judges retirement 62, amended Water Act. Skipped (old pages): TG New Year liquor timings (2021/2025 pages only), AP tariff (19 Dec), APIIC FFCs (19 Dec), PMAY-G 2L houses (25 Dec), AP 6 industrial parks (2024), BJP delimitation slam (11:42, before lookback). Review: DRDO Pinaka test (India TV page has no publication time; ANI/ThePrint/Zeebiz not openable). Single source sensitive: Mahabubnagar farmer electrocuted (NT News only; Eenadu refused). Not opened: Gottipati Rs 6,000 cr power (Namasthe Telangana), Ramagundam 800 MW (TOI), Law Academy (Hans), Google Cloud breach. build_previews run; index/en/hi/te/sitemap reverted."
   }
  ],
  "seen": [
@@ -5418,6 +5418,61 @@
    "url": "https://www.siasat.com/brs-wants-assembly-resolution-against-almatti-dam-height-hike-3604633/",
    "d": "2026-12-29",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-assembly-to-reject-delimitation-bill-2018538",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/top-iaf-officials-inspect-lands-for-joint-use-airfield-in-adilabad-2018527",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-sees-38-dip-in-domestic-tourist-visits-foreign-footfall-rises-2018555",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/warangal/mulugu-police-recover-lost-gold-jewelry-and-return-to-owner-232386",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/atchanna-seeks-centres-big-push-for-ap-farmers-1157393",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/srisailam-hundi-collection-hits-record-844-cr-2018551",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.millenniumpost.in/nation/muizzu-aide-denied-entry-at-chennai-airport-sent-back-to-maldives-688879",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.indiatvnews.com/news/india/drdo-successfully-tests-advanced-pinaka-long-range-rocket-demonstrates-precision-strike-capability-video-2026-12-29-1063158",
+   "d": "2026-12-30",
+   "w": "review"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/24-year-old-farmer-dies-of-electric-shock-while-repairing-borewell-motor-wires-in-mahabubnagar-2596895",
+   "d": "2026-12-30",
+   "w": "single"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891869/rajiv-yuva-vikas-scheme-good-news-for-telangana-unemployed-key-announcement-in-assembly",
+   "d": "2026-12-30",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/six-telangana-professors-receive-ratan-tata-awards-2018544",
+   "d": "2026-12-30",
+   "w": "skip"
   }
  ]
 }
