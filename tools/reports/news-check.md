@@ -1,9 +1,7 @@
 # Swipe2News story check
 
-## news.json: 60 stories · 98 to fix · 0 to look at · 1 fixed automatically
-- FIXED: news.json trimmed to the newest 60 stories (1 older ones stay in archive/) so phones load it fast
-- ERROR: #1 "రొనాల్డోకు ‘ది గ్రేటెస్ట్’ అవార్డు": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #1 "రొనాల్డోకు ‘ది గ్రేటెస్ట్’ అవార్డు": hi headline "रोनाल्डो को ‘द ग्रेटेस्ट’ अवॉर्ड" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
+## news.json: 60 stories · 94 to fix · 0 to look at · 0 fixed automatically
+- ERROR: #1 "‘యుద్ధాలు ఆపండి’: రొనాల్డో విజ్ఞప్తి": headline is too long for ONE line on the card (414px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #2 "ఎస్సీ, ఎస్టీలకు వేర్వేరు కమిషన్లు": headline is too long for ONE line on the card (380px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #3 "ఎన్‌హెచ్‌ఆర్‌సీ గ్లోబల్ సభ్యత్వం రద్దు": headline is too long for ONE line on the card (437px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #3 "ఎన్‌హెచ్‌ఆర్‌సీ గ్లోబల్ సభ్యత్వం రద్దు": en headline "NHRC quits global rights body" is too long for ONE line (325px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
@@ -97,13 +95,9 @@
 - ERROR: #58 "హైదరాబాద్ నీటికి ₹13 వేల కోట్లు": hi headline "हैदराबाद जल बोर्ड: ₹13,255 करोड़" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 - ERROR: #59 "ఆల్టర్నిక్ ₹500 కోట్ల ఒప్పందం": headline is too long for ONE line on the card (334px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
 - ERROR: #60 "జనవరి 1 నుంచి 74 రైళ్లు వేగంగా": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "బంగ్లాదేశ్ హింసలో 17 మంది మృతి": headline is too long for ONE line on the card (345px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #61 "బంగ్లాదేశ్ హింసలో 17 మంది మృతి": en headline "17 killed in Bangladesh unrest" is too long for ONE line (336px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
-- ERROR: #61 "బంగ్లాదేశ్ హింసలో 17 మంది మృతి": hi headline "बांग्लादेश हिंसा में 17 की मौत" is too long for ONE line (330px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
 
 ### Pictures needed (create in your image tool, send to Claude)
 - **Industry & Factories** – 2 story(ies), e.g. "నీటి కాలుష్య సవరణకు ఆమోదం". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Modern Telangana industrial area: factory sheds, chimneys with light white steam, a cement silo, pipes, a loading truck and neat green trees in front. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents, cream buildings. Top 15% plain plum sky. No people, no text, no logos, no watermark.
 - **Labour Strike / Workers' Protest** – 1 story(ies), e.g. "రామగుండంలో 5న ఆటోల బంద్". Prompt: Semi-realistic 3D illustration, landscape 4:3, 3840 px wide. Peaceful group of workers in helmets and work clothes gathered outside a factory or mine gate holding blank placards and plain red flags, seen from behind or at a distance. Warm golden-hour light, deep plum (#4A0E3F) sky, apricot (#F5A23A) accents. Calm, non-violent. Top 15% plain plum sky. No readable text on placards, no faces in close-up, no logos, no watermark.
-## archive/2026-12-30.json: 1 stories · 2 to fix · 0 to look at · 0 fixed automatically
-- ERROR: #1 "రొనాల్డోకు ‘ది గ్రేటెస్ట్’ అవార్డు": headline is too long for ONE line on the card (391px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
-- ERROR: #1 "రొనాల్డోకు ‘ది గ్రేటెస్ట్’ అవార్డు": hi headline "रोनाल्डो को ‘द ग्रेटेस्ट’ अवॉर्ड" is too long for ONE line (352px, max 320px) – shorten it (owner 3 Dec 2026: one line in every language)
+## archive/2026-12-30.json: 1 stories · 1 to fix · 0 to look at · 0 fixed automatically
+- ERROR: #1 "‘యుద్ధాలు ఆపండి’: రొనాల్డో విజ్ఞప్తి": headline is too long for ONE line on the card (414px, max 320px) – shorten it (owner 3 Dec 2026: no second line, like Way2News/Inshorts)
