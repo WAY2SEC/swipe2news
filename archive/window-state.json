@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-30T08:35:00+05:30",
+ "cutoff": "2026-12-30T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T05:05:00+05:30/2026-12-27T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 21:05 IST 26 Dec. Feeds 05:14 IST, 74/77 ok. add_repo not available; existing clone fetched to origin/main. Published 1: Israel strike near Beirut targeting Hezbollah military chief (The National 01:46 IST + CBS News, confirmed, death unconfirmed). Duplicates: Sanjeevani rollout (same B Kodur event carded 26 Dec; Jan 23 date unverified - ThePrint bot check), Kondagattu Rs200 cr ghat road (carded 26 Dec). Skipped as before lookback: RGIA 102 destinations (DC 13:36, TT 16:35, PTI 16:24 on 26 Dec). WebFetch refused feed URLs not first returned by WebSearch (PROVENANCE): The Hindu Polavaram 400 kg ganja, Ranga Reddy baseball, Siasat Borabanda water cut, BBC Beirut items, France24 - not opened. Searches did not find: PRAGATI cybercrime (DC 22:02; may be old 19 Dec news), SCCL critical minerals, Warangal 15,553 cases, aerostat, helmet deaths, CCPA fine, rooster disease, Vijaya Dairy MD. District searches not done. build_previews touched index.html/en/hi/te/sitemap.xml and deleted 163 old cards - reverted, not committed."
-  },
   {
    "window": "2026-12-27T06:05:00+05:30/2026-12-27T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 9,
    "review": 0,
    "gaps": "Lookback from 00:05 IST 30 Dec. Feeds 08:18 IST, 73/75 ok; 631 uncovered events in lookback (122 TG/AP, mostly single-source minor local). add_repo not available; existing clone refreshed. Published 5: Eluru special halt for mother/newborn (DC 03:01 + Hans), AP 6 BHAVYA parks (Hans 06:35 + DC), Jagan discharge-petition verdict Jan 6 (Andhra Jyothy 05:46 + AP7AM; sensitive, cross-checked), Kim condemns Cuba strikes (PBS/AP + Siasat), judge on Trump Truth Social early access (AP/NBC4 + Courthouse News). Skipped: Amended Water Act from Dec 31 (adopted/reported 29 Dec ~18:00, before lookback), AP summer power roadmap (DC 29 Dec 22:16; The Hindu not reachable), Gottipati Rs 6,000 cr power (first reported 29 Dec 11:42), KTR Sircilla auto insurance (29 Dec 15:21), NCW egg-racket team (29 Dec), gold prices (29 Dec), Philomena Lee death (world cap 2/run), Ranganayaka Sagar seepage (part of CM's Kaleshwaram report, covered 28 Dec), Kukkunooru electrocution death (single source HMTV), Sircilla boy suicide (single source). Index/en/hi/te/sitemap reverted after build_previews."
+  },
+  {
+   "window": "2026-12-30T08:35:00+05:30/2026-12-30T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 0,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 7,
+   "review": 0,
+   "gaps": "Lookback from 00:35 IST 30 Dec. Feeds 08:46 IST, 73/77 ok; 745 uncovered events in lookback (mostly single-source minor local). add_repo not available; existing clone refreshed. Published 0: search index lagging, no in-window article could be opened. Duplicates: Rajiv Yuva Vikasam (covered 29 Dec), Rs 41 cr IndiGo job scam (covered 29 Dec). Skipped (openable pages published before lookback): Bhavani Deeksha Viramana 30 Dec-3 Jan (Hans 29 Dec 02:17; HMTV/Sakshi start reports not openable), Luxembourg Grand Duke state visit Jan 6-11 (PTI/Hans 29 Dec 18:21, ANI 29 Dec 16:07; ANI 30 Dec 02:41 refused), Science City AP Vignan Setu award (Prabha 29 Dec 19:51), TG EV tax waiver (only 14/25 Dec pages found), Khammam 1,136 kg ganja burnt (29 Dec 13:29), Godavari Pushkaralu Rs 50 cr roads (29 Dec 14:48), Arrive Alive road deaths (29 Dec 13:40). Not opened: TG HC drought preparedness (TOI/NIE), AP 250 MSME BSE (Hans/NIE), land re-survey bill (TNM/Samayam), rooftop solar 140% (TOI), Hyderabad home sales 12% (V6), NTR mule accounts (TOI)."
   }
  ],
  "seen": [
@@ -5683,6 +5683,31 @@
    "url": "https://www.hmtvlive.com/telugu-news/eluru/eluru-nursery-electrocution-tragedy-woman-dies-son-in-law-critical-232417",
    "d": "2026-12-30",
    "w": "2026-12-30T08:35"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/new-delhi/grand-duke-and-duchess-of-luxembourg-to-make-maiden-state-visit-to-india-in-january-1157261",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/world/grand-ducal-couple-of-luxembourg-to-pay-first-state-visit-to-india/",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://prabhanews.com/ap-science-city-award-2026/",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-mulls-extending-ev-road-tax-waiver-beyond-dec-31-3607624/",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/ttd-asks-devotees-to-delay-tirumala-visit-by-two-days-amid-rush-3608291/",
+   "d": "2026-12-30",
+   "w": "skipped"
   }
  ]
 }
