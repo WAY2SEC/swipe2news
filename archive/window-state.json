@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-30T16:35:00+05:30",
+ "cutoff": "2026-12-30T17:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T14:35:00+05:30/2026-12-27T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 06:35 IST 27 Dec. Feeds 14:41 IST, 77/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Sankranti 115 special trains Jan 5-22, Kishan Reddy (NewsMeter Telugu 14:55 + Vaartha 12:57); J&K/Ladakh snow and rain 10 dead, 9 missing (sensitive, Telangana Today/IANS 10:39 + Oneindia 12:59 [toll 9] + AIR News; figures differ, said so). Old: Chouhan Rs 401 cr TG rural roads (25 Dec), Kondagattu Rs 200 cr works (25 Dec, CM visit card 26 Dec), Hyderabad-Vijayawada six-laning cabinet (24 Dec), AP SIPB 19 projects (earlier). Duplicate: Hyderabad mutton adulteration (20 Dec Nizampet raid; 27 Dec Vaartha single source). Not opened: Adilabad-Armoor rail (Telangana Today robots), Sakshi AIF 214% (not found), Andhra Jyothy US citizen escape (not found). Searches for TG/AP/district news returned only old pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-27T15:05:00+05:30/2026-12-27T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 1,
    "gaps": "Lookback from 08:05 IST. Feeds 16:16 IST, 75/75 ok; ~973 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone fetched. Published 3: Hyderabad NYE Tank Bund/Necklace Road closure (NewsMeter 16:10 + DC 16:13), TG liquor shops till midnight/bars till 1 am (DC 15:35, single), AP bauxite row – Atchannaidu denies permission vs Jagan charge (HMTV 15:50 + Disha + Hans/IANS, claim). Skipped (before lookback): TG EV tax waiver extended to Dec 2027 (NewsMeter 29 Dec 18:06, Hans 04:00; Livemint 15:38 not found), L&T Metro exit (Dealroom Oct), Nalgonda BRS effigy protests (Hans 05:30, event Monday). JNU student death (Delhi): home state not confirmed by opened pages – not taken. Review: Puttangandi Krishna pumping halt (IndToday 11:08, single, 'according to a report'). Search results for liquor/traffic mostly older years' pages."
+  },
+  {
+   "window": "2026-12-30T16:35:00+05:30/2026-12-30T17:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 2,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 08:35 IST. Feeds 16:46 IST, 73/77 ok; ~1266 uncovered events in lookback (mostly single-source minor local). add_repo not available; existing clone fetched. Published 3: TG Rythu Bharosa Feb 8 (Andhra Jyothy 16:23 + TV9 + NTV), Jagga Reddy own-party remark (Andhra Jyothy 14:36 + Sakshi + Disha, claim), AP BTech student found dead at JNU hostel (Tribune 14:51 + National Herald/PTI + Education Post; no name). Duplicates: TG census self-enumeration (28 Dec), AP tomato/onion support (DC 16:43 = AP buys tomatoes). Skipped: AP toor dal ₹100 (DC/ap7am 26 Dec, before lookback). Not checked this run: Nampally BJP-Congress chappal attack (search found only older clashes), Numaish traffic curbs (Hindu 16:23 not found), Munipalli crocodiles, Vizag NYE curbs."
   }
  ],
  "seen": [
@@ -6246,6 +6246,26 @@
   },
   {
    "url": "https://www.theweek.in/news/india/2026/12/30/jnu-student-found-dead-inside-campus-hostel-police-suspect-murder.html",
+   "d": "2026-12-30",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-rythu-bharosa-funds-february-8-vvnp-1590779.html",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/medak/jagga-reddy-congress-party-comments-sangareddy-suchi-1590765.html",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/india/jnu-btech-student-found-dead-in-hostel-head-injury-detected-probe-underway",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ration-cardholders-to-get-1-kg-of-dal-at-rs-100-from-dec-30-2017649",
    "d": "2026-12-30",
    "w": "skip"
   }
