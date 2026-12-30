@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-30T09:05:00+05:30",
+ "cutoff": "2026-12-30T09:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T06:05:00+05:30/2026-12-27T07:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 22:05 IST 26 Dec. Feeds 06:16 IST, 75/75 ok, 679 uncovered events in lookback (mostly single-source district items). add_repo not available; existing clone reset to origin/main. Published 4: Singareni critical minerals (Hans+DC confirmed), Praja Balam Rs30k cr (Hans), Vizag TIDCO 1,872 homes by Sankranti (Hans), Kurnool stray dog ABC drive (Hans). Duplicates: Dhyuveeksha-1 (same Guntur near-space launch carded 25 Dec), Naidu rivers/2027 calendar (carded 26 Dec), Vaikunta Dwara 5.05 lakh (already in srcs of temple-rush card), Ayyappa devotees shifted (Kerala bus accident carded 25 Dec). Skipped: Telugu newspaper archives by Ugadi (old, 15 Dec). Not found by search: TOI helmet deaths study (only a copy site), TOI seasonal fever, MEMU cancellation, Dhulikatta conservation, Borabanda water cut. District searches not done. build_previews first run timed out and removed 163 old cards + touched index.html/en/hi/te/sitemap.xml - reverted, not committed."
-  },
   {
    "window": "2026-12-27T07:05:00+05:30/2026-12-27T08:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 7,
    "review": 0,
    "gaps": "Lookback from 00:35 IST 30 Dec. Feeds 08:46 IST, 73/77 ok; 745 uncovered events in lookback (mostly single-source minor local). add_repo not available; existing clone refreshed. Published 0: search index lagging, no in-window article could be opened. Duplicates: Rajiv Yuva Vikasam (covered 29 Dec), Rs 41 cr IndiGo job scam (covered 29 Dec). Skipped (openable pages published before lookback): Bhavani Deeksha Viramana 30 Dec-3 Jan (Hans 29 Dec 02:17; HMTV/Sakshi start reports not openable), Luxembourg Grand Duke state visit Jan 6-11 (PTI/Hans 29 Dec 18:21, ANI 29 Dec 16:07; ANI 30 Dec 02:41 refused), Science City AP Vignan Setu award (Prabha 29 Dec 19:51), TG EV tax waiver (only 14/25 Dec pages found), Khammam 1,136 kg ganja burnt (29 Dec 13:29), Godavari Pushkaralu Rs 50 cr roads (29 Dec 14:48), Arrive Alive road deaths (29 Dec 13:40). Not opened: TG HC drought preparedness (TOI/NIE), AP 250 MSME BSE (Hans/NIE), land re-survey bill (TNM/Samayam), rooftop solar 140% (TOI), Hyderabad home sales 12% (V6), NTR mule accounts (TOI)."
+  },
+  {
+   "window": "2026-12-30T09:05:00+05:30/2026-12-30T09:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 01:05 IST 30 Dec. Feeds 08:46 IST, 73/77 ok; 708 uncovered events in lookback (mostly single-source minor local; search index lagging). add_repo not available; existing clone refreshed. Published 2: drought aid sought by 5 states incl. TG Rs 20,046 cr / AP Rs 1,874 cr (Daily Excelsior/PTI 04:22 + NewsDive, Lok Sabha reply), Zelenskyy warns of Russian strike before New Year truce (Al Jazeera/AFP 04:54 + Euronews; sensitive, lbl claim). Skipped (published before lookback): Ponnam on minors driving / Nagole (29 Dec 15:26), road safety month (29 Dec 09:51), Vakiti Srihari 300 sports jobs (UNI 29 Dec 13:56). Not opened: HYDRAA district units (TOI; only aggregator), Bhavani Deeksha Viramana 30 Dec (only 2025 pages found), Mahila Samakhya 19 resolutions (The Hindu; aggregators only), Murrel aquaculture Vizianagaram, Jan Sadharan Vijayawada-Palasa trains, East Godavari crime 8.8% fall, AP cancer screenings (Eenadu), refiners' dollar purchases (Reuters). Index/en/hi/te/sitemap reverted after build_previews."
   }
  ],
  "seen": [
@@ -5708,6 +5708,41 @@
    "url": "https://www.siasat.com/ttd-asks-devotees-to-delay-tirumala-visit-by-two-days-amid-rush-3608291/",
    "d": "2026-12-30",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.dailyexcelsior.com/six-states-declare-drought-in-2026-five-seek-rs-78566-crore-in-central-aid",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://newsdive.net/2026/12/30/drought-affected-states-request-more-than-78-500-crore-in-ndrf-assistance/",
+   "d": "2026-12-30",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+   "d": "2026-12-30",
+   "w": "p"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
+   "d": "2026-12-30",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.telugu360.com/tg-to-take-strict-action-against-parents-vehicle-owners-allowing-minors-to-drive/",
+   "d": "2026-12-30",
+   "w": "skip"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/nagole-tragedy-telangana-seeks-report-from-malkajgiri-cp-parents-of-minor-driver-face-action-782284",
+   "d": "2026-12-30",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.uniindia.com/sports/assembly-telangana-sports-minister-29spd2/292840",
+   "d": "2026-12-30",
+   "w": "skip"
   }
  ]
 }
