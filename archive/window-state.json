@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-30T21:05:00+05:30",
+ "cutoff": "2026-12-30T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T19:05:00+05:30/2026-12-27T19:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 11:05 IST 27 Dec. Feeds 19:18 IST, 73/75 ok. add_repo not loaded; existing clone reset to origin/main. Published 3: Tirumala rush eases, 15h wait (DC, TTD Addl EO), TG Assembly resumes Dec 28-30 (Disha + Siasat schedule; delimitation resolution reported as likely), Karimnagar engineer found dead near Assam hydro project (DY365 + Pratidin Time, sensitive confirmed, no name, cause unknown, no method). Old: Bolivia heatwave 13 dead (AFP pages 06:51 IST, before lookback), AP DSC exams began Dec 26. Duplicate: Kazipet coach factory (08:35 card). Not done: Seethakka Anganwadi wage statement (Hindu page not found by search), Medivada cockfight raid (single source not found), Vadaanya test (not found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-27T19:35:00+05:30/2026-12-27T20:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 12:35 IST. Feeds 20:47 IST, 74/77 ok; most uncovered feed events already on cards under other wording. add_repo not available; existing clone fetched. Published 1: Pavan Kapoor takes charge as Foreign Secretary (UNI + Tribune/ANI). Skipped: RBI Rs 25,000 fraud compensation from Jan 1 (all openable pages 24-27 Dec, before lookback), AP road deaths/Operation Trishul (pages from 16-17 Dec), Polavaram Maoist arms unit (only 19 Nov arms-dump page found), Shailima HC hearing (sensitive, no openable page). 8 district searches returned only tag/older pages. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-30T21:05:00+05:30/2026-12-30T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 3,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "No 21:35 state saved, so window started at 21:05 cutoff. Lookback from 13:05 IST. Feeds 21:13 IST, 76/77 ok. add_repo not available; existing clone fetched. Published 3: Medicover ex-promoters deny business ties with CM family (South First + Siasat + Telangana Today, claim), Pawan Kalyan Rs 24 lakh Dharmasthala annadanam (Hans India + TV9 + Udayavani + UNI), Telangana dense fog Dec 31 forecast (Pioneer). Skipped: Nakrekal road accident (single source V6), cab drivers Ola/Uber boycott (published 28 Dec, before lookback), Jagtial Nipah contacts released, Lower Sileru 12 units, West Godavari Rs 4,882 cr irrigation plan, Prakasam/Nandyal crime dip (Hindu pages not found by search; only aggregators). build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -6536,6 +6536,51 @@
   },
   {
    "url": "https://theprint.in/india/andhra-police-uncover-arms-dump-left-behind-by-slain-maoist-commander-madvi-hidma/3102682/",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://thesouthfirst.com/telangana/former-medicover-promoters-admit-ties-with-revanth-reddys-family-deny-links-to-alleged-oocyte-racket/",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/andhra-deputy-cm-pawan-kalyan-offers-prayers-at-dharmasthala-contributes-24-lakh-to-free-meal-scheme-1157654",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://dailypioneer.com/telangana/dense-morning-fog-to-continue-in-telangana-on-december-31-warm-nights-to-continue",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/fatal-road-accident-in-nalgonda-two-killed-as-speeding-car-hits-woman-and-overturns",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-app-based-drivers-call-for-boycott-of-ola-uber-and-rapido",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/all-nipah-contacts-in",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/12-units-of-lowe",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/west-godavari-co",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/prakasam-distric",
    "d": "2026-12-30",
    "w": "skipped"
   }
