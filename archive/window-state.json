@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-30T15:05:00+05:30",
+ "cutoff": "2026-12-30T15:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T13:05:00+05:30/2026-12-27T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 11,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 7,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST 27 Dec. Feeds 13:11 IST, 77/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Nepal Simrik Air helicopter crash, 4 killed (Himalayan Times 12:19 IST + Kathmandu Post), PM Mann Ki Baat 2026 review (Deccan Herald/PTI 13:29 + Millennium Post, claim). Duplicates: Hyderabad cybercrime +46.8% (13:05 card), Cyberabad 224 drunk-drive (12:35 card), Rangashaipet car race (12:35 card), Gurazala Nipah negative (carded), Hezbollah chief of staff (carded), Srinagar flights (25 Dec card), Air India Mumbai routes (24 Dec card). Old: Ayushman childhood cancer 69,000 (22 Dec). Not opened/not found: Kishan Reddy Sankranti trains (Vaartha), Hyderabad mutton adulteration (Vaartha), Asifabad Kannibai (HMTV), TG January weather (Andhra Jyothy), Anantapur El Nino water (ETV), Chittoor leopards (News18), AP HC GST ruling (Juris Hour). Skipped: Kohli fans (celebrity), Belagavi crash (other state), gadget/astrology/recipes. District searches (Khammam, Visakhapatnam, Nizamabad/Adilabad, Tirupati/Nellore/Kurnool) gave only old pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-27T13:35:00+05:30/2026-12-27T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 1,
    "gaps": "Lookback from 06:35 IST. Feeds 14:47 IST, 77/77 ok; ~990 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone reset to origin/main. Published 3: AP buys tomatoes directly (HMTV+NTV), AP AI Living Labs ₹100/hr H100 (Business Today, single), advanced Pinaka LRGR test (The Federal/PTI + OrissaPOST). Duplicates: Hyderabad NYE police rules (pages dated 17-18 Dec; covered 29 Dec), Telangana Today Sajjanar page (2025). Review: Hello Vizag Beach Road NYE closure (date only, no time). Not opened: India TV AI Labs (4xx), Eenadu/Telugupost tomato (robots). Index/en/hi/te/sitemap reverted after build_previews."
+  },
+  {
+   "window": "2026-12-30T15:05:00+05:30/2026-12-30T15:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 0,
+   "published": 0,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 07:05 IST. Feeds 15:26 IST, 73/75 ok; ~946 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone reset to origin/main. Nothing new published. Duplicates: TG Assembly delimitation resolution (covered 29 Dec), AP ration tur dal Rs100 (covered 26 Dec; distribution start today, no new facts), Polavaram Maoist arms unit, Srisailam hundi. Skipped (before lookback/old): Metro Phase II funding (24-26 Dec), Knight Frank Hyderabad EMI 41% (26 Dec), Gurazala Nipah denial (25 Dec), Cyclone Murasu NDRF item (Nov 2026 event, misdated in feed), app-drivers boycott (28 Dec), NK crypto theft report (16 Dec). Not found by search: Kothagudem rail division reply, TG land Bills appeal period, Congress-BJP Nampally protest, AP de-addiction centres, challan discount demand. District searches returned only tag/old pages."
   }
  ],
  "seen": [
@@ -6143,6 +6143,31 @@
    "url": "https://www.gulte.com/trends/448779/new-year-2027-hyderabad-police-set-alcohol-limit",
    "d": "2026-12-30",
    "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/telangana-cm-revanth-reddy-says-metro-phase-2-to-start-within-three-months-1155265",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-will-take-up-metro-20-on-its-own-1155507",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/business/emi-squeeze-makes-dream-home-harder-to-reach-1155883",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-eyes-own-funding-for-metro-phase-ii-2017674",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehawk.in/news/india/cyclone-murasu-ndrf-deploys-14-teams-in-andhra-6-districts-identified-as-worst-affected",
+   "d": "2026-12-30",
+   "w": "skipped"
   }
  ]
 }
