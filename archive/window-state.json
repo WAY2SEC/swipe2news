@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-30T14:35:00+05:30",
+ "cutoff": "2026-12-30T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T12:35:00+05:30/2026-12-27T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 04:35 IST 27 Dec. Feeds 12:49 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 1: Hyderabad City Police 2026 annual report, cybercrime +47% (Telangana Today 12:15 + NewsMeter + V6). Note: 26 Dec card 'Hyderabad cyber cases fall' (cybercrime officials, 62% fall to Dec 10) differs from today's CP report (+47%) - different data scope, not corrected. Duplicates: Gurazala Nipah negative (carded), Skyroot/EtherealX Tirupati space facilities (25 Dec), AP temple-relocation SOP (26 Dec). Old: TTD jeeyangar honorarium GO 770 (25 Dec 22:45), HYDRAA lake CCTV (May 2026), AP chip park policy (18 Nov), Cheriyal award (9 Dec), Congress SIR foreigners data (24-25 Dec). Not opened/not found: TOI startup paid leave, Amaravati parks (Narayana), NIE GP funds unspent, NIE HC property-tax ruling. Not done: Kamareddy police vs advocates, Bhadradri witchcraft deaths (sensitive single). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-27T13:05:00+05:30/2026-12-27T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 06:05 IST 30 Dec. Feeds 14:11 IST, 75/77 ok; ~1,086 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone reset to origin/main. Published 4: Hyderabad Metro till 1 am NYE (TV9+10TV+V6), TG SAFE bakery checks (NTV+AJ+HMTV), Kitex Kerala unit closes/1,000 jobs to Warangal (Onmanorama+The Week, differ on whether workers already moved), Speaker rejects BRS Medicover adjournment motion (NT News+South First, lbl claim). Duplicates: Polavaram Maoist arms unit (29 Dec), Vaikuntha dwara darshans end, AP NYE liquor hours (South First 14:09). Skipped: TG paddy-diversion plan (Siasat, dated 21 Dec), Lok Sabha 9th session PIB release (Google link only, search found only older sessions – not opened). District searches (Karimnagar, Khammam/Bhadradri, Visakhapatnam, Kurnool/Anantapur, Nizamabad/Adilabad, Nellore/Tirupati, Guntur/Vijayawada) returned only tag/old pages. Index/en/hi/te/sitemap reverted after build_previews."
+  },
+  {
+   "window": "2026-12-30T14:35:00+05:30/2026-12-30T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 0,
+   "review": 1,
+   "gaps": "Lookback from 06:35 IST. Feeds 14:47 IST, 77/77 ok; ~990 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone reset to origin/main. Published 3: AP buys tomatoes directly (HMTV+NTV), AP AI Living Labs ₹100/hr H100 (Business Today, single), advanced Pinaka LRGR test (The Federal/PTI + OrissaPOST). Duplicates: Hyderabad NYE police rules (pages dated 17-18 Dec; covered 29 Dec), Telangana Today Sajjanar page (2025). Review: Hello Vizag Beach Road NYE closure (date only, no time). Not opened: India TV AI Labs (4xx), Eenadu/Telugupost tomato (robots). Index/en/hi/te/sitemap reverted after build_previews."
   }
  ],
  "seen": [
@@ -6103,6 +6103,46 @@
    "url": "https://thesouthfirst.com/telugu/telangana/telangana-speaker-rejects-brs-adjournment-motion-on-medicover-fertility-centre-allegations/",
    "d": "2026-12-30",
    "w": "p"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/amaravathi/ap-govt-procures-tomatoes-to-aid-farmers-minister-atchannaidu-232550",
+   "d": "2026-12-30",
+   "w": "pub"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/tomato-farmers-relief-ap-government-begins-direct-purchases-as-prices-fall-1050351.html",
+   "d": "2026-12-30",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.businesstoday.in/india/story/ai-should-not-be-a-privilege-andhra-pradesh-offers-nvidia-h100-gpu-at-just-rs-100-an-hour-576392-2026-12-30",
+   "d": "2026-12-30",
+   "w": "pub"
+  },
+  {
+   "url": "https://thefederal.com/category/news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-267885",
+   "d": "2026-12-30",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.orissapost.com/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-off-odisha-coast/",
+   "d": "2026-12-30",
+   "w": "pub"
+  },
+  {
+   "url": "https://news.hellovizag.in/visakhapatnam-beach-road-to-be-closed-to-vehicles-on-new-years-eve-1",
+   "d": "2026-12-30",
+   "w": "review"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-police-nod-mandatory-for-ticketed-new-year-events-3603076/",
+   "d": "2026-12-30",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.gulte.com/trends/448779/new-year-2027-hyderabad-police-set-alcohol-limit",
+   "d": "2026-12-30",
+   "w": "dup"
   }
  ]
 }
