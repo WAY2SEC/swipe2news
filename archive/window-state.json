@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-30T07:05:00+05:30",
+ "cutoff": "2026-12-30T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-26T22:05:00+05:30/2026-12-26T23:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 0,
-   "review": 0,
-   "gaps": "Lookback from 14:05 IST. Feeds 22:22 IST, 75/75 ok. add_repo not available; existing clone fetched to origin/main. Published 2: Hyderabad 22,869 wrong-side driving cases Dec 20-26 (Siasat 21:44 + IND Today, confirmed); Telangana market borrowings Rs 50,900 cr Apr-Oct per RBI bulletin (Deccan Chronicle 21:20, single). Duplicates: Rushikonda opening (carded 23 Dec), Sankranti special buses (24 Dec), Metro Phase II (24 Dec). Not found by search: Tirumala forest warning (Vaartha), Sabarimala spot-booking letter to AP (NTV), Yousufguda cat rescue (The Hindu), APTF PRC demand, Amaravati Quantum Valley, newspaper archives online, Srikakulam phones, VRO 7-yr jail. District searches not done. build_previews also touched index.html/en/hi/te/sitemap.xml - reverted, not committed."
-  },
   {
    "window": "2026-12-26T23:05:00+05:30/2026-12-27T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Lookback from 22:05 IST 29 Dec. Feeds 06:26 IST, only 11/75 ok (Google News outlet feeds HTTP 503). add_repo not available; existing clone refreshed. Published 2: TG State Museum Rs 27 cr (DC 23:44 + UNI), ISS coolant pump fixed (Spaceflight Now 03:30, single, routine). Duplicates: TG 2027-28 budget prep (covered 29 Dec), Hasina return (covered 29 Dec), Gaza 75,000 (covered 29 Dec). Skipped: US nor'easter deaths (only weather.com/AP openable, published 16:41 IST, before lookback; NPR/NBC robots). Not opened: Mahila Samakhya 19 resolutions (The Hindu; only aggregators found), Tellapur/Panjagutta hoardings (The Hindu), AP summer power roadmap (The Hindu), BHAVYA 6 parks (The Hindu; only older pages), Congress panels in TG (Siasat), Vani Devi in Council (Siasat), excise 48 bottles (Siasat). build_previews run; index/en/hi/te/sitemap reverted."
+  },
+  {
+   "window": "2026-12-30T07:05:00+05:30/2026-12-30T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 7,
+   "review": 0,
+   "gaps": "Lookback from 23:05 IST 29 Dec. Feeds 07:14 IST, 77/77 ok; ~700 uncovered events in lookback (backlog, mostly single-source minor local items). add_repo not available; existing clone refreshed. Published 3: TG Law Academy plan (Hans 02:37, single), TG thalassemia registry 3,454 (Hans 02:49, single), Tucson F-16 ground collision (Air & Space Forces + ABC + KOLD, confirmed). Skipped (openable sources published before lookback/old): TG DGP crime report 43% conviction (DC 20:59, Siasat 16:05, NewsMeter 17:04 on 29 Dec; TOI 05:45 not found), AP ration toor dal Rs100 (announced 26 Dec), Om Birla-Rahul (29 Dec 13:56), Pinaka test (ANI 29 Dec 20:54, page refused), Andhra beat Baroda VHT (IANS 18:28 29 Dec), SC on AP civic polls (Oct 2026 item), AP six industrial parks/summer power roadmap (only old pages found; The Hindu not reachable). Not searched: HYDRAA district units (TOI), PMAY-G (26 Dec, old). Index/en/hi/te/sitemap reverted after build_previews."
   }
  ],
  "seen": [
@@ -5568,6 +5568,41 @@
    "url": "https://www.thehindu.com/news/national/telangana/2027-28-telangana-budget-preparation-exer",
    "d": "2026-12-30",
    "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-plans-to-set-up-law-academy-1157397",
+   "d": "2026-12-30",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thehansindia.com/life-style/health/telanganas-thalassemia-sickle-cell-burden-continues-1157409",
+   "d": "2026-12-30",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.airandspaceforces.com/two-f-16-involved-in-fiery-ground-collision-arizona-training-base/",
+   "d": "2026-12-30",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-free-of-armed-maoist-activity-crime-up-314-in-2026-conviction-rate-hits-4-year-high-2018457",
+   "d": "2026-12-30",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ration-cardholders-to-get-1-kg-of-dal-at-rs-100-from-dec-30-2017649",
+   "d": "2026-12-30",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/not-appropriate-om-birla-pulls-up-rahul-gandhi-for-making-unsubstantiated-allegations-in-lok-sabha-4271005",
+   "d": "2026-12-30",
+   "w": "skip"
+  },
+  {
+   "url": "https://ianslive.in/vijay-hazare-trophy-jaiswal-matches-shaws-record-as-eight-teams-seal-quarter-final-spots--20261229181907",
+   "d": "2026-12-30",
+   "w": "skip"
   }
  ]
 }
