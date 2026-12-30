@@ -1,8 +1,8 @@
 # Image policy check
 
-Files: news.json, archive/2026-12-30.json
+Files: news.json, archive/2026-12-31.json
 
-**172 error(s), 6 warning(s)**
+**172 error(s), 5 warning(s)**
 
 ## Errors
 
@@ -181,10 +181,9 @@ Files: news.json, archive/2026-12-30.json
 
 ## Warnings
 
-- 30.12.2026: e/state-assembly-session used 2× (no similar picture left in the library – consider adding one)
-- 30.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
-- 30.12.2026: e/food-manufacturing used 3× (no similar picture left in the library – consider adding one)
-- 30.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - 30.12.2026: e/telangana-assembly used 2× (no similar picture left in the library – consider adding one)
+- 30.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
+- 30.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
+- 30.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
