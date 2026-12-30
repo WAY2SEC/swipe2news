@@ -1,0 +1,101 @@
+name: New Year wishes push (India + Nigeria)
+
+# Schedules a "Happy New Year" push that lands at exactly 12:00 midnight
+# local time on 1 January in each edition:
+#   India   (no edition tag, or edition = in) -> 00:00 IST (Asia/Kolkata)
+#   Nigeria (edition = ng)                     -> 00:00 WAT (Africa/Lagos)
+# OneSignal holds the push and delivers it at that time (send_after), so the
+# GitHub run itself can happen any time on 31 December.
+# Each push has a fixed idempotency key per year + edition, so running this
+# twice (cron + manual) never sends a reader two copies.
+# Runs every year on 31 December at 12:00 UTC; can also be run by hand:
+# GitHub -> Actions -> "New Year wishes push (India + Nigeria)" -> Run workflow.
+# Uses the existing repo secret ONESIGNAL_REST_KEY.
+
+on:
+  schedule:
+    - cron: "0 12 31 12 *"
+  workflow_dispatch:
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Schedule New Year pushes
+        env:
+          ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+        shell: python
+        run: |
+          import json, os, sys, uuid, urllib.request, urllib.error
+          from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
+
+          APP_ID = "4f354e28-c33a-4836-8a3a-f25d58b2ba49"
+          now = datetime.now(timezone.utc)
+
+          def new_year_midnight(tz):
+              local = now.astimezone(ZoneInfo(tz))
+              return datetime(local.year + 1, 1, 1, tzinfo=ZoneInfo(tz))
+
+          EDITIONS = [
+              {
+                  "ed": "in",
+                  "tz": "Asia/Kolkata",
+                  "filters": [
+                      {"field": "tag", "key": "edition", "relation": "not_exists"},
+                      {"operator": "OR"},
+                      {"field": "tag", "key": "edition", "relation": "=", "value": "in"},
+                  ],
+                  "url": "https://swipe2news.com/",
+                  "title": "🎉 నూతన సంవత్సర శుభాకాంక్షలు! | Happy New Year {y}!",
+                  "text": "{y} మీకు, మీ కుటుంబానికి సంతోషం, ఆరోగ్యం, విజయాలు తీసుకురావాలి.\n"
+                          "Wishing you and your family a happy, healthy and successful {y}! – Swipe2News",
+              },
+              {
+                  "ed": "ng",
+                  "tz": "Africa/Lagos",
+                  "filters": [
+                      {"field": "tag", "key": "edition", "relation": "=", "value": "ng"},
+                  ],
+                  "url": "https://swipe2news.com/ng/",
+                  "title": "🎉 Happy New Year {y}, Nigeria!",
+                  "text": "Wishing you and your family a peaceful, healthy and prosperous {y}. "
+                          "Thank you for reading Swipe2News – Know More. Scroll Less.",
+              },
+          ]
+
+          failed = False
+          for e in EDITIONS:
+              at = new_year_midnight(e["tz"])
+              y = at.year
+              if (at - now).total_seconds() > 3 * 86400:
+                  print(e["ed"], "- New Year is more than 3 days away, nothing scheduled.")
+                  continue
+              at_utc = at.astimezone(timezone.utc)
+              body = {
+                  "app_id": APP_ID,
+                  "filters": e["filters"],
+                  "headings": {"en": e["title"].format(y=y)},
+                  "contents": {"en": e["text"].format(y=y)},
+                  "url": e["url"],
+                  "send_after": at_utc.strftime("%Y-%m-%d %H:%M:%S GMT+0000"),
+                  "ttl": 6 * 3600,
+                  "idempotency_key": str(uuid.uuid5(uuid.NAMESPACE_URL, f"swipe2news-newyear-{y}-{e['ed']}")),
+              }
+              req = urllib.request.Request(
+                  "https://api.onesignal.com/notifications",
+                  data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+                  headers={
+                      "Authorization": "Key " + os.environ["ONESIGNAL_REST_KEY"],
+                      "Content-Type": "application/json; charset=utf-8",
+                  },
+                  method="POST",
+              )
+              print(f"{e['ed']}: scheduling for {at.isoformat()} ({body['send_after']})")
+              try:
+                  with urllib.request.urlopen(req) as r:
+                      print(r.status, r.read().decode())
+              except urllib.error.HTTPError as err:
+                  print("OneSignal returned", err.code, err.read().decode())
+                  failed = True
+          sys.exit(1 if failed else 0)
