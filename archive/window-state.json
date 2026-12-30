@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-30T19:05:00+05:30",
+ "cutoff": "2026-12-30T19:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T17:05:00+05:30/2026-12-27T17:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 09:05 IST 27 Dec. Feeds 17:09 IST, 75/77 ok. add_repo not loaded; existing clone reset to origin/main. Published 3: Hyderabad Ayyappa devotees stranded at Nilakkal, agent demand Rs 1.20 lakh (NewsMeter+Oneindia, claim), Sri Lanka pacers Chameera/Binura out of 3rd T20I (Telangana Today/IANS+Tribune/ANI), Serbia presidential vote (France24 via Yahoo + AP via NY1). Old/duplicate: Hyderabad CP New Year guidelines (DC/SakshiPost 17-18 Dec), HMWSSB El Nino 200 days (DC/Hans 15-16 Dec). Not opened/not found: HMTV TG weather cloudy, Chittoor teachers GO 253, Nellore gurukul herbicide (HMTV only), Reliance-Rolls Royce AP hub (only Aug/Dec-15 pages). Fetch blocks: France24 robots, NPR/AlJazeera need search provenance. build_previews touched index.html/en/hi - reverted."
-  },
   {
    "window": "2026-12-27T17:35:00+05:30/2026-12-27T18:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 10:35 IST. Feeds 18:48 IST, 75/77 ok. add_repo not available; existing clone fetched. Published 4: Ramagundam NYE rules (HMTV 17:44 + Andhra Prabha), Anganwadi strike warning Jan 18 (HMTV 17:12), NCERT book India 6th economy (Siasat 18:33), Russia strikes Ukraine before truce (Euronews 11:52 + Kyiv Independent + Meduza). Skipped: RGIA commute advisory and Vikarabad NYE wildlife measures (only aggregator copies found, The Hindu not opened), Shailima HC order (court case naming accused). District searches returned only old tag pages."
+  },
+  {
+   "window": "2026-12-30T19:05:00+05:30/2026-12-30T19:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 3,
+   "late": 3,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 11:05 IST. Feeds 19:12 IST, 75/77 ok; ~1128 uncovered TG/AP events (mostly single-source minor local or covered under other wording). add_repo not available; existing clone fetched. Published 3: Gudibanda leopard cub rescue (DC/PTI 16:34 + FPJ + Andhra Prabha), Bhatti 111 severe-drought mandals rebuttal (Siasat 18:34 + UNI), Iran blames Israel for scientist killing (Reuters via Arab News 17:29 + Al Arabiya). Skipped: Sri Sathya Sai crime review (Hans India 29 Dec 03:09, before lookback). Not opened: India-US $500bn no-penalty (The Hindu, only aggregator copy), US News/Haaretz (robots). Not attempted: Gadwal NABARD plan, TG IAS promotions, Anakapalli crime review (no openable page found)."
   }
  ],
  "seen": [
@@ -6416,6 +6416,46 @@
   },
   {
    "url": "https://khanlist.com/story/ahead-of-tourist-influx-for-2027-ny-weekend-vikarabad-0f3230a1",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/sri-sathya-sai-forest-officials-rescue-leopard-cub-surrounded-by-dogs-2018674",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.freepressjournal.in/india/andhra-pradesh-forest-officials-rescue-leopard-cub-from-pack-of-dogs-in-sri-sathya-sai-district-animal-unhurt",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://prabhanews.com/gudibanda-leopard-cub-rescue-penukonda-forest-range/",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/el-nino-111-telangana-mandals-facing-severe-drought-says-dcm-3610831/",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/assembly-telangana-ei-nino-dy-cm-30ms15/294102",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.arabnews.com/middle-east/iranian-scientist-was-assassinated-by-israel-tasnim-news-agency-reports-3018274",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/30/iran-says-israel-behind-assassination-of-scientist-near-tehran",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/anantapur/overall-crime-drops-3525-in-sri-sathya-sai-dist-in-2026-1157034",
    "d": "2026-12-30",
    "w": "skipped"
   }
