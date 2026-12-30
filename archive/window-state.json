@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-30T12:05:00+05:30",
+ "cutoff": "2026-12-30T12:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T10:05:00+05:30/2026-12-27T10:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 3,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 02:05 IST 27 Dec. Feeds 10:12 IST, 77/77 ok. add_repo not available; existing clone reset to origin/main. Published 3: TG grain silos cabinet sub-committee nod (Hans 05:42 + UNI), Kanchikacherla 2 workers electrocuted (Hans + Andhra Jyothy + HMTV, police), Cameroon Tiakola concert crush at least 9 dead (Gulf News/AFP + Antigua News + Cameroon Concord; CRTV figure, govt toll pending). Old (before lookback): TG GP Rs 576 cr unspent (Lok Sabha reply 22 Dec), Hyderabad airport 102 destinations (26 Dec 11:05), Kamareddy leopards (AJ 24 Dec). Single/not opened (sensitive): Eluru Telangana students bus overturn (Hindu refused, only aggregators NewsBytes/KhanList; minor injuries). Not opened: Bandlaguda godown fire, Cheriyal artist award, Nallamala snares, NIE El Nino/retired dues. Search engine mostly returns old pages; district searches (Nizamabad, Kamareddy, Khammam, Warangal, Srikakulam, Vizianagaram, Nellore, Prakasam, Kurnool) found nothing new. build_previews touched index.html/en/hi/te/sitemap.xml - reverted. rotate_pics gave silos card e/paddy-transplanting."
-  },
   {
    "window": "2026-12-27T10:35:00+05:30/2026-12-27T11:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 1,
    "gaps": "Lookback from 03:35 IST 30 Dec. Feeds 11:47 IST, 76/77 ok; ~1096 uncovered events in lookback (mostly single-source minor local). add_repo not available; existing clone used. Published 2: Kadapa Muddanur chemical dump-yard fire (DC 11:28 + Hans + Andhra Jyothy, confirmed, no casualty figures); Bodhana Sivanandan beats Humpy at Women's World Blitz (TV9 Telugu 08:29 + IndiaSportsHub + ChessBase India). Review (no publication time on page): TG DGP 500 m liquor/pan shop ban proposal (Indian Masterminds). Skipped (old): 16 new police stations (Hyderabad Mail/DC, Sep 2026), Renigunta yard (UNI 28 Dec), Arakkonam-Renigunta lines (Sep). Not opened: The Hindu and Siasat delimitation-adopted pages (fetch permission timeout) - delimitation card not updated; search returned only 2025 pages. Not found: Puttamgandi pumping halt, Vijayawada-Bengaluru Vande Bharat, Atchannaidu tomato (Eenadu only). Index/en/hi/te/sitemap reverted after build_previews."
+  },
+  {
+   "window": "2026-12-30T12:05:00+05:30/2026-12-30T12:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 04:05 IST 30 Dec. Feeds 12:17 IST, 73/75 ok; ~346 uncovered TG/AP events in lookback (mostly single-source minor local). add_repo not available; existing clone reset to origin/main. Published 1: tanker hit near Saudi Jazan refinery (Arab Times 09:27 IST + Turkiye Today, UKMTO cited; Houthi claims as claims). Update recorded (chg new): delimitation card - Assembly passed resolution (ap7am 11:59 voice vote amid BJP walkout; Asianet/ANI 12:30 'unanimously'; difference stated). Duplicate: Polavaram Maoist arms factory (Hans 02:21) = 29 Dec card. Skipped: Leverkusen collapse toll 7 (only Reuters copies), AP PMAY-G request (Hans 02:26, before lookback). Not opened: ANI delimitation page (client error); KVIC PIB release not found (search gave May release). District searches returned only tag/old pages. Index/en/hi/te/sitemap reverted after build_previews."
   }
  ],
  "seen": [
@@ -5911,6 +5911,46 @@
   },
   {
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/third-fourth-railway-lines-approved-between-arakkonam-and-renigunta-1986179",
+   "d": "2026-12-30",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-near-saudi-arabias-jizan-refinery/",
+   "d": "2026-12-30",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.turkiyetoday.com/region/houthis-claim-attacks-on-saudi-energy-sites-airport-as-tanker-hit-off-jazan-3235531",
+   "d": "2026-12-30",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891969/telangana-assembly-passes-resolution-against-delimitation-amid-bjp-walkout",
+   "d": "2026-12-30",
+   "w": "upd"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/telangana-assembly-unanimously-rejects-new-delimitation-bill-2026-articleshow-2px11t5",
+   "d": "2026-12-30",
+   "w": "upd"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/maoist-arms-factory-busted-in-polavaram-forests-1157389",
+   "d": "2026-12-30",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/andhra-watnts-free-hand-in-pmay-g-beneficiary-selection-1157392",
+   "d": "2026-12-30",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thestar.com.my/news/world/2026/12/30/death-toll-rises-to-seven-in-deadly-building-collapse-in-germany",
+   "d": "2026-12-30",
+   "w": "skip"
+  },
+  {
+   "url": "https://cyprus-mail.com/2026/12/30/german-police-suspect-deliberate-blast-after-building-collapse-kills-seven",
    "d": "2026-12-30",
    "w": "skip"
   }
