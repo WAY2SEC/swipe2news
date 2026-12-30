@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-30T20:35:00+05:30",
+ "cutoff": "2026-12-30T21:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T18:35:00+05:30/2026-12-27T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST 27 Dec. Feeds 18:56 IST, 76/77 ok. add_repo not loaded; existing clone reset to origin/main. Published 3: AP Cabinet Jan 7 (NTV+HMTV+Vaartha), egg-donation racket probe 9 cases per Hyderabad CP (NewsMeter+Siasat, sensitive confirmed, no centre/person names), AP 180 Nipah isolation beds after NIV negative for Palnadu boy (NewsMeter+IANS). Update recorded: Tirupati pilgrims crash card - PM Rs 2 lakh/Rs 50,000 PMNRF ex-gratia (Vartha Bharati). Old: Saudi tourist visa 90 days (Saudi Gazette 25 Dec), Anantapur MP rail demands (Hans 25 Dec). Duplicates: Polavaram Class X drowning (17:35 card), NTR electrocution (08:05 card). Not opened (feed URLs need search provenance): Telangana Today Dilsukhnagar/bail/RTAM/Medicover, The Hindu MSME/Savitha/Anantapur MP, Hans Assembly resume. Chegunta ganja not found. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-27T19:05:00+05:30/2026-12-27T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 12:05 IST. Feeds 20:26 IST, 73/75 ok; most uncovered feed events were already on cards under other wording. add_repo not available; existing clone fetched. Published 3: TG graduate MLC final rolls 12.95 lakh (SocialNews/IANS 20:11 + Punjab Kesari), Leverkusen building collapse 7 dead (Irish Times/Reuters 12:27 + APA), Trump on Cuba talks (Euronews/AFP 13:25 + Korea Times). Skipped: Kamareddy ambulance newborn death (searches found only a UP case, not verified), Tirupati biodiversity bouquets and AP MSME councils (only aggregator copies, The Hindu not opened), Telangana 21 IPS promotions (figures differ from existing 16-DIG card, not updated). build_previews also touched index.html/lang pages/sitemap; those were discarded (not in allowed list)."
+  },
+  {
+   "window": "2026-12-30T20:35:00+05:30/2026-12-30T21:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 1,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 12:35 IST. Feeds 20:47 IST, 74/77 ok; most uncovered feed events already on cards under other wording. add_repo not available; existing clone fetched. Published 1: Pavan Kapoor takes charge as Foreign Secretary (UNI + Tribune/ANI). Skipped: RBI Rs 25,000 fraud compensation from Jan 1 (all openable pages 24-27 Dec, before lookback), AP road deaths/Operation Trishul (pages from 16-17 Dec), Polavaram Maoist arms unit (only 19 Nov arms-dump page found), Shailima HC hearing (sensitive, no openable page). 8 district searches returned only tag/older pages. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -6513,6 +6513,31 @@
    "url": "https://khanlist.com/story/tirupati-florists-launch-biodiversity-bouquets-to-boost-ap-6852e542",
    "d": "2026-12-30",
    "w": "20:35"
+  },
+  {
+   "url": "https://uniindia.com/national/appointment-pavan-kapoor-india-foreign-secretary/294556",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/world/pavan-kapoor-assumes-charge-as-foreign-secretary-to-serve-until-december-2028",
+   "d": "2026-12-30",
+   "w": "published"
+  },
+  {
+   "url": "https://www.gizbot.com/how-to/tips-tricks/rbi-fraud-compensation-rs-25000-how-to-claim-upi-scam-january-2027-130669.html",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://theprint.in/india/andhra-cm-directs-police-to-speed-up-investigations-reduce-road-accidents-in-state/3128014/",
+   "d": "2026-12-30",
+   "w": "skipped"
+  },
+  {
+   "url": "https://theprint.in/india/andhra-police-uncover-arms-dump-left-behind-by-slain-maoist-commander-madvi-hidma/3102682/",
+   "d": "2026-12-30",
+   "w": "skipped"
   }
  ]
 }
