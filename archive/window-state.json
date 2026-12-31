@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T12:05:00+05:30",
+ "cutoff": "2026-12-31T12:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T10:05:00+05:30/2026-12-28T10:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 0,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 6,
-   "skipped": 8,
-   "review": 0,
-   "gaps": "Lookback from 02:05 IST 28 Dec. Feeds 10:17 IST, 74/75 ok. add_repo not loaded; existing clone reset to origin/main. Nothing published: web search did not surface the newest feed items (HPV target, AP tribal schools, TG Assembly Krishna presentation, Pulivendula RTC buses) so they could not be opened. Single chain (IANS only, sensitive): Hasina in Kolkata / Benapole blasts, 17 injured in Jessore (Telangana Today 09:58) - existing card not updated. Old: Bandi Sanjay oocyte remarks (27 Dec 23:29), SC Kukatpally 286 acres (15 Dec), 2L PMAY houses (25 Dec), TGPSC 235 posts (22 Dec), EAGLE 22 drug units (annual report 26 Dec). Duplicates: TG Assembly resumes, Tur dal Rs100, Leopard Chittoor, Hyderabad cybercrime 47%, Rs2,227 cr health grants, EFLU classes. District searches: Warangal/Khammam/Adilabad, Nellore/Guntur/Visakhapatnam only."
-  },
   {
    "window": "2026-12-28T10:35:00+05:30/2026-12-28T11:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 03:35 IST 31 Dec. Feeds 11:48 IST, 74/77 ok. add_repo not available; existing clone pulled. Published 1: Vijayawada heavy-vehicle entry limits, Rs 5,000 fine (HMTV, single, police). Duplicates: Kitex to Warangal (card 30 Dec 14:35), Hyderabad Metro till 1 am/NYE curbs (cards 30 Dec). Dropped: NTR district crime review -20.55% (same HMTV article as the Vijayawada card; check flags duplicate link). Not opened: Kotha Cheruvu fish deaths/HYDRAA (NIE, Hyderabad Mail, Urban Acres – only Google News links), AP rythu bazaar vegetables (Samayam/Prime9), Khammam bike stunts 30 cases (Siasat fetch blocked). District searches (Warangal, Kurnool, Karimnagar, Nalgonda, Srikakulam, Khammam) gave only tag/old pages. Possible duplicate already live: AP MSME councils at 05:05 and 11:35 – reported, not changed. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T12:05:00+05:30/2026-12-31T12:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 04:05 IST 31 Dec. Feeds 12:17 IST, 73/75 ok. add_repo not available; existing clone pulled. Published 3: Amaravati phase-2 farmers loan waiver up to Rs 1.5 lakh, applications from Jan 1 (HMTV + Telugu Post + Disha), Turkey Erzurum tour bus crash 23 dead 25 injured (Euronews + Hurriyet + The National; sensitive, no names), India tiger deaths 166 in 2026 vs 174 (Deccan Herald/PTI, NTCA data, single). Duplicates: Nirmal SP to DIG (16 IPS DIG card 30 Dec), AP liquor/bar timings NYE (card 30 Dec), Jan 1 school holiday (card 30 Dec). Skipped: Guterres term end (only aggregator/blocked pages readable for today's facts), TG EV tax exemption feedback (DC article from 14 Dec, old), Meem TV scribe arrest and Old City knife attack (Siasat only, sensitive single source). Not opened: TG 4,000 MW PM-KUSUM (TOI, search found only 2025 pages), GHMC tankers Rs 65 cr (Eenadu only), DSC-2026 PIL (ETV), Khammam bike stunts, Hyderabad LPG connections, dairy co-op women reservation. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5711,6 +5711,66 @@
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWmFxM2dRcjF0Y003QjhQRkVPdGl5ZUNwd2JqT0xRbTlBNVo2TlA1a0VMa21sYmgyaGMzM01mOTdfb3RKUjh2M1llc2lGVEtCcEl2MUxnZjRIa2ZJLUNudGdISF9nWlZmTmlXTHR1R2Q0NjkzU3h3bjRDY3ZYaGtKREl3?oc=5",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/andhrapradesh/ap-govt-announces-150-lakh-loan-waiver-for-amaravati-phase-2-farmers-232923",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.telugupost.com/amaravati-news/amaravati-farmers-loan-waiver-crda-applications-january-1-documents-1628800",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/good-news-for-the-capital-region-farmers-612019",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hurriyetdailynews.com/23-killed-25-injured-as-tour-bus-plunges-off-cliff-in-eastern-turkiye-231221",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/31/turkey-crash-23-killed-and-dozens-injured-as-tour-bus-plunges-off-a-cliff/",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/madhya-pradesh-records-highest-number-of-tiger-deaths-in-2026-at-65-followed-by-maharashtra-tamil-nadu-4273181",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://news24online.com/india/madhya-pradesh-highest-tiger-deaths-2026/967439",
+   "d": "2026-12-31",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/antonio-guterres-ends-10-year-term-as-un-secretary-general-3611067/",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-seeks-public-feedback-on-ev-policy-as-100-tax-exemption-ends-on-dec-31-2013697",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/meem-tv-scribe-arrested-over-video-on-bhagyalaxmi-temple-near-charminar-3611059/",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/two-injured-in-knife-attack-in-hyderabads-old-city-3611050/",
    "d": "2026-12-31",
    "w": "skipped"
   }
