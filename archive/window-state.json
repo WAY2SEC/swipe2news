@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T12:35:00+05:30",
+ "cutoff": "2026-12-31T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T10:35:00+05:30/2026-12-28T11:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 02:35 IST 28 Dec. Feeds 10:17 IST, 74/75 ok. add_repo not loaded; existing clone reset to origin/main. Published 2: TG Assembly 4 Bills today incl. Fire Service amendment, retirement-age bill (UNI + Andhra Jyothy + V6); TDB president K Jayakumar dies after Sabarimala collapse (DC + The Week, other state). Duplicates: Gurazala Nipah negative (card 25 Dec), Indrakeeladri VIP darshan (25 Dec), Kurnool cricketers. Old: delimitation CM remark (TT 22 Dec), Tirupati SP Alipiri (26 Dec), UIIC 400 posts (26 Dec). Search did not surface newest feed items (HPV 3.33 lakh, AP tribal schools, AP 5 investment reforms, Pulivendula buses, Nirmal fog crash, Kurnool infant dogs). District searches: Warangal/Karimnagar/Nalgonda/Khammam, Tirupati/Nellore/Kadapa/Anantapur, Visakhapatnam. build_previews touched index.html/en/hi/te - reverted."
-  },
   {
    "window": "2026-12-28T11:05:00+05:30/2026-12-28T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 04:05 IST 31 Dec. Feeds 12:17 IST, 73/75 ok. add_repo not available; existing clone pulled. Published 3: Amaravati phase-2 farmers loan waiver up to Rs 1.5 lakh, applications from Jan 1 (HMTV + Telugu Post + Disha), Turkey Erzurum tour bus crash 23 dead 25 injured (Euronews + Hurriyet + The National; sensitive, no names), India tiger deaths 166 in 2026 vs 174 (Deccan Herald/PTI, NTCA data, single). Duplicates: Nirmal SP to DIG (16 IPS DIG card 30 Dec), AP liquor/bar timings NYE (card 30 Dec), Jan 1 school holiday (card 30 Dec). Skipped: Guterres term end (only aggregator/blocked pages readable for today's facts), TG EV tax exemption feedback (DC article from 14 Dec, old), Meem TV scribe arrest and Old City knife attack (Siasat only, sensitive single source). Not opened: TG 4,000 MW PM-KUSUM (TOI, search found only 2025 pages), GHMC tankers Rs 65 cr (Eenadu only), DSC-2026 PIL (ETV), Khammam bike stunts, Hyderabad LPG connections, dairy co-op women reservation. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T12:35:00+05:30/2026-12-31T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 14,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 04:35 IST 31 Dec. Feeds 12:49 IST, 76/77 ok. add_repo not available; existing clone pulled. Published 2: AP NTR Bharosa pensions a day early, Rs 2,661.93 cr (NTV + 10TV), Hyderabad four drug networks, 18 arrested, Rs 45 lakh (Andhra Jyothy + IND Today, police). Duplicates: Visakha Utsav (card 29 Dec), Jagga Reddy party remark (card 30 Dec), free darshan tokens (card 10:05), Guntur crime (card 11:05). Skipped: Jagtial Nipah contacts released (The Hindu only, health - single source), Khammam woman/son in well and tractor-in-well deaths (sensitive, second source not opened), AP road deaths 2026 (only 17 Dec page with different figure found), world oil/UN items (pages found were old). Not opened: Kailasagiri 1.25-km ropeway (The Hindu refused; only 23 Dec copies), TTD job notifications (Samayam/Oneindia Google links), HMWSSB summer plan (The Hindu), AP rythu bazaar vegetables, AP 11 industrial parks (ETV), Vijayawada book festival, Kawal tiger, PM-KUSUM 4,000 MW (only 2025 pages). build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5773,6 +5773,36 @@
    "url": "https://www.siasat.com/two-injured-in-knife-attack-in-hyderabads-old-city-3611050/",
    "d": "2026-12-31",
    "w": "skipped"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/ap-ntr-bharosa-pension-distribution-begins-a-day-early-on-december-31due-to-new-year-2027-1050581.html",
+   "d": "2026-12-31",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/ap-ntr-bharosa-pensions-advance-distribution-2661-crore-apb-28-mandals-sn-1177569.html",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/four-drug-networks-busted-suchi-1591042.html",
+   "d": "2026-12-31",
+   "w": "pub"
+  },
+  {
+   "url": "https://indtoday.com/hyderabad-drug-busts-18-arrested-mdma-lsd-seized-%E2%82%B945-lakh/",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/vizags-kailasagiri-set-for-new-125-km-ropeway-by-2028/article71875133.ece",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/khammam-woman-and-five-year-old-son-found-dead-in-well-two-children-survive",
+   "d": "2026-12-31",
+   "w": "skip"
   }
  ]
 }
