@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T22:05:00+05:30",
+ "cutoff": "2026-12-31T23:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T19:35:00+05:30/2026-12-28T20:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 3,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 11:35 IST. Feeds 19:16 IST, 71/75 ok. add_repo not available; existing clone reset to origin/main. Published 3: Vizianagaram Rs 200 cr irrigation (The Hindu), railway staff protest week Jan 4-8 (The Hindu via TheReader summary), Iran claims 3 tankers on fire in Hormuz (Siasat + Press TV, lbl claim). Duplicates: 10 Sankranti special trains (25 Dec card), Reliance-Rolls-Royce engine plant (10:40 card), water awards (Nellore/Nalgonda cards). Skipped as old: AP 2,000 tribal schools (24 Dec), Ethereal rocket facility (Oct), TGSRTC busy routes (16 Dec). Not opened: The Hindu 249 extra TGSRTC buses, Kurnool 21 kg ganja, Telangana phone-unlock tools (ThePrint), yasangi Rs 1,346 cr package - searches returned only older pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-28T20:05:00+05:30/2026-12-28T20:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 13:05 IST. Feeds 21:11 IST, 75/77 ok. add_repo not available; existing clone used. Published 5 (DC x4, UNI): AP Rs46 cr mechanised roadside cleaning, Hanamkonda GMH 200+ case sheets stolen, Vizianagaram MSME park site visit, Nellore Somasila/Kandaleru 35.92 tmc - Anam advises no paddy, Mattampally Sagar Cements 1,144 carbon credits. Duplicates/skipped: AP tomato-onion procurement (NationPress; covered 30 Dec), LA28 cricket direct qualifiers (published 25 Dec, old). Not found by search: TG agri exports Rs20,000 cr 2030 (BusinessLine/TOI), SHG loans Rs78,284 cr, road-death 50% target, Rs8,500 cr irrigation mission, AP 6 hospitals MRI Rs52 cr, Sri Sathya Sai leopard cub, Shankarpally police attack, Anantapur crime dip, Reliance Rs3 cr TTD. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T22:05:00+05:30/2026-12-31T23:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 2,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Lookback from 14:05 IST. Feeds 22:23 IST, 74/75 ok. add_repo not available; fresh clone used. Direct feed URLs refused by WebFetch (provenance), so only search-found pages read. Published 2: JEE Main session 1 Jan 20-28 (Siasat/PTI + DT Next), TG land resurvey phase 2 Feb 1 (Siasat). Updated 2 with chg: Kashmir avalanche toll 28->65 (Telangana Today/AP, CBS), Shailima HC no interim relief, next hearing Jan 6 (Siasat, The Hawk). Duplicate: AP Anakapalli data centres (cabinet 24 Dec). Not opened: NALCO Vizianagaram, SECI Bhadradri, SVIMS, Anantapur/Kadapa crime, Shankarpally police attack (no search hits / provenance). Discarded build_previews changes to index.html/lang pages/sitemap.xml."
   }
  ],
  "seen": [
@@ -5013,6 +5013,31 @@
    "url": "https://www.outlookindia.com/sports/cricket/la28-olympics-cricket-five-teams-directly-qualify-india",
    "d": "2026-12-31",
    "w": "old"
+  },
+  {
+   "url": "https://www.siasat.com/jee-main-2027-session-1-exams-from-jan-20-nta-announces-dates-3611368/",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/second-phase-of-telangana-land-resurvey-from-feb-1-ponguleti-3611133/",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/avalanche-kills-65-in-kashmir-s-gurez-valley-amid-heavy-snowfall",
+   "d": "2026-12-31",
+   "w": "updated"
+  },
+  {
+   "url": "https://www.siasat.com/hc-denies-interim-relief-to-ktrs-wife-in-illegal-egg-donation-case-3611351/",
+   "d": "2026-12-31",
+   "w": "updated"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-approves-two-hyperscale-data-centre-campuses-in-anakapalli-district/article71876936.ece",
+   "d": "2026-12-31",
+   "w": "duplicate"
   }
  ]
 }
