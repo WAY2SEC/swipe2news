@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T16:05:00+05:30",
+ "cutoff": "2026-12-31T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T14:05:00+05:30/2026-12-28T14:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 06:05 IST 28 Dec. Feeds 14:14 IST, only 11/77 ok (most outlet and district feeds failing). add_repo not loaded; existing clone reset to origin/main. WebFetch refused feed URLs (provenance); only search-result URLs opened. Published 2: Megaspeed charged in Singapore (ABC/Reuters + SCMP + GDN), Hyderabad water board 110 MGD gap plan (NewsBytes, single). Skipped: Hormuz tankers (recurring Iran claim, not cross-checked), Bengal mine day 15 (no new figures opened), Vizianagaram Jala Dhara (aggregator only), Bhainsa-Basar fog crash, Hyderabad physics paper WhatsApp, Medicover BRS demand (Telangana Today single, sensitive). Naidu legislature calendars (Metro India 14:43) left for next run. 8 district searches gave no new dated articles. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-28T14:35:00+05:30/2026-12-28T15:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 07:35 IST 31 Dec. Feeds 15:49 IST, 75/77 ok. add_repo not available; existing clone pulled. Published 1: Hyderabad three civic bodies 2027 plan Rs 14,500 cr (Telangana Today 16:03). Updated 1 (chg verified): Kashmir avalanche toll 25->28, 63 missing (Kashmir Observer + Kashmir Images/PTI; Open Magazine says ~40 missing - noted on card). Duplicates/old: Harish constable paper (30 Dec), Tank Bund NYE (30 Dec), bakery raids (30 Dec), Uppal ODI tickets (29 Dec), AP tomato/onion procurement (24-30 Dec), Lokesh Rs30 lakh Raptadu girls (22 Dec). Skipped: Meem TV journalist arrest (no 2nd outlet page found), Telangana schools Jan 1 holiday (only 2023 pages found), land resurvey Feb 1 (Jan 1 vs Feb 1 conflict persists). Not opened: bank holidays Jan 2027 (only Goodreturns 29 Dec found), Lambada cabinet berth, ICCC hoax call, AP APP 32 posts, Kailasagiri ropeway, Ponnam 50% target, TG SAFE 154 kg. ThePrint blocked by bot check. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T16:05:00+05:30/2026-12-31T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 08:05 IST 31 Dec. Feeds 16:34 IST, 75/77 ok. add_repo not used; existing clone updated to origin/main. Published 2: Gaddar Cine Awards 2026 on April 7 at HITEX (UNI 16:16), AP 32 Assistant Public Prosecutor posts (Andhra Jyothy 14:32); routine, single source. Duplicates: Hyderabad four drug networks (13:05 card), Kitex to Telangana (30 Dec), Indiramma final bills (08:05 card). Skipped: Centre 175 rural job days (published 24-25 Dec, before lookback), TG/AP Jan 1 optional school holiday (AP card exists; only NewsBytes tl;dr for TG). District searches returned only tag pages. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -6018,6 +6018,31 @@
    "url": "https://www.freepressjournal.in/education/telangana-government-declares-new-years-day-as-school-holiday-issues-guidelines-for-new-years-celebrations",
    "d": "2026-12-31",
    "w": "dup"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/entertainment-telangana-gaddar-cine-awards/295251",
+   "d": "2026-12-31",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/education/ap-assistant-public-prosecutor-recruitment-2026-and-slprb-releases-notification-for-32-posts-vk-1591058.html",
+   "d": "2026-12-31",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/centre-raises-telangana-rural-job-guarantee-days-to-175-amid-el-nio-2017435",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://eng.ruralvoice.in/national/centre-raises-rural-employment-guarantee-to-175-days-in-drought-hit-areas-of-five-states.html",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/india/andhra-pradesh-telangana-schools-get-optional-january-1-holiday/tldr",
+   "d": "2026-12-31",
+   "w": "skip"
   }
  ]
 }
