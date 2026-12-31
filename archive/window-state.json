@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T08:35:00+05:30",
+ "cutoff": "2026-12-31T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T05:05:00+05:30/2026-12-28T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 21:05 IST 27 Dec. Feeds 05:27 IST, 75/75 ok. add_repo not loaded; existing clone reset to origin/main. Published 1: Modi praises Telangana for Khelo India Youth Games in Mann Ki Baat (Deccan Chronicle + Siasat, confirmed). Single source (sensitive): 40 Hyderabad Ayyappa devotees abandoned at Nilakkal by travel agent (Hans India only); Revanth may delay Cabinet reshuffle till Khairatabad bypoll (DC, unnamed party sources). Old: TTD Jeeyangar honorarium Rs 4 cr (GO 25-26 Dec), Explorer tiger re-entry (24 Dec), Russia strikes cargo ship near Odesa (19:33 IST, before lookback). Duplicates: Telangana Nipah daily bulletin (no new numbers), Karimnagar newborn. Not opened: AP Stone Policy (The Hindu), Naidu Legislature calendars (ThePrint Cloudflare), Nalgonda abduction (Siasat) - feed URLs refused without search provenance. District searches returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-28T06:05:00+05:30/2026-12-28T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 00:05 IST 31 Dec. Feeds 08:18 IST, 75/75 ok. add_repo not available; existing clone pulled. Published 2: TG CS piped-gas/CGD policy meeting (Siasat, single), Ecuador military plane crash at Cuenca (Daily Jagran + Fox/WWBL + Rio Times + Heraldo; ministry gave no toll). Not eligible (old pub dates despite feed times): AP job calendar (Mar 2026), Vizag 2.30 cr tourists (DC 26 Dec), Honda price hike (24-25 Dec), TTD SSD suspension (17 Dec), California SB 976 ruling (Aug). Duplicates/covered: Kitex, TG IPS promotions (16 DIG card), oocyte/Medicover, delimitation. Not found: AP rythu bazaar vegetables (Samayam), AP 11 private parks (ETV), Vijayawada heavy-vehicle no-entry, Dharmapuri hundi. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T08:35:00+05:30/2026-12-31T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 0,
+   "review": 1,
+   "gaps": "Lookback from 00:35 IST 31 Dec. Feeds 08:44 IST, 77/77 ok. add_repo not available; existing clone pulled. Published 2: Jangaon MLA Palla seeks rural/traffic police stations + release of BRS women leaders (Hans, single, claim), Rose Parade postponed by California storm (FOX 11 LA + FOX Weather). Not eligible (published before lookback): Sri City 2026 growth, Tirupati mayor water, Anantapur DVMC, Mantralayam pontiff (Hans 00:02-00:07), Houthi claims on Saudi (30 Dec; tanker card exists), Tirumala rush (DC 27 Dec), PM praise of BJP MPs (DC 30 Dec 22:03). Review: MP Godam Nagesh Telugu speech praised by PM (Telugunow refused; Eenadu/Sakshi via Google News only). Duplicates: Hyderabad NYE traffic curbs (Tank Bund/ORR cards), AP liquor timings. Not found: Vijayawada heavy-vehicle no-entry, Karimnagar ex-sarpanch life sentence, TG IAS promotions, Mahabubnagar bus terminal, Adilabad cotton halt. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5383,6 +5383,51 @@
    "url": "https://courthousenews.com/californias-crackdown-on-addictive-social-media-feeds-for-kids-will-proceed-as-platforms-appeal/",
    "d": "2026-12-31",
    "w": "2026-12-31T08:35"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/warangal/mla-palla-raises-key-public-issues-in-state-assembly-1157734",
+   "d": "2026-12-31",
+   "w": "p"
+  },
+  {
+   "url": "https://www.foxla.com/news/rose-parade-2027-pasadena-update",
+   "d": "2026-12-31",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/sri-city-records-strong-growth-in-2026-with-major-investments-1157670",
+   "d": "2026-12-31",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/no-drinking-water-shortage-is-the-priority-mayor-jb-srinivas-1157672",
+   "d": "2026-12-31",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/anantapur/anantapur-resolve-scst-land-issues-immediately-1157687",
+   "d": "2026-12-31",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/mantralayam-pontiff-offers-prayers-to-lord-venkateswara-1157677",
+   "d": "2026-12-31",
+   "w": "old"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "d": "2026-12-31",
+   "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/police-impose-traffic-curbs-in-hyderabad-1157694",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://telugunow.com/news-headlines/godam-nagesh-speech-praised-by-pm-modi.html",
+   "d": "2026-12-31",
+   "w": "review"
   }
  ]
 }
