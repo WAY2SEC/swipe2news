@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T19:05:00+05:30",
+ "cutoff": "2026-12-31T19:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T17:05:00+05:30/2026-12-28T17:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 2,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 09:05 IST. Feeds 17:14 IST, 74/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Janwada bus-stop crash, 3 dead (HMTV + Telugu Post; outlets differ lorry vs water tanker), CM Revanth blames BRS on Krishna 512/299 TMC share (Disha + UNI, claim). Duplicates: national water awards (Nellore/Nalgonda cards; Gadwal/Hyderabad articles dated 14-18 Dec), Hyderabad 110 MGD water shortage. Skipped: Zaheerabad co-option ruckus (no article opened), Kaleshwaram IIT-B ₹4,606 cr, Aarogyasri 606 hospitals, Almatti, Yasangi ₹1,346 cr package (no dated pages found in search), woman constable car attack (single V6, sensitive). build_previews touched index.html/en/hi/te/sitemap.xml and moved 2 cards into archive 27 – reverted."
-  },
   {
    "window": "2026-12-28T17:35:00+05:30/2026-12-28T18:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 1,
    "gaps": "Lookback from 10:35 IST. Feeds 18:50 IST, 73/77 ok. add_repo not available; existing clone used. WebFetch very slow (one fetch took 5 min), so few articles opened. Published 2: Singareni 800 MW PPA (NewsMeter, single), Vizag baby popcorn bronchoscopy (TV9 Telugu, single; child not named). Review: SV University hostel food protest (Webdunia shows only updated time). Skipped: bank holidays Jan 2027 (articles from 24/27 Dec), land resurvey phase 2 (Siasat not opened; DC article is 5 Dec). Not opened: Live Law OU protest-ban ruling, Cyberabad poster-free plan, learning licence test, Srikalahasti new rules, Wanaparthy good-samaritan reward, Sircilla road safety month. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T19:05:00+05:30/2026-12-31T19:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 11:05 IST. Feeds 19:20 IST, 70/75 ok. add_repo not available; existing clone used. Published 2: Ghatkesar/Aushapur cockfight raid, 21 detained (Telangana Today + HMTV, police; organisers not named), Adilabad airport farmers seek Rs75 lakh/acre (Telangana Today, single, claim). Duplicates: AP district court 2,060 posts (31 Dec card), Toopran two girls (31 Dec card), TG road safety month/50% target (29 Dec card). Skipped: Siasat road-accident article (March 2026), Outlook LA28 cricket (25 Dec). Not opened: AP Nvidia H100 GPU Rs100/hr (no outlet page found), AP SHRC observation home notices, Sircilla Police Act, Kurnool SP silencer drive, Uttam Suryapet visit, Hyderabad STEM lab. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -4868,6 +4868,51 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQk1MWmwyNXhMM19xdi1MT3NNSDQzMkNQVlpfSksxYkRkNGdzZXhJNFpyZ0NxRHRZWHZxSU1xQnVnZUVLNlQ0SUlDb0pjLXpxWFhnZXA4YWtfQmpiNFRPWUtSRFhmeFJTb0hTMkRWeHFoU0NtMWlVVnZvd1hQVmZkNGdsREN0V3c3LWVTdTJZLVlCUWZ0M2ZUYlZ3bmQ1VWt5VjJETjA5RklFeXV5WEl4LXUxbTlvaC1jY0xYbVRxbGhQRVkzZThv0gHMAUFVX3lxTFBpVlVtbFl0ZUVZZU5MZUJucE1NUEhlNDVJYVNSdFlzS3UtcXRzTThva1lIeU5XMDRqdXlWWVV3RDhjTGoyd3BKVkt0S2xQLVh4OVRZYUlaQ2s2RENXd1dlQ1A0WXpUS0lCU18zSk40dmRpR2NCWkVINGltT0s5Um5TVy14WmlOamtMN3dPQURvX052WUxwU2YwUjJzZzdOcDlEY0F2dndfU0NxX2pOS3NLYzNjM185VG1idUNHeEh1bHZXVVo5dVpEQ2pZLQ?oc=5",
    "d": "2026-12-31",
    "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/uppal-sot-raids-cockfighting-event-in-ghatkesar-detains-21",
+   "d": "2026-12-31",
+   "w": "p"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/uppal-sot-raids-cockfight-den-in-aushapur-21-held-233114",
+   "d": "2026-12-31",
+   "w": "p"
+  },
+  {
+   "url": "https://telanganatoday.com/farmers-demand-higher-compensation-for-lands-to-be-acquired-for-adilabad-airport",
+   "d": "2026-12-31",
+   "w": "p"
+  },
+  {
+   "url": "https://www.adda247.com/exams/andhra-pradesh/ap-district-court-notification-2027/",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/two-girls-found-inside-medak-temple-no-trace-of-parents-3611264/",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/toopran-2-sisters-found-abandoned-in-temple-shifted-to-child-care-2018852",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://ntvtelugu.com/news/telangana-road-accident-deaths-50-percent-reduction-2027-ponnam-prabhakar-1050729.html",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/22000-accidents-6200-deaths-in-2025-telangana-moves-to-rein-in-road-crisis-3438596/",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.outlookindia.com/sports/cricket/la28-olympics-cricket-five-teams-directly-qualify-india",
+   "d": "2026-12-31",
+   "w": "skip"
   }
  ]
 }
