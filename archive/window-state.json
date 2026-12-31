@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T15:35:00+05:30",
+ "cutoff": "2026-12-31T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T13:35:00+05:30/2026-12-28T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 1,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 05:35 IST 28 Dec. Feeds 13:42 IST, 76/77 ok. add_repo not loaded; existing clone reset to origin/main. Published 1: Lok Sabha adjourned over ex-BJP MLA reservation remarks (DC/PTI + Daily Excelsior + Nation Press). Duplicates: Kazipet RMU Kishan Reddy (27 Dec card, same project status), Medak newborn sale racket (10:05 card), AP IAS/IPS promotions (12 IPS card). Skipped as old: Vivanta Visakhapatnam Airport (23 Dec), JNTU-Raidurg contraflow bus lane (18/23 Dec). Single source/not cross-checked: Mahabubnagar Prajavani suicide attempt (Disha+Eenadu not opened, sensitive), Zaheerabad co-option poll clash (HMTV single). District searches (Nalgonda, Visakhapatnam) gave no new dated articles. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-28T14:05:00+05:30/2026-12-28T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 07:05 IST 31 Dec. Feeds 15:22 IST, 75/75 ok. add_repo not used; existing clone pulled. Published 4: SCR 2026 – 21.9 cr passengers, Rs 5,065 cr (Telangana Today), Ramagundam public-drinking ban Jan 1–Feb 1 (Siasat), Gorrekunta fish-waste organic manure pilot (Andhra Jyothy), Vijayawada CP New Year cyber-link warning (Andhra Jyothy); all routine, single source. Duplicates: AP schools Jan 1 optional (30 Dec card), Russia-Ukraine 350 POW swap (happened 30 Dec, before lookback). Skipped: land resurvey phase 2 Feb 1 (Siasat not found in search; Deccan Chronicle 5 Dec says Jan 1 – conflict), Kashmir avalanche toll update 28 dead (only ETV Bharat, not verified), bank holidays Jan 2027 (Hans India page not found). build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T15:35:00+05:30/2026-12-31T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 6,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 07:35 IST 31 Dec. Feeds 15:49 IST, 75/77 ok. add_repo not available; existing clone pulled. Published 1: Hyderabad three civic bodies 2027 plan Rs 14,500 cr (Telangana Today 16:03). Updated 1 (chg verified): Kashmir avalanche toll 25->28, 63 missing (Kashmir Observer + Kashmir Images/PTI; Open Magazine says ~40 missing - noted on card). Duplicates/old: Harish constable paper (30 Dec), Tank Bund NYE (30 Dec), bakery raids (30 Dec), Uppal ODI tickets (29 Dec), AP tomato/onion procurement (24-30 Dec), Lokesh Rs30 lakh Raptadu girls (22 Dec). Skipped: Meem TV journalist arrest (no 2nd outlet page found), Telangana schools Jan 1 holiday (only 2023 pages found), land resurvey Feb 1 (Jan 1 vs Feb 1 conflict persists). Not opened: bank holidays Jan 2027 (only Goodreturns 29 Dec found), Lambada cabinet berth, ICCC hoax call, AP APP 32 posts, Kailasagiri ropeway, Ponnam 50% target, TG SAFE 154 kg. ThePrint blocked by bot check. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5978,6 +5978,46 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/phase-2-of-telangana-land-resurvey-to-begin-on-jan-1-ponguleti-2011230",
    "d": "2026-12-31",
    "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/three-civic-bodies-one-urban-challenge-hyderabad-looks-beyond-2026-towards-2027",
+   "d": "2026-12-31",
+   "w": "pub"
+  },
+  {
+   "url": "https://kashmirobserver.net/2026/12/31/avalanche-wipes-out-gurez-village-63-missing/",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://thekashmirimages.com/2026/12/31/28-dead-63-missing-in-snow-avalanche-in-gurez/",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://openthemagazine.com/india/gurez-avalanche-28-dead-dozens-missing-as-rescue-operations-battle-extreme-weather-in-kashmir",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/lokesh-sanctions-30-lakh-for-two-rapthadu-schoolgirls-2016557",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/government-steps-in-to-protect-onion-farmers-consumers-1155496",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.goodreturns.in/news/bank-holidays-in-january-2027-bank-employees-to-get-18-days-holiday-first-month-new-year-city-wise-1556923.html",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.freepressjournal.in/education/telangana-government-declares-new-years-day-as-school-holiday-issues-guidelines-for-new-years-celebrations",
+   "d": "2026-12-31",
+   "w": "dup"
   }
  ]
 }
