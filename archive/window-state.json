@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T16:35:00+05:30",
+ "cutoff": "2026-12-31T17:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T14:35:00+05:30/2026-12-28T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 06:35 IST 28 Dec. Feeds 14:52 IST, 75/77 ok. add_repo not called; existing clone reset to origin/main. Published 3: TG fire services amendment bill passed (Andhra Jyothy + NewsBytes + NTV + IND Today), BRS/KTR adjournment motion on 2 lakh jobs (Siasat + Telangana Today, claim), Tobacco Board (Amendment) Bill in Lok Sabha (Open Magazine single; ANI not opened). Not found/not opened: RRR North 2.5 years Komatireddy (Hyderabad Mail/Andhraprabha Dec 28 article not in search; only Oct/Nov items), Congress foundation day CM speech, app drivers boycott (Hyderabad Mail). Duplicate: Rushikonda palace (27 Dec card). Skipped: Srinagar airport (other state), Anantapur bar stabbing (HMTV single, sensitive), missing boy 9 days (Siasat single, sensitive). District searches (Karimnagar, Guntur, Siddipet, Nellore) gave no new dated articles. rotate_pics gave tobacco card artv parliament-rajya-sabha. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-28T15:05:00+05:30/2026-12-28T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 08:05 IST 31 Dec. Feeds 16:34 IST, 75/77 ok. add_repo not used; existing clone updated to origin/main. Published 2: Gaddar Cine Awards 2026 on April 7 at HITEX (UNI 16:16), AP 32 Assistant Public Prosecutor posts (Andhra Jyothy 14:32); routine, single source. Duplicates: Hyderabad four drug networks (13:05 card), Kitex to Telangana (30 Dec), Indiramma final bills (08:05 card). Skipped: Centre 175 rural job days (published 24-25 Dec, before lookback), TG/AP Jan 1 optional school holiday (AP card exists; only NewsBytes tl;dr for TG). District searches returned only tag pages. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T16:35:00+05:30/2026-12-31T17:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 08:35 IST 31 Dec. Feeds 16:44 IST, 72/77 ok. add_repo not available; existing clone reset to origin/main. Published 3: Centre fiscal deficit 63.2% Apr-Nov (Business Standard/PTI + Business Recorder/Reuters), Rangareddy 34 revenue officials transferred (Disha Daily; page shows 11:08 and 16:38 IST, both in window), President removes Haryana Governor Ashim Kumar Ghosh, Kataria additional charge (NTV + V6). Duplicate: JNU Andhra student (30 Dec card). Skipped: Nandyal council TDP-YSRCP clash over Hitachi tender (party politics, single source HMTV), Aadhaar free email update ends Dec 31 (Zee page 28 Dec, before lookback; India TV page refused), Tirupati Annamedu highway accident (no 31 Dec article found; search gave May/June accidents). Not searched/opened: Hyderabad Metro 2027 (The Hindu only via aggregators), Andhra stone tools (ThePrint blocked). build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -6041,6 +6041,36 @@
   },
   {
    "url": "https://www.newsbytesapp.com/news/india/andhra-pradesh-telangana-schools-get-optional-january-1-holiday/tldr",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.business-standard.com/economy/news/fiscal-deficit-stands-at-10-71-trn-in-april-november-63-2-of-fy27-target-126123100675_1.html",
+   "d": "2026-12-31",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.dishadaily.com/telugunews/mass-transfers-of-tahsildars-in-ranga-reddy-district-612198",
+   "d": "2026-12-31",
+   "w": "pub"
+  },
+  {
+   "url": "https://ntvtelugu.com/national-news/haryana-governor-ashim-kumar-ghosh-removed-gulab-chand-kataria-gets-additional-charge-1050745.html",
+   "d": "2026-12-31",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/andhrapradesh/nandyal-municipal-council-first-meeting-tdp-ysrcp-clash-hitachi-tender-row-233172",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://english.zeenews.com/business/article-uidai-to-end-free-aadhaar-email-update-facility-on-december-31-3166083",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.indiatvnews.com/technology/news/free-aadhaar-update-ends-today-change-your-registered-email-id-without-paying-a-single-penny-2026-12-31-1063280",
    "d": "2026-12-31",
    "w": "skip"
   }
