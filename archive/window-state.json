@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T05:05:00+05:30",
+ "cutoff": "2026-12-31T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T20:35:00+05:30/2026-12-27T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 0,
-   "late": 0,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 9,
-   "review": 0,
-   "gaps": "Lookback from 12:35 IST 27 Dec. Feeds 20:43 IST, 75/77 ok. add_repo not loaded; existing clone reset to origin/main. No new card. 1 update recorded: Meghalaya coal mine blast card (25 Dec, id 163twif) toll 8 -> 10 per Assam Police (ETV Bharat/PTI, Millennium Post, Pioneer). Single source (sensitive): Medicover name removed from Hyderabad fertility centres + BRS claims (Telangana Today and Namasthe Telangana, same group). Old: AP temple security statement by Anitha (HMTV 11:33, TeluguPost 12:24), Hyderabad New Year rules (Dec 18/26), Shivraj Rs 401 cr TG roads (Dec 25), NEET PG 20,000 vacant seats (Dec 25), AP blood centre violations (Dec 22), Kishan Reddy Sabarimala letter (2023 page). Duplicates: Palnadu Nipah negative, Karuna Kumari Bal Puraskar, Polavaram students drown, Hyderabad crime report. Hasina Kolkata arrival unconfirmed (AL leader claim only) - no update. India vs SL 3rd T20I in progress. District searches returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-27T21:05:00+05:30/2026-12-27T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "No 23:35 run state, window from 23:05 cutoff (night run). Lookback from 15:05 IST. Feeds 04:28 IST, 74/75 ok. add_repo not available; existing clone fetched. Published 7: Delimitation Commission formed (IANS/Hawk + Siasat + NationPress), TG Rs 30,000 cr drought package/Praja Balam (DC + Siasat/PTI), AP toor dal Rs 100 ration launch Sri Sathya Sai (Hans + DC + Munsif), AP 4 MSME councils (NewsBytes, single), HYDRAA 2026 report 2,753 acres (Siasat, single), Cuba president vows no surrender (Korea Times/AFP + Euronews + Irish Examiner, claim), second 48-hour Russia-Ukraine ceasefire (TAFS + Cyprus Inform). Skipped: Shailima HC orders (sensitive, only DC page opened), Sri Sathya Sai crime 35% drop (published 29 Dec, before lookback), Tirupati crime 18% (Hindu page not found). Duplicate: Kitex/PV daughter/IPS promotions already carded. noart set on delimitation, Cuba, Ukraine (auto pictures not exact). build_previews touched index.html/lang pages/sitemap.xml and deleted 99 old cards; discarded. 8 district searches returned only tag/older pages."
+  },
+  {
+   "window": "2026-12-31T05:05:00+05:30/2026-12-31T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Lookback from 21:05 IST 30 Dec. Feeds 05:18 IST, 75/75 ok. add_repo not available; existing clone pulled. Published 1: Nagarkurnool SP New Year drunk-driving checks (Hans India, single). Duplicates: Hyderabad NYE Tank Bund traffic curbs, AP bars till 1 am (both already carded). Not eligible (published before lookback): AP 37 IAS/19 IPS promotions (28 Dec), Bank of India Rs 5.22 cr fraud (30 Dec afternoon), Parliament session end (30 Dec 18:19), Nipah quarantine (24-27 Dec), Pinaka test (29 Dec), Houthi claims (already in Saudi tanker card). Skipped sensitive Shailima HC plea (accused named). 8 district searches returned only tag/older pages. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5263,6 +5263,21 @@
    "url": "https://www.thehansindia.com/news/cities/anantapur/overall-crime-drops-3525-in-sri-sathya-sai-dist-in-2026-1157034",
    "d": "2026-12-31",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/celebrate-new-year-peacefully-sp-appeals-to-people-1157733",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/police-impose-traffic-curbs-in-hyderabad-1157694",
+   "d": "2026-12-31",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/andhra-pradesh-relaxes-liquor-sale-timings-for-new-year-celebrations-articleshow-vsbcsbz",
+   "d": "2026-12-31",
+   "w": "duplicate"
   }
  ]
 }
