@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T17:35:00+05:30",
+ "cutoff": "2026-12-31T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T15:35:00+05:30/2026-12-28T16:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 6,
-   "late": 1,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 07:35 IST. Feeds 15:46 IST, 75/77 ok. add_repo not available; existing clone reset to origin/main. Published 6: Kishan Reddy Singareni dues (DC/PTI + Namasthe, claim), Sajjanar New Year influencer warning (Siasat + V6), Gajwel manja injury (DC + Siasat), Khairatabad candidate by Sankranti (AJ + NTV + Oneindia; outlets differ on chair-post dates), CERT-In Apple alert (IANS single), Saicic wins Serbia (Euronews + AP). Skipped as old: Medak police 2026 report (26 Dec), Singur water (23 Dec), Bhavani deeksha VMC (27 Dec); village-for-sale is Maharashtra repeat. Not done: Hasina card update with 7 killed (Reuters via TimesLive, no tz) and Nalgonda Mala roster rally (single, caste-sensitive). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-28T16:05:00+05:30/2026-12-28T16:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Lookback from 09:05 IST 31 Dec. Feeds 17:33 IST, 77/77 ok. add_repo not available; existing clone updated to origin/main. Published 5: AP Anganwadi workers renamed teachers (Disha+HMTV+Vaartha+AP7AM), TG BC Commission seeks action on Finance Secy Sultania (NewsMeter 17:31, single; TOI not opened), Adilabad Rs300 cr works (HMTV+Mana Telangana; MLA claim), Charminar temple-video reporter arrest (Telangana Today+TNM+Clarion; sensitive, accused not named), Kiribati first into 2027 (Daily Jagran, single). Skipped: Karimnagar ICDS bribe verdict and Vizag popcorn airway case (no article page found by search), Andhra sniffer dog Dolly (only Inshorts/foreign-language pages found), Nipah 2 discharged (single outlet Siasat). build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T17:35:00+05:30/2026-12-31T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 09:35 IST 31 Dec. Feeds 17:46 IST, 74/77 ok. add_repo not available; existing clone used. Published 2: UIDAI free Aadhaar email update extended to 31 Dec 2027 (PIB 17:17 + Tribune/ANI + India.com, official), 2026 India's warmest year since 1901 (Metrovaartha 12:12, IMD, single; ThePrint blocked). Duplicates: Visakha Utsav (29 Dec card), train timings Jan 1 (29 Dec card). Skipped: Vijayawada Book Festival and East Godavari crime report (only pages from 30 Dec, before lookback), Telangana EV tax waiver (pages 29 Dec, before lookback), Russia-Ukraine swap (no 31 Dec article opened; search gave 2024/29 Dec pages). Not opened (no article page found by search): Wanaparthy Police Act sec 30, Wanaparthy Rs25,000 Good Samaritan reward, Srikakulam crime down 16%, Vizag popcorn airway, Nipah 2 discharged. Kashmir avalanche: Reuters says ~60 feared dead vs card's 28 confirmed - not updated (feared, not confirmed). build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -4708,6 +4708,56 @@
    "url": "https://inshorts.com/en/news/andhra-police-honour-sniffer-dog--dolly--for-11-years-of-service-1798708991146",
    "d": "2026-12-31",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357751&reg=48&lang=2",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://english.metrovaartha.com/life/nature/2026-warmest-year-for-india-since-1901-imd",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/vijayawada-book-festival-from-jan-1-1157379",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/rajahmundry/east-godavari-dist-registeres-88-decline-in-crime-cases-1157367",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://telanganatoday.com/telangana-extends-100pc-road-tax-exemption-for-evs-until-december-2027",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire.amp",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVU94UTdVWWJQZGxOMmNTV0hLU19CVWpLa3JOVmhmYVFQRmRPQ0c5dzYxSVlmajRXMVlxc0FXdFBsQnE4akZqVXNjTkR6OGNDQy11TkZCSHdYckprWm9IZVhTZDJEd1c0dWxGTlNTeE5RYmRqdVN0SUMydEVheWFZem9ZN1pzWkpMWG9lVlJmNTBwb0FXWE82NGxDTUl6R0p2dFFUY2Z1N0xPTkZodTVkT3NsaXNnYXh4SHMwMEk2eGHSAcYBQVVfeXFMUEtGT2NVZXp3M21aR2p2NFZEZTZuNDFwVldFamxLMFRZZGtFS2JtRGNjMXB3aTkwaUxzbzVzaFhpNTZVbFk1Z3d3N3RFdXlYeXBiMWxWZE9Jay1QY3FFbmowOXljZFdpS1QxM0h2c1cwakZlcDQ4V0VZWjltYk41WEdSdGM0R3hPOGFpUzFaQ19TQ3V3OXpIb2c5NHV5dXVyQ3FFb3hEZlQzWTRfTFRESkdmNlQ0bEhSQmtBVG1vRThYRTlXanhn?oc=5",
+   "d": "2026-12-31",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDhXRjZjR2NXOE1zTXBCUlhNTDNQdWY0OHdRdmd1X093SHRMT3c2SHBVRU0tQ3FBQkVZMV9XOGVKclU2RVdBcVVTT01nRDh5Vm9FSlc5ZHFNQzg3UHRCdXl4UHpueHBsTEkwSGJOOENmYmN4Zm5YMFlBekh4MGc5ZWR1dGtKNWhlNjgzMVRSbzJHT2k2N0FOUFYxYlo4ekJFZVRFQWNqYk9taHBNQ2gzc2JzLVAtZWEx0gG-AUFVX3lxTE9BMml4V2dkcXpLbGxielVLMFVLei12VEg0RmwwZUZRT1N3cVZCenlXcU56ZHRONXR0NjUwdzZWNm51akwxbS15b3lmZVlRNlgtYXprTF92R0s0N19mTUI5Zk42NExCMWlxdjBJczJPWDVYUnNJeUhKN2FlMWtMa1hmb25uV1FIM0tUR2Zwdk9lYW5xSzNHRENhNXZSTUxPa1NzZUxlbnFVNzN5VVU5VXJpcUFqaHU0dkViYWJNNUE?oc=5",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeV9NNFhQUFZ4UDZKaDI4R2M2YWZwRWpJYlNJdTBvYmNwR1RpVnZQeC0tVjRwMmtQZi1DeFdKLUVFV2hvS0hhM29HUXhzZlI4YUNSWl93MTR6WmZfOGRXVXp3blhYV1daYXRYYy1BTzNPc3J5SEoyVGFRTUdMTmRnc2Nrc0UwVktCRjc3cGZWX3lQV2k0aHV1NmlzNkVFdTk1bG91Y2VXaWpHNktFZ0RJREpR?oc=5",
+   "d": "2026-12-31",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZW5mSlRjbTBHMDhlUFVvemNXLWZpVmlkbzduMHprcHRVemJfelZZaENpQzBBVlVfb1FBdlRaclc3R1BuUmZyZmszNWFlaHA2ZkVFWTNQekpLY2FvdjUzdWxRTGpzZ09jTHdSclNDMVVkR3ZJU3FjbWNQay02NkRNQ2ZkOEt4VEVnYm1tVmR1UGxRUHZjYWxSTkxyQlhHTllDWHVUX1NPX2xGTjJBNlJYbzBueEtNcFpuSXprVGNDZHBqQWVoVk56RDFWVkR4cmxJMmxEdEl0X3FDOGhvNTdjbU5xU3NXT2ZoellxaWVTQ0U0a19hRjlSNmFxcjlzMDJCVHJZT1dEaGdVa3ZzTDN3aG8yWQ?oc=5",
+   "d": "2026-12-31",
+   "w": "duplicate"
   }
  ]
 }
