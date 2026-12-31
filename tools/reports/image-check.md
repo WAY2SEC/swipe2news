@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-31.json
 
-**172 error(s), 5 warning(s)**
+**172 error(s), 4 warning(s)**
 
 ## Errors
 
@@ -181,7 +181,6 @@ Files: news.json, archive/2026-12-31.json
 
 ## Warnings
 
-- 30.12.2026: e/telangana-assembly used 2× (no similar picture left in the library – consider adding one)
 - 30.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 30.12.2026: e/food-manufacturing used 2× (no similar picture left in the library – consider adding one)
 - 30.12.2026: e/scientific-research used 2× (no similar picture left in the library – consider adding one)
