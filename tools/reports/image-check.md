@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2026-12-31.json
 
-**172 error(s), 6 warning(s)**
+**172 error(s), 7 warning(s)**
 
 ## Errors
 
@@ -181,6 +181,7 @@ Files: news.json, archive/2026-12-31.json
 
 ## Warnings
 
+- 31.12.2026: e/entrance-exam-preparation used 2× (no similar picture left in the library – consider adding one)
 - 31.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 31.12.2026: e/rice-farmers used 2× (no similar picture left in the library – consider adding one)
 - 31.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
