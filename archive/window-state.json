@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T19:35:00+05:30",
+ "cutoff": "2026-12-31T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T17:35:00+05:30/2026-12-28T18:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 09:35 IST. Feeds 17:43 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 4: AP crop-loss aid review 15.29 lakh farmers (NTV + HMTV), Sri Sathya Sai cybercrime +70% (The Hindu), Hyderabad road deaths fall in 4 commissionerates (Telangana Today), Tadvai forest newborn rescued (NTV; village names left out). Duplicates: TG MPs meet Modi, water awards. Skipped: constable suicide case follow-up (suicide-sensitive, no dated page opened), 674 loan apps (figures from 23 Dec report), Nipah bulletin (published 27 Dec 22:31, before lookback), Mylardevpally fire (no page found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted; check_news trim touched archive 27 - reverted."
-  },
   {
    "window": "2026-12-28T18:05:00+05:30/2026-12-28T18:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 11:05 IST. Feeds 19:20 IST, 70/75 ok. add_repo not available; existing clone used. Published 2: Ghatkesar/Aushapur cockfight raid, 21 detained (Telangana Today + HMTV, police; organisers not named), Adilabad airport farmers seek Rs75 lakh/acre (Telangana Today, single, claim). Duplicates: AP district court 2,060 posts (31 Dec card), Toopran two girls (31 Dec card), TG road safety month/50% target (29 Dec card). Skipped: Siasat road-accident article (March 2026), Outlook LA28 cricket (25 Dec). Not opened: AP Nvidia H100 GPU Rs100/hr (no outlet page found), AP SHRC observation home notices, Sircilla Police Act, Kurnool SP silencer drive, Uttam Suryapet visit, Hyderabad STEM lab. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T19:35:00+05:30/2026-12-31T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 11:35 IST. Feeds 19:46 IST, 72/77 ok. add_repo not available; existing clone used. Typed feed URLs refused by WebFetch (PROVENANCE_REQUIRED); only search-result links opened, each fetch ~5 min. Published 1: ICICI Bank app/net banking outage (The Tech Portal, single; bank says technical issue, not cyber breach). Skipped: Kamareddy phone recovery (DC article 5 Dec), Khammam well deaths (already skipped earlier), AP AWARE app (old). Not opened: TT job mela 50+ companies, Young India Police School April 2027, Adilabad ginning mills halt Jan 1-4, HYDRAA-NIUM stepwells, CCMB young innovators, TG delimitation MPs/MLAs panel, Prajabalam Rs30,000 cr (no outlet page found), Hyderabad CP POCSO order, OU protest-ban HC ruling, TIFR protein study. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -4913,6 +4913,21 @@
    "url": "https://www.outlookindia.com/sports/cricket/la28-olympics-cricket-five-teams-directly-qualify-india",
    "d": "2026-12-31",
    "w": "skip"
+  },
+  {
+   "url": "https://thetechportal.com/2026/12/31/icici-bank-locks-out-customers-as-outage-adds-to-december-cyber-scares-at-major-indian-banks/",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/kamareddy-tops-telangana-in-mobile-phone-recovery-2011159",
+   "d": "2026-12-31",
+   "w": "old"
+  },
+  {
+   "url": "https://www.aninews.in/news/business/icici-bank-confirms-digital-banking-outage-due-to-technical-glitch-rules-out-cyber-breach20261231191303/",
+   "d": "2026-12-31",
+   "w": "dup"
   }
  ]
 }
