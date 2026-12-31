@@ -1,8 +1,8 @@
 # Image policy check
 
-Files: news.json, archive/2026-12-31.json
+Files: news.json, archive/2027-01-01.json
 
-**172 error(s), 7 warning(s)**
+**172 error(s), 3 warning(s)**
 
 ## Errors
 
@@ -181,11 +181,7 @@ Files: news.json, archive/2026-12-31.json
 
 ## Warnings
 
-- 31.12.2026: e/entrance-exam-preparation used 2× (no similar picture left in the library – consider adding one)
 - 31.12.2026: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
 - 31.12.2026: e/rice-farmers used 2× (no similar picture left in the library – consider adding one)
-- 31.12.2026: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
-- 31.12.2026: e/tirumala-queue used 2× (no similar picture left in the library – consider adding one)
-- 31.12.2026: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
 
