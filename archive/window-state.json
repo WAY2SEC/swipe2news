@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T18:35:00+05:30",
+ "cutoff": "2026-12-31T19:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T16:35:00+05:30/2026-12-28T17:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 08:35 IST. Feeds 16:47 IST, 74/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: BRS ED complaint over Medicover sale (Siasat + Asianet/ANI + Namasthe Telangana, claim), Adilabad fertiliser model (The Hindu single). Duplicates of earlier cards: Rushikonda palace (27 Dec), EESL-APEPDCL battery MoU (25 Dec), Trump chip bill (25 Dec), Kuchipudi record (09:35). Skipped: KWDT 71% Krishna share (only a Feb 2025 article found), TG TET hall tickets (no dated 2026 page found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-28T17:05:00+05:30/2026-12-28T17:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 10:05 IST. Feeds 18:15 IST, 73/75 ok. add_repo not available; existing clone used. Published 4: Telangana HC new CJ Tapabrata Chakraborty (Bar and Bench + LawTrend + Verdictum), AP 8 CET dates (Andhra Jyothy + NTV), Governor drug-free Telangana by 2029 (UNI, single), Vijayawada book festival Jan 1-11 (Disha, single; inaugurator differs between sources so left out). Duplicates: Hyderabad bakery checks (30 Dec card), Hyderabad 4 drug networks/18 arrests (31 Dec card), Eluru toor dal Rs100 (31 Dec card). Skipped: Nipah two discharged (Siasat only, single source for health story), Kurnool mishap condolence (feed item is April 2026 news). JNU student case: existing 30 Dec card, no new confirmed development opened. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T18:35:00+05:30/2026-12-31T19:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 1,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 1,
+   "gaps": "Lookback from 10:35 IST. Feeds 18:50 IST, 73/77 ok. add_repo not available; existing clone used. WebFetch very slow (one fetch took 5 min), so few articles opened. Published 2: Singareni 800 MW PPA (NewsMeter, single), Vizag baby popcorn bronchoscopy (TV9 Telugu, single; child not named). Review: SV University hostel food protest (Webdunia shows only updated time). Skipped: bank holidays Jan 2027 (articles from 24/27 Dec), land resurvey phase 2 (Siasat not opened; DC article is 5 Dec). Not opened: Live Law OU protest-ban ruling, Cyberabad poster-free plan, learning licence test, Srikalahasti new rules, Wanaparthy good-samaritan reward, Sircilla road safety month. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -4791,6 +4791,81 @@
   },
   {
    "url": "https://www.thehansindia.com/news/cities/hyderabad/four-drug-networks-busted-in-hyderabad-18-held-1157909",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://newsmeter.in/nation/telangana-signs-800-mw-power-purchase-agreement-for-singarenis-new-thermal-plant-782433",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/visakhapatnam/rare-medical-feat-in-visakhapatnam-doctors-remove-popcorn-from-babys-airway-1992486.html",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.webdunia.com/article/andhra-pradesh-news/what-kind-of-rice-is-this-what-kind-of-meal-is-this-sv-university-female-students-protest-in-tirupati-in-the-middle-of-the-night-126123000038_1.html",
+   "d": "2026-12-31",
+   "w": "review"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/business/check-bank-holidays-in-india-for-january-2027/story",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://freepressjournal.in/business/bank-holidays-in-january-2027-check-complete-city-wise-holiday-calendar-important-dates",
+   "d": "2026-12-31",
+   "w": "skipped"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaVdQYmNpYWlCUlZ3S0hrMWpMMWY2bk14aWpUZXRpSm5Lc2doSGhzT09nd1ZDMGRTM3dZWlIxc3NQSVZtQV9CSHlwQnFkTlRTM1A1ZE9MNWxlZlV0Z3laRmg4ZHlBQkNkNGIwZ1lNOTdrNVZRbXBDTERoR3FsN1dGZUpEZm5haGZ5ZVJmdkVBRnJXSlR2cWlaMExZWGZENlR1YVc3OW0yMlc2enp4d0UxbHk4a2JmZ3o50gG-AUFVX3lxTE8wYk9ZcFpoOWxfR1VJVS1aakJfQU5jd25GVjFpclNQUDVNVFpUY0FTbW9yODFGdUliTGRtZnlvOS1MUHhOTVJkSmZncTJfNk5ZZldhQkNsb2JqR3FhOXQ3VjBFU1NFVmNqTUs5V1cxbU5neDFSOGpIVDNoS19mclNSbWkyeTJSSjFlMmpYTWpoWXhRNl9pOURRMktaZWh3OFd5TXVTNWU2ZDJMY1Q4VU1CWlJPQk00QUs0aXF4REE?oc=5",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQYmpEZ0ItREpSM2kwTWZCSUtyY1NGOXNYRUtrZ1EyNVZUaWFrSjlHUnRLek9paFhnUV9sU2xjNmdSZFBHSmlzaTJjbG45VWpLU18tZnNFcVdMZlFtVFg0ZG5TTG44LUNHeTBpNDM1SUMzZ1UtNGs0Z05QdU1LSi1icGNLaUlkeHJETGNCSUJITlcybnVlSi0zc0hVWnVnMWkzeEFLcm1zZVdHOEk1Y3pLZFBKN0RNck03SVVwWHd5c3I1cTdNanY2bWhSR1BnUWhBZ3UyeDAyMkdlXy1VdHpWaEt6S3pORzVrZFM5em9YUTN2Sk1ZVEZQNHY2NW9OSk5sYVg3eTNuUk9kVVZNNWduMUZRdzc2ay10SW9OWDRZQ2gxQdIBqgJBVV95cUxNZnZlSGlkNmdJOHlURWplaTIzNmlDNHNMZE84Mm0zWnZMLTdrUWsyQm1rVnRUZ3Z4LVNLSDNMZ1Q0cW9VR25TaC1fVFlNYjJYdVdEWGpfUXhXcENBelVuTkU5UXBiZnRuRDFuVEJPZlR4V09mY1lQSkVZOXZGUGRSVk81c3BHcHJYaGxrYUc4U0dxbTFadV9DNFlEUGZTblZJSG1WV3NXUEdpSTRuZHNZYm5nZnliaGVKWTgzUEh5dElrNVBTLWJxNHg2MlpUaFhiSHhfTDdjdXZibUhRWU1CeDk2MXB0cU50ZlhFby12SmM1djc4bEtaZVhwSmNIOHlMMlZ0MVpla011OFF1XzhvS29abXB0ZEkzSEx0OFMtMHpvVWoyMUJCcHF3?oc=5",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jN1VKc3hSbU9SMnctZml4SE1oMVpnd0MwUkRFWFFwLWVDZFZrMW9FVXNKNllkMi02LUdSeklSaEFhNE5kOGVDd0VXNHZHcWlBc3BvUnVR?oc=5",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd1MtZnFpMUpvOFhiQW5HVTJFX3gyQlQzZzRDbEYzOWRJWDh5VEdUQWcxNXBIYXREYWo2UzhUTWxnZk9DQklZbWlud2FLX19mcGE3SU15X2FUNlpGNjB0RzlFa0s1eXNGX3NVMHpZZVFYQWFMX2VwbEVtVW42a1dNRWFOekgwVEw2WUM4QjNzUTN1UjJtRVJ3RWNvN0xVZHRrOFR6YnVIdWsyUUQwMjBDVFdfb1lhMGF0NHRlTVA5c2pRZ0lRSzdFMU41RE9rSFZ5M0FlV3U3cmJwbkMzMWtrTE91MUtoaDNPNmFXUXJIWmPSAfYBQVVfeXFMTm16YTNjNVVIRnluWFBlTzJWWFktMlE4Z1drNGp0blphZ3F5SURkWHFrbnhWM2xTOGVqcUlMaVlGR19GUjJCWEx2RkZpSWNZLUFRbzduc2tNNVU0UEZ4dU81M05MNXhsWGRhWjV0LVU1QWtOWjhaSW9KdVpwbFY4SkhxbXVjbW5BVTVXd1BES19XcUNYOWNQWF9jajFHNUNPM2ZiakNnMEFCUzZidW5Ya001ZkJHbWY4VEFPRTJtZndVM0NKM1NHNXc5YUVsRDRGbms4NUQxbl83b1ZBaWw4QXVBazdUQV95ZEkteVJUX0VWS0VTVUxR?oc=5",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbi1FLUhqd3p3VFo1R1dBNzRDTDI1dk5YaGNySnhTYmQ2RXp1MU9fZ1ZQTVZ0QXN6TjltWGtrUk02UmdMQXg1SHJtaTFiOEFwNHA1Nk5vcnIzTlZWWVJJMGJVQXEtaXc0X1pIN2czMkR3UXdKN2JjY2V4M0FtNGFzRHhSeXg5Z0xVMGtHNlRCanpseUN4cDJKXzdENzN5TGJyOGFINHFIN3dMYWVvREVFajZjQ21kS3Y1Z1HSAb8BQVVfeXFMUEJWNU9objdiTUxKR2d2THNQY3VOTXVhck5XNzZ3bTh1Q2RrS0FGMTlaWjl6eF9STjNHRklyWTJFR1FmTGdTVHF1X3FhYXNSbGNXR1AtQzdPSDBIMl84RXJJemNmY1VidVIzTXNfaDdOaHBwX0VMSUVydjU3cTkwbjRpaUlvcWxqeHVVLWV5LUVVNFNPLWJwUzF5d1dlUlNoUmQ4NVpZczVnWXZPSG8yYjl3dVpMRjJTTC1jN1FVMzA?oc=5",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOV9QZ0VnZnVSQWNMSUtRWl9WUGRWbXB0R0JmVlM0eU5PSWhPNlR0TWVsYTVTWU10YW1BenBuWTZ4b0NLSkFiT3ZXQ0ZwWjFiZGdYY0hvWDFLa05UUThmejB3dkpzY0kwR2Z4X0tYeU5SVzJTMUVaQVU0aDVoX1FLdmVldEE5TFdqMmZfOHU5YWxBeVNJcVVtMG55d1dFRHFTa2RRN21PTjlFUjdDNWdkS1RCYU03VU5tQmwwZ0h1SVpuR1BSdWxUeHh3SVB6OXpacWdtbERzY0RzX2NxVlFqOEo0UlZYelFaU3dITE9lMDV1amZN0gH6AUFVX3lxTFBWMk5HNW1fNzI1S1B1d1FPX2tWWnNTZVctN0pfTkdTNWxzVWxUQmpQMDJETHlDMlVOS1BYR1RGdU1CVkFiNmVXVFE5bXNNVXBJc1ZYS2VwVDAydm5sMVpNZU91ekowem82Mjc2ejdyQ1lrM013dDcxbGc5cDNUVVpic0M3UWRFZ19ySkZnVGpUN01LWk13VzhKdnZQbXBjQWpOb1BwZDhvWjBQSHFGQzhpWDh1UFRTeThBZ3o0SXFmd3JBNk9maEUxNFFOQnR5YmREdGh3ZjA5R1BmNEQtRjZOejFKV0ZFT3REeUVWMjFNSHBBQk5xTFg5V3c?oc=5",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT1NkQnhsLXhicTdWNVNlY3JZaHk3ancxazNoM0szS2pETUk4ZU1QajlSV0U1QjhraGYxU0w3RU0zb0NYWXpnWFZqM0Nsd01VTFhHbTlQZGdFbVQ1MFByanJfeXRJb001V3hkRzYxWFhTSy1ZR0RBZ08xeUZ0dlJzZ0R3N0toT0VCeEFvX3cyMWtHcDdxV3RhcktXd0kyMmVuLVkwTlRlWXJYelhXc1NoLVZHVVBzNkcySFV0ODJ2Zm5zeTlHYkpJU3ZBX1lJT0N4TUtaMlF2TC1GN2Z3N0hsQTRJcW1oS1Q0Zk1RTTdpSdIB9AFBVV95cUxNYVpITnNKOUtZZFJNYmxHV2hlbENsOEhmRTZGcjE0VG1DVEtXUWpROW5NQ2JqQllRU2tGTlRnRnVnMlU2Q0R2a3VITW5CdElmYkEwZUlEMTF2V1VSZkw4UEZZa2UtOE9aWFZuY1JiTktxZmprUEJFQ0pzdks0cHJYY1JieXBwdldoUWRqUUpQeHBlM1AxaFZxN0N6UzkwVmdGTEpkRi1kVDNudTBrYWVLTDB3LWViaHRjNlUxWXhZNnlBdW5XUVdud3BSQXlNQ0NTaWpGMmNNOXQxUTRJb0s2NldmZFRwVFJRNk1iVHlNdUFCenRm?oc=5",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQd0syZHRrSHhOOGZJTDZoYlZWemZWdm1wZDFGVUFReUNhQnhUbFgyalJwR1NmVTRLMVlXdzhJOFZQN0dBdmNxU1dBRUtDQ3hlZTAyOGt2YkxGWGlsbDlJankzSjZ5TE9WNmtyN2toQ0M2NmJnRldWSllJWmQwaThpVDdpOXV4ejd3VDIweXpMVy1ldlhmekpVZlRiVVdFQUNIRHg3VzMzOWRzRVpUOU1UQU94eldIeFdjNnVvckdIa2M2Sl8zaDdiU0MtWHRxV0FVRmtSZHdRcnplUlpSWFVxNnV3TGVOU2hCMHRYd0p5VjVnMkNGeG9PU0tRcXVoZjdZeTZkTF95NFpja0M0bGtuWmYzYWw?oc=5",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWlyNkVGRTlQN3V3enRXTEVzYTNZalZqd0xvSkI0RlFQYnVETDdTTlBzMm1JRVJZNkZZanBOM0txdHZyQ2Y3UkdRR1BsYjBzRVJjRmtwY2hfc3R3SVV3b1dqTnVVdXp3TmtfdVRqMjZ4eko5QjFBYnVfOUVsd05FZjUtNmszejczTUliSHE0elJ2UlBXSjFnZnQ2dVZMT0NTTkpaVGxfRVV0YVVnVnA4cl9zdjJOUQ?oc=5",
+   "d": "2026-12-31",
+   "w": "dup"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQk1MWmwyNXhMM19xdi1MT3NNSDQzMkNQVlpfSksxYkRkNGdzZXhJNFpyZ0NxRHRZWHZxSU1xQnVnZUVLNlQ0SUlDb0pjLXpxWFhnZXA4YWtfQmpiNFRPWUtSRFhmeFJTb0hTMkRWeHFoU0NtMWlVVnZvd1hQVmZkNGdsREN0V3c3LWVTdTJZLVlCUWZ0M2ZUYlZ3bmQ1VWt5VjJETjA5RklFeXV5WEl4LXUxbTlvaC1jY0xYbVRxbGhQRVkzZThv0gHMAUFVX3lxTFBpVlVtbFl0ZUVZZU5MZUJucE1NUEhlNDVJYVNSdFlzS3UtcXRzTThva1lIeU5XMDRqdXlWWVV3RDhjTGoyd3BKVkt0S2xQLVh4OVRZYUlaQ2s2RENXd1dlQ1A0WXpUS0lCU18zSk40dmRpR2NCWkVINGltT0s5Um5TVy14WmlOamtMN3dPQURvX052WUxwU2YwUjJzZzdOcDlEY0F2dndfU0NxX2pOS3NLYzNjM185VG1idUNHeEh1bHZXVVo5dVpEQ2pZLQ?oc=5",
    "d": "2026-12-31",
    "w": "dup"
   }
