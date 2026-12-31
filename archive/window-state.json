@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T07:05:00+05:30",
+ "cutoff": "2026-12-31T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-27T22:05:00+05:30/2026-12-27T23:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 14:05 IST 27 Dec. START 22:05 (previous cutoff; no 22:35 run seen), END 23:05. Feeds 22:22 IST, 74/75 ok. add_repo not loaded; existing clone used, rebuilt on origin/main (shallow rebase failed). Published 3: India beat SL by 17 runs, 3-0 sweep (Tribune/ANI + FPJ + The Hawk), Godavari 1,000+ prize roosters dead of viral infections (Deccan Chronicle, claim), GHMC head office 2 AEDs (Deccan Chronicle). 1 update recorded: Cameroon Tiakola concert crush toll 9 -> at least 21 dead, 31 injured per presidency (Al Jazeera; Euronews). Single source (sensitive): Erstwhile Nalgonda road deaths rise (DC only). Not opened: Tummala 7 paddy varieties Rs 3,183 cr (The Hindu refused; Matrix News copy only). Skipped: Karimnagar cybercrime losses -11.4% (Hindu page not found), Chill/fog Hyderabad (DC page not found). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-27T23:05:00+05:30/2026-12-28T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "No 06:35 state saved, window from 06:05 cutoff. Lookback from 22:05 IST 30 Dec. Feeds 06:31 IST, 62/77 ok. add_repo not available; existing clone pulled. Published 3: AP Operation Trishul road-death target (Hans + NTV + HMTV), Nellore crime down 32.21% (Hans, single), Snap up to $500m US child-safety settlement (BBC + AppleInsider + TimesLive/Reuters). Not eligible (old article dates despite feed times): NH-167 Cabinet approval (PIB 14 Feb 2026), Guntur chilli Mann Ki Baat (27 Dec), NSO urban consumption (2023-24 survey, Pioneer 30 Dec 19:20), Greece under-15 ban (Oct/Nov law), TGPWU airport boycott (28 Dec). Duplicates: Tirumala 8.55 lakh darshan/Rs 45.9 cr hundi (card 29 Dec), AP organ donations, Hyderabad Metro NYE, NCERT, graduate MLC voters. District searches (Khammam, Kurnool, Warangal, TG/AP general) returned only tag/older pages. build_previews touched index.html/lang pages/sitemap.xml; discarded. check_news trimmed 3 old stories into archive/2026-12-29.json."
+  },
+  {
+   "window": "2026-12-31T07:05:00+05:30/2026-12-31T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 6,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "No 07:35 state saved, window from 07:05 cutoff. Lookback from 23:05 IST 30 Dec. Feeds 07:14 IST, 75/77 ok. add_repo not available; existing clone pulled. Published 6: AP Operation Spider (Andhra Jyothy + HMTV + NTV), Indiramma Rs 22.07 cr final bills (Andhra Jyothy + NewsMeter + 10TV), AP 108 7.72 lakh emergencies (DC, single), Gadwal gurukul rat bites 10 girls (NT + Lokal), Vanasthalipuram MDMA 2 arrested (HMTV, single, police), ISRO 14 launches 2027 (Hans + NewsBytes). Not eligible (published before lookback): AP AWARE quantum platform (DC 29 Dec), Mallannasagar NDSA (DC 28 Dec), Kim nuclear vow (29 Dec). Skipped: Ballari baby trafficking (Karnataka). noart on MDMA and gurukul cards (rotation picked non-matching scenes). District searches (Khammam/Suryapet/Nalgonda, Kurnool/Anantapur/Kadapa) gave only tag/older pages. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5308,6 +5308,46 @@
    "url": "https://www.10tv.in/telugu-news/andhra-pradesh/tirumala-vaikuntha-dwaram-darshan-record-8-58-lakh-devotees-45-9-crore-hundi-ttd-sn-1176775.html",
    "d": "2026-12-31",
    "w": "2026-12-31T07:05:00+05:30"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/eagle-announces-operation-spider-to-eradicate-ganja-trade-in-andhra-pradesh-1590939.html",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-indiramma-housing-scheme-22-crore-released-4415-beneficiaries-final-installment-1590999.html",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/108-ambulances-provide-emergency-medical-services-to-772-lakh-cases-in-ap-2018805",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.ntnews.com/telangana/ten-girl-students-injured-in-rat-bites-at-gurukul-school-in-jogulamba-gadwal-district-2597920",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/hyderabad/mdma-drug-racket-busted-at-bn-reddy-nagar-steel-shop-2-arrested-232895",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/new-delhi/isro-plans-14-launches-in-2027-1157698",
+   "d": "2026-12-31",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-opens-aware-platform-to-start-ups-2018548",
+   "d": "2026-12-31",
+   "w": "old"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/mallannasagar-kondapochammasagar-near-collapse-warns-revanth-2018132",
+   "d": "2026-12-31",
+   "w": "old"
   }
  ]
 }
