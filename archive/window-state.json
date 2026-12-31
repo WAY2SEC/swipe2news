@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2026-12-31T14:35:00+05:30",
+ "cutoff": "2026-12-31T15:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-28T12:35:00+05:30/2026-12-28T13:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 5,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 04:35 IST 28 Dec. Feeds 12:51 IST, 75/77 ok. add_repo not loaded; existing clone reset to origin/main. Published 5: MEA advisory for Indians in Bangladesh (DH/PTI + TBS + Kashmir Observer); Ponnam RTC merger date soon + dues (Vaartha + Disha); AP 12 IPS promotions (HMTV + Disha); Tummala crop insurance in El Nino debate (Andhra Jyothy, single); Hyderabad apartments 2-hour water (Vaartha + NT News, claim). Duplicates: Sircilla Rs 3 cr gold loan (26 Dec card), TG fire services bill (in 4-bills card). Skipped: Cyberabad 271 drunk-driving weekend count (routine repeat), Vizianagaram Rs 200 cr Jala Dhara (The Hindu not opened, aggregator only). Not opened/not tried: Tirumala Rs 37.11 cr hundi (ETV), newborn found alive baby-selling (NewsBytes single, sensitive), Khammam clash (Eenadu only), Assam/Arunachal quakes (DC single), Renigunta signalling, AP school holidays 2027. build_previews touched index.html/en/hi - reverted."
-  },
   {
    "window": "2026-12-28T13:05:00+05:30/2026-12-28T13:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 06:05 IST 31 Dec. Feeds 14:14 IST, 75/77 ok. add_repo not available; existing clone pulled. Published 3: cotton trade halt Jan 1-4 over GST rules, Kesamudram no cotton buying, Atchannaidu assurance (Vaartha + Andhra Jyothy + Oneindia), Nalgonda Kanakadurga Colony burglary 18 tolas + Rs 3 lakh (Disha + NT News + Mana Telangana; sensitive crime, no names), Komuravelli Mallanna kalyanam Jan 3 (HMTV + Vaartha). Duplicates: AP rythu bazar tomato/onion sale (30 Dec card), Hyderabad NYE flyover closures (30 Dec card). Skipped: Meem TV journalist arrest over Bhagyalakshmi temple video (Siasat only found, sensitive - single source), Kailasagiri 1.25-km ropeway (The Hindu page not found, only blogs), Khammam bike-stunt cases (only old pages found). build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2026-12-31T14:35:00+05:30/2026-12-31T15:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 06:35 IST 31 Dec. Feeds 14:45 IST, 73 ok. add_repo not used; existing clone pulled. Published 2: Kawal core transient tiger (Telangana Today), Siddipet groundwater down 4.28 m (Telangana Today). Duplicates: AP DGP 7,119 road deaths (Operation Trishul card), AP Nvidia H100 Rs100/hr (AI Living Labs 30 Dec), Rythu Bharosa Feb 8 (30 Dec). Skipped single source (sensitive): Meem TV journalist arrest over Bhagyalaxmi temple video (Siasat; Millat Times copies Siasat; The Hindu not opened), Khammam woman and son found dead in well (Telangana Today only), police ask X to remove BRS leader posts on egg racket (Siasat only). Not opened (typed URLs refused / no search hit): Varni ATC centre, AP train timings, Hyderabad tanker cost Rs65 cr, Ponnam accident-death target. Trains renumbering (Hans India) published 29 Dec - too old. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5913,6 +5913,41 @@
    "url": "https://www.hmtvlive.com/telugu-news/siddipet/komuravelli-mallanna-kalyanam-on-jan-3-arrangements-underway-233044",
    "d": "2026-12-31",
    "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/transient-tiger-continues-to-wander-in-kawal-s-core",
+   "d": "2026-12-31",
+   "w": "pub"
+  },
+  {
+   "url": "https://telanganatoday.com/siddipet-groundwater-level-drops-4-28-metres-in-a-year-raises-concern-over-yasangi-crops",
+   "d": "2026-12-31",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.siasat.com/meem-tv-scribe-arrested-over-video-on-bhagyalaxmi-temple-near-charminar-3611059/",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://millattimes.com/meem-tv-journalist-habeeb-omer-arrested-over-video-on-bhagyalaxmi-temple-near-charminar/",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://telanganatoday.com/khammam-woman-and-five-year-old-son-found-dead-in-well-two-children-survive",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.siasat.com/police-asks-x-to-remove-brs-leaders-posts-on-egg-donation-racket-3611034/",
+   "d": "2026-12-31",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/four-superfast-trains-will-operate-as-non-superfast-from-jan-1-1157012",
+   "d": "2026-12-31",
+   "w": "skip"
   }
  ]
 }
