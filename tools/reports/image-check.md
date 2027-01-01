@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2027-01-01.json
 
-**172 error(s), 9 warning(s)**
+**172 error(s), 10 warning(s)**
 
 ## Errors
 
@@ -181,8 +181,9 @@ Files: news.json, archive/2027-01-01.json
 
 ## Warnings
 
+- 01.01.2027: e/recruitment-notification used 2× (no similar picture left in the library – consider adding one)
+- 01.01.2027: e/prajavani-grievance used 3× (no similar picture left in the library – consider adding one)
 - 01.01.2027: e/digital-citizen-service-centre used 2× (no similar picture left in the library – consider adding one)
-- 01.01.2027: e/prajavani-grievance used 2× (no similar picture left in the library – consider adding one)
 - 01.01.2027: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
 - 01.01.2027: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - 01.01.2027: e/alcohol-and-addiction-counselling used 2× (no similar picture left in the library – consider adding one)
