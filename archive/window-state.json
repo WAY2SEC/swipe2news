@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-01T16:35:00+05:30",
+ "cutoff": "2027-01-01T17:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T14:35:00+05:30/2026-12-29T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 5,
-   "review": 0,
-   "gaps": "Lookback from 06:35 IST. Feeds 14:45 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 1: AP crime down 11.2% (DGP annual report; ETV Bharat 13:32 + NTV 13:20). Not opened (search returned only older pages): AP tur dal Rs 100 (ABP Desam 11:12; original DC 26 Dec), Talliki Vandanam Rs 6,000 quarterly (TV9), Khammam 1,136 kg ganja burnt (HMTV), Hyderabad tahsildar shuffle (Siasat), AP kharif foodgrain fall (ChiniMandi). First push conflicted with a concurrent owner story; re-applied on origin/main. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-29T15:05:00+05:30/2026-12-29T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 08:05 IST 1 Jan. Feeds 16:19 IST, 75/75 ok. Existing clone used (add_repo not available). Published 5: Gambhiraopet (Sircilla) two-bike crash, 2 youths dead (HMTV + Lokal; no names; feed had grouped it with the Nandyal crash), Mulugu 8-year-old tribal boy missing since Dec 19, search + treasure-digging angle (Siasat + DC; no names/village), Hyderabad man drowns at Carrum beach Melbourne (Siasat + DC + Republic; no name), Sports Ministry suspends BFI and IGU (DH + Federal/PTI), Bangladesh PM New Year re-set message to Modi (TBS + Daily Sun + KhanList/HT). Skipped: Raul Castro remarks (only Euronews/Yahoo opened; France24 robots, BBC permission) - single source; commercial LPG hike (search returned only Jan 2026 pages). Duplicates/covered: India-Pak prisoner lists, SCR timetable, Kashmir avalanche (31 Dec card). Not opened: The Hindu Mulugu (permission), BBC Castro. Left for next run: Toopran sisters reunited (possible update of 31 Dec card), DGP CV Anand 2027 priorities, GHMC H-CITI, Maruti supplier fire, Hyderabad petrol-theft bike fire. build_previews: 0 new card pictures; index/lang pages/sitemap discarded."
+  },
+  {
+   "window": "2027-01-01T16:35:00+05:30/2027-01-01T17:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 10,
+   "published": 8,
+   "late": 6,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 08:35 IST 1 Jan. Feeds 16:54 IST, 75/77 ok. Existing clone used (add_repo not loaded). Published 8: Praja Balam first GO with Jan 17-Jun 12 village meetings (UNI + The Hindu via KhanList; new stage of 31 Dec Rs30,000 cr card, which is no longer in news.json), Toopran sisters reunited with mother (DC + Siasat; minors, no names/villages), Vengal Rao Nagar petrol-theft fire 3 bikes (Siasat, single), Hanumakonda breathalyser false 78 reading (Siasat, single), AP New Year liquor Rs270 cr (Hans + DC), Hyderabad morning haze till Jan 5 (Siasat + Hyderabad Mail, forecast), DGP CV Anand 2027 priorities (UNI + INDToday), Saudi team to visit Kuno Jan 18 (DH/Tribune PTI). Skipped: Rozgar Mela 71,000 letters (all opened pages dated 30 Dec, before lookback; The Hindu Vizag page not opened), JNU student body at Tirupati (same case as 30 Dec card, no new fact). Duplicates: Turkey bus crash, Shailima lookout, India-Pak prisoners. Not opened: direct The Hindu/Siasat feed URLs (fetch permission) - Siasat reached via search. build_previews: 0 new pictures; index/lang pages/sitemap discarded. rotate_pics re-saved 10 pictures."
   }
  ],
  "seen": [
@@ -5983,6 +5983,86 @@
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVWhTNFBJLVA2T1o1R3h3TWVVYzFURGtTODdFeVJwWUdlcmdCQ1N6OGlVR2NsYjVZaURfZHdBTURpR0JMRDYwY0lJR2ZiZExRQjN2UEJBLXBlU016N0NJOWlla1cxVFRwYVZUeEE4RWhyUk1sc0pvT0djbUFWVWNNc1Fha3Eyb0Rzajcyd2JodGpiRm1lNmtfZ00xV2xaSG5MVnN6X0FUb2lCZDA2RzZpOUIyeUhydmczWWJzbEpzdDFOakZNd0tvTEdOalJhYkJaQ3g3WGpPaGktcWJKWUc0UWFSbEdoWEVkejZ6aWNNaVl6ckU1d1HSAfsBQVVfeXFMUHVVRVFDSmZmTFpUNFd5WVBTQzZYN3VsSktZT1RWam5HSmZ3RVB4U1h0NjZodzJtaDNQdnM3c3NzVEZKMGFrVjJFU05FS0oxSG5IRXQtVWYzVk02ZU5MX0htaVY5RW8wNU5obW1heUdpR2o0RmJmMV9JNjFGZXExX0dmcTJfYjRZaVZWb1d3Qi1NTkF5V1hPZHd4TlRMTzJkRWNwOW5BVDUwLUcwOWw4UFRqOFRZNWJ6bEhZUmhwMEJnRjBNeUV2bm1ISE9adkwtd1dSbVZkSFZOTmlCbHlRTFhZV2JMY2JsZDJ1d25xWDBGaXlnUmZlSE5uZVk?oc=5",
    "d": "2027-01-01",
    "w": "2027-01-01T16:35"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/admin-telangana-praja-balam/296265",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-govts-praja-balam-aimed-to-mitigate-drought-impact-drive-across-all-villages-from-january-17-to-june-12/article71879907.ece",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/medak-mother-reunites-with-daughters-left-at-toopran-temple-at-bala-sadan-2019100",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/sisters-left-at-toopran-temple-reunited-with-mother-in-medak-3611610/",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/three-motorcycles-gutted-during-petrol-theft-bid-in-hyderabad-3611678/",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/breathalyser-goof-up-man-who-didnt-drink-clocks-78-reading-3611767/",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/andhra-pradesh/new-year-liquor-sales-touch-rs-270-crore-in-ap-1158377",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-records-rs-270-crore-liquor-sales-on-new-years-eve-2019145",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/imd-forecasts-haze-in-hyderabad-warm-nights-likely-to-continue-3611584/",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://hyderabadmail.com/hyderabad-weather-today-january-1-2027/",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.uniindia.com/south-india/security-telangana-dgp-01ms15/296094",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://indtoday.com/telangana-dgp-makes-law-and-order-top-priority-in-2027/",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/madhya-pradesh/saudi-arabia-delegation-to-visit-kuno-to-study-indias-cheetah-success-story-4274179",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/india/saudi-delegation-to-visit-kuno-to-study-indias-cheetah-success-story",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/visakhapatnam-region-to-get-675-crore-in-job-incentives-at-rozgar-mela-on-january-2/article71877005.ece",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.devdiscourse.com/article/headlines/4027056-pm-modi-to-distribute-71000-appointment-letters-at-21st-rozgar-mela-on-jan-2",
+   "d": "2027-01-01",
+   "w": "skipped"
   }
  ]
 }
