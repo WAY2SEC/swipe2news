@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-01T10:05:00+05:30",
+ "cutoff": "2027-01-01T10:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T08:05:00+05:30/2026-12-29T08:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 4,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 00:05 IST 29 Dec. Feeds 08:13 IST, 76/77 ok. add_repo not available; existing clone reset to origin/main. Published 4: Brazil/Canada/Mexico Cuba restraint call (Tribune ANI + France24/AFP), Ponnam Book Fair permanent building (Hans + HMTV), Hyderabad 110 MGD water gap plan in Council (DC + Pioneer, late-found via V6 08:05), Gaganyaan G1 orbital module tests (ISRO official, late-found via Indian Express 05:20). Duplicates: Kurnool cricketers crash, water awards, fire safety bill (all 28 Dec cards). Skipped old: TG 10 lakh acres paddy shift (21-25 Dec), SC AP civic polls list (News On AIR, Oct 2026). Not opened/found: Komuravelli Mallanna ticket cancel (Eenadu/Telugu Post), UNSC Cuba meeting (single source). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-29T08:35:00+05:30/2026-12-29T09:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 1,
    "gaps": "Lookback from 01:35 IST 1 Jan. Feeds 09:43 IST, 77/77 ok. add_repo not available; existing clone used. Published 1: Macron farewell New Year address (Hans India AP/PTI + PBS AP copy, vs single). Review: Saudi-led coalition intercepts Houthi missile/drones (Gulf News + AA read, but only 'last updated'/date-only times; not published). Skipped old: Chalimeda 15th-c inscription (DC 31 Dec 22:15, before lookback; NIE 09:19 copy not found), Adilabad snakes release (DC/ap7am 27 Dec), Hyderabad 2,731 drunk-driving cases pages (1 Jan 2026, last year), Chimakurthi quarry probe (NIE page not found; card of 29 Dec not updated), AP ICET/Kondaveedu/Undrajavaram/TG accident deaths/registrations (no search hit). build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2027-01-01T10:05:00+05:30/2027-01-01T10:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 6,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 8,
+   "review": 0,
+   "gaps": "Lookback from 02:05 IST 1 Jan. Feeds 10:11 IST, 75/77 ok. add_repo not available; existing clone used. Published 6: HYDRAA-NIUM 140 stepwells (Andhra Jyothy+V6), Hyderabad stormwater drain plan Rs34.50cr (V6), TG registration revenue +Rs2,302cr (NewsBytes Telugu), Medak child engagement stopped (V6, no names), Warangal Kakatiya stepwells plan (V6), Marripally 8 guntas land gift (V6). Single source (sensitive, not published): Telangana HC orders Sadguru CFO release (NewsMeter only). Skipped old (before lookback): ACP bail in constable death case (DC 31 Dec 21:20), APSCHE CET schedule (DC 31 Dec 21:12, Hans 00:57), Nalgonda 18-tola theft (Disha 31 Dec 12:51), Russia-Ukraine 700 POW swap (Reuters 31 Dec; ABC copy 04:10), Road Safety Month (29 Dec). Not opened: Eenadu pages (robots), NIE TG accident deaths, Hyderabad Mail liquor sales, TOI AP 94 weather deaths (no search hit). build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5351,6 +5351,71 @@
   },
   {
    "url": "https://www.ap7am.com/en/117427/2731-drunk-driving-cases-booked-in-greater-hyderabad",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2027/telangana/hyderabad/hyderabad-140-stepwells-restoration-hydraa-1591296.html",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/hydra-begins-restoration-of-140-historic-stepwells-in-hyderabad",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-sanctions-rs-3450-crore-for-hyderabad-stormwater-drain-master-plan-across-3-municipal-corporations",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://telugu.newsbytesapp.com/news/india/telangana-property-registrations-generate-rs-2-302-crore-extra-revenue/story",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/medak-district-officials-stop-minor-girls-engagement-to-prevent-child-marriage",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/government-takes-steps-to-restore-stepwells-in-warangal",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/a-sons-noble-gesture-donating-8-guntas-of-land-for-his-fathers-native-village",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/why-was-sadguru-cfo-ashish-arrested-despite-court-protection-telangana-hc-pulls-up-police-782444",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/apsche-announces-cet-schedule-for-2027-28-1158042",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/apsche-announces-schedule-for-eight-entrance-tests-2018965",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.v6velugu.com/nalgonda-district-thieves-steal-rs-3-lakh-cash-and-18-tulas-of-gold-jewellery",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://dailypioneer.com/india/telangana-to-observe-road-safety-month-from-1-january-as-indias-road-deaths-hit-a-record-185-lakh",
    "d": "2027-01-01",
    "w": "skipped"
   }
