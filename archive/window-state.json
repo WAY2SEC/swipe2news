@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-01T10:35:00+05:30",
+ "cutoff": "2027-01-01T11:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T08:35:00+05:30/2026-12-29T09:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 00:35 IST 29 Dec. Feeds 08:43 IST, 75/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: TG Assembly 5 bills today (Andhra Jyothy 04:55, single, routine), Machil avalanche 4 soldiers (Kashmir Images + Goa Chronicle + India Blooms; toll 16 vs 18 noted). Skipped old: AP disabled 100% subsidy vehicles (10TV 24 Dec, Prabha 22 Dec), Siasat SIR speaking orders (3 Nov). Not opened: The Hindu Telangana SIR speaking orders (fetch permission not granted). Not reached for time: many single-source district items (Sakshi/Eenadu/Disha) stay uncovered for next run. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-29T09:05:00+05:30/2026-12-29T09:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 8,
    "review": 0,
    "gaps": "Lookback from 02:05 IST 1 Jan. Feeds 10:11 IST, 75/77 ok. add_repo not available; existing clone used. Published 6: HYDRAA-NIUM 140 stepwells (Andhra Jyothy+V6), Hyderabad stormwater drain plan Rs34.50cr (V6), TG registration revenue +Rs2,302cr (NewsBytes Telugu), Medak child engagement stopped (V6, no names), Warangal Kakatiya stepwells plan (V6), Marripally 8 guntas land gift (V6). Single source (sensitive, not published): Telangana HC orders Sadguru CFO release (NewsMeter only). Skipped old (before lookback): ACP bail in constable death case (DC 31 Dec 21:20), APSCHE CET schedule (DC 31 Dec 21:12, Hans 00:57), Nalgonda 18-tola theft (Disha 31 Dec 12:51), Russia-Ukraine 700 POW swap (Reuters 31 Dec; ABC copy 04:10), Road Safety Month (29 Dec). Not opened: Eenadu pages (robots), NIE TG accident deaths, Hyderabad Mail liquor sales, TOI AP 94 weather deaths (no search hit). build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2027-01-01T10:35:00+05:30/2027-01-01T11:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 02:35 IST 1 Jan. Feeds 10:45 IST, 73/77 ok. add_repo not available; existing clone used. Published 3: Chandragiri/Panapakam car overturn, 3 women dead (V6+Andhra Jyothy+Vaartha+Disha; sensitive, no names; injured count differs between outlets so not given), APSRTC 500 CNG AC buses ordered (10TV, single), GO 775 full land rights for PV Sindhu academy Vizag (Vaartha, single). Single source (sensitive, not published): Telangana BJP chief on Muslim votes/no BRS tie-up (Siasat citing TOI). Skipped: commercial LPG price Jan 1 (outlets conflict: hike vs unchanged), UK generational tobacco ban (no in-window article opened). Duplicate: Numaish opens today (card of 31 Dec). Not opened/no search hit: TTD multi-level parking, RRB calendar 2027-28, Bhupalpally accident, TG liquor sales Dec. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5418,6 +5418,41 @@
    "url": "https://dailypioneer.com/india/telangana-to-observe-road-safety-month-from-1-january-as-indias-road-deaths-hit-a-record-185-lakh",
    "d": "2027-01-01",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.v6velugu.com/three-ends-life-in-road-accident-at-chandragiri-of-tirupati-district-in-ap",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2027/andhra-pradesh/tirupati-road-accident-three-women-passed-away-erk-1591295.html",
+   "d": "2027-01-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://vaartha.com/latest-news/chandragiri-panapakam-car-accident-three-women-killed-new-year/828808/",
+   "d": "2027-01-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.dishadaily.com/andhrapradesh/tragic-road-accident-during-new-year-celebrations-three-women-killed-612334",
+   "d": "2027-01-01",
+   "w": "duplicate"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/ap-rtc-500-new-cng-ac-buses-eight-depots-launch-hn-1177984.html",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://vaartha.com/sports/pv-sindhu-visakhapatnam-badminton-academy-land-rights-go-775/828807/",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/telangana-bjp-unfazed-on-muslim-votes-says-no-to-brs-tie-up-3611449/",
+   "d": "2027-01-01",
+   "w": "single"
   }
  ]
 }
