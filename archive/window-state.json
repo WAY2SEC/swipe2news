@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-01T08:35:00+05:30",
+ "cutoff": "2027-01-01T09:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T05:05:00+05:30/2026-12-29T06:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 4,
-   "late": 3,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 21:05 IST 28 Dec. Feeds 05:18 IST, 74/75 ok. add_repo not available; existing clone reset to origin/main. Feed-list URLs (The Hindu, France24, Al Jazeera) refused by fetcher (permission not answered); only search-result URLs opened. Published 4: Guntur Anganwadi milk 8 kids ill (Hans+Disha), AP CID deepfake videos case (DC+Hans, claim), Naidu RTC cargo to villages (The Hindu via KhanList copy), Putin admits Finland missile (AP/ABC+France24). Skipped: Nehru Zoo tiger Prabhas (first report 00:02 28 Dec, before lookback), Krishna water Uttam/Harish (party claims, single outlet), NCW oocyte probe (single source), Press Club land (Hindu not opened, no other match). Not opened: Hindu welfare 2026 review, Tirupati MP govt-school quota, Quantum Valley testbed meet. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-29T06:05:00+05:30/2026-12-29T07:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 00:05 IST 1 Jan. Feeds 08:12 IST, 77/77 ok. add_repo not available; existing clone used. Published 5: TG 26,000 tanks desilting in 6 months (Hans), TG Class 10 evening snacks from Jan 8 (TV9+V6), NH-65 Sankranti traffic plan (Andhra Jyothy+Hans), Congo one-month ceasefire (AP via CP24 + Today News Africa), Zeldin acting US UN envoy (Axios+ABC). Skipped: DC 6-month water programme page (5 Nov 2026, old); V6 snacks page (17 Dec) used only as second source. Not opened/no search hit: AP local-status guidelines (ETV/ABN), AP red sanders ABS Rs112.74 cr (NIE), AP 94 weather deaths (TOI), El Nino aid six states (V6), Hyderabad flyovers by June (V6), Warangal stepwells (V6). US News/Washington Times/ANI refused fetch. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2027-01-01T08:35:00+05:30/2027-01-01T09:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 00:35 IST 1 Jan. Feeds 08:50 IST, 71/77 ok (6 Google News district feeds 429). add_repo not available; existing clone used. Published 3: Hormuz MT Al Faya tanker hit, 2 Indians missing (DH/PTI + Business Standard + NationPress; sensitive, no names), ATF cut Rs19.68/l, LPG unchanged (Siasat/PTI), IMD January outlook fewer cold wave days north Telangana (NewsMeter). Skipped old: Mangampeta barytes stockpile (Hans, 31 Dec 05:20), PM Surya Ghar reopening Jan 4 (FPJ 23 Dec; V6 page not found), Pavan Kapoor foreign secretary (Dec). Not opened/no search hit: V6 800 varsity posts, NIE Polavaram 2027 goals, 10TV AP RTC CNG buses, RBI governor growth remark (Reuters/Bloomberg). Feed-only URLs refused fetch (provenance); Energetica server error. build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5228,6 +5228,46 @@
    "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-govt-to-launch-6-month-programme-for-water-conservation-uttam-2002001",
    "d": "2027-01-01",
    "w": "skip"
+  },
+  {
+   "url": "https://www.deccanherald.com/world/west-asia/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz-4273910",
+   "d": "2027-01-01",
+   "w": "09:05"
+  },
+  {
+   "url": "https://www.business-standard.com/world-news/2-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz-127010100007_1.html",
+   "d": "2027-01-01",
+   "w": "09:05"
+  },
+  {
+   "url": "https://www.nationpress.com/national/2-indians-missing-after-hormuz-tanker-strike",
+   "d": "2027-01-01",
+   "w": "09:05"
+  },
+  {
+   "url": "https://telanganatoday.com/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz",
+   "d": "2027-01-01",
+   "w": "09:05"
+  },
+  {
+   "url": "https://www.siasat.com/two-indian-seafarers-missing-after-tanker-attack-in-strait-of-hormuz-3611440/",
+   "d": "2027-01-01",
+   "w": "09:05"
+  },
+  {
+   "url": "https://www.siasat.com/atf-price-cut-by-rs-19-68-per-litre-no-change-in-lpg-rates-3611436/",
+   "d": "2027-01-01",
+   "w": "09:05"
+  },
+  {
+   "url": "https://newsmeter.in/top-stories/telangana-may-see-fewer-cold-wave-days-than-usual-in-january-2027-imd-says-782438",
+   "d": "2027-01-01",
+   "w": "09:05"
+  },
+  {
+   "url": "https://freepressjournal.in/business/pm-surya-ghar-scheme-applications-to-reopen-on-january-4-government-introduces-stricter-deadlines-for-solar-installation",
+   "d": "2027-01-01",
+   "w": "09:05"
   }
  ]
 }
