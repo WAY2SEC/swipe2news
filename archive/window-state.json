@@ -1,7 +1,20 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-01T19:35:00+05:30",
+ "cutoff": "2027-01-01T19:05:00+05:30",
  "runs": [
+  {
+   "window": "2026-12-29T17:05:00+05:30/2026-12-29T17:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 2,
+   "late": 2,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 09:05 IST. Feeds 17:11 IST, 75/77 ok. add_repo not available; existing clone used. Published 2: IND-ZIM Uppal ODI tickets from Dec 31 (MyKhel+HMTV+Andhra Jyothy), ICRA: Hyderabad data centre share 4% to 24% by 2029 (Newsd+Upstox+NewsBytes, forecast). Duplicates: Naidu 5,000 temples Rs 1,500 cr (covered 28 Dec 21:05 TTD Rs 10,000 card), BJP MPs meet Modi (DC/Hans published before lookback). Skipped as old: AP tur dal Rs 100 (26 Dec, covered), EAGLE annual report (26 Dec, covered), Yokohama Rs 1,000 cr Vizag (24-25 Dec), 5,000 temples PTI (2 Sep). Not opened: Hindu Telangana police AI, mulching sheets, Uppalapadu bird festival, Bangladesh summons Indian envoy (only old results), Hyderabad 28 fire stations. District searches (Nalgonda, Karimnagar, Kurnool, Srikakulam) returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
+  },
   {
    "window": "2026-12-29T17:35:00+05:30/2026-12-29T18:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1288,19 +1301,6 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 10:35 IST 1 Jan. Feeds 18:46 IST, 73/77 ok. Existing clone used (add_repo not available). Published 3: Hyderabad NYE drug tests 8 of 249 positive incl. a pub DJ and an organiser (Siasat + Vaartha; no names), diesel export windfall tax cut to zero from Jan 1 (Business Standard + ChiniMandi/ANI), Delimitation Commission writes to Speakers for associate members (PIB official + Hans India). Skipped: Ponnam road-safety 50% target (V6 08:35 / Prabha 31 Dec, before lookback), Bank of Maharashtra zero-balance glitch (Maharashtra only; NT Nizamabad page not found), old Madhapur drug pages (Dec 2024). Not opened (feed URLs refused without search): Numaish 150 buses (The Hindu), AP Revenue Minister reforms (The Hindu), Khammam New Year accidents (Telangana Today), Vizag Rozgar Mela incentives (The Hindu). build_previews: 0 new pictures; index/lang pages/sitemap discarded."
-  },
-  {
-   "window": "2027-01-01T19:05:00+05:30/2027-01-01T19:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 4,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 11:05 IST 1 Jan. Feeds 19:23 IST, 72/75 ok. Existing clone used (add_repo not available). Published 4: AP December commercial tax ₹5,077 cr +20% (Deccan Chronicle, single), AP ₹3,000 cr plan for 2022-23 crop insurance dues (The Hindu via KhanList, single), Suryapet 9 state police medals (NT News, single), Ramu Thanda (Dornakal, Mahabubabad) rangoli row clash, 3 injured (TV9 + iDreamPost; no names). Skipped: AP ACB 2026 report (only excerpt / Dec 14 page; figures differ 54.10 vs 54.18 cr), Kitex Telangana shift (reported 30 Dec), salary-vanishing story (Maharashtra bank glitch, skipped earlier). Duplicate: Numaish buses search found only old pages. Not opened: ThePrint (browser check). build_previews: 4 new pictures; index/lang pages/sitemap discarded."
   }
  ],
  "seen": [
@@ -6218,51 +6218,6 @@
    "url": "https://www.theweek.in/news/biz-tech/2027/01/01/another-cyber-attack-at-bank-of-maharashtra-government-employees-say-accounts-showed-zero-despite-salary-deposit.html",
    "d": "2027-01-01",
    "w": "s"
-  },
-  {
-   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-posts-record-december-tax-collections-up-20-pc-at-rs-5077-cr-2019176",
-   "d": "2027-01-01",
-   "w": "pub"
-  },
-  {
-   "url": "https://khanlist.com/story/andhra-pradesh-moots-3000-crore-plan-to-clear-crop-9c226daa",
-   "d": "2027-01-01",
-   "w": "pub"
-  },
-  {
-   "url": "https://www.ntnews.com/nalgonda/9-state-level-awards-for-suryapet-district-police-2599402",
-   "d": "2027-01-01",
-   "w": "pub"
-  },
-  {
-   "url": "https://tv9telugu.com/telangana/two-families-clash-with-stones-and-sticks-over-new-year-rangoli-in-mahabubabad-1993107.html",
-   "d": "2027-01-01",
-   "w": "pub"
-  },
-  {
-   "url": "https://idreampost.com/telangana/in-mahabubabad-two-families-clash-with-stones-and-sticks-over-new-year-rangoli-issue-427665.html",
-   "d": "2027-01-01",
-   "w": "dup"
-  },
-  {
-   "url": "https://1news.me/article/9b07a9e9-9353-42b5-a959-f571f13a5890",
-   "d": "2027-01-01",
-   "w": "skip"
-  },
-  {
-   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/ap-acb-warns-of-job-loss-and-illegal-asset-seizure-1585388.html",
-   "d": "2027-01-01",
-   "w": "skip"
-  },
-  {
-   "url": "https://www.ntnews.com/news/mumbai-government-employees-salary-money-vanishes-2599356",
-   "d": "2027-01-01",
-   "w": "skip"
-  },
-  {
-   "url": "https://theprint.in/india/andhra-posts-record-december-tax-collections-up-20-pc-at-rs-5077-cr/3142074/",
-   "d": "2027-01-01",
-   "w": "dup"
   }
  ]
 }
