@@ -183,10 +183,10 @@ Files: news.json, archive/2027-01-01.json
 
 - 01.01.2027: e/digital-citizen-service-centre used 2× (no similar picture left in the library – consider adding one)
 - 01.01.2027: e/prajavani-grievance used 2× (no similar picture left in the library – consider adding one)
+- 01.01.2027: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
 - 01.01.2027: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - 01.01.2027: e/alcohol-and-addiction-counselling used 2× (no similar picture left in the library – consider adding one)
 - 01.01.2027: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
-- 01.01.2027: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
 - 01.01.2027: e/rural-sports-ground used 3× (no similar picture left in the library – consider adding one)
 - 01.01.2027: e/small-business-shop used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
