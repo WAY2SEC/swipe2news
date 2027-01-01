@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-01T17:05:00+05:30",
+ "cutoff": "2027-01-01T17:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T15:05:00+05:30/2026-12-29T15:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 8,
-   "published": 4,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 07:05 IST. Feeds 15:15 IST, 70/75 ok. add_repo not available; existing clone used. Published 4: Ponguleti 4-phase land survey (Disha+Andhra Jyothy), Medak 1.5 kg alprazolam (Deccan Chronicle), Dabilpur stray dog attacks (Suryaa+BigTV, claim), India embassy advisory for Cuba (Siasat/PTI). Duplicates: Numaish Jan 1 (28 Dec), Kurnool CubeSat (27 Dec). Skipped: Manipur Kamjong ambush 7 killed (only AFP copies readable - single source; Al Jazeera fetch refused), AP MSME ordinance (only Cabinet approval of 10-11 Dec found, issuance not verified). No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml - reverted; archive/2026-12-28.json change by tools reverted."
-  },
   {
    "window": "2026-12-29T15:35:00+05:30/2026-12-29T16:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 08:35 IST 1 Jan. Feeds 16:54 IST, 75/77 ok. Existing clone used (add_repo not loaded). Published 8: Praja Balam first GO with Jan 17-Jun 12 village meetings (UNI + The Hindu via KhanList; new stage of 31 Dec Rs30,000 cr card, which is no longer in news.json), Toopran sisters reunited with mother (DC + Siasat; minors, no names/villages), Vengal Rao Nagar petrol-theft fire 3 bikes (Siasat, single), Hanumakonda breathalyser false 78 reading (Siasat, single), AP New Year liquor Rs270 cr (Hans + DC), Hyderabad morning haze till Jan 5 (Siasat + Hyderabad Mail, forecast), DGP CV Anand 2027 priorities (UNI + INDToday), Saudi team to visit Kuno Jan 18 (DH/Tribune PTI). Skipped: Rozgar Mela 71,000 letters (all opened pages dated 30 Dec, before lookback; The Hindu Vizag page not opened), JNU student body at Tirupati (same case as 30 Dec card, no new fact). Duplicates: Turkey bus crash, Shailima lookout, India-Pak prisoners. Not opened: direct The Hindu/Siasat feed URLs (fetch permission) - Siasat reached via search. build_previews: 0 new pictures; index/lang pages/sitemap discarded. rotate_pics re-saved 10 pictures."
+  },
+  {
+   "window": "2027-01-01T17:05:00+05:30/2027-01-01T17:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Lookback from 09:05 IST 1 Jan. Feeds 17:24 IST, 75/75 ok. Existing clone used (add_repo not available). Published 1 (BREAKING): Somandepalli/Penukonda (Sri Sathya Sai) container truck hits 2 cars on Hyderabad-Bengaluru highway, 6 burnt alive, 1 injured (TV9 + NTV + Deccan Chronicle; no names). Picture: scenes.js Gulf rule matched 'oman' inside English 'Somandepalli' and gave e/gulf-city-alert; English text changed to Penukonda; rotate_pics then gave e/fire-service-response (e/vehicle-fire-highway already used today). Skipped: junior badminton 1,300 shuttlers (new Siasat page not opened; only 13 Dec PTI pages), ACP bail in constable death case (Siasat page not opened, no second dated page). Not opened: Siasat ACP bail, The Hindu Shailima HC notices (fetch permission) - Shailima Jan 5 orders left for a later update. Left: AP HC on false witnesses, Coal India Dec output, Vaishnaw phone brand (only old pages found), AP contract staff regularisation, Cyberabad 849 drunk drivers, Sadguru CFO release."
   }
  ],
  "seen": [
@@ -6061,6 +6061,31 @@
   },
   {
    "url": "https://www.devdiscourse.com/article/headlines/4027056-pm-modi-to-distribute-71000-appointment-letters-at-21st-rozgar-mela-on-jan-2",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://tv9telugu.com/andhra-pradesh/six-burnt-alive-in-horrific-container-truck-accident-in-sri-sathya-sai-district-1993109.html",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://ntvtelugu.com/crime-stories/somandepalli-accident-six-burnt-alive-as-two-cars-and-container-catch-fire-1051157.html",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/sathay-sai-district-6-burnt-alive-as-container-truck-rams-2-cars-on-somandepalli-highway-2019155",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/krishna-khaitan-all-india-junior-badminton-tourney-to-start-in-hyderabad-3599762/",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://theprint.in/sport/krishna-khaitan-all-india-junior-badminton-tourney-to-start-from-jan-2-in-hyderabad/3125205/",
    "d": "2027-01-01",
    "w": "skipped"
   }
