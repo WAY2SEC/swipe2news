@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-01T09:35:00+05:30",
+ "cutoff": "2027-01-01T10:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T07:05:00+05:30/2026-12-29T08:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 9,
-   "published": 3,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 23:05 IST 28 Dec. 07:35 run left no state, so window is 1 h. Feeds 07:14 IST, 76/77 ok. add_repo not available; existing clone pulled. Published 3: Prakasam Chimakurthi granite quarry 3 dead (NTV+TV9+Andhra Jyothy), VMRDA tourist spots open 7:30 am (Hans), Bhupalpally vehicle LED light checks (Hans). Duplicates: Janwada tanker (=HMTV card), Vizag superfast renumbering (=06:05 card), fodder/Hasina/cricketers covered 28 Dec. Skipped: Rushikonda palace HC claim (Jana Sena, single source, political), MP Sribharat Lok Sabha speech (low priority), Vaikunta Dwara darshan end (DC 23 Dec old; Eenadu not fetchable), India TTDI 31st (23 Dec, old). Not opened: TV9 AP DSC Chittoor server delay (fetch refused, single source). build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-29T08:05:00+05:30/2026-12-29T08:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Lookback from 01:05 IST 1 Jan. Feeds 09:18 IST, 75/75 ok. add_repo not available; existing clone used. Published 3: AP GO 290 local-status rules (Andhra Jyothy+10TV), Shailima lookout circular (Andhra Jyothy+V6+Telugu360; sensitive, police named, issuing unit differs between outlets so not named), Tirumala New Year rush 12h (Disha). Skipped old: AP cabinet AirTrunk data centres (24 Dec), TG 17 IPS promotions (30 Dec), TGMC clinic raids (Siasat page Sep 2026), US impeachment calls over Cuba (28 Dec). AP MRI hospitals skipped: TOI says 11, Hans says 6 (conflict, TOI not opened). Not opened/no search hit: Bapatla crime TOI, Kurnool silencers TOI, AP mid-day meal Rs242 cr, AP 8-city e-buses. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2027-01-01T09:35:00+05:30/2027-01-01T10:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 1,
+   "gaps": "Lookback from 01:35 IST 1 Jan. Feeds 09:43 IST, 77/77 ok. add_repo not available; existing clone used. Published 1: Macron farewell New Year address (Hans India AP/PTI + PBS AP copy, vs single). Review: Saudi-led coalition intercepts Houthi missile/drones (Gulf News + AA read, but only 'last updated'/date-only times; not published). Skipped old: Chalimeda 15th-c inscription (DC 31 Dec 22:15, before lookback; NIE 09:19 copy not found), Adilabad snakes release (DC/ap7am 27 Dec), Hyderabad 2,731 drunk-driving cases pages (1 Jan 2026, last year), Chimakurthi quarry probe (NIE page not found; card of 29 Dec not updated), AP ICET/Kondaveedu/Undrajavaram/TG accident deaths/registrations (no search hit). build_previews touched index.html/lang pages/sitemap.xml; discarded."
   }
  ],
  "seen": [
@@ -5313,6 +5313,46 @@
    "url": "https://www.siasat.com/tgmc-raids-clinics-run-by-unqualified-practitioners-in-hyderabad-3541596/",
    "d": "2027-01-01",
    "w": "old"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/international/macron-says-in-his-farewell-new-years-eve-address-that-history-will-judge-his-10-years-in-power-1158241",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://gulfnews.com/world/gulf/saudi/houthi-cruise-missile-2-drones-and-bomb-boat-intercepted-saudi-led-coalition-1.500802130",
+   "d": "2027-01-01",
+   "w": "review"
+  },
+  {
+   "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-missile-2-drones-targeting-saudi-arabia/4177513",
+   "d": "2027-01-01",
+   "w": "review"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/15th-century-inscription-discovered-at-chalimeda-2019000",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/release-of-snakes-in-adilabad-forests-alarms-locals-2017817",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.ap7am.com/tn/891683/hundreds-of-snakes-brought-from-hyderabad-released-into-adilabad-forest-sparks-panic-in-villages",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.ap7am.com/en/117427/2731-drunk-driving-cases-booked-in-greater-hyderabad",
+   "d": "2027-01-01",
+   "w": "skipped"
   }
  ]
 }
