@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-01T18:35:00+05:30",
+ "cutoff": "2027-01-01T19:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T16:35:00+05:30/2026-12-29T17:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 1,
-   "gaps": "Lookback from 08:35 IST. Feeds 16:43 IST, 76/77 ok. add_repo not available; existing clone used. Published 1: AP 12th PRC representation deadline extended to Jan 13 (Hans India 16:42, single, routine). Duplicates: Udyan Utsav Rashtrapati Nilayam (opened 21-22 Dec, older coverage), TG crime/cybercrime annual report (covered 14:05). Skipped as old: Hyderabad New Year drunk-driving rules (Sakshi Post 18 Dec). Review (no publication time on page): Andhra beat Baroda by 9 wkts Vijay Hazare (thesportstak). Not opened / only aggregators found: TG mulching sheets El Nino (The Hindu), Uppalapadu bird festival naming contest (The Hindu), N Sanjay 3 charges (Inshorts), AP banks CD ratio and 83 ITIs (Telugu360), Ellareddy bus depot (Disha), HYDRAA 87 lakes (ETV). No district searches this run. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-29T17:05:00+05:30/2026-12-29T17:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Lookback from 10:05 IST 1 Jan. Feeds 18:12 IST, 76/77 ok. Existing clone used (add_repo not available). Published 3: Sadashivanagar (Kamareddy) NH-44 car hits 5 women, 1 dead 4 injured (NT News + Disha; no names), Harish Rao 'return gift' remarks on Shailima lookout (Telugu Times + Asianet; claim), Coal India Dec output 82.2 MT +8.6% (Business Upturn, single). Updated 17:35 Somandepalli card v2 with chg: dead were Karimnagar Ayyappa devotees returning from Sabarimala, tyre burst (V6 + TV9 + Hans). Skipped: Yemen Salif port strike (Siasat only, sensitive single source), Road Safety Month / Pariksha Pe Charcha / Sankranti Vizag specials (opened pages old), Gurez fresh avalanche (pages dated 27 Dec). Duplicates: Tirupati Panabakam techies crash (11:05 Chandragiri card), Seven Andhra engineers (Nandyal card). Not opened: local10 AP Mideast roundup. build_previews: 0 new pictures; index/lang pages/sitemap discarded."
+  },
+  {
+   "window": "2027-01-01T18:35:00+05:30/2027-01-01T19:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 2,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Lookback from 10:35 IST 1 Jan. Feeds 18:46 IST, 73/77 ok. Existing clone used (add_repo not available). Published 3: Hyderabad NYE drug tests 8 of 249 positive incl. a pub DJ and an organiser (Siasat + Vaartha; no names), diesel export windfall tax cut to zero from Jan 1 (Business Standard + ChiniMandi/ANI), Delimitation Commission writes to Speakers for associate members (PIB official + Hans India). Skipped: Ponnam road-safety 50% target (V6 08:35 / Prabha 31 Dec, before lookback), Bank of Maharashtra zero-balance glitch (Maharashtra only; NT Nizamabad page not found), old Madhapur drug pages (Dec 2024). Not opened (feed URLs refused without search): Numaish 150 buses (The Hindu), AP Revenue Minister reforms (The Hindu), Khammam New Year accidents (Telangana Today), Vizag Rozgar Mela incentives (The Hindu). build_previews: 0 new pictures; index/lang pages/sitemap discarded."
   }
  ],
  "seen": [
@@ -6173,6 +6173,51 @@
    "url": "https://telanganatoday.com/three-women-techies-killed-as-speeding-suv-overturns-in-tirupati",
    "d": "2027-01-01",
    "w": "duplicate"
+  },
+  {
+   "url": "https://www.siasat.com/nye-checks-hyderabad-dj-among-8-to-test-positive-for-drugs-3611866/",
+   "d": "2027-01-01",
+   "w": "p"
+  },
+  {
+   "url": "https://vaartha.com/telangana/hyderabad/hyderabad-new-year-parties-drugs-check-eight-test-positive/829326",
+   "d": "2027-01-01",
+   "w": "d"
+  },
+  {
+   "url": "https://www.business-standard.com/economy/news/govt-cuts-windfall-tax-on-diesel-exports-to-zero-from-0-50-a-litre-127010100745_1.html",
+   "d": "2027-01-01",
+   "w": "p"
+  },
+  {
+   "url": "https://www.chinimandi.com/centre-cuts-windfall-tax-on-diesel-exports-to-nil-levy-on-petrol-atf-exports-unchanged/",
+   "d": "2027-01-01",
+   "w": "d"
+  },
+  {
+   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358272&reg=48&lang=2",
+   "d": "2027-01-01",
+   "w": "p"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/national/delimitation-commission-seeks-associate-members-from-ls-assembly-speakers-1158413",
+   "d": "2027-01-01",
+   "w": "d"
+  },
+  {
+   "url": "https://v6velugu.com/telangana-targets-50-cut-in-road-accident-deaths-by-2027-end-says-minister-ponnam-prabhakar",
+   "d": "2027-01-01",
+   "w": "s"
+  },
+  {
+   "url": "https://www.business-standard.com/industry/banking/bank-of-maharashtra-glitch-leaves-govt-staff-with-zero-account-balances-127010100423_1.html",
+   "d": "2027-01-01",
+   "w": "s"
+  },
+  {
+   "url": "https://www.theweek.in/news/biz-tech/2027/01/01/another-cyber-attack-at-bank-of-maharashtra-government-employees-say-accounts-showed-zero-despite-salary-deposit.html",
+   "d": "2027-01-01",
+   "w": "s"
   }
  ]
 }
