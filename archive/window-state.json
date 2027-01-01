@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-01T15:35:00+05:30",
+ "cutoff": "2027-01-01T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T13:35:00+05:30/2026-12-29T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 2,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 05:35 IST. Feeds 13:44 IST, 74/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Rajiv Yuva Vikasam selection in 30 days (Disha 11:15 + UNI), Telangana crime stats 2026 (Telangana Today 13:41). Skipped as single source (sensitive): Karimnagar Congress leaders arrested at BJP office march (HMTV only), suspended IPS N Sanjay charge memo (HMTV + Gulistan, HT not opened). Skipped old: Kurnool CubeSat launch (event 25 Dec), AP 5,000 temples (review of 28 Dec already covered). Search returned mostly tag/old pages for district queries. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-29T14:05:00+05:30/2026-12-29T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Lookback from 07:05 IST 1 Jan. Feeds 15:17 IST, 72/75 ok. Existing clone used (add_repo not available). Published 4: India-Pakistan prisoner + nuclear installation list exchange (Tribune/ANI, MEA figures), December GST Rs2.16 lakh crore +24% (NTV + HMTV + Suryaa), Nellore Mayor donates Rs30,000 monthly pay to sanitation workers (The Hindu via KhanList; five-year term only in headline, left out), Centre nod for BrahMos unit at Devarakadra per MLA quoting CM (HMTV; claim, single). Duplicates/covered: Cyberabad 849 drunk drivers, TG Rs345.84 cr liquor sales, Nandyal crash. Not opened: ANI original (client error), Eenadu BrahMos (robots). Left for next run: Rozgar Mela Vizag, TG water crisis (BusinessLine), red sanders ABS receipts (search found only older stories). build_previews touched index/lang pages/sitemap; discarded. check_news trimmed 4 oldest news.json stories into archive/2026-12-31."
+  },
+  {
+   "window": "2027-01-01T15:35:00+05:30/2027-01-01T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 4,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Lookback from 07:35 IST 1 Jan. Feeds 15:44 IST, 74/77 ok. Existing clone used (add_repo not available). Published 2: Huzurabad liquor-shop theft with letter blaming Sultanabad police (Deccan Chronicle + Disha + Mana Telangana; police case, no names), RBI security upgrade for Rs10/Rs20 notes and varnish on Rs100 (Business Today; single, routine). Duplicates/covered: Shailima lookout BRS reaction, Nandyal crash, Gurez avalanche, Tirupati car overturn. Skipped: Indrakeeladri rush (only DC 25 Dec page found), Al Jazeera Sudan journalist (BBC 31 Dec, before lookback), Railways amendment fines (no dated page showing it in force today), Wanaparthy DWO suspension (no article found). Not opened: Siasat RBI and Sudan pages (fetch permission), The Statesman (robots). build_previews touched index/lang pages/sitemap; discarded."
   }
  ],
  "seen": [
@@ -5828,6 +5828,41 @@
    "url": "https://www.hmtvlive.com/telugu-news/mahaboobnagar/centre-gives-green-signal-for-brahmos-missile-unit-in-devarkadra-233500",
    "d": "2027-01-01",
    "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/huzurabad-thief-leaves-letter-for-cops-after-stealing-rs-15k-from-liquor-shop-2019126",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/karimnagar/a-bizarre-theft-in-huzurabad-the-thief-drank-beerunfazed-by-cctv-cameras-and-left-shocking-letter-addressed-to-the-police-612414",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.manatelangana.news/telangana-breaking-news/thief-writes-letter-after-committing-theft-in-liquor-shop-1666507",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.businesstoday.in/latest/economy/story/rbi-to-issue-new-rs10-rs20-notes-with-enhanced-security-features-rs100-notes-to-get-varnish-coating-576760-2027-01-01",
+   "d": "2027-01-01",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/vijayawada-kanaka-durga-temple-sees-heavy-devotee-rush-vip-darshan-cancelled-2017362",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/al-jazeera-journalist-killed-in-drone-attack-in-sudan-3611735/",
+   "d": "2027-01-01",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.oneindia.com/india/new-railway-rules-2026-rs-10-000-fine-for-damaging-property-rs-3-000-for-stone-pelting-8300845.html",
+   "d": "2027-01-01",
+   "w": "skipped"
   }
  ]
 }
