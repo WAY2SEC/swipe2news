@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-01T14:05:00+05:30",
+ "cutoff": "2027-01-01T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T12:05:00+05:30/2026-12-29T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 2,
-   "late": 1,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 04:05 IST 29 Dec. Feeds 12:14 IST, 74/77 ok. add_repo not available; existing clone reset to origin/main. Published 2: Hyderabad SIR roll lists 10 voters over 120 (Andhra Jyothy 04:13 + Vaartha + Siasat), Koti B.Ed principal assault allegation, inquiry sought (Siasat 11:38 + Deccan Chronicle; claim, nobody named). Duplicates: Hyderabad Book Fair permanent venue (28 Dec card), Putin/Finland missile (06:05 card). Skipped: Krishna 3 barrages (only Sept 2026 Andhra Prabha page found). Single source opened only: Bangladesh 17 killed after Hasina bid (Dhaka Tribune; India TV fetch error, ThePrint bot-check) - not published/updated. Feed-only URLs refused by WebFetch (Siasat direct links until found via search). Not found: Hyd-Warangal RTC buses collision, Medak bear attack (DC), Madakasira school donation, RRR Jan 14 tender, AP ICMR-NIE tie-up. District searches (Nalgonda, Adilabad, Srikakulam, Anantapur, Siddipet, Guntur, Mahabubnagar, Kadapa) returned only tag pages. build_previews touched index.html/en/hi/te/sitemap.xml - reverted."
-  },
   {
    "window": "2026-12-29T12:35:00+05:30/2026-12-29T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Lookback from 05:35 IST 1 Jan. Feeds 13:48 IST, 76/77 ok. Existing clone used (add_repo not available). Published 3: case against writer Katti Padma Rao at Alipiri PS over alleged remarks on Tirumala sevas (Andhra Jyothy + AP7AM + HMTV + Disha; sensitive, allegations attributed, no response reported), 3 Telangana panchayats first in National Panchayat Awards 2026 (NTV + V6 + Telugu Times; prize money only in NTV, left out), President's assent to 3 GST amendment bills (PTI via The Federal + Millennium Post). Skipped old: India defence production Rs1.78 lakh crore (June 2026 FY26 figure), SIM-binding explainers (Dec 2026; today's Telugu articles not opened). Not opened: AirTrunk Rs1.03 lakh crore Anakapalli data centres (TNIE 08:26 not found; Business Upturn 00:03 before lookback; DC link points to another story), AP contract staff regularisation orders, Nandyal tractor-car crash (no 2 same-day outlets opened), Bhupalpally road accident. build_previews touched index.html/lang pages/sitemap.xml; discarded."
+  },
+  {
+   "window": "2027-01-01T14:05:00+05:30/2027-01-01T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 2,
+   "published": 2,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 5,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Lookback from 06:05 IST 1 Jan. Feeds 14:11 IST. Existing clone used (add_repo not available). Published 2: TG govt steps to fill ~800 professor/associate professor posts in state universities (V6 + Vaartha), India PV registrations 53.74 lakh in 2026, EVs +88.8% (Telangana Today + Hans India, IANS/VAHAN). Skipped old (before lookback): Begumpet job mela Jan 4 (TT 31 Dec 18:34), 17 IPS promotions (30 Dec), AP forest contract staff regularisation GOs (AJ 05:29), Rozgar Mela Jan 2 national (Daily Excelsior 04:09; The Hindu Vizag 13:54 not found by search), AP 11 private industrial parks (ETV 31 Dec 07:08), Hyderabad LPG connections RTI (NewsMeter 23 Dec). Duplicates/covered: Gurez avalanche (65 dead card 31 Dec), Sultania BC panel, SCCL PPA, NIUM-HYDRAA deal, Cyberabad drunk driving. Not updated: Praja Balam first GO of 2027 (Disha 13:14) – 31 Dec card already has Jan 17–Jun 12 dates; no new confirmed fact. Not opened: AirTrunk TNIE 08:26, IT corridor RTC buses (The Hindu 13:48), NH-167 Ballari–AP border (Bengaluru Live). Commercial LPG hike reports conflict with PTI 'no change' – left out. District searches (Nalgonda, Karimnagar, Kurnool, Srikakulam, Khammam, Nizamabad, Kakinada, Anantapur) gave only tag pages. build_previews touched index/lang pages/sitemap; discarded."
   }
  ],
  "seen": [
@@ -5718,6 +5718,66 @@
    "url": "https://www.thehansindia.com/tech/explained-whatsapp-telegram-sim-binding-rules-what-changes-from-january-2027-1148630",
    "d": "2027-01-01",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-government-initiates-steps-to-fill-800-professor-and-associate-professor-posts-in-state-universities",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://vaartha.com/latest-news/preparations-underway-to-fill-800-job-vacancies-in-telangana/828926/",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://telanganatoday.com/india-s-passenger-vehicle-sales-cross-50-lakh-for-first-time-in-2026-ev-demand-jumps-89-pc",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.thehansindia.com/business/indias-passenger-vehicle-sales-cross-50-lakh-for-first-time-in-2026-ev-demand-jumps-89-pc-1158307",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://telanganatoday.com/job-mela-in-hyderabad-to-offer-opportunities-at-50-plus-companies",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-promotes-17-ips-officers-to-igp-dig-ranks-checklist-2018693",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2027/andhra-pradesh/ap-forest-department-contract-employees-service-regularisation-go-63-go-64-1591244.html",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.dailyexcelsior.com/pm-to-distribute-71000-job-letters-in-rozgar-mela-on-jan-2/",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.10tv.in/telugu-news/andhra-pradesh/andhra-pradesh-11-industrial-parks-1-38-lakh-jobs-investments-hn-1178109.html",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.v6velugu.com/1306-applicants-in-hyderabad-and-medchal-malkajgiri-districts-are-waiting-for-domestic-lpg-connections",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.dishadaily.com/telangana/telangana-governments-first-go-of-the-new-year-612388",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
+  },
+  {
+   "url": "https://www.siasat.com/gurez-avalanche-31-dead-army-races-to-rescue-trapped-3611503/",
+   "d": "2027-01-01",
+   "w": "2027-01-01T14:35:00+05:30"
   }
  ]
 }
