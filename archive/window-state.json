@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T15:35:00+05:30",
+ "cutoff": "2027-01-02T16:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T13:05:00+05:30/2026-12-30T13:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 3,
-   "published": 1,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 05:05 IST 30 Dec. Feeds 13:27 IST, 74/75 ok; ~957 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone reset to origin/main. Published 1: PV Narasimha Rao's daughter Dr K Saraswathi dies in US (Hans 09:08 + DC 13:09 + Oneindia 13:29; outlets differ on day, not stated). Skipped: SVIMS 76 faculty posts (aggregator, 27 Dec, deadline conflict), Nipah 17 discharged (24 Dec). Search returned only old-year pages for TG NYE liquor timings, Hyderabad Metro NYE, AP liquor timings, tomato procurement; Siasat paddy plan dated 21 Dec. Kitex Telangana shift: only NIE + aggregator, not opened. Index/en/hi/te/sitemap reverted after build_previews."
-  },
   {
    "window": "2026-12-30T13:35:00+05:30/2026-12-30T14:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 1,
    "gaps": "Window 14:35-15:35 (15:05 run saved no state), lookback from 06:35 IST. Feeds 15:30 IST, 70/77 ok. Existing clone used (add_repo not available). Published 5: Warangal CT Joint Commissioner + clerk ACB trap (accused not named), UoH water crisis classes, agri/horti faculty retirement 62, EAGLE seeks 4 NDPS courts (single, routine), drones hit US embassies Riyadh/Baghdad. Single source not published: Perni Nani Jagan padayatra Oct (AP7AM only), Adilabad Chanda bypass clash 3 held (HMTV; Eenadu not opened). Skipped old: fake passbooks 8 lakh (V6 06:27), HC elephant Ayyappa pooja (01:56), NALCO Vizianagaram land (1 Jan), Chinese manja Nagole (31 Dec), BrahMos Devarakadra (dup 1 Jan). Not opened / time unverified: Warangal Sponge City (The Hindu). District searches (Nellore, Sangareddy) gave no fresh items."
+  },
+  {
+   "window": "2027-01-02T15:35:00+05:30/2027-01-02T16:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Window 15:35-16:05, lookback from 07:35 IST. Feeds 15:43 IST, 77/77 ok. Existing clone used (add_repo not available). Published 3: Karan Singh quits Congress (Tribune + Greater Kashmir), JEE Main exam-city change till Jan 4 (Daily Jagran + SarvGyan), Hyderabad Lit Fest Jan 22-24 (NewsMeter, pic logo). Duplicates: Kamareddy collector (covered by 30 IAS transfers card), Modi CCS West Asia (covered by Modi restraint card; no new confirmed page). Single source not published: Shadnagar RDO surrendered over govt land (V6 only), Adilabad clash 3 held (HMTV/Eenadu not opened). Not opened/time unverified: Vizianagaram Swachh Survekshan (The Hindu not found), cotton duty extension to June 2027 (PIB page found was Oct 2026 release). Search indexing lagging; district searches (Nizamabad, Medak, Siddipet, Srikakulam, Vizianagaram, Prakasam) gave no fresh items."
   }
  ],
  "seen": [
@@ -4838,6 +4838,26 @@
    "url": "https://web.matrixnews.in/news/zvgxdq5awjryk/6-517-crore-plan-aims-to-make-warangal-a-sponge-city",
    "d": "2027-01-02",
    "w": "review"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/j-k/karan-singh-resigns-from-congress-says-no-personal-grievance-behind-decision/",
+   "d": "2027-01-02",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.thedailyjagran.com/education/news/jee-main-2027-session-1-nta-allows-candidates-to-change-exam-city-until-january-4-details-here-10342217",
+   "d": "2027-01-02",
+   "w": "pub"
+  },
+  {
+   "url": "https://newsmeter.in/lifestyle/from-booker-prize-writers-to-manipuri-literature-heres-what-to-expect-at-hyderabad-literary-festival-2027-782497",
+   "d": "2027-01-02",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.v6velugu.com/shadnagar-rdo-surrenders-following-allegations-over-9-acres-of-government-land",
+   "d": "2027-01-02",
+   "w": "single"
   }
  ]
 }
