@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T09:35:00+05:30",
+ "cutoff": "2027-01-02T10:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T07:05:00+05:30/2026-12-30T08:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 7,
-   "review": 0,
-   "gaps": "Lookback from 23:05 IST 29 Dec. Feeds 07:14 IST, 77/77 ok; ~700 uncovered events in lookback (backlog, mostly single-source minor local items). add_repo not available; existing clone refreshed. Published 3: TG Law Academy plan (Hans 02:37, single), TG thalassemia registry 3,454 (Hans 02:49, single), Tucson F-16 ground collision (Air & Space Forces + ABC + KOLD, confirmed). Skipped (openable sources published before lookback/old): TG DGP crime report 43% conviction (DC 20:59, Siasat 16:05, NewsMeter 17:04 on 29 Dec; TOI 05:45 not found), AP ration toor dal Rs100 (announced 26 Dec), Om Birla-Rahul (29 Dec 13:56), Pinaka test (ANI 29 Dec 20:54, page refused), Andhra beat Baroda VHT (IANS 18:28 29 Dec), SC on AP civic polls (Oct 2026 item), AP six industrial parks/summer power roadmap (only old pages found; The Hindu not reachable). Not searched: HYDRAA district units (TOI), PMAY-G (26 Dec, old). Index/en/hi/te/sitemap reverted after build_previews."
-  },
   {
    "window": "2026-12-30T08:05:00+05:30/2026-12-30T08:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Window 09:05-09:35, lookback from 01:05 IST. Feeds 09:13 IST, 76/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 5 (all Hans India, pic logo): TGNPDCL 7,643 MW summer plan, AP artificial reef phase II, SCR scrap Rs 200.74 cr, Vizag APSRTC road safety month, 86th Numaish opens (+UNI). Skipped old pages: AP 37 IAS/19 IPS promotions (DC 29 Dec), Hyderabad home sales +12% (Siasat 30 Dec), AP BJP meetings (DC 1 Jan 23:17), TG fog forecast (Pioneer 1 Jan), Coca-Cola AP unit (2014 page), PMGSY 77 roads (25 Dec). Not opened: TG HC temple elephant (TOI original not reached; only AI summary site), Hyd-Vijayawada highway lorry crash (Google links only), Amaravati RUBs, AP secretariat promotions, steamed rice PDS, 14 trains superfast. build_previews ok; only s/, cards/, web/ kept."
+  },
+  {
+   "window": "2027-01-02T09:35:00+05:30/2027-01-02T10:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 4,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Window 09:35-10:05, lookback from 01:35 IST. Feeds 09:47 IST, 76/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 1: Abdullapurmet lorry crash, 1 dead (Telangana Today + Hans India; sensitive, confirmed, pic logo). Skipped old: steamed rice PDS (only DC 28 Jul 2026 page found), University of London campus (Sep 2026 news), Alternicq MoU (29 Dec). Not opened (fetch permission refused): Hans - Tirumala solar/wind, AP Rs 14.85 lakh cr investment target, AP DGP AI, Ongole manual scavenging. Single source skipped: Narsingi hit-and-run (Siasat + social post only). build_previews ok; only s/, cards/, web/ kept."
   }
  ],
  "seen": [
@@ -5643,6 +5643,26 @@
    "url": "https://thereader.ai/news/environment/dont-delay-decision-on-elephant-for-ayyappa-pooja-says-telangana-high-court-6b3839a0d8cf9d939fb70e0e",
    "d": "2027-01-02",
    "w": "2027-01-02T09:35"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-one-killed-another-injured-as-two-lorries-collide-near-abdullapurmet",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/one-killed-after-two-lorries-collide-on-hyderabad-vijayawada-highway-1158632",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-to-become-first-state-to-roll-out-steam-rice-through-pds-1974738",
+   "d": "2027-01-02",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/man-dies-in-road-accident-at-narsingi-after-new-year-party-3611950/",
+   "d": "2027-01-02",
+   "w": "skipped"
   }
  ]
 }
