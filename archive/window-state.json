@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T17:35:00+05:30",
+ "cutoff": "2027-01-02T18:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T15:05:00+05:30/2026-12-30T15:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 0,
-   "published": 0,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 07:05 IST. Feeds 15:26 IST, 73/75 ok; ~946 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone reset to origin/main. Nothing new published. Duplicates: TG Assembly delimitation resolution (covered 29 Dec), AP ration tur dal Rs100 (covered 26 Dec; distribution start today, no new facts), Polavaram Maoist arms unit, Srisailam hundi. Skipped (before lookback/old): Metro Phase II funding (24-26 Dec), Knight Frank Hyderabad EMI 41% (26 Dec), Gurazala Nipah denial (25 Dec), Cyclone Murasu NDRF item (Nov 2026 event, misdated in feed), app-drivers boycott (28 Dec), NK crypto theft report (16 Dec). Not found by search: Kothagudem rail division reply, TG land Bills appeal period, Congress-BJP Nampally protest, AP de-addiction centres, challan discount demand. District searches returned only tag/old pages."
-  },
   {
    "window": "2026-12-30T15:35:00+05:30/2026-12-30T16:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 17:05-17:35, lookback from 09:05 IST. Feeds 17:15 IST, 75/75 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 6 (all pic logo): AP 75% cattle feed subsidy (NTV + NewsBytes), Amaravati TDR objections till Jan 15 (Andhrajyothy), 11 Gulf flights cancelled at RGIA (NewsMeter), Anudeep Durishetty T-Works CEO (DC), BIS first school-shoe standard (Telangana Today/IANS + Punjab Kesari), Iran embassy rejects US plot claims (WION + National Herald, claim). Duplicates: egg-racket judicial probe (NHRC card exists; Siasat only). Skipped/not found: Harsh Goenka Telangana schoolgirls (India Today/ET pages not found), AP liquor 9-month sales (DC page not found). Single source not published: Rajendranagar 21 bikes theft arrest (V6 only)."
+  },
+  {
+   "window": "2027-01-02T17:35:00+05:30/2027-01-02T18:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 0,
+   "sensitive": 2,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Window 17:35-18:05, lookback from 09:35 IST. Feeds 17:55 IST, 76/77 ok. Existing clone used (add_repo not available). Published 4 (all pic logo): Udyan Utsav Rashtrapati Nilayam Jan 2-10 (Siasat + PIB), Markapuram Rs 1.27 cr insurance murder (HMTV + Disha, arrest count differs 3 vs 4, no names), SCAORA letter on SC lawyers stranded in UAE (ANI via Asianet, single routine), Iran ex-minister Daneshjoo killed (Trend + Ynet). Duplicates: NH-65 Sankranti traffic (covered 1 Jan), Karimnagar pilgrims NH-44 crash (Somandepalli card 1 Jan), Hyderabad man drowns in Australia (covered 1 Jan). Not found/old: Cyberabad Rs 836 cr property tax (only FY26 pages), AP liquor 11.1% 2026, IIT Hyderabad chemical odour (Hyderabad Mail page not found), India fuel preparedness (only Mar 2026 pages). Single source not published: Bandlaguda wife murder (Siasat only). District searches (Srikakulam, Vizianagaram, Nizamabad, Kamareddy, Nirmal, Kakinada, Rajahmundry, Eluru, Siddipet, Sangareddy, Medak) gave no fresh items."
   }
  ],
  "seen": [
@@ -4948,6 +4948,41 @@
    "url": "https://www.wionews.com/world/nonsense-iran-s-delhi-embassy-rejects-us-claims-of-plots-targeting-israelis-on-indian-soil-1798881373877",
    "d": "2027-01-02",
    "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/hyderabad-whats-happening-at-rashtrapati-nilayam-from-jan-2-10-3612185/",
+   "d": "2027-01-02",
+   "w": "2027-01-02T18:05"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/kurnool/markapur-police-crack-rs-127-crore-insurance-murder-conspiracy-233927",
+   "d": "2027-01-02",
+   "w": "2027-01-02T18:05"
+  },
+  {
+   "url": "https://dishadaily.com/andhrapradesh/prakasam/the-discovery-of-a-dead-body-inside-a-car-in-markapuram-district-has-caused-a-major-stir-612660",
+   "d": "2027-01-02",
+   "w": "2027-01-02T18:05"
+  },
+  {
+   "url": "https://newsable.asianetnews.com/india/scaora-seeks-mea-intervention-for-lawyers-stranded-in-uae-amid-tensions-articleshow-cw0vwvq",
+   "d": "2027-01-02",
+   "w": "2027-01-02T18:05"
+  },
+  {
+   "url": "https://www.trend.az/iran/4263622.html",
+   "d": "2027-01-02",
+   "w": "2027-01-02T18:05"
+  },
+  {
+   "url": "https://www.ynetnews.com/article/hkkg6hlzqg",
+   "d": "2027-01-02",
+   "w": "2027-01-02T18:05"
+  },
+  {
+   "url": "https://indtoday.com/?p=182460",
+   "d": "2027-01-02",
+   "w": "2027-01-02T18:05"
   }
  ]
 }
