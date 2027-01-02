@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T07:05:00+05:30",
+ "cutoff": "2027-01-02T08:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T22:05:00+05:30/2026-12-29T23:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 3,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 14:05 IST. Cutoff was 22:05 (22:35 run left no state), so window is 1 h. Feeds 22:12 IST, 77/77 ok. add_repo not available; existing clone refreshed. Published 3: TG Assembly passes separate SC/ST commission Bills (Telangana Today 21:55 + NewsBytes + UNI), NHRC quits GANHRI (Deccan Chronicle 22:03, single, routine), Guterres condemns US strikes on Cuba at UNSC (Cyprus Mail 21:43 + India TV; sensitive, 2 outlets). Duplicates: AP pensions a day early (Guntur pensions Dec 31 covered 10:05). Skipped: Almatti resolution demand (only 19 Dec pages found - old). Not opened/found: Singur till Jan 15 (The Hindu), Karreguttalu arms seizure (Disha only, single source, sensitive), Bapatla NYE DJ ban (DC), HNSS canal Rs283 cr (DC), Bhairavakunta sculptures (DC), Gadwal emerald lingam (TV9). build_previews run; index/en/hi/te/sitemap reverted."
-  },
   {
    "window": "2026-12-29T23:05:00+05:30/2026-12-30T05:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 06:05-07:05 (06:35 run had not saved state), lookback from 22:05 IST 1 Jan. Feeds 06:16 IST, 72/75 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 3: AP Rs 150 cr central health incentive (DC + Hans), Bangladesh Gopalganj clashes 6 dead (Deccan Herald/PTI + bdnews24, sensitive, figures differ in early reports), Ukraine New Year truce ends with missile alerts (Al Jazeera + LBC; 31 Dec truce card not in news.json so new card). Skipped (old pages): Hyderabad home sales +12% (Siasat 30 Dec), Rozgar Mela 71k letters (all pages 30 Dec), AP steam rice PDS (DC July 2026). Duplicates: Kurnool/Nandyal 4 students crash, TG NYE liquor, BrahMos Devarakadra, car sales record, SCR timetable, Cyberabad buses, fog, Visakha Utsav, panchayat awards. Not found/only old pages: AP pensions 87.88%, Seethampeta GP, DGP AI, AIIMS Mangalagiri CT, APSRTC road safety month, Uttam irrigation, Alternicq (Dec 29), daytime farm power, HC Ayyappa elephant. Chrome unavailable; build_previews rebuilt other pages badly so only 3 new s/ pages + cards kept."
+  },
+  {
+   "window": "2027-01-02T07:05:00+05:30/2027-01-02T08:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 3,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 6,
+   "skipped": 6,
+   "review": 0,
+   "gaps": "Window 07:05-08:05 (07:35 run had not saved state), lookback from 23:05 IST 1 Jan. Feeds 07:15 IST, 68/75 ok. Existing clone used (add_repo not available). Published 1: TG 680 service medals GO 102 (Andhra Jyothy + V6). Skipped (old pages): UNIFIL withdrawal (31 Dec), Revanth-Governor MLC (Apr 2026 page), AP investment target (16 Dec), bank holidays Jan (31 Dec), steamed rice PDS (no current page), Mojtaba Khamenei assassination report (unconfirmed, single report chain). Duplicates: Iran strikes, Kurnool crash, Praja Balam GO, NH-65 toll, constable key, AP liquor. Chrome unavailable; build_previews timed out, only the new s/ page + card kept."
   }
  ],
  "seen": [
@@ -5478,6 +5478,41 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-to-become-first-state-to-roll-out-steam-rice-through-pds-1974738",
    "d": "2027-01-02",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2027/telangana/hyderabad/telangana-service-medals-2027-police-acb-fire-services-680-personnel-1591525.html",
+   "d": "2027-01-02",
+   "w": "pub"
+  },
+  {
+   "url": "https://www.v6velugu.com/telangana-govt-announces-medals-for-680-police-personnel-%C2%A08-selected-for-gallantry-medal-",
+   "d": "2027-01-02",
+   "w": "dup"
+  },
+  {
+   "url": "https://aa.com.tr/en/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process/4176330",
+   "d": "2027-01-02",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.arabnews.com/middle-east/un-chief-calls-for-israeli-withdrawal-from-lebanon-as-peacekeeping-mandate-expires-after-48-years-3018355",
+   "d": "2027-01-02",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.deccanherald.com/india/telangana/telangana-cm-meets-guv-amid-pending-clearance-of-azharuddins-mlc-nomination-3973362",
+   "d": "2027-01-02",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-targets-rs-45l-crore-investments-by-nov-2027-1152129",
+   "d": "2027-01-02",
+   "w": "skip"
+  },
+  {
+   "url": "https://www.thehansindia.com/business/bank-holidays-in-january-2027-banks-in-telangana-to-be-closed-for-9-days-1157877",
+   "d": "2027-01-02",
+   "w": "skip"
   }
  ]
 }
