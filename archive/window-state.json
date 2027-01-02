@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T18:35:00+05:30",
+ "cutoff": "2027-01-02T19:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T16:05:00+05:30/2026-12-30T16:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 2,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 1,
-   "gaps": "Lookback from 08:05 IST. Feeds 16:16 IST, 75/75 ok; ~973 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone fetched. Published 3: Hyderabad NYE Tank Bund/Necklace Road closure (NewsMeter 16:10 + DC 16:13), TG liquor shops till midnight/bars till 1 am (DC 15:35, single), AP bauxite row – Atchannaidu denies permission vs Jagan charge (HMTV 15:50 + Disha + Hans/IANS, claim). Skipped (before lookback): TG EV tax waiver extended to Dec 2027 (NewsMeter 29 Dec 18:06, Hans 04:00; Livemint 15:38 not found), L&T Metro exit (Dealroom Oct), Nalgonda BRS effigy protests (Hans 05:30, event Monday). JNU student death (Delhi): home state not confirmed by opened pages – not taken. Review: Puttangandi Krishna pumping halt (IndToday 11:08, single, 'according to a report'). Search results for liquor/traffic mostly older years' pages."
-  },
   {
    "window": "2026-12-30T16:35:00+05:30/2026-12-30T17:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 0,
    "review": 0,
    "gaps": "Window 18:05-18:35, lookback from 10:05 IST. Feeds 18:13 IST, 77/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 3 (all pic logo; Smile story noart because scene picker chose a hospital picture): Future City Operation Smile-XIII (Hans India, single routine), Congress delimitation task force (Tribune + ETV Bharat), US halts Hormuz ship security (Investing.com/Yahoo + Seoul Economic Daily + LB.ua). Duplicates: HYDRAA-NIUM stepwells (covered 1 Jan), BJP state executive Khammam (covered 1 Jan), Sankranti NH-65 traffic review (covered). Single source not published: Pune Rs 92.54 cr Bank of Maharashtra fraud arrest (Hyderabad Mail), Padmarao Nagar advocate attack (ETV Bharat live blog only), Kadiyam vs Harish egg-racket claim (V6 only). Not opened: ANI and India TV delimitation pages (fetch error), Mahabubabad cycles, Asifabad salaries dharna, AP U-14 handball, Annavaram rumours (no searchable page). District searches: Khammam, Kurnool, Visakhapatnam, Karimnagar, Nalgonda, Tirupati, Adilabad, Warangal, Vijayawada/Guntur, Anantapur/Kadapa – no fresh items."
+  },
+  {
+   "window": "2027-01-02T18:35:00+05:30/2027-01-02T19:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 8,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 1,
+   "review": 0,
+   "gaps": "Window 18:35-19:05, lookback from 10:35 IST. Feeds 18:49 IST, 77/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 4 (all pic logo; 3 noart): Golconda Amazon-staff kidnap/dollar fraud gang (DC + Siasat, arrest count 4 vs 5, no names), AP cash-for-ration-rice pilot Jan 20 (Andhra Prabha + TeluguOne), Kothagudem cockfight 20 held (HMTV, single routine), Cyberabad SHE Teams 62 caught (Andhra Jyothy, single routine). Duplicates: EAPCET dates (covered 31 Dec), BrahMos Devarakadra (covered 1 Jan). Old: MTP kit notices (Dec 18), Inter fee (Dec). Single source not published: PJTAU VC Janaiah long-leave order (Disha only). Not found: Vizianagaram Swachh Survekshan (The Hindu page not found). District searches: Nalgonda, Suryapet, Kurnool, Nandyal, Anantapur, Warangal, Karimnagar, Khammam – no fresh items."
   }
  ],
  "seen": [
@@ -5033,6 +5033,41 @@
    "url": "https://telanganatoday.com/hydraa-joins-hands-with-nium-to-restore-hyderabad-s-historic-stepwells",
    "d": "2027-01-02",
    "w": "dup"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-police-busts-dollar-payout-fraud-gang-that-kidnapped-amazon-staff-2019401",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/four-held-for-kidnapping-in-hyderabad-one-is-ex-amazon-employee-3612308/",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://prabhanews.com/cash-instead-of-ration-rice/",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.teluguone.com/news/content/ap-ration-scheme-43-240768.html",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.hmtvlive.com/telugu-news/khammam/task-force-raids-cockfight-den-in-kothagudem-20-arrested-233804",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2027/telangana/hyderabad/cyberabad-she-teams-155-decoy-operations-suchi-1591648.html",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://dishadaily.com/telangana/government-action-against-agricultural-university-vc-aldas-janaiah-612725",
+   "d": "2027-01-02",
+   "w": "single"
   }
  ]
 }
