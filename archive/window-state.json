@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T05:05:00+05:30",
+ "cutoff": "2027-01-02T06:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T20:35:00+05:30/2026-12-29T21:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 6,
-   "published": 3,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 12:35 IST. Feeds 20:54 IST, 76/77 ok. add_repo not available; existing clone used. Published 3: Cyberabad CP warns NYE party organisers (NewsMeter 20:28), Jerdon's courser possible call near Yerpedu (Andhra Prabha 14:25, late), Parliament finance panel against crypto legalisation (DC/PTI 17:45 + Hans/IANS). Duplicates: TG land resurvey (covered 14:50), Rushikonda day-1 visitors (opening covered 27 Dec; not updated). Skipped/old: Yokohama Vizag Rs1,000 cr (announced 22-24 Dec), AP pension central share to bank (reported 12-19 Dec). Not opened: Atchannaidu El Nino and AP RTGS quantum-safe (The Hindu, no openable copy), ANI crypto page. Picture note: scenes.js matches 'Cyberabad' as cyber crime (l/cyber) - Cyberabad avoided in headlines. District searches (Karimnagar, Warangal/Hanumakonda, Srikakulam/Vizianagaram, Guntur/Prakasam) gave only tag pages. build_previews run; index/en/hi/te/sitemap reverted."
-  },
   {
    "window": "2026-12-29T21:05:00+05:30/2026-12-29T22:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 1,
    "gaps": "Night window 23:05-05:05, lookback from 15:05 IST. Feeds 03:47 IST, 77/77 ok. Existing clone used (add_repo not loaded). Published 5: TG HC AI guidelines for officials (DC + The Hindu via KhanList), SAC used cooking oil Rs 80/litre (DC, late), UK pulls embassy staff from Iran (BBC via AOL + Iran International), IRDAI claims reform drafts (Asia Insurance Post), Sports Ministry calls IPL teams Jan 13 (India TV, late). Skipped: road safety 50% target (Dec 31/Jan 1 02:34, before lookback), JSW-APMDC Prakasam mining (Dec 21 article), RBI WMA Rs 2,733 cr (Oct 2026), 2 lakh PMAY houses (Dec 25-28 event, TOI time unverifiable), Nanded court murder (other state), Bengaluru New Year crashes (other state). Duplicates: Somandepalli/Karimnagar Ayyappa crash, Praja Balam GO, constable key. Review: TOI 'Centre sanctions 2 lakh houses' (time not verifiable). Not opened/only old pages: TTD renewable, AP Rs150 cr health, delimitation associate members, Malkajgiri child labour, Sri Sathya Sai green drive, Tummala NTR canal. Chrome unavailable; build_previews rebuilt other pages badly so only 5 new s/ pages + cards kept."
+  },
+  {
+   "window": "2027-01-02T05:05:00+05:30/2027-01-02T06:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Window 05:05-06:05, lookback from 21:05 IST. Feeds 05:18 IST, 75/75 ok. Existing clone used (add_repo not available). Published 2: US-Israel renewed strikes on Iran (Euronews + ABC Australia, brk), AP ACB 2026 report 161 cases (DC + Hans + NTV). Skipped: Rozgar Mela 71k letters (all opened articles Dec 30-Jan 1 14:46, before lookback; ANI/DD not opened), PIB DoLR Telangana review (15 Dec release), Khammam New Year accidents (only Telangana Today opened, 18:04 before lookback; sensitive needs 2), 10.11 lakh govt school students (Tamil Nadu, other state). Duplicates: Sankranti NH-65 traffic (Jan 1 card), AP New Year liquor (Jan 1 card), Hyderabad man drowns in Australia (Jan 1 card). Single source not published: Owaisi deepfake case (TOI), Annamayya SI death (Prajasakti/Eenadu not opened). Not opened: NPR (robots), local10, ANI, ddindia. Chrome unavailable; build_previews rebuilt other pages badly so only 2 new s/ pages + cards kept."
   }
  ],
  "seen": [
@@ -5228,6 +5228,211 @@
    "url": "https://globeverge.com/world/centre-sanctions-2-lakh-houses-for-telangana-clears-rs-1-450-cr-aid-ugo0j2",
    "d": "2027-01-02",
    "w": "review"
+  },
+  {
+   "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/more-corruption-cases-registered-in-ap-assets-worth-5418-crore-detected-claims-acb-2019260",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/amaravati/acb-steps-up-anti-graft-drive-registers-161-cases-in-2026-1158459",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/amaravathi/ap-acb-report-2026-161-corruption-cases-rs-54-18-crore-assets-identified-1051214.html",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357564",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349715",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://telanganatoday.com/two-dead-four-injured-in-new-year-accidents-in-khammam",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://www.thedailyjagran.com/education/news/pm-modi-to-distribute-71000-job-letters-and-pmvbry-incentives-at-21st-rozgar-mela-on-january-2-10342121",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmNFWFlQM1lwaXpnN1dfOHpvQmx2eUhnNUJXWjk4d2F5ZlpGcGVicElqOFRVMWxIdGlCcGo0Mmw5bWZfQU5LS2l3bmo5a2FFc0Y1aEhlVnYzdW80XzRIaXBrSWQtdEFwazdMcmhLemNaR3RKMVBIMHcyc2pWeHJKaUJodXlsVzlubHp6YllSWWZtWnFZcU8xSEZ0QXNtcmNBb0tR?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUk3azE3RXBoZS1nUVhCOGJkRk5aZlJONW1OUkpJc2h6MFoweTdaSTdCTHpwdklQZ0x4SGNGeXRxdDgybnktcXVLdGhEcGhfQzFiaThCVHN1Q25mMmhfb1EwTUZCc0M5S0NhaFRrRVpqYWtkUXRGYmlrM193YXp2Wm1JUHlOMk4zTW1rMlBtLVBvOG5SR0NrVmZHUllEbTlRakgxY1F1RVg?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQU0F3UlRiMGM1V1U4RHF0cFBkcXJQX3RMZ2puLVhRV014SkJSN0drTE95d2J0VEw2Nk5zbGFpbFdVNnZsMmdzZ0VTQmM5RHBaWUd3WUlfSFktLUtieDI2RXN4bEJXSWthelpjbDE5eEl4NF9VN3Nob2pUYTExSFd3RUFXN1BtZW9LSzF6X2lHdGdtMkUxUzRXMUdrbmp1LWxSVW9VTEZqTFhuczNVWDN3eEpHUVg4WjZuQmpWbkd1OGpaUHBsWGIwTzRPT0tvUElQWlFUZksxNWJaOGRYZ3lZalE0a2NMSFQ5d21keXk5OXdEenhNZThlNWhNX1g2WENTNE0tZHhBUnFlRTZBTmJhRnQ5bHlxMWhWby1FMjQ4YXU3cFZ2WmVZMWtEMGRlTXZsaG8yLdIBugJBVV95cUxQcEd4bUtZSDI5VjBjb2stOUFDWVRBOHNVRGZPYW1zOWNsOUhMaWdrSXJqLWpQc2hmcUZMdEVMU05jTzRQcjNPdmZjUU9PbVVGNWYxTzF4NXdrUE5UbEdfbTUxZlMyY1JKMXp5YndyQVBKcnluYk9UeUo4ZzBOblR0YkhyWmhIcm1aWVM0QVZNbDVna0xPcXhDTDJBT3QxNmNwQWdZazkxcndCNnRzR1NEWG05cldLRDFWY0RnSURXX3FmU1M5UTd4RHZ6RzFSSW9XMmppckZNdHpTeEVfeUM3dE9SQzBfX2lZRV9OUjJIcjlXZ0d6azNIc2J6VFFyVDBfRHQxbERhSzd6S0UxVERkOExLc3ZaQUFuVVFXU2hGcFZRQnNXc2FRaFlyMTYweW15eGRRdWhqcWplZw?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVhVYlF1QVFzOEFyeDlyUWx4TmFyMnpDQW5CbmJSTmdkS01OaUlhWjdYSlZBQ0VUMktWaW1ndkZpTmx5QzJfYy0yZjVleUxrM2gwNmk4QXY0ZUo1Yk9lbHNJWFZaOUdRZzBsa1dTd3RacWVaU21NejBMUnVJSzNwSkhrYXJGNG9tZ3JWWHVfdlBKR2hNdDFFQ3dzSU9IMktYY0UwSUhxUdIBrAFBVV95cUxNaG81bFBYRnF5Z1pkd1Z3amVqWkl3Y29qMUFNMk4yVzMwRldseDM5ZGxnZnhtaUM0TDNMOVBxR3NkZElsNFdKUUd2WmFwUFM3MC1fZ3Z3T1oxY0FQY1NqWF82eGtGekRMLWRjeHUxVGxZcEZEWGFwME1DTDVsOGhZYTFzMnJsc0lRVzBkcGVCRmFWLWxzRUdkYVVjQXBxTDlMT3lsSGN0eW43RmJq?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObkttU093emh2RWRkLWpZR0dHOU5QMGwyVmI3Q2ZLdS1fS2RCaFpKU0VOTWVNUy1idHhldmQydi1wQ2JSeGhNY3NGQmpfYXpteXMzS05aNlQ4VUk3V1hsaXBtS2tXUW5JZHUwYjg3ZUhITktZQ2dHOXh2LW1kS0Y2OWJjc2I0c093a2p6VnFpbS1QWnpVNDVTUGFJX3lEeEhKNXVaSksyYkhlZnZRNEk0Z3BwcW1yRXlkYlU4TU5WQmdYS0RKWENDdnlmeXZpWlBVcWw3MEdmSnJSNVc1OVFoN1ItTkVpRW9ZWEHSAfABQVVfeXFMTjloTVROQ3puTXlVUUNvcFdXZzZ5OTNFWDAyREJIVGZkb01RczFFNWxQX2lQNlJ0QUQydWpWQUhVMnM3QjlNRmk2bzRtNnVlOEpLTFh0TmRFc1pKZ195aEtta3B3b1h3R1BiZVRHc2prV3VfV1FiT2pHaVA3MVhlbUhmYXJMd2V0bVg4VldzRDQ0MXJyUkR5QTJOd3VfZ0hlZ2JvWTRfREJtV1JVQVlfY0pzd3k4WGFxTVA3WEVKXzRaWVBrVHNzaDFMZ3h0RG5Ic0ZVWGZEMHI0RnY5Tk1MYWtGWDM2a0xTSjNpdldkWEp0?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://telanganatoday.com/two-dead-four-injured-in-new-year-accidents-in-khammam",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSG85Uk9lWGRiR1hBZEYyZnJnOFF6UHNHbmc2MUFwc1owSmNUOGQ5S0lxN0N2ampmVmxUVGVmUW1HYXdpdTNPcHltcnVBbkpxenBBVEJ5SkFxMkRMRGp3Wll2RWVlTHYtRTB6WXNxN1FxeWhTcUdUMXRnZngzU0FFa3hBOWQ1STlF?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTWNpcDhwNXJTbFpZcnFZQm84QmhBUldxZ0JPS01ZWFlFZVRCWFlMTVVoeERqV2xhSGNrZ0NSeWxETy1uNFdiT29OZmJhS3FMajBxM3o4N0wyQ0Mtd1h3c3FxRFJjcDZZeXNoUzBIVzJmRzNqN1N5TWRWSjlyV2N0QWROUTNZci1JN3RoT2ZRTWJEcngtUFBTOHdWSDVuckZaaG1hRXpRNkfSAa4BQVVfeXFMTTk1OTFiQmx1NW5hNXUxVTM4MngtNWR0VUFsd2drMWZ1YXFTelZvUVJrSDFBX2tUM0RlTlZDTFFTRGZyRE9ibk8wblIxWHF6Q1NGajdxbEpGd1JQUkZNSXpKTkJqUUFHQ2hqUHgyYUVyUWJfc0xnMFcyNTlLODFKRm4zdTNvSWJ1ZDh4RjlUZ3JONTZ1ZDlJRmotUVpnbWx5WnBRcFdtQlRzZEVtZFpB?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3c4dExMcFY0a29PSTdXQUV3VUxLWXpOYndfT0tLNnM5NzFyZ0FLMm5OWFVHTGR5UkI0dEJqeVJKbk5VR21HVDdhU2RORUFqX3ZkaWJRaG8ySkVkbDRNS1NPWTlsd0FsZGJ5VjRnUmZKcGprbjQ4ZnBiY1Vobm5DZ25pdG1JV214Y19xNFlMX2p1VzZUVGNmYtIBngFBVV95cUxQRVhsTlZIc3dfQ3FJV1RUOEEtTnl6cnpBTTNGbHVEY2hodkFDdTZpeEJtNEN6dDlfWXRZdGVsbFZxWkpseW5sMkRsbVJGRjU5QUx0d2xJMDhHS0RlOUpmakVXMll6LUhBMVVCWkhWZ2hhNl9LdmlKUDhkX3JBRmViNGNhenFuOFlKZXBHamtnSTExNkJUYmlENk9tZzkwdw?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWZXd1U3X2FkT2tsSG12TlAxS0xDZVRfeE1TdlVxdnlRTHFIQU9haExaUjd1OWpLRGZTRmVaaXI1UzZqbUdrRjBmNkhmQzEtYjB5bm1QZXZmeEZ3cjdKS0lfQzQ4bDlmYnBLeHV5MXZaQkFOckp3cVB3WVcwYXo2dVo3blhFdTY5SzZSZk92Zk1nV19oQ1lBbzhrTVlIalVfT2o3T1NCN0plZmpISlJGUTdxWGhqSElfUXNWRy1VcmtlbXMxYV9QSg?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSm4yV1lFQkZkSHJZZGxlZ05sR0pUNjV6Y1VUY1lBZU9ucVJQbklwYzAzRFRIZjk2V1BhRUZ5MHY3ZG5IUG1mNkdaTlpsQXVFWXE2VjNKNVNUUGViWjVielNrU0tiandsS0R5ODBmMDQyTVc1RDJFTS1jSGhWU2d4S1pjM2FXRW9yaWpFVklZeE1Qa2RWWFZvVi1nX21BYXU5NzYwSzItS05Ga2RQcU80WlVvajJmUGs4X2k5SWpTTUVjWTlkNFJkVXY0QzE0V19LX1lsaHh3?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUU5rLXZORlhrOHl0akpuenlxRHJpNHlranRVX3pjOGZxb21JTzV0TGxhSl9WZ2VUQmt4TEI0QlFQQ1hOb3lOVFJXN1BRbVZIRElDSExSYndnSGNFVXFTWXZoOG9tTTFtSG9yLWNfbkhmOXZwRDJBaVFqaXZ2NW1iSW5TOUkyUUxzQUF0V0trUnBQQXZtQlo0bV9DLUlyVnhhSGl1ZllxY0ZHQQ?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS2hTOUVUYUhZS2lWWDZPWGszNDJ1WlZJLWtQc2VRRi1ORDhpRUhQTHhQNUYtNmk3MVRNWW5MRWJlWFo0MGJSX1BhQnhiNHdCRWVtcWgzbEpCQmJhTmJWYkR5MkRDZHBKcjlVUjdVN3Ryby1hWDZsY2tCQTZzVlZOVA?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaUpTR3hEeEh5XzBla2VUS0x5S0NaWkpZeVJTdFpfWVY5OWtacmZQMk1yQXZQaXhWeG5oQ3hEMlE0S1hGOFlRZmlnbG5OVUh2ZkNPTnV6QmNjSWtXWjJYWGx0UmpQX0dTbDRHaVA0VkIyVGJhd1dZMEVpZ2V5WUJQN1F5dnhzcFVvQTViM29Ua2Y2RFozMzZJRXo3Z1gtNEo3TkVFR0ZHMk1iT3JSUHlxUFFQeE5JcFBZUEx1RGg4MkxlUFdzby10amNjMUZSZHdJNzRn0gHYAUFVX3lxTFBiN0d3YzVUZkN6M29ZUkJvNGVKV1lNVlFHZTNvbTk0VldBM3hUYms1WVEyQkZnR0x2dmlrZHRGU3VoLXNZZkcyNlk4ZFAzUEdRS0M5d0txZlBhMkhrNzVpWXBENlJkUWtuVU1Jd1NjT0l1aU9oNFRFRUgza0xaSXY0b1VsdTdaRldmTlV6WXlESHRvUkRZLXVVUE9vOE5YMXJ5RjZzQV9XWS1ibFh4Z0ZTdHNhaXE0bDR0cTlqZllnZ185UDlxcnFCS2c5QS1VUFJxdG13VGZNWg?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHLW85T0JpRHBUV3loYXNQa0hHMTh2Vmh0MmlKdlNGUG1Hck9uMjRQTllvUzRaNUpRckMyR2ROaFZoU2NYcWJuVEhXckVkUmNfSGJtUWRPRkJJVHVkM3FnTkFhNF9IQkU1a3prM2N2QWh5T2xCZS1INW51UUo?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT2xsa2hrVkxxQUNmTFlNbVA3R0JVakdUQUZlN295N3ItTmM2ZHpyRTBRcEdfTHU5RVFib2pYV3hSbE5YNmZPVmZ4c0RqYUJOX3M1a2NySS1sQXdPZmFnOFc5WldzSW1OMFRmblRlb0VOY29DQ0VIX29Rank0OE9vN2hvZndweDNQVWNQMEVn0gGTAUFVX3lxTE0xbm4tU0Z6R3FYYUFyNDI0cm1sUDVvT1ZCdXFkWVJtMUFaYy1RVkg2b29PamdwM0pVZE04ZGZDMlkzclQxMG5JbVpOWHRGRnJiZDA4V3dFX001MUpxWWJSTjd6Z1drNlhreUtEdUtQRGViOGJRTDloVldia3ZFSmphRjJ3VHRpWDVpM2lsMUNpbTh4OA?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc0JURWl3Ukx0bVY5cDVpOTYzLXdwbTA2V3RnUmxyN1E5cmZRNVNCTGdJTTBRR1dCWER3TzFmVmJmQ3R3WmhmU3lOcWVPYWNSb1ZOMXIxQ3RUc1RkSlBJYnd5UjdoeTJHUVdOX2h0ZXlZTmJ5R09qb2tRY3RnQ2JVak1vMU5qSXVaNTVydnA4UkJxYmh0Q2QzR1RZVzNOdjFvZWdNWlJHQ05SM2dnLXFqNWJLeW1rXzZjSFcwOVN5Y2VQRVhMekpHeUk0aE0tYVk4czFic3ZKel9TaFZfZVQ2RjJnWkFWblM1TlIwY3RfTEVCWlFUYTlPUUhRVlBPUkZBZlpj0gGIAkFVX3lxTE5HYl9iQTI0Zk1qTFA4dzhBQ2hOODhrYXNnZkg1NHhMZGFKWUFiWEtuUWpVVEw5Yi1oXzk3UEZfU0NCTmN3Vkxqd2lLeG83dk1DTUczSmduTGxrRmo1TEx5MUJ1T1BzMWFqLVA3aG5wZkdDenlzeXZlcEx3MzF0QXZBVUpvTlAyb2RWN1o0VWR3WHU1MlRMQ3lhOFVGVDE0WlJzNUFYRmx0clJUZ3BFWmxERFZ4bmNOeUJmR0NocG11UElpV3oxNDljeGtIblY5dGpuajBCZUdqSWlMOV8zaWFyaXRaZzIzSHBaVVhTbDU1ZnAzTGR0OEhpYjVRRm1ubXF4MmZmM1YxUg?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTW1LVHdkejczWDBsMGFwOU1RcVE0TXJCN211V0lmaElXMTQzcVd3TWFMZE5uZy00dGJWaHFMaV9CM1NUNkUydHBvLU5WVTlFcXh0cnpJU3FqNEYwdFU3YzFobzU3emYwb0hHRURfaG0tQkdFcndLVzNzOGVOQmEtNV9nUElKT2o2UjJGb2d0bXlNUlhmMzlSWGJQLWxEZmlkNUVicTVycW7SAbABQVVfeXFMT1hfMXcxNDBUQzdxOVlvNjFOWGJsZnJ3NWFrVUlSU0ZNOGllVlNhQ0JidUwxVVNGaVVOSWNlV0JMTkxGR3hiVUx6Vkh6N3BoTVd4ZUgxaTltZjJzTDRGLXhNSVh5ZC1xRGQ4VkIxUjR1Q2RFQWVYdTJ6YjlnNzg5OTJtRkJBQ3luM3ltWkFRU3pnUDFsNVBnOWZpRVBCaU5mOURhUjJjMFY5VkU2OE5telA?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVnVwdUluMHhmR002MjNzVlVDQnpLSlJ4cTNZUXAwSV9PMHZENUluaTVKUXpxNVlIVmRmc1BTcnlQU0QyMWhhandBNEhpaHlvZDZNOW1tTzZXSlJ5cTFicXdJUHNIcU5yTnRwcVNMRnp3czE3aWFyZWl1YmxqX0tyWFZXdTNqbjFLaWVNYnoxY01tSmVuS3BUa0NkejlrM2Z5V25tM0pZWjB0YnFXY3ZVX2JFZ1I3VElHN1pESXlWWTVrQ0ZHSlpDdzlfT0QzcTBVZTNtUGlmNHhJdGgxRG4zSldGTW9UY0xhUHktM0FPMkFnZTTSAfgBQVVfeXFMTkZtTEVjMW9iMTlvdXg4OXJQbW5GN3dxaXU3eHlZY2twcWdKRGV5YzdUVGw0VEp6RUd3ZkJINnJIbnpEc3hNQnN0Y19IbGQtcktKQUY2eGtJVXZYYVFVTXZyTTZsMG9ybWdyQk56REpJdDhISG5YQi1UY0k2clI1ZUpNVkhzSFBqeVVWdDlQdlNCZHJoVU1ya05RVkRERnpGRWpHaTBtSUVPcnJ0empZcnlIWU1TVzJESDM2Q0VTOWtBLUZrS2NtdTJ1Y3A0UFhoRWJDMHdGUjZ4Nnd5dlItY0FNZUlUN0NqZ3I1TXFnNy1ZemxSM082RWs?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWGtHM3JQY19BQXFrRDBBUWpzYWNvSVM2c2ZaNnQ5NE1WcmRMMWFoM1RSdVRaZEJ6T05MMGNBWGE4RFZhMG9yRFNSSTMtQnBEQm92S2dFOTc0M3BzeWhnbFFsVlZQV3FNVm40SnpPYzRsaXFlLXN0eFlrcXJILXNXVGREV3RLOXlsM2U5S2h5SUlZZEdD?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2RW5DVTh1QTNlUm5heldDNTE5cUl5VlptOWRvR1gtNDRtNjJ5X3k3RTd1MW5hOXEtaHczNElPQVBYczdkY181ck5IZTZEQm8teWhZandVNGFqYld1bEFBRWtETFdUWmNfenJwZ085azZBRWhOXzRyX3N3?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQzBtV2NOd1B0Y3EyR05rYVRXaUZnaUo0SktKd1RTY2haNHJVT2hXS1JmbmI4QWFxTnFFc1V0X0JmR2pod19OQVZhTGwyVjJreEFwT1ZlWXo3Z3htZDZNTVNTQ2NrbktVWWFsTjhSTzNmMFJCNnc?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMG9Hc1FaVlp0Y0xWWHctWmhtZlhLaEJWMXVTNUo4X3RlMVExWlhwQXE3MGJ5YzExOUwzVDNEak45MXNrNGpHblZ3ZWxDUHpYMlQzc2ZGXzRUQURUT3hxWnM1OWNyeDdyWFk3Z3RfdUl4TlMwa0RIb0J0NEJKM0YtTG5MMHZSTzdXOWlLanNXYTRhMnFl?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS1FrWXp3ZUVVU3RoMmpMamdXTURGRHZkSUVwMnM1TUNIczJkQVVfczNzUlctdXJVUEdWclJ4X0hnRl9UM0dldTAzcHBnNVlBYVVYalV3bE9yMzNoOUd1UEdyYzVua3BvdGxLSmR4RnpMbkxsemdDbFdSQlNlOGJ5UU1wNWtyRFFMVlNxMmJEZXZoX0Z5NjhJaGg3cENBdHdydTQxNVhjbHpGb01FaEk3NUJ3?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVpFMWRjN084TUNkYjJKVEprQUF4QS1VbGtrcmZRY2dvamJYSEYzMVRZYWdCWGdiLTJNTC1vYXpwTUtveV8xTGc5OEc1NXFKLWd4dVNzZ1lLYklnYmRCMEdnSWc3MnNrZ2FnUmRMaW5nRURfNFZyMHdUWFc3eTl5aTJ3ajBOdWJXdFkzcEFuaXJ3bE92cFZ6TEZXZ3pNWW4yWEVHeDYxN3ZyZkpBY05Kb01qYV8?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjN3VEQ1akowWUdWS3M1WGdjdmxXLXN5MjBvelgxanBSTlBrOGZ2dkY5QlBjTHFXSEJaSC1OSkRINWs0bGdSMElnX2JhN2JuQ0xTdnFKVTRMc3k5NnZweVl5R0h6b0lQRVlIdUE3QnZNQ2pOZW55ajhtbkF0R3FMdkZOY0d3c2lxOElTWmdnTTJtTmpYeElnSFQ1aGpPMnFneFNhaHNWRVF2U2hwZFlkOVhraVA3WXPSAbwBQVVfeXFMTkZFZzZxQnJtTHBXTDNITnJRUkttNWZ6UVozTkhQN24tUW9HajhoNnEtNEFWM1BpWVFidEJRSUpCY2ZnS3dtRWhqQklRbVI5anlfWHBxX0plTE40WDhZVVo2cmxtREs5cUdEMlROSk91SDRPSHlRTDZONWlBMTlkR0IyNms3ek1EZVg0azI4M1IwS2ZoRmZHaGlhVGJteUY3UThNTjctdk1yNmxTeU5ZdlJ2QU5Dd2xQUTNDTzk?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYklkRWpmNUVGeGVnYnQ3WnZLVmZ4ckwtMldIUHFEOEU1OFI3a0pnT19BNTNoTEZFNFM3azkxSm5pdU00MExIQkh3bWFCQ25uNTRna3pCMENBSUl3ZWtoVldtVFB4MV9QNXNXenR3WWhGSVlTM1FyMEVNMXRRZVhDVlJBdS11RGNTell0WTBta044T2tPSERZY3ljZ19uQzF3VXdmNjVnSnBsaHFXVWxycUp0bS1OLWRHc1M1TXBPamcwWUpKNzRNYi0zT05mbFFURm1iek1BcFdpM1U?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUWRaMWFiM3lqOVR5ZTVKYmhtd2Y1QUpCb2g4c1dpNFAxb2lPYzBSUGY1YXBxdlpIYWJuOEd0TGJFM3RnLVk4OVFjVFhweVFvR2I1LUFvd0pRSk1QaHUwd21mdW54emw4UXNXOXFOOEs5QXJaWXQwbWJBdy1SQUd4SDFyYTRzUl8tY1E4V0dRQk9HV3MyT2o1ZGYzVEdWNDlCaUo5U2xPMS1wLXfSAbABQVVfeXFMUGVMVG9pTE1hcHJpOVNfRzliM2hPTzkwX3lROFA0clJqVlI1SDY2VEVBeDVDSEJEMjJQNF9VS3hYdElHM0RQTlpsS0VjanRDYWNkMnBTRG1SUE9DZ3M5Y2JCM0ZJeldyalZJbGI0OTV0YjlLYXlJLVI5YlhEemlscDJEYTdVZ2VwY3MtRVJOX0tncEVselhCa25jT21vWHdQbzJ3dXVnYWRIRXc4SEVpeUU?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3VXbDQzdEVWU3NHV3o0dThrR1dWSDJkS2VJVl93MmpMT01KbzdSdnpBTkN6QWRGcEdkS1o4NFBXNGtZNWlPb0RFVDVyTEEtQkVZVjdFdjQ2cXFTN2tVMkxRUkR6ZEwtYUZnbUwzbEFMd0dEZE5qRnNrSGdPV0Y5OG9yNjBfbVR5dTZKVXRFNzhQdDRqMndDRzVHRzByemF2MXlVYUVpeVh1ZUNkOVhz0gG0AUFVX3lxTE0tTHpZamdYMGRURU5KaXFISkMtY1F3QTJDVm5KOWpWRGo5czh3dFBpN3UxN1B6WDlIcmdLdzlGQ21LcXlBQ2ZUSUtuYjV2eUNfUDNfZDJIZk53RTlRanpYTnZCV1lHWGF6YXhicUplbHByTlRWVnAwekdpcGMzMkNaSnJUWFlIZWh5Y2haTVNGNHhxUTkxVWtqV01BQUZKQ3pud0RXYWlZaWs5Y0l0SDg2dTlyeA?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc0pGZU1TbDVGZzdGT0lMWDN1WXVzdGtZVlFCdGxlR2RNQnNBMktENktXQkxZRkp6V2pZdXhWMkt1eWhyQzVxMExraXI1Ml9NQTk3LUdlLUFSb2lGeWpsTnQwT0NxSC10T2hUUXNBQTBnZFdtQUVmRW1qY0NqZVc0R1pCUGtlSmVvcDJvWF80MTl0XzF4V2JrUUxOSGFUVjBjZ3ZQd0ROdHR2ZzVjTjl4NUxxNi1IazhFRkFNMnF4Yl9UUjUwV2ZiS3BETnczUWJ2SV8yMmhqTjZhRW04ZXp6a1FlY1ZoTld0czM00gHwAUFVX3lxTE4yd1JDeTFEcjl3Uy00d1R3NFl0YjhPWHVtWDgxcGVDekotcXh6S1pjN3psQmFFY2ZyLXVpa0ZUWlhOMU5vcWpLRm9sWTVGX0tyVEpGUGJIOElqQTRGdVJKV1AybjFySGJNRU5leE1JOVItZUpVelJNV0xIR0gxejBESXUwWVJESGtDcU44WURtTzNkNzVpZjRsYy1uU3VWUG0xdUxxVGRyLVlNUkR4aEdrNXYzLVJLWm54LW9pUU91dEp6RHhlUURwWXBubW1sRjFMNUFzT1NlVVVqUWZ2Z1daOVctSmpacTc0TmlCY1l1Tw?oc=5",
+   "d": "2027-01-02",
+   "w": "done"
   }
  ]
 }
