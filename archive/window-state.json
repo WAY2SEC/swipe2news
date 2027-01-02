@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T16:05:00+05:30",
+ "cutoff": "2027-01-02T16:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T13:35:00+05:30/2026-12-30T14:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 5,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 05:35 IST 30 Dec. Feeds 13:42 IST, 77/77 ok; ~1,023 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone reset to origin/main. Published 1: AP extends liquor sale hours for NYE (DC 12:24 + ap7am 13:29, Excise orders). Duplicates: AP PRC deadline (29 Dec), HYDRAA lakes/land (28 Dec), AP AI Living Labs (28 Dec), Cyberabad free NYE shuttles (29 Dec), Adilabad IndiGo job scam (29 Dec). Skipped (before lookback): TG liquor timings (V6 29 Dec 20:55), Mulugu missing boy search (DC 27 Dec, Siasat 28 Dec), Markapuram 18 solar plants (27 Dec). Search found only old-year pages for Hyderabad Metro NYE, AP early pensions, tomato procurement, challan discount. District searches returned only tag/old pages. Index/en/hi/te/sitemap reverted after build_previews."
-  },
   {
    "window": "2026-12-30T14:05:00+05:30/2026-12-30T14:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 15:35-16:05, lookback from 07:35 IST. Feeds 15:43 IST, 77/77 ok. Existing clone used (add_repo not available). Published 3: Karan Singh quits Congress (Tribune + Greater Kashmir), JEE Main exam-city change till Jan 4 (Daily Jagran + SarvGyan), Hyderabad Lit Fest Jan 22-24 (NewsMeter, pic logo). Duplicates: Kamareddy collector (covered by 30 IAS transfers card), Modi CCS West Asia (covered by Modi restraint card; no new confirmed page). Single source not published: Shadnagar RDO surrendered over govt land (V6 only), Adilabad clash 3 held (HMTV/Eenadu not opened). Not opened/time unverified: Vizianagaram Swachh Survekshan (The Hindu not found), cotton duty extension to June 2027 (PIB page found was Oct 2026 release). Search indexing lagging; district searches (Nizamabad, Medak, Siddipet, Srikakulam, Vizianagaram, Prakasam) gave no fresh items."
+  },
+  {
+   "window": "2027-01-02T16:05:00+05:30/2027-01-02T16:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 4,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Window 16:05-16:35, lookback from 08:05 IST. Feeds 16:11 IST, 77/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 4 (all pic logo): Vikram Misri Additional NSA (Tribune + Business Today), QatarEnergy halts Ras Laffan/Mesaieed ports (Report.az + Doha News), US Consulate Hyderabad security (Telangana Today, single routine), Ponnam Praja Balam El Nino review (IND Today, single). Duplicates: TG+AP Rs 618 cr New Year liquor (covered 1 Jan), Kashmir avalanche (covered 31 Dec), Peddapalli residents container crash (same as 1 Jan Somandepalli card). Single source not published: Amberpet 2024 couple murder SIT (Telangana Today only). Not found/time unverified: Medak man kills mother (Andhrajyothy/INDToday), ex-Amazon dollar fraud gang (DC), AP health indicators central funds (The Hindu), Kakinada-Arunachalam train, Vizianagaram Swachh Survekshan. District searches (Nellore, Kurnool, Guntur, Tirupati, Nalgonda, Suryapet, Karimnagar, Warangal, Adilabad, Mahabubnagar, Khammam) gave no fresh items."
   }
  ],
  "seen": [
@@ -4858,6 +4858,36 @@
    "url": "https://www.v6velugu.com/shadnagar-rdo-surrenders-following-allegations-over-9-acres-of-government-land",
    "d": "2027-01-02",
    "w": "single"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/india/vikram-misri-appointed-additional-national-security-advisor-for-two-years",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://report.az/en/energy/qatarenergy-suspends-operations-at-ras-laffan-and-mesaieed-ports",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/security-tightened-outside-us-consulate-in-hyderabad-amid-iran-conflict",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://indtoday.com/ponnam-prabhakar-reviews-praja-balam-in-hyderabad/",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hyderabad-police-forms-sit-to-re-investigate-2024-murder-of-elderly-couple-in-amberpet",
+   "d": "2027-01-02",
+   "w": "single"
+  },
+  {
+   "url": "https://telanganatoday.com/kalasagaram-to-present-daylong-musical-tribute-to-oothukkadu-venkata-kavi-in-secunderabad",
+   "d": "2027-01-02",
+   "w": "skipped"
   }
  ]
 }
