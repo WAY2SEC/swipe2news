@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T08:05:00+05:30",
+ "cutoff": "2027-01-02T08:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-29T23:05:00+05:30/2026-12-30T05:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 10,
-   "published": 7,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 4,
-   "skipped": 6,
-   "review": 1,
-   "gaps": "Lookback from 15:05 IST 29 Dec. Cutoff was 23:05 (night runs 23:35 left no state), window 6 h. Feeds 03:38 IST, 77/77 ok. add_repo not available; existing clone refreshed. Published 7: TG Assembly delimitation resolution today (DC 23:24 + Telangana Today/IANS), IAF survey Adilabad airfield (DC 23:09), TG domestic tourists -3.8% (DC 23:52), Mulugu police return lost gold (HMTV 23:29 + Suryaa), AP seeks El Nino aid - Atchannaidu (Hans 02:27 + DC 23:14), Srisailam hundi record Rs 8.44 cr (DC 23:47), Maldives aide denied entry (Millennium Post/PTI 01:27). Duplicates: TG EV tax exemption, Rajiv Yuva Vikasam (13:32, covered 29 Dec), judges retirement 62, amended Water Act. Skipped (old pages): TG New Year liquor timings (2021/2025 pages only), AP tariff (19 Dec), APIIC FFCs (19 Dec), PMAY-G 2L houses (25 Dec), AP 6 industrial parks (2024), BJP delimitation slam (11:42, before lookback). Review: DRDO Pinaka test (India TV page has no publication time; ANI/ThePrint/Zeebiz not openable). Single source sensitive: Mahabubnagar farmer electrocuted (NT News only; Eenadu refused). Not opened: Gottipati Rs 6,000 cr power (Namasthe Telangana), Ramagundam 800 MW (TOI), Law Academy (Hans), Google Cloud breach. build_previews run; index/en/hi/te/sitemap reverted."
-  },
   {
    "window": "2026-12-30T05:05:00+05:30/2026-12-30T06:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 6,
    "review": 0,
    "gaps": "Window 07:05-08:05 (07:35 run had not saved state), lookback from 23:05 IST 1 Jan. Feeds 07:15 IST, 68/75 ok. Existing clone used (add_repo not available). Published 1: TG 680 service medals GO 102 (Andhra Jyothy + V6). Skipped (old pages): UNIFIL withdrawal (31 Dec), Revanth-Governor MLC (Apr 2026 page), AP investment target (16 Dec), bank holidays Jan (31 Dec), steamed rice PDS (no current page), Mojtaba Khamenei assassination report (unconfirmed, single report chain). Duplicates: Iran strikes, Kurnool crash, Praja Balam GO, NH-65 toll, constable key, AP liquor. Chrome unavailable; build_previews timed out, only the new s/ page + card kept."
+  },
+  {
+   "window": "2027-01-02T08:05:00+05:30/2027-01-02T08:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 08:05-08:35, lookback from 00:05 IST. Feeds 08:20 IST, 73/75 ok. Existing clone used (add_repo not available). Published 2: Saeed Jalili killed (Arab News/AFP + Daily Star, IRNA state media; sensitive), Hyderabad zero road accidents on NYE (Deccan Chronicle, police). Skipped: Storm Eric France (single source with injuries), Nalgonda theft (V6, 1 Jan 10:03, old). Duplicates: Eagle drug tests (8-positive card 1 Jan; 73 vs 8 figures conflict across AJ/V6), Ponnam 50% road-death target. Not opened: Amaravati rail RUBs (Eenadu/ETV only), TTD 121 kg donor (Eenadu/Google links), 14 trains superfast (HMTV). build_previews ok; only s/, cards/, web/ kept."
   }
  ],
  "seen": [
@@ -5513,6 +5513,41 @@
    "url": "https://www.thehansindia.com/business/bank-holidays-in-january-2027-banks-in-telangana-to-be-closed-for-9-days-1157877",
    "d": "2027-01-02",
    "w": "skip"
+  },
+  {
+   "url": "https://www.arabnews.com/middle-east/iran-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-3018547",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thedailystar.net/news/world/news/irans-former-chief-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes-4375586",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-reports-zero-accidents-during-new-year-2027-celebrations-2019319",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
+   "d": "2027-01-02",
+   "w": "single"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2027/telangana/hyderabad-eagle-force-drug-raids-73-positive-erk-1591578.html",
+   "d": "2027-01-02",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.v6velugu.com/eagle-force-raids-in-hyderabad-on-new-year-celebrations-with-28-special-teams-and-cases-booked-on-249",
+   "d": "2027-01-02",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/aim-to-halve-road-accidents-by-end-of-2027-telangana-minister-3611373/",
+   "d": "2027-01-02",
+   "w": "dup"
   }
  ]
 }
