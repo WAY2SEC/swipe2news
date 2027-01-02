@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T18:05:00+05:30",
+ "cutoff": "2027-01-02T18:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T15:35:00+05:30/2026-12-30T16:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 1,
-   "late": 1,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 3,
-   "skipped": 6,
-   "review": 0,
-   "gaps": "Lookback from 07:35 IST. Feeds 15:26 IST, 73/75 ok; ~946 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone pulled. Published 1: Cyberabad NYE ORR curbs (Hans India 09:02, official CP statement, single). Duplicates: Modi-TG BJP MPs (covered 28 Dec), Visakha Utsav (29 Dec), TG water act (29 Dec). Skipped (before lookback/old): AP 6 waste-to-energy plants (26 Dec), TG paddy shift plan (21 Dec), Starlink licence RS reply (25 Dec), Hyderabad crime +7% (27 Dec), AP-BSE 250 MSME listings (Hans 01:42), Hyderabad consumer panel (Apr). Not found/opened: Jagga Reddy new-party remark, Seethakka LLM exam, Kothagudem rail division, AP de-addiction centres, Siddipet school lock, Lokesh basketball; ThePrint blocked by bot check. JNU student death (Delhi) not taken: other state, no TG/AP link."
-  },
   {
    "window": "2026-12-30T16:05:00+05:30/2026-12-30T16:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 17:35-18:05, lookback from 09:35 IST. Feeds 17:55 IST, 76/77 ok. Existing clone used (add_repo not available). Published 4 (all pic logo): Udyan Utsav Rashtrapati Nilayam Jan 2-10 (Siasat + PIB), Markapuram Rs 1.27 cr insurance murder (HMTV + Disha, arrest count differs 3 vs 4, no names), SCAORA letter on SC lawyers stranded in UAE (ANI via Asianet, single routine), Iran ex-minister Daneshjoo killed (Trend + Ynet). Duplicates: NH-65 Sankranti traffic (covered 1 Jan), Karimnagar pilgrims NH-44 crash (Somandepalli card 1 Jan), Hyderabad man drowns in Australia (covered 1 Jan). Not found/old: Cyberabad Rs 836 cr property tax (only FY26 pages), AP liquor 11.1% 2026, IIT Hyderabad chemical odour (Hyderabad Mail page not found), India fuel preparedness (only Mar 2026 pages). Single source not published: Bandlaguda wife murder (Siasat only). District searches (Srikakulam, Vizianagaram, Nizamabad, Kamareddy, Nirmal, Kakinada, Rajahmundry, Eluru, Siddipet, Sangareddy, Medak) gave no fresh items."
+  },
+  {
+   "window": "2027-01-02T18:05:00+05:30/2027-01-02T18:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 3,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Window 18:05-18:35, lookback from 10:05 IST. Feeds 18:13 IST, 77/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 3 (all pic logo; Smile story noart because scene picker chose a hospital picture): Future City Operation Smile-XIII (Hans India, single routine), Congress delimitation task force (Tribune + ETV Bharat), US halts Hormuz ship security (Investing.com/Yahoo + Seoul Economic Daily + LB.ua). Duplicates: HYDRAA-NIUM stepwells (covered 1 Jan), BJP state executive Khammam (covered 1 Jan), Sankranti NH-65 traffic review (covered). Single source not published: Pune Rs 92.54 cr Bank of Maharashtra fraud arrest (Hyderabad Mail), Padmarao Nagar advocate attack (ETV Bharat live blog only), Kadiyam vs Harish egg-racket claim (V6 only). Not opened: ANI and India TV delimitation pages (fetch error), Mahabubabad cycles, Asifabad salaries dharna, AP U-14 handball, Annavaram rumours (no searchable page). District searches: Khammam, Kurnool, Visakhapatnam, Karimnagar, Nalgonda, Tirupati, Adilabad, Warangal, Vijayawada/Guntur, Anantapur/Kadapa – no fresh items."
   }
  ],
  "seen": [
@@ -4983,6 +4983,56 @@
    "url": "https://indtoday.com/?p=182460",
    "d": "2027-01-02",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/telangana-police-launch-operation-smile-xiii-1158763",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/india/congress-forms-7-member-national-task-force-on-delimitation-ajay-maken-to-convene-panel/",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.aninews.in/news/national/politics/congress-constitutes-national-task-force-on-delimitation-160aicc-treasurer-ajay-maken-named-convenor20270102163131/",
+   "d": "2027-01-02",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.indiatvnews.com/news/india/congress-forms-national-task-force-on-delimitation-ajay-maken-appointed-convener-priyanka-gandhi-a-member-2027-01-02-1063446",
+   "d": "2027-01-02",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.yahoo.com/news/us/articles/hormuz-shipping-risks-mount-u-123334228.html",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://en.sedaily.com/world/2027/01/02/us-tells-ships-to-avoid-hormuz-halts-security-support",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://en.lb.ua/news/2027/01/02/57264_bloomberg_us_suspends_security.html",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://hyderabadmail.com/hyderabad-woman-bank-of-maharashtra-cyber-fraud-probe/",
+   "d": "2027-01-02",
+   "w": "single"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/khammam/bjp-to-hold-state-executive-meet-in-khammam-on-jan-2-3-1157874",
+   "d": "2027-01-02",
+   "w": "dup"
+  },
+  {
+   "url": "https://telanganatoday.com/hydraa-joins-hands-with-nium-to-restore-hyderabad-s-historic-stepwells",
+   "d": "2027-01-02",
+   "w": "dup"
   }
  ]
 }
