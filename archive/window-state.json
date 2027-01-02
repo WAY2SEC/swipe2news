@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T12:05:00+05:30",
+ "cutoff": "2027-01-02T12:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T10:05:00+05:30/2026-12-30T10:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 2,
-   "published": 1,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 02:05 IST 30 Dec. Feeds 10:16 IST, 74/75 ok; 922 uncovered events in lookback (mostly single-source minor local; search index lagging). add_repo not available; existing clone refreshed. Published 1: Singur water may last only till Jan 15 (Siasat 10:01 citing minister in Council, single, routine). Duplicate: HMWSSB year review Rs 13,255 cr (Hans 02:20; covered 29 Dec). Skipped (published before lookback): Mallannasagar/Kondapochammasagar safety reports (DC 29 Dec 00:08; covered 28 Dec), Kashmir snow (DH 27 Dec), TG decriminalisation bill (PTI 12 Sep). Not found in search: Amended Water Act from Dec 31 (NIE/TOI), AP summer power plan (NIE/Hans), AP 250 MSME BSE listings, SpaceX 605 lunar satellites, Ranganayaka Sagar seepage (ETV), Sircilla SP NYE rules, APMDC gold mines, Arunachalam trains, Yemen 28 killed. Index/en/hi/te/sitemap reverted after build_previews."
-  },
   {
    "window": "2026-12-30T10:35:00+05:30/2026-12-30T11:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 5,
    "review": 0,
    "gaps": "Window 11:35-12:05, lookback from 03:35 IST. Feeds 11:41 IST, 76/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 4 (pic logo): TG 30 IAS transfers/Hari Kiran GHMC (DC+NewsMeter+Capital Information), AP steamed rice pilot Kakinada/EG (TV9+NewsMeter+AP7AM), AP OPS option deadline to Jan 15 (Andhra Jyothy+NewsMeter+10TV), AP secretariat welfare/education assistants promotions (Andhra Jyothy+HMTV+AP7AM). Skipped old: Alternicq MoU (29 Dec), Nandyal students crash/BrahMos/liquor (already covered). Not opened: Siasat dry-tap IRCTC (search found only a Jul 2026 case), NIE HC jumbo transfer, TT Jagdevpur crash (single TT, sensitive), TT Medak yasangi, KGH boy marble (no page found). 8 district searches gave no fresh items."
+  },
+  {
+   "window": "2027-01-02T12:05:00+05:30/2027-01-02T12:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 2,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Window 12:05-12:35, lookback from 04:05 IST. Feeds 12:13 IST, 75/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 2 (pic logo): IRGC tanker ban at Persian Gulf/Gulf of Oman terminals (Business Today + APA), 21st Rozgar Mela 71,000 letters (ETV Bharat + Hans India). Duplicate: Numaish opening (already covered). Skipped: boarding-pass stamping (policy from Sep 2026, old), TG BJP-BRS no alliance (Hyderabad Mail only, single source political), Annamayya KV Palli SI heart-attack death (V6 only, no 2nd source). Not found: Samayam 19 Hyderabad lakes to parks, HMTV Kethepally Musi canal release (only old pages). 8 district searches gave no fresh items. build_previews ok; only s/, cards/, web/ kept."
   }
  ],
  "seen": [
@@ -5793,6 +5793,31 @@
    "url": "https://www.siasat.com/telangana-passenger-misses-meeting-railway-told-to-pay-rs-35k-3514392/",
    "d": "2027-01-02",
    "w": "skip"
+  },
+  {
+   "url": "https://www.businesstoday.in/world/story/us-israel-strikes-on-iran-irgc-bans-oil-tankers-from-docking-at-persian-gulf-gulf-of-oman-global-supplies-likely-to-be-impacted-576802-2027-01-02",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://en.apa.az/asia/irgc-bans-tankers-from-docking-at-oil-terminals-in-persian-gulf-and-gulf-of-oman-545768",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.etvbharat.com/en/bharat/pm-modi-distributes-several-appointment-letters-at-21st-rozgar-mela-january-02-2027-enn27010201555",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/national/pm-modi-to-distribute-over-71000-appointment-letters-at-21st-rozgar-mela-today-1158588",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.siasat.com/rozgar-mela-pm-modi-distributes-71000-appointment-letters-3152834/",
+   "d": "2027-01-02",
+   "w": "skipped"
   }
  ]
 }
