@@ -2,7 +2,7 @@
 
 Files: news.json, archive/2027-01-02.json
 
-**172 error(s), 12 warning(s)**
+**172 error(s), 13 warning(s)**
 
 ## Errors
 
@@ -184,10 +184,11 @@ Files: news.json, archive/2027-01-02.json
 - photo without verification status (imgver): 4 నుంచి గుట్ట బ్రిడ్జి తొలగింపు
 - photo without verification status (imgver): వృద్ధాశ్రమంలో MAM ట్రస్ట్ సేవ
 - photo without verification status (imgver): ఆలేరు కాలేజీలో డిజిటల్ లైబ్రరీ
+- 02.01.2027: e/gulf-city-alert used 6× (no similar picture left in the library – consider adding one)
+- 02.01.2027: e/recruitment-notification used 2× (no similar picture left in the library – consider adding one)
 - 02.01.2027: e/community-police-meeting used 2× (no similar picture left in the library – consider adding one)
 - 02.01.2027: e/tank-bund used 2× (no similar picture left in the library – consider adding one)
 - 02.01.2027: e/municipal-council-meeting used 2× (no similar picture left in the library – consider adding one)
-- 02.01.2027: e/gulf-city-alert used 5× (no similar picture left in the library – consider adding one)
 - 02.01.2027: e/international-diplomacy used 2× (no similar picture left in the library – consider adding one)
 - 02.01.2027: e/hitec-city-2 used 2× (no similar picture left in the library – consider adding one)
 - 02.01.2027: e/humanitarian-aid used 2× (no similar picture left in the library – consider adding one)
