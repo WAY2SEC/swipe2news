@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T12:35:00+05:30",
+ "cutoff": "2027-01-02T13:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T10:35:00+05:30/2026-12-30T11:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 1,
-   "published": 0,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 4,
-   "review": 0,
-   "gaps": "Lookback from 02:35 IST 30 Dec. Feeds 10:42 IST, 76/77 ok; ~970 uncovered events in lookback (mostly single-source minor local; search index lagging, generic and district searches returned only old/tag pages). add_repo not available; existing clone reset to origin/main. Published 0. Duplicate: Rs 41.16 cr fake IndiGo job scam arrest, Adilabad (Kalinga TV/ANI 09:44 + Newsmeter) - covered 29 Dec (HMTV), no new facts. Skipped (published before lookback): TG 2027-28 budget preparation (DC 14 Dec / Hans 15 Dec), crocodiles in Adilabad fields/roads (DC 29 Dec 00:32; similar card 29 Dec), BJPLP on egg debate (Hans 24 Dec), North Korea $7.4 bn crypto (TRM report mid-Dec). Not found in search: ICCC bomb-threat detention (TT), Munipalli crocodile (TT), umpire S.K. Bansal death, AICC TG coordination committee, Mahila Samakhya resolutions, Google Cloud Gemini breach, US F-16 collision, MLC final rolls, Rythu Bharosa Sankranti."
-  },
   {
    "window": "2026-12-30T11:05:00+05:30/2026-12-30T11:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 12:05-12:35, lookback from 04:05 IST. Feeds 12:13 IST, 75/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 2 (pic logo): IRGC tanker ban at Persian Gulf/Gulf of Oman terminals (Business Today + APA), 21st Rozgar Mela 71,000 letters (ETV Bharat + Hans India). Duplicate: Numaish opening (already covered). Skipped: boarding-pass stamping (policy from Sep 2026, old), TG BJP-BRS no alliance (Hyderabad Mail only, single source political), Annamayya KV Palli SI heart-attack death (V6 only, no 2nd source). Not found: Samayam 19 Hyderabad lakes to parks, HMTV Kethepally Musi canal release (only old pages). 8 district searches gave no fresh items. build_previews ok; only s/, cards/, web/ kept."
+  },
+  {
+   "window": "2027-01-02T12:35:00+05:30/2027-01-02T13:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 5,
+   "published": 1,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Window 12:35-13:05, lookback from 04:35 IST. Feeds 12:48 IST, 76/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 1 (pic logo): Modi urges West Asia restraint, CCS meet today (Oneindia + The News Mill). Duplicate: TG collector postings (IAS transfers already covered 12:05). Skipped old: Hans Nellore lemon crash (29 Dec), Hans Kurnool IVRS sanitation (29 Dec), Hans Kanchi seer Jonnawada calendar (29 Dec), Hans cold spell fog (22 Dec). Single source not published: Abu Dhabi debris injury (Siasat only), Kanakagiri Hills 10 injured (Prabha only), Colombia airstrike (HMTV only). Not opened: Zeebiz CCS (fetch refused). 8 district searches gave no fresh items."
   }
  ],
  "seen": [
@@ -5818,6 +5818,36 @@
    "url": "https://www.siasat.com/rozgar-mela-pm-modi-distributes-71000-appointment-letters-3152834/",
    "d": "2027-01-02",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.oneindia.com/india/iran-us-israel-war-pm-modi-to-chair-high-level-security-meet-indian-killed-in-dubai-advisories-is-8306463.html",
+   "d": "2027-01-02",
+   "w": "2027-01-02T13:05"
+  },
+  {
+   "url": "https://thenewsmill.com/2027/01/pm-modi-to-chair-ccs-meeting-on-west-asia-conflict-impact/",
+   "d": "2027-01-02",
+   "w": "2027-01-02T13:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/nellore/el-nino-hits-nellore-lemon-out-put-plunges-95-bag-hits-rs-5500-1157029",
+   "d": "2027-01-02",
+   "w": "2027-01-02T13:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/kurnool/public-has-the-final-call-ivrs-survey-to-decide-fate-of-kurnool-sanitation-staff-1157036",
+   "d": "2027-01-02",
+   "w": "2027-01-02T13:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/nellore/kanchi-seer-releases-2027-jonnawada-temple-calendar-1156995",
+   "d": "2027-01-02",
+   "w": "2027-01-02T13:05"
+  },
+  {
+   "url": "https://www.thehansindia.com/telangana/cold-spell-brings-fog-to-ap-telangana-states-1154365",
+   "d": "2027-01-02",
+   "w": "2027-01-02T13:05"
   }
  ]
 }
