@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T14:05:00+05:30",
+ "cutoff": "2027-01-02T14:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T12:05:00+05:30/2026-12-30T12:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 4,
-   "published": 1,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 2,
-   "review": 0,
-   "gaps": "Lookback from 04:05 IST 30 Dec. Feeds 12:17 IST, 73/75 ok; ~346 uncovered TG/AP events in lookback (mostly single-source minor local). add_repo not available; existing clone reset to origin/main. Published 1: tanker hit near Saudi Jazan refinery (Arab Times 09:27 IST + Turkiye Today, UKMTO cited; Houthi claims as claims). Update recorded (chg new): delimitation card - Assembly passed resolution (ap7am 11:59 voice vote amid BJP walkout; Asianet/ANI 12:30 'unanimously'; difference stated). Duplicate: Polavaram Maoist arms factory (Hans 02:21) = 29 Dec card. Skipped: Leverkusen collapse toll 7 (only Reuters copies), AP PMAY-G request (Hans 02:26, before lookback). Not opened: ANI delimitation page (client error); KVIC PIB release not found (search gave May release). District searches returned only tag/old pages. Index/en/hi/te/sitemap reverted after build_previews."
-  },
   {
    "window": "2026-12-30T12:35:00+05:30/2026-12-30T13:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 7,
    "review": 0,
    "gaps": "Window 13:35-14:05, lookback from 05:35 IST. Feeds 13:41 IST, 76/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 0. Duplicates: NHRC egg-racket notice (10:08), Bangladesh clashes (05:07), AP New Year liquor (1 Jan), Gurez boy-survivor follow-up (card 1o3xmol already has toll; rescue was 31 Dec, no changed figure). Skipped old: Udyan Utsav Jan 2-10 (DC 28 Dec, PIB 21 Dec; today's ETV piece not found), PNB/BOI MCLR hikes (filings 28/31 Dec; FE piece not opened), Uppal Nalla Cheruvu (Hans 12 Dec), LA28 cricket qualification (31 Dec). Single source not published: minister Farooq grandson accident (GreatAndhra only), Habeeb Omer FIR (Siasat only), Hanumakonda CT office ACB (Disha only), Chevella temple thefts (HMTV only). 8 general/district searches gave no fresh items."
+  },
+  {
+   "window": "2027-01-02T14:05:00+05:30/2027-01-02T14:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 1,
+   "published": 1,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 5,
+   "review": 0,
+   "gaps": "Window 14:05-14:35, lookback from 06:05 IST. Feeds 13:41 IST (not rebuilt since, ~55 min old), 76/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 1 (pic logo, lbl claim): Trump says 50-50/70-30 chance Khamenei killed (Khaleej Times + Times of Israel). Skipped old: Revanth-Governor meet (TT 1 Jan 21:00, Hans 05:24), Harish Rao vendetta presser (Hans 05:52), Chandrababu Kuppam visit (Telugu Post 12 Dec; Andhra Jyothy 31 Dec preview of 11-12 Jan), Project Hanuman (launched earlier). Not found: Vikarabad teen pregnancy 19.7% article. District searches (Khammam, Guntur, Nizamabad, Tirupati, Nalgonda, Karimnagar, Visakhapatnam, Kurnool, Warangal) gave no fresh items."
   }
  ],
  "seen": [
@@ -5908,6 +5908,41 @@
    "url": "https://www.thehansindia.com/news/cities/hyderabad/uppal-nalla-cheruvu-makeover-to-be-ready-by-january-1150695",
    "d": "2027-01-02",
    "w": "skip"
+  },
+  {
+   "url": "https://www.khaleejtimes.com/world/mena/trump-interview-new-york-times-iran-supreme-leader-mojtaba-khamenei-iran",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.timesofisrael.com/liveblog_entry/trump-50-50-maybe-70-30-chance-khamenei-and-irgc-chief-killed-in-strike/",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/revanth-reddy-s-meeting-with-governor-fuels-speculation-over-telangana-cabinet-expansion",
+   "d": "2027-01-02",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/revanth-calls-on-governor-amid-mlc-talks-1158495",
+   "d": "2027-01-02",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/hyderabad/harish-rao-fires-vendetta-politics-salvo-at-congress-government-1158537",
+   "d": "2027-01-02",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.telugupost.com/andhra-pradesh/chandrababu-visiting-kuppam-constituency-today-1627567",
+   "d": "2027-01-02",
+   "w": "skipped"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/chittoor/an-early-sankranti-festival-for-cm-chandrababu-in-kuppam-1590889.html",
+   "d": "2027-01-02",
+   "w": "skipped"
   }
  ]
 }
