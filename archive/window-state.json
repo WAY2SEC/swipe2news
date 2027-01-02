@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T21:05:00+05:30",
+ "cutoff": "2027-01-02T22:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T18:35:00+05:30/2026-12-30T19:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 7,
-   "published": 4,
-   "late": 3,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 10:35 IST. Feeds 18:48 IST, 75/77 ok. add_repo not available; existing clone fetched. Published 4: Ramagundam NYE rules (HMTV 17:44 + Andhra Prabha), Anganwadi strike warning Jan 18 (HMTV 17:12), NCERT book India 6th economy (Siasat 18:33), Russia strikes Ukraine before truce (Euronews 11:52 + Kyiv Independent + Meduza). Skipped: RGIA commute advisory and Vikarabad NYE wildlife measures (only aggregator copies found, The Hindu not opened), Shailima HC order (court case naming accused). District searches returned only old tag pages."
-  },
   {
    "window": "2026-12-30T19:05:00+05:30/2026-12-30T19:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 20:35-21:05, lookback from 12:35 IST. Feeds 20:46 IST, 72/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 4 (all pic logo): Riyadh missile debris 12 killed (Saudi Gazette + The National + Gulf News, Civil Defence figures), TG SAFE suspends 132 shop licences over abortion kits (Siasat, single routine; Dec 18 notices card older than 3 days), DGP CV Anand women-safety review Rs 2.78 cr (Siasat, single routine), tomato Rs 2/kg Annamayya-Chittoor (The Hindu via KhanList copy, single routine). Duplicate: APSCHE CET dates (covered 31 Dec). Skipped: Rajendranagar SIR 650 duplicate voters (Telugu360 video only, figure unattributed; election-sensitive), GBA Bengaluru voter list (other state, not major for TG/AP), Kothagudem jeep gorge 10 injured (TOI only, not found by search). build_previews root index/lang pages/sitemap reverted."
+  },
+  {
+   "window": "2027-01-02T21:05:00+05:30/2027-01-02T22:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 6,
+   "published": 6,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 0,
+   "review": 0,
+   "gaps": "Window 21:05-22:05 (21:35 run left no state), lookback from 13:05 IST. Feeds 21:18 IST, 75/75 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 6 (all pic logo, single routine): EPFO TG 2.55 lakh PM-VBRY (TT), Ratan Tata Road Phase I May 2027 (TT), Alladurg sculptures neglect (TT), Shankar Vilas bridge July 2027 (DC), Tirupati 302 drunk-driving cases (DC), Nellore Rs 7.25 cr PM-VBRY (DC). Not opened: all The Hindu articles (direct URLs refused; search with thehindu.com filter rejected) - Uttam 4 Krishna/Bhima barrages, Thousand Pillar Dwarapala restoration, fake e-challan Rs 60,000, Nellore Rural 630 works, Guntur drains, AP health indicators, Warangal sponge city; DC Polavaram 2027 (new article not found). build_previews root index/lang pages/sitemap reverted."
   }
  ],
  "seen": [
@@ -5223,6 +5223,36 @@
    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/apsche-announces-schedule-for-eight-entrance-tests-2018965",
    "d": "2027-01-02",
    "w": "2027-01-02T21:05"
+  },
+  {
+   "url": "https://telanganatoday.com/epfo-telangana-records-2-55-lakh-new-members-under-pm-vbry",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/hmda-sets-may-2027-deadline-for-radial-road-no-1-phase-i",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/1-000-year-old-sculptures-inscriptions-lie-neglected-in-medak-s-alladurg",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/shankar-vilas-bridge-to-open-by-july-end-2027-pemmasani-2019482",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tirupati-district-police-book-302-drunk-driving-cases-on-new-years-eve-2019472",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nellore-district-disburses-725-cr-in-employment-incentives-2019483",
+   "d": "2027-01-02",
+   "w": "published"
   }
  ]
 }
