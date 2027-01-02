@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T11:05:00+05:30",
+ "cutoff": "2027-01-02T11:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T09:05:00+05:30/2026-12-30T09:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 2,
-   "late": 0,
-   "sensitive": 1,
-   "corrected": 0,
-   "duplicates": 0,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 01:05 IST 30 Dec. Feeds 08:46 IST, 73/77 ok; 708 uncovered events in lookback (mostly single-source minor local; search index lagging). add_repo not available; existing clone refreshed. Published 2: drought aid sought by 5 states incl. TG Rs 20,046 cr / AP Rs 1,874 cr (Daily Excelsior/PTI 04:22 + NewsDive, Lok Sabha reply), Zelenskyy warns of Russian strike before New Year truce (Al Jazeera/AFP 04:54 + Euronews; sensitive, lbl claim). Skipped (published before lookback): Ponnam on minors driving / Nagole (29 Dec 15:26), road safety month (29 Dec 09:51), Vakiti Srihari 300 sports jobs (UNI 29 Dec 13:56). Not opened: HYDRAA district units (TOI; only aggregator), Bhavani Deeksha Viramana 30 Dec (only 2025 pages found), Mahila Samakhya 19 resolutions (The Hindu; aggregators only), Murrel aquaculture Vizianagaram, Jan Sadharan Vijayawada-Palasa trains, East Godavari crime 8.8% fall, AP cancer screenings (Eenadu), refiners' dollar purchases (Reuters). Index/en/hi/te/sitemap reverted after build_previews."
-  },
   {
    "window": "2026-12-30T09:35:00+05:30/2026-12-30T10:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 4,
    "review": 0,
    "gaps": "Window 10:35-11:05, lookback from 02:35 IST. Feeds 10:43 IST, 75/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 2 (pic logo): NHRC notices on Hyderabad egg-harvesting racket (The Federal + NewsBytes, lbl claim), AP pilgrim dies of cardiac arrest at Pamba (Deccan Herald/PTI + Deccan Chronicle, victim not named). Skipped: minister Farooq's 16-yr-old grandson tractor death, Nandyal (minor; story identifies him - privacy safeguard); Somandepalli DNA-test update (Andhra Jyothy only); GHMC official bail (Hyderabad Mail page is Mar 2026); Trump India-US deal / MOAB Hormuz (only old pages found). Not opened: ANI and Munsif NHRC pages, ThePrint. 8 district searches gave no fresh items. build_previews ok; only s/, cards/, web/ kept."
+  },
+  {
+   "window": "2027-01-02T11:05:00+05:30/2027-01-02T11:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 7,
+   "published": 3,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 4,
+   "review": 0,
+   "gaps": "Window 11:05-11:35, lookback from 03:05 IST. Feeds 11:11 IST, 76/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 3 (pic logo): Indian killed by interception debris in Dubai (Siasat + The Week + Khaleej Times; sensitive, victim not named), Srisailam tourist bus brake failure, 45 safe (DC, single), Air India flight circles Vijayawada in fog (DC, single). Skipped old: Vaishnaw digital trust (DD India 1 Jan 22:58), Visakha Utsav (1 Jan), GMC plans (vague, no facts). Not found/opened: digital-arrest ₹67.5 lakh Hyderabad (Andhrajyothy, no page found), agri varsity retirement age (Namasthe Telangana, no page found), AP new commissionerates, Vikarabad teen pregnancy. 8 district searches gave no fresh items. build_previews ok; only s/, cards/, web/ kept."
   }
  ],
  "seen": [
@@ -5728,6 +5728,46 @@
    "url": "https://hyderabadmail.com/ghmc-official-bail-denied-bribery-case-refused-hospital-hyderabad/",
    "d": "2027-01-02",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.siasat.com/indian-killed-after-debris-falls-on-building-in-dubai-3612066/",
+   "d": "2027-01-02",
+   "w": "2027-01-02T11:35"
+  },
+  {
+   "url": "https://www.theweek.in/news/middle-east/2027/01/02/indian-man-killed-in-dubai-after-missile-debris-falls-on-building-two-injured.html",
+   "d": "2027-01-02",
+   "w": "2027-01-02T11:35"
+  },
+  {
+   "url": "https://khaleejtimes.com/world/mena/dubai-debris-falling-january-2-2027-indian-killed-us-israel-iran-war",
+   "d": "2027-01-02",
+   "w": "2027-01-02T11:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/bus-carrying-45-gujarat-devotees-meets-with-accident-near-srisailam-2019336",
+   "d": "2027-01-02",
+   "w": "2027-01-02T11:35"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/air-india-flight-circles-for-an-hour-before-landing-safely-in-vijayawada-2019335",
+   "d": "2027-01-02",
+   "w": "2027-01-02T11:35"
+  },
+  {
+   "url": "https://ddindia.co.in/2027/01/ashwini-vaishnaw-stresses-need-to-restore-trust-in-digital-ecosystem/",
+   "d": "2027-01-02",
+   "w": "2027-01-02T11:35"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/visakha-utsav-2027-to-kick-off-from-today-1158219",
+   "d": "2027-01-02",
+   "w": "2027-01-02T11:35"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/guntur/gmc-plans-major-development-works-1158516",
+   "d": "2027-01-02",
+   "w": "2027-01-02T11:35"
   }
  ]
 }
