@@ -183,7 +183,7 @@ Files: news.json, archive/2027-01-02.json
 
 - photo without verification status (imgver): వృద్ధాశ్రమంలో MAM ట్రస్ట్ సేవ
 - photo without verification status (imgver): ఆలేరు కాలేజీలో డిజిటల్ లైబ్రరీ
-- 02.01.2027: e/gulf-city-alert used 2× (no similar picture left in the library – consider adding one)
+- 02.01.2027: e/gulf-city-alert used 3× (no similar picture left in the library – consider adding one)
 - 02.01.2027: e/humanitarian-aid used 2× (no similar picture left in the library – consider adding one)
 - 02.01.2027: e/war-aid used 2× (no similar picture left in the library – consider adding one)
 - rights not yet confirmed in art/credits.json (status "pending"): 42 e logo, 41 e photo, 13 ng logo, 45 ng photo
