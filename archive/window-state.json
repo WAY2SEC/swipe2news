@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T19:35:00+05:30",
+ "cutoff": "2027-01-02T20:05:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T17:05:00+05:30/2026-12-30T17:35:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 4,
-   "late": 2,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 1,
-   "skipped": 3,
-   "review": 0,
-   "gaps": "Lookback from 09:05 IST. Feeds 17:16 IST, 73/75 ok; ~1279 uncovered events in lookback (mostly single-source minor local or already covered under other wording). add_repo not available; existing clone fetched. Published 4: TG El Nino all-party delegation proposal (HMTV 16:41 + Andhra Jyothy + Disha), TG 16 IPS officers to DIG (V6 16:52 + HMTV + Disha), Vizag NYE vehicle checks (Andhra Jyothy 09:08, single, official CP), SMBC-Yes Bank 62% (Business Today 16:05 + NationPress + AFP/FMT). Skipped: TGCSB NYE party cyber-fraud warning (Telangana Today 28 Dec, before lookback), Numaish traffic curbs (only 2023/Jan 2026 pages found), Vizag NTV page (Dec 2025). Not published: Russia/Ukraine strikes before NYE ceasefire (only BBC syndication opened – single source, casualties). Not checked: Shailima HC (sources conflict), traffic challan discount debate, Kadapa red sanders 168 logs (Eenadu only), Pawan Kalyan Dharmasthala."
-  },
   {
    "window": "2026-12-30T17:35:00+05:30/2026-12-30T18:05:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 3,
    "review": 0,
    "gaps": "Window 19:05-19:35, lookback from 11:05 IST. Feeds 19:23 IST, 75/75 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 6 (all pic logo, noart): 186 flights cancelled in India (PTI/Hans + Logical Indian), TGSRTC 11,157 ticketless cases 2026 (Telangana Today + NewsMeter), TG TET Jan 3-7 (V6 + Mana Telangana; applicant count differs 1.26 vs 1.13 lakh, both stated), NIMS 6,000 PET-CT scans (V6, single routine), Manyam Jiyyammavalasa elephants (Sakshi + TV9), SOLUM Sri City production (Telugu360, single routine). Skipped: TG to seek HC judge-led oocyte inquiry (The Hindu only via aggregator, ThePrint bot-check; political-sensitive, single source), Sam Koshy HC farewell (no openable page), Alladurg sculptures (Hyderabad Mail page not found). build_previews also rewrote root index/lang pages/sitemap; those were reverted (not in allowed files)."
+  },
+  {
+   "window": "2027-01-02T19:35:00+05:30/2027-01-02T20:05:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 4,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 2,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Window 19:35-20:05, lookback from 11:35 IST. Feeds 19:47 IST, 77/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 4 (all pic logo): PJTAU VC sent on long leave pending inquiry (NT News + Disha; VC and complainant not named), Cyberabad MC Rs 836 cr property tax (Siasat + DC + INDToday), Uttam Palamuru Rs 1,521 cr irrigation review (Andhra Jyothy, single routine), Mandamarri Rs 80 lakh women's driving school (V6, single routine). Duplicates: AP 75% fodder subsidy (already published, NTV url), IAS transfers/new collectors (covered). Single source not published: Bandlaguda wife murder (Siasat only), man self-immolation over theft (Siasat only), Praveen Kumar post takedown (The Hindu only, political). Not opened: The Hindu Metro MD safety, AP high-speed rail corridors, Ponnam 500 marks, Ahobilam solar (direct URLs refused, no search result page). build_previews root index/lang pages/sitemap reverted."
   }
  ],
  "seen": [
@@ -5108,6 +5108,46 @@
    "url": "https://theprint.in/india/telangana-to-seek-judicial-probe-into-egg-extraction-racket-after-new-cj-takes-charge/3142768/",
    "d": "2027-01-02",
    "w": "skipped"
+  },
+  {
+   "url": "https://www.ntnews.com/news/vc-aldas-janaiah-ordered-to-go-on-long-leave-by-govt-2600206",
+   "d": "2027-01-02",
+   "w": "p"
+  },
+  {
+   "url": "https://www.siasat.com/cmc-collects-rs-836-cr-property-tax-serilingampally-tops-list-3612335/",
+   "d": "2027-01-02",
+   "w": "p"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2027/telangana/hyderabad/palamuru-four-barrages-irrigation-projects-vvnp-1591682.html",
+   "d": "2027-01-02",
+   "w": "p"
+  },
+  {
+   "url": "https://www.v6velugu.com/minister-vivek-said-driving-school-for-women-at-a-cost-of-rs-80-lakh",
+   "d": "2027-01-02",
+   "w": "p"
+  },
+  {
+   "url": "https://www.telugubulletin.com/telugu/ap-elnino-relief-fodder-subsidy-horticulture-achchennaidu-173829",
+   "d": "2027-01-02",
+   "w": "dup"
+  },
+  {
+   "url": "https://www.siasat.com/man-strangles-wife-over-domestic-disputes-in-bandlaguda-3612301/",
+   "d": "2027-01-02",
+   "w": "single"
+  },
+  {
+   "url": "https://www.siasat.com/man-sets-himself-ablaze-after-police-fail-to-act-on-theft-at-house-3612337/",
+   "d": "2027-01-02",
+   "w": "single"
+  },
+  {
+   "url": "https://www.thehindu.com/news/national/telangana/brss-praveen-kumar-flays-move-to-take-down-his-social-media-post/article71883684.ece",
+   "d": "2027-01-02",
+   "w": "single"
   }
  ]
 }
