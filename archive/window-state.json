@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T19:05:00+05:30",
+ "cutoff": "2027-01-02T19:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T16:35:00+05:30/2026-12-30T17:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 2,
-   "sensitive": 2,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 1,
-   "review": 0,
-   "gaps": "Lookback from 08:35 IST. Feeds 16:46 IST, 73/77 ok; ~1266 uncovered events in lookback (mostly single-source minor local). add_repo not available; existing clone fetched. Published 3: TG Rythu Bharosa Feb 8 (Andhra Jyothy 16:23 + TV9 + NTV), Jagga Reddy own-party remark (Andhra Jyothy 14:36 + Sakshi + Disha, claim), AP BTech student found dead at JNU hostel (Tribune 14:51 + National Herald/PTI + Education Post; no name). Duplicates: TG census self-enumeration (28 Dec), AP tomato/onion support (DC 16:43 = AP buys tomatoes). Skipped: AP toor dal ₹100 (DC/ap7am 26 Dec, before lookback). Not checked this run: Nampally BJP-Congress chappal attack (search found only older clashes), Numaish traffic curbs (Hindu 16:23 not found), Munipalli crocodiles, Vizag NYE curbs."
-  },
   {
    "window": "2026-12-30T17:05:00+05:30/2026-12-30T17:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 1,
    "review": 0,
    "gaps": "Window 18:35-19:05, lookback from 10:35 IST. Feeds 18:49 IST, 77/77 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 4 (all pic logo; 3 noart): Golconda Amazon-staff kidnap/dollar fraud gang (DC + Siasat, arrest count 4 vs 5, no names), AP cash-for-ration-rice pilot Jan 20 (Andhra Prabha + TeluguOne), Kothagudem cockfight 20 held (HMTV, single routine), Cyberabad SHE Teams 62 caught (Andhra Jyothy, single routine). Duplicates: EAPCET dates (covered 31 Dec), BrahMos Devarakadra (covered 1 Jan). Old: MTP kit notices (Dec 18), Inter fee (Dec). Single source not published: PJTAU VC Janaiah long-leave order (Disha only). Not found: Vizianagaram Swachh Survekshan (The Hindu page not found). District searches: Nalgonda, Suryapet, Kurnool, Nandyal, Anantapur, Warangal, Karimnagar, Khammam – no fresh items."
+  },
+  {
+   "window": "2027-01-02T19:05:00+05:30/2027-01-02T19:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 6,
+   "late": 0,
+   "sensitive": 0,
+   "corrected": 0,
+   "duplicates": 0,
+   "skipped": 3,
+   "review": 0,
+   "gaps": "Window 19:05-19:35, lookback from 11:05 IST. Feeds 19:23 IST, 75/75 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 6 (all pic logo, noart): 186 flights cancelled in India (PTI/Hans + Logical Indian), TGSRTC 11,157 ticketless cases 2026 (Telangana Today + NewsMeter), TG TET Jan 3-7 (V6 + Mana Telangana; applicant count differs 1.26 vs 1.13 lakh, both stated), NIMS 6,000 PET-CT scans (V6, single routine), Manyam Jiyyammavalasa elephants (Sakshi + TV9), SOLUM Sri City production (Telugu360, single routine). Skipped: TG to seek HC judge-led oocyte inquiry (The Hindu only via aggregator, ThePrint bot-check; political-sensitive, single source), Sam Koshy HC farewell (no openable page), Alladurg sculptures (Hyderabad Mail page not found). build_previews also rewrote root index/lang pages/sitemap; those were reverted (not in allowed files)."
   }
  ],
  "seen": [
@@ -5068,6 +5068,46 @@
    "url": "https://dishadaily.com/telangana/government-action-against-agricultural-university-vc-aldas-janaiah-612725",
    "d": "2027-01-02",
    "w": "single"
+  },
+  {
+   "url": "https://www.thehansindia.com/news/cities/new-delhi/indigo-air-india-ai-express-akasa-air-cancel-186-flights-amid-west-asia-turmoil-1158747",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/tgsrtc-detects-11-157-ticketless-travel-cases-collects-rs-39-20-lakh-in-fines",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/tg-tet-online-exams-2027-schedule-candidates",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.v6velugu.com/nims-sets-new-record-in-cancer-care-services",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.sakshi.com/telugu-news/andhra-pradesh/elephants-damage-vehicles-parvathipuram-manyam-district-3003689",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.telugu360.com/south-korean-electronics-firm-solum-begins-production-at-sri-city-within-9-months/",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://khanlist.com/story/tg-will-seek-hc-judge-led-inquiry-into-ootycyte-case-adluri-e25c5154",
+   "d": "2027-01-02",
+   "w": "skipped"
+  },
+  {
+   "url": "https://theprint.in/india/telangana-to-seek-judicial-probe-into-egg-extraction-racket-after-new-cj-takes-charge/3142768/",
+   "d": "2027-01-02",
+   "w": "skipped"
   }
  ]
 }
