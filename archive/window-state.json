@@ -1,20 +1,7 @@
 {
  "about": "News-window state for the Swipe2News news tasks. cutoff = end of the last COMPLETED window (IST). seen = article URLs already reviewed/delivered in a window (kept 3 days).",
- "cutoff": "2027-01-02T17:05:00+05:30",
+ "cutoff": "2027-01-02T17:35:00+05:30",
  "runs": [
-  {
-   "window": "2026-12-30T14:35:00+05:30/2026-12-30T15:05:00+05:30",
-   "status": "completed-with-gaps",
-   "eligible": 5,
-   "published": 3,
-   "late": 0,
-   "sensitive": 0,
-   "corrected": 0,
-   "duplicates": 2,
-   "skipped": 0,
-   "review": 1,
-   "gaps": "Lookback from 06:35 IST. Feeds 14:47 IST, 77/77 ok; ~990 uncovered TG/AP events (mostly single-source minor local). add_repo not available; existing clone reset to origin/main. Published 3: AP buys tomatoes directly (HMTV+NTV), AP AI Living Labs ₹100/hr H100 (Business Today, single), advanced Pinaka LRGR test (The Federal/PTI + OrissaPOST). Duplicates: Hyderabad NYE police rules (pages dated 17-18 Dec; covered 29 Dec), Telangana Today Sajjanar page (2025). Review: Hello Vizag Beach Road NYE closure (date only, no time). Not opened: India TV AI Labs (4xx), Eenadu/Telugupost tomato (robots). Index/en/hi/te/sitemap reverted after build_previews."
-  },
   {
    "window": "2026-12-30T15:05:00+05:30/2026-12-30T15:35:00+05:30",
    "status": "completed-with-gaps",
@@ -1301,6 +1288,19 @@
    "skipped": 2,
    "review": 0,
    "gaps": "Window 16:35-17:05, lookback from 08:35 IST. Feeds 16:43 IST, 76/77 ok. Existing clone used (add_repo not available). Published 2: Kukatpally LED bulb unit fire (HMTV + V6, no casualty info given), HMWSSB 10 illegal motors Somajiguda (Siasat, single routine, pic logo). Duplicates: TG organ donors 2026 (covered 1 Jan), Mahabubnagar 12 police medals (covered by 680 medals card). Skipped old: Kitex shifts 1000 workers to TG (30 Dec), AP pensions Jan 2 (1 Jan article). Not opened/unverified: HT Telugu TG rains Jan 7-11 (page not found; TV9 07:37 weather too vague), Indian airlines 180 flights cancelled (only Mar 2026 results), diesel record Dec (not found), Jangaon medical college 83 posts exam postponed (HMTV not found), Pawan Kalyan HANUMAN (only older launch pages). Single source not published: Madanapalle murder, KTR BRS claim. Build_previews first run timed out at 2 min, second run OK."
+  },
+  {
+   "window": "2027-01-02T17:05:00+05:30/2027-01-02T17:35:00+05:30",
+   "status": "completed-with-gaps",
+   "eligible": 9,
+   "published": 6,
+   "late": 0,
+   "sensitive": 1,
+   "corrected": 0,
+   "duplicates": 1,
+   "skipped": 2,
+   "review": 0,
+   "gaps": "Window 17:05-17:35, lookback from 09:05 IST. Feeds 17:15 IST, 75/75 ok; covered flags stale, checked against news.json + 3-day archive. Existing clone used (add_repo not available). Published 6 (all pic logo): AP 75% cattle feed subsidy (NTV + NewsBytes), Amaravati TDR objections till Jan 15 (Andhrajyothy), 11 Gulf flights cancelled at RGIA (NewsMeter), Anudeep Durishetty T-Works CEO (DC), BIS first school-shoe standard (Telangana Today/IANS + Punjab Kesari), Iran embassy rejects US plot claims (WION + National Herald, claim). Duplicates: egg-racket judicial probe (NHRC card exists; Siasat only). Skipped/not found: Harsh Goenka Telangana schoolgirls (India Today/ET pages not found), AP liquor 9-month sales (DC page not found). Single source not published: Rajendranagar 21 bikes theft arrest (V6 only)."
   }
  ],
  "seen": [
@@ -4918,6 +4918,36 @@
    "url": "https://tv9telugu.com/andhra-pradesh/ap-telangana-weather-update-january-2-2027-morning-fog-above-normal-night-temperatures-and-possible-rain-after-january-7-1993275.html",
    "d": "2027-01-02",
    "w": "skip"
+  },
+  {
+   "url": "https://ntvtelugu.com/andhra-pradesh-news/amaravathi/ap-farmers-get-75-subsidy-on-cattle-feed-80-on-horticulture-1051452.html",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.andhrajyothy.com/2027/andhra-pradesh/guntur/apcrda-extends-deadline-for-tdr-bond-objections-until-january-15-vk-1591649.html",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://newsmeter.in/hyderabad/west-asia-tensions-hit-hyderabad-flights-at-least-11-services-cancelled-782502",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-anudeep-durishetty-is-the-new-ceo-of-t-works-2019412",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://telanganatoday.com/bureau-of-indian-standards-introduces-india-s-first-national-quality-standard-for-school-shoes",
+   "d": "2027-01-02",
+   "w": "published"
+  },
+  {
+   "url": "https://www.wionews.com/world/nonsense-iran-s-delhi-embassy-rejects-us-claims-of-plots-targeting-israelis-on-indian-soil-1798881373877",
+   "d": "2027-01-02",
+   "w": "published"
   }
  ]
 }
